@@ -1,15 +1,15 @@
 @import "./tokens.css";
 :root {
   color-scheme: dark;
-  --bg: #101d24;
-  --panel: #15252e;
-  --panel2: #1a2d37;
-  --line: #2c424c;
-  --ink: #eef0e9;
-  --muted: #a3b4b9;
-  --accent: #dfc48f;
-  --water: #122730;
-  --land: #2d454d;
+  --bg: var(--night);
+  --panel: var(--slate-700);
+  --panel2: var(--slate-700);
+  --line: var(--slate-600);
+  --ink: var(--mist);
+  --muted: var(--slate-300);
+  --accent: var(--forest-400);
+  --water: var(--night);
+  --land: var(--slate-700);
   --radius: 8px;
   font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
@@ -58,9 +58,9 @@ button:hover,
 }
 button.primary,
 .button.primary {
-  background: var(--accent);
-  color: #1c292c;
-  border-color: var(--accent);
+  background: var(--forest-500);
+  color: var(--night);
+  border-color: var(--forest-600);
   font-weight: 700;
 }
 .text-button {
@@ -74,8 +74,8 @@ button.primary,
 input,
 select,
 textarea {
-  background: #11212a;
-  border: 1px solid #3a505b;
+  background: var(--night);
+  border: 1px solid var(--slate-600);
   border-radius: 4px;
   color: var(--ink);
   padding: 9px 11px;
@@ -140,7 +140,7 @@ small,
 }
 .lead {
   font-size: 17px;
-  color: #bbc9cd;
+  color: var(--slate-200);
   line-height: 1.65;
 }
 .fine {
@@ -158,12 +158,12 @@ small,
   padding: 4px 8px;
   border: 1px solid var(--line);
   border-radius: 4px;
-  color: #bbc9cd;
+  color: var(--slate-200);
   white-space: normal;
 }
 .proposal-tag {
-  border-color: #bb94c2;
-  color: #dcb7e1;
+  border-color: var(--ember-500);
+  color: var(--ember-500);
 }
 .actions {
   display: flex;
@@ -174,10 +174,10 @@ small,
 }
 .notice,
 .scope-note {
-  background: #1d3037;
+  background: var(--slate-700);
   border-left: 2px solid var(--accent);
   padding: 12px 14px;
-  color: #c3cfd0;
+  color: var(--mist);
 }
 .empty {
   padding: 20px;
@@ -201,13 +201,13 @@ small,
 .error,
 #import-error,
 #time-error {
-  color: #f7b5a3;
+  color: var(--ember-500);
   white-space: pre-line;
 }
 pre {
   white-space: pre-wrap;
   word-break: break-word;
-  background: #102028;
+  background: var(--night);
   padding: 16px;
   border: 1px solid var(--line);
   font:
@@ -290,7 +290,7 @@ pre {
 }
 .offline-badge i {
   display: inline-block;
-  background: #8ebc9a;
+  background: var(--forest-400);
   width: 6px;
   height: 6px;
   border-radius: 50%;
@@ -434,13 +434,13 @@ main:focus {
 }
 .land {
   fill: var(--land);
-  stroke: #587078;
+  stroke: var(--slate-400);
   stroke-width: 0.65;
   vector-effect: non-scaling-stroke;
 }
 .graticule {
   fill: none;
-  stroke: #213d46;
+  stroke: var(--slate-600);
   stroke-width: 0.6;
   vector-effect: non-scaling-stroke;
 }
@@ -691,8 +691,8 @@ main:focus {
   left: 50%;
   bottom: 190px;
   transform: translateX(-50%);
-  background: #e2d2ae;
-  color: #14262d;
+  background: var(--forest-500);
+  color: var(--night);
   padding: 14px 22px;
   border-radius: 6px;
   z-index: 100;
@@ -901,7 +901,7 @@ dd:last-child {
   border: 1px solid var(--line);
   border-radius: 6px;
   margin-bottom: 15px;
-  background: #15252d;
+  background: var(--panel);
 }
 .claim .tag {
   margin-bottom: 12px;
@@ -929,9 +929,10 @@ dd:last-child {
   font-size: 13px;
 }
 .proposal-notice {
-  border-left: 3px solid #bc95c5 !important;
+  border-left: 3px solid var(--ember-500) !important;
   padding: 20px !important;
-  background: #322c3b;
+  background: var(--slate-200);
+  color: var(--night);
 }
 .comparison {
   margin-top: 15px;
@@ -1047,9 +1048,10 @@ dd:last-child {
   display: none;
 }
 .editor-page #editor-errors {
-  border-left: 3px solid #e69c87;
+  border-left: 3px solid var(--rust-700);
   padding: 16px;
-  background: #3c2d2c;
+  background: var(--slate-200);
+  color: var(--night);
 }
 .editor-page #editor-errors p {
   margin: 0;
@@ -1548,9 +1550,9 @@ dd:last-child {
 /* Physical context is separate from archaeological markers and temporal support. */
 .context-list{padding:12px;border-top:1px solid #71828a}.context-list h3{font-size:14px}.context-choice{border-left:3px dashed #aebbc2}.context-choice span{color:#c1ccd0;font-size:11px}
 .undated-context circle{fill:#aebbc2;fill-opacity:.13;stroke:#bdc7cc;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}.undated-context text{fill:#d9e1e4;font-weight:bold;paint-order:stroke;stroke:#122730;stroke-width:2px}
-.ice-context path,.global-ice-context path{fill:#c9eafa;fill-opacity:.48;stroke:#e5f7ff;stroke-width:1;vector-effect:non-scaling-stroke}
+.ice-context path,.global-ice-context path{fill:var(--teal-400);fill-opacity:.48;stroke:var(--mist);stroke-width:1;vector-effect:non-scaling-stroke}
 .global-ice-context path{fill-opacity:.42;stroke-dasharray:4 2}
-.ice-context-label{position:absolute;left:14px;top:64px;max-width:min(440px,calc(100% - 28px));padding:4px 7px;border-radius:4px;background:#102630e8;color:#d9f2ff;font-size:10px;line-height:1.4;pointer-events:none}
+.ice-context-label{position:absolute;left:14px;top:64px;max-width:min(440px,calc(100% - 28px));padding:4px 7px;border-radius:4px;background:#10171ae8;color:var(--mist);font-size:10px;line-height:1.4;pointer-events:none}
 .ice-context-label[hidden]{display:none}
 @media(max-width:480px){.ice-context-label{top:76px;font-size:9px}}
 .flow-line,.flow-halo{fill:none;vector-effect:non-scaling-stroke}.flow-halo{stroke:#102029;stroke-width:5;opacity:.8}.flow-line{stroke-width:2}.flow-warm .flow-line{stroke:#ffb48a}.flow-cold .flow-line{stroke:#8ed8ff}.flow-wind .flow-line{stroke:#f1df9b;stroke-dasharray:5 5}
@@ -1558,7 +1560,7 @@ dd:last-child {
 #layer-options section{padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid #41545e}#layer-options select{width:100%;margin-top:7px}.review-page dt{font-weight:bold;margin-top:9px}.review-page dd{overflow-wrap:anywhere}
 @media(max-width:760px){.topbar nav{min-width:0;overflow-x:auto;gap:16px}.topbar nav a{flex:0 0 auto;white-space:nowrap}}
 
-.site-guide-link{display:block;margin:1rem 0;padding:.75rem;border:1px solid #85cbd6;color:#bceef5;border-radius:.35rem}.site-guide-marker{fill:#bceef5;stroke:#101c2c;stroke-width:2px;paint-order:stroke;font-size:15px;font-weight:bold}.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}.guide-grid section{padding:1rem;border:1px solid #426070}
+.site-guide-link{display:block;margin:1rem 0;padding:.75rem;border:1px solid var(--teal-400);color:var(--forest-800);border-radius:.35rem}.site-guide-marker{fill:var(--teal-400);stroke:var(--night);stroke-width:2px;paint-order:stroke;font-size:15px;font-weight:bold}.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}.guide-grid section{padding:1rem;border:1px solid var(--slate-300)}
 
 /* Catalog-only map hover summaries: body-mounted to avoid SVG/panel clipping. */
 .map-hover-tooltip {
@@ -1570,21 +1572,21 @@ dd:last-child {
   box-sizing: border-box;
   overflow: hidden;
   padding: .75rem .9rem;
-  border: 1px solid #7d9da7;
+  border: 1px solid var(--slate-600);
   border-radius: .6rem;
-  background: #102630;
-  color: #f0f7f5;
+  background: var(--night);
+  color: var(--mist);
   box-shadow: 0 6px 24px #0007;
   pointer-events: none;
   overflow-wrap: anywhere;
   font-size: .84rem;
   line-height: 1.45;
 }
-.map-hover-tooltip strong { display: block; color: #fff0c6; }
+.map-hover-tooltip strong { display: block; color: var(--forest-300); }
 .map-hover-tooltip p { margin: .45rem 0 0; color: inherit; }
-.map-hover-tooltip .map-hover-dates { color: #bbd4dd; font-size: .78rem; }
+.map-hover-tooltip .map-hover-dates { color: var(--slate-300); font-size: .78rem; }
 .map-hover-places{list-style:none;padding:0;margin:.4rem 0 0}
-.map-hover-places li{padding:.4rem 0;border-top:1px solid #47616b}
+.map-hover-places li{padding:.4rem 0;border-top:1px solid var(--slate-600)}
 .map-hover-places li p{margin:.15rem 0}
 
 /* Explore is independent of the movie clock and can use its reserved space. */
@@ -1672,7 +1674,7 @@ body.exploring .shell{padding-bottom:0}body.exploring .atlas-layout{height:calc(
 /* Atlas destinations share navigation; future regions have a separate empty map. */
 .topbar .atlas-switcher{position:relative;flex:0 0 auto;margin-left:auto}
 @media(min-width:761px) and (max-width:1000px){header.topbar{height:auto;min-height:46px;flex-wrap:wrap;padding:8px 16px;gap:6px 14px}header.topbar .brand{min-width:0;flex:1 1 auto}header.topbar>nav[aria-label="Main navigation"]{order:2;flex:1 0 100%;height:auto;flex-wrap:wrap;gap:4px;margin:0}.topbar>.header-about{display:none}}
-.atlas-switcher>summary{list-style:none;cursor:pointer;color:var(--mist);border:1px solid var(--slate-600);border-radius:5px;padding:5px 11px;font-size:12px;font-weight:700;white-space:nowrap;background:#172227}
+.atlas-switcher>summary{list-style:none;cursor:pointer;color:var(--mist);border:1px solid var(--slate-600);border-radius:5px;padding:5px 11px;font-size:12px;font-weight:700;white-space:nowrap;background:var(--slate-700)}
 .atlas-switcher>summary::-webkit-details-marker{display:none}
 .atlas-switcher>summary span{margin-left:8px;color:var(--forest-300)}
 .atlas-switcher>summary:hover,.atlas-switcher[open]>summary{background:var(--forest-100);color:var(--night);border-color:var(--forest-400)}
@@ -1696,7 +1698,7 @@ body.atlas-preview-page .shell{padding:0 24px 32px}
 .atlas-preview-map{position:relative;overflow:hidden;border:1px solid var(--slate-600);border-radius:12px;background:var(--night)}
 .atlas-preview-map svg{display:block;width:100%;height:auto;max-height:70vh}
 .atlas-preview-ocean{fill:var(--night);stroke:var(--slate-600);stroke-width:1}
-.atlas-preview-land{fill:#2e4840;stroke:var(--slate-400);stroke-width:.6;vector-effect:non-scaling-stroke}
+.atlas-preview-land{fill:var(--slate-700);stroke:var(--slate-400);stroke-width:.6;vector-effect:non-scaling-stroke}
 .atlas-coming-soon{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);display:block;text-align:center;padding:20px 12px;font-size:clamp(32px,7.5vw,92px);font-weight:900;line-height:1;letter-spacing:.045em;color:var(--ember-500);background:#10171acc;text-shadow:0 3px 15px #0008}
 .atlas-preview-figure figcaption{padding-top:12px;font-size:11px;color:var(--slate-300)}
 @media(max-width:1100px){header.topbar{gap:18px}.topbar .atlas-switcher>summary{padding:8px 10px}.topbar nav[aria-label="Main navigation"] a{padding:9px 11px}}

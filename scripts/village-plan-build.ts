@@ -171,29 +171,29 @@ export function villagePlansHTML(guideId: string, plans: VillagePlan[], media: G
 }
 
 export const villagePlanCSS = `
-#village-plans{margin:2rem 0;border-bottom:1px solid #c8d6dd;padding-bottom:1.25rem}
+#village-plans{margin:2rem 0;border-bottom:1px solid #B4BEC4;padding-bottom:1.25rem}
 #village-plans h2{margin:.8rem 0}
 .village-plan{margin:1.3rem 0 2rem}
 .village-plan h3,.village-plan h4{margin:1rem 0 .4rem}
 .village-plan-description{max-width:75ch}
-.village-plan-date{color:#425766;font-size:.9rem;margin:.35rem 0}
-.village-plan-chart,.village-plan-diagram-figure{margin:1rem 0;background:white;border:1px solid #c8d6dd}
-.village-plan-chart img{display:block;width:100%;height:auto;background:#edf1f1}
+.village-plan-date{color:#525D64;font-size:.9rem;margin:.35rem 0}
+.village-plan-chart,.village-plan-diagram-figure{margin:1rem 0;background:#F2F6F8;border:1px solid #B4BEC4}
+.village-plan-chart img{display:block;width:100%;height:auto;background:#E3E8EB}
 .village-plan-chart figcaption,.village-plan-diagram-figure figcaption{padding:.5rem 1rem;font-size:.9rem}
 .village-plan-chart figcaption p{margin:.45rem 0}
 .village-plan-diagram-scroll{overflow:auto}
-.village-plan-diagram{display:block;width:100%;min-width:32rem;height:auto;background:#eef4f5}
-.village-plan-diagram rect,.village-plan-diagram ellipse{fill:#fff;stroke:#356376;stroke-width:2}
-.village-plan-diagram a:hover :is(rect,ellipse),.village-plan-diagram a:focus-visible :is(rect,ellipse){fill:#fff3cc;stroke:#825700;stroke-width:3}
-.village-plan-diagram text{font:600 15px system-ui,sans-serif;fill:#17243d}
-.village-plan-diagram line{stroke:#356376;stroke-width:2}
-.village-plan-diagram marker{fill:#356376}
-.village-plan-diagram .village-plan-relationship{font-size:13px;paint-order:stroke;stroke:#eef4f5;stroke-width:4px;stroke-linejoin:round}
+.village-plan-diagram{display:block;width:100%;min-width:32rem;height:auto;background:#E3E8EB}
+.village-plan-diagram rect,.village-plan-diagram ellipse{fill:#F2F6F8;stroke:#3B783D;stroke-width:2}
+.village-plan-diagram a:hover :is(rect,ellipse),.village-plan-diagram a:focus-visible :is(rect,ellipse){fill:#DCEBDD;stroke:#D4501E;stroke-width:3}
+.village-plan-diagram text{font:600 15px system-ui,sans-serif;fill:#10171A}
+.village-plan-diagram line{stroke:#244D26;stroke-width:2}
+.village-plan-diagram marker{fill:#244D26}
+.village-plan-diagram .village-plan-relationship{font-size:13px;paint-order:stroke;stroke:#E3E8EB;stroke-width:4px;stroke-linejoin:round}
 .village-plan-landmarks{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:.8rem}
-.village-plan-landmarks>li{background:white;border:1px solid #c8d6dd;padding:.9rem 1rem;min-width:0}
+.village-plan-landmarks>li{background:#F2F6F8;border:1px solid #B4BEC4;padding:.9rem 1rem;min-width:0}
 .village-plan-landmarks h5{font-size:1rem;margin:0}
 .village-plan-landmarks p{margin:.35rem 0 .6rem}
 .village-plan-records,.village-plan-feature-references{padding-left:1.25rem;margin:.3rem 0}
 .village-plan-records li{margin:.25rem 0}
-.village-plan-records span{display:block;font-size:.87rem;color:#425766}
+.village-plan-records span{display:block;font-size:.87rem;color:#525D64}
 `;

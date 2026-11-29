@@ -129,7 +129,7 @@ export const worldRegions: {
     title: "Australia & Pacific",
     center: [162, -16],
     href: "#atlas/pacific",
-    color: "#5CC8C0",
+    color: "#84BEC4",
   },
   {
     id: "africa",

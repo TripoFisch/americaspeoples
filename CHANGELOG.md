@@ -2,6 +2,14 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.38.0 — November 28, 2026
+
+Completes the full 18-swatch **Electric Eel** color palette rollout across all UI surfaces, topic movies, climate charts, site guides, and landing pages while keeping cartographic symbol contrast and layout intact:
+
+- **Complete palette tokens (`src/tokens.css`):** adds Dolphin 600 (`--slate-700: #354047`), Cadmium Signal Core (`--ember-600: #d4501e`), and Tertiary teal (`--teal-400: #84bec4`) alongside the existing Polar Cathode, Obsidian Chassis, Dolphin 100–500, Focus green, and Cadmium Signal tokens.
+- **Unmigrated views & shared chrome (`src/topic-dives.css`, `src/atlas-context.css`, `src/atlas-ui.css`, `src/styles.css`, `src/world-page.css`, `src/europe-page.css`, `src/deep-dives.css`, `src/physical-page.css`):** migrates Topic Movies, expeditions/voyage/local-phase panels, world globe SVG selectors (`.world-ocean`, `.world-land`), map controls, tooltips, and human-family views to Electric Eel tokens while preserving verified cartographic contrast colors.
+- **Charts, guides, maps & landing pages (`src/physical-charts.ts`, `src/physical-proxies.ts`, `src/world-model.ts`, `src/world-page.ts`, `src/map.ts`, `src/world-website.ts`, `src/road-map.ts`, `src/site-overview-map.ts`, `src/guide-map-viewer.ts`, `scripts/`):** aligns paleoclimate/proxy SVGs, world/explore globe sea gradients, schematic road/site-overview maps, site guides (`sites/guide.css`), village plans, writing/rock-art collections, generated docs/appendix pages, and the TripoFisch landing page to the Electric Eel palette.
+
 ## 0.37.0 — November 24, 2026
 
 Introduces **site deep dives with on-demand 3D models**, starting with Hovenweep Castle & Square Tower Group (related to [Issue #1](https://github.com/gavinfischer-keenan/americaspeoples/issues/1)):

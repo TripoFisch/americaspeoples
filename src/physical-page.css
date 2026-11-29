@@ -102,7 +102,7 @@
   align-items: center;
   padding: 7px 12px;
   border-radius: 6px;
-  background: #1D292F;
+  background: var(--slate-700);
   border: 1px solid var(--slate-600);
   color: var(--mist);
   font-size: 12.5px;
@@ -123,8 +123,8 @@
 }
 
 .physical-kpi {
-  background: #182328;
-  border: 1px solid #394850;
+  background: var(--slate-700);
+  border: 1px solid var(--slate-600);
   border-radius: 9px;
   padding: 11px 13px;
 }
@@ -159,7 +159,7 @@
 }
 
 .physical-band:nth-of-type(even) {
-  background: #DCE3E7;
+  background: var(--slate-200);
 }
 
 .physical-band-head {
@@ -568,7 +568,7 @@
 }
 
 .ice-bridge-row.is-submerged .ice-bridge-badge {
-  background: #2B3940;
+  background: var(--slate-700);
   color: var(--mist);
 }
 
@@ -734,7 +734,7 @@
 
 .physical-browser-card input,
 .physical-browser-card select {
-  background: #FFFFFF;
+  background: var(--mist);
   color: var(--night);
   border: 1px solid var(--slate-400);
   border-radius: 6px;
