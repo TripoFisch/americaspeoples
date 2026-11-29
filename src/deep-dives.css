@@ -183,7 +183,7 @@
 }
 .dive-mark {
   font-size: 30px;
-  color: #D4501E;
+  color: var(--ember-600);
 }
 .dive-category h3 {
   font: 34px/1.15 Georgia, serif;
@@ -356,7 +356,7 @@
   color: var(--slate-600);
 }
 .dive-planned {
-  background: #EAEFF1;
+  background: var(--slate-100);
   border-style: dashed;
   border-color: var(--slate-400);
   color: var(--night);
@@ -376,7 +376,7 @@
   background: var(--mist);
   color: var(--night);
   border: 1px solid var(--slate-300);
-  border-left: 4px solid #D4501E;
+  border-left: 4px solid var(--ember-600);
   border-radius: 6px;
 }
 .dive-modes h3 {
@@ -399,7 +399,7 @@
   border: 1px solid var(--forest-400);
   border-radius: 12px;
   overflow: hidden;
-  background: #E8EFF1;
+  background: var(--slate-200);
 }
 .dive-region > .dive-card {
   border: 0;

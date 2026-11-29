@@ -175,7 +175,7 @@ export function mountWorldHub(
     const p = projection(),
       path = geoPath(p);
     svg.innerHTML =
-      `<defs><radialGradient id="world-sea"><stop offset="0%" stop-color="#1c4659"/><stop offset="100%" stop-color="#0b2636"/></radialGradient></defs><path class="world-ocean" d="${path({ type: "Sphere" })}"/><path class="world-graticule" d="${path(geoGraticule10())}"/><path class="world-land" d="${path(land)}"/><path class="world-region-divider" d="${path(regionDividers as any) ?? ""}"/>` +
+      `<defs><radialGradient id="world-sea"><stop offset="0%" stop-color="#354047"/><stop offset="100%" stop-color="#10171A"/></radialGradient></defs><path class="world-ocean" d="${path({ type: "Sphere" })}"/><path class="world-graticule" d="${path(geoGraticule10())}"/><path class="world-land" d="${path(land)}"/><path class="world-region-divider" d="${path(regionDividers as any) ?? ""}"/>` +
       worldRegions
         .map((r) => {
           if (

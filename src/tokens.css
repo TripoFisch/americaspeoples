@@ -4,6 +4,7 @@
 :root {
   --night: #10171a;      /* top bar, dark panels, primary text on light */
   --mist: #f2f6f8;       /* light surfaces, text on dark */
+  --slate-700: #354047;  /* Dolphin 600: elevated dark surfaces, map land, dark badges */
   --slate-600: #525d64;  /* secondary text, dark borders */
   --slate-400: #8e99a0;  /* muted text and icons */
   --slate-300: #b4bec4;  /* borders */
@@ -16,5 +17,7 @@
   --forest-300: #97c798; /* soft green accents */
   --forest-100: #dcebdd; /* green tints */
   --rust-700: #a63108;   /* focus rings, dates, warnings */
+  --ember-600: #d4501e;  /* Cadmium Signal Core: strong accent borders, marks, large display accents */
   --ember-500: #fa742a;  /* map highlights */
+  --teal-400: #84bec4;   /* Tertiary teal: water/climate/maritime & secondary data accents */
 }

@@ -426,7 +426,7 @@
   display: inline-block;
   width: 23px;
   vertical-align: middle;
-  border-top: 3px dashed #D4501E;
+  border-top: 3px dashed var(--ember-600);
 }
 .network-key.road {
   border-color: var(--forest-300);

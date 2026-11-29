@@ -133,9 +133,9 @@ export function rockArtGalleryHTML(
 
 export const rockArtGalleryCSS = `
 .rock-art-gallery{margin:2.2rem 0}
-.rock-art-filters{display:flex;gap:.85rem;flex-wrap:wrap;padding:1rem;background:#E8EEF1;border:1px solid #B4BEC4;border-radius:8px;margin-bottom:1rem}
+.rock-art-filters{display:flex;gap:.85rem;flex-wrap:wrap;padding:1rem;background:#CFD6DA;border:1px solid #B4BEC4;border-radius:8px;margin-bottom:1rem}
 .rock-art-filters label{min-width:0;display:flex;flex:1 1 165px;flex-direction:column;gap:.25rem;font-size:.82rem;font-weight:700;color:#10171A}
-.rock-art-filters input,.rock-art-filters select,.rock-art-filters button{font:inherit;padding:.55rem .65rem;border:1px solid #8D99A1;border-radius:5px;background:#fff;color:#10171A;max-width:100%;min-height:42px}
+.rock-art-filters input,.rock-art-filters select,.rock-art-filters button{font:inherit;padding:.55rem .65rem;border:1px solid #8E99A0;border-radius:5px;background:#F2F6F8;color:#10171A;max-width:100%;min-height:42px}
 .rock-art-filters button{align-self:end;background:#569E56;color:#10171A;border-color:#244D26;font-weight:700;cursor:pointer;flex:0 0 auto}
 .rock-art-filters button:hover{background:#72B273}
 #rock-art-result-count{font-weight:700;color:#244D26;margin:.5rem 0 1rem}

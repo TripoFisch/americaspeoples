@@ -215,22 +215,22 @@
 }
 .world-ocean {
   fill: url(#world-sea);
-  stroke: #4b8595;
+  stroke: var(--teal-400);
   stroke-width: 1;
 }
 .world-graticule {
   fill: none;
-  stroke: #305562;
+  stroke: var(--slate-600);
   stroke-width: 0.55;
 }
 .world-land {
-  fill: #507879;
-  stroke: #8bab9b;
+  fill: var(--slate-700);
+  stroke: var(--slate-400);
   stroke-width: 0.45;
 }
 .world-region-divider {
   fill: none;
-  stroke: #d7efe9;
+  stroke: var(--forest-300);
   stroke-opacity: 0.6;
   stroke-width: 1.5;
   stroke-dasharray: 6 4;
@@ -241,8 +241,8 @@
   cursor: pointer;
 }
 .world-map-region rect {
-  fill: #102f3e;
-  stroke: #609095;
+  fill: var(--night);
+  stroke: var(--slate-400);
   stroke-width: 0.7;
   opacity: 0.96;
 }
@@ -250,7 +250,7 @@
   stroke-width: 1;
 }
 .world-map-region text {
-  fill: #d1e4e9;
+  fill: var(--mist);
   font: 12px system-ui;
 }
 .world-map-region text.world-map-name {
@@ -259,12 +259,12 @@
 }
 .world-map-region text.world-map-age {
   font-size: 10px;
-  fill: #a8c4cb;
+  fill: var(--slate-300);
 }
 .world-map-region:hover rect,
 .world-map-region:focus rect {
-  fill: #205160;
-  stroke: #d0ffec;
+  fill: var(--slate-700);
+  stroke: var(--forest-300);
   stroke-width: 2;
 }
 .world-region-grid {
@@ -292,7 +292,7 @@
 .world-region-title {
   font-size: 18px;
   font-weight: 700;
-  color: #143d48;
+  color: var(--night);
 }
 .world-region-stats {
   display: grid;
@@ -300,45 +300,45 @@
   gap: 8px;
   margin: 6px 0;
   padding: 8px 10px;
-  background: #f1f7f8;
-  border: 1px solid #d4e3e5;
+  background: var(--slate-100);
+  border: 1px solid var(--slate-300);
   border-radius: 6px;
 }
 .world-region-stats strong {
   display: block;
   font-size: 15px;
   line-height: 1.15;
-  color: #123943;
+  color: var(--night);
 }
 .world-region-stats span {
   display: block;
   font-size: 10.5px;
-  color: #4f6a70;
+  color: var(--slate-600);
 }
 .world-region-date {
   margin-top: 4px;
-  color: #344e56;
+  color: var(--night);
 }
 .world-region-action {
   margin-top: auto;
   padding-top: 4px;
   font-weight: 700;
-  color: #0e6b7c;
+  color: var(--forest-800);
   font-size: 12px;
 }
 .world-dives-note {
   margin: 14px 0 6px;
   font-size: 13px !important;
-  color: #344e56;
+  color: var(--night);
 }
 .world-coverage {
   font-size: 11px;
-  color: #49727a;
+  color: var(--forest-800);
 }
 .world-stat-method {
   font-size: 12px;
   margin: 16px 0;
-  color: #5c7379;
+  color: var(--slate-600);
   max-width: 1000px;
 }
 .world-stat-method summary {
@@ -373,8 +373,8 @@
 .world-primary {
   display: block;
   padding: 12px 16px;
-  background: #9de1ca;
-  color: #143e46 !important;
+  background: var(--forest-500);
+  color: var(--night) !important;
   border-radius: 7px;
   text-align: center;
   text-decoration: none !important;
@@ -383,7 +383,7 @@
 }
 .world-text-link {
   display: block;
-  color: #b7e5dc !important;
+  color: var(--forest-300) !important;
   font-size: 13px;
   text-align: center;
   margin-top: 12px;
@@ -392,14 +392,14 @@
   margin-top: 25px;
 }
 .world-surface :focus-visible {
-  outline: 3px solid #c28d39;
+  outline: 3px solid var(--rust-700);
   outline-offset: 4px;
 }
 .world-load {
   max-width: 600px;
   margin: 80px auto;
   padding: 30px;
-  color: #244a57;
+  color: var(--night);
 }
 .world-route-page #main {
   max-width: none;
@@ -498,8 +498,8 @@
   font-size: 14px;
 }
 .family-limits {
-  background: #f1f5e9;
-  border-left: 3px solid #9ca966;
+  background: var(--forest-100);
+  border-left: 3px solid var(--forest-600);
   padding: 10px 12px;
 }
 .family-sources {
@@ -513,7 +513,7 @@
 }
 .family-sources small {
   display: block;
-  color: #627d82;
+  color: var(--slate-600);
   margin-top: 5px;
   font-size: 11px;
 }
@@ -521,7 +521,7 @@
 .family-guides {
   font-size: 12px;
   margin: 24px 0;
-  border-top: 1px solid #d8e2e3;
+  border-top: 1px solid var(--slate-300);
   padding-top: 14px;
 }
 .family-reading summary,
@@ -667,16 +667,16 @@
   text-align: left;
   width: 100%;
   border: 0;
-  border-bottom: 1px solid #dbe6e7;
+  border-bottom: 1px solid var(--slate-200);
   background: transparent;
-  color: #244a56;
+  color: var(--night);
   padding: 12px 5px;
   font: inherit;
   cursor: pointer;
 }
 #family-evidence-list button:hover,
 #family-evidence-list button[aria-pressed="true"] {
-  background: #eef7f6;
+  background: var(--forest-100);
 }
 #family-evidence-list button strong,
 #family-wave-list button strong {
@@ -688,11 +688,11 @@
   display: block;
   font-size: 11px;
   margin-top: 4px;
-  color: #658087;
+  color: var(--slate-600);
 }
 #family-wave-list {
   padding: 0 16px 15px;
-  color: #b8d3d7;
+  color: var(--slate-200);
   font-size: 12px;
 }
 #family-wave-list h2 {
@@ -700,11 +700,11 @@
   margin: 10px 0 0;
 }
 #family-wave-list button {
-  color: #d1ece6;
-  border-color: #33515b;
+  color: var(--mist);
+  border-color: var(--slate-600);
 }
 #family-wave-list button span {
-  color: #9dbbc5;
+  color: var(--slate-300);
 }
 .family-timeline {
   display: grid;
@@ -945,25 +945,25 @@
   font-size: 13px;
 }
 .family-territory {
-  fill: #ceaf6b20;
-  stroke: #dec28d;
+  fill: rgba(114, 178, 115, 0.14);
+  stroke: var(--forest-300);
   stroke-width: 1.3;
   stroke-dasharray: 5 4;
   vector-effect: non-scaling-stroke;
   cursor: pointer;
 }
 .family-territory.campaign-reach {
-  fill: #b9735020;
-  stroke: #de9c8f;
+  fill: rgba(212, 80, 30, 0.14);
+  stroke: var(--ember-500);
 }
 .family-wave.campaign {
-  stroke: #f5a38b;
+  stroke: var(--ember-600);
 }
 .family-wave.trade {
-  stroke: #efcf76;
+  stroke: var(--teal-400);
 }
 .family-wave.journey {
-  stroke: #a6d8fa;
+  stroke: var(--forest-300);
 }
 
 .world-coverage-stats {
@@ -1296,7 +1296,7 @@ body.world-surface .world-hub h3 {
 }
 
 body.world-surface .world-intro h1 span {
-  color: #d4501e;
+  color: var(--ember-600);
 }
 
 body.world-surface .world-kicker {
@@ -1369,13 +1369,17 @@ body.world-surface .world-globe {
   border: 1px solid var(--slate-600);
 }
 
-body.world-surface .world-globe-ocean {
-  fill: var(--night);
+body.world-surface .world-ocean {
+  fill: url(#world-sea);
+  stroke: var(--teal-400);
+}
+
+body.world-surface .world-graticule {
   stroke: var(--slate-600);
 }
 
-body.world-surface .world-globe-land {
-  fill: #2e4840;
+body.world-surface .world-land {
+  fill: var(--slate-700);
   stroke: var(--slate-400);
 }
 
@@ -1834,7 +1838,7 @@ body.world-surface .world-top :focus-visible {
 }
 
 .family-land {
-  fill: #2e4840;
+  fill: var(--slate-700);
   stroke: var(--slate-400);
 }
 
@@ -1869,13 +1873,13 @@ body.world-surface .world-top :focus-visible {
 }
 
 .family-wave.trade {
-  stroke: #f5c95c;
+  stroke: var(--teal-400);
   stroke-dasharray: 7 4;
   stroke-width: 2.3;
 }
 
 .family-trade-key {
-  color: #f5c95c;
+  color: var(--teal-400);
 }
 
 .family-wave.selected {
@@ -2125,9 +2129,9 @@ body.world-surface .world-top :focus-visible {
 }
 
 .family-ice-layer path {
-  fill: #c9eafa;
+  fill: var(--teal-400);
   fill-opacity: 0.44;
-  stroke: #e5f7ff;
+  stroke: var(--mist);
   stroke-width: 0.9;
   vector-effect: non-scaling-stroke;
   pointer-events: none;

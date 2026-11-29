@@ -20,95 +20,98 @@ header{min-height:60px;padding-top:10px;padding-bottom:10px}
 footer{margin-top:24px;padding:14px 0}
 .back{margin-top:10px;font-size:12px}
 
-.ap-top-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.25fr);gap:16px;align-items:stretch;padding:10px 0 14px;border-bottom:1px solid #dce5e9}
+.ap-top-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.25fr);gap:16px;align-items:stretch;padding:10px 0 14px;border-bottom:1px solid #B4BEC4}
 .ap-left-col{display:flex;flex-direction:column;gap:10px}
 .ap-hero{padding:0!important;margin:0}
-.ap-hero .eyebrow{display:block;margin-bottom:3px}
+.ap-hero .eyebrow{display:block;margin-bottom:3px;color:#3B783D}
 .ap-hero .utility-hero-logo{width:108px;height:108px;margin:0 0 8px 14px;border-radius:6px;float:right}
-.ap-hero h1{font-size:clamp(30px,3.8vw,44px);margin:2px 0 4px;letter-spacing:-1.4px;line-height:1.06}
-.ap-hero-sub{font-size:16px;font-weight:700;color:#17243d;margin:0 0 6px}
-.ap-hero p{font-size:14px;line-height:1.48;color:#3c4d5b;margin:0 0 8px}
+.ap-hero h1{font-size:clamp(30px,3.8vw,44px);margin:2px 0 4px;letter-spacing:-1.4px;line-height:1.06;color:#10171A}
+.ap-hero h1 .dot{color:#D4501E}
+.ap-hero-sub{font-size:16px;font-weight:700;color:#10171A;margin:0 0 6px}
+.ap-hero p{font-size:14px;line-height:1.48;color:#525D64;margin:0 0 8px}
 .ap-stat-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:10px 0}
-.ap-stat{background:#f3f8f9;border:1px solid #d5e2e6;border-radius:5px;padding:7px 9px}
-.ap-stat strong{display:block;font-size:16px;line-height:1.15;color:#17243d}
-.ap-stat span{display:block;font-size:10.5px;line-height:1.3;color:#526472;margin-top:2px}
+.ap-stat{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:5px;padding:7px 9px}
+.ap-stat strong{display:block;font-size:16px;line-height:1.15;color:#10171A}
+.ap-stat span{display:block;font-size:10.5px;line-height:1.3;color:#525D64;margin-top:2px}
 .ap-cta-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
-.ap-cta-row .action-link{margin-top:0;padding:8px 13px;font-size:12.5px;gap:8px;border-radius:4px}
-.ap-btn-secondary{display:inline-flex;align-items:center;gap:6px;border:1px solid #087186;color:#087186;background:#fff;padding:7px 11px;font-size:12.5px;font-weight:600;border-radius:4px;text-decoration:none}
-.ap-btn-secondary:hover{background:#eef7f9}
-.ap-cta-row .curiosity{font-size:11.5px;margin-left:2px}
-.ap-hero-pillars{background:#f7fbfc;border:1px solid #d5e1e5;border-radius:6px;padding:11px 12px;flex:1;display:flex;flex-direction:column}
-.ap-hero-pillars>h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#087186;margin:0 0 8px}
+.ap-cta-row .action-link{margin-top:0;padding:8px 13px;font-size:12.5px;gap:8px;border-radius:4px;background:#569E56;color:#10171A;border:1px solid #244D26;font-weight:700;text-decoration:none}
+.ap-cta-row .action-link:hover{background:#72B273}
+.ap-btn-secondary{display:inline-flex;align-items:center;gap:6px;border:1px solid #244D26;color:#244D26;background:#F2F6F8;padding:7px 11px;font-size:12.5px;font-weight:600;border-radius:4px;text-decoration:none}
+.ap-btn-secondary:hover{background:#DCEBDD}
+.ap-cta-row .curiosity{font-size:11.5px;margin-left:2px;color:#244D26}
+.ap-hero-pillars{background:#E3E8EB;border:1px solid #B4BEC4;border-radius:6px;padding:11px 12px;flex:1;display:flex;flex-direction:column}
+.ap-hero-pillars>h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#244D26;margin:0 0 8px}
 .ap-pillars-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;flex:1}
-.ap-pillar-tile{background:#fff;border:1px solid #d9e5e9;border-radius:4px;padding:8px 9px;font-size:12px;line-height:1.42;color:#304250}
-.ap-pillar-tile strong{display:block;color:#17243d;margin-bottom:3px;font-size:12.5px}
+.ap-pillar-tile{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:4px;padding:8px 9px;font-size:12px;line-height:1.42;color:#10171A}
+.ap-pillar-tile strong{display:block;color:#10171A;margin-bottom:3px;font-size:12.5px}
 
-.provenance-box{background:#f4f9fa;border:1px solid #c9dce1;border-top:4px solid #087186;border-radius:6px;padding:13px 15px;display:flex;flex-direction:column;gap:10px}
+.provenance-box{background:#E3E8EB;border:1px solid #8E99A0;border-top:4px solid #3B783D;border-radius:6px;padding:13px 15px;display:flex;flex-direction:column;gap:10px}
 .provenance-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-.provenance-box h2{font-size:19px;letter-spacing:-.4px;margin:0;color:#17243d}
-.provenance-consensus{background:#fff;border:1px solid #d4e3e7;border-left:4px solid #087d95;border-radius:4px;padding:10px 12px}
-.provenance-consensus h3{font-size:13.5px;margin:0 0 6px;color:#087186;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.provenance-consensus h3 a{color:#087186;text-decoration:underline;text-underline-offset:3px}
-.provenance-consensus p{font-size:12.8px;line-height:1.5;color:#273846;margin:0 0 6px}
-.provenance-thanks{font-size:11px!important;line-height:1.42!important;color:#526472!important;margin:7px 0 0!important;padding-top:6px;border-top:1px solid #e4edf0}
-.provenance-others h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#475c69;margin:0 0 7px}
+.provenance-box h2{font-size:19px;letter-spacing:-.4px;margin:0;color:#10171A}
+.provenance-consensus{background:#F2F6F8;border:1px solid #B4BEC4;border-left:4px solid #3B783D;border-radius:4px;padding:10px 12px}
+.provenance-consensus h3{font-size:13.5px;margin:0 0 6px;color:#244D26;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.provenance-consensus h3 a{color:#244D26;text-decoration:underline;text-underline-offset:3px}
+.provenance-consensus p{font-size:12.8px;line-height:1.5;color:#10171A;margin:0 0 6px}
+.provenance-thanks{font-size:11px!important;line-height:1.42!important;color:#525D64!important;margin:7px 0 0!important;padding-top:6px;border-top:1px solid #CFD6DA}
+.provenance-others h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#525D64;margin:0 0 7px}
 .sources-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.source-tile{background:#fff;border:1px solid #d7e3e7;border-radius:4px;padding:8px 9px;font-size:11.8px;line-height:1.4;color:#304250}
-.source-tile strong{display:block;color:#17243d;margin-bottom:2px;font-size:12px}
-.source-tile a{color:#087186;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.source-tile{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:4px;padding:8px 9px;font-size:11.8px;line-height:1.4;color:#10171A}
+.source-tile strong{display:block;color:#10171A;margin-bottom:2px;font-size:12px}
+.source-tile a{color:#244D26;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 
-.ap-band{padding:14px 0;border-bottom:1px solid #dce5e9}
-.ap-band h2{font-size:20px;letter-spacing:-.4px;margin:0 0 6px;color:#17243d}
-.ap-band-lead{font-size:14px;line-height:1.5;color:#374957;margin:0 0 10px;max-width:110ch}
-.ap-band p{font-size:13.5px;line-height:1.48;color:#374957;margin:0 0 8px}
-.ap-band a:not(.action-link):not(.ap-btn-secondary):not(.world-region-card){color:#087186;text-decoration:underline;text-underline-offset:3px}
-#world-site{padding:16px 18px;border:1px solid #c9dce1;border-radius:8px;background:#f1f5f5;margin-top:8px}
+.ap-band{padding:14px 0;border-bottom:1px solid #B4BEC4}
+.ap-band h2{font-size:20px;letter-spacing:-.4px;margin:0 0 6px;color:#10171A}
+.ap-band-lead{font-size:14px;line-height:1.5;color:#525D64;margin:0 0 10px;max-width:110ch}
+.ap-band p{font-size:13.5px;line-height:1.48;color:#525D64;margin:0 0 8px}
+.ap-band a:not(.action-link):not(.ap-btn-secondary):not(.world-region-card){color:#244D26;text-decoration:underline;text-underline-offset:3px}
+#world-site{padding:16px 18px;border:1px solid #8E99A0;border-radius:8px;background:#E3E8EB;margin-top:8px}
 #world-site a.world-region-card{text-decoration:none;color:inherit}
 #world-site .fallback-regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:10px}
-#world-site .fallback-region{padding:14px 16px;background:#fff;border:1px solid #cadadd;border-radius:8px;display:flex;flex-direction:column;gap:6px}
-#world-site .fallback-region h3{margin:0;font-size:16px;color:#17243d}
-#world-site .fallback-region p{margin:0;font-size:12.5px;line-height:1.45;color:#3c4d5b}
+#world-site .fallback-region{padding:14px 16px;background:#F2F6F8;border:1px solid #B4BEC4;border-radius:8px;display:flex;flex-direction:column;gap:6px}
+#world-site .fallback-region h3{margin:0;font-size:16px;color:#10171A}
+#world-site .fallback-region p{margin:0;font-size:12.5px;line-height:1.45;color:#525D64}
 #world-site .fallback-region .ap-btn-secondary{align-self:flex-start;margin-top:auto;font-size:12px;padding:6px 10px}
 
 .ap-card-grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0 2px}
-.ap-card{background:#fff;border:1px solid #d5e1e5;border-radius:5px;padding:11px 12px}
-.ap-card.tint{background:#f7fbfc}
-.ap-card h3{font-size:14px;margin:0 0 5px;color:#17243d;line-height:1.28}
-.ap-card p,.ap-card li{font-size:12.4px;line-height:1.42;color:#3d505e;margin:0 0 5px}
+.ap-card{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:5px;padding:11px 12px}
+.ap-card.tint{background:#E3E8EB}
+.ap-card h3{font-size:14px;margin:0 0 5px;color:#10171A;line-height:1.28}
+.ap-card p,.ap-card li{font-size:12.4px;line-height:1.42;color:#10171A;margin:0 0 5px}
 .ap-card ul{margin:3px 0 0;padding-left:15px}
 .ap-card li:last-child,.ap-card p:last-child{margin-bottom:0}
-.ap-pill-tag{display:inline-block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#087186;background:#e6f3f5;padding:2px 6px;border-radius:3px;margin-bottom:5px}
-.ap-badge-warn{display:inline-block;font-size:10.5px;font-weight:700;background:#fff4d8;border:1px solid #d9b45a;color:#5c4200;padding:1px 5px;border-radius:3px}
+.ap-pill-tag{display:inline-block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#244D26;background:#DCEBDD;padding:2px 6px;border-radius:3px;margin-bottom:5px}
+.ap-badge-warn{display:inline-block;font-size:10.5px;font-weight:700;background:#FA742A;border:1px solid #A63108;color:#10171A;padding:1px 5px;border-radius:3px}
 
 .ap-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
-.ap-shot{margin:0;border:1px solid #cfdce0;border-radius:6px;background:#f8fbfc;overflow:hidden;display:flex;flex-direction:column}
-.ap-shot-link{display:block;border-bottom:1px solid #dce5e9;background:#10222b}
+.ap-shot{margin:0;border:1px solid #B4BEC4;border-radius:6px;background:#F2F6F8;overflow:hidden;display:flex;flex-direction:column}
+.ap-shot-link{display:block;border-bottom:1px solid #B4BEC4;background:#10171A}
 .ap-shot img{display:block;width:100%;height:auto}
-.ap-shot figcaption{padding:9px 11px;font-size:12.2px;line-height:1.42;color:#334654;display:flex;flex-direction:column;flex:1}
-.ap-shot figcaption strong{display:block;font-size:13px;color:#17243d;margin-bottom:3px}
+.ap-shot figcaption{padding:9px 11px;font-size:12.2px;line-height:1.42;color:#525D64;display:flex;flex-direction:column;flex:1}
+.ap-shot figcaption strong{display:block;font-size:13px;color:#10171A;margin-bottom:3px}
 .ap-shot-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:6px;font-size:11.5px}
 
 .ap-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;padding:14px 0 6px}
-.ap-feature-card{background:#fff;border:1px solid #dce5e9;border-radius:6px;padding:12px 13px;display:flex;flex-direction:column}
-.ap-feature-card.tint{background:#f7fbfc}
-.ap-feature-card h2{font-size:16.5px;letter-spacing:-.25px;margin:0 0 6px;color:#17243d}
-.ap-feature-card h3{font-size:15.5px;margin:0 0 6px;color:#17243d}
-.ap-feature-card p{font-size:12.6px;line-height:1.46;color:#3c4d5b;margin:0 0 7px}
-.ap-feature-card ul{margin:4px 0 7px;padding-left:16px;font-size:12.3px;line-height:1.42;color:#3c4d5b}
+.ap-feature-card{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:6px;padding:12px 13px;display:flex;flex-direction:column}
+.ap-feature-card.tint{background:#E3E8EB}
+.ap-feature-card h2{font-size:16.5px;letter-spacing:-.25px;margin:0 0 6px;color:#10171A}
+.ap-feature-card h3{font-size:15.5px;margin:0 0 6px;color:#10171A}
+.ap-feature-card p{font-size:12.6px;line-height:1.46;color:#525D64;margin:0 0 7px}
+.ap-feature-card ul{margin:4px 0 7px;padding-left:16px;font-size:12.3px;line-height:1.42;color:#525D64}
 .ap-feature-card li{margin-bottom:4px}
 .ap-feature-card .ap-card-links{margin-top:auto;padding-top:5px;font-size:12px}
-.ap-feature-card a:not(.action-link):not(.ap-btn-secondary){color:#087186;text-decoration:underline;text-underline-offset:3px}
+.ap-feature-card a:not(.action-link):not(.ap-btn-secondary){color:#244D26;text-decoration:underline;text-underline-offset:3px}
 
 .ap-span-2{grid-column:span 2}
-.source-code-section{border-top:1px solid #cde0e5;margin:0;background:#f3f8f9;border:1px solid #cde0e5;border-radius:6px;padding:12px 14px}
-.source-code-section h2{font-size:17px;margin:0 0 6px}
-.source-code-section p{font-size:12.6px;line-height:1.46;color:#3c4d5b;margin:0 0 7px}
+.source-code-section{border-top:1px solid #8E99A0;margin:0;background:#E3E8EB;border:1px solid #8E99A0;border-radius:6px;padding:12px 14px}
+.source-code-section h2{font-size:17px;margin:0 0 6px;color:#10171A}
+.source-code-section p{font-size:12.6px;line-height:1.46;color:#525D64;margin:0 0 7px}
 .ap-download-box{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(210px,1fr);gap:12px;align-items:center;margin:6px 0}
-.ap-download-box ul{margin:4px 0 0;padding-left:16px;font-size:12.2px;line-height:1.42;color:#304250}
+.ap-download-box ul{margin:4px 0 0;padding-left:16px;font-size:12.2px;line-height:1.42;color:#10171A}
 .ap-download-actions{display:flex;flex-direction:column;gap:7px;align-items:flex-start}
-.ap-download-actions .action-link{margin-top:0;padding:8px 12px;font-size:12.5px;border-radius:4px;text-decoration:none;color:#fff}
+.ap-download-actions .action-link{margin-top:0;padding:8px 12px;font-size:12.5px;border-radius:4px;text-decoration:none;background:#569E56;color:#10171A;border:1px solid #244D26;font-weight:700}
+.ap-download-actions .action-link:hover{background:#72B273}
 .ap-download-actions .ap-btn-secondary{font-size:12px;padding:7px 10px;text-decoration:none}
-.ap-privacy-line{font-size:11.5px!important;color:#526472!important;margin:6px 0 0!important;padding-top:6px;border-top:1px solid #d5e3e7}
+.ap-privacy-line{font-size:11.5px!important;color:#525D64!important;margin:6px 0 0!important;padding-top:6px;border-top:1px solid #B4BEC4}
 
 @media(max-width:1100px){
  .ap-top-grid{grid-template-columns:1fr}
@@ -142,7 +145,7 @@ function renderRegionRedirect(r:RegionSummary,summary:WorldSummary):string{
  const full=`${app}/${route}`;
  const canonical=`https://tripofisch.com${base}${r.id}/`;
  const title=`${r.title} · The Spread of Peoples`;
- return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${esc(r.title)}: sourced map evidence and regional research coverage."><meta name="theme-color" content="#f1f5f5"><meta http-equiv="refresh" content="0;url=${esc(full)}"><title>${esc(title)} | Alaska Blackfish</title><link rel="icon" href="https://tripofisch.com/assets/alaska-blackfish-logo.jpg"><link rel="canonical" href="${canonical}"><style>${redirectStyle}</style><script>window.location.replace(${JSON.stringify(full)});</script></head><body><main><span class="eyebrow">The Spread of Peoples</span><h1>${esc(r.title)}</h1><p>${esc(r.coverage)}</p><p>${esc(r.earliestLabel)}. ${count(r.references)} unique references · ${count(r.records)} events &amp; records · ${count(r.guides)} guides.</p><p>${esc(summary.method)}</p><div class="actions"><a class="primary" href="${esc(full)}">Open ${esc(r.title)} map →</a><a class="secondary" href="${base}">← Back to World globe</a></div></main></body></html>\n`;
+ return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${esc(r.title)}: sourced map evidence and regional research coverage."><meta name="theme-color" content="#E3E8EB"><meta http-equiv="refresh" content="0;url=${esc(full)}"><title>${esc(title)} | Alaska Blackfish</title><link rel="icon" href="https://tripofisch.com/assets/alaska-blackfish-logo.jpg"><link rel="canonical" href="${canonical}"><style>${redirectStyle}</style><script>window.location.replace(${JSON.stringify(full)});</script></head><body><main><span class="eyebrow">The Spread of Peoples</span><h1>${esc(r.title)}</h1><p>${esc(r.coverage)}</p><p>${esc(r.earliestLabel)}. ${count(r.references)} unique references · ${count(r.records)} events &amp; records · ${count(r.guides)} guides.</p><p>${esc(summary.method)}</p><div class="actions"><a class="primary" href="${esc(full)}">Open ${esc(r.title)} map →</a><a class="secondary" href="${base}">← Back to World globe</a></div></main></body></html>\n`;
 }
 
 function renderLandingPage(summary:WorldSummary):string{
@@ -177,7 +180,7 @@ function renderLandingPage(summary:WorldSummary):string{
 
  const fallback=`<p>Spin the world globe or pick a regional atlas below to open it full window.</p><div class="fallback-regions">${summary.regions.map(fallbackRegionCard).join('')}</div><p style="margin-top:10px;font-size:13px"><a href="${app}/#dives">Browse all deep dives (including the human-family foundation &amp; Eurasian study guides) →</a> · <a href="${app}/#dives/origin-stories">Origin Stories · Where did we come from? →</a></p>`;
 
- return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="The Spread of Peoples (Alaska Blackfish) is a literature-grounded, interactive historical atlas of the Americas, Australia &amp; Pacific, Africa, Europe, and Asia. Enter on the globe and open a regional movie or deep dive. Ordinary maps end in 1900 CE."><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="theme-color" content="#17243d"><meta property="og:type" content="website"><meta property="og:title" content="The Spread of Peoples — Alaska Blackfish | TripoFisch"><meta property="og:description" content="Enter on the world globe and open any regional atlas: Americas, Australia &amp; Pacific, Africa, Europe, or Asia. ${count(summary.records)} canonical evidence records across ${count(summary.references)} unique references."><meta property="og:url" content="https://tripofisch.com${base}"><meta property="og:image" content="https://tripofisch.com/assets/americaspeoples-zoomed-out-overview.png"><title>The Spread of Peoples · Alaska Blackfish | TripoFisch</title><link rel="icon" href="https://tripofisch.com/assets/alaska-blackfish-logo.jpg"><link rel="canonical" href="https://tripofisch.com${base}"><link rel="stylesheet" href="https://tripofisch.com/style.css?v=20261028-americas-privacy"><link rel="stylesheet" href="./world-site.css">${pageStyles}<script type="application/ld+json">${jsonLd}</script></head><body><a class="skip" href="#main">Skip to content</a><header><a class="wordmark" href="https://tripofisch.com/">TripoFisch<span class="dot">.</span></a><nav aria-label="Main navigation"><a href="https://electriceel.cc/">Electric Eel</a><a href="https://tuskfish.us/">Tusk Fish</a><a href="https://tripofisch.com/store/">Store</a><a href="https://tripofisch.com/free-utilities/">Utilities &amp; Games</a><a href="https://tripofisch.com/animals/">Animals</a><a href="https://tripofisch.com/news/">News</a><a href="https://tripofisch.com/about-us/">About us</a></nav></header><main id="main"><nav class="layer-nav page-section-nav" aria-label="On this page"><a href="#section-alaska-blackfish">Overview &amp; sources</a><a href="#section-world-entry">World globe &amp; regions</a><a href="#section-what-this-is">What this is</a><a href="#section-visual-tour">Screenshots &amp; tour</a><a href="#section-data-integrity-and-hard-history">Gaps, debate &amp; hard history</a><a href="#section-climate-hazards-and-gaps-in-the-record">Climate &amp; hazards</a><a href="#section-watch-and-explore">Watch, Explore &amp; Dives</a><a href="#section-connected-history">Connected history</a><a href="#section-free-education">Free education &amp; reuse</a><a href="#section-downloads-and-source-code">Downloads &amp; source code</a></nav><a class="back" href="https://tripofisch.com/">← TripoFisch</a>
+ return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="The Spread of Peoples (Alaska Blackfish) is a literature-grounded, interactive historical atlas of the Americas, Australia &amp; Pacific, Africa, Europe, and Asia. Enter on the globe and open a regional movie or deep dive. Ordinary maps end in 1900 CE."><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="theme-color" content="#10171A"><meta property="og:type" content="website"><meta property="og:title" content="The Spread of Peoples — Alaska Blackfish | TripoFisch"><meta property="og:description" content="Enter on the world globe and open any regional atlas: Americas, Australia &amp; Pacific, Africa, Europe, or Asia. ${count(summary.records)} canonical evidence records across ${count(summary.references)} unique references."><meta property="og:url" content="https://tripofisch.com${base}"><meta property="og:image" content="https://tripofisch.com/assets/americaspeoples-zoomed-out-overview.png"><title>The Spread of Peoples · Alaska Blackfish | TripoFisch</title><link rel="icon" href="https://tripofisch.com/assets/alaska-blackfish-logo.jpg"><link rel="canonical" href="https://tripofisch.com${base}"><link rel="stylesheet" href="https://tripofisch.com/style.css?v=20261028-americas-privacy"><link rel="stylesheet" href="./world-site.css">${pageStyles}<script type="application/ld+json">${jsonLd}</script></head><body><a class="skip" href="#main">Skip to content</a><header><a class="wordmark" href="https://tripofisch.com/">TripoFisch<span class="dot">.</span></a><nav aria-label="Main navigation"><a href="https://electriceel.cc/">Electric Eel</a><a href="https://tuskfish.us/">Tusk Fish</a><a href="https://tripofisch.com/store/">Store</a><a href="https://tripofisch.com/free-utilities/">Utilities &amp; Games</a><a href="https://tripofisch.com/animals/">Animals</a><a href="https://tripofisch.com/news/">News</a><a href="https://tripofisch.com/about-us/">About us</a></nav></header><main id="main"><nav class="layer-nav page-section-nav" aria-label="On this page"><a href="#section-alaska-blackfish">Overview &amp; sources</a><a href="#section-world-entry">World globe &amp; regions</a><a href="#section-what-this-is">What this is</a><a href="#section-visual-tour">Screenshots &amp; tour</a><a href="#section-data-integrity-and-hard-history">Gaps, debate &amp; hard history</a><a href="#section-climate-hazards-and-gaps-in-the-record">Climate &amp; hazards</a><a href="#section-watch-and-explore">Watch, Explore &amp; Dives</a><a href="#section-connected-history">Connected history</a><a href="#section-free-education">Free education &amp; reuse</a><a href="#section-downloads-and-source-code">Downloads &amp; source code</a></nav><a class="back" href="https://tripofisch.com/">← TripoFisch</a>
 
 <div class="ap-top-grid">
  <div class="ap-left-col">

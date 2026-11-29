@@ -237,23 +237,23 @@ export function renderOverviewStripSVG(series: PaleoclimateSeries): string {
   return `<svg class="paleo-overview-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Continuous global sea-level curve from 7 million years ago to 1900 CE across Miocene, Pleistocene ice ages, and Holocene">
     <defs>
       <linearGradient id="ov-sl-fill" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#6CC5EB" stop-opacity="0.45"/>
-        <stop offset="100%" stop-color="#6CC5EB" stop-opacity="0.04"/>
+        <stop offset="0%" stop-color="#84BEC4" stop-opacity="0.45"/>
+        <stop offset="100%" stop-color="#84BEC4" stop-opacity="0.04"/>
       </linearGradient>
     </defs>
     <rect width="${W}" height="${H}" rx="10" fill="#10171A"/>
-    <rect x="${L}" y="${T}" width="${(xBreak1 - L).toFixed(1)}" height="${B - T}" fill="#17242A" opacity="0.55"/>
-    <rect x="${xBreak2.toFixed(1)}" y="${T}" width="${(R - xBreak2).toFixed(1)}" height="${B - T}" fill="#182C26" opacity="0.55"/>
+    <rect x="${L}" y="${T}" width="${(xBreak1 - L).toFixed(1)}" height="${B - T}" fill="#354047" opacity="0.45"/>
+    <rect x="${xBreak2.toFixed(1)}" y="${T}" width="${(R - xBreak2).toFixed(1)}" height="${B - T}" fill="#244D26" opacity="0.45"/>
     ${yTicks
       .map((m) => {
         const y = yOfSl(m).toFixed(1);
-        return `<line x1="${L}" y1="${y}" x2="${R}" y2="${y}" stroke="${m === 0 ? "#8E99A0" : "#26343B"}" stroke-dasharray="${m === 0 ? "4 3" : "2 3"}"/><text x="${L - 8}" y="${Number(y) + 3.5}" text-anchor="end" fill="#CFD6DA" font-size="10">${m > 0 ? "+" : ""}${m} m</text>`;
+        return `<line x1="${L}" y1="${y}" x2="${R}" y2="${y}" stroke="${m === 0 ? "#8E99A0" : "#354047"}" stroke-dasharray="${m === 0 ? "4 3" : "2 3"}"/><text x="${L - 8}" y="${Number(y) + 3.5}" text-anchor="end" fill="#CFD6DA" font-size="10">${m > 0 ? "+" : ""}${m} m</text>`;
       })
       .join("")}
     <line x1="${L}" y1="${yOfSl(-50).toFixed(1)}" x2="${R}" y2="${yOfSl(-50).toFixed(1)}" stroke="#569E56" stroke-width="1" stroke-dasharray="5 4" opacity="0.7"/>
     <text x="${R - 4}" y="${yOfSl(-50) - 4}" text-anchor="end" fill="#97C798" font-size="9.5">Beringia / Sunda exposure (~−50 to −60 m)</text>
     <path d="${areaD}" fill="url(#ov-sl-fill)"/>
-    <path d="${pathD}" fill="none" stroke="#6CC5EB" stroke-width="1.9" stroke-linejoin="round"/>
+    <path d="${pathD}" fill="none" stroke="#84BEC4" stroke-width="1.9" stroke-linejoin="round"/>
     <line x1="${xBreak1.toFixed(1)}" y1="${T}" x2="${xBreak1.toFixed(1)}" y2="${B}" stroke="#525D64" stroke-dasharray="3 3"/>
     <line x1="${xBreak2.toFixed(1)}" y1="${T}" x2="${xBreak2.toFixed(1)}" y2="${B}" stroke="#525D64" stroke-dasharray="3 3"/>
     <text x="${((L + xBreak1) / 2).toFixed(1)}" y="21" text-anchor="middle" fill="#B4BEC4" font-size="10.5" font-weight="600">DEEP TIME · Miller 2020 (7 Ma → 800 ka)</text>
@@ -354,7 +354,7 @@ export function mountPaleoEpochDashboard(
           sourceLabel: "Miller et al. (2020)",
           doi: "https://doi.org/10.1126/sciadv.aaz1346",
           unit: "m",
-          color: "#6CC5EB",
+          color: "#84BEC4",
           yMin: -135,
           yMax: 45,
           thresholds: [
@@ -414,7 +414,7 @@ export function mountPaleoEpochDashboard(
           sourceLabel: "Spratt & Lisiecki (2016)",
           doi: "https://doi.org/10.5194/cp-12-1079-2016",
           unit: "m",
-          color: "#6CC5EB",
+          color: "#84BEC4",
           yMin: -140,
           yMax: 25,
           thresholds: [
@@ -440,7 +440,7 @@ export function mountPaleoEpochDashboard(
             .map((d) => ({ x: d.ageKa, v: d.ppm })),
           secondary: {
             unit: "ppb CH₄",
-            color: "#D49CE8",
+            color: "#84BEC4",
             label: "CH₄ (ppb)",
             yMin: 300,
             yMax: 850,
@@ -483,7 +483,7 @@ export function mountPaleoEpochDashboard(
           })),
           secondary: {
             unit: "‰ NGRIP δ¹⁸O",
-            color: "#62E4E9",
+            color: "#84BEC4",
             label: "NGRIP δ¹⁸O (‰)",
             yMin: -44,
             yMax: -32,
@@ -498,7 +498,7 @@ export function mountPaleoEpochDashboard(
           sourceLabel: "Spratt & Lisiecki (2016)",
           doi: "https://doi.org/10.5194/cp-12-1079-2016",
           unit: "m",
-          color: "#6CC5EB",
+          color: "#84BEC4",
           yMin: -135,
           yMax: 20,
           thresholds: [
@@ -569,7 +569,7 @@ export function mountPaleoEpochDashboard(
           sourceLabel: "Smithsonian GVP & Gergis/Fowler (2009)",
           doi: "https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4",
           unit: "events/century",
-          color: "#6CC5EB",
+          color: "#84BEC4",
           yMin: 0,
           yMax: Math.max(50, ...ceBins.map((b) => b.v)) * 1.12,
           pts: ceBins,
@@ -664,7 +664,7 @@ export function mountPaleoEpochDashboard(
               .map((v) => {
                 const y = toY(v).toFixed(1);
                 const lbl = Math.abs(v) >= 100 ? v.toFixed(0) : Number(v.toFixed(1)).toString();
-                return `<line x1="${L}" y1="${y}" x2="${R}" y2="${y}" stroke="#243138"/><text x="${L - 7}" y="${Number(y) + 3.5}" text-anchor="end" fill="#CFD6DA" font-size="10">${lbl}</text>`;
+                return `<line x1="${L}" y1="${y}" x2="${R}" y2="${y}" stroke="#354047"/><text x="${L - 7}" y="${Number(y) + 3.5}" text-anchor="end" fill="#CFD6DA" font-size="10">${lbl}</text>`;
               })
               .join("")}
             ${(p.thresholds ?? [])
@@ -676,7 +676,7 @@ export function mountPaleoEpochDashboard(
             ${xTicks
               .map((tk) => {
                 const tx = toScreenX(tk.x).toFixed(1);
-                return `<line x1="${tx}" y1="${yTop}" x2="${tx}" y2="${yBot}" stroke="#1E2B31"/><text x="${tx}" y="${panelH - 6}" text-anchor="${tk.x === xTicks[0].x ? "start" : tk.x === xTicks[xTicks.length - 1].x ? "end" : "middle"}" fill="#B4BEC4" font-size="9.5">${esc(tk.label)}</text>`;
+                return `<line x1="${tx}" y1="${yTop}" x2="${tx}" y2="${yBot}" stroke="#354047"/><text x="${tx}" y="${panelH - 6}" text-anchor="${tk.x === xTicks[0].x ? "start" : tk.x === xTicks[xTicks.length - 1].x ? "end" : "middle"}" fill="#B4BEC4" font-size="9.5">${esc(tk.label)}</text>`;
               })
               .join("")}
             ${bandD ? `<path d="${bandD}" fill="${p.color}" opacity="0.22"/>` : ""}
@@ -848,9 +848,9 @@ export function mountIceExplorer(
     <div class="ice-exp-body">
       <svg class="ice-exp-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Reconstructed Northern Hemisphere and Eurasian ice sheets">
         <rect width="${W}" height="${H}" rx="10" fill="#10171A"/>
-        <path d="${gratD}" fill="none" stroke="#223037" stroke-width="0.6"/>
-        <path d="${landD}" fill="#2B3940" stroke="#4D5F68" stroke-width="0.6"/>
-        <path id="ice-exp-geom" d="" fill="#C9EAFA" fill-opacity="0.72" stroke="#F2F6F8" stroke-width="1"/>
+        <path d="${gratD}" fill="none" stroke="#525D64" stroke-width="0.6"/>
+        <path d="${landD}" fill="#354047" stroke="#8E99A0" stroke-width="0.6"/>
+        <path id="ice-exp-geom" d="" fill="#84BEC4" fill-opacity="0.72" stroke="#F2F6F8" stroke-width="1"/>
         <text x="16" y="${H - 12}" fill="#B4BEC4" font-size="10">Batchelor et al. (2019, CC BY 4.0) · DATED-1 (2016, CC BY 3.0) · NADI-1 (2023, CC BY 4.0)</text>
       </svg>
       <div class="ice-exp-sidebar">
@@ -938,10 +938,10 @@ export function renderHazardSummaryHTML(
 ): string {
   const kinds: { id: string; color: string }[] = [
     { id: "volcano", color: "#FA742A" },
-    { id: "earthquake", color: "#B49AE8" },
-    { id: "tsunami", color: "#6CC5EB" },
-    { id: "la-nina", color: "#97C798" },
-    { id: "el-nino", color: "#F2C572" },
+    { id: "earthquake", color: "#D4501E" },
+    { id: "tsunami", color: "#84BEC4" },
+    { id: "la-nina", color: "#569E56" },
+    { id: "el-nino", color: "#A63108" },
   ];
   const counts = kinds.map((k) => ({
     ...k,

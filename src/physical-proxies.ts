@@ -30,9 +30,9 @@ export const proxyArchives: ProxyArchive[] = [
       "Microscopic shells (foraminifera) sinking onto ocean floors lock in the ratio of heavy ¹⁸O to light ¹⁶O oxygen isotopes and Mg/Ca ratios at the time they grew. Light ¹⁶O evaporates preferentially and becomes trapped in continental ice sheets during ice ages, making seawater—and fossil shells—enriched in ¹⁸O.",
     limits:
       "Benthic δ¹⁸O blends global ice volume with deep-water cooling (~1–2 °C); separating the two requires Mg/Ca thermometry or uplifted coral reefs.",
-    accent: "#6CC5EB",
+    accent: "#84BEC4",
     iconSvg:
-      '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="4" width="20" height="40" rx="3" fill="#10171A" stroke="#6CC5EB" stroke-width="1.8"/><path d="M14 14h20M14 23h20M14 33h20" stroke="#6CC5EB" stroke-width="1.4" opacity=".8"/><circle cx="20" cy="19" r="2.2" fill="#F2F6F8"/><circle cx="27" cy="28" r="2.6" fill="#97C798"/><circle cx="22" cy="38" r="2.2" fill="#FA742A"/></svg>',
+      '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="4" width="20" height="40" rx="3" fill="#10171A" stroke="#84BEC4" stroke-width="1.8"/><path d="M14 14h20M14 23h20M14 33h20" stroke="#84BEC4" stroke-width="1.4" opacity=".8"/><circle cx="20" cy="19" r="2.2" fill="#F2F6F8"/><circle cx="27" cy="28" r="2.6" fill="#97C798"/><circle cx="22" cy="38" r="2.2" fill="#FA742A"/></svg>',
     sources: [
       { label: "Lisiecki & Raymo 2005 (LR04)", url: "https://doi.org/10.1029/2004PA001071" },
       { label: "Westerhold et al. 2020 (CENOGRID)", url: "https://doi.org/10.1126/science.aba6853" },
@@ -54,7 +54,7 @@ export const proxyArchives: ProxyArchive[] = [
       "Air diffuses within porous firn until sealed, making trapped gas bubbles decades to ~2,000 years younger than the surrounding ice layer.",
     accent: "#97C798",
     iconSvg:
-      '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="4" width="20" height="40" rx="4" fill="#1B3944" stroke="#C9EAFA" stroke-width="1.8"/><path d="M14 13c5 2 15-2 20 0M14 24c6-2 14 2 20 0M14 35c5 2 15-1 20 0" stroke="#C9EAFA" stroke-width="1.4" fill="none"/><circle cx="20" cy="18" r="1.8" fill="#F2F6F8"/><circle cx="28" cy="29" r="2" fill="#F2F6F8"/><circle cx="24" cy="39" r="1.6" fill="#97C798"/></svg>',
+      '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="4" width="20" height="40" rx="4" fill="#354047" stroke="#84BEC4" stroke-width="1.8"/><path d="M14 13c5 2 15-2 20 0M14 24c6-2 14 2 20 0M14 35c5 2 15-1 20 0" stroke="#84BEC4" stroke-width="1.4" fill="none"/><circle cx="20" cy="18" r="1.8" fill="#F2F6F8"/><circle cx="28" cy="29" r="2" fill="#F2F6F8"/><circle cx="24" cy="39" r="1.6" fill="#97C798"/></svg>',
     sources: [
       { label: "Jouzel et al. 2007 (EPICA Dome C)", url: "https://doi.org/10.1126/science.1141038" },
       { label: "Bereiter et al. 2015 (800 ka CO₂)", url: "https://doi.org/10.1002/2014GL061957" },
@@ -76,7 +76,7 @@ export const proxyArchives: ProxyArchive[] = [
       "Compressed mainly into mid- and high-latitude land regions and weighted toward warm-season conditions; biological age trends must be detrended carefully.",
     accent: "#569E56",
     iconSvg:
-      '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="#1E2922" stroke="#97C798" stroke-width="2"/><circle cx="24" cy="24" r="14" fill="none" stroke="#72B273" stroke-width="1.4"/><circle cx="24" cy="24" r="9" fill="none" stroke="#97C798" stroke-width="1.3"/><circle cx="24" cy="24" r="4" fill="none" stroke="#D4501E" stroke-width="1.8"/><path d="M24 24l15-9" stroke="#DCEBDD" stroke-width="1.1" stroke-dasharray="2 2"/></svg>',
+      '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="#354047" stroke="#97C798" stroke-width="2"/><circle cx="24" cy="24" r="14" fill="none" stroke="#72B273" stroke-width="1.4"/><circle cx="24" cy="24" r="9" fill="none" stroke="#97C798" stroke-width="1.3"/><circle cx="24" cy="24" r="4" fill="none" stroke="#D4501E" stroke-width="1.8"/><path d="M24 24l15-9" stroke="#DCEBDD" stroke-width="1.1" stroke-dasharray="2 2"/></svg>',
     sources: [
       { label: "PAGES 2k Consortium 2019", url: "https://doi.org/10.1038/s41561-019-0400-0" },
       { label: "PAGES 2k Multiproxy DB 2017", url: "https://doi.org/10.1038/sdata.2017.88" },
@@ -97,7 +97,7 @@ export const proxyArchives: ProxyArchive[] = [
       "Karst residence time and cave-specific evaporation can mute high-frequency signals; requires regional arrays to separate rainfall amount from moisture source.",
     accent: "#FA742A",
     iconSvg:
-      '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8h32v6c-5 0-8 10-8 10s-3-10-8-10-8 10-8 10-3-10-8-10z" fill="#2A343A"/><path d="M18 44l4-18 4 18zM28 44l3-12 3 12z" fill="#FA742A" opacity=".9"/><path d="M6 44h36" stroke="#8E99A0" stroke-width="2"/></svg>',
+      '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8h32v6c-5 0-8 10-8 10s-3-10-8-10-8 10-8 10-3-10-8-10z" fill="#354047"/><path d="M18 44l4-18 4 18zM28 44l3-12 3 12z" fill="#FA742A" opacity=".9"/><path d="M6 44h36" stroke="#8E99A0" stroke-width="2"/></svg>',
     sources: [
       { label: "Kaufman et al. 2020 (Temp12k)", url: "https://doi.org/10.1038/s41597-020-0530-7" },
       { label: "Comas-Bru et al. 2020 (SISAL/Iso2k)", url: "https://doi.org/10.5194/essd-2020-5-supplement" },
@@ -137,9 +137,9 @@ export const proxyArchives: ProxyArchive[] = [
       "Massive reef corals precipitate seasonal aragonite bands whose Sr/Ca ratio acts as an ocean thermometer, while submerged Acropora corals cored off Barbados and Tahiti pinpoint rapid sea-level jumps like Meltwater Pulse 1A (~14.5 ka) because those species only thrive near the sunlit sea surface.",
     limits:
       "Individual coral heads span centuries rather than continuous millennia, and ancient sea-level elevations must be corrected for tectonic uplift or glacial isostatic adjustment.",
-    accent: "#62E4E9",
+    accent: "#84BEC4",
     iconSvg:
-      '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12h36" stroke="#62E4E9" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M24 42V26M24 30l-8-9M24 28l8-10M16 21l-3-6M32 18l3-5" stroke="#FA742A" stroke-width="3" stroke-linecap="round"/><path d="M10 42h28" stroke="#8E99A0" stroke-width="2"/></svg>',
+      '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12h36" stroke="#84BEC4" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M24 42V26M24 30l-8-9M24 28l8-10M16 21l-3-6M32 18l3-5" stroke="#FA742A" stroke-width="3" stroke-linecap="round"/><path d="M10 42h28" stroke="#8E99A0" stroke-width="2"/></svg>',
     sources: [
       { label: "Lambeck et al. 2014 (Sea Level)", url: "https://doi.org/10.1073/pnas.1411762111" },
       { label: "Gergis & Fowler 2009 (ENSO)", url: "https://doi.org/10.1007/s10584-008-9476-z" },
@@ -181,7 +181,7 @@ export const proxyArchives: ProxyArchive[] = [
       "Documentary logs concentrate along literate trade corridors and can conflate meteorological extremes with social reporting bias.",
     accent: "#B4BEC4",
     iconSvg:
-      '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="8" width="20" height="32" rx="2" fill="#182328" stroke="#B4BEC4" stroke-width="1.8"/><path d="M15 15h10M15 21h10M15 27h7" stroke="#97C798" stroke-width="1.6"/><path d="M36 10v28" stroke="#FA742A" stroke-width="3"/><circle cx="36" cy="34" r="4" fill="#FA742A"/></svg>',
+      '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="8" width="20" height="32" rx="2" fill="#354047" stroke="#B4BEC4" stroke-width="1.8"/><path d="M15 15h10M15 21h10M15 27h7" stroke="#97C798" stroke-width="1.6"/><path d="M36 10v28" stroke="#FA742A" stroke-width="3"/><circle cx="36" cy="34" r="4" fill="#FA742A"/></svg>',
     sources: [
       { label: "PAGES 2k Consortium 2019", url: "https://doi.org/10.1038/s41561-019-0400-0" },
       { label: "Gergis & Fowler 2009 (ENSO)", url: "https://doi.org/10.1007/s10584-008-9476-z" },
@@ -230,7 +230,7 @@ export function renderProxyLadderSVG(): string {
         : "#E3E8EB";
       return `<g class="proxy-ladder-row">
         <text x="${L - 10}" y="${y + 15}" text-anchor="end" fill="#F2F6F8" font-size="11.5" font-weight="600">${esc(p.shortName)}</text>
-        <rect x="${L}" y="${y + 5}" width="${span}" height="12" rx="4" fill="#1C272C"/>
+        <rect x="${L}" y="${y + 5}" width="${span}" height="12" rx="4" fill="#354047"/>
         <rect x="${x1.toFixed(1)}" y="${y + 5}" width="${barW.toFixed(1)}" height="12" rx="4" fill="${p.accent}" fill-opacity="0.88"/>
         <text x="${lblX}" y="${y + 15}" text-anchor="${lblAnchor}" fill="${lblFill}" font-size="10" font-weight="600">${esc(p.spanLabel)} · ${esc(p.resolution)}</text>
       </g>`;
@@ -240,7 +240,7 @@ export function renderProxyLadderSVG(): string {
   const grid = ticks
     .map(([yr, lbl]) => {
       const x = xOf(yr).toFixed(1);
-      return `<line x1="${x}" y1="${topY - 6}" x2="${x}" y2="${topY + proxyArchives.length * rowH}" stroke="#2B3A40" stroke-dasharray="3 3"/><text x="${x}" y="22" text-anchor="middle" fill="#B4BEC4" font-size="10.5">${lbl}</text>`;
+      return `<line x1="${x}" y1="${topY - 6}" x2="${x}" y2="${topY + proxyArchives.length * rowH}" stroke="#525D64" stroke-dasharray="3 3"/><text x="${x}" y="22" text-anchor="middle" fill="#B4BEC4" font-size="10.5">${lbl}</text>`;
     })
     .join("");
 
