@@ -27,7 +27,6 @@ footer{margin-top:20px;padding:14px 0}
 .ap-entry h1 .dot{color:#D4501E}
 .ap-entry-sub{font-size:15.5px;font-weight:700;color:#10171A;margin:0 0 6px}
 .ap-entry-lede{font-size:14.5px;line-height:1.52;color:#3E4C54;margin:0;max-width:78ch}
-.ap-fish-link{font-size:12.5px;font-weight:600;color:#244D26;white-space:nowrap;margin-left:8px;text-decoration:underline;text-underline-offset:3px}
 
 .ap-globe-section{padding:0 0 16px}
 #world-site{padding:14px 16px;border:1px solid #8E99A0;border-radius:8px;background:#E3E8EB}
@@ -157,7 +156,7 @@ function renderLandingPage(summary:WorldSummary):string{
   <span class="eyebrow">Alaska Blackfish · Open-Access Historical Atlas</span>
   <h1 id="section-alaska-blackfish">The Spread of Peoples<span class="dot">.</span></h1>
   <p class="ap-entry-sub">Interactive Archaeological &amp; Historical Atlas</p>
-  <p class="ap-entry-lede">An open-access atlas of archaeological, genomic, linguistic, environmental, and archival evidence across the <strong>Americas</strong>, <strong>Australia &amp; Pacific</strong>, <strong>Africa</strong>, <strong>Europe</strong>, and <strong>Asia</strong>. Spin the globe below and pick a region to open its timeline movie and interactive map. Ordinary maps end in 1900 CE; the separate Hawaiʻi statehood story continues through 1959. <a class="ap-fish-link" href="https://tripofisch.com/fish/alaska-blackfish/">About the fish →</a></p>
+  <p class="ap-entry-lede">An open-access atlas of archaeological, genomic, linguistic, environmental, and archival evidence across the <strong>Americas</strong>, <strong>Australia &amp; Pacific</strong>, <strong>Africa</strong>, <strong>Europe</strong>, and <strong>Asia</strong>. Spin the globe below and pick a region to open its timeline movie and interactive map. Ordinary maps end in 1900 CE; the separate Hawaiʻi statehood story continues through 1959.</p>
  </div>
 </section>
 
