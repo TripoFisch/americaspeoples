@@ -6,131 +6,100 @@ const base='/spread-of-peoples/';
 const app='https://americaspeoples.11mosswood.us';
 const count=(value:number)=>value.toLocaleString('en-US');
 
-// Retained from the v0.31.0 Americas introduction and displayed on the main entry page.
-const pageStyles=`<style>header,main,footer{width:min(1440px,calc(100% - 40px));margin:auto}
-@media(min-width:701px) and (max-width:1740px){
- body:has(.layer-nav)>header,body:has(.layer-nav)>main,body:has(.layer-nav)>footer{
-  width:calc(100% - 178px);margin-left:154px;margin-right:24px
- }
-}
+const sharedHead=`<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10171A"><link rel="icon" href="https://tripofisch.com/assets/alaska-blackfish-logo.jpg"><link rel="stylesheet" href="https://tripofisch.com/style.css?v=20261128-hammer-cursor">`;
+const siteHeader=`<a class="skip" href="#main">Skip to content</a><header><a class="wordmark" href="https://tripofisch.com/">TripoFisch<span class="dot">.</span></a><nav aria-label="Main navigation"><a href="https://electriceel.cc/">Electric Eel</a><a href="https://tuskfish.us/">Tusk Fish</a><a href="https://tripofisch.com/store/">Store</a><a href="https://tripofisch.com/animals/">Animals</a><a href="https://tripofisch.com/news/">News</a><a href="https://tripofisch.com/about-us/">About</a></nav></header>`;
+const siteFooter=`<footer><a href="https://tripofisch.com/">TripoFisch</a><span>© 2026 TripoFisch</span><span class="privacy-disclosure">Cloudflare usage &amp; performance analytics · <a href="https://tripofisch.com/privacy/">Privacy</a></span></footer>`;
+
+const pageStyles=`<style>header,main,footer{width:min(1320px,calc(100% - 40px));margin:auto}
 @media(max-width:700px){
  header,main,footer{width:calc(100% - 28px)}
 }
 header{min-height:60px;padding-top:10px;padding-bottom:10px}
-footer{margin-top:24px;padding:14px 0}
-.back{margin-top:10px;font-size:12px}
+footer{margin-top:20px;padding:14px 0}
+.back{display:inline-block;margin-top:10px;font-size:12px;color:#244D26;text-decoration:none}
+.back:hover{text-decoration:underline;text-underline-offset:3px}
 
-.ap-top-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.25fr);gap:16px;align-items:stretch;padding:10px 0 14px;border-bottom:1px solid #B4BEC4}
-.ap-left-col{display:flex;flex-direction:column;gap:10px}
-.ap-hero{padding:0!important;margin:0}
-.ap-hero .eyebrow{display:block;margin-bottom:3px;color:#3B783D}
-.ap-hero .utility-hero-logo{width:108px;height:108px;margin:0 0 8px 14px;border-radius:6px;float:right}
-.ap-hero h1{font-size:clamp(30px,3.8vw,44px);margin:2px 0 4px;letter-spacing:-1.4px;line-height:1.06;color:#10171A}
-.ap-hero h1 .dot{color:#D4501E}
-.ap-hero-sub{font-size:16px;font-weight:700;color:#10171A;margin:0 0 6px}
-.ap-hero p{font-size:14px;line-height:1.48;color:#525D64;margin:0 0 8px}
-.ap-stat-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:10px 0}
-.ap-stat{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:5px;padding:7px 9px}
-.ap-stat strong{display:block;font-size:16px;line-height:1.15;color:#10171A}
-.ap-stat span{display:block;font-size:10.5px;line-height:1.3;color:#525D64;margin-top:2px}
-.ap-cta-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
-.ap-cta-row .action-link{margin-top:0;padding:8px 13px;font-size:12.5px;gap:8px;border-radius:4px;background:#569E56;color:#10171A;border:1px solid #244D26;font-weight:700;text-decoration:none}
-.ap-cta-row .action-link:hover{background:#72B273}
-.ap-btn-secondary{display:inline-flex;align-items:center;gap:6px;border:1px solid #244D26;color:#244D26;background:#F2F6F8;padding:7px 11px;font-size:12.5px;font-weight:600;border-radius:4px;text-decoration:none}
-.ap-btn-secondary:hover{background:#DCEBDD}
-.ap-cta-row .curiosity{font-size:11.5px;margin-left:2px;color:#244D26}
-.ap-hero-pillars{background:#E3E8EB;border:1px solid #B4BEC4;border-radius:6px;padding:11px 12px;flex:1;display:flex;flex-direction:column}
-.ap-hero-pillars>h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#244D26;margin:0 0 8px}
-.ap-pillars-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;flex:1}
-.ap-pillar-tile{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:4px;padding:8px 9px;font-size:12px;line-height:1.42;color:#10171A}
-.ap-pillar-tile strong{display:block;color:#10171A;margin-bottom:3px;font-size:12.5px}
+.ap-entry{display:flex;align-items:flex-start;gap:18px;padding:10px 0 14px}
+.ap-entry-logo{width:84px;height:84px;border-radius:6px;flex:0 0 84px;margin-top:2px}
+.ap-entry-copy{flex:1;min-width:0}
+.ap-entry .eyebrow{display:block;margin-bottom:3px;color:#3B783D}
+.ap-entry h1{font-size:clamp(30px,3.8vw,44px);margin:2px 0 4px;letter-spacing:-1.4px;line-height:1.06;color:#10171A}
+.ap-entry h1 .dot{color:#D4501E}
+.ap-entry-sub{font-size:15.5px;font-weight:700;color:#10171A;margin:0 0 6px}
+.ap-entry-lede{font-size:14.5px;line-height:1.52;color:#3E4C54;margin:0;max-width:78ch}
+.ap-fish-link{font-size:12.5px;font-weight:600;color:#244D26;white-space:nowrap;margin-left:8px;text-decoration:underline;text-underline-offset:3px}
 
-.provenance-box{background:#E3E8EB;border:1px solid #8E99A0;border-top:4px solid #3B783D;border-radius:6px;padding:13px 15px;display:flex;flex-direction:column;gap:10px}
-.provenance-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-.provenance-box h2{font-size:19px;letter-spacing:-.4px;margin:0;color:#10171A}
-.provenance-consensus{background:#F2F6F8;border:1px solid #B4BEC4;border-left:4px solid #3B783D;border-radius:4px;padding:10px 12px}
-.provenance-consensus h3{font-size:13.5px;margin:0 0 6px;color:#244D26;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.provenance-consensus h3 a{color:#244D26;text-decoration:underline;text-underline-offset:3px}
-.provenance-consensus p{font-size:12.8px;line-height:1.5;color:#10171A;margin:0 0 6px}
-.provenance-thanks{font-size:11px!important;line-height:1.42!important;color:#525D64!important;margin:7px 0 0!important;padding-top:6px;border-top:1px solid #CFD6DA}
-.provenance-others h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#525D64;margin:0 0 7px}
-.sources-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.source-tile{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:4px;padding:8px 9px;font-size:11.8px;line-height:1.4;color:#10171A}
-.source-tile strong{display:block;color:#10171A;margin-bottom:2px;font-size:12px}
-.source-tile a{color:#244D26;font-weight:600;text-decoration:underline;text-underline-offset:3px}
-
-.ap-band{padding:14px 0;border-bottom:1px solid #B4BEC4}
-.ap-band h2{font-size:20px;letter-spacing:-.4px;margin:0 0 6px;color:#10171A}
-.ap-band-lead{font-size:14px;line-height:1.5;color:#525D64;margin:0 0 10px;max-width:110ch}
-.ap-band p{font-size:13.5px;line-height:1.48;color:#525D64;margin:0 0 8px}
-.ap-band a:not(.action-link):not(.ap-btn-secondary):not(.world-region-card){color:#244D26;text-decoration:underline;text-underline-offset:3px}
-#world-site{padding:16px 18px;border:1px solid #8E99A0;border-radius:8px;background:#E3E8EB;margin-top:8px}
+.ap-globe-section{padding:0 0 16px}
+#world-site{padding:14px 16px;border:1px solid #8E99A0;border-radius:8px;background:#E3E8EB}
 #world-site a.world-region-card{text-decoration:none;color:inherit}
-#world-site .fallback-regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:10px}
+#world-site .fallback-regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:10px}
 #world-site .fallback-region{padding:14px 16px;background:#F2F6F8;border:1px solid #B4BEC4;border-radius:8px;display:flex;flex-direction:column;gap:6px}
 #world-site .fallback-region h3{margin:0;font-size:16px;color:#10171A}
 #world-site .fallback-region p{margin:0;font-size:12.5px;line-height:1.45;color:#525D64}
 #world-site .fallback-region .ap-btn-secondary{align-self:flex-start;margin-top:auto;font-size:12px;padding:6px 10px}
 
-.ap-card-grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0 2px}
-.ap-card{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:5px;padding:11px 12px}
-.ap-card.tint{background:#E3E8EB}
-.ap-card h3{font-size:14px;margin:0 0 5px;color:#10171A;line-height:1.28}
-.ap-card p,.ap-card li{font-size:12.4px;line-height:1.42;color:#10171A;margin:0 0 5px}
-.ap-card ul{margin:3px 0 0;padding-left:15px}
-.ap-card li:last-child,.ap-card p:last-child{margin-bottom:0}
-.ap-pill-tag{display:inline-block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#244D26;background:#DCEBDD;padding:2px 6px;border-radius:3px;margin-bottom:5px}
-.ap-badge-warn{display:inline-block;font-size:10.5px;font-weight:700;background:#FA742A;border:1px solid #A63108;color:#10171A;padding:1px 5px;border-radius:3px}
+.ap-btn-secondary{display:inline-flex;align-items:center;gap:6px;border:1px solid #244D26;color:#244D26;background:#F2F6F8;padding:6px 11px;font-size:12.5px;font-weight:600;border-radius:4px;text-decoration:none}
+.ap-btn-secondary:hover{background:#DCEBDD}
 
-.ap-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
-.ap-shot{margin:0;border:1px solid #B4BEC4;border-radius:6px;background:#F2F6F8;overflow:hidden;display:flex;flex-direction:column}
-.ap-shot-link{display:block;border-bottom:1px solid #B4BEC4;background:#10171A}
-.ap-shot img{display:block;width:100%;height:auto}
-.ap-shot figcaption{padding:9px 11px;font-size:12.2px;line-height:1.42;color:#525D64;display:flex;flex-direction:column;flex:1}
-.ap-shot figcaption strong{display:block;font-size:13px;color:#10171A;margin-bottom:3px}
-.ap-shot-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:6px;font-size:11.5px}
+.provenance-box{background:#E3E8EB;border:1px solid #8E99A0;border-top:4px solid #3B783D;border-radius:6px;padding:15px 18px;display:flex;flex-direction:column;gap:12px}
+.provenance-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.provenance-box h2{font-size:20px;letter-spacing:-.4px;margin:0;color:#10171A}
+.ap-stat-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.ap-stat{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:5px;padding:8px 11px}
+.ap-stat strong{display:block;font-size:18px;line-height:1.15;color:#10171A}
+.ap-stat span{display:block;font-size:11px;line-height:1.3;color:#525D64;margin-top:2px}
+.provenance-consensus{background:#F2F6F8;border:1px solid #B4BEC4;border-left:4px solid #3B783D;border-radius:4px;padding:10px 13px}
+.provenance-consensus h3{font-size:13.5px;margin:0 0 6px;color:#244D26;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.provenance-consensus h3 a{color:#244D26;text-decoration:underline;text-underline-offset:3px}
+.provenance-consensus p{font-size:13px;line-height:1.52;color:#10171A;margin:0 0 6px}
+.provenance-thanks{font-size:11.5px!important;line-height:1.42!important;color:#525D64!important;margin:7px 0 0!important;padding-top:6px;border-top:1px solid #CFD6DA}
+.provenance-others h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#525D64;margin:0 0 7px}
+.sources-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.source-tile{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:4px;padding:9px 10px;font-size:12px;line-height:1.42;color:#10171A}
+.source-tile strong{display:block;color:#10171A;margin-bottom:2px;font-size:12.5px}
+.source-tile a{color:#244D26;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 
-.ap-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;padding:14px 0 6px}
-.ap-feature-card{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:6px;padding:12px 13px;display:flex;flex-direction:column}
-.ap-feature-card.tint{background:#E3E8EB}
-.ap-feature-card h2{font-size:16.5px;letter-spacing:-.25px;margin:0 0 6px;color:#10171A}
-.ap-feature-card h3{font-size:15.5px;margin:0 0 6px;color:#10171A}
-.ap-feature-card p{font-size:12.6px;line-height:1.46;color:#525D64;margin:0 0 7px}
-.ap-feature-card ul{margin:4px 0 7px;padding-left:16px;font-size:12.3px;line-height:1.42;color:#525D64}
-.ap-feature-card li{margin-bottom:4px}
-.ap-feature-card .ap-card-links{margin-top:auto;padding-top:5px;font-size:12px}
-.ap-feature-card a:not(.action-link):not(.ap-btn-secondary){color:#244D26;text-decoration:underline;text-underline-offset:3px}
+.ap-more{margin-top:14px;padding:12px 2px 4px;border-top:1px solid #B4BEC4;display:flex;justify-content:space-between;align-items:baseline;gap:10px 18px;flex-wrap:wrap}
+.ap-more-note{font-size:13px;line-height:1.45;color:#525D64;margin:0}
+.ap-more-links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}
+.ap-more-links a{color:#244D26;font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 
-.ap-span-2{grid-column:span 2}
-.source-code-section{border-top:1px solid #8E99A0;margin:0;background:#E3E8EB;border:1px solid #8E99A0;border-radius:6px;padding:12px 14px}
-.source-code-section h2{font-size:17px;margin:0 0 6px;color:#10171A}
-.source-code-section p{font-size:12.6px;line-height:1.46;color:#525D64;margin:0 0 7px}
-.ap-download-box{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(210px,1fr);gap:12px;align-items:center;margin:6px 0}
-.ap-download-box ul{margin:4px 0 0;padding-left:16px;font-size:12.2px;line-height:1.42;color:#10171A}
-.ap-download-actions{display:flex;flex-direction:column;gap:7px;align-items:flex-start}
-.ap-download-actions .action-link{margin-top:0;padding:8px 12px;font-size:12.5px;border-radius:4px;text-decoration:none;background:#569E56;color:#10171A;border:1px solid #244D26;font-weight:700}
-.ap-download-actions .action-link:hover{background:#72B273}
-.ap-download-actions .ap-btn-secondary{font-size:12px;padding:7px 10px;text-decoration:none}
-.ap-privacy-line{font-size:11.5px!important;color:#525D64!important;margin:6px 0 0!important;padding-top:6px;border-top:1px solid #B4BEC4}
-
-@media(max-width:1100px){
- .ap-top-grid{grid-template-columns:1fr}
- .ap-card-grid-4,.ap-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
 @media(max-width:900px){
- .sources-grid,.ap-pillars-grid,.ap-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sources-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:640px){
- .ap-card-grid-4,.ap-feature-grid,.ap-gallery,.ap-pillars-grid,.sources-grid,.ap-download-box{grid-template-columns:1fr}
- .ap-span-2{grid-column:auto}
+ .ap-entry{flex-direction:column;gap:10px}
+ .ap-entry-logo{width:76px;height:76px;flex:none}
+ .sources-grid{grid-template-columns:1fr}
  .ap-stat-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
  #world-site{padding:12px}
-}
-@media(max-width:700px){
- .ap-hero .utility-hero-logo{float:none;display:block;width:96px;height:96px;margin:6px 0 8px}
- .page-section-nav{flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;white-space:nowrap;padding:6px 8px!important;gap:6px!important;bottom:8px!important}
- .page-section-nav a{flex:0 0 auto!important;white-space:nowrap!important;padding:6px 9px!important;font-size:11.5px!important}
 }</style>`;
+
+const subpageStyles=`<style>header,main,footer{width:min(1320px,calc(100% - 40px));margin:auto}
+@media(max-width:700px){
+ header,main,footer{width:calc(100% - 28px)}
+}
+header{min-height:60px;padding-top:10px;padding-bottom:10px}
+footer{margin-top:28px;padding:14px 0}
+.back{display:inline-block;margin-top:10px;font-size:12.5px;color:#244D26;text-decoration:none}
+.back:hover{text-decoration:underline;text-underline-offset:3px}
+.ap-doc{max-width:780px;margin:14px 0 8px}
+.ap-doc .eyebrow{display:block;margin-bottom:4px;color:#3B783D}
+.ap-doc h1{font-size:clamp(28px,3.6vw,40px);margin:2px 0 8px;letter-spacing:-1.1px;line-height:1.08;color:#10171A}
+.ap-doc h1 .dot{color:#D4501E}
+.ap-doc-lede{font-size:16px;line-height:1.58;color:#3E4C54;margin:0 0 22px}
+.ap-doc-section{padding:18px 0;border-top:1px solid #CFD6DA}
+.ap-doc-section h2{font-size:19px;letter-spacing:-.3px;margin:0 0 8px;color:#10171A}
+.ap-doc-section p,.ap-doc-section li{font-size:15px;line-height:1.62;color:#27353D;margin:0 0 10px}
+.ap-doc-section ul{margin:6px 0 12px;padding-left:20px}
+.ap-doc-section a:not(.ap-btn-primary):not(.ap-btn-secondary){color:#244D26;text-decoration:underline;text-underline-offset:3px}
+.ap-doc-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:8px;font-size:14px}
+.ap-btn-primary{display:inline-flex;align-items:center;padding:8px 14px;border-radius:4px;background:#569E56;color:#10171A;border:1px solid #244D26;font-size:13.5px;font-weight:700;text-decoration:none}
+.ap-btn-primary:hover{background:#72B273}
+.ap-btn-secondary{display:inline-flex;align-items:center;padding:7px 12px;border-radius:4px;border:1px solid #244D26;color:#244D26;background:#F2F6F8;font-size:13.5px;font-weight:600;text-decoration:none}
+.ap-btn-secondary:hover{background:#DCEBDD}
+.ap-subnav{margin-top:22px;padding-top:14px;border-top:1px solid #B4BEC4;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px}
+.ap-subnav a{color:#244D26;font-weight:600;text-decoration:underline;text-underline-offset:3px}</style>`;
 
 const redirectStyle=`:root{color-scheme:light;background:#E3E8EB;color:#10171A;font:16px/1.55 system-ui,sans-serif}body{margin:0;padding:36px 20px}main{max-width:680px;margin:auto;background:#F2F6F8;border:1px solid #B4BEC4;border-top:4px solid #3B783D;border-radius:8px;padding:24px}h1{margin:6px 0 10px;font-size:28px;color:#10171A}.eyebrow{font-size:11px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:#3B783D}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.primary{display:inline-flex;align-items:center;padding:10px 16px;border-radius:6px;background:#569E56;color:#10171A;font-weight:700;text-decoration:none}.secondary{display:inline-flex;align-items:center;padding:9px 14px;border-radius:6px;border:1px solid #3B783D;color:#244D26;font-weight:600;text-decoration:none}`;
 
@@ -180,297 +149,192 @@ function renderLandingPage(summary:WorldSummary):string{
 
  const fallback=`<p>Spin the world globe or pick a regional atlas below to open it full window.</p><div class="fallback-regions">${summary.regions.map(fallbackRegionCard).join('')}</div><p style="margin-top:10px;font-size:13px"><a href="${app}/#dives">Browse all deep dives (including the human-family foundation &amp; Eurasian study guides) →</a> · <a href="${app}/#dives/origin-stories">Origin Stories · Where did we come from? →</a></p>`;
 
- return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="The Spread of Peoples (Alaska Blackfish) is a literature-grounded, interactive historical atlas of the Americas, Australia &amp; Pacific, Africa, Europe, and Asia. Enter on the globe and open a regional movie or deep dive. Ordinary maps end in 1900 CE."><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta name="theme-color" content="#10171A"><meta property="og:type" content="website"><meta property="og:title" content="The Spread of Peoples — Alaska Blackfish | TripoFisch"><meta property="og:description" content="Enter on the world globe and open any regional atlas: Americas, Australia &amp; Pacific, Africa, Europe, or Asia. ${count(summary.records)} canonical evidence records across ${count(summary.references)} unique references."><meta property="og:url" content="https://tripofisch.com${base}"><meta property="og:image" content="https://tripofisch.com/assets/americaspeoples-zoomed-out-overview.png"><title>The Spread of Peoples · Alaska Blackfish | TripoFisch</title><link rel="icon" href="https://tripofisch.com/assets/alaska-blackfish-logo.jpg"><link rel="canonical" href="https://tripofisch.com${base}"><link rel="stylesheet" href="https://tripofisch.com/style.css?v=20261028-americas-privacy"><link rel="stylesheet" href="./world-site.css">${pageStyles}<script type="application/ld+json">${jsonLd}</script></head><body><a class="skip" href="#main">Skip to content</a><header><a class="wordmark" href="https://tripofisch.com/">TripoFisch<span class="dot">.</span></a><nav aria-label="Main navigation"><a href="https://electriceel.cc/">Electric Eel</a><a href="https://tuskfish.us/">Tusk Fish</a><a href="https://tripofisch.com/store/">Store</a><a href="https://tripofisch.com/free-utilities/">Utilities &amp; Games</a><a href="https://tripofisch.com/animals/">Animals</a><a href="https://tripofisch.com/news/">News</a><a href="https://tripofisch.com/about-us/">About us</a></nav></header><main id="main"><nav class="layer-nav page-section-nav" aria-label="On this page"><a href="#section-alaska-blackfish">Overview &amp; sources</a><a href="#section-world-entry">World globe &amp; regions</a><a href="#section-what-this-is">What this is</a><a href="#section-visual-tour">Screenshots &amp; tour</a><a href="#section-data-integrity-and-hard-history">Gaps, debate &amp; hard history</a><a href="#section-climate-hazards-and-gaps-in-the-record">Climate &amp; hazards</a><a href="#section-watch-and-explore">Watch, Explore &amp; Dives</a><a href="#section-connected-history">Connected history</a><a href="#section-free-education">Free education &amp; reuse</a><a href="#section-downloads-and-source-code">Downloads &amp; source code</a></nav><a class="back" href="https://tripofisch.com/">← TripoFisch</a>
+ return `<!doctype html><html lang="en"><head>${sharedHead}<meta name="description" content="The Spread of Peoples (Alaska Blackfish) is a literature-grounded, interactive historical atlas of the Americas, Australia &amp; Pacific, Africa, Europe, and Asia. Spin the globe and open a regional movie or deep dive. Ordinary maps end in 1900 CE."><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta property="og:type" content="website"><meta property="og:title" content="The Spread of Peoples — Alaska Blackfish | TripoFisch"><meta property="og:description" content="Spin the world globe and open any regional atlas: Americas, Australia &amp; Pacific, Africa, Europe, or Asia. ${count(summary.records)} canonical evidence records across ${count(summary.references)} unique references."><meta property="og:url" content="https://tripofisch.com${base}"><meta property="og:image" content="https://tripofisch.com/assets/americaspeoples-zoomed-out-overview.png"><title>The Spread of Peoples · Alaska Blackfish | TripoFisch</title><link rel="canonical" href="https://tripofisch.com${base}"><link rel="stylesheet" href="./world-site.css">${pageStyles}<script type="application/ld+json">${jsonLd}</script></head><body>${siteHeader}<main id="main"><a class="back" href="https://tripofisch.com/">← TripoFisch</a>
 
-<div class="ap-top-grid">
- <div class="ap-left-col">
-  <section class="page-intro ap-hero">
-   <span class="eyebrow">Free utility · Alaska Blackfish · Open-Access Historical Atlas</span>
-   <img class="utility-hero-logo" src="https://tripofisch.com/assets/alaska-blackfish-logo.jpg" alt="Alaska Blackfish logo — a fish carrying a pack across an icy landscape" width="108" height="108">
-   <h1 id="section-alaska-blackfish">The Spread of Peoples<span class="dot">.</span></h1>
-   <p class="ap-hero-sub">Alaska Blackfish — Interactive Archaeological &amp; Historical Atlas</p>
-   <p>An open-access atlas of archaeological, genomic, linguistic, environmental and archival evidence across the <strong>Americas</strong>, <strong>Australia &amp; Pacific</strong>, <strong>Africa</strong>, <strong>Europe</strong>, and <strong>Asia</strong>. Enter on the world globe below and pick a region to launch its movie and interactive map. Ordinary maps end in 1900 CE; the separate Hawaiʻi statehood story continues through 1959.</p>
-   <div class="ap-stat-strip" aria-label="Atlas scale at a glance">
-    <div class="ap-stat"><strong>${count(summary.records)}</strong><span>Canonical evidence records</span></div>
-    <div class="ap-stat"><strong>${count(summary.references)}</strong><span>Unique references</span></div>
-    <div class="ap-stat"><strong>${consensusResearch.deepRuns}+</strong><span>Consensus Deep runs</span></div>
-    <div class="ap-stat"><strong>${count(summary.guides)}</strong><span>World guides &amp; dives</span></div>
-   </div>
-   <div class="ap-cta-row">
-    <a class="action-link" href="${app}/#world">Launch World Globe ↗</a>
-    <a class="ap-btn-secondary" href="${app}/#movie">Americas Movie ↗</a>
-    <a class="ap-btn-secondary" href="${app}/#dives">Browse Deep Dives ↗</a>
-    <a class="ap-btn-secondary" href="${app}/#dives/origin-stories">Origin Stories · Where did we come from? ↗</a>
-    <a class="ap-btn-secondary" href="https://github.com/gavinfischer-keenan/americaspeoples">GitHub Source &amp; Releases ↗</a>
-    <a class="curiosity" href="https://tripofisch.com/fish/alaska-blackfish/">About the fish →</a>
-   </div>
-  </section>
-
-  <div class="ap-hero-pillars">
-   <h3>Core Editorial Principles at a Glance</h3>
-   <div class="ap-pillars-grid">
-    <div class="ap-pillar-tile">
-     <strong>100% Literature-Grounded</strong>
-     Every marker and route cites primary archaeological, genomic, linguistic, or archival papers &mdash; keeping pre-Clovis, early African hominin, and regional chronologies intact.
-    </div>
-    <div class="ap-pillar-tile">
-     <strong>Gaps &amp; Map Integrity</strong>
-     Attestation gaps dim earlier places rather than erasing peoples; undated finds stay visible as <code>?</code> markers; <span class="ap-badge-warn">AI generated facts</span> rows are visibly segregated.
-    </div>
-    <div class="ap-pillar-tile">
-     <strong>Conflict and coercion</strong> Shows monumental cities and exchange alongside selected conflict, epidemics, slavery, forced removals, labour abuses and broken treaties.
-    </div>
-   </div>
-  </div>
+<section class="ap-entry">
+ <img class="ap-entry-logo" src="https://tripofisch.com/assets/alaska-blackfish-logo.jpg" alt="Alaska Blackfish logo — a fish carrying a pack across an icy landscape" width="84" height="84">
+ <div class="ap-entry-copy">
+  <span class="eyebrow">Alaska Blackfish · Open-Access Historical Atlas</span>
+  <h1 id="section-alaska-blackfish">The Spread of Peoples<span class="dot">.</span></h1>
+  <p class="ap-entry-sub">Interactive Archaeological &amp; Historical Atlas</p>
+  <p class="ap-entry-lede">An open-access atlas of archaeological, genomic, linguistic, environmental, and archival evidence across the <strong>Americas</strong>, <strong>Australia &amp; Pacific</strong>, <strong>Africa</strong>, <strong>Europe</strong>, and <strong>Asia</strong>. Spin the globe below and pick a region to open its timeline movie and interactive map. Ordinary maps end in 1900 CE; the separate Hawaiʻi statehood story continues through 1959. <a class="ap-fish-link" href="https://tripofisch.com/fish/alaska-blackfish/">About the fish →</a></p>
  </div>
+</section>
 
- <aside class="provenance-box" id="section-where-the-data-came-from" aria-labelledby="provenance-heading">
-  <div class="provenance-head">
-   <div>
-    <span class="eyebrow">High-Level Provenance</span>
-    <h2 id="provenance-heading">Where the data came from</h2>
-   </div>
-   <a class="ap-btn-secondary" href="${app}/sites/sources-attributions.html">Full Source Register ↗</a>
-  </div>
-
-  <div class="provenance-consensus">
-   <h3><span>Primary Paper Discovery: Consensus</span><a href="https://consensus.app/" target="_blank" rel="noopener">consensus.app ↗</a></h3>
-   <p>We use Consensus a lot &mdash; <strong>${consensusResearch.deepRuns}+</strong> Deep Research runs and <strong>${consensusResearch.citedPaperMatches}</strong> cited paper matches across archaeology, 14C/OSL dating, ancient DNA, linguistics, and archival history helped surface primary studies behind this atlas. We do not reproduce the full Consensus Deep Research reviews here. Visit Consensus to explore its reviews and follow the literature for yourself; access may require an account or subscription. The atlas&rsquo;s own deep dives are independently authored, mostly with AI assistance, and checked against cited primary sources. No &mdash; this is not paid for by them in any way.</p>
-   <p class="provenance-thanks">Thank you to the Consensus team for building such a cool research engine. <em>The Spread of Peoples / Americas Peoples</em> is an independent TripoFisch project and is not affiliated with, authorized by, sponsored by, or endorsed by Consensus.</p>
-  </div>
-
-  <div class="provenance-others">
-   <h3>Other major sources we drew heavily from</h3>
-   <div class="sources-grid">
-    <div class="source-tile">
-     <strong>Peer-Reviewed Journals</strong>
-     <em>Nature</em>, <em>Science</em>, <em>PNAS</em>, <em>PLOS ONE</em>, <em>Latin American Antiquity</em>, <em>American Antiquity</em>, <em>QSR</em>, Cambridge, SciELO, ANU Press, and PMC.
-    </div>
-    <div class="source-tile">
-     <strong>NOAA / NCEI &amp; Smithsonian GVP</strong>
-     2,580+ historical earthquake epicenters &amp; tsunami source events, Gergis &amp; Fowler ENSO series, and 668+ Holocene eruptions.
-    </div>
-    <div class="source-tile">
-     <strong>Glacial Sheets &amp; Terrain Rasters</strong>
-     Dalton et al. <em>NADI-1</em> deglacial isochrones, USGS 3DEP elevation rasters, Mapzen/Tilezen Terrain Tiles, and Natural Earth.
-    </div>
-    <div class="source-tile">
-     <strong>Heritage &amp; Community Archives</strong>
-     U.S. National Park Service (NPMap, Chaco Archive, ABPP), Mexico INAH &amp; SIC, Parks Canada, UNESCO, Crow Canyon, SPARC, Indigenous histories.
-    </div>
-    <div class="source-tile">
-     <strong>Historical GIS, Rail &amp; Languages</strong>
-     Stangl <em>HGIS de las Indias</em>, <em>CShapes 2.0</em>, Seshat <em>Cliopatria</em>, Newberry County Boundaries, Atack U.S. Railroads, and <em>Glottolog</em>.
-    </div>
-    <div class="source-tile">
-     <strong>Locality Anchors &amp; Register</strong>
-     <em>GeoNames</em> &amp; <em>OpenStreetMap</em> locality coordinates. <a href="${app}/sites/sources-attributions.html">Browse full entries &amp; licenses ↗</a>
-    </div>
-   </div>
-  </div>
- </aside>
-</div>
-
-<section class="ap-band" id="section-world-entry">
- <span class="eyebrow">World Entry · Five Clickable Regions</span>
- <h2>Choose a region on the globe</h2>
- <p class="ap-band-lead">Spin the globe or select one of the five regional atlases below to open its full-window regional movie and map at <a href="${app}/#world">americaspeoples.11mosswood.us</a>. Dividing lines mark the regional views; counts show sourced references and mapped events or records in each region.</p>
+<section class="ap-globe-section" id="section-world-entry" aria-label="World globe and regional atlases">
  <div id="world-site" class="world-surface" data-summary-url="./world-summary.json" data-catalogue-url="./world-catalogue.json" data-base-root="${base}" data-app-origin="${app}">${fallback}</div>
 </section>
 
-<section class="ap-band" id="section-what-this-is-wrap">
- <span class="eyebrow">Reference Anchor · For Researchers, Search Engines &amp; AI Agents</span>
- <h2 id="section-what-this-is">What this is</h2>
- <p class="ap-band-lead"><strong>The Spread of Peoples (Alaska Blackfish)</strong> is a free, noncommercial, open-source-code historical and archaeological web atlas (<a href="${app}/#world">americaspeoples.11mosswood.us</a>) built to inspect human presence, movement, architecture, language, conflict, climate, and natural hazards on synchronized regional timelines &mdash; <strong>100% literature-grounded</strong>, preserving <strong>scholarly disagreements and gaps in the record</strong>, and <strong>never ducking the hard history</strong>.</p>
-
- <div class="ap-card-grid-4" aria-label="Core atlas methodology and structured scope">
-  <article class="ap-card tint">
-   <span class="ap-pill-tag">100% Literature-Based</span>
-   <h3>Citations &amp; Scholarly Disagreements</h3>
-   <p>Every marker, route, and phase links to DOIs or archival sources with explicit access notes.</p>
-   <ul>
-    <li><strong>Debates intact:</strong> Red and gold map rims flag contested chronologies &mdash; pre-Clovis vs. Clovis (White Sands, Bluefish Caves, Monte Verde, Pedra Furada), early African hominin records, aDNA admixture timing, and linguistic dispersals.</li>
-   </ul>
-  </article>
-
-  <article class="ap-card tint">
-   <span class="ap-pill-tag">Gaps &amp; Data Integrity</span>
-   <h3>Missing Evidence &amp; Map Guardrails</h3>
-   <ul>
-    <li><strong>Attestation gaps &amp; <code>?</code> dates:</strong> Dim earlier places into context rather than pretending peoples vanished; keep undated finds visible.</li>
-    <li><strong>Habitation and departure:</strong> Dated continuity and ending evidence have different meanings. Some dates only document activity at a particular place.</li>
-    <li><strong>Population evidence:</strong> Cited town counts support sizing where available. Optional interpolation is labeled, and <span class="ap-badge-warn">AI generated facts</span> rows are segregated.</li>
-   </ul>
-  </article>
-
-  <article class="ap-card tint">
-   <span class="ap-pill-tag">Unvarnished Record</span>
-   <h3>Conflict and coercion</h3>
-   <ul>
-    <li><strong>Pre-contact &amp; imperial conflicts:</strong> Warfare, fortifications, raiding, captives, and state coercion alongside monumental exchange.</li>
-    <li><strong>Colonial &amp; state violence:</strong> Epidemics, Indigenous and transatlantic slavery, missionization, rubber/guano/pearling peonage, massacres (e.g., Bloody Island), broken treaties, and forced removals.</li>
-    <li><strong>1900 display ceiling:</strong> Ordinary maps display through 1900 CE. The evidence still retains its original dates.</li>
-   </ul>
-  </article>
-
-  <article class="ap-card tint">
-   <span class="ap-pill-tag">Scope &amp; Modes</span>
-   <h3>Regions, Clock &amp; Deep Dives</h3>
-   <ul>
-    <li><strong>Five regional views:</strong> <a href="${app}/#movie">Americas</a>, <a href="${app}/#atlas/pacific">Australia &amp; Pacific</a>, <a href="${app}/#atlas/africa">Africa</a>, <a href="${app}/#atlas/europe">Europe</a>, and <a href="${app}/#atlas/asia-pacific">Asia</a>, plus the <a href="${app}/#world">World globe</a> entry.</li>
-    <li><strong>Cross-regional studies in Deep Dives:</strong> Broad studies such as <em>The Human Family</em>, <em>Silk Roads</em>, <em>Genghis Khan</em>, <em>Marco Polo</em>, and <em>Hannibal</em> live alongside <em>Chaco Canyon</em> inside <a href="${app}/#dives">Deep Dives</a>.</li>
-    <li><strong>Modes:</strong> <strong>Watch</strong>, <strong>Explore</strong>, <strong>Deep Dives</strong>, <strong>Library</strong> + Python/SQLite bundle.</li>
-   </ul>
-  </article>
+<section class="provenance-box" id="section-where-the-data-came-from" aria-labelledby="provenance-heading">
+ <div class="provenance-head">
+  <div>
+   <span class="eyebrow">Sources &amp; Scale</span>
+   <h2 id="provenance-heading">Where the data came from</h2>
+  </div>
+  <a class="ap-btn-secondary" href="${app}/sites/sources-attributions.html">Full Source Register ↗</a>
  </div>
-</section>
 
-<section class="ap-band" id="section-visual-tour-wrap">
- <h2 id="section-visual-tour">Inside the atlas: zoomed out, zoomed in &amp; deep dives</h2>
- <p class="ap-band-lead">Live screenshots from <a href="${app}/#world">americaspeoples.11mosswood.us</a> showing the zoomed-out hemisphere view, three zoomed-in regions with claim caveats, the Deep Dives directory, and a labeled site terrain guide.</p>
-
- <div class="ap-gallery">
-  <figure class="ap-shot">
-   <a class="ap-shot-link" href="${app}/#movie">
-    <img src="https://tripofisch.com/assets/americaspeoples-zoomed-out-overview.png" alt="Americas Peoples Watch mode zoomed out across the Pacific and Americas at 1492 CE, showing clustered records, active connections, and the logarithmic timeline." width="1440" height="900" loading="lazy">
-   </a>
-   <figcaption>
-    <strong>1. Zoomed out &mdash; hemisphere overview (1492 CE)</strong>
-    One synchronized clock links Beringia, the Americas, Caribbean, Australia, and Pacific with cluster counts and active links.
-    <div class="ap-shot-meta"><a href="${app}/#movie">Open Americas Watch mode ↗</a><span>Logarithmic timeline</span></div>
-   </figcaption>
-  </figure>
-
-  <figure class="ap-shot">
-   <a class="ap-shot-link" href="${app}/#explore">
-    <img src="https://tripofisch.com/assets/americaspeoples-zoomed-in-chaco.png" alt="Explore mode zoomed into the Pueblo Southwest and Chaco Canyon, showing pre-Clovis entries on the left, map connections, unresolved question marks, and a Chaco Canyon record detail panel on the right." width="1440" height="900" loading="lazy">
-   </a>
-   <figcaption>
-    <strong>2. Zoomed in &mdash; Southwest &amp; Chaco caveats</strong>
-    Expands pre-Clovis records (Gault, White Sands), gray <code>?</code> undated finds, conflict icons, and early Chaco maize pollen caveats.
-    <div class="ap-shot-meta"><a href="${app}/#explore">Explore Southwest ↗</a><span>Evidence &amp; uncertainty</span></div>
-   </figcaption>
-  </figure>
-
-  <figure class="ap-shot">
-   <a class="ap-shot-link" href="${app}/#explore">
-    <img src="https://tripofisch.com/assets/americaspeoples-zoomed-in-andes.png" alt="Explore mode zoomed into the Andean heartland around Machu Picchu, showing dense settlement and road records with citations." width="1440" height="900" loading="lazy">
-   </a>
-   <figcaption>
-    <strong>3. Zoomed in &mdash; Andean Heartland &amp; Machu Picchu</strong>
-    Displays regional Andean occupations and road links alongside competing Bayesian chronological models in the inspector.
-    <div class="ap-shot-meta"><a href="${app}/#explore">Explore the Andes ↗</a><span>Scholarly debate intact</span></div>
-   </figcaption>
-  </figure>
-
-  <figure class="ap-shot">
-   <a class="ap-shot-link" href="${app}/#explore">
-    <img src="https://tripofisch.com/assets/americaspeoples-zoomed-in-pacific.png" alt="Explore mode zoomed into Micronesia and the Western Pacific around Nan Madol, showing island sites and exchange connections." width="1440" height="900" loading="lazy">
-   </a>
-   <figcaption>
-    <strong>4. Zoomed in &mdash; Pacific &amp; Micronesia networks</strong>
-    Palau, Yap, Pohnpei (Nan Madol), and Kiribati: oceanic exchange routes, coral-dated stonework, and departure vs. gap cues.
-    <div class="ap-shot-meta"><a href="${app}/#explore">Explore Pacific ↗</a><span>Maritime &amp; island gaps</span></div>
-   </figcaption>
-  </figure>
-
-  <figure class="ap-shot">
-   <a class="ap-shot-link" href="${app}/#dives">
-    <img src="https://tripofisch.com/assets/americaspeoples-deep-dives-list.png" alt="Americas Peoples Deep Dives catalog showing organized tabs and cards for Subjects, Places, Languages, and Cultures." width="1440" height="900" loading="lazy">
-   </a>
-   <figcaption>
-    <strong>5. Lists of Deep Dives &mdash; four research catalogs</strong>
-    Browse topic movies, cross-regional studies, and dedicated guides organized across Subjects, Places, Languages, and Cultures.
-    <div class="ap-shot-meta"><a href="${app}/#dives">Browse Deep Dives ↗</a><span>4 directory tabs</span></div>
-   </figcaption>
-  </figure>
-
-  <figure class="ap-shot">
-   <a class="ap-shot-link" href="${app}/sites/chaco.html">
-    <img src="https://tripofisch.com/assets/americaspeoples-chaco-terrain-guide.png" alt="Chaco Canyon Deep Dive guide page displaying a labeled USGS/Tilezen shaded-relief terrain map with numbered great houses and archaeological sites." width="1440" height="900" loading="lazy">
-   </a>
-   <figcaption>
-    <strong>6. Inside a Place Deep Dive &mdash; Chaco terrain guide</strong>
-    Zoomable USGS/Tilezen shaded-relief maps with 50 m contours, numbered site anchors, road links, and cited chapters.
-    <div class="ap-shot-meta"><a href="${app}/sites/chaco.html">Open Chaco guide ↗</a><span>100+ terrain maps</span></div>
-   </figcaption>
-  </figure>
+ <div class="ap-stat-strip" aria-label="Atlas figures">
+  <div class="ap-stat"><strong>${count(summary.records)}</strong><span>Canonical evidence records</span></div>
+  <div class="ap-stat"><strong>${count(summary.references)}</strong><span>Unique references</span></div>
+  <div class="ap-stat"><strong>${consensusResearch.deepRuns}+</strong><span>Consensus Deep runs</span></div>
+  <div class="ap-stat"><strong>${count(summary.guides)}</strong><span>World guides &amp; dives</span></div>
  </div>
-</section>
 
-<div class="ap-feature-grid">
- <section class="ap-feature-card">
-  <h2 id="section-data-integrity-and-hard-history">Gaps, debate &amp; hard history</h2>
-  <p>Built around epistemic honesty: what literature supports, where researchers disagree, and where archives have blind spots.</p>
-  <ul>
-   <li><strong>Markers never erase peoples:</strong> Dimming across an attestation gap preserves context rather than claiming extinction.</li>
-   <li><strong>Culture, language &amp; DNA stay separate:</strong> Culture colors are supported identifications, not racial categories; aDNA never dictates spoken language.</li>
-   <li><strong>AI registry segregated:</strong> Author-supplied colonial rows carry <strong>AI generated facts</strong> badges with conflicting counts excluded from sizing.</li>
-  </ul>
-  <p class="ap-card-links"><a href="${app}/docs/coverage-audit.html">Coverage audit ↗</a> · <a href="${app}/docs/colonial-ai-registry.html">AI colonial registry ↗</a></p>
- </section>
+ <div class="provenance-consensus">
+  <h3><span>Primary Paper Discovery: Consensus</span><a href="https://consensus.app/" target="_blank" rel="noopener">consensus.app ↗</a></h3>
+  <p>We use Consensus a lot &mdash; <strong>${consensusResearch.deepRuns}+</strong> Deep Research runs and <strong>${consensusResearch.citedPaperMatches}</strong> cited paper matches across archaeology, 14C/OSL dating, ancient DNA, linguistics, and archival history helped surface primary studies behind this atlas. We do not reproduce the full Consensus Deep Research reviews here. Visit Consensus to explore its reviews and follow the literature for yourself; access may require an account or subscription. The atlas&rsquo;s own deep dives are independently authored, mostly with AI assistance, and checked against cited primary sources. No &mdash; this is not paid for by them in any way.</p>
+  <p class="provenance-thanks">Thank you to the Consensus team for building such a cool research engine. <em>The Spread of Peoples / Americas Peoples</em> is an independent TripoFisch project and is not affiliated with, authorized by, sponsored by, or endorsed by Consensus.</p>
+ </div>
 
- <section class="ap-feature-card">
-  <h2 id="section-climate-hazards-and-gaps-in-the-record">Climate &amp; physical hazards</h2>
-  <p>Sourced North American deglacial ice-sheet snapshots (<em>NADI-1</em> optimal/min/max), Gergis &amp; Fowler ENSO reconstructions, Smithsonian Holocene eruptions, and NOAA/NCEI earthquake and tsunami catalogs.</p>
-  <p>Modern schematic current and trade-wind arrows add oceanic context without reconstructing ancient coasts. A volcano or quake beside a site <strong>never</strong> asserts unproven causation. Undated finds stay inspectable as gray <code>?</code> markers.</p>
-  <p class="ap-card-links"><a href="${app}/#physical">Hazard catalog ↗</a> · <a href="${app}/docs/map-marker-audit.html">Marker audit ↗</a></p>
- </section>
-
- <section class="ap-feature-card">
-  <h2 id="section-watch-and-explore">Watch, Explore &amp; Deep Dives</h2>
-  <p><strong>Watch</strong> plays dated evidence through 1900 on each regional map (plus the separate Hawaiʻi statehood story through 1959) with live synchronized headlines and map labels.</p>
-  <p><strong>Explore</strong> jumps to any region, searches the full corpus, filters by places, connections, conflict, research overlays, or shipwrecks, and opens individual picks at crowded points.</p>
-  <p class="ap-card-links"><a href="${app}/#movie">Watch Americas ↗</a> · <a href="${app}/#explore">Explore ↗</a> · <a href="${app}/#dives">Deep Dives ↗</a> · <a href="${app}/#library">Library ↗</a></p>
- </section>
-
- <section class="ap-feature-card">
-  <h2 id="section-connected-history">Connected history &amp; terrain</h2>
-  <p>Across the five regional maps (${count(summary.records)} canonical records and ${count(summary.references)} unique references), trace deep-time dispersal, dated boundaries, voyages, terrain guides, and paired originals &amp; translations.</p>
-  <p>Global and cross-regional studies — including The Human Family foundation, Silk Roads, Genghis Khan, Marco Polo, and Hannibal — live inside Deep Dives alongside site guides like Chaco Canyon.</p>
-  <p class="ap-card-links"><a href="${app}/#atlas/pacific">Australia &amp; Pacific ↗</a> · <a href="${app}/#atlas/africa">Africa &amp; Middle East ↗</a> · <a href="${app}/#atlas/europe">Europe ↗</a> · <a href="${app}/#atlas/asia-pacific">Asia ↗</a> · <a href="${app}/#dives">Deep Dives ↗</a></p>
- </section>
-
- <section class="ap-feature-card tint">
-  <h2 id="section-free-education">Free education &amp; reuse</h2>
-  <p>Americas Peoples / The Spread of Peoples is and will remain free with zero ads, paywalls, or accounts. Classroom sharing, translations, and scholarly corrections are encouraged.</p>
-  <p>Original software uses <strong>PolyForm Noncommercial 1.0.0</strong>; original educational prose and copyrightable curated data use <strong>CC BY-NC-SA 4.0</strong>. Third-party datasets and photos retain their own terms.</p>
-  <p class="ap-card-links"><a href="${app}/LICENSE.md">License scope ↗</a> · <a href="${app}/docs/reuse-and-contributing.html">Reuse guide ↗</a></p>
- </section>
-
- <section class="ap-feature-card tint">
-  <h3>Research ethics &amp; AI authorship</h3>
-  <p>Full Consensus responses remain private to respect platform terms; every public atlas record relies on original explanations independently authored (mostly by AI agents) and verified against linked primary sources.</p>
-  <p>Citations never claim endorsement by cited scholars, Indigenous communities, or research platforms.</p>
-  <p class="ap-card-links"><a href="${app}/CONTRIBUTING.md">Submit a correction ↗</a> · <a href="${app}/docs/reuse-and-contributing.html">Consensus policy ↗</a></p>
- </section>
-
- <section class="source-code-section ap-feature-card ap-span-2">
-  <h2 id="section-downloads-and-source-code">Downloads and source code</h2>
-  <div class="ap-download-box">
-   <div>
-    <p>The ${esc(summary.version)} self-host bundle, researched Excel workbook, blank import template, SHA-256 checksums and source code are available from the GitHub release.</p>
-    <ul>
-     <li><strong>Self-host bundle:</strong> Includes frontend, Python API server, SQLite database (<code>atlas.sqlite3</code>), license notices, and HTTP setup instructions.</li>
-     <li><strong>Data &amp; schemas:</strong> Current researched spreadsheet, import template, and JSON datasets are in the latest GitHub Release.</li>
-    </ul>
+ <div class="provenance-others">
+  <h3>Other major sources we drew heavily from</h3>
+  <div class="sources-grid">
+   <div class="source-tile">
+    <strong>Peer-Reviewed Journals</strong>
+    <em>Nature</em>, <em>Science</em>, <em>PNAS</em>, <em>PLOS ONE</em>, <em>Latin American Antiquity</em>, <em>American Antiquity</em>, <em>QSR</em>, Cambridge, SciELO, ANU Press, and PMC.
    </div>
-   <div class="ap-download-actions">
-    <a class="action-link" href="https://github.com/gavinfischer-keenan/americaspeoples">Source code on GitHub ↗</a>
-    <a class="ap-btn-secondary" href="https://github.com/gavinfischer-keenan/americaspeoples/releases/latest">Latest GitHub Release (ZIP, XLSX &amp; SHA-256) ↗</a>
-    <a href="${app}/docs/bulk-import-guide.html">Contribution format &amp; bulk import guide ↗</a>
+   <div class="source-tile">
+    <strong>NOAA / NCEI &amp; Smithsonian GVP</strong>
+    2,580+ historical earthquake epicenters &amp; tsunami source events, Gergis &amp; Fowler ENSO series, and 668+ Holocene eruptions.
+   </div>
+   <div class="source-tile">
+    <strong>Glacial Sheets &amp; Terrain Rasters</strong>
+    Dalton et al. <em>NADI-1</em> deglacial isochrones, USGS 3DEP elevation rasters, Mapzen/Tilezen Terrain Tiles, and Natural Earth.
+   </div>
+   <div class="source-tile">
+    <strong>Heritage &amp; Community Archives</strong>
+    U.S. National Park Service (NPMap, Chaco Archive, ABPP), Mexico INAH &amp; SIC, Parks Canada, UNESCO, Crow Canyon, SPARC, Indigenous histories.
+   </div>
+   <div class="source-tile">
+    <strong>Historical GIS, Rail &amp; Languages</strong>
+    Stangl <em>HGIS de las Indias</em>, <em>CShapes 2.0</em>, Seshat <em>Cliopatria</em>, Newberry County Boundaries, Atack U.S. Railroads, and <em>Glottolog</em>.
+   </div>
+   <div class="source-tile">
+    <strong>Locality Anchors &amp; Register</strong>
+    <em>GeoNames</em> &amp; <em>OpenStreetMap</em> locality coordinates. <a href="${app}/sites/sources-attributions.html">Browse full entries &amp; licenses ↗</a>
    </div>
   </div>
-  <p class="ap-privacy-line">Local research privacy: private spreadsheet imports, drafts, and edits stay in your browser&rsquo;s local storage and are never uploaded (export JSON to back up drafts); ordinary server requests fetch public atlas records and search queries, and TripoFisch pages use Cloudflare usage analytics &mdash; <a href="https://tripofisch.com/privacy/">read our privacy notice</a>.</p>
+ </div>
+</section>
+
+<section class="ap-more" aria-label="Methodology, citations, and downloads">
+ <p class="ap-more-note">Free forever with no ads or accounts &mdash; keeping scholarly disagreements, gaps in the record, and hard history intact.</p>
+ <nav class="ap-more-links" aria-label="Further reading">
+  <a href="${base}methodology/">Methodology, gaps &amp; hard history →</a>
+  <a href="${app}/sites/sources-attributions.html">Citations &amp; source register ↗</a>
+  <a href="${base}downloads/">Downloads, self-hosting &amp; licenses →</a>
+  <a href="${app}/#dives">Deep Dives &amp; Origin Stories ↗</a>
+  <a href="https://tripofisch.com/fish/alaska-blackfish/">About the Alaska Blackfish →</a>
+ </nav>
+</section>
+</main>${siteFooter}<script src="./world-site.js" defer></script></body></html>
+`;
+}
+
+function renderMethodologyPage(summary:WorldSummary):string{
+ return `<!doctype html><html lang="en"><head>${sharedHead}<meta name="description" content="How The Spread of Peoples handles primary literature, chronological debates, attestation gaps, hard history, climate datasets, and research ethics."><meta name="robots" content="index,follow"><title>Methodology, Gaps &amp; Hard History · The Spread of Peoples | TripoFisch</title><link rel="canonical" href="https://tripofisch.com${base}methodology/">${subpageStyles}</head><body>${siteHeader}<main id="main"><a class="back" href="${base}">← The Spread of Peoples</a>
+<article class="ap-doc">
+ <span class="eyebrow">Editorial Standards &amp; Research Integrity</span>
+ <h1>How It’s Built, Sources &amp; Hard History<span class="dot">.</span></h1>
+ <p class="ap-doc-lede"><strong>The Spread of Peoples</strong> (${count(summary.records)} canonical evidence records across ${count(summary.references)} unique references) is built to show what primary literature supports, where scholars disagree, and where the surviving record goes quiet.</p>
+
+ <section class="ap-doc-section" id="citations-and-debates">
+  <h2>1. Primary literature &amp; scholarly disagreements</h2>
+  <p>Every map marker, route, and phase links to primary DOIs or archival sources with explicit access notes. Contested chronologies stay visibly flagged with red and gold map rims rather than being flattened into a single consensus date &mdash; including pre-Clovis vs. Clovis sites (White Sands, Bluefish Caves, Monte Verde, Pedra Furada), early African hominin interpretations, ancient DNA admixture timing, and linguistic dispersals.</p>
+  <p class="ap-doc-links"><a href="${app}/sites/sources-attributions.html">Full Source Register ↗</a> · <a href="${app}/docs/coverage-audit.html">Coverage audit ↗</a></p>
  </section>
-</div>
-</main><footer><a href="https://tripofisch.com/">TripoFisch</a><span>© 2026 TripoFisch</span><span class="privacy-disclosure">Cloudflare usage &amp; performance analytics · <a href="https://tripofisch.com/privacy/">Privacy</a></span></footer><script src="./world-site.js" defer></script></body></html>
+
+ <section class="ap-doc-section" id="gaps-and-guardrails">
+  <h2>2. Attestation gaps, undated finds &amp; map guardrails</h2>
+  <ul>
+   <li><strong>Attestation gaps &amp; <code>?</code> dates:</strong> Earlier places dim into historical context rather than pretending peoples vanished; undated finds remain inspectable as gray <code>?</code> markers.</li>
+   <li><strong>Habitation vs. departure:</strong> Dated continuity and ending evidence mean different things &mdash; many dates only document activity at a particular place rather than total abandonment.</li>
+   <li><strong>Population evidence &amp; separation of fields:</strong> Cited town counts support sizing where available (with optional interpolation explicitly labeled). Culture colors never act as racial categories, ancient DNA never dictates spoken language, and author-supplied colonial <strong>AI generated facts</strong> rows stay segregated.</li>
+  </ul>
+  <p class="ap-doc-links"><a href="${app}/docs/map-marker-audit.html">Marker audit ↗</a> · <a href="${app}/docs/colonial-ai-registry.html">AI colonial registry ↗</a></p>
+ </section>
+
+ <section class="ap-doc-section" id="hard-history">
+  <h2>3. Unvarnished hard history &amp; the 1900 ceiling</h2>
+  <ul>
+   <li><strong>Pre-contact &amp; imperial conflicts:</strong> Warfare, fortifications, raiding, captives, and state coercion appear alongside trade, architecture, and cultural exchange.</li>
+   <li><strong>Colonial &amp; state violence:</strong> Epidemics, Indigenous and transatlantic slavery, missionization, rubber/guano/pearling peonage, massacres (such as Bloody Island), broken treaties, and forced removals remain part of the record.</li>
+   <li><strong>1900 CE display boundary:</strong> Ordinary regional maps display through 1900 CE (a display cutoff, not an endpoint), while underlying records preserve their original dates and the separate Hawaiʻi statehood story continues through 1959.</li>
+  </ul>
+ </section>
+
+ <section class="ap-doc-section" id="climate-and-hazards">
+  <h2>4. Climate, glacial sheets &amp; physical hazards</h2>
+  <p>Environmental overlays draw from North American deglacial ice-sheet snapshots (Dalton et al. <em>NADI-1</em>), Gergis &amp; Fowler ENSO reconstructions, Smithsonian Holocene eruptions, NOAA/NCEI earthquake and tsunami catalogs, and Natural Earth basemaps. Modern schematic current and trade-wind arrows add oceanic context without inventing ancient coastlines, and a volcano or quake near a site <strong>never</strong> implies unproven causation.</p>
+  <p class="ap-doc-links"><a href="${app}/#physical">Physical &amp; hazard catalog ↗</a></p>
+ </section>
+
+ <section class="ap-doc-section" id="ethics-and-authorship">
+  <h2>5. Research ethics, Consensus &amp; AI authorship</h2>
+  <p><strong>${consensusResearch.deepRuns}+</strong> Consensus Deep Research runs and <strong>${consensusResearch.citedPaperMatches}</strong> cited paper matches helped locate primary literature behind this atlas. Full Consensus reviews remain private to respect platform terms; public atlas summaries and deep dives are independently authored (mostly with AI assistance) and verified against linked primary sources. Citations never imply endorsement by cited scholars, Indigenous communities, or research platforms.</p>
+  <p class="ap-doc-links"><a href="${app}/CONTRIBUTING.md">Submit a correction ↗</a> · <a href="${app}/docs/reuse-and-contributing.html">Reuse &amp; Consensus policy ↗</a></p>
+ </section>
+
+ <nav class="ap-subnav" aria-label="Related pages">
+  <a href="${base}">← Back to the World Globe</a>
+  <a href="${app}/sites/sources-attributions.html">Citations &amp; source register ↗</a>
+  <a href="${base}downloads/">Downloads, self-hosting &amp; licenses →</a>
+ </nav>
+</article>
+</main>${siteFooter}</body></html>
+`;
+}
+
+function renderDownloadsPage(summary:WorldSummary):string{
+ return `<!doctype html><html lang="en"><head>${sharedHead}<meta name="description" content="Download the self-hostable Spread of Peoples bundle, SQLite database, researched Excel workbooks, open licenses, and local research privacy notice."><meta name="robots" content="index,follow"><title>Downloads, Self-Hosting &amp; Licenses · The Spread of Peoples | TripoFisch</title><link rel="canonical" href="https://tripofisch.com${base}downloads/">${subpageStyles}</head><body>${siteHeader}<main id="main"><a class="back" href="${base}">← The Spread of Peoples</a>
+<article class="ap-doc">
+ <span class="eyebrow">Open Code, Data &amp; Classroom Reuse</span>
+ <h1>Downloads, Self-Hosting &amp; Licenses<span class="dot">.</span></h1>
+ <p class="ap-doc-lede">The Spread of Peoples is and will remain free with zero ads, paywalls, or accounts. The full source tree, researched Excel workbooks, SQLite database, and self-host bundle live directly on GitHub.</p>
+
+ <section class="ap-doc-section" id="self-host-bundle">
+  <h2>1. Self-host bundle &amp; source code (${esc(summary.version)})</h2>
+  <p>Rather than maintaining separate version-pinned file mirrors here, every release artifact ships together on GitHub with SHA-256 checksums:</p>
+  <ul>
+   <li><strong>Self-host bundle:</strong> Frontend web app, Python API server, SQLite database (<code>atlas.sqlite3</code>), license notices, and HTTP setup instructions.</li>
+   <li><strong>Workbooks &amp; schemas:</strong> Researched Excel workbook (XLSX), blank contributor import template, and JSON datasets in the latest GitHub Release.</li>
+  </ul>
+  <p class="ap-doc-links"><a class="ap-btn-primary" href="https://github.com/gavinfischer-keenan/americaspeoples/releases/latest">Latest GitHub Release (ZIP, XLSX &amp; SHA-256) ↗</a> <a class="ap-btn-secondary" href="https://github.com/gavinfischer-keenan/americaspeoples">Source code on GitHub ↗</a></p>
+  <p class="ap-doc-links"><a href="${app}/docs/bulk-import-guide.html">Contribution format &amp; bulk import guide ↗</a></p>
+ </section>
+
+ <section class="ap-doc-section" id="licenses">
+  <h2>2. Free education &amp; reuse licenses</h2>
+  <p>Classroom sharing, translations, and scholarly corrections are encouraged:</p>
+  <ul>
+   <li><strong>Software:</strong> Original application code is licensed under <strong>PolyForm Noncommercial 1.0.0</strong>.</li>
+   <li><strong>Original prose &amp; curated data:</strong> Original educational summaries and copyrightable curated datasets are licensed under <strong>CC BY-NC-SA 4.0</strong>.</li>
+   <li><strong>Third-party materials:</strong> External datasets, basemaps, and photographs retain their own respective terms and attributions.</li>
+  </ul>
+  <p class="ap-doc-links"><a href="${app}/LICENSE.md">Full license scope ↗</a> · <a href="${app}/docs/reuse-and-contributing.html">Reuse guide ↗</a></p>
+ </section>
+
+ <section class="ap-doc-section" id="privacy">
+  <h2>3. Local research privacy</h2>
+  <p>Private spreadsheet imports, personal research notes, drafts, and local edits stay inside your browser’s local storage and are never uploaded (use JSON export to back up drafts). Ordinary server requests fetch public atlas records and search queries, and TripoFisch pages use Cloudflare usage and performance analytics &mdash; <a href="https://tripofisch.com/privacy/">read our privacy notice</a>.</p>
+ </section>
+
+ <nav class="ap-subnav" aria-label="Related pages">
+  <a href="${base}">← Back to the World Globe</a>
+  <a href="${base}methodology/">Methodology, gaps &amp; hard history →</a>
+  <a href="${app}/sites/sources-attributions.html">Citations &amp; source register ↗</a>
+ </nav>
+</article>
+</main>${siteFooter}</body></html>
 `;
 }
 
 export function renderWorldWebsite(summary:WorldSummary):Map<string,string>{
  const output=new Map<string,string>();
  output.set('index.html',renderLandingPage(summary));
+ output.set('methodology/index.html',renderMethodologyPage(summary));
+ output.set('downloads/index.html',renderDownloadsPage(summary));
  for(const r of summary.regions){
   output.set(`${r.id}/index.html`,renderRegionRedirect(r,summary));
  }
