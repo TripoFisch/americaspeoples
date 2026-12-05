@@ -2,6 +2,15 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.40.0 — December 5, 2026
+
+Upgrades interactive map zoom depth and adds live public topographic & shaded-relief terrain tiles across every regional and world map:
+
+- **Public topographic & shaded-relief tile layer (`src/topo-tiles.ts`, `src/map.ts`, `src/world-page.ts`):** Zooming in past continental scale seamlessly streams high-resolution public terrain tiles aligned to the existing equirectangular maps—combining **USGS National Map `USGSTopo` & 3DEP Shaded Relief** (Public Domain, up to `z=15` in the US/Alaska/Hawaiʻi), **OpenTopoMap** (`CC BY-SA 3.0`, worldwide contour/relief up to `z=15`), and **Esri World Shaded Relief** (pure road-free terrain hillshade up to `z=13`)—with a 1-click **Topo | Relief | Offline** terrain switcher in the map controls and live attribution updates.
+- **Deeper, smoother zoom across all maps (`src/map.ts`, `src/world-page.ts`):** Raises zoom depth on `#origins`, Africa, Asia, and study movies from `8×` to **`512×`** with pointer-centered wheel zoom and double-click zoom, and increases `+`/`−` button zoom steps to `1.8×` across all interactive maps.
+- **CSP alignment (`index.html`, `server/app.py`):** Allows `img-src` from the three public terrain tile hosts (`basemap.nationalmap.gov`, `tile.opentopomap.org`, `server.arcgisonline.com`).
+- **3D viewer reliability (`src/site-3d-viewer.ts`, `scripts/site-3d-build.ts`):** Fixes WebGL context-loss `Unknown shader compile error` on reload/retry by mounting a fresh `<canvas>` per load, adds WebGL2→WebGL1 fallback plus an automatic 2D Canvas software-3D fallback when WebGL is blocked/lost, and properly hides `.site-3d-toolbar` when unloaded.
+
 ## 0.39.0 — December 5, 2026
 
 Cleans up the front-page navigation, Origin Stories explorer, Branching Human Family Tree, guide map pop-ups, and global parity across all five world regions:

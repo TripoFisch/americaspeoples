@@ -51,11 +51,21 @@ export async function browserFixture(options = {}) {
       assertPrivacy() {
         assert.deepEqual(errors, []);
         assert.ok(requests.length > 0);
+        const allowedPublicTileOrigins = [
+          "https://basemap.nationalmap.gov/",
+          "https://tile.opentopomap.org/",
+          "https://server.arcgisonline.com/",
+        ];
         assert.ok(
           requests.every(
-            (r) => r.url.startsWith(origin + "/") && r.method === "GET",
+            (r) =>
+              r.method === "GET" &&
+              (r.url.startsWith(origin + "/") ||
+                allowedPublicTileOrigins.some((prefix) =>
+                  r.url.startsWith(prefix),
+                )),
           ),
-          "Only same-origin public GETs are allowed; suggestions stay local",
+          "Only same-origin public GETs (and read-only public terrain tile GETs) are allowed; suggestions stay local",
         );
         assert.ok(
           requests.some((r) => new URL(r.url).pathname === "/api/manifest"),

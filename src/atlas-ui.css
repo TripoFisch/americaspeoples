@@ -451,6 +451,42 @@ body.atlas-preview-page #app {
   border-color: var(--forest-600);
 }
 
+.map-terrain-switcher {
+  display: inline-flex;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid var(--slate-400);
+  background: #10171ae8;
+}
+
+.map-controls .map-terrain-switcher button,
+.family-map-controls .map-terrain-switcher button {
+  border: 0;
+  border-right: 1px solid var(--slate-600);
+  border-radius: 0;
+  padding: 5px 8px;
+  font-size: 11.5px;
+  font-weight: 650;
+  min-width: 0;
+  min-height: 0;
+}
+
+.map-controls .map-terrain-switcher button:last-child,
+.family-map-controls .map-terrain-switcher button:last-child {
+  border-right: 0;
+}
+
+.map-controls .map-terrain-switcher button[aria-pressed="true"],
+.family-map-controls .map-terrain-switcher button[aria-pressed="true"] {
+  background: var(--forest-500);
+  color: var(--night);
+  font-weight: 700;
+}
+
+.map-canvas.topo-active .land {
+  stroke-opacity: 0.35;
+}
+
 .map-canvas[data-projection="globe"] > svg {
   background: radial-gradient(circle at 50% 45%, var(--slate-700) 0%, var(--night) 100%);
 }

@@ -2076,8 +2076,15 @@ body.world-surface .world-top :focus-visible {
   top: 12px;
   right: 14px;
   display: flex;
+  flex-direction: column;
+  align-items: flex-end;
   gap: 6px;
   z-index: 4;
+}
+
+.family-map-zoom-row {
+  display: flex;
+  gap: 6px;
 }
 
 .family-map-controls button {

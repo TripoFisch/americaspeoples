@@ -351,20 +351,124 @@ function parseGLB(buffer: ArrayBuffer): ParsedGLB {
   return { primitives, images, boundsMin, boundsMax };
 }
 
+interface SceneRenderer {
+  render(mvp: Float32Array, width: number, height: number): void;
+  dispose(): void;
+  readonly modeLabel: string;
+}
+
 function compileShader(gl: WebGLRenderingContext, type: number, source: string): WebGLShader {
+  if (gl.isContextLost()) throw new Error('WebGL context lost.');
   const shader = gl.createShader(type);
   if (!shader) throw new Error('Could not allocate WebGL shader.');
-  gl.shaderSource(shader, source);
+  gl.shaderSource(shader, source.trim());
   gl.compileShader(shader);
   if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
-    const info = gl.getShaderInfoLog(shader) || 'Unknown shader compile error';
+    const info = gl.getShaderInfoLog(shader) || (gl.isContextLost() ? 'WebGL context lost during compile' : 'Shader compile failed');
     gl.deleteShader(shader);
     throw new Error(info);
   }
   return shader;
 }
 
-class GLSceneRenderer {
+/** Pure 2D Canvas painter's-algorithm fallback when WebGL is blocked or unavailable. */
+class SoftwareSceneRenderer implements SceneRenderer {
+  readonly modeLabel = 'software 3D';
+  private ctx: CanvasRenderingContext2D;
+  private tris: {
+    x0: number; y0: number; z0: number;
+    x1: number; y1: number; z1: number;
+    x2: number; y2: number; z2: number;
+    r: number; g: number; b: number;
+  }[] = [];
+
+  constructor(canvas: HTMLCanvasElement, parsed: ParsedGLB) {
+    const ctx = canvas.getContext('2d');
+    if (!ctx) throw new Error('2D canvas fallback unavailable.');
+    this.ctx = ctx;
+    const sunX = 0.54, sunY = 0.77, sunZ = 0.30;
+    const fillX = -0.50, fillY = 0.44, fillZ = -0.75;
+    let totalTris = 0;
+    for (const p of parsed.primitives) {
+      totalTris += p.indices ? Math.floor(p.indices.length / 3) : Math.floor(p.positions.length / 9);
+    }
+    const stride = Math.max(1, Math.ceil(totalTris / 100000));
+    for (const p of parsed.primitives) {
+      const count = p.indices ? Math.floor(p.indices.length / 3) : Math.floor(p.positions.length / 9);
+      const [br, bg, bb] = p.baseColor;
+      for (let t = 0; t < count; t += stride) {
+        const i0 = p.indices ? p.indices[t * 3] : t * 3;
+        const i1 = p.indices ? p.indices[t * 3 + 1] : t * 3 + 1;
+        const i2 = p.indices ? p.indices[t * 3 + 2] : t * 3 + 2;
+        const nx = (p.normals[i0 * 3] + p.normals[i1 * 3] + p.normals[i2 * 3]) / 3;
+        const ny = (p.normals[i0 * 3 + 1] + p.normals[i1 * 3 + 1] + p.normals[i2 * 3 + 1]) / 3;
+        const nz = (p.normals[i0 * 3 + 2] + p.normals[i1 * 3 + 2] + p.normals[i2 * 3 + 2]) / 3;
+        const nlen = Math.hypot(nx, ny, nz) || 1;
+        const diff =
+          Math.max(0, (nx * sunX + ny * sunY + nz * sunZ) / nlen) * 0.72 +
+          Math.max(0, (nx * fillX + ny * fillY + nz * fillZ) / nlen) * 0.16 +
+          0.28;
+        const cr = p.colors ? (p.colors[i0 * 3] + p.colors[i1 * 3] + p.colors[i2 * 3]) / 3 : 1;
+        const cg = p.colors ? (p.colors[i0 * 3 + 1] + p.colors[i1 * 3 + 1] + p.colors[i2 * 3 + 1]) / 3 : 1;
+        const cb = p.colors ? (p.colors[i0 * 3 + 2] + p.colors[i1 * 3 + 2] + p.colors[i2 * 3 + 2]) / 3 : 1;
+        this.tris.push({
+          x0: p.positions[i0 * 3], y0: p.positions[i0 * 3 + 1], z0: p.positions[i0 * 3 + 2],
+          x1: p.positions[i1 * 3], y1: p.positions[i1 * 3 + 1], z1: p.positions[i1 * 3 + 2],
+          x2: p.positions[i2 * 3], y2: p.positions[i2 * 3 + 1], z2: p.positions[i2 * 3 + 2],
+          r: Math.min(255, Math.round(br * cr * diff * 255)),
+          g: Math.min(255, Math.round(bg * cg * diff * 255)),
+          b: Math.min(255, Math.round(bb * cb * diff * 255)),
+        });
+      }
+    }
+  }
+
+  render(mvp: Float32Array, width: number, height: number): void {
+    const ctx = this.ctx;
+    ctx.fillStyle = '#E3E8EB';
+    ctx.fillRect(0, 0, width, height);
+    const projected: { sx0: number; sy0: number; sx1: number; sy1: number; sx2: number; sy2: number; depth: number; r: number; g: number; b: number }[] = [];
+    const halfW = width * 0.5;
+    const halfH = height * 0.5;
+    for (const t of this.tris) {
+      const w0 = mvp[3] * t.x0 + mvp[7] * t.y0 + mvp[11] * t.z0 + mvp[15];
+      const w1 = mvp[3] * t.x1 + mvp[7] * t.y1 + mvp[11] * t.z1 + mvp[15];
+      const w2 = mvp[3] * t.x2 + mvp[7] * t.y2 + mvp[11] * t.z2 + mvp[15];
+      if (w0 <= 0.1 || w1 <= 0.1 || w2 <= 0.1) continue;
+      const sx0 = ((mvp[0] * t.x0 + mvp[4] * t.y0 + mvp[8] * t.z0 + mvp[12]) / w0 + 1) * halfW;
+      const sy0 = (1 - (mvp[1] * t.x0 + mvp[5] * t.y0 + mvp[9] * t.z0 + mvp[13]) / w0) * halfH;
+      const sx1 = ((mvp[0] * t.x1 + mvp[4] * t.y1 + mvp[8] * t.z1 + mvp[12]) / w1 + 1) * halfW;
+      const sy1 = (1 - (mvp[1] * t.x1 + mvp[5] * t.y1 + mvp[9] * t.z1 + mvp[13]) / w1) * halfH;
+      const sx2 = ((mvp[0] * t.x2 + mvp[4] * t.y2 + mvp[8] * t.z2 + mvp[12]) / w2 + 1) * halfW;
+      const sy2 = (1 - (mvp[1] * t.x2 + mvp[5] * t.y2 + mvp[9] * t.z2 + mvp[13]) / w2) * halfH;
+      // Back-face cull in screen space (canvas Y points down, CCW front faces have negative cross)
+      if ((sx1 - sx0) * (sy2 - sy0) - (sy1 - sy0) * (sx2 - sx0) > 0) continue;
+      if (Math.max(sx0, sx1, sx2) < 0 || Math.min(sx0, sx1, sx2) > width || Math.max(sy0, sy1, sy2) < 0 || Math.min(sy0, sy1, sy2) > height) continue;
+      projected.push({ sx0, sy0, sx1, sy1, sx2, sy2, depth: (w0 + w1 + w2) / 3, r: t.r, g: t.g, b: t.b });
+    }
+    projected.sort((a, b) => b.depth - a.depth);
+    ctx.lineWidth = 0.75;
+    for (const p of projected) {
+      const col = `rgb(${p.r},${p.g},${p.b})`;
+      ctx.fillStyle = col;
+      ctx.strokeStyle = col;
+      ctx.beginPath();
+      ctx.moveTo(p.sx0, p.sy0);
+      ctx.lineTo(p.sx1, p.sy1);
+      ctx.lineTo(p.sx2, p.sy2);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    }
+  }
+
+  dispose(): void {
+    this.tris = [];
+  }
+}
+
+class GLSceneRenderer implements SceneRenderer {
+  readonly modeLabel = 'WebGL';
   private gl: WebGLRenderingContext;
   private program: WebGLProgram;
   private buffers: WebGLBuffer[] = [];
@@ -392,52 +496,68 @@ class GLSceneRenderer {
   private isWebGL2 = false;
 
   constructor(canvas: HTMLCanvasElement, parsed: ParsedGLB) {
-    const gl2 = canvas.getContext('webgl2', { antialias: true, alpha: false });
-    const gl = gl2 || canvas.getContext('webgl', { antialias: true, alpha: false });
+    const attempts: [string, WebGLContextAttributes][] = [
+      ['webgl2', { antialias: true, alpha: false }],
+      ['webgl', { antialias: true, alpha: false }],
+      ['webgl', { antialias: false, alpha: false }],
+    ];
+    let gl: WebGLRenderingContext | null = null;
+    let isGl2 = false;
+    for (const [kind, attrs] of attempts) {
+      const ctx = canvas.getContext(kind, attrs) as WebGLRenderingContext | null;
+      if (ctx && !ctx.isContextLost()) {
+        gl = ctx;
+        isGl2 = kind === 'webgl2';
+        break;
+      }
+    }
     if (!gl) throw new Error('WebGL is unavailable in this browser.');
     this.gl = gl;
-    this.isWebGL2 = Boolean(gl2);
+    this.isWebGL2 = isGl2;
     if (!this.isWebGL2) {
       this.uintExt = gl.getExtension('OES_element_index_uint');
     }
 
     const vsSrc = `
-      attribute vec3 aPos;
-      attribute vec3 aNorm;
-      attribute vec3 aCol;
-      attribute vec2 aUV;
-      uniform mat4 uMVP;
-      uniform float uHasColor;
-      varying vec3 vNorm;
-      varying vec3 vCol;
-      varying vec2 vUV;
-      void main() {
-        gl_Position = uMVP * vec4(aPos, 1.0);
-        vNorm = aNorm;
-        vCol = uHasColor > 0.5 ? aCol : vec3(1.0);
-        vUV = aUV;
-      }
-    `;
+precision highp float;
+attribute vec3 aPos;
+attribute vec3 aNorm;
+attribute vec3 aCol;
+attribute vec2 aUV;
+uniform mat4 uMVP;
+uniform float uHasColor;
+varying vec3 vNorm;
+varying vec3 vCol;
+varying vec2 vUV;
+void main() {
+  gl_Position = uMVP * vec4(aPos, 1.0);
+  vNorm = aNorm;
+  vCol = uHasColor > 0.5 ? aCol : vec3(1.0);
+  vUV = aUV;
+}`;
     const fsSrc = `
-      precision mediump float;
-      uniform vec4 uBaseColor;
-      uniform float uHasTex;
-      uniform sampler2D uTex;
-      varying vec3 vNorm;
-      varying vec3 vCol;
-      varying vec2 vUV;
-      void main() {
-        vec3 n = normalize(vNorm);
-        vec3 sun = normalize(vec3(0.55, 0.78, 0.30));
-        vec3 fill = normalize(vec3(-0.4, 0.35, -0.6));
-        float diff = max(dot(n, sun), 0.0) * 0.72 + max(dot(n, fill), 0.0) * 0.16 + 0.28;
-        vec3 albedo = uBaseColor.rgb * vCol;
-        if (uHasTex > 0.5) {
-          albedo *= texture2D(uTex, vUV).rgb;
-        }
-        gl_FragColor = vec4(albedo * diff, uBaseColor.a);
-      }
-    `;
+#ifdef GL_FRAGMENT_PRECISION_HIGH
+precision highp float;
+#else
+precision mediump float;
+#endif
+uniform vec4 uBaseColor;
+uniform float uHasTex;
+uniform sampler2D uTex;
+varying vec3 vNorm;
+varying vec3 vCol;
+varying vec2 vUV;
+void main() {
+  vec3 n = normalize(vNorm);
+  vec3 sun = normalize(vec3(0.55, 0.78, 0.30));
+  vec3 fill = normalize(vec3(-0.4, 0.35, -0.6));
+  float diff = max(dot(n, sun), 0.0) * 0.72 + max(dot(n, fill), 0.0) * 0.16 + 0.28;
+  vec3 albedo = uBaseColor.rgb * vCol;
+  if (uHasTex > 0.5) {
+    albedo *= texture2D(uTex, vUV).rgb;
+  }
+  gl_FragColor = vec4(albedo * diff, uBaseColor.a);
+}`;
     const vs = compileShader(gl, gl.VERTEX_SHADER, vsSrc);
     const fs = compileShader(gl, gl.FRAGMENT_SHADER, fsSrc);
     const prog = gl.createProgram();
@@ -607,14 +727,24 @@ function mount3DViewer(root: HTMLElement): void {
   const unloadBtn = root.querySelector<HTMLButtonElement>('[data-unload-3d]');
   const labelsBtn = root.querySelector<HTMLButtonElement>('[data-3d-action="labels"]');
   const toolbarEl = root.querySelector<HTMLElement>('[data-3d-toolbar]');
-  const canvas = root.querySelector<HTMLCanvasElement>('[data-3d-canvas]');
+  let canvas = root.querySelector<HTMLCanvasElement>('[data-3d-canvas]');
   const pinsEl = root.querySelector<HTMLElement>('[data-3d-pins]');
   if (!fallbackEl || !stageEl || !statusEl || !loadBtn || !cancelBtn || !unloadBtn || !toolbarEl || !canvas || !pinsEl) return;
 
   let controller: AbortController | null = null;
-  let renderer: GLSceneRenderer | null = null;
+  let renderer: SceneRenderer | null = null;
   let showLabels = true;
   let rafPending = false;
+
+  const freshCanvas = (): HTMLCanvasElement => {
+    const next = canvas!.cloneNode(false) as HTMLCanvasElement;
+    canvas!.replaceWith(next);
+    canvas = next;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.max(300, Math.round((stageEl.clientWidth || 800) * dpr));
+    canvas.height = Math.max(200, Math.round((stageEl.clientHeight || 500) * dpr));
+    return canvas;
+  };
 
   const dx = config.camera.position[0] - config.camera.target[0];
   const dy = config.camera.position[1] - config.camera.target[1];
@@ -655,7 +785,7 @@ function mount3DViewer(root: HTMLElement): void {
 
   const drawFrame = () => {
     rafPending = false;
-    if (!renderer || stageEl.hidden) return;
+    if (!renderer || !canvas || stageEl.hidden) return;
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     const cssW = Math.max(1, canvas.clientWidth);
     const cssH = Math.max(1, canvas.clientHeight);
@@ -764,13 +894,17 @@ function mount3DViewer(root: HTMLElement): void {
       updateCameraBounds(parsed);
       fallbackEl.hidden = true;
       stageEl.hidden = false;
-      renderer = new GLSceneRenderer(canvas, parsed);
+      try {
+        renderer = new GLSceneRenderer(freshCanvas(), parsed);
+      } catch {
+        renderer = new SoftwareSceneRenderer(freshCanvas(), parsed);
+      }
       toolbarEl.hidden = false;
       loadBtn.hidden = true;
       cancelBtn.hidden = true;
       unloadBtn.hidden = false;
       resetCamera();
-      statusEl.textContent = `Loaded ${config.title} (${formatMB(buffer.byteLength)}). Drag to orbit, scroll to zoom, Shift+drag to pan.`;
+      statusEl.textContent = `Loaded ${config.title} (${formatMB(buffer.byteLength)}, ${renderer.modeLabel}). Drag to orbit, scroll to zoom, Shift+drag to pan.`;
     } catch (err) {
       if ((err as Error).name === 'AbortError') {
         unloadModel('3D download cancelled. Showing static documentation photograph.');
@@ -818,7 +952,7 @@ function mount3DViewer(root: HTMLElement): void {
     }
   });
 
-  canvas.addEventListener('keydown', (event) => {
+  stageEl.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowLeft') { event.preventDefault(); yaw -= 0.18; scheduleDraw(); }
     if (event.key === 'ArrowRight') { event.preventDefault(); yaw += 0.18; scheduleDraw(); }
     if (event.key === 'ArrowUp') { event.preventDefault(); pitch = Math.min(1.48, pitch + 0.12); scheduleDraw(); }
@@ -837,14 +971,15 @@ function mount3DViewer(root: HTMLElement): void {
   let dragging = false;
   let panning = false;
   let lastX = 0, lastY = 0;
-  canvas.addEventListener('pointerdown', (event) => {
+  stageEl.addEventListener('pointerdown', (event) => {
+    if ((event.target as Element)?.closest('.site-3d-pin')) return;
     dragging = true;
     panning = event.button === 2 || event.shiftKey;
     lastX = event.clientX;
     lastY = event.clientY;
-    canvas.setPointerCapture(event.pointerId);
+    stageEl.setPointerCapture(event.pointerId);
   });
-  canvas.addEventListener('pointermove', (event) => {
+  stageEl.addEventListener('pointermove', (event) => {
     if (!dragging) return;
     const dxPx = event.clientX - lastX;
     const dyPx = event.clientY - lastY;
@@ -863,10 +998,10 @@ function mount3DViewer(root: HTMLElement): void {
     scheduleDraw();
   });
   const endDrag = () => { dragging = false; panning = false; };
-  canvas.addEventListener('pointerup', endDrag);
-  canvas.addEventListener('pointercancel', endDrag);
-  canvas.addEventListener('contextmenu', (event) => event.preventDefault());
-  canvas.addEventListener('wheel', (event) => {
+  stageEl.addEventListener('pointerup', endDrag);
+  stageEl.addEventListener('pointercancel', endDrag);
+  stageEl.addEventListener('contextmenu', (event) => event.preventDefault());
+  stageEl.addEventListener('wheel', (event) => {
     event.preventDefault();
     const factor = event.deltaY > 0 ? 1.12 : 0.89;
     radius = Math.max(minRadius, Math.min(maxRadius, radius * factor));

@@ -1,5 +1,6 @@
 import {changeCaption,densityGroups,placeChange,type DensityAnchor} from './map-density';
 import {terrainHTML,intersectsView,type ViewBounds} from './terrain';
+import {getSavedTerrainMode,saveTerrainMode,topoTilesForView,type TerrainBasemapMode} from './topo-tiles';
 import { mapProjection, globeProjection, projectPoint, DEFAULT_GLOBE_ROTATION, type MapScope } from "./map-projection";
 import { geoPath, geoGraticule10 } from "d3-geo";
 import { MapGeometry } from "./map-geometry";
@@ -37,6 +38,8 @@ export class MapView {
   readonly densityOptions: HTMLDetailsElement;
   private densityPreference:'compact'|'standard'|'detailed'='standard';
   private terrainKey="";
+  private topoKey="";
+  private terrainMode:TerrainBasemapMode=getSavedTerrainMode();
   private scope: MapScope = "americas";
   private globe = false;
   private globeRotation: [number, number, number] = [...DEFAULT_GLOBE_ROTATION];
@@ -76,7 +79,7 @@ export class MapView {
     this.element.dataset.scope = this.scope;
     this.element.dataset.projection = "flat";
     const path = geoPath(this.projection);
-    this.element.innerHTML = `<svg viewBox="0 0 1000 800" role="img" aria-label="Interactive world and regional evidence map. Use the visible records list for keyboard access to evidence." tabindex="0"><defs><radialGradient id="explore-globe-sea"><stop offset="0%" stop-color="#354047"/><stop offset="100%" stop-color="#10171A"/></radialGradient><pattern id="population-unknown" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V5" stroke="#fff" stroke-width="1.8" opacity=".8"/></pattern><radialGradient id="reach-fade"><stop offset="0%" stop-color="white" stop-opacity=".35"/><stop offset="40%" stop-color="white" stop-opacity=".22"/><stop offset="100%" stop-color="white" stop-opacity="0"/></radialGradient><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#e5c78c"/></marker></defs><g class="world"><path class="globe-sphere" d=""/><path class="graticule" d="${path(geoGraticule10())}"/><path class="land" d="${path(land)}"/><clipPath id="terrain-land-clip"><path class="terrain-land-mask" d="${path(land)}"/></clipPath><g class="terrain" clip-path="url(#terrain-land-clip)" aria-hidden="true"></g><g class="map-labels">${this.labels()}</g><g class="features"></g></g></svg><div class="map-controls"><details class="map-density-options"><summary>Map detail</summary><label>Place grouping<select aria-label="Place grouping"><option value="compact">Compact</option><option value="standard" selected>Standard</option><option value="detailed">Detailed</option></select></label></details><div class="map-controls-row"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="reset" aria-label="Reset map view">Reset map</button></div><button type="button" class="globe-toggle-btn" data-projection-toggle aria-pressed="false" hidden>Show as globe</button></div><div class="map-caption">Modern coastlines · Natural Earth + USGS 3DEP · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap · ODbL</a></div>`;
+    this.element.innerHTML = `<svg viewBox="0 0 1000 800" role="img" aria-label="Interactive world and regional evidence map. Use the visible records list for keyboard access to evidence." tabindex="0"><defs><radialGradient id="explore-globe-sea"><stop offset="0%" stop-color="#354047"/><stop offset="100%" stop-color="#10171A"/></radialGradient><pattern id="population-unknown" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V5" stroke="#fff" stroke-width="1.8" opacity=".8"/></pattern><radialGradient id="reach-fade"><stop offset="0%" stop-color="white" stop-opacity=".35"/><stop offset="40%" stop-color="white" stop-opacity=".22"/><stop offset="100%" stop-color="white" stop-opacity="0"/></radialGradient><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#e5c78c"/></marker></defs><g class="world"><path class="globe-sphere" d=""/><path class="graticule" d="${path(geoGraticule10())}"/><path class="land" d="${path(land)}"/><clipPath id="terrain-land-clip"><path class="terrain-land-mask" d="${path(land)}"/></clipPath><g class="terrain" clip-path="url(#terrain-land-clip)" aria-hidden="true"></g><g class="topo-tiles" aria-hidden="true"></g><g class="map-labels">${this.labels()}</g><g class="features"></g></g></svg><div class="map-controls"><details class="map-density-options"><summary>Map detail</summary><label>Place grouping<select aria-label="Place grouping"><option value="compact">Compact</option><option value="standard" selected>Standard</option><option value="detailed">Detailed</option></select></label></details><div class="map-controls-row"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="reset" aria-label="Reset map view">Reset map</button></div><div class="map-terrain-switcher" role="group" aria-label="Terrain basemap style"><button type="button" data-terrain-mode="topo" aria-pressed="${this.terrainMode==='topo'}">Topo</button><button type="button" data-terrain-mode="relief" aria-pressed="${this.terrainMode==='relief'}">Relief</button><button type="button" data-terrain-mode="classic" aria-pressed="${this.terrainMode==='classic'}">Offline</button></div><button type="button" class="globe-toggle-btn" data-projection-toggle aria-pressed="false" hidden>Show as globe</button></div><div class="map-caption">Modern coastlines · Natural Earth + USGS 3DEP · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap · ODbL</a></div>`;
     const svg = $<SVGSVGElement>("svg", this.element);
     $('defs',this.element).insertAdjacentHTML('beforeend',[['migration','#FA742A'],['exchange','#84BEC4'],['forced','#D4501E']].map(([kind,color])=>`<marker id="corridor-${kind}" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="3.4" markerHeight="3.4" orient="auto-start-reverse"><path d="M1,1L11,6L1,11L3,6Z" fill="${color}" stroke="#10171A" stroke-width="1.1" stroke-linejoin="round"/></marker>`).join(''));
     svg.setAttribute('role','group');
@@ -240,10 +243,28 @@ export class MapView {
       e.preventDefault();
       this.transform();
     });
+    svg.addEventListener("dblclick", (e) => {
+      if ((e.target as Element)?.closest("[data-point],[data-overlay],[data-context]")) return;
+      e.preventDefault();
+      this.zoom(2, this.clientPoint(e.clientX, e.clientY));
+    });
     this.element.addEventListener("click", (e) => {
       const target = (e.target as Element).closest<HTMLElement>(
-        "[data-projection-toggle],[data-zoom],[data-point],[data-overlay],[data-context]",
+        "[data-projection-toggle],[data-terrain-mode],[data-zoom],[data-point],[data-overlay],[data-context]",
       );
+      if (target?.dataset.terrainMode) {
+        const nextMode = target.dataset.terrainMode as TerrainBasemapMode;
+        if (nextMode === "topo" || nextMode === "relief" || nextMode === "classic") {
+          this.terrainMode = nextMode;
+          saveTerrainMode(nextMode);
+          for (const btn of this.element.querySelectorAll<HTMLButtonElement>("[data-terrain-mode]")) {
+            btn.setAttribute("aria-pressed", String(btn.dataset.terrainMode === nextMode));
+          }
+          this.topoKey = "__dirty__";
+          this.draw();
+        }
+        return;
+      }
       if (target?.hasAttribute("data-projection-toggle")) {
         e.preventDefault();
         this.setGlobe(!this.globe);
@@ -251,7 +272,7 @@ export class MapView {
         if (target.dataset.zoom === "reset") {
           if (this.onResetView) this.onResetView();
           else this.resetView();
-        } else this.zoom(target.dataset.zoom === "in" ? 1.35 : 1 / 1.35);
+        } else this.zoom(target.dataset.zoom === "in" ? 1.8 : 1 / 1.8);
       } else if (!moved&&svg.contains(e.target as Node)) {
         if(target?.hasAttribute('data-density-group')||target?.hasAttribute('data-route-endpoint')){
           // A crowded marker must not make a route or area passing beneath it unselectable.
@@ -637,6 +658,17 @@ export class MapView {
     this.element.classList.toggle('local-detail',this.scale>=80);
     const viewport=this.viewBounds(),terrain=this.globe?"":terrainHTML(this.projection,this.scale,viewport);
     if(this.terrainKey!==terrain){$(".terrain",this.element).innerHTML=terrain;this.terrainKey=terrain;}
+    const topo=this.globe?{key:"globe:off",html:"",active:false,attribution:"Modern coastlines · Natural Earth + USGS 3DEP"}:topoTilesForView(this.projection,this.scale,viewport,this.terrainMode,this.viewportFit());
+    if(this.topoKey!==topo.key){
+      $(".topo-tiles",this.element).innerHTML=topo.html;
+      this.topoKey=topo.key;
+      this.element.classList.toggle("topo-active",topo.active);
+      const cap=this.element.querySelector<HTMLElement>(".map-caption");
+      if(cap){
+        const baseAttr = topo.attribution.replace(/\s*·\s*© OpenStreetMap$/, "");
+        cap.innerHTML=`${esc(baseAttr)} · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap · ODbL</a>`;
+      }
+    }
     const focusedElement=document.activeElement instanceof SVGElement&&this.element.contains(document.activeElement)?document.activeElement:null;
     const focused=focusedElement?.dataset.mapTip;
     const focusedRows=focusedElement?this.featureRows(focusedElement):[];
