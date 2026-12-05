@@ -200,16 +200,34 @@
   font-size: 13px;
   color: #5a7176;
 }
+.world-stage {
+  display: grid;
+  grid-template-columns: minmax(230px, 276px) minmax(0, 1fr) minmax(230px, 276px);
+  gap: 12px;
+  align-items: stretch;
+  margin-top: 10px;
+}
+.world-region-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+}
 .world-globe {
-  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
   overflow: hidden;
   background: radial-gradient(ellipse at 50% 50%, #1c3d4e, #0b1d2c);
   border: 1px solid #284655;
+  min-height: 360px;
 }
 .world-globe svg {
   display: block;
   width: 100%;
-  max-height: 640px;
+  height: auto;
+  max-height: 480px;
   touch-action: none;
   cursor: grab;
 }
@@ -276,48 +294,62 @@
 .world-region-card {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 15px;
-  background: white;
-  border: 1px solid #c9dadd;
-  border-radius: 9px;
+  gap: 5px;
+  padding: 11px 12px;
+  background: var(--mist);
+  border: 1px solid var(--slate-400);
+  border-left: 4px solid var(--region-accent, var(--forest-600));
+  border-radius: 8px;
   text-decoration: none !important;
+  color: var(--night);
   font-size: 12px;
-  line-height: 1.4;
+  line-height: 1.38;
+  transition: background 0.14s ease, border-color 0.14s ease;
 }
 .world-region-card:hover {
-  border-color: #167f83;
-  background: #f7ffff;
+  border-color: var(--forest-600);
+  background: var(--forest-100);
+}
+.world-region-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
 }
 .world-region-title {
-  font-size: 18px;
+  font-size: 15.5px;
   font-weight: 700;
   color: var(--night);
+  line-height: 1.2;
+}
+.world-region-arrow {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--forest-800);
+  flex-shrink: 0;
 }
 .world-region-stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-  margin: 6px 0;
-  padding: 8px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin: 2px 0;
+  padding: 5px 8px;
   background: var(--slate-100);
   border: 1px solid var(--slate-300);
-  border-radius: 6px;
+  border-radius: 5px;
+  font-size: 11px;
+  color: var(--slate-600);
 }
 .world-region-stats strong {
-  display: block;
-  font-size: 15px;
+  font-size: 12px;
   line-height: 1.15;
   color: var(--night);
 }
-.world-region-stats span {
-  display: block;
-  font-size: 10.5px;
-  color: var(--slate-600);
-}
 .world-region-date {
-  margin-top: 4px;
-  color: var(--night);
+  margin-top: 1px;
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--slate-600);
 }
 .world-region-action {
   margin-top: auto;
@@ -326,23 +358,121 @@
   color: var(--forest-800);
   font-size: 12px;
 }
-.world-dives-note {
+.world-coverage {
+  font-size: 11.5px;
+  line-height: 1.38;
+  color: var(--slate-700);
+}
+.world-dives-note.world-stories-strip {
   margin: 14px 0 6px;
-  font-size: 13px !important;
+  padding: 13px 15px;
+  background: var(--slate-100);
+  border: 1px solid var(--slate-400);
+  border-radius: 9px;
+}
+.world-stories-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.world-stories-head .world-kicker {
+  margin: 0 0 2px;
+}
+.world-stories-head h3 {
+  margin: 0;
+  font-size: 17px;
+  letter-spacing: -0.02em;
   color: var(--night);
 }
-.world-coverage {
-  font-size: 11px;
-  color: var(--forest-800);
+.world-stories-all {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 6px;
+  background: var(--forest-500);
+  color: var(--night) !important;
+  border: 1px solid var(--forest-800);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+.world-stories-all:hover {
+  background: var(--forest-300);
+}
+.world-stories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.world-story-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 10px 12px;
+  background: var(--mist);
+  border: 1px solid var(--slate-300);
+  border-radius: 7px;
+}
+.world-story-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--forest-700);
+}
+.world-story-card h4 {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.25;
+  color: var(--night);
+}
+.world-story-card p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.42;
+  color: var(--slate-600);
+}
+.world-story-links {
+  margin-top: auto;
+  padding-top: 5px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.world-story-links a {
+  color: var(--forest-800) !important;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.world-story-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.world-atlas-foot {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 18px;
+  flex-wrap: wrap;
+  margin-top: 8px;
 }
 .world-stat-method {
   font-size: 12px;
-  margin: 16px 0;
+  margin: 0;
   color: var(--slate-600);
-  max-width: 1000px;
+  max-width: 920px;
 }
 .world-stat-method summary {
   cursor: pointer;
+}
+.world-atlas-foot .world-map-credit {
+  margin: 0;
 }
 .world-foundation-callout {
   margin-top: 38px;
@@ -766,6 +896,21 @@
 .world-surface .family-page {
   font-family: system-ui, sans-serif;
 }
+@media (max-width: 1120px) {
+  .world-stage {
+    grid-template-columns: 1fr 1fr;
+  }
+  .world-stage .world-globe {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+  .world-region-col {
+    justify-content: start;
+  }
+  .world-stories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 @media (max-width: 1000px) {
   .world-intro {
     gap: 25px;
@@ -841,14 +986,20 @@
     font-size: 11px;
     padding: 7px 9px;
   }
+  .world-stage {
+    grid-template-columns: 1fr;
+  }
+  .world-stories-grid {
+    grid-template-columns: 1fr;
+  }
   .world-globe svg {
     min-height: 290px;
   }
   .world-region-card {
-    padding: 14px 12px;
+    padding: 12px;
   }
   .world-region-title {
-    font-size: 16px;
+    font-size: 15.5px;
   }
   .world-foundation-callout {
     grid-template-columns: 1fr;
@@ -1335,16 +1486,23 @@ body.world-surface :focus-visible {
   outline-offset: 2px;
 }
 
-body.world-surface .world-provenance,
+body.world-surface .world-provenance {
+  background: var(--mist);
+  border: 1px solid var(--slate-400);
+  color: var(--night);
+}
+
 body.world-surface .world-region-card {
   background: var(--mist);
   border: 1px solid var(--slate-400);
+  border-left: 4px solid var(--region-accent, var(--forest-600));
   color: var(--night);
 }
 
 body.world-surface .world-region-card:hover {
   background: var(--forest-100);
   border-color: var(--forest-600);
+  border-left-color: var(--region-accent, var(--forest-600));
 }
 
 body.world-surface .world-region-action {

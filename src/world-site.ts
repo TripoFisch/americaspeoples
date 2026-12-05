@@ -18,6 +18,7 @@ fetch(root.dataset.summaryUrl ?? "./world-summary.json")
       guideHref: origin + "/sites/world-human-family.html",
       sourcesHref:
         origin + "/sites/sources-attributions.html#consensus-discovery",
+      appOrigin: origin,
       globeOnly: true,
     }),
   )

@@ -33,6 +33,7 @@ interface DatedWorldItem {
   sourceIds: string[];
 }
 export interface WorldEvidence extends DatedWorldItem {
+  canonicalRecordId?: string;
   kind: "fossil" | "archaeology" | "genetics" | "movement" | "historical";
   dateBasis: string;
   coordinates: [number, number];

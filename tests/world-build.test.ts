@@ -178,7 +178,7 @@ test("summary unions explicit DOI aliases and canonical record identities across
   );
   assert.match(
     summary.regions.find((r) => r.id === "africa")!.earliestLabel,
-    /7–6 Ma.*Oldest fossil locality/,
+    /7–6 million years ago.*Oldest fossil locality/,
   );
   assert.match(
     summary.regions.find((r) => r.id === "africa")!.earliestLabel,

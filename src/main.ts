@@ -2,6 +2,7 @@ import {sharedContextHTML} from './topic-context';
 import { recordsForView, retainCurrentSelection, canSelect, type AtlasMode } from "./atlas-view";
 import { effectiveClimateHidden } from "./physical-rules";
 import {deepDiveIndexHTML,mountDiveFilters} from './deep-dives';
+import {mountOriginStoriesGlobe} from './origin-stories-globe';
 import './deep-dives.css';
 import { PlaybackController } from "./playback-controller";
 import "./styles.css";
@@ -1202,9 +1203,9 @@ let reverting = false;
 let routeGeneration = 0;
 let disposeTopic:(()=>void)|undefined;
 let topicOriginCamera:MapCamera|undefined;
-let topicOriginRoute='#movie';
+let topicOriginRoute='#world';
 let lastAtlasCamera:MapCamera|undefined;
-let lastAtlasRoute='#movie';
+let lastAtlasRoute='#world';
 let framedRegion: 'americas' | 'pacific' | null = null;
 const savedRegionCameras: Partial<Record<'americas' | 'pacific' | 'explore', MapCamera>> = {};
 const savedRegionSelection: Partial<Record<'americas' | 'pacific' | 'explore', DisplayRecord[]>> = {};
@@ -1242,6 +1243,8 @@ async function route() {
     savedRegionCameras[prevKey]=lastAtlasCamera;
     savedRegionSelection[prevKey]=selected.slice();
     if(atlasMode==='movie')savedRegionYears[activeAtlasRegion]={year,clock:movieClock};
+  } else if(['#world','#origins','#atlas/africa','#atlas/europe','#atlas/asia-pacific','#atlas/asia'].includes(previousHash)){
+    lastAtlasRoute=previousHash;
   }
   const diveRoute=hash==='#dives'||hash.startsWith('#dives/')||hash==='#sites'||hash==='#topics'||hash.startsWith('#topics/')||hash.startsWith('#topic/');
   if(diveRoute&&!topicOriginCamera){topicOriginCamera=lastAtlasCamera;topicOriginRoute=lastAtlasRoute;}
@@ -1279,9 +1282,10 @@ async function route() {
   document.body.classList.remove('exploring');
   try {
     const siteParam=hashParams?.get('site')??undefined;
+    const taxonParam=hashParams?.get('taxon')??undefined;
     if(worldDestination){
       main.innerHTML='<p class="world-load" role="status">Opening the world atlas…</p>';
-      const container=document.createElement('div');const cleanup=await mountWorldPage(container,worldDestination,land,siteParam);
+      const container=document.createElement('div');const cleanup=await mountWorldPage(container,worldDestination,land,siteParam,taxonParam);
       if(generation!==routeGeneration){cleanup();return;}main.replaceChildren(container);disposeTopic=cleanup;
     }
     else if (["#map", "#movie", "#explore", "#atlas/pacific"].includes(hash)) {
@@ -1414,6 +1418,7 @@ async function route() {
     else if(hash==='#dives'||hash.startsWith('#dives/')){
       main.innerHTML=deepDiveIndexHTML(hash.slice(7),topicOriginRoute);
       mountDiveFilters(main);
+      if(hash==='#dives/origin-stories')disposeTopic=mountOriginStoriesGlobe(main,land);
     }
     else if(hash.startsWith('#story/')){
       const requested=decodeURIComponent(hash.slice(7));

@@ -108,6 +108,7 @@ export interface HubOptions {
   divesHref?: string;
   guideHref?: string;
   sourcesHref?: string;
+  appOrigin?: string;
   globeOnly?: boolean;
 }
 export function mountWorldHub(
@@ -118,6 +119,8 @@ export function mountWorldHub(
 ): () => void {
   const href = (id: string) =>
     options.regionHref?.(id) ?? worldRegions.find((r) => r.id === id)!.href;
+  const appUrl = (path: string) =>
+    options.appOrigin ? `${options.appOrigin.replace(/\/$/, "")}/${path}` : path;
   let flat = false,
     rotation = 18,
     latitude = 12,
@@ -125,11 +128,43 @@ export function mountWorldHub(
     moved = false,
     disposed = false;
   const regions = summary.regions;
+  const byId = new Map(regions.map((r) => [r.id, r]));
+  const leftOrder = ["americas", "pacific"] as const;
+  const rightOrder = ["europe", "africa", "asia-pacific"] as const;
+  const leftRegions = leftOrder
+    .map((id) => byId.get(id))
+    .filter((r): r is (typeof regions)[number] => Boolean(r));
+  const rightRegions = [
+    ...rightOrder
+      .map((id) => byId.get(id))
+      .filter((r): r is (typeof regions)[number] => Boolean(r)),
+    ...regions.filter(
+      (r) =>
+        !(leftOrder as readonly string[]).includes(r.id) &&
+        !(rightOrder as readonly string[]).includes(r.id),
+    ),
+  ];
+  const renderRegionCard = (r: (typeof regions)[number]) => {
+    const meta = worldRegions.find((region) => region.id === r.id);
+    const accent = meta?.color ?? "#3B783D";
+    return `<a class="world-region-card" data-region="${r.id}" href="${esc(href(r.id))}" style="--region-accent:${accent}"><div class="world-region-head"><span class="world-region-title">${esc(r.title)}</span><span class="world-region-arrow" aria-hidden="true">→</span></div><span class="world-coverage">${esc(r.coverage)}</span><div class="world-region-stats"><span><strong>${number(r.references)}</strong> refs</span><span><strong>${number(r.records)}</strong> records</span><span><strong>${number(r.guides)}</strong> guides</span></div><span class="world-region-date">${esc(r.earliestLabel)}</span></a>`;
+  };
+  const divesHref = options.divesHref ?? appUrl("#dives");
+  const originStoriesHref = options.divesHref
+    ? options.divesHref.replace(/#dives$/, "#dives/origin-stories")
+    : appUrl("#dives/origin-stories");
+  const guideHref = options.guideHref ?? appUrl("sites/world-human-family.html");
+  const originsHref = appUrl("#origins");
+  const pre1MaHref = appUrl("#study/pre-1ma-world");
+  const silkRoadsHref = appUrl("#study/silk-roads");
+  const rockArtHref = appUrl("sites/world-rock-art-in-toto.html");
+  const climateHref = appUrl("#physical");
+  const libraryHref = appUrl("#library");
   const introHTML = options.globeOnly
     ? ""
-    : `<section class="world-intro"><div><p class="world-kicker">ALASKA BLACKFISH · AN OPEN EDUCATIONAL ATLAS</p><h1>The spread <br>of peoples<span>.</span></h1><p class="world-lede">A world of human stories. Spin the globe and select any of the five regions to dive into its timeline movie, evidence, and deep dives.</p><div class="world-stats"><div><strong>${number(summary.records)}</strong><span>evidence records</span></div><div><strong>${number(summary.references)}</strong><span>unique references</span></div><div><strong>${number(summary.guides)}</strong><span>world guides</span></div></div><p class="world-small">Mapped evidence from ~7.24 million years ago through 1900 CE (with Hawaiʻi’s statehood story through 1959).</p></div><aside class="world-provenance"><p class="world-kicker">ATLAS COVERAGE</p><div class="world-coverage-stats"><div><strong>${regions.length}</strong><span>regional entrances</span></div><div><strong>${summary.foundation.taxa}</strong><span>human-family branches</span></div><div><strong>${summary.foundation.evidence}</strong><span>origins evidence anchors</span></div><div><strong>${summary.foundation.waves}</strong><span>dispersal &amp; admixture models</span></div></div><p class="world-coverage-range"><strong>${deepTimeLabel(Math.min(...regions.filter((r) => r.earliest !== null).map((r) => r.earliest!)))}</strong> earliest mapped evidence · through 1900 CE</p><div class="world-consensus" aria-label="Consensus research"><a href="https://consensus.app/" target="_blank" rel="noopener noreferrer">Consensus ↗</a><span><strong>${consensusResearch.deepRuns}+</strong> Deep research runs</span><span><strong>${consensusResearch.citedPaperMatches}</strong> cited papers</span></div><a class="world-credit-link" href="${esc(options.sourcesHref ?? "sites/sources-attributions.html#consensus-discovery")}">Research credits, sources &amp; licenses</a></aside></section>`;
+    : `<section class="world-intro"><div><p class="world-kicker">ALASKA BLACKFISH · AN OPEN EDUCATIONAL ATLAS</p><h1>The spread <br>of peoples<span>.</span></h1><p class="world-lede">A world of human stories. Spin the globe or pick any of the five regions on either side to open its timeline movie, evidence, and deep dives.</p><div class="world-stats"><div><strong>${number(summary.records)}</strong><span>evidence records</span></div><div><strong>${number(summary.references)}</strong><span>unique references</span></div><div><strong>${number(summary.guides)}</strong><span>world guides</span></div></div><p class="world-small">Mapped evidence from ~7.24 million years ago through 1900 CE (with Hawaiʻi’s statehood story through 1959).</p></div><aside class="world-provenance"><p class="world-kicker">ATLAS COVERAGE</p><div class="world-coverage-stats"><div><strong>${regions.length}</strong><span>regional entrances</span></div><div><strong>${summary.foundation.taxa}</strong><span>human-family branches</span></div><div><strong>${summary.foundation.evidence}</strong><span>origins evidence anchors</span></div><div><strong>${summary.foundation.waves}</strong><span>dispersal &amp; admixture models</span></div></div><p class="world-coverage-range"><strong>${deepTimeLabel(Math.min(...regions.filter((r) => r.earliest !== null).map((r) => r.earliest!)))}</strong> earliest mapped evidence · through 1900 CE</p><div class="world-consensus" aria-label="Consensus research"><a href="https://consensus.app/" target="_blank" rel="noopener noreferrer">Consensus ↗</a><span><strong>${consensusResearch.deepRuns}+</strong> Deep research runs</span><span><strong>${consensusResearch.citedPaperMatches}</strong> cited papers</span></div><a class="world-credit-link" href="${esc(options.sourcesHref ?? "sites/sources-attributions.html#consensus-discovery")}">Research credits, sources &amp; licenses</a></aside></section>`;
   host.innerHTML = `<article class="world-hub${options.globeOnly ? " world-hub-embedded" : ""}">${introHTML}
- <section class="world-atlas"><div class="world-section-head"><div><p class="world-kicker">CHOOSE A REGION TO DIVE IN</p><h2>Spin the globe. Pick a region.</h2></div><div class="world-view-controls"><button id="world-projection" aria-pressed="false">Show all regions</button><button id="world-west">Rotate west</button><button id="world-east">Rotate east</button></div></div><p class="world-map-instruction">Drag the globe to spin it. Dividing lines separate the five clickable regions—click any region on the globe or in the cards below to open its full regional map.</p><div class="world-globe"><svg id="world-globe" viewBox="0 0 1000 610" aria-label="World atlas regions" role="group"></svg></div><div class="world-region-grid">${regions.map((r) => `<a class="world-region-card" data-region="${r.id}" href="${esc(href(r.id))}"><span class="world-region-title">${esc(r.title)}</span><span class="world-coverage">${esc(r.coverage)}</span><div class="world-region-stats"><div><strong>${number(r.references)}</strong><span>references</span></div><div><strong>${number(r.records)}</strong><span>events &amp; records</span></div><div><strong>${number(r.guides)}</strong><span>guides</span></div></div><span class="world-region-date">${esc(r.earliestLabel)}</span><span class="world-region-action">Open regional movie →</span></a>`).join("")}</div><p class="world-small world-dives-note">Looking for place guides, human-family origins, or sacred creation traditions? <a href="${esc(options.divesHref ?? "#dives")}">Browse all ${number(summary.guides)}+ Deep Dives (Subjects, Places, Languages, Cultures &amp; Origin Stories) →</a> · <a href="${esc(options.divesHref ? options.divesHref.replace(/#dives$/, "#dives/origin-stories") : "#dives/origin-stories")}">Origin Stories: where did we come from? →</a> · <a href="${esc(options.guideHref ?? "sites/world-human-family.html")}">Human-family &amp; genetics discussion →</a></p><details class="world-stat-method"><summary>About these counts</summary><p>${esc(summary.method)}</p><p>Earliest dates reflect the oldest site currently mapped in each region; references count distinct cited publications across regional and cross-regional guides.</p></details></section><p class="world-small world-map-credit">Basemap: Natural Earth (public domain). Dividing lines mark the five regional maps.</p></article>`;
+ <section class="world-atlas"><div class="world-section-head"><div><p class="world-kicker">CHOOSE A REGION TO DIVE IN</p><h2>Spin the globe. Pick a region.</h2></div><div class="world-view-controls"><button id="world-projection" aria-pressed="false">Show all regions</button><button id="world-west">Rotate west</button><button id="world-east">Rotate east</button></div></div><p class="world-map-instruction">Drag the globe to spin it, or select any region on the globe or on either side to open its interactive map and timeline movie.</p><div class="world-stage"><div class="world-region-col world-region-left" aria-label="Americas and Pacific regions">${leftRegions.map(renderRegionCard).join("")}</div><div class="world-globe"><svg id="world-globe" viewBox="0 0 1000 610" aria-label="World atlas regions" role="group"></svg></div><div class="world-region-col world-region-right" aria-label="Europe, Africa, and Asia regions">${rightRegions.map(renderRegionCard).join("")}</div></div><section class="world-dives-note world-stories-strip" aria-label="Deep dives, human family tree, and stories"><div class="world-stories-head"><div><p class="world-kicker">BEYOND THE REGIONAL MAPS</p><h3>Deep Dives, Human Origins &amp; Stories</h3></div><a class="world-stories-all" href="${esc(divesHref)}">Browse all ${number(summary.guides)}+ Deep Dives →</a></div><div class="world-stories-grid"><article class="world-story-card"><span class="world-story-tag">Human Family Tree</span><h4>The Branching Human Family</h4><p>Early human ancestors from ~7.2 million years ago, fossil finds, ancient DNA, and global dispersals.</p><div class="world-story-links"><a href="${esc(originsHref)}">Interactive family map →</a><a href="${esc(guideHref)}">Read illustrated guide ↗</a></div></article><article class="world-story-card"><span class="world-story-tag">Sacred &amp; Oral Traditions</span><h4>Origin Stories Worldwide</h4><p>Where did we come from? Creation, emergence, and ancestral stories from cultures around the world.</p><div class="world-story-links"><a href="${esc(originStoriesHref)}">Explore origin stories →</a></div></article><article class="world-story-card"><span class="world-story-tag">Global Stories &amp; Art</span><h4>Deep Time, Journeys &amp; Rock Art</h4><p>Jump straight into global galleries and playable topic movies spanning continents and oceans.</p><div class="world-story-links"><a href="${esc(pre1MaHref)}">Before 1 Ma →</a><a href="${esc(silkRoadsHref)}">Silk Roads →</a><a href="${esc(rockArtHref)}">Rock Art ↗</a></div></article><article class="world-story-card"><span class="world-story-tag">Earth &amp; Reference</span><h4>Climate, Hazards &amp; Library</h4><p>Ice sheets, sea level, earthquakes, volcanic eruptions, evidence tables, and language indexes.</p><div class="world-story-links"><a href="${esc(climateHref)}">Climate &amp; hazards →</a><a href="${esc(libraryHref)}">Reference library →</a></div></article></div></section><div class="world-atlas-foot"><details class="world-stat-method"><summary>About these counts</summary><p>${esc(summary.method)}</p><p>Earliest dates reflect the oldest site currently mapped in each region; references count distinct cited publications across regional and cross-regional guides.</p></details><p class="world-small world-map-credit">Basemap: Natural Earth (public domain). Dividing lines mark the five regional maps.</p></div></section></article>`;
   const svg = host.querySelector<SVGSVGElement>("#world-globe")!;
   const sampleSpan = (
     a: number,
@@ -336,6 +371,7 @@ export function mountWorldPlayer(
   study?: WorldStudy,
   earlyAfrica = false,
   initialSite?: string,
+  initialTaxon?: string,
 ): () => void {
   const first = study?.start ?? Math.min(...worldDates(data, scope)),
     last = earlyAfrica ? AFRICA_EARLY_END : (study?.end ?? 1900),
@@ -1096,12 +1132,31 @@ export function mountWorldPlayer(
   const deepTarget = initialSite
     ? [...data.evidence, ...data.waves, ...(data.territories ?? [])].find((e) => e.id === initialSite)
     : undefined;
+  const matchedTaxon =
+    !deepTarget && initialTaxon && taxa.some((t) => t.id === initialTaxon)
+      ? initialTaxon
+      : undefined;
   if (deepTarget) {
     state.taxon = "all";
     const taxonSelect = host.querySelector<HTMLSelectElement>("#family-taxon");
     if (taxonSelect) taxonSelect.value = "all";
     state.year = Math.max(first, Math.min(last, deepTarget.start));
     choose(deepTarget.id);
+  } else if (matchedTaxon) {
+    state.taxon = matchedTaxon;
+    const taxonSelect = host.querySelector<HTMLSelectElement>("#family-taxon");
+    if (taxonSelect) taxonSelect.value = matchedTaxon;
+    const taxonItems = data.evidence
+      .filter((e) => inWorldScope(e, scope) && e.taxonIds.includes(matchedTaxon))
+      .sort((a, b) => a.start - b.start);
+    const firstTaxonItem = taxonItems[0];
+    if (firstTaxonItem) {
+      state.year = Math.max(first, Math.min(last, firstTaxonItem.start));
+      choose(firstTaxonItem.id);
+    } else {
+      details(undefined);
+      draw();
+    }
   } else {
     details(
       [...data.evidence, ...data.waves, ...(data.territories ?? [])].find(
@@ -1131,6 +1186,7 @@ export async function mountWorldPage(
   route: string,
   land: any,
   initialSite?: string,
+  initialTaxon?: string,
 ): Promise<() => void> {
   if (route === "world")
     return mountWorldHub(host, await json("world-summary.json"), land);
@@ -1144,6 +1200,7 @@ export async function mountWorldPage(
       undefined,
       true,
       initialSite,
+      initialTaxon,
     );
   if (route.startsWith("study:")) {
     const study = data.studies?.find((s) => s.id === route.slice(6));
@@ -1159,7 +1216,7 @@ export async function mountWorldPage(
         study.territoryIds.includes(t.id),
       ),
     };
-    return mountWorldPlayer(host, selected, land, "world", study, false, initialSite);
+    return mountWorldPlayer(host, selected, land, "world", study, false, initialSite, initialTaxon);
   }
   return mountWorldPlayer(
     host,
@@ -1169,5 +1226,6 @@ export async function mountWorldPage(
     undefined,
     false,
     initialSite,
+    initialTaxon,
   );
 }

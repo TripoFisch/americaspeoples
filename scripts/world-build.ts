@@ -73,6 +73,44 @@ function referenceIdentity(references: Reference[]) {
     new Set(items.map((s) => root(sourceKey(s.url)))).size;
 }
 
+function formatEarliestLabel(obs: Observation & { start: number }): string {
+  const contested = /\bcontested\b/i.test(`${obs.label} ${obs.title}`);
+  let date = obs.label
+    .split(";")[0]
+    .replace(/^modelled\s+start\s+of\s+[^:]+:\s*/i, "")
+    .replace(/\s*\([^)]*(?:contested|%)[^)]*\)/gi, "")
+    .replace(/\s*\[[^\]]*contested[^\]]*\]/gi, "")
+    .replace(/\s+stone tools\b/i, "")
+    .replace(/^>\s*/, "Over ")
+    .replace(/^~\s*/, "About ")
+    .replace(/\bMa\b/g, "million years ago")
+    .replace(/\bka\b/g, "thousand years ago")
+    .replace(/\bcal\s*BP\b/gi, "years ago")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  let title = obs.title
+    .replace(/\s*\[[^\]]*contested[^\]]*\]/gi, "")
+    .replace(/\s*—\s*proposed onset of early human activity/i, " (proposed early site)")
+    .trim();
+
+  if (/Sulawesi/i.test(title) && /tools|stencils/i.test(title)) {
+    title = "Sulawesi (stone tools & cave art)";
+  } else if (/^Masol\b/i.test(title)) {
+    title = "Masol, NW India";
+  } else if (/:\s*.*(?:\bMa\b|\bka\b|\bclaim\b)/i.test(title)) {
+    title = title.replace(/:\s*.*$/, "").trim();
+  } else if (/^[^:]+:\s*[^:]+$/.test(title)) {
+    title = title.replace(/^([^:]+):\s*(.+)$/, "$1 ($2)");
+  }
+
+  if (contested && !/\(contested\)/i.test(title)) {
+    title = `${title} (contested)`;
+  }
+
+  return `Earliest mapped evidence: ${date} · ${title}`;
+}
+
 export function createWorldSummary(input: SummaryInput): WorldSummary {
   const observations: Observation[] = [];
   for (const record of input.records.filter((r) => recordInTimeline(r))) {
@@ -135,7 +173,7 @@ export function createWorldSummary(input: SummaryInput): WorldSummary {
     });
   for (const e of input.world.evidence)
     observations.push({
-      key: "foundation:" + e.id,
+      key: e.canonicalRecordId ?? "foundation:" + e.id,
       title: e.title,
       regions: e.regionIds,
       start: e.start,
@@ -177,15 +215,15 @@ export function createWorldSummary(input: SummaryInput): WorldSummary {
   const guideIds = new Set(input.guides.map((g) => g.id));
   const coverage: Record<WorldRegion, string> = {
     americas:
-      "North, Central and South America, the Caribbean and Greenland; selected coverage from earliest occupation through 1900.",
+      "North, Central, and South America, the Caribbean, and Greenland — from the earliest human sites through 1900.",
     pacific:
-      "Australia, New Guinea (Sahul), Aotearoa / New Zealand, Melanesia, Micronesia, Polynesia, Rapa Nui and Hawaiʻi through 1900.",
+      "Australia, New Guinea, New Zealand (Aotearoa), Polynesia, Micronesia, Melanesia, and Hawaiʻi through 1900.",
     africa:
-      "Prehistoric to 1900 CE coverage across Southern, South-Central, East, Central, Horn, West, Saharan, Nile, North Africa and the Middle East.",
+      "Africa and the Middle East — from early human ancestors to kingdoms, trade routes, and 1900.",
     europe:
-      "Earliest hominin to 1900 CE coverage spanning Pleistocene refugia, Mesolithic–Neolithic dispersals, Classical Mediterranean, Continental kingdoms, Rus’ river corridors and industrial Britain.",
+      "Europe and the Mediterranean — from early humans and first farmers to classical worlds, kingdoms, and 1900.",
     "asia-pacific":
-      "Earliest hominin to 1900 CE coverage across Central Asia, the Indus & South Asia, East Asia, Korea/Japan, Steppes, and mainland & island Southeast Asia.",
+      "South, East, Central, and Southeast Asia, Korea, Japan, and the steppe — from early humans through 1900.",
   };
   return {
     version: input.version,
@@ -213,7 +251,7 @@ export function createWorldSummary(input: SummaryInput): WorldSummary {
         references: countReferences(references),
         earliest: earliest?.start ?? null,
         earliestLabel: earliest
-          ? `Earliest mapped evidence: ${earliest.label} · ${earliest.title}`
+          ? formatEarliestLabel(earliest)
           : "Earliest mapped evidence: unknown in current dated coverage",
         coverage: coverage[id],
         guides: new Set(guides.map((g) => g.id)).size,

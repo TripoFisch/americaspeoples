@@ -2,6 +2,16 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.39.0 — December 5, 2026
+
+Cleans up the front-page navigation, Origin Stories explorer, Branching Human Family Tree, guide map pop-ups, and global parity across all five world regions:
+
+- **Front page (`src/world-page.ts`, `src/world-page.css`, `scripts/world-build.ts`, `src/world-website.ts`):** Moves the five regional atlas tiles to flank a more compact globe (Americas and Australia & Pacific on the left; Europe & Mediterranean, Africa & Middle East, and Asia on the right), rewrites regional descriptions and earliest-mapped-evidence summaries in plain English, and adds a compact 4-card Deep Dives, Human Origins & Stories strip directly below the globe so *Where the data came from* slides cleanly upward.
+- **Origin Stories (`src/origin-stories-globe.ts`, `src/deep-dives.ts`, `src/deep-dives.css`):** Adds a compact interactive spinning globe beneath Global & Cross-Regional with approximate regional labels linking to their guides, widens the Deep Dives index to 4-column Foundations and a single 5-column horizontal regional row to eliminate vertical sprawl.
+- **Branching Human Family Tree & 28 Species Subpages (`scripts/human-family-tree.ts`, `data/species-media.json`, `sites/species/*.html`):** Adds a time-scaled evolutionary tree SVG on `sites/world-human-family.html` distinguishing fossil-supported splits, DNA-resolved splits, unresolved ancestry gaps (`?`), and ancient DNA interbreeding arcs; generates 28 dedicated species subpages with 20 verified CC/Public Domain specimen photographs, locality maps, knowledge gaps, and `?taxon=` / `?site=` deep links into `#origins`.
+- **Standardized map-dot pop-ups (`sites/guide-map-viewer.js`, `src/guide-map-viewer.ts`, `scripts/world-guide-build.ts`):** Clicking numbered dots on world guide and species maps now opens an in-map quick-info pop-up (with Prev/Next stepping, Escape close, and new-window deep links) instead of jumping down the page, while collapsing long tile lists into an expandable drawer.
+- **Global parity on `#origins` (`data/world/americas-pacific-parity.json`, `src/world-model.ts`, `scripts/world-build.ts`, `src/main.ts`):** Brings 659 vetted Americas records (including Pre-Clovis, Blackwater Draw Clovis Type Site, Anzick-1, La Prele, Colby, White Sands, Bluefish Caves, Monte Verde II, and major Holocene/historical sites), 351 Australia & Pacific records, and 5 Americas peopling dispersal waves into `world-catalogue.json` with `canonicalRecordId` deduplication, and removes Americas-only default return-route assumptions.
+
 ## 0.38.0 — November 28, 2026
 
 Completes the full 18-swatch **Electric Eel** color palette rollout across all UI surfaces, topic movies, climate charts, site guides, and landing pages while keeping cartographic symbol contrast and layout intact:
