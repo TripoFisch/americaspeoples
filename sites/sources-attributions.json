@@ -536186,6 +536186,57 @@
       ]
     },
     {
+      "title": "Tulum (Zama) — Aerial Photogrammetry Survey (Close-Up)",
+      "urls": [
+        "https://sketchfab.com/3d-models/tulum-mayan-ruins-29efac0e29ac41ae96c5ccd2d29c17f7"
+      ],
+      "creators": [
+        "GSXNet"
+      ],
+      "kind": "Reused 3D survey / model",
+      "license": "CC BY-NC 4.0 (NonCommercial)",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-nc/4.0/"
+      ],
+      "notes": [
+        "Observed photogrammetry (not a reconstruction)",
+        "Aerial photogrammetry of Tulum's coastal ceremonial core, leveled horizontally to ~1:1 metric scale with 2048px JPEG texture.",
+        "Published under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) by GSXNet on Sketchfab; permitted on this noncommercial educational atlas with attribution.",
+        "Used in: maya-centers"
+      ],
+      "usedIn": [
+        "3D survey / model: tulum-photogrammetry"
+      ]
+    },
+    {
+      "title": "Tulum (Zama) Walled Coastal Precinct — As It IS",
+      "urls": [
+        "https://www.openstreetmap.org/#map=17/20.2149/-87.4294",
+        "https://archive.org/details/tulumanarchaeolo00loth"
+      ],
+      "creators": [
+        "OpenStreetMap / S.K. Lothrop (1924) / INAH Survey Plan"
+      ],
+      "kind": "Reused 3D survey / model",
+      "license": "ODbL 1.0 / Public Domain Architectural Plans",
+      "licenseUrls": [
+        "https://opendatacommons.org/licenses/odbl/1-0/"
+      ],
+      "notes": [
+        "Observed survey · Coastline, Walls & Standing Monuments",
+        "1:1 metric coastal karst cliff model and standing limestone monument geometry derived from surveyed OSM footprints and Lothrop (1924) / INAH architectural elevations.",
+        "Built from OpenStreetMap ODbL 1.0 monument footprints and Public Domain S.K. Lothrop (1924) / INAH architectural survey elevations.",
+        "Used in: maya-centers",
+        "Survey-derived reconstruction (~1450 CE East Coast Maya)",
+        "Aligned to observed 1:1 coastal footprint; restores Postclassic East Coast Maya lime stucco, cinnabar-red & Maya-blue friezes, thatched colonnaded hall roofs, El Castillo seaward beacon fires, and coastal trading canoes.",
+        "Survey-derived ~1450 CE reconstruction aligned directly to OpenStreetMap ODbL 1.0 footprints and Lothrop (1924) / INAH elevations."
+      ],
+      "usedIn": [
+        "3D survey / model: tulum-walled-precinct-as-is",
+        "3D survey / model: tulum-walled-precinct-1450ce"
+      ]
+    },
+    {
       "title": "Tulum coastal-karst context for Chan Hol — public landscape locator",
       "urls": [
         "https://mapcarta.com/Tulum"

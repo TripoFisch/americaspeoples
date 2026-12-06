@@ -2,6 +2,13 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.0 — December 5, 2026
+
+Adds three interactive 3D models for **Tulum (Zama)** on the Maya Centers guide (`sites/maya-centers.html`) with live **As It IS ↔ ~1450 CE** switching and seaward/plaza `Fly to` viewpoints:
+
+- **Tulum (Zama) Walled Coastal Precinct — As It IS ↔ Reconstructed (~1450 CE) (`data/site-3d-models.json`, `data/site-3d/`):** Bundles 1:1 metric Yucatán karst sea cliffs, sandy cove, turquoise Caribbean Sea, Great Wall, and monument footprints derived from OpenStreetMap (`ODbL 1.0`) and Lothrop (1924) / INAH architectural plans, paired in a single live camera-preserving switcher between **As It Is (2026)** (`2.56 MB`) and **Reconstructed (~1450 CE)** (`2.69 MB`, restoring cream-white lime stucco, cinnabar-red & Maya-blue friezes, thatched roofs, El Castillo's seaward beacon fires, and coastal trading canoes) with 7 anchored monuments (`El Castillo & Beach Cove`, `Temple of the Frescoes`, `House of the Columns`, `The Palace`, `Temple of the Wind`, `Casa de Chultún`, `House of the Cenote`).
+- **Tulum Aerial Photogrammetry Close-Up (`sites/maya-centers.html`):** Adds a dedicated close-up card for GSXNet’s leveled aerial photogrammetry survey (`2.76 MB`, 67k tris, 2048px JPEG, `CC BY-NC 4.0`).
+
 ## 0.42.0 — December 5, 2026
 
 Adds four interactive 3D models for **Mesa Verde National Park** (`sites/mesa-verde.html`) with live **As It IS ↔ ~1260 CE** switching and alcove-facing `Fly to` viewpoints:

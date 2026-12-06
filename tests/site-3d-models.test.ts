@@ -64,6 +64,11 @@ test('site3DHTML renders on-demand button, classification badge, variant switche
   assert.match(mv, /Reconstructed \(~1260 CE\)/);
   assert.match(mv, /mesa-verde-cliff-palace-photogrammetry/);
   assert.match(mv, /mesa-verde-balcony-house-photogrammetry/);
+  const tulum = site3DHTML('maya-centers', manifest, media);
+  assert.match(tulum, /data-3d-variant="tulum-walled-precinct-as-is"/);
+  assert.match(tulum, /data-3d-variant="tulum-walled-precinct-1450ce"/);
+  assert.match(tulum, /Reconstructed \(~1450 CE\)/);
+  assert.match(tulum, /tulum-photogrammetry/);
   assert.equal(site3DHTML('chaco', manifest, media), '');
 });
 

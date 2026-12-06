@@ -1015,6 +1015,364 @@
         "fovDeg": 40
       },
       "annotations": []
+    },
+    {
+      "id": "tulum-walled-precinct-as-is",
+      "guideIds": [
+        "maya-centers"
+      ],
+      "siteRecordId": "city-tulum",
+      "title": "Tulum (Zama) Walled Coastal Precinct — As It IS",
+      "classification": "observed-survey",
+      "classificationLabel": "Observed survey · Coastline, Walls & Standing Monuments",
+      "file": "tulum-walled-precinct-as-is.glb",
+      "format": "glb",
+      "bytes": 2684600,
+      "sha256": "12acb7f63696c2151b26a24cd74494accde5dd7709f57068586e52827afad2f8",
+      "vertexCount": 56810,
+      "triangleCount": 106812,
+      "scaleNote": "1:1 metric scale (445 m east-west × 496 m north-south; 12 m Yucatán karst sea cliffs above Caribbean Sea, centered at 20.2149° N, 87.4294° W).",
+      "variants": [
+        {
+          "id": "tulum-walled-precinct-as-is",
+          "shortLabel": "As It Is (2026)"
+        },
+        {
+          "id": "tulum-walled-precinct-1450ce",
+          "shortLabel": "Reconstructed (~1450 CE)"
+        }
+      ],
+      "provenance": {
+        "creator": "OpenStreetMap / S.K. Lothrop (1924) / INAH Survey Plan",
+        "creatorUrl": "https://www.openstreetmap.org/",
+        "captureDate": "2026",
+        "method": "1:1 metric coastal karst cliff model and standing limestone monument geometry derived from surveyed OSM footprints and Lothrop (1924) / INAH architectural elevations.",
+        "revision": 1,
+        "sourcePage": "https://www.openstreetmap.org/#map=17/20.2149/-87.4294",
+        "citations": [
+          {
+            "title": "OpenStreetMap — Tulum Archaeological Zone Coastline, Walls & Monuments",
+            "url": "https://www.openstreetmap.org/#map=17/20.2149/-87.4294"
+          },
+          {
+            "title": "S.K. Lothrop (1924) — Tulum: An Archaeological Study of the East Coast of Yucatan (Carnegie Institution Pub. 335)",
+            "url": "https://archive.org/details/tulumanarchaeolo00loth"
+          }
+        ]
+      },
+      "license": {
+        "name": "ODbL 1.0 / Public Domain Architectural Plans",
+        "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "evidence": "Built from OpenStreetMap ODbL 1.0 monument footprints and Public Domain S.K. Lothrop (1924) / INAH architectural survey elevations.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "tikal-temple-two",
+        "alt": "Maya limestone temple architecture reference photograph.",
+        "summary": "Static Maya architecture photograph shown initially so no 3D mesh bytes download until requested. Select Load interactive 3D model to explore Tulum (Zama)'s coastal cliffs and toggle live between As It Is (2026) and Reconstructed (~1450 CE).",
+        "spatialNotes": "Switch to Reconstructed (~1450 CE) to restore Postclassic cream-white lime stucco, cinnabar-red and Maya-blue cornice friezes, thatched colonnaded roofs, El Castillo's seaward navigation beacon, and coastal trading canoes."
+      },
+      "camera": {
+        "position": [
+          350,
+          195,
+          95
+        ],
+        "target": [
+          20,
+          10,
+          0
+        ],
+        "fovDeg": 42
+      },
+      "annotations": [
+        {
+          "id": "el-castillo",
+          "label": "El Castillo & Beach Cove",
+          "recordId": "city-tulum",
+          "position": [
+            47.5,
+            23.0,
+            28.3
+          ],
+          "dates": "1200–1520 CE",
+          "summary": "Cliff-edge pyramid temple & seaward reef-gap beacon overlooking the canoe landing cove.",
+          "camera": {
+            "position": [
+              165,
+              36,
+              -65
+            ],
+            "target": [
+              52.0,
+              14.0,
+              16.0
+            ]
+          }
+        },
+        {
+          "id": "temple-frescoes",
+          "label": "Temple of the Frescoes",
+          "recordId": "city-tulum",
+          "position": [
+            -22.2,
+            20.0,
+            15.3
+          ],
+          "dates": "1200–1520 CE",
+          "summary": "Two-story painted stucco shrine on the central plaza with Postclassic interior murals.",
+          "camera": {
+            "position": [
+              -95,
+              42,
+              72
+            ],
+            "target": [
+              18.0,
+              14.0,
+              12.0
+            ]
+          }
+        },
+        {
+          "id": "house-columns",
+          "label": "House of the Columns",
+          "recordId": "city-tulum",
+          "position": [
+            -3.1,
+            18.5,
+            -4.0
+          ],
+          "dates": "1200–1520 CE",
+          "summary": "Colonnaded civic hall (Structure 25) opening onto the main ceremonial causeway.",
+          "camera": {
+            "position": [
+              55,
+              36,
+              -34
+            ],
+            "target": [
+              -3.1,
+              13.5,
+              -4.0
+            ]
+          }
+        },
+        {
+          "id": "the-palace",
+          "label": "The Palace",
+          "recordId": "city-tulum",
+          "position": [
+            10.2,
+            18.5,
+            -41.6
+          ],
+          "dates": "1200–1520 CE",
+          "summary": "Multi-room elite residence with colonnaded portico along the north plaza.",
+          "camera": {
+            "position": [
+              72,
+              38,
+              -64
+            ],
+            "target": [
+              10.2,
+              13.5,
+              -41.6
+            ]
+          }
+        },
+        {
+          "id": "temple-wind",
+          "label": "Temple of the Wind",
+          "recordId": "city-tulum",
+          "position": [
+            118.9,
+            19.5,
+            -66.2
+          ],
+          "dates": "1200–1520 CE",
+          "summary": "Rounded cliff-promontory shrine above the Caribbean surf north of El Castillo.",
+          "camera": {
+            "position": [
+              205,
+              40,
+              -62
+            ],
+            "target": [
+              118.9,
+              13.0,
+              -66.2
+            ]
+          }
+        },
+        {
+          "id": "casa-chultun",
+          "label": "Casa de Chultún",
+          "recordId": "city-tulum",
+          "position": [
+            -42.2,
+            18.5,
+            6.2
+          ],
+          "dates": "1200–1520 CE",
+          "summary": "Civic residence west of the Temple of the Frescoes associated with a limestone cistern.",
+          "camera": {
+            "position": [
+              15,
+              34,
+              -16
+            ],
+            "target": [
+              -42.2,
+              13.5,
+              6.2
+            ]
+          }
+        },
+        {
+          "id": "house-cenote",
+          "label": "House of the Cenote",
+          "recordId": "city-tulum",
+          "position": [
+            113.6,
+            18.0,
+            -142.1
+          ],
+          "dates": "1200–1520 CE",
+          "summary": "Structure built beside a freshwater karst sinkhole inside the northern precinct wall.",
+          "camera": {
+            "position": [
+              190,
+              40,
+              -148
+            ],
+            "target": [
+              113.6,
+              13.0,
+              -142.1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tulum-walled-precinct-1450ce",
+      "guideIds": [
+        "maya-centers"
+      ],
+      "siteRecordId": "city-tulum",
+      "title": "Tulum (Zama) Walled Coastal Precinct — Reconstruction (~1450 CE)",
+      "classification": "survey-derived-reconstruction",
+      "classificationLabel": "Survey-derived reconstruction (~1450 CE East Coast Maya)",
+      "file": "tulum-walled-precinct-1450ce.glb",
+      "format": "glb",
+      "bytes": 2824448,
+      "sha256": "168c18887c4d3b0373eab50a23b7225cee1bff9d664b6ff3224a5722178bced9",
+      "vertexCount": 60306,
+      "triangleCount": 108492,
+      "scaleNote": "1:1 metric scale registered identically to Tulum Walled Coastal Precinct — As It IS for instant same-camera toggling.",
+      "provenance": {
+        "creator": "OpenStreetMap / S.K. Lothrop (1924) / INAH Survey Plan",
+        "creatorUrl": "https://www.openstreetmap.org/",
+        "captureDate": "1450 CE (survey base 2026)",
+        "method": "Aligned to observed 1:1 coastal footprint; restores Postclassic East Coast Maya lime stucco, cinnabar-red & Maya-blue friezes, thatched colonnaded hall roofs, El Castillo seaward beacon fires, and coastal trading canoes.",
+        "revision": 1,
+        "sourcePage": "https://www.openstreetmap.org/#map=17/20.2149/-87.4294",
+        "citations": [
+          {
+            "title": "OpenStreetMap — Tulum Archaeological Zone Coastline, Walls & Monuments",
+            "url": "https://www.openstreetmap.org/#map=17/20.2149/-87.4294"
+          },
+          {
+            "title": "S.K. Lothrop (1924) — Tulum: An Archaeological Study of the East Coast of Yucatan (Carnegie Institution Pub. 335)",
+            "url": "https://archive.org/details/tulumanarchaeolo00loth"
+          }
+        ]
+      },
+      "license": {
+        "name": "ODbL 1.0 / Public Domain Architectural Plans",
+        "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+        "evidence": "Survey-derived ~1450 CE reconstruction aligned directly to OpenStreetMap ODbL 1.0 footprints and Lothrop (1924) / INAH elevations.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "tikal-temple-two",
+        "alt": "Maya limestone temple architecture reference photograph.",
+        "summary": "Survey-derived ~1450 CE coastal precinct reconstruction aligned to Tulum's surveyed limestone ruins.",
+        "spatialNotes": "Restores Postclassic East Coast Maya lime stucco, red & Maya-blue friezes, thatched roofs, beacon fires, and cove canoes."
+      },
+      "camera": {
+        "position": [
+          350,
+          195,
+          95
+        ],
+        "target": [
+          20,
+          10,
+          0
+        ],
+        "fovDeg": 42
+      },
+      "annotations": []
+    },
+    {
+      "id": "tulum-photogrammetry",
+      "guideIds": [
+        "maya-centers"
+      ],
+      "siteRecordId": "city-tulum",
+      "title": "Tulum (Zama) — Aerial Photogrammetry Survey (Close-Up)",
+      "classification": "observed-photogrammetry",
+      "classificationLabel": "Observed photogrammetry (not a reconstruction)",
+      "file": "tulum-photogrammetry.glb",
+      "format": "glb",
+      "bytes": 2896704,
+      "sha256": "3cf762283ab432b7c73a2da9436b07ffcf7fca55624a4be5c1a415f98377cb62",
+      "vertexCount": 50064,
+      "triangleCount": 66990,
+      "scaleNote": "1:1 metric scale (~160 m × 250 m core coastal precinct, leveled +Y up with 2048×2048 JPEG aerial texture).",
+      "provenance": {
+        "creator": "GSXNet",
+        "creatorUrl": "https://sketchfab.com/gsxn",
+        "captureDate": "2020",
+        "method": "Aerial photogrammetry of Tulum's coastal ceremonial core, leveled horizontally to ~1:1 metric scale with 2048px JPEG texture.",
+        "revision": 1,
+        "sourcePage": "https://sketchfab.com/3d-models/tulum-mayan-ruins-29efac0e29ac41ae96c5ccd2d29c17f7",
+        "citations": [
+          {
+            "title": "GSXNet — Tulum Mayan Ruins Aerial Photogrammetry (CC BY-NC 4.0)",
+            "url": "https://sketchfab.com/3d-models/tulum-mayan-ruins-29efac0e29ac41ae96c5ccd2d29c17f7"
+          }
+        ]
+      },
+      "license": {
+        "name": "CC BY-NC 4.0 (NonCommercial)",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "evidence": "Published under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) by GSXNet on Sketchfab; permitted on this noncommercial educational atlas with attribution.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "tikal-temple-two",
+        "alt": "Maya limestone temple architecture reference photograph.",
+        "summary": "Static Maya reference photograph shown initially until the 2.76 MB textured aerial photogrammetry model of Tulum is requested.",
+        "spatialNotes": "Drag to orbit over El Castillo, the sandy cove and surf, Temple of the Frescoes, House of the Columns, and Casa de Chultún."
+      },
+      "camera": {
+        "position": [
+          135,
+          82,
+          55
+        ],
+        "target": [
+          5.0,
+          8.0,
+          14.0
+        ],
+        "fovDeg": 42
+      },
+      "annotations": []
     }
   ]
 }

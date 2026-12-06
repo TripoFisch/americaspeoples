@@ -280,7 +280,7 @@ export function site3DHTML(
           : '';
 
       const focusSelectHTML = m.annotations.length
-        ? `<label class="site-3d-focus-wrap"><span>Fly to</span><select class="site-3d-focus-select" data-3d-focus aria-label="Focus camera on structure"><option value="__overview__">Full canyon overview</option>${m.annotations
+        ? `<label class="site-3d-focus-wrap"><span>Fly to</span><select class="site-3d-focus-select" data-3d-focus aria-label="Focus camera on structure"><option value="__overview__">Full site overview</option>${m.annotations
             .map((a) => `<option value="${esc(a.id)}">${esc(a.label)}</option>`)
             .join('')}</select></label>`
         : '';
