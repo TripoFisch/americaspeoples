@@ -449394,17 +449394,65 @@
     {
       "title": "Library of Congress — HABS UTAH,19-ANET.V,1C- (Hovenweep Castle)",
       "urls": [
-        "https://www.loc.gov/pictures/item/ut0549/"
+        "https://www.loc.gov/pictures/item/ut0549/",
+        "https://skfb.ly/69HQB",
+        "https://apps.nationalmap.gov/downloader/",
+        "https://www.nps.gov/hove/planyourvisit/squaretower.htm",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_StatewideCenSouth_2020_A20/TIFF/USGS_1M_12_x66y414_UT_StatewideCenSouth_2020_A20.tif",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_StatewideCenSouth_2020_A20/TIFF/USGS_1M_12_x67y414_UT_StatewideCenSouth_2020_A20.tif"
       ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
+      "creators": [
+        "USGS 3DEP / HABS UT-132 / John Toeppen (Castle photogrammetry, CC BY 4.0)",
+        "USGS 3DEP / HABS UT-132 / John Toeppen (Castle base, CC BY 4.0)",
+        "U.S. Geological Survey — 3D Elevation Program (3DEP)",
+        "John Toeppen",
+        "National Park Service"
+      ],
+      "kind": "Reused 3D survey / model",
+      "license": "CC BY 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+      ],
+      "notes": [
+        "Observed survey · LiDAR, Photogrammetry & Standing Ruins",
+        "2 m USGS 3DEP classified LiDAR surface (UT_StatewideCenSouth_1_2020) integrated with John Toeppen's CC BY 4.0 Hovenweep Castle scan (0.17 m LiDAR fit) and HABS UT-132 standing masonry footprints.",
+        "Composite of Public Domain USGS 3DEP LiDAR & Library of Congress HABS UT-132 architectural documentation with John Toeppen's CC BY 4.0 Hovenweep Castle photogrammetry (https://skfb.ly/69HQB).",
+        "Used in: hovenweep-castle, hovenweep",
+        "Survey-derived reconstruction (~1277 CE interpreted geometry)",
+        "Aligned to observed 1:1 UTM 12N LiDAR and standing walls; reconstructed upper stories, viga/latilla timber roofs, kiva roofs, and T-shaped doorways rendered in distinct lighter earthen-plaster material.",
+        "Survey-derived architectural reconstruction built over Public Domain USGS 3DEP LiDAR & Library of Congress HABS UT-132 sheets and John Toeppen's CC BY 4.0 Castle scan (https://skfb.ly/69HQB).",
+        "Observed survey · Airborne LiDAR (not a reconstruction)",
+        "Airborne LiDAR 1-meter bare-earth Digital Elevation Model (tiles x66y414 and x67y414, EPSG:26912), cropped to Little Ruin Canyon head and triangulated into glTF 2.0 binary.",
+        "USGS 3DEP elevation data are works of the U.S. Federal Government in the public domain; USGS credit requested.",
+        "Observed photogrammetry (not a reconstruction)",
+        "Structure-from-motion photogrammetry from 632 photographs, decimated to 136k tris with 2048px JPEG texture and registered to 1:1 metric UTM Zone 12N scale.",
+        "Published under Creative Commons Attribution 4.0 International (CC BY 4.0) by John Toeppen on Sketchfab (https://skfb.ly/69HQB).",
+        "Used in: hovenweep-castle"
+      ],
       "usedIn": [
         "Guide: hovenweep-castle",
         "Guide narrative: hovenweep-castle",
-        "Further reading: hovenweep-castle"
+        "Further reading: hovenweep-castle",
+        "3D survey / model: hovenweep-square-tower-as-is",
+        "3D survey / model: hovenweep-square-tower-1277ce",
+        "3D survey / model: hovenweep-little-ruin-canyon-lidar",
+        "3D survey / model: hovenweep-castle-photogrammetry",
+        "Record: hovenweep-square-tower",
+        "Record: g20-hove-castle-architecture",
+        "Record: g20-hove-house-architecture",
+        "Record: g20-hove-square-tower-architecture",
+        "Record: g20-hove-twin-towers-architecture",
+        "Record: g20-hove-unit-type-house-architecture",
+        "Record: g20-hove-rim-rock-house-architecture",
+        "Record: g20-hove-tower-point-architecture",
+        "Guide: hovenweep",
+        "Guide narrative: hovenweep",
+        "data/intake-hovenweep-sites.json",
+        "data/literature-intake-2026-10-28.json",
+        "data/research-proposals.json",
+        "data/six-guide-expansion-records.json",
+        "data/world/americas-pacific-parity.json"
       ]
     },
     {
@@ -514192,50 +514240,6 @@
         "Record: g20-hove-square-tower-architecture",
         "Guide: hovenweep",
         "data/six-guide-expansion-records.json"
-      ]
-    },
-    {
-      "title": "Square Tower Group",
-      "urls": [
-        "https://www.nps.gov/hove/planyourvisit/squaretower.htm",
-        "https://apps.nationalmap.gov/downloader/",
-        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_StatewideCenSouth_2020_A20/TIFF/USGS_1M_12_x66y414_UT_StatewideCenSouth_2020_A20.tif",
-        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_StatewideCenSouth_2020_A20/TIFF/USGS_1M_12_x67y414_UT_StatewideCenSouth_2020_A20.tif"
-      ],
-      "creators": [
-        "National Park Service",
-        "U.S. Geological Survey — 3D Elevation Program (3DEP)"
-      ],
-      "kind": "Reused 3D survey / model",
-      "license": "Public Domain (U.S. Federal Government Work — USGS)",
-      "licenseUrls": [
-        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
-      ],
-      "notes": [
-        "Observed survey · Airborne LiDAR (not a reconstruction)",
-        "Airborne LiDAR 1-meter bare-earth Digital Elevation Model (tiles x66y414 and x67y414, EPSG:26912), cropped to Little Ruin Canyon head and triangulated into glTF 2.0 binary.",
-        "USGS 3DEP elevation data are works of the U.S. Federal Government in the public domain; USGS credit requested.",
-        "Used in: hovenweep-castle, hovenweep"
-      ],
-      "usedIn": [
-        "Record: hovenweep-square-tower",
-        "Record: g20-hove-castle-architecture",
-        "Record: g20-hove-house-architecture",
-        "Record: g20-hove-square-tower-architecture",
-        "Record: g20-hove-twin-towers-architecture",
-        "Record: g20-hove-unit-type-house-architecture",
-        "Record: g20-hove-rim-rock-house-architecture",
-        "Record: g20-hove-tower-point-architecture",
-        "Guide: hovenweep",
-        "Guide: hovenweep-castle",
-        "Guide narrative: hovenweep",
-        "Guide narrative: hovenweep-castle",
-        "data/intake-hovenweep-sites.json",
-        "data/literature-intake-2026-10-28.json",
-        "data/research-proposals.json",
-        "data/six-guide-expansion-records.json",
-        "data/world/americas-pacific-parity.json",
-        "3D survey / model: hovenweep-little-ruin-canyon-lidar"
       ]
     },
     {

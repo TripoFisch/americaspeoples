@@ -2,6 +2,368 @@
   "version": 1,
   "models": [
     {
+      "id": "hovenweep-square-tower-as-is",
+      "guideIds": [
+        "hovenweep-castle",
+        "hovenweep"
+      ],
+      "siteRecordId": "g20-hove-castle-architecture",
+      "title": "Square Tower Group — As It IS (LiDAR, Photogrammetry & Standing Ruins)",
+      "classification": "observed-survey",
+      "classificationLabel": "Observed survey · LiDAR, Photogrammetry & Standing Ruins",
+      "file": "hovenweep-square-tower-as-is.glb",
+      "format": "glb",
+      "bytes": 8142508,
+      "sha256": "9fae433a637777c7c61a6fc823bb5a70f2ac4a42243e6a3df43ae9c8ca15d7c9",
+      "vertexCount": 151293,
+      "triangleCount": 231328,
+      "scaleNote": "1:1 metric scale (UTM Zone 12N, meters; 747 m east-west × 516 m north-south, centered at local origin). Aligns 2 m USGS 3DEP classified LiDAR topography with John Toeppen's CC BY 4.0 Hovenweep Castle photogrammetry (0.17 m fit) and HABS UT-132 standing masonry footprints.",
+      "variants": [
+        {
+          "id": "hovenweep-square-tower-as-is",
+          "shortLabel": "As It Is (2020)"
+        },
+        {
+          "id": "hovenweep-square-tower-1277ce",
+          "shortLabel": "Reconstructed (~1277 CE)"
+        },
+        {
+          "id": "hovenweep-little-ruin-canyon-lidar",
+          "shortLabel": "Bare-earth LiDAR"
+        }
+      ],
+      "provenance": {
+        "creator": "USGS 3DEP / HABS UT-132 / John Toeppen (Castle photogrammetry, CC BY 4.0)",
+        "creatorUrl": "https://www.usgs.gov/3d-elevation-program",
+        "captureDate": "2020 (photogrammetry 2017)",
+        "method": "2 m USGS 3DEP classified LiDAR surface (UT_StatewideCenSouth_1_2020) integrated with John Toeppen's CC BY 4.0 Hovenweep Castle scan (0.17 m LiDAR fit) and HABS UT-132 standing masonry footprints.",
+        "revision": 1,
+        "sourcePage": "https://skfb.ly/69HQB",
+        "citations": [
+          {
+            "title": "USGS 3D Elevation Program — UT_StatewideCenSouth_2020_A20",
+            "url": "https://apps.nationalmap.gov/downloader/"
+          },
+          {
+            "title": "John Toeppen — Hovenweep Castle, Utah Photogrammetry (CC BY 4.0)",
+            "url": "https://skfb.ly/69HQB"
+          },
+          {
+            "title": "Library of Congress — HABS UTAH,19-ANET.V,1C- (Hovenweep Castle)",
+            "url": "https://www.loc.gov/pictures/item/ut0549/"
+          },
+          {
+            "title": "NPS — Square Tower Group",
+            "url": "https://www.nps.gov/hove/planyourvisit/squaretower.htm"
+          }
+        ]
+      },
+      "license": {
+        "name": "CC BY 4.0 (composite with USGS/HABS Public Domain)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence": "Composite of Public Domain USGS 3DEP LiDAR & Library of Congress HABS UT-132 architectural documentation with John Toeppen's CC BY 4.0 Hovenweep Castle photogrammetry (https://skfb.ly/69HQB).",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "hovenweep-castle-habs-north",
+        "alt": "Black-and-white HABS photograph of the north masonry walls and D-shaped tower of Hovenweep Castle perched on sandstone bedrock.",
+        "summary": "Static HABS photograph shown initially so no 3D mesh bytes download until requested. Select Load interactive 3D model to explore Little Ruin Canyon and switch live between As It Is (2020), Reconstructed (~1277 CE), and Bare-earth LiDAR from the same camera angle.",
+        "spatialNotes": "Observed standing masonry and boulders are rendered in weathered sandstone; switching to Reconstructed (~1277 CE) overlays interpreted upper stories, viga/latilla timber roofs, and kiva roofs in lighter earthen plaster so observed and reconstructed geometry remain visually distinct."
+      },
+      "camera": {
+        "position": [
+          -40,
+          230,
+          355
+        ],
+        "target": [
+          -45,
+          0,
+          -15
+        ],
+        "fovDeg": 42
+      },
+      "annotations": [
+        {
+          "id": "castle",
+          "label": "Hovenweep Castle",
+          "recordId": "g20-hove-castle-architecture",
+          "position": [
+            -202.78,
+            6.5,
+            -147.78
+          ],
+          "dates": "1200–1300 CE (1277 CE timber)",
+          "summary": "Multi-room canyon-rim complex; 1,586.3 m NAVD88."
+        },
+        {
+          "id": "square-tower",
+          "label": "Square Tower",
+          "recordId": "g20-hove-square-tower-architecture",
+          "position": [
+            -232.51,
+            -4.5,
+            -141.96
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Two-story boulder tower near canyon head spring; 1,574.8 m NAVD88."
+        },
+        {
+          "id": "hovenweep-house",
+          "label": "Hovenweep House",
+          "recordId": "g20-hove-house-architecture",
+          "position": [
+            -263.68,
+            9.5,
+            -141.55
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Rim-top masonry complex west of Square Tower; 1,589.7 m NAVD88."
+        },
+        {
+          "id": "twin-towers",
+          "label": "Twin Towers",
+          "recordId": "g20-hove-twin-towers-architecture",
+          "position": [
+            128.97,
+            2.5,
+            149.61
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Two closely set towers on a sandstone boulder; 1,580.9 m NAVD88."
+        },
+        {
+          "id": "unit-type-house",
+          "label": "Unit Type House",
+          "recordId": "g20-hove-unit-type-house-architecture",
+          "position": [
+            128.9,
+            3.5,
+            50.37
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Single-kiva six-room pueblo on north canyon rim; 1,583.8 m NAVD88."
+        },
+        {
+          "id": "rim-rock-house",
+          "label": "Rim Rock House",
+          "recordId": "g20-hove-rim-rock-house-architecture",
+          "position": [
+            83.85,
+            7.0,
+            134.88
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Masonry rooms along the south canyon edge; 1,587.6 m NAVD88."
+        },
+        {
+          "id": "tower-point",
+          "label": "Tower Point",
+          "recordId": "g20-hove-tower-point-architecture",
+          "position": [
+            25.3,
+            8.0,
+            34.5
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Promontory tower above canyon junction; 1,587.9 m NAVD88."
+        },
+        {
+          "id": "visitor-access",
+          "label": "Visitor Center / Group Point",
+          "recordId": "hovenweep-square-tower",
+          "position": [
+            264.89,
+            13.0,
+            -148.21
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Official NPS public access point east of canyon head; 1,595.8 m NAVD88."
+        }
+      ],
+      "relatedExternalSurveys": [
+        {
+          "title": "Hovenweep House — Photogrammetry Survey (2024-03-06)",
+          "creator": "National Park Service — Southeast Utah Group (@SEUG)",
+          "url": "https://sketchfab.com/3d-models/hovenweep-house-hovenweep-nm-caab11f645bf4ed79040a39894183f73",
+          "note": "Official NPS photogrammetry published on Sketchfab for architectural monitoring (view-only externally; not redistributed here)."
+        },
+        {
+          "title": "Holly House — Stabilization Photogrammetry (2024-06-25)",
+          "creator": "National Park Service — Southeast Utah Group (@SEUG)",
+          "url": "https://sketchfab.com/3d-models/hovenweep-nm-holly-house-model-6-25-2024-7bad4c572ac74f918c78572e1efa3d7d",
+          "note": "Official NPS pre-stabilization survey on Sketchfab (view-only externally; not redistributed here)."
+        }
+      ]
+    },
+    {
+      "id": "hovenweep-square-tower-1277ce",
+      "guideIds": [
+        "hovenweep-castle",
+        "hovenweep"
+      ],
+      "siteRecordId": "g20-hove-castle-architecture",
+      "title": "Square Tower Group — Survey-Derived Reconstruction (~1277 CE)",
+      "classification": "survey-derived-reconstruction",
+      "classificationLabel": "Survey-derived reconstruction (~1277 CE interpreted geometry)",
+      "file": "hovenweep-square-tower-1277ce.glb",
+      "format": "glb",
+      "bytes": 8570612,
+      "sha256": "684c9e5c06fd46c933d81edde179593ebe87978b1d6d114d8300d57860f07c05",
+      "vertexCount": 162417,
+      "triangleCount": 236484,
+      "scaleNote": "1:1 metric scale (UTM Zone 12N, meters), registered identically to Square Tower Group — As It IS so both views align to the centimeter.",
+      "provenance": {
+        "creator": "USGS 3DEP / HABS UT-132 / John Toeppen (Castle base, CC BY 4.0)",
+        "creatorUrl": "https://www.usgs.gov/3d-elevation-program",
+        "captureDate": "1277 CE (survey base 2017–2020)",
+        "method": "Aligned to observed 1:1 UTM 12N LiDAR and standing walls; reconstructed upper stories, viga/latilla timber roofs, kiva roofs, and T-shaped doorways rendered in distinct lighter earthen-plaster material.",
+        "revision": 1,
+        "sourcePage": "https://skfb.ly/69HQB",
+        "citations": [
+          {
+            "title": "USGS 3D Elevation Program — UT_StatewideCenSouth_2020_A20",
+            "url": "https://apps.nationalmap.gov/downloader/"
+          },
+          {
+            "title": "John Toeppen — Hovenweep Castle, Utah Photogrammetry (CC BY 4.0)",
+            "url": "https://skfb.ly/69HQB"
+          },
+          {
+            "title": "Library of Congress — HABS UTAH,19-ANET.V,1C- (Hovenweep Castle)",
+            "url": "https://www.loc.gov/pictures/item/ut0549/"
+          },
+          {
+            "title": "NPS — Square Tower Group",
+            "url": "https://www.nps.gov/hove/planyourvisit/squaretower.htm"
+          }
+        ]
+      },
+      "license": {
+        "name": "CC BY 4.0 (composite with USGS/HABS Public Domain)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence": "Survey-derived architectural reconstruction built over Public Domain USGS 3DEP LiDAR & Library of Congress HABS UT-132 sheets and John Toeppen's CC BY 4.0 Castle scan (https://skfb.ly/69HQB).",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "hovenweep-castle-habs-north",
+        "alt": "Black-and-white HABS photograph of the north masonry walls and D-shaped tower of Hovenweep Castle perched on sandstone bedrock.",
+        "summary": "Survey-derived ~1277 CE architectural reconstruction aligned to the observed Square Tower Group survey.",
+        "spatialNotes": "Reconstructed upper walls, roofs, and doorways are visually distinguished in lighter earthen plaster from the darker observed masonry base."
+      },
+      "camera": {
+        "position": [
+          -40,
+          230,
+          355
+        ],
+        "target": [
+          -45,
+          0,
+          -15
+        ],
+        "fovDeg": 42
+      },
+      "annotations": [
+        {
+          "id": "castle",
+          "label": "Hovenweep Castle",
+          "recordId": "g20-hove-castle-architecture",
+          "position": [
+            -202.78,
+            6.5,
+            -147.78
+          ],
+          "dates": "1200–1300 CE (1277 CE timber)",
+          "summary": "Multi-room canyon-rim complex; 1,586.3 m NAVD88."
+        },
+        {
+          "id": "square-tower",
+          "label": "Square Tower",
+          "recordId": "g20-hove-square-tower-architecture",
+          "position": [
+            -232.51,
+            -4.5,
+            -141.96
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Two-story boulder tower near canyon head spring; 1,574.8 m NAVD88."
+        },
+        {
+          "id": "hovenweep-house",
+          "label": "Hovenweep House",
+          "recordId": "g20-hove-house-architecture",
+          "position": [
+            -263.68,
+            9.5,
+            -141.55
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Rim-top masonry complex west of Square Tower; 1,589.7 m NAVD88."
+        },
+        {
+          "id": "twin-towers",
+          "label": "Twin Towers",
+          "recordId": "g20-hove-twin-towers-architecture",
+          "position": [
+            128.97,
+            2.5,
+            149.61
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Two closely set towers on a sandstone boulder; 1,580.9 m NAVD88."
+        },
+        {
+          "id": "unit-type-house",
+          "label": "Unit Type House",
+          "recordId": "g20-hove-unit-type-house-architecture",
+          "position": [
+            128.9,
+            3.5,
+            50.37
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Single-kiva six-room pueblo on north canyon rim; 1,583.8 m NAVD88."
+        },
+        {
+          "id": "rim-rock-house",
+          "label": "Rim Rock House",
+          "recordId": "g20-hove-rim-rock-house-architecture",
+          "position": [
+            83.85,
+            7.0,
+            134.88
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Masonry rooms along the south canyon edge; 1,587.6 m NAVD88."
+        },
+        {
+          "id": "tower-point",
+          "label": "Tower Point",
+          "recordId": "g20-hove-tower-point-architecture",
+          "position": [
+            25.3,
+            8.0,
+            34.5
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Promontory tower above canyon junction; 1,587.9 m NAVD88."
+        },
+        {
+          "id": "visitor-access",
+          "label": "Visitor Center / Group Point",
+          "recordId": "hovenweep-square-tower",
+          "position": [
+            264.89,
+            13.0,
+            -148.21
+          ],
+          "dates": "1200–1300 CE",
+          "summary": "Official NPS public access point east of canyon head; 1,595.8 m NAVD88."
+        }
+      ]
+    },
+    {
       "id": "hovenweep-little-ruin-canyon-lidar",
       "guideIds": [
         "hovenweep-castle",
@@ -169,27 +531,68 @@
           "dates": "1200–1300 CE",
           "summary": "Official NPS public access point east of canyon head; 1,595.8 m NAVD88."
         }
-      ],
-      "relatedExternalSurveys": [
-        {
-          "title": "Hovenweep Castle, Utah — Ground Photogrammetry (632 images)",
-          "creator": "John Toeppen (CC BY 4.0)",
-          "url": "https://sketchfab.com/3d-models/hovenweep-castle-utah-38b0384cd9a64a93966f0debd5eabed3",
-          "note": "CC BY 4.0 downloadable photogrammetry mesh on Sketchfab (login required to download; can be ingested locally via scripts/ingest-3d-model.py)."
-        },
-        {
-          "title": "Hovenweep House — Photogrammetry Survey (2024-03-06)",
-          "creator": "National Park Service — Southeast Utah Group (@SEUG)",
-          "url": "https://sketchfab.com/3d-models/hovenweep-house-hovenweep-nm-caab11f645bf4ed79040a39894183f73",
-          "note": "Official NPS photogrammetry published on Sketchfab for architectural monitoring (view-only externally; not redistributed here)."
-        },
-        {
-          "title": "Holly House — Stabilization Photogrammetry (2024-06-25)",
-          "creator": "National Park Service — Southeast Utah Group (@SEUG)",
-          "url": "https://sketchfab.com/3d-models/hovenweep-nm-holly-house-model-6-25-2024-7bad4c572ac74f918c78572e1efa3d7d",
-          "note": "Official NPS pre-stabilization survey on Sketchfab (view-only externally; not redistributed here)."
-        }
       ]
+    },
+    {
+      "id": "hovenweep-castle-photogrammetry",
+      "guideIds": [
+        "hovenweep-castle"
+      ],
+      "siteRecordId": "g20-hove-castle-architecture",
+      "title": "Hovenweep Castle — Ground Photogrammetry Survey (Close-Up)",
+      "classification": "observed-photogrammetry",
+      "classificationLabel": "Observed photogrammetry (not a reconstruction)",
+      "file": "hovenweep-castle-photogrammetry.glb",
+      "format": "glb",
+      "bytes": 7716428,
+      "sha256": "84cc33f02deac3392e2a87bb7f93ae10eff6e0b00c9aa8cbf95c1eb560afa8ec",
+      "vertexCount": 150823,
+      "triangleCount": 136218,
+      "scaleNote": "1:1 metric scale (UTM Zone 12N, ~34 m × 37 m × 13.5 m). High-resolution close-up mesh with 2048px JPEG photographic texture capturing coursed sandstone masonry, D-shaped tower walls, and window openings.",
+      "provenance": {
+        "creator": "John Toeppen",
+        "creatorUrl": "https://sketchfab.com/toeppen",
+        "captureDate": "2017-10-23",
+        "method": "Structure-from-motion photogrammetry from 632 photographs, decimated to 136k tris with 2048px JPEG texture and registered to 1:1 metric UTM Zone 12N scale.",
+        "revision": 1,
+        "sourcePage": "https://skfb.ly/69HQB",
+        "citations": [
+          {
+            "title": "John Toeppen — Hovenweep Castle, Utah Photogrammetry (CC BY 4.0)",
+            "url": "https://skfb.ly/69HQB"
+          },
+          {
+            "title": "Library of Congress — HABS UTAH,19-ANET.V,1C- (Hovenweep Castle)",
+            "url": "https://www.loc.gov/pictures/item/ut0549/"
+          }
+        ]
+      },
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence": "Published under Creative Commons Attribution 4.0 International (CC BY 4.0) by John Toeppen on Sketchfab (https://skfb.ly/69HQB).",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "hovenweep-castle-habs-tower",
+        "alt": "Black-and-white HABS photograph looking up at the coursed sandstone masonry of Hovenweep Castle's central tower.",
+        "summary": "Static HABS photograph shown initially until the 7.36 MB textured photogrammetry model is requested.",
+        "spatialNotes": "Inspect individual coursed sandstone walls, D-shaped tower masonry, and exterior openings at 1:1 metric scale; drag to orbit and scroll to zoom close."
+      },
+      "camera": {
+        "position": [
+          22,
+          17,
+          30
+        ],
+        "target": [
+          -2.5,
+          3.8,
+          3.0
+        ],
+        "fovDeg": 40
+      },
+      "annotations": []
     }
   ]
 }

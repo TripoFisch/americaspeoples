@@ -2,6 +2,14 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.41.0 — December 5, 2026
+
+Adds full Hovenweep Square Tower Group **As It IS**, **Reconstructed (~1277 CE)**, and **Hovenweep Castle Ground Photogrammetry** 3D models with live camera-preserving layer switching:
+
+- **Three new Hovenweep 3D models (`data/site-3d-models.json`, `data/site-3d/`):** Bundles **Square Tower Group — As It IS** (2 m USGS 3DEP classified LiDAR + John Toeppen CC BY 4.0 Hovenweep Castle photogrammetry + HABS UT-132 standing ruins, `7.77 MB`), **Square Tower Group — Survey-Derived Reconstruction (~1277 CE)** (aligned 1:1 UTM 12N reconstruction adding upper stories, viga/latilla timber roofs, kiva roofs, and T-shaped doorways in distinct earthen plaster, `8.17 MB`), and **Hovenweep Castle — Ground Photogrammetry Close-Up** (John Toeppen CC BY 4.0, 136k tris, 2048px texture, `7.36 MB`).
+- **Live camera-preserving layer switcher & Fly-to navigation (`scripts/site-3d-build.ts`, `src/site-3d-viewer.ts`):** Pairs `As It Is (2020)`, `Reconstructed (~1277 CE)`, and `Bare-earth LiDAR` inside a single Square Tower Group viewer so visitors can toggle eras in place from the exact same camera angle and snap directly to any of the eight documented structures (`Fly to`).
+- **PBR/photogrammetry rendering fidelity (`src/site-3d-viewer.ts`):** Adds double-sided normal shading (`gl_FrontFacing`), proper linear-to-sRGB conversion for glTF PBR materials and float vertex colors, default `[1, 1, 1, 1]` base color for textured meshes, automatic redraw when embedded textures finish decoding, and closer minimum zoom (`span × 0.012`) for wall-level inspection.
+
 ## 0.40.0 — December 5, 2026
 
 Upgrades interactive map zoom depth and adds live public topographic & shaded-relief terrain tiles across every regional and world map:

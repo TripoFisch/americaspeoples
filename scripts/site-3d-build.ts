@@ -32,6 +32,11 @@ export interface Site3DExternalSurvey {
   note: string;
 }
 
+export interface Site3DVariantRef {
+  id: string;
+  shortLabel: string;
+}
+
 export interface Site3DModel {
   id: string;
   guideIds: string[];
@@ -46,6 +51,7 @@ export interface Site3DModel {
   vertexCount: number;
   triangleCount: number;
   scaleNote: string;
+  variants?: Site3DVariantRef[];
   provenance: {
     creator: string;
     creatorUrl?: string;
@@ -186,6 +192,14 @@ export async function validateSite3DManifest(
       checkSafeHttps(ext.url, model.id + ' relatedExternalSurvey');
     }
   }
+  const allIds = new Set(manifest.models.map((m) => m.id));
+  for (const model of manifest.models) {
+    for (const v of model.variants ?? []) {
+      if (!v || !allIds.has(v.id) || !hasText(v.shortLabel)) {
+        throw new Error(`Invalid 3D variant ${v?.id} in ${model.id}`);
+      }
+    }
+  }
 }
 
 export async function copySite3DModels(manifest: Site3DManifest): Promise<void> {
@@ -205,28 +219,90 @@ export function site3DHTML(
   manifest: Site3DManifest,
   media: GuideMedia,
 ): string {
-  const models = manifest.models.filter((m) => m.guideIds.includes(guideId));
-  if (!models.length) return '';
+  const guideModels = manifest.models.filter((m) => m.guideIds.includes(guideId));
+  if (!guideModels.length) return '';
 
-  const cards = models
+  const byId = new Map(manifest.models.map((m) => [m.id, m]));
+  // Any model paired as a secondary variant of another card on this guide is rendered inside that card's switcher.
+  const secondaryVariantIds = new Set<string>();
+  for (const m of guideModels) {
+    for (const v of m.variants ?? []) {
+      if (v.id !== m.id && guideModels.some((gm) => gm.id === v.id)) {
+        secondaryVariantIds.add(v.id);
+      }
+    }
+  }
+  const primaryModels = guideModels.filter((m) => !secondaryVariantIds.has(m.id));
+
+  const cards = primaryModels
     .map((m) => {
       const fallbackImage = media.images.find((img) => img.id === m.fallback.mediaId);
       if (!fallbackImage) throw new Error('Missing fallback media for 3D model: ' + m.id);
       const isObserved = m.classification.startsWith('observed-');
       const badgeClass = isObserved ? 'site-3d-badge-observed' : 'site-3d-badge-reconstruction';
+
+      const variantModels = (m.variants ?? [])
+        .map((v) => {
+          const vm = byId.get(v.id);
+          return vm ? { ref: v, model: vm } : null;
+        })
+        .filter((item): item is { ref: Site3DVariantRef; model: Site3DModel } => item !== null);
+
       const viewerConfig = JSON.stringify({
         id: m.id,
         title: m.title,
         src: 'models/' + m.file,
         bytes: m.bytes,
         classificationLabel: m.classificationLabel,
+        isObserved,
         camera: m.camera,
         annotations: m.annotations,
+        variants: variantModels.map(({ ref, model: vm }) => ({
+          id: vm.id,
+          shortLabel: ref.shortLabel,
+          title: vm.title,
+          src: 'models/' + vm.file,
+          bytes: vm.bytes,
+          classificationLabel: vm.classificationLabel,
+          isObserved: vm.classification.startsWith('observed-'),
+        })),
       }).replace(/</g, '\\u003c');
 
-      const citationsHTML = m.provenance.citations
+      const variantSwitcherHTML =
+        variantModels.length > 1
+          ? `<div class="site-3d-variants" data-3d-variants role="group" aria-label="Switch 3D view layer">${variantModels
+              .map(
+                ({ ref, model: vm }, idx) =>
+                  `<button type="button" class="site-3d-variant-btn${vm.classification.startsWith('observed-') ? '' : ' is-reconstruction'}" data-3d-variant="${esc(vm.id)}" aria-pressed="${idx === 0 ? 'true' : 'false'}">${esc(ref.shortLabel)} <small>(${formatMB(vm.bytes)})</small></button>`,
+              )
+              .join('')}</div>`
+          : '';
+
+      const focusSelectHTML = m.annotations.length
+        ? `<label class="site-3d-focus-wrap"><span>Fly to</span><select class="site-3d-focus-select" data-3d-focus aria-label="Focus camera on structure"><option value="__overview__">Full canyon overview</option>${m.annotations
+            .map((a) => `<option value="${esc(a.id)}">${esc(a.label)}</option>`)
+            .join('')}</select></label>`
+        : '';
+
+      const allCitations = new Map<string, GuideSource>();
+      for (const srcModel of variantModels.length ? variantModels.map((v) => v.model) : [m]) {
+        for (const c of srcModel.provenance.citations) {
+          if (!allCitations.has(c.url)) allCitations.set(c.url, c);
+        }
+      }
+      const citationsHTML = [...allCitations.values()]
         .map((c) => `<li><a href="${safeSourceURL(c.url)}" target="_blank" rel="noopener">${esc(c.title)} ↗</a></li>`)
         .join('');
+
+      const variantNotesHTML =
+        variantModels.length > 1
+          ? `<details class="site-3d-variants-meta"><summary>Included 3D layers &amp; provenance (${variantModels.length})</summary><ul>${variantModels
+              .map(
+                ({ ref, model: vm }) =>
+                  `<li><strong>${esc(ref.shortLabel)}</strong> — ${esc(vm.classificationLabel)}. ${esc(vm.provenance.creator)} (${esc(vm.provenance.captureDate)}). ${esc(vm.provenance.method)} (${formatMB(vm.bytes)}, ${vm.triangleCount.toLocaleString()} tris; <a href="${safeSourceURL(vm.license.url)}" target="_blank" rel="noopener">${esc(vm.license.name)} ↗</a>)</li>`,
+              )
+              .join('')}</ul></details>`
+          : '';
 
       const annotationsHTML = m.annotations.length
         ? `<details class="site-3d-structures"><summary>Structures anchored in this 3D scene (${m.annotations.length})</summary><ul>${m.annotations
@@ -249,14 +325,15 @@ export function site3DHTML(
       return `<article class="site-3d-card" data-site-3d="${esc(m.id)}">
   <script type="application/json" data-site-3d-config>${viewerConfig}</script>
   <div class="site-3d-header">
-    <span class="site-3d-badge ${badgeClass}">${esc(m.classificationLabel)}</span>
-    <h3>${esc(m.title)}</h3>
+    <span class="site-3d-badge ${badgeClass}" data-3d-badge>${esc(m.classificationLabel)}</span>
+    <h3 data-3d-title>${esc(m.title)}</h3>
     <p class="site-3d-meta">Creator: ${m.provenance.creatorUrl ? `<a href="${safeSourceURL(m.provenance.creatorUrl)}" target="_blank" rel="noopener">${esc(m.provenance.creator)} ↗</a>` : esc(m.provenance.creator)} · Capture: ${esc(m.provenance.captureDate)} · Revision ${m.provenance.revision}</p>
   </div>
   <div class="site-3d-controls-bar">
     <button type="button" class="site-3d-load-btn" data-load-3d>Load interactive 3D model (${formatMB(m.bytes)})</button>
     <button type="button" data-cancel-3d hidden>Cancel download</button>
     <button type="button" data-unload-3d hidden>Unload 3D (show static photo)</button>
+    ${variantSwitcherHTML}
     <p class="site-3d-status" data-3d-status role="status" aria-live="polite">Static documentation photograph displayed. No 3D geometry is loaded until requested.</p>
   </div>
   <div class="site-3d-toolbar" data-3d-toolbar role="group" aria-label="3D view controls" hidden>
@@ -266,6 +343,7 @@ export function site3DHTML(
     <button type="button" data-3d-action="down" aria-label="Tilt down">↓ Tilt down</button>
     <button type="button" data-3d-action="in" aria-label="Zoom in">+</button>
     <button type="button" data-3d-action="out" aria-label="Zoom out">−</button>
+    ${focusSelectHTML}
     <button type="button" data-3d-action="labels">Hide labels</button>
     <button type="button" data-3d-action="reset">Reset view</button>
     <button type="button" data-3d-action="fullscreen">Full screen</button>
@@ -286,8 +364,9 @@ export function site3DHTML(
     <div><dt>Mesh &amp; revision</dt><dd>glTF 2.0 binary (${formatMB(m.bytes)}, ${m.vertexCount.toLocaleString()} vertices, ${m.triangleCount.toLocaleString()} triangles) · Revision ${m.provenance.revision}</dd></div>
     <div><dt>License</dt><dd><a href="${safeSourceURL(m.license.url)}" target="_blank" rel="noopener">${esc(m.license.name)} ↗</a> — ${esc(m.license.evidence)} This 3D asset retains its own terms and is not subject to the atlas’s noncommercial license.</dd></div>
   </dl>
+  ${variantNotesHTML}
   ${annotationsHTML}
-  <details class="site-3d-citations"><summary>3D model provenance &amp; citations (${m.provenance.citations.length})</summary><ul>${citationsHTML}</ul></details>
+  <details class="site-3d-citations"><summary>3D model provenance &amp; citations (${allCitations.size})</summary><ul>${citationsHTML}</ul></details>
   ${externalHTML}
 </article>`;
     })
@@ -313,7 +392,19 @@ export const site3DCSS = `
 .site-3d-load-btn{font:700 14px system-ui,sans-serif;min-height:40px;padding:8px 16px;background:#244D26;color:#F2F6F8;border:1px solid #10171A;border-radius:6px;cursor:pointer}
 .site-3d-load-btn:hover:not(:disabled){background:#3B783D}
 .site-3d-load-btn:disabled{opacity:.65;cursor:wait}
-.site-3d-controls-bar button:not(.site-3d-load-btn){font:600 14px system-ui,sans-serif;min-height:38px;padding:7px 12px;background:#E3E8EB;color:#10171A;border:1px solid #8E99A0;border-radius:5px;cursor:pointer}
+.site-3d-controls-bar button:not(.site-3d-load-btn):not(.site-3d-variant-btn){font:600 14px system-ui,sans-serif;min-height:38px;padding:7px 12px;background:#E3E8EB;color:#10171A;border:1px solid #8E99A0;border-radius:5px;cursor:pointer}
+.site-3d-variants{display:inline-flex;flex-wrap:wrap;gap:0;border:1px solid #8E99A0;border-radius:6px;overflow:hidden;background:#E3E8EB}
+.site-3d-variant-btn{font:600 13px system-ui,sans-serif;min-height:38px;padding:6px 11px;background:#E3E8EB;color:#10171A;border:0;border-right:1px solid #B4BEC4;cursor:pointer;white-space:nowrap}
+.site-3d-variant-btn:last-child{border-right:0}
+.site-3d-variant-btn small{font-weight:500;opacity:.8}
+.site-3d-variant-btn[aria-pressed="true"]{background:#244D26;color:#F2F6F8}
+.site-3d-variant-btn.is-reconstruction[aria-pressed="true"]{background:#A63108;color:#F2F6F8}
+.site-3d-variant-btn:disabled{opacity:.65;cursor:wait}
+.site-3d-focus-wrap{display:inline-flex;align-items:center;gap:5px;font:600 12px system-ui,sans-serif;color:#E3E8EB;margin-left:2px}
+.site-3d-focus-select{font:600 13px system-ui,sans-serif;min-height:34px;padding:4px 8px;background:#F2F6F8;color:#10171A;border:1px solid #8E99A0;border-radius:4px;cursor:pointer}
+.site-3d-variants-meta{margin-top:.7rem;font-size:.9rem}
+.site-3d-variants-meta ul{margin:.4rem 0 0;padding-left:1.25rem}
+.site-3d-variants-meta li{margin:.35rem 0}
 .site-3d-status{margin:0;font-size:.88rem;color:#525D64}
 .site-3d-toolbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;background:#10171A;color:#F2F6F8;border-radius:6px 6px 0 0}
 .site-3d-toolbar[hidden],.site-3d-stage[hidden],.site-3d-fallback[hidden]{display:none!important}

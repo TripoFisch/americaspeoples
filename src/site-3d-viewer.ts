@@ -12,14 +12,26 @@ interface Annotation {
   summary?: string;
 }
 
+interface ViewerVariant {
+  id: string;
+  shortLabel: string;
+  title: string;
+  src: string;
+  bytes: number;
+  classificationLabel: string;
+  isObserved: boolean;
+}
+
 interface ViewerConfig {
   id: string;
   title: string;
   src: string;
   bytes: number;
   classificationLabel: string;
+  isObserved?: boolean;
   camera: { position: [number, number, number]; target: [number, number, number]; fovDeg: number };
   annotations: Annotation[];
+  variants?: ViewerVariant[];
 }
 
 interface ParsedPrimitive {
@@ -30,6 +42,7 @@ interface ParsedPrimitive {
   indices: Uint32Array | Uint16Array | null;
   baseColor: [number, number, number, number];
   textureIndex: number | null;
+  doubleSided: boolean;
 }
 
 interface ParsedGLB {
@@ -300,15 +313,22 @@ function parseGLB(buffer: ArrayBuffer): ParsedGLB {
           normals = computeNormals(positions, indices);
         }
 
+        const linearToSRGB = (v: number): number =>
+          v <= 0 ? 0 : v >= 1 ? 1 : Math.pow(v, 1 / 2.2);
+
         let colors: Float32Array | null = null;
         if (prim.attributes?.COLOR_0 !== undefined) {
           const colRaw = readAccessor(gltf, bin, prim.attributes.COLOR_0);
           colors = new Float32Array(vertCount * 3);
+          const isFloatLinear = colRaw.data instanceof Float32Array;
           const scale = colRaw.data instanceof Uint8Array ? 255 : colRaw.data instanceof Uint16Array ? 65535 : 1;
           for (let i = 0; i < vertCount; i++) {
-            colors[i * 3] = colRaw.data[i * colRaw.numComponents] / scale;
-            colors[i * 3 + 1] = colRaw.data[i * colRaw.numComponents + 1] / scale;
-            colors[i * 3 + 2] = colRaw.data[i * colRaw.numComponents + 2] / scale;
+            const r = colRaw.data[i * colRaw.numComponents] / scale;
+            const g = colRaw.data[i * colRaw.numComponents + 1] / scale;
+            const b = colRaw.data[i * colRaw.numComponents + 2] / scale;
+            colors[i * 3] = isFloatLinear ? linearToSRGB(r) : r;
+            colors[i * 3 + 1] = isFloatLinear ? linearToSRGB(g) : g;
+            colors[i * 3 + 2] = isFloatLinear ? linearToSRGB(b) : b;
           }
         }
 
@@ -324,9 +344,22 @@ function parseGLB(buffer: ArrayBuffer): ParsedGLB {
 
         const mat = prim.material !== undefined ? gltf.materials?.[prim.material] : null;
         const pbr = mat?.pbrMetallicRoughness;
-        const factor = pbr?.baseColorFactor ?? [0.85, 0.78, 0.68, 1.0];
         const texRef = pbr?.baseColorTexture?.index;
         const texSource = texRef !== undefined ? gltf.textures?.[texRef]?.source ?? null : null;
+        const hasBaseFactor = Array.isArray(pbr?.baseColorFactor);
+        const rawFactor = hasBaseFactor
+          ? pbr.baseColorFactor
+          : texSource !== null || colors
+            ? [1, 1, 1, 1]
+            : [0.85, 0.78, 0.68, 1.0];
+        const baseColor: [number, number, number, number] = hasBaseFactor
+          ? [
+              linearToSRGB(rawFactor[0] ?? 1),
+              linearToSRGB(rawFactor[1] ?? 1),
+              linearToSRGB(rawFactor[2] ?? 1),
+              rawFactor[3] ?? 1,
+            ]
+          : [rawFactor[0] ?? 1, rawFactor[1] ?? 1, rawFactor[2] ?? 1, rawFactor[3] ?? 1];
 
         primitives.push({
           positions,
@@ -334,8 +367,9 @@ function parseGLB(buffer: ArrayBuffer): ParsedGLB {
           colors,
           uvs,
           indices,
-          baseColor: [factor[0] ?? 1, factor[1] ?? 1, factor[2] ?? 1, factor[3] ?? 1],
+          baseColor,
           textureIndex: typeof texSource === 'number' ? texSource : null,
+          doubleSided: mat?.doubleSided === true,
         });
       }
     }
@@ -483,7 +517,10 @@ class GLSceneRenderer implements SceneRenderer {
     count: number;
     baseColor: [number, number, number, number];
     texture: WebGLTexture | null;
+    doubleSided: boolean;
   }[] = [];
+  private disposed = false;
+  private onTextureReady: () => void;
   private locs: {
     aPos: number; aNorm: number; aCol: number; aUV: number;
     uMVP: WebGLUniformLocation | null;
@@ -495,7 +532,8 @@ class GLSceneRenderer implements SceneRenderer {
   private uintExt: OES_element_index_uint | null = null;
   private isWebGL2 = false;
 
-  constructor(canvas: HTMLCanvasElement, parsed: ParsedGLB) {
+  constructor(canvas: HTMLCanvasElement, parsed: ParsedGLB, onTextureReady: () => void = () => {}) {
+    this.onTextureReady = onTextureReady;
     const attempts: [string, WebGLContextAttributes][] = [
       ['webgl2', { antialias: true, alpha: false }],
       ['webgl', { antialias: true, alpha: false }],
@@ -549,6 +587,7 @@ varying vec3 vCol;
 varying vec2 vUV;
 void main() {
   vec3 n = normalize(vNorm);
+  if (!gl_FrontFacing) n = -n;
   vec3 sun = normalize(vec3(0.55, 0.78, 0.30));
   vec3 fill = normalize(vec3(-0.4, 0.35, -0.6));
   float diff = max(dot(n, sun), 0.0) * 0.72 + max(dot(n, fill), 0.0) * 0.16 + 0.28;
@@ -614,6 +653,7 @@ void main() {
         pos, norm, col, uv, idx, idxType, count,
         baseColor: prim.baseColor,
         texture: null,
+        doubleSided: prim.doubleSided,
       });
     }
 
@@ -624,7 +664,9 @@ void main() {
   private async decodeTextures(parsed: ParsedGLB): Promise<void> {
     if (!parsed.images.length || typeof createImageBitmap !== 'function') return;
     const gl = this.gl;
+    let uploadedAny = false;
     for (let i = 0; i < parsed.images.length; i++) {
+      if (this.disposed || gl.isContextLost()) return;
       const img = parsed.images[i];
       if (!img.data.byteLength) {
         this.textures.push(null);
@@ -633,6 +675,7 @@ void main() {
       try {
         const blob = new Blob([img.data], { type: img.mimeType });
         const bitmap = await createImageBitmap(blob);
+        if (this.disposed || gl.isContextLost()) { bitmap.close(); return; }
         const tex = gl.createTexture();
         if (!tex) { bitmap.close(); this.textures.push(null); continue; }
         gl.bindTexture(gl.TEXTURE_2D, tex);
@@ -646,10 +689,12 @@ void main() {
         for (let p = 0; p < parsed.primitives.length; p++) {
           if (parsed.primitives[p].textureIndex === i) this.drawCalls[p].texture = tex;
         }
+        uploadedAny = true;
       } catch {
         this.textures.push(null);
       }
     }
+    if (uploadedAny && !this.disposed) this.onTextureReady();
   }
 
   render(mvp: Float32Array, width: number, height: number): void {
@@ -657,13 +702,14 @@ void main() {
     gl.viewport(0, 0, width, height);
     gl.clearColor(0.89, 0.92, 0.93, 1.0);
     gl.enable(gl.DEPTH_TEST);
-    gl.enable(gl.CULL_FACE);
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
 
     gl.useProgram(this.program);
     gl.uniformMatrix4fv(this.locs.uMVP, false, mvp);
 
     for (const dc of this.drawCalls) {
+      if (dc.doubleSided) gl.disable(gl.CULL_FACE);
+      else gl.enable(gl.CULL_FACE);
       gl.bindBuffer(gl.ARRAY_BUFFER, dc.pos);
       gl.enableVertexAttribArray(this.locs.aPos);
       gl.vertexAttribPointer(this.locs.aPos, 3, gl.FLOAT, false, 0, 0);
@@ -706,6 +752,7 @@ void main() {
   }
 
   dispose(): void {
+    this.disposed = true;
     const gl = this.gl;
     for (const b of this.buffers) gl.deleteBuffer(b);
     for (const t of this.textures) if (t) gl.deleteTexture(t);
@@ -727,14 +774,50 @@ function mount3DViewer(root: HTMLElement): void {
   const unloadBtn = root.querySelector<HTMLButtonElement>('[data-unload-3d]');
   const labelsBtn = root.querySelector<HTMLButtonElement>('[data-3d-action="labels"]');
   const toolbarEl = root.querySelector<HTMLElement>('[data-3d-toolbar]');
+  const badgeEl = root.querySelector<HTMLElement>('[data-3d-badge]');
+  const titleEl = root.querySelector<HTMLElement>('[data-3d-title]');
+  const focusSelect = root.querySelector<HTMLSelectElement>('[data-3d-focus]');
+  const variantBtns = [...root.querySelectorAll<HTMLButtonElement>('[data-3d-variant]')];
   let canvas = root.querySelector<HTMLCanvasElement>('[data-3d-canvas]');
   const pinsEl = root.querySelector<HTMLElement>('[data-3d-pins]');
   if (!fallbackEl || !stageEl || !statusEl || !loadBtn || !cancelBtn || !unloadBtn || !toolbarEl || !canvas || !pinsEl) return;
+
+  const variants: ViewerVariant[] =
+    config.variants && config.variants.length
+      ? config.variants
+      : [
+          {
+            id: config.id,
+            shortLabel: config.title,
+            title: config.title,
+            src: config.src,
+            bytes: config.bytes,
+            classificationLabel: config.classificationLabel,
+            isObserved: config.isObserved !== false,
+          },
+        ];
+  let activeVariant: ViewerVariant = variants[0];
+  const parsedCache = new Map<string, ParsedGLB>();
 
   let controller: AbortController | null = null;
   let renderer: SceneRenderer | null = null;
   let showLabels = true;
   let rafPending = false;
+
+  const syncVariantUI = () => {
+    for (const btn of variantBtns) {
+      btn.setAttribute('aria-pressed', String(btn.dataset['3dVariant'] === activeVariant.id));
+    }
+    if (badgeEl) {
+      badgeEl.textContent = activeVariant.classificationLabel;
+      badgeEl.classList.toggle('site-3d-badge-observed', activeVariant.isObserved);
+      badgeEl.classList.toggle('site-3d-badge-reconstruction', !activeVariant.isObserved);
+    }
+    if (titleEl) titleEl.textContent = activeVariant.title;
+    if (!renderer) {
+      loadBtn.textContent = `Load interactive 3D model (${formatMB(activeVariant.bytes)})`;
+    }
+  };
 
   const freshCanvas = (): HTMLCanvasElement => {
     const next = canvas!.cloneNode(false) as HTMLCanvasElement;
@@ -778,7 +861,7 @@ function mount3DViewer(root: HTMLElement): void {
       parsed.boundsMax[2] - parsed.boundsMin[2],
     );
     if (span > 0) {
-      minRadius = Math.max(1.0, span * 0.08);
+      minRadius = Math.max(1.2, span * 0.012);
       maxRadius = span * 2.5;
     }
   };
@@ -800,7 +883,7 @@ function mount3DViewer(root: HTMLElement): void {
       target[1] + radius * Math.sin(pitch),
       target[2] + radius * Math.cos(pitch) * Math.cos(yaw),
     ];
-    const proj = mat4Perspective((config.camera.fovDeg * Math.PI) / 180, cssW / cssH, Math.max(0.5, radius * 0.01), Math.max(2000, radius * 8));
+    const proj = mat4Perspective((config.camera.fovDeg * Math.PI) / 180, cssW / cssH, Math.max(0.25, radius * 0.005), Math.max(2000, radius * 8));
     const view = mat4LookAt(eye, target);
     const mvp = mat4Multiply(proj, view);
     renderer.render(mvp, w, h);
@@ -841,6 +924,7 @@ function mount3DViewer(root: HTMLElement): void {
     pitch = initialPitch;
     radius = initialRadius;
     target = [...config.camera.target];
+    if (focusSelect) focusSelect.value = '__overview__';
     scheduleDraw();
   };
 
@@ -856,46 +940,61 @@ function mount3DViewer(root: HTMLElement): void {
     fallbackEl.hidden = false;
     loadBtn.hidden = false;
     loadBtn.disabled = false;
-    loadBtn.textContent = `Load interactive 3D model (${formatMB(config.bytes)})`;
+    for (const btn of variantBtns) btn.disabled = false;
+    loadBtn.textContent = `Load interactive 3D model (${formatMB(activeVariant.bytes)})`;
     statusEl.textContent = message ?? 'Static documentation photograph displayed. No 3D geometry is loaded.';
   };
 
-  loadBtn.addEventListener('click', async () => {
-    if (renderer) return;
+  const fetchParsedVariant = async (variant: ViewerVariant, signal: AbortSignal): Promise<{ parsed: ParsedGLB; bytes: number }> => {
+    const cached = parsedCache.get(variant.id);
+    if (cached) return { parsed: cached, bytes: variant.bytes };
+    statusEl.textContent = `Downloading ${variant.shortLabel} (${formatMB(variant.bytes)})…`;
+    const response = await fetch(variant.src, { signal });
+    if (!response.ok) throw new Error(`HTTP ${response.status} while loading 3D model.`);
+    let buffer: ArrayBuffer;
+    if (response.body && typeof response.body.getReader === 'function') {
+      const reader = response.body.getReader();
+      const total = Number(response.headers.get('Content-Length')) || variant.bytes;
+      const chunks: Uint8Array[] = [];
+      let received = 0;
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        chunks.push(value);
+        received += value.byteLength;
+        statusEl.textContent = `Downloading ${variant.shortLabel}… ${formatMB(received)} / ${formatMB(total)}`;
+      }
+      const merged = new Uint8Array(received);
+      let pos = 0;
+      for (const c of chunks) { merged.set(c, pos); pos += c.byteLength; }
+      buffer = merged.buffer;
+    } else {
+      buffer = await response.arrayBuffer();
+    }
+    statusEl.textContent = 'Parsing glTF 2.0 geometry…';
+    const parsed = parseGLB(buffer);
+    parsedCache.set(variant.id, parsed);
+    return { parsed, bytes: buffer.byteLength };
+  };
+
+  const loadVariant = async (variant: ViewerVariant, preserveCamera: boolean) => {
+    controller?.abort();
     controller = new AbortController();
+    const prevVariant = activeVariant;
+    activeVariant = variant;
+    syncVariantUI();
     loadBtn.disabled = true;
     cancelBtn.hidden = false;
-    statusEl.textContent = `Downloading ${formatMB(config.bytes)} 3D model…`;
+    for (const btn of variantBtns) btn.disabled = true;
     try {
-      const response = await fetch(config.src, { signal: controller.signal });
-      if (!response.ok) throw new Error(`HTTP ${response.status} while loading 3D model.`);
-      let buffer: ArrayBuffer;
-      if (response.body && typeof response.body.getReader === 'function') {
-        const reader = response.body.getReader();
-        const total = Number(response.headers.get('Content-Length')) || config.bytes;
-        const chunks: Uint8Array[] = [];
-        let received = 0;
-        while (true) {
-          const { done, value } = await reader.read();
-          if (done) break;
-          chunks.push(value);
-          received += value.byteLength;
-          statusEl.textContent = `Downloading 3D model… ${formatMB(received)} / ${formatMB(total)}`;
-        }
-        const merged = new Uint8Array(received);
-        let pos = 0;
-        for (const c of chunks) { merged.set(c, pos); pos += c.byteLength; }
-        buffer = merged.buffer;
-      } else {
-        buffer = await response.arrayBuffer();
-      }
-      statusEl.textContent = 'Parsing glTF 2.0 geometry…';
-      const parsed = parseGLB(buffer);
+      const { parsed, bytes } = await fetchParsedVariant(variant, controller.signal);
       updateCameraBounds(parsed);
       fallbackEl.hidden = true;
       stageEl.hidden = false;
+      renderer?.dispose();
+      renderer = null;
       try {
-        renderer = new GLSceneRenderer(freshCanvas(), parsed);
+        renderer = new GLSceneRenderer(freshCanvas(), parsed, scheduleDraw);
       } catch {
         renderer = new SoftwareSceneRenderer(freshCanvas(), parsed);
       }
@@ -903,18 +1002,60 @@ function mount3DViewer(root: HTMLElement): void {
       loadBtn.hidden = true;
       cancelBtn.hidden = true;
       unloadBtn.hidden = false;
-      resetCamera();
-      statusEl.textContent = `Loaded ${config.title} (${formatMB(buffer.byteLength)}, ${renderer.modeLabel}). Drag to orbit, scroll to zoom, Shift+drag to pan.`;
+      if (preserveCamera) scheduleDraw();
+      else resetCamera();
+      statusEl.textContent = `Loaded ${variant.title} (${formatMB(bytes)}, ${renderer.modeLabel}). Drag to orbit, scroll to zoom, Shift+drag to pan.`;
     } catch (err) {
       if ((err as Error).name === 'AbortError') {
-        unloadModel('3D download cancelled. Showing static documentation photograph.');
+        if (preserveCamera && renderer) {
+          activeVariant = prevVariant;
+          syncVariantUI();
+          cancelBtn.hidden = true;
+          statusEl.textContent = `Switch cancelled. Showing ${activeVariant.title}.`;
+        } else {
+          unloadModel('3D download cancelled. Showing static documentation photograph.');
+        }
       } else {
         unloadModel(`Could not load interactive 3D view (${(err as Error).message}). Showing static photograph fallback.`);
-        loadBtn.textContent = `Retry 3D model (${formatMB(config.bytes)})`;
+        loadBtn.textContent = `Retry 3D model (${formatMB(activeVariant.bytes)})`;
       }
     } finally {
       controller = null;
+      for (const btn of variantBtns) btn.disabled = false;
     }
+  };
+
+  loadBtn.addEventListener('click', () => {
+    if (renderer) return;
+    void loadVariant(activeVariant, false);
+  });
+
+  for (const btn of variantBtns) {
+    btn.addEventListener('click', () => {
+      const next = variants.find((v) => v.id === btn.dataset['3dVariant']);
+      if (!next) return;
+      if (renderer) {
+        if (next.id === activeVariant.id) return;
+        void loadVariant(next, true);
+      } else {
+        activeVariant = next;
+        syncVariantUI();
+      }
+    });
+  }
+
+  focusSelect?.addEventListener('change', () => {
+    const val = focusSelect.value;
+    if (val === '__overview__') {
+      resetCamera();
+      return;
+    }
+    const ann = config.annotations.find((a) => a.id === val);
+    if (!ann) return;
+    target = [ann.position[0], ann.position[1], ann.position[2]];
+    radius = Math.max(minRadius, Math.min(maxRadius, 52));
+    pitch = 0.42;
+    scheduleDraw();
   });
 
   cancelBtn.addEventListener('click', () => {

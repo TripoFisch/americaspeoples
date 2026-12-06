@@ -47,13 +47,17 @@ test('Hovenweep LiDAR GLB has valid glTF 2.0 binary structure and finite metric 
   assert.ok(gltf.meshes[0].primitives[0].attributes.COLOR_0 !== undefined);
 });
 
-test('site3DHTML renders on-demand button, classification badge, static fallback, and provenance', () => {
+test('site3DHTML renders on-demand button, classification badge, variant switcher, static fallback, and provenance', () => {
   const html = site3DHTML('hovenweep-castle', manifest, media);
   assert.match(html, /data-load-3d/);
   assert.match(html, /Observed survey/);
   assert.match(html, /hovenweep-castle-habs-north\.jpg/);
   assert.match(html, /U\.S\. Geological Survey/);
   assert.match(html, /Hovenweep Castle/);
+  assert.match(html, /data-3d-variant="hovenweep-square-tower-as-is"/);
+  assert.match(html, /data-3d-variant="hovenweep-square-tower-1277ce"/);
+  assert.match(html, /Reconstructed \(~1277 CE\)/);
+  assert.match(html, /hovenweep-castle-photogrammetry/);
   assert.equal(site3DHTML('chaco', manifest, media), '');
 });
 
