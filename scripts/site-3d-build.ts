@@ -23,6 +23,7 @@ export interface Site3DAnnotation {
   position: [number, number, number];
   dates?: string;
   summary?: string;
+  camera?: { position: [number, number, number]; target: [number, number, number] };
 }
 
 export interface Site3DExternalSurvey {

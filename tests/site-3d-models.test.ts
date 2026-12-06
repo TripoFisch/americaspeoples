@@ -58,6 +58,12 @@ test('site3DHTML renders on-demand button, classification badge, variant switche
   assert.match(html, /data-3d-variant="hovenweep-square-tower-1277ce"/);
   assert.match(html, /Reconstructed \(~1277 CE\)/);
   assert.match(html, /hovenweep-castle-photogrammetry/);
+  const mv = site3DHTML('mesa-verde', manifest, media);
+  assert.match(mv, /data-3d-variant="mesa-verde-chapin-canyons-as-is"/);
+  assert.match(mv, /data-3d-variant="mesa-verde-chapin-canyons-1260ce"/);
+  assert.match(mv, /Reconstructed \(~1260 CE\)/);
+  assert.match(mv, /mesa-verde-cliff-palace-photogrammetry/);
+  assert.match(mv, /mesa-verde-balcony-house-photogrammetry/);
   assert.equal(site3DHTML('chaco', manifest, media), '');
 });
 

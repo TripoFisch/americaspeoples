@@ -10,6 +10,7 @@ interface Annotation {
   position: [number, number, number];
   dates?: string;
   summary?: string;
+  camera?: { position: [number, number, number]; target: [number, number, number] };
 }
 
 interface ViewerVariant {
@@ -1052,9 +1053,20 @@ function mount3DViewer(root: HTMLElement): void {
     }
     const ann = config.annotations.find((a) => a.id === val);
     if (!ann) return;
-    target = [ann.position[0], ann.position[1], ann.position[2]];
-    radius = Math.max(minRadius, Math.min(maxRadius, 52));
-    pitch = 0.42;
+    if (ann.camera) {
+      const fdx = ann.camera.position[0] - ann.camera.target[0];
+      const fdy = ann.camera.position[1] - ann.camera.target[1];
+      const fdz = ann.camera.position[2] - ann.camera.target[2];
+      const fr = Math.hypot(fdx, fdy, fdz) || 60;
+      target = [...ann.camera.target];
+      radius = Math.max(minRadius, Math.min(maxRadius, fr));
+      yaw = Math.atan2(fdx, fdz);
+      pitch = Math.max(0.06, Math.min(1.48, Math.asin(Math.max(-0.98, Math.min(0.98, fdy / fr)))));
+    } else {
+      target = [ann.position[0], ann.position[1], ann.position[2]];
+      radius = Math.max(minRadius, Math.min(maxRadius, 52));
+      pitch = 0.42;
+    }
     scheduleDraw();
   });
 

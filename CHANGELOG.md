@@ -2,6 +2,14 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.42.0 — December 5, 2026
+
+Adds four interactive 3D models for **Mesa Verde National Park** (`sites/mesa-verde.html`) with live **As It IS ↔ ~1260 CE** switching and alcove-facing `Fly to` viewpoints:
+
+- **Chapin Mesa Canyons — As It IS ↔ Reconstructed (~1260 CE) (`data/site-3d-models.json`, `data/site-3d/`):** Bundles 100% Public Domain 1:1 metric USGS 3DEP LiDAR of Cliff, Fewkes & Soda Canyons (`CO_Southwest_NRCS_2018_D18`, `230 m` canyon relief) with carved sandstone alcoves and seven anchored complexes (`Cliff Palace`, `Balcony House`, `Sun Temple`, `Oak Tree House`, `Fire Temple`, `New Fire House`, `Sun Point Pueblo`), paired in a single live camera-preserving switcher between **As It Is (2018)** (`5.94 MB`) and **Reconstructed (~1260 CE)** (`6.57 MB`).
+- **Close-up textured photogrammetry (`sites/mesa-verde.html`):** Adds dedicated close-up 3D cards for **Cliff Palace** (`4.54 MB`, 130k tris, 4×1536px JPEGs, Sara Carena `CC BY-NC 4.0`) and **Balcony House** (`1.85 MB`, 33k tris, 2048px JPEG, John Toeppen `CC BY-SA 4.0`).
+- **Per-structure alcove camera presets (`scripts/site-3d-build.ts`, `src/site-3d-viewer.ts`):** Extends `Fly to` annotations with optional directional camera viewpoints so selecting Cliff Palace or Balcony House looks directly across the canyon into the cliff alcove.
+
 ## 0.41.0 — December 5, 2026
 
 Adds full Hovenweep Square Tower Group **As It IS**, **Reconstructed (~1277 CE)**, and **Hovenweep Castle Ground Photogrammetry** 3D models with live camera-preserving layer switching:

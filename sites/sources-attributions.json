@@ -16345,18 +16345,28 @@
     {
       "title": "Balcony House — history and archaeology",
       "urls": [
-        "https://www.nps.gov/meve/learn/historyculture/cd_balcony_house.htm"
+        "https://www.nps.gov/meve/learn/historyculture/cd_balcony_house.htm",
+        "https://skfb.ly/ZyFp"
       ],
       "creators": [
-        "National Park Service"
+        "National Park Service",
+        "John Toeppen"
       ],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
+      "kind": "Reused 3D survey / model",
+      "license": "CC BY-SA 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "notes": [
+        "Observed photogrammetry (not a reconstruction)",
+        "Ground photogrammetry cleaned of outer bounding-box cover faces, oriented front-facing with 2048px JPEG texture.",
+        "Published under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) by John Toeppen on Sketchfab (https://skfb.ly/ZyFp).",
+        "Used in: mesa-verde"
+      ],
       "usedIn": [
         "Record: site-mesa-balcony-house",
-        "data/local-places-expansion-records.json"
+        "data/local-places-expansion-records.json",
+        "3D survey / model: mesa-verde-balcony-house-photogrammetry"
       ]
     },
     {
@@ -37146,6 +37156,30 @@
       "usedIn": [
         "Record: site-mesa-cliff-palace",
         "data/local-places-expansion-records.json"
+      ]
+    },
+    {
+      "title": "Cliff Palace, Mesa Verde — Photogrammetry Survey (Close-Up)",
+      "urls": [
+        "https://skfb.ly/onGV6",
+        "https://www.nps.gov/meve/learn/historyculture/cd_cliff_palace.htm"
+      ],
+      "creators": [
+        "Sara Carena"
+      ],
+      "kind": "Reused 3D survey / model",
+      "license": "CC BY-NC 4.0 (NonCommercial)",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-nc/4.0/"
+      ],
+      "notes": [
+        "Observed photogrammetry (not a reconstruction)",
+        "Photogrammetry survey of Cliff Palace decimated to 130k tris with 4x1536px JPEG textures, leveled and oriented front-facing.",
+        "Published under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) by Sara Carena on Sketchfab (https://skfb.ly/onGV6); permitted on this noncommercial educational atlas with attribution.",
+        "Used in: mesa-verde"
+      ],
+      "usedIn": [
+        "3D survey / model: mesa-verde-cliff-palace-photogrammetry"
       ]
     },
     {
@@ -449399,17 +449433,19 @@
         "https://apps.nationalmap.gov/downloader/",
         "https://www.nps.gov/hove/planyourvisit/squaretower.htm",
         "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_StatewideCenSouth_2020_A20/TIFF/USGS_1M_12_x66y414_UT_StatewideCenSouth_2020_A20.tif",
-        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_StatewideCenSouth_2020_A20/TIFF/USGS_1M_12_x67y414_UT_StatewideCenSouth_2020_A20.tif"
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_StatewideCenSouth_2020_A20/TIFF/USGS_1M_12_x67y414_UT_StatewideCenSouth_2020_A20.tif",
+        "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm"
       ],
       "creators": [
         "USGS 3DEP / HABS UT-132 / John Toeppen (Castle photogrammetry, CC BY 4.0)",
         "USGS 3DEP / HABS UT-132 / John Toeppen (Castle base, CC BY 4.0)",
         "U.S. Geological Survey — 3D Elevation Program (3DEP)",
         "John Toeppen",
+        "USGS 3DEP / NPS / HABS",
         "National Park Service"
       ],
       "kind": "Reused 3D survey / model",
-      "license": "CC BY 4.0",
+      "license": "Public Domain (U.S. Federal Government Work — USGS/NPS)",
       "licenseUrls": [
         "https://creativecommons.org/licenses/by/4.0/",
         "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
@@ -449428,7 +449464,14 @@
         "Observed photogrammetry (not a reconstruction)",
         "Structure-from-motion photogrammetry from 632 photographs, decimated to 136k tris with 2048px JPEG texture and registered to 1:1 metric UTM Zone 12N scale.",
         "Published under Creative Commons Attribution 4.0 International (CC BY 4.0) by John Toeppen on Sketchfab (https://skfb.ly/69HQB).",
-        "Used in: hovenweep-castle"
+        "Used in: hovenweep-castle",
+        "Observed survey · LiDAR & Standing Ruins (Public Domain)",
+        "1:1 metric UTM Zone 12N USGS 3DEP LiDAR of Cliff, Fewkes & Soda Canyons with carved cliff alcoves and standing ruined masonry for seven Chapin Mesa complexes.",
+        "Built entirely from Public Domain USGS 3DEP LiDAR and National Park Service / HABS federal documentation so the main Chapin Canyons toggle carries no NonCommercial restrictions.",
+        "Used in: mesa-verde",
+        "Survey-derived reconstruction (~1260 CE interpreted geometry)",
+        "Aligned to observed 1:1 UTM 12N LiDAR and lower weathered walls; reconstructed upper cliff-dwelling stories, viga roofs, Balcony House timber balcony, and roofed kiva plazas rendered in lighter earthen-plaster material.",
+        "Survey-derived ~1260 CE architectural reconstruction built strictly on Public Domain USGS 3DEP LiDAR and NPS / HABS documentation."
       ],
       "usedIn": [
         "Guide: hovenweep-castle",
@@ -449438,6 +449481,8 @@
         "3D survey / model: hovenweep-square-tower-1277ce",
         "3D survey / model: hovenweep-little-ruin-canyon-lidar",
         "3D survey / model: hovenweep-castle-photogrammetry",
+        "3D survey / model: mesa-verde-chapin-canyons-as-is",
+        "3D survey / model: mesa-verde-chapin-canyons-1260ce",
         "Record: hovenweep-square-tower",
         "Record: g20-hove-castle-architecture",
         "Record: g20-hove-house-architecture",
@@ -449452,7 +449497,11 @@
         "data/literature-intake-2026-10-28.json",
         "data/research-proposals.json",
         "data/six-guide-expansion-records.json",
-        "data/world/americas-pacific-parity.json"
+        "data/world/americas-pacific-parity.json",
+        "Record: site-mesa-long-house",
+        "Record: site-mesa-step-house-pithouses",
+        "Record: site-mesa-step-house-masonry",
+        "data/local-places-expansion-records.json"
       ]
     },
     {
@@ -450947,25 +450996,6 @@
         "Record: eu-fr-grotte-mandrin",
         "Europe source: fr-slimak-2024",
         "data/world/pleistocene-europe.json"
-      ]
-    },
-    {
-      "title": "Long House — history and archaeology",
-      "urls": [
-        "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm"
-      ],
-      "creators": [
-        "National Park Service"
-      ],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "Record: site-mesa-long-house",
-        "Record: site-mesa-step-house-pithouses",
-        "Record: site-mesa-step-house-masonry",
-        "data/local-places-expansion-records.json"
       ]
     },
     {

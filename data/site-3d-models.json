@@ -593,6 +593,428 @@
         "fovDeg": 40
       },
       "annotations": []
+    },
+    {
+      "id": "mesa-verde-chapin-canyons-as-is",
+      "guideIds": [
+        "mesa-verde"
+      ],
+      "siteRecordId": "site-mesa-cliff-palace",
+      "title": "Mesa Verde Chapin Canyons — As It IS (LiDAR & Standing Ruins)",
+      "classification": "observed-survey",
+      "classificationLabel": "Observed survey · LiDAR & Standing Ruins (Public Domain)",
+      "file": "mesa-verde-chapin-canyons-as-is.glb",
+      "format": "glb",
+      "bytes": 6225124,
+      "sha256": "7560df22feee1f54c3bef1685bbd50a35e79868428b936bd529ce3ba7b2c584d",
+      "vertexCount": 110264,
+      "triangleCount": 195652,
+      "scaleNote": "1:1 metric scale (UTM Zone 12N, meters; 1.66 km east-west × 1.17 km north-south, 230 m vertical canyon relief across Cliff, Fewkes & Soda Canyons, centered at UTM E 724,510 m / N 4,116,160.5 m).",
+      "variants": [
+        {
+          "id": "mesa-verde-chapin-canyons-as-is",
+          "shortLabel": "As It Is (2018)"
+        },
+        {
+          "id": "mesa-verde-chapin-canyons-1260ce",
+          "shortLabel": "Reconstructed (~1260 CE)"
+        }
+      ],
+      "provenance": {
+        "creator": "USGS 3DEP / NPS / HABS",
+        "creatorUrl": "https://www.usgs.gov/3d-elevation-program",
+        "captureDate": "2018 (CO_Southwest_NRCS_2018_D18)",
+        "method": "1:1 metric UTM Zone 12N USGS 3DEP LiDAR of Cliff, Fewkes & Soda Canyons with carved cliff alcoves and standing ruined masonry for seven Chapin Mesa complexes.",
+        "revision": 1,
+        "sourcePage": "https://apps.nationalmap.gov/downloader/",
+        "citations": [
+          {
+            "title": "USGS 3D Elevation Program — CO_Southwest_NRCS_2018_D18",
+            "url": "https://apps.nationalmap.gov/downloader/"
+          },
+          {
+            "title": "NPS — Mesa Verde National Park Cliff Dwellings",
+            "url": "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm"
+          }
+        ]
+      },
+      "license": {
+        "name": "Public Domain (U.S. Federal Government Work — USGS/NPS)",
+        "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+        "evidence": "Built entirely from Public Domain USGS 3DEP LiDAR and National Park Service / HABS federal documentation so the main Chapin Canyons toggle carries no NonCommercial restrictions.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "mesa-verde-cliff-palace",
+        "alt": "Cliff Palace cliff dwelling in its sandstone alcove at Mesa Verde National Park.",
+        "summary": "Static photograph shown initially so no 3D mesh bytes download until requested. Select Load interactive 3D model to explore Cliff, Fewkes & Soda Canyons and toggle live between As It Is (2018) and Reconstructed (~1260 CE) from the exact same camera angle.",
+        "spatialNotes": "Use Fly to in the 3D toolbar to snap directly into Cliff Palace, Balcony House, Sun Temple, Oak Tree House, Fire Temple, New Fire House, or Sun Point Pueblo."
+      },
+      "camera": {
+        "position": [
+          0,
+          760,
+          1240
+        ],
+        "target": [
+          -20,
+          -25,
+          -20
+        ],
+        "fovDeg": 42
+      },
+      "annotations": [
+        {
+          "id": "cliff-palace",
+          "label": "Cliff Palace",
+          "recordId": "site-mesa-cliff-palace",
+          "position": [
+            -122.28,
+            24.0,
+            -217.67
+          ],
+          "dates": "1190–1280 CE",
+          "summary": "Largest cliff dwelling in North America (~150 rooms, 21 kivas) in Cliff Canyon; 2,076.2 m NAVD88.",
+          "camera": {
+            "position": [
+              -245,
+              52,
+              -145
+            ],
+            "target": [
+              -122.28,
+              14.0,
+              -217.67
+            ]
+          }
+        },
+        {
+          "id": "balcony-house",
+          "label": "Balcony House",
+          "recordId": "g20-mesa-balcony-rebuilding",
+          "position": [
+            617.91,
+            16.0,
+            307.46
+          ],
+          "dates": "1180–1278 CE",
+          "summary": "High-alcove cliff dwelling (~40 rooms, timber balcony) above Soda Canyon; 2,065.4 m NAVD88.",
+          "camera": {
+            "position": [
+              715,
+              32,
+              325
+            ],
+            "target": [
+              617.91,
+              3.0,
+              307.46
+            ]
+          }
+        },
+        {
+          "id": "sun-temple",
+          "label": "Sun Temple",
+          "recordId": "site-mesa-sun-temple",
+          "position": [
+            -297.53,
+            8.0,
+            -124.16
+          ],
+          "dates": "c. 1250–1280 CE",
+          "summary": "D-shaped double-walled ceremonial structure overlooking Cliff and Fewkes Canyons; 2,042.3 m NAVD88.",
+          "camera": {
+            "position": [
+              -215,
+              48,
+              -45
+            ],
+            "target": [
+              -297.53,
+              -6.0,
+              -124.16
+            ]
+          }
+        },
+        {
+          "id": "oak-tree-house",
+          "label": "Oak Tree House",
+          "recordId": "site-mesa-cliff-palace",
+          "position": [
+            -264.22,
+            -14.0,
+            -374.9
+          ],
+          "dates": "1200–1280 CE",
+          "summary": "Multi-kiva cliff dwelling tucked along Fewkes Canyon north of Sun Temple; 2,031.5 m NAVD88.",
+          "camera": {
+            "position": [
+              -345,
+              12,
+              -310
+            ],
+            "target": [
+              -264.22,
+              -24.0,
+              -374.9
+            ]
+          }
+        },
+        {
+          "id": "fire-temple",
+          "label": "Fire Temple",
+          "recordId": "site-mesa-sun-temple",
+          "position": [
+            -458.4,
+            26.0,
+            -325.31
+          ],
+          "dates": "1200–1280 CE",
+          "summary": "Symmetrical ceremonial court in Fewkes Canyon alcove; 2,077.1 m NAVD88.",
+          "camera": {
+            "position": [
+              -410,
+              42,
+              -245
+            ],
+            "target": [
+              -458.4,
+              17.0,
+              -325.31
+            ]
+          }
+        },
+        {
+          "id": "new-fire-house",
+          "label": "New Fire House",
+          "recordId": "site-mesa-sun-temple",
+          "position": [
+            -533.15,
+            33.0,
+            -295.56
+          ],
+          "dates": "1200–1280 CE",
+          "summary": "Companion cliff rooms adjoining Fire Temple along Fewkes Canyon; 2,084.7 m NAVD88.",
+          "camera": {
+            "position": [
+              -485,
+              48,
+              -220
+            ],
+            "target": [
+              -533.15,
+              24.0,
+              -295.56
+            ]
+          }
+        },
+        {
+          "id": "sun-point-pueblo",
+          "label": "Sun Point Pueblo",
+          "recordId": "g20-mesa-sun-point-pueblo",
+          "position": [
+            -617.22,
+            34.0,
+            375.5
+          ],
+          "dates": "1200–1275 CE",
+          "summary": "Late mesa-top unit pueblo on Chapin Mesa; 2,086.2 m NAVD88.",
+          "camera": {
+            "position": [
+              -550,
+              64,
+              445
+            ],
+            "target": [
+              -617.22,
+              26.0,
+              375.5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "mesa-verde-chapin-canyons-1260ce",
+      "guideIds": [
+        "mesa-verde"
+      ],
+      "siteRecordId": "site-mesa-cliff-palace",
+      "title": "Mesa Verde Chapin Canyons — Survey-Derived Reconstruction (~1260 CE)",
+      "classification": "survey-derived-reconstruction",
+      "classificationLabel": "Survey-derived reconstruction (~1260 CE interpreted geometry)",
+      "file": "mesa-verde-chapin-canyons-1260ce.glb",
+      "format": "glb",
+      "bytes": 6889888,
+      "sha256": "627dee30d11282ff5a4f9ee4d19947c6c5da982d059ba1ad5735d63bbb185a93",
+      "vertexCount": 127730,
+      "triangleCount": 203292,
+      "scaleNote": "1:1 metric scale (UTM Zone 12N, meters), registered identically to Mesa Verde Chapin Canyons — As It IS so both views align to the centimeter.",
+      "provenance": {
+        "creator": "USGS 3DEP / NPS / HABS",
+        "creatorUrl": "https://www.usgs.gov/3d-elevation-program",
+        "captureDate": "1260 CE (survey base 2018)",
+        "method": "Aligned to observed 1:1 UTM 12N LiDAR and lower weathered walls; reconstructed upper cliff-dwelling stories, viga roofs, Balcony House timber balcony, and roofed kiva plazas rendered in lighter earthen-plaster material.",
+        "revision": 1,
+        "sourcePage": "https://apps.nationalmap.gov/downloader/",
+        "citations": [
+          {
+            "title": "USGS 3D Elevation Program — CO_Southwest_NRCS_2018_D18",
+            "url": "https://apps.nationalmap.gov/downloader/"
+          },
+          {
+            "title": "NPS — Mesa Verde National Park Cliff Dwellings",
+            "url": "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm"
+          }
+        ]
+      },
+      "license": {
+        "name": "Public Domain (U.S. Federal Government Work — USGS/NPS)",
+        "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+        "evidence": "Survey-derived ~1260 CE architectural reconstruction built strictly on Public Domain USGS 3DEP LiDAR and NPS / HABS documentation.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "mesa-verde-cliff-palace",
+        "alt": "Cliff Palace cliff dwelling in its sandstone alcove at Mesa Verde National Park.",
+        "summary": "Survey-derived ~1260 CE reconstruction aligned to the observed Chapin Canyons LiDAR survey.",
+        "spatialNotes": "Reconstructed upper stories, timber balcony deck, Sun Temple sky-court, and roofed kiva plazas appear in lighter buff earthen plaster above the darker observed lower walls."
+      },
+      "camera": {
+        "position": [
+          0,
+          760,
+          1240
+        ],
+        "target": [
+          -20,
+          -25,
+          -20
+        ],
+        "fovDeg": 42
+      },
+      "annotations": []
+    },
+    {
+      "id": "mesa-verde-cliff-palace-photogrammetry",
+      "guideIds": [
+        "mesa-verde"
+      ],
+      "siteRecordId": "site-mesa-cliff-palace",
+      "title": "Cliff Palace, Mesa Verde — Photogrammetry Survey (Close-Up)",
+      "classification": "observed-photogrammetry",
+      "classificationLabel": "Observed photogrammetry (not a reconstruction)",
+      "file": "mesa-verde-cliff-palace-photogrammetry.glb",
+      "format": "glb",
+      "bytes": 4760268,
+      "sha256": "62fd4f14d9dc5ee1c713e02740ac3596e721ac462cd25455e6ac020ceb8c2ac2",
+      "vertexCount": 81777,
+      "triangleCount": 129999,
+      "scaleNote": "1:1 metric scale (~85 m wide × 31 m high × 36 m deep), leveled and oriented front-facing with 4×1536px JPEG textures.",
+      "provenance": {
+        "creator": "Sara Carena",
+        "captureDate": "2023",
+        "method": "Photogrammetry survey of Cliff Palace decimated to 130k tris with 4x1536px JPEG textures, leveled and oriented front-facing.",
+        "revision": 1,
+        "sourcePage": "https://skfb.ly/onGV6",
+        "citations": [
+          {
+            "title": "Sara Carena — Cliff Palace, Mesa Verde Photogrammetry (CC BY-NC 4.0)",
+            "url": "https://skfb.ly/onGV6"
+          },
+          {
+            "title": "NPS — Cliff Palace, Mesa Verde National Park",
+            "url": "https://www.nps.gov/meve/learn/historyculture/cd_cliff_palace.htm"
+          }
+        ]
+      },
+      "license": {
+        "name": "CC BY-NC 4.0 (NonCommercial)",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "evidence": "Published under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) by Sara Carena on Sketchfab (https://skfb.ly/onGV6); permitted on this noncommercial educational atlas with attribution.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "mesa-verde-cliff-palace",
+        "alt": "Cliff Palace cliff dwelling in its sandstone alcove at Mesa Verde National Park.",
+        "summary": "Static photograph shown initially until the 4.54 MB textured photogrammetry model of Cliff Palace is requested.",
+        "spatialNotes": "Drag to orbit and scroll to zoom close into Square Tower, Round Tower, kiva depressions, and the sandstone alcove roof."
+      },
+      "camera": {
+        "position": [
+          8,
+          18,
+          86
+        ],
+        "target": [
+          0.8,
+          11.5,
+          1.0
+        ],
+        "fovDeg": 40
+      },
+      "annotations": []
+    },
+    {
+      "id": "mesa-verde-balcony-house-photogrammetry",
+      "guideIds": [
+        "mesa-verde"
+      ],
+      "siteRecordId": "g20-mesa-balcony-rebuilding",
+      "title": "Balcony House, Mesa Verde — Ground Photogrammetry Survey (Close-Up)",
+      "classification": "observed-photogrammetry",
+      "classificationLabel": "Observed photogrammetry (not a reconstruction)",
+      "file": "mesa-verde-balcony-house-photogrammetry.glb",
+      "format": "glb",
+      "bytes": 1944344,
+      "sha256": "11801d0db885c50aacdb201449317276bfb16992a3f3ec302a9476f446abc581",
+      "vertexCount": 34349,
+      "triangleCount": 33460,
+      "scaleNote": "1:1 metric scale (~43 m wide × 13 m high × 19 m deep), cleaned of outer cover faces so the alcove, timber balcony beams, T-doorway, and kivas face the viewer.",
+      "provenance": {
+        "creator": "John Toeppen",
+        "creatorUrl": "https://sketchfab.com/toeppen",
+        "captureDate": "2017",
+        "method": "Ground photogrammetry cleaned of outer bounding-box cover faces, oriented front-facing with 2048px JPEG texture.",
+        "revision": 1,
+        "sourcePage": "https://skfb.ly/ZyFp",
+        "citations": [
+          {
+            "title": "John Toeppen — Balcony House, Mesa Verde Photogrammetry (CC BY-SA 4.0)",
+            "url": "https://skfb.ly/ZyFp"
+          },
+          {
+            "title": "NPS — Balcony House, Mesa Verde National Park",
+            "url": "https://www.nps.gov/meve/learn/historyculture/cd_balcony_house.htm"
+          }
+        ]
+      },
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "evidence": "Published under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) by John Toeppen on Sketchfab (https://skfb.ly/ZyFp).",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "mesa-verde-cliff-palace",
+        "alt": "Mesa Verde cliff dwelling sandstone alcove reference photograph.",
+        "summary": "Static reference photograph shown initially until the 1.85 MB textured Balcony House photogrammetry model is requested.",
+        "spatialNotes": "Drag to orbit and zoom close into the timber balcony beams, T-shaped doorway, masonry kivas, and defensive alcove bench."
+      },
+      "camera": {
+        "position": [
+          -4,
+          9.5,
+          -36
+        ],
+        "target": [
+          0.1,
+          4.8,
+          0.3
+        ],
+        "fovDeg": 40
+      },
+      "annotations": []
     }
   ]
 }
