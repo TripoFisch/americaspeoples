@@ -7,46 +7,50 @@
         "americas"
       ],
       "category": "origin-stories",
-      "title": "Mesoamerican & North American Origin Stories: Aztec Five Suns, Maya Popol Vuh, Diné Emergence & Turtle Island",
-      "description": "Cosmologies of cosmic suns, maize-molded humans, subterranean Emergence worlds, Earth-Diver Turtle Island and Raven traditions across Mesoamerica and North America.",
-      "intro": "Here we step outside archaeological stratigraphy into living Indigenous scriptures and oral literature—exploring how Aztecs (Mexica/Nahua), K'iche' Maya, Diné (Navajo), Hopi, Haudenosaunee, Anishinaabe, Haida/Tlingit, and Inuit storytellers explained the creation of Earth, sacred order, and the human family.",
-      "scope": "Primary sacred narratives and ethnographic texts across Central Mexico, the Guatemalan Maya Highlands, the US Southwest, the Eastern Woodlands / Great Lakes, the Northwest Coast, and the Arctic.",
+      "title": "Origin stories of Mesoamerica and North America",
+      "description": "Find public versions of the Five Suns, Popol Vuh, Diné and Hopi emergence, Turtle Island, Haida Raven, and Inuit sea stories.",
+      "intro": "A carved stone, a K’iche’ manuscript, a Nation’s own telling and an artist’s sculpture offer different ways into origin stories. Select a region on the map to find a named account and the source where it is shared.",
+      "scope": "Regional anchors for public versions of origin accounts in Mesoamerica, the Southwest, the eastern Woodlands, Haida Gwaii and the Arctic.",
       "sources": [
         {
-          "id": "osam-lebeuf-2004",
-          "title": "Lebeuf (2004) · Dating and Cosmology of the Five Suns in Aztec Tradition (Cultura y Cielo)",
-          "url": "https://doi.org/10.46472/cc.01208.0231",
-          "access": "Indexed peer-reviewed journal record inspected via Consensus API. Access checked 2026-11-20."
+          "title": "INAH Museo Nacional de Antropología · Four earlier suns in Mexica sculpture",
+          "url": "https://mna.inah.gob.mx/detalle_pieza_mes.php?id=285"
         },
         {
-          "id": "osam-maffie-2019",
-          "title": "Maffie (2019) · The Nature of Mexica Ethics, Teotl & Cosmic Balance (Routledge / Aztecs)",
-          "url": "https://doi.org/10.4324/9780429435164-4",
-          "access": "Indexed scholarly chapter record inspected via Consensus API. Access checked 2026-11-20."
+          "title": "INAH · Catalogue with the Piedra del Sol and its glyphs",
+          "url": "https://lugares.inah.gob.mx/images/exposiciones/catalogos/catalogo_1612.pdf#page=79"
         },
         {
-          "id": "osam-milbrath-2019",
-          "title": "Milbrath (2019) · Cosmogony, Sacred Calendars and the Planets in Aztec Culture (Oxford Research Encyclopedia)",
-          "url": "https://doi.org/10.1093/acrefore/9780190647926.013.54",
-          "access": "Indexed peer-reviewed reference record inspected via Consensus API. Access checked 2026-11-20."
+          "title": "Leyenda de los Soles · Published textual source",
+          "url": "https://temoa.iib.unam.mx/la-leyenda-de-los-soles"
         },
         {
-          "id": "osam-tedlock-popol",
-          "title": "Christenson (2007/2020) · Popol Vuh: Sacred Book of the Quiché Maya People (Mesoweb Electronic Critical Edition)",
-          "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
-          "access": "Complete parallel K'iche' Maya and English critical scholarly translation consulted 2026-11-20."
+          "title": "Newberry Library · Popol Vuh manuscript and digital collection",
+          "url": "https://www.newberry.org/collection/research-guide/popol-vuh"
         },
         {
-          "id": "osam-leeming-2009",
-          "title": "Leeming (2009) · Creation Myths of the World: An Encyclopedia (Greenwood / Bloomsbury)",
-          "url": "https://doi.org/10.5040/9798400633393",
-          "access": "Indexed scholarly reference work inspected via Consensus API. Access checked 2026-11-20."
+          "title": "Allen J. Christenson · K’iche’ text in translation and notes",
+          "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
         },
         {
-          "id": "osam-schuetz-2022",
-          "title": "Schuetz-Miller (2022) · Tricksters, Creator Figures and Southwestern Emergence Narratives (Journal of the Southwest)",
-          "url": "https://doi.org/10.1353/jsw.2022.0002",
-          "access": "Indexed peer-reviewed journal record inspected via Consensus API. Access checked 2026-11-20."
+          "title": "Navajo Nation · Diné Curriculum Framework",
+          "url": "https://oscad.navajo-nsn.gov/Portals/0/FILES/Books-Downloads/Dine%20Curriculum%20Framework.pdf#page=81"
+        },
+        {
+          "title": "Leigh Kuwanwisiwma · Public account of Hopi histories and travel",
+          "url": "https://storymaps.arcgis.com/stories/73b81cc4b1c84629b475e4aa3b361a39"
+        },
+        {
+          "title": "Oneida Nation · Creation Story",
+          "url": "https://oneida-nsn.gov/our-ways/creation-story/"
+        },
+        {
+          "title": "Museum of Anthropology at UBC · Bill Reid’s The Raven and the First Men",
+          "url": "https://moa.ubc.ca/2020/01/the-raven-and-the-first-men-from-conception-to-completion/"
+        },
+        {
+          "title": "Canadian Museum of History · Inuit artists and sea stories",
+          "url": "https://www.historymuseum.ca/capedorsetprints/themes/myths.php"
         }
       ],
       "map": {
@@ -56,219 +60,164 @@
           -54,
           72
         ],
-        "scope": "Approximate cultural and textual homelands across Mesoamerica and North America representing major creation cosmologies.",
+        "scope": "Modern locator map for the sources and communities in this guide. Markers show general regions and do not mark restricted places.",
         "points": [
           {
             "id": "aztec-tenochtitlan-teotihuacan",
-            "label": "Teotihuacan & Basin of Mexico (Aztec Five Suns)",
+            "label": "Basin of Mexico",
             "coordinates": [
               -99.13,
               19.43
             ],
-            "date": "Leyenda de los Soles / Codex Chimalpopoca",
-            "description": "Sacred hearth of the Fifth Sun (Nahui Ollin) and Quetzalcoatl's journey into Mictlan for humanity's ancestral bones.",
+            "date": "Nahua accounts of the Five Suns",
+            "description": "Regional anchor for Mexica sculpture and the Teotihuacan episode.",
             "sources": [
-              "https://doi.org/10.46472/cc.01208.0231",
-              "https://doi.org/10.1093/acrefore/9780190647926.013.54"
+              "https://mna.inah.gob.mx/detalle_pieza_mes.php?id=285",
+              "https://lugares.inah.gob.mx/images/exposiciones/catalogos/catalogo_1612.pdf#page=79",
+              "https://temoa.iib.unam.mx/la-leyenda-de-los-soles"
             ]
           },
           {
             "id": "maya-quiche-highlands",
-            "label": "Q'umarkaj Highlands (K'iche' Popol Vuh)",
+            "label": "K’iche’ Maya highlands",
             "coordinates": [
               -91.15,
               15.03
             ],
-            "date": "Popol Vuh (Chichicastenango MS)",
-            "description": "Successive creation trials of mud, carved wood, and true humans fashioned from yellow and white sacred maize dough.",
+            "date": "Popol Vuh",
+            "description": "Region associated with the K’iche’ account preserved in the Newberry manuscript.",
             "sources": [
+              "https://www.newberry.org/collection/research-guide/popol-vuh",
               "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
             ]
           },
           {
             "id": "dine-four-corners",
-            "label": "Dinétah & Four Sacred Mountains (Diné / Hopi Emergence)",
+            "label": "Dinétah and Hopi lands",
             "coordinates": [
               -108.5,
               36.2
             ],
-            "date": "Diné Bahaneʼ & Hopi Sipapu",
-            "description": "Four-world vertical ascent through Niłch'i (Holy Air/Reed) into the Glittering World beneath Sisnaajiní, Tsoodził, Dook'o'oosłííd, and Dibé Nitsaa.",
+            "date": "Separate emergence traditions",
+            "description": "Broad Southwest reference for two traditions shared through distinct public sources.",
             "sources": [
-              "https://doi.org/10.1353/jsw.2022.0002",
-              "https://doi.org/10.5040/9798400633393"
+              "https://oscad.navajo-nsn.gov/Portals/0/FILES/Books-Downloads/Dine%20Curriculum%20Framework.pdf#page=81",
+              "https://storymaps.arcgis.com/stories/73b81cc4b1c84629b475e4aa3b361a39"
             ]
           },
           {
             "id": "woodlands-turtle-island",
-            "label": "Great Lakes & Finger Lakes (Sky Woman & Turtle Island)",
+            "label": "Oneida homeland and the eastern Woodlands",
             "coordinates": [
               -76.15,
               43.05
             ],
-            "date": "Haudenosaunee & Anishinaabe Oral Law",
-            "description": "Aataentsic / Sky Woman caught on geese wings above water until Muskrat dives for mud piled onto Turtle's shell.",
+            "date": "Sky Woman and Turtle Island",
+            "description": "Regional anchor for the Creation Story shared by the Oneida Nation.",
             "sources": [
-              "https://doi.org/10.5040/9798400633393"
+              "https://oneida-nsn.gov/our-ways/creation-story/"
             ]
           },
           {
             "id": "haida-nw-coast",
-            "label": "Haida Gwaii & SE Alaska (Raven Traditions)",
+            "label": "Haida Gwaii",
             "coordinates": [
               -132.1,
               53.2
             ],
-            "date": "Haida & Tlingit Oral Cycles",
-            "description": "Raven discovering cramped human beings coaxed out from a giant white clamshell on Rose Spit and liberating daylight from the Chief's cedar boxes.",
+            "date": "Raven at Rose Spit",
+            "description": "The Haida account depicted in Bill Reid’s sculpture.",
             "sources": [
-              "https://doi.org/10.1353/jsw.2022.0002",
-              "https://doi.org/10.5040/9798400633393"
+              "https://moa.ubc.ca/2020/01/the-raven-and-the-first-men-from-conception-to-completion/"
             ]
           },
           {
             "id": "inuit-baffin-north",
-            "label": "Eastern Arctic (Sedna / Nuliajuk & Nunatsiaq)",
+            "label": "Eastern Arctic",
             "coordinates": [
               -68.5,
               63.75
             ],
-            "date": "Inuit Sea-Spirit Tradition",
-            "description": "Transformed girl Sedna at the ocean floor whose severed finger-joints became ringed seals, walrus, whales, and keepers of marine life.",
+            "date": "Inuit sea-woman accounts",
+            "description": "Regional anchor for the accounts and Kinngait prints discussed in this guide.",
             "sources": [
-              "https://doi.org/10.5040/9798400633393"
+              "https://www.historymuseum.ca/capedorsetprints/themes/myths.php"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "1. The Aztec (Mexica/Nahua) Five Suns, Quetzalcoatl in Mictlan & Aztlán",
+          "heading": "Nahua accounts of the Five Suns",
           "paragraphs": [
             {
-              "text": "Recorded in sixteenth-century Nahuatl manuscripts (*Leyenda de los Soles*, *Histoyre du Mechique*, *Florentine Codex*) and carved into the monumental basalt Sun Stone (*Piedra del Sol*), Mexica origin cosmology unfolds across five fragile cosmic ages. Out of dual supreme principle **Ometeotl** (*Ometecuhtli / Omecihuatl* in Omeyocan), four creator brothers—**Xipe Totec**, **Tezcatlipoca**, **Quetzalcoatl**, and **Huitzilopochtli**—tore primeval earth-monster **Cipactli** apart to form land and sky, cycling through four earlier doomed Suns: Earth/Jaguar (*4 Jaguar*), Wind/Monkeys (*4 Wind*), Rain/Turkeys (*4 Rain*), and Water/Fish (*4 Water*) before Chalchiuhtlicue's great flood washed away humanity.",
+              "text": "Nahua accounts describe successive worlds called suns. The Mexica Sun Stone includes the signs of four preceding suns and the sign 4 Movement, associated with the present sun. The colonial Legend of the Suns records related episodes, including the gathering of the gods at Teotihuacan. The monument and written accounts each preserve part of the tradition.",
               "sources": [
-                "https://doi.org/10.46472/cc.01208.0231",
-                "https://doi.org/10.4324/9780429435164-4"
-              ]
-            },
-            {
-              "text": "At the ruined sacred darkness of **Teotihuacan**, the gods gathered around a roaring hearth to create the **Fifth Sun (*Nahui Ollin* — Sun of Movement)**: proud rich **Tecuciztecatl** flinched four times at the flames, while humble scab-covered **Nanahuatzin** leaped boldly inside and rose radiant in the east—demanding blood from all deities to move across the heavens. Next, **Quetzalcoatl** braved **Mictlan** (the Underworld), bypassed **Mictlantecuhtli**'s jagged trials with worms boring his conch trumpet, gathered the bones of past ages (ground like maize flour in **Cihuacoatl**'s jade bowl and quickened with **Quetzalcoatl**'s own penitential blood), and transformed into an ant to fetch yellow maize kernels hidden inside **Tonacatepetl** (Sustenance Mountain), grounding Mexica historical migration from **Chicomoztoc** ('Seven Caves') and **Aztlan** into Lake Texcoco.",
-              "sources": [
-                "https://doi.org/10.1093/acrefore/9780190647926.013.54",
-                "https://doi.org/10.4324/9780429435164-4"
+                "https://mna.inah.gob.mx/detalle_pieza_mes.php?id=285",
+                "https://lugares.inah.gob.mx/images/exposiciones/catalogos/catalogo_1612.pdf#page=79",
+                "https://temoa.iib.unam.mx/la-leyenda-de-los-soles"
               ]
             }
           ]
         },
         {
-          "heading": "2. The K'iche' Maya Popol Vuh: Mud People, Wood People & True Humans of Maize",
+          "heading": "Maize and creation in the K’iche’ Popol Vuh",
           "paragraphs": [
             {
-              "text": "Preserved by K'iche' nobles in alphabetic transcription during the 1550s (*Chichicastenango Manuscript*), the **Popol Vuh** opens inside silent green-blue cosmic waters where **Tz'aqol**, **B'itol**, **Tepew**, and feathered serpent **Q'uq'umatz** ('Heart of Sky and Heart of Earth') meditate aloud, uttering '*Earth!*' so mountain peaks push up through clearing mists. Wanting creatures capable of speaking their makers' names and reckoning sacred days, the deities tried three times: silent animals failed to speak beyond cries and were assigned forests; wet **earth/mud humans** sagged, dissolved in rain, and had no heads to turn; carved **Tz'ite' wood dolls** walked and multiplied but lacked hearts, memory, or gratitude, until black resin rains and their own angry cooking pots, grinding stones (*metates*), and dogs overthrew them (leaving spider monkeys as forest remnants).",
+              "text": "In the Popol Vuh, beings made of mud and wood come before people made from maize. The story also follows the Hero Twins through trials in Xibalba. The surviving manuscript kept by the Newberry Library is Francisco Ximénez’s early eighteenth-century copy with K’iche’ and Spanish text. The K’iche’ account it preserves is older.",
               "sources": [
-                "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
-              ]
-            },
-            {
-              "text": "Only after the Hero Twins **Hunahpu** and **Xbalanque** defeated the lords of **Xibalba** in the underworld ballcourt and cleared the heavens did four animal scouts—Fox, Coyote, Parrot, and Crow—reveal fertile split mountain **Paxil and Kayala**. On the fourth attempt, grandmother deity **Xmukane** ground **yellow and white maize ears nine times**, washing her hands in spring water to knead broth for human strength and shaping the first four true ancestors (**B'alam Ki'tze'**, **B'alam Aq'ab'**, **Mahuk'utah**, and **Iq'i B'alam**) plus their four wives—beings so piercingly intelligent their vision penetrated sky and bedrock until the Creators breathed a gentle mist over their eyes to calibrate mortal foresight.",
-              "sources": [
+                "https://www.newberry.org/collection/research-guide/popol-vuh",
                 "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
               ]
             }
           ]
         },
         {
-          "heading": "3. Emergence Cosmologies of the Southwest: Diné Bahaneʼ & Hopi Sipapu",
+          "heading": "Diné and Hopi accounts of emergence",
           "paragraphs": [
             {
-              "text": "Unlike Genesis creation *ex nihilo*, Southwestern nations remember humanity and spirits ascending upward through layered subterranean worlds. In **Diné (Navajo) *Diné Bahaneʼ***, Insect-Beings and First Spirits traversed the mist-shrouded **Black First World (*Ni'hodilqil*)**, quarreled in the **Blue Second World (*Ni'hodootl'izh*)** of Bird-People, entered the sunlit fertile valleys of the **Yellow Third World (*Ni'haltsoh*)** where **First Man (*Áłtsé Hastiin*)** and **First Woman (*Áłtsé Asdzáá*)** emerged inside red/white corn stalks—before Coyote's theft of Water Monster (*Tééhooltsódii*)'s infants unleashed a subterranean flood driving everyone upward inside a giant hollow reed (**Łóókáá'**) out into the glittering **Fourth/Fifth White World**, stabilized by sacred mountains (*Sisnaajiní, Tsoodził, Dook'o'oosłííd, Dibé Nitsaa*) and renewed through **Changing Woman (*Asdzáá Nádleehé*)**, who created the founding Diné clans from her rubbed epidermis mixed with white and yellow corn.",
+              "text": "The Navajo Nation’s Diné educational framework presents emergence through successive worlds and connects those teachings with the homeland. This passage between worlds is central to the version shared in the curriculum.",
               "sources": [
-                "https://doi.org/10.5040/9798400633393",
-                "https://doi.org/10.1353/jsw.2022.0002"
+                "https://oscad.navajo-nsn.gov/Portals/0/FILES/Books-Downloads/Dine%20Curriculum%20Framework.pdf#page=81"
               ]
             },
             {
-              "text": "In parallel **Hopi** teachings, Creator **Tawa** and **Spider Grandmother (*Kókyangwúti*)** molded clay figures beneath the Earth, guiding faithful groups through three prior imperfect worlds (corrupted by arrogance and division) up a great bamboo/reed ladder out the **Sipapu**—the sacred emergence opening near the Little Colorado River confluence—where guardian **Másaw** assigned clans migration spirals across four quarters before settling the Third, Second, and First Mesas.",
+              "text": "In a separate public account, Hopi cultural leader Leigh Kuwanwisiwma describes emergence into the Fourth World and the journeys of Hopi clans toward their mesas. The two communities tell their own histories.",
               "sources": [
-                "https://doi.org/10.5040/9798400633393"
+                "https://storymaps.arcgis.com/stories/73b81cc4b1c84629b475e4aa3b361a39"
               ]
             }
           ]
         },
         {
-          "heading": "4. Eastern Woodlands Turtle Island, Northwest Coast Raven & Inuit Sea Traditions",
+          "heading": "Sky Woman in an Oneida account",
           "paragraphs": [
             {
-              "text": "Across **Haudenosaunee (Iroquois)** and **Anishinaabe (Ojibwe)** Earth-Diver narratives, the primordial earth lay wholly submerged beneath waters populated by diving animals and birds while Sky-People lived above. In Haudenosaunee tradition, pregnant **Sky Woman (*Atahensik* / Mature Flower)** fell through the roots of the uprooted Celestial Tree; graceful water-birds cupped their wings to catch her and lowered her onto Giant **Turtle**'s carapace while Beaver, Loon, and Otter failed to reach ocean bottom—until tiny **Muskrat** gasped upward clutching a mud-clod in her paw, smeared and danced outward over the shell by Sky Woman into the continent still called **Turtle Island** (later balanced by her grandsons **Sapling** / Sky-Holder and **Flint**). Along Pacific Northwest fjords (**Haida** & **Tlingit**), restless trickster **Raven** lifted sunlight out from cedar nesting-boxes inside a wealthy elder's house and coaxed muffled, timid first human beings (*K'iid K'iyaas*) out from a tight white giant clamshell on **Rose Spit**, introducing clans across forested coastal inlets; high north in **Inuit** tradition, wronged young woman **Sedna / Nuliajuk** sank beneath sea-ice where her chopped fingers transformed into seals, walrus, and whales governing Arctic abundance through hunter reciprocity.",
+              "text": "In the version published by the Oneida Nation, birds help Sky Woman descend from the Sky World. The animals seek earth beneath the water. Sky Woman places earth on Turtle’s back, where land grows. The Nation’s telling follows her family into later episodes.",
               "sources": [
-                "https://doi.org/10.5040/9798400633393",
-                "https://doi.org/10.1353/jsw.2022.0002"
+                "https://oneida-nsn.gov/our-ways/creation-story/"
               ]
             }
-          ],
-          "columns": [
-            "Culture / Nation",
-            "Key Sources & Titles",
-            "Cosmic Setting / Process",
-            "Origin of Humanity"
-          ],
-          "rows": [
+          ]
+        },
+        {
+          "heading": "Haida Raven at Rose Spit",
+          "paragraphs": [
             {
-              "cells": [
-                "Aztec / Nahua",
-                "Leyenda de los Soles; Sun Stone; Florentine Codex",
-                "Four destroyed cosmic Suns -> Fifth Sun birthed at Teotihuacan hearth",
-                "Quetzalcoatl recovers past bones in Mictlan & revives them with blood + maize"
-              ],
+              "text": "Bill Reid’s The Raven and the First Men depicts a Haida account in which Raven finds people inside a clamshell at Rose Spit on Haida Gwaii. The Museum of Anthropology at UBC traces the sculpture’s making and its connection to earlier work by Haida carver Charles Edenshaw.",
               "sources": [
-                "https://doi.org/10.46472/cc.01208.0231",
-                "https://doi.org/10.4324/9780429435164-4"
+                "https://moa.ubc.ca/2020/01/the-raven-and-the-first-men-from-conception-to-completion/"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "heading": "Inuit accounts of the woman beneath the sea",
+          "paragraphs": [
             {
-              "cells": [
-                "K'iche' Maya",
-                "Popol Vuh (Chichicastenango MS)",
-                "Ocean-sky word creation + three failed creature trials",
-                "Xmukane molds four thinking ancestors from yellow and white maize"
-              ],
+              "text": "Stories of the sea woman known by names including Sedna, Talilayuk and Nuliajuk tell how she came to live beneath the sea and how marine mammals came into being. The Canadian Museum of History shows how artists in Kinngait have represented these accounts in prints.",
               "sources": [
-                "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf"
-              ]
-            },
-            {
-              "cells": [
-                "Diné (Navajo) & Hopi",
-                "Diné Bahaneʼ & Hopi Mesa Emergence Oral Law",
-                "Upward progression through Four Subterranean Worlds via giant Reed / Sipapu",
-                "Changing Woman shapes clans; Hopi guided out Sipapu by Spider Grandmother"
-              ],
-              "sources": [
-                "https://doi.org/10.1353/jsw.2022.0002",
-                "https://doi.org/10.5040/9798400633393"
-              ]
-            },
-            {
-              "cells": [
-                "Haudenosaunee & Anishinaabe",
-                "Sky Woman & Nanaboozho Earth-Diver Cycles",
-                "Endless water world -> Muskrat rescues mud onto Giant Turtle's back",
-                "Sky Woman's daughter & grandsons (Sapling/Flint) shape human landforms"
-              ],
-              "sources": [
-                "https://doi.org/10.5040/9798400633393"
-              ]
-            },
-            {
-              "cells": [
-                "Haida / Tlingit & Inuit",
-                "Raven Clamshell Cycle; Sedna / Nuliajuk",
-                "Raven steals sun/stars from cedar boxes; Sedna becomes Arctic ocean keeper",
-                "Haida first people coaxed from a white clamshell on Rose Spit"
-              ],
-              "sources": [
-                "https://doi.org/10.5040/9798400633393"
+                "https://www.historymuseum.ca/capedorsetprints/themes/myths.php"
               ]
             }
           ]
@@ -276,9 +225,19 @@
       ],
       "referenceMaps": [
         {
-          "title": "Mesoweb · Electronic Popol Vuh Critical Edition",
-          "url": "https://www.mesoweb.com/publications/Christenson/PopolVuh.pdf",
-          "description": "Allen J. Christenson's open-access literary translation preserving parallel K'iche' Maya line structure."
+          "title": "The Newberry Library’s digitized Popol Vuh manuscript",
+          "url": "https://www.newberry.org/collection/research-guide/popol-vuh",
+          "description": "Find the manuscript and its K’iche’ and Spanish text."
+        },
+        {
+          "title": "Haida artist Bill Reid’s Raven sculpture",
+          "url": "https://moa.ubc.ca/2020/01/the-raven-and-the-first-men-from-conception-to-completion/",
+          "description": "See the finished sculpture and photographs of its construction."
+        },
+        {
+          "title": "Inuit artworks of the woman beneath the sea",
+          "url": "https://www.historymuseum.ca/capedorsetprints/themes/myths.php",
+          "description": "See how Kinngait printmakers portrayed stories of the sea woman."
         }
       ],
       "relatedGuideIds": [

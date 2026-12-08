@@ -711,6 +711,13 @@ try {
   assert.equal(await page.locator("#reading-2 tbody tr").count(), 3);
   await page.locator("#guide-media img").evaluate(img=>img.decode());
 
+  await page.goto(url + "sites/world-origin-stories-americas.html");
+  const northStoryMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await northStoryMap.boundingBox()).y<550);
+  assert.equal(await northStoryMap.locator("svg a").count(),6);
+  await page.getByRole("link", { name: "Sky Woman in an Oneida account", exact: true }).click();
+  await page.waitForURL(/#reading-3$/);
+  assert.match(await page.locator("#reading-3").textContent(),/Turtle/);
   await page.goto(url + "sites/world-origin-stories-south-america.html");
   const southStoryMap = page.locator(".world-guide-opening #area-map");
   assert.ok((await southStoryMap.boundingBox()).y<550);
