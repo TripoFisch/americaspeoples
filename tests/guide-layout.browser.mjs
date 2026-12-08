@@ -274,6 +274,17 @@ try {
   await page.waitForURL(/#section-2$/);
   assert.match(await page.locator("#section-2").textContent(), /5 September 1755/);
 
+  await page.goto(url + "sites/northern-mexico-baja.html");
+  const bajaMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await bajaMap.boundingBox()).y < 550);
+  assert.equal(await bajaMap.getByRole("link").count(), 6);
+  await bajaMap.getByRole("link", { name: "San Francisco Javier" }).click();
+  await page.waitForURL(/#place-san-javier$/);
+  assert.match(await page.locator("#place-san-javier").textContent(), /1757.*1758.*1759/);
+  await bajaMap.getByRole("link", { name: "La Ciénega" }).click();
+  await page.waitForURL(/#place-la-cienega$/);
+  assert.match(await page.locator("#place-la-cienega").textContent(), /800–1200/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

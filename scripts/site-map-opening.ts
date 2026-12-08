@@ -388,6 +388,29 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.rcaanc-cirnac.gc.ca/eng/1100100029040/1581293867988',label:'Read the 1752 treaty ↗'},
     ],
   },
+  'northern-mexico-baja': {
+    title: 'Across the Gulf of California',
+    terrainAlt: 'Relief of the Baja California Peninsula and northwestern Sonora on either side of the Gulf of California',
+    caption: 'Bajamar–Jatay lies on the Pacific coast. The Sierra de San Francisco and the two missions are farther down the peninsula. Across the Gulf, La Ciénega and Cerro de Trincheras lie in different Sonoran valleys.',
+    verticalCrop: [.05,.96],
+    groups: [
+      {heading:'Baja California Peninsula',tone:'green',places:[
+        {id:'bajamar',name:'Bajamar–Jatay',record:'cov15-northern-mexico-baja-bajamar-jatay',section:4,row:'Bajamar–Jatay (northern Baja coast)'},
+        {id:'sierra-san-francisco',name:'Sierra de San Francisco',coordinates:[-113.09,27.55],section:0,row:null},
+        {id:'loreto',name:'Loreto Conchó',coordinates:[-111.34,26.01],href:'../#review/mission-loreto-concho',offset:[22,-16]},
+        {id:'san-javier',name:'San Francisco Javier',record:'cov15-northern-mexico-baja-san-javier-church',section:4,row:'San Francisco Javier (Viggé-Biaundó)',offset:[-18,9]},
+      ]},
+      {heading:'Sonora',tone:'rust',places:[
+        {id:'la-cienega',name:'La Ciénega',record:'cov15-northern-mexico-baja-la-cienega',section:4,row:'La Ciénega (Cocóspera River valley)'},
+        {id:'trincheras',name:'Cerro de Trincheras',record:'cov15-northern-mexico-baja-trincheras-terraces',section:4,row:'Cerro de Trincheras, Sonora'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'https://whc.unesco.org/en/list/714/',label:'Sierra de San Francisco rock paintings ↗'},
+      {href:'https://lugares.inah.gob.mx/es/node/5493',label:'INAH terrace survey ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

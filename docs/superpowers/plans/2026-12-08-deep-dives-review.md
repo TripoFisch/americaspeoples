@@ -49,7 +49,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Amaknak Bridge](../../../sites/amaknak-bridge.html) · live in v0.43.22
 - [x] [Arctic Canada](../../../sites/canada-arctic.html) · live in v0.43.23
 - [x] [Atlantic Brazil](../../../sites/atlantic-brazil.html) · live in v0.43.24
-- [ ] [Atlantic Canada](../../../sites/canada-atlantic.html)
+- [x] [Atlantic Canada](../../../sites/canada-atlantic.html) · live in v0.43.25
 - [ ] [Baja California and the Sonoran desert](../../../sites/northern-mexico-baja.html)
 - [ ] [Caddo communities and inland Louisiana](../../../sites/northern-inland-louisiana.html)
 - [ ] [Calakmul](../../../sites/calakmul.html)

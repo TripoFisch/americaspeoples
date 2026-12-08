@@ -15869,54 +15869,61 @@
     {
       "id": "northern-mexico-baja",
       "title": "Baja California and the Sonoran desert",
-      "intro": "Early coastal burials, earthen villages and hillside terraces show histories of land use that stretch well before the peninsula’s mission period.",
+      "intro": "Follow the Pacific coast, the peninsula’s mountain canyons, and two Sonoran valleys. Burials, painted rock shelters, earthen houses, and terraces show how people used these landscapes before the mission era.",
       "sections": [
         {
-          "heading": "Evidence from the peninsula",
+          "heading": "Burials and painted canyons",
           "paragraphs": [
             {
-              "text": "In the northern peninsula, the dead at Bajamar–Jatay were buried with stones that archaeologists identify as grinding equipment. The finding concerns a particular local practice many millennia before colonial mission records. Farther south the older remains preserved in the peninsular mountains and islands continue to offer questions about how different communities used land and sea.",
+              "text": "At Bajamar–Jatay, north of Ensenada, people buried their dead in flexed positions. Excavators found grinding stones associated with some burials. Indirect radiocarbon dating places one burial at 3660–3490 BCE. Farther south, the Sierra de San Francisco preserves large painted figures in rock shelters, part of central Baja California’s Great Mural tradition.",
               "sources": [
-                "https://www.inah.gob.mx/images/boletines/2023/769/Boletin%20769.pdf"
+                "https://www.inah.gob.mx/images/boletines/2023/769/Boletin%20769.pdf",
+                "https://arqueologiamexicana.mx/mexico-antiguo/keruk-tratamiento-mortuorio-entre-los-norbajacalifornianos",
+                "https://whc.unesco.org/en/list/714/"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Building across the Gulf",
+          "heading": "Earthen houses and stone terraces in Sonora",
           "paragraphs": [
             {
-              "text": "Across the Gulf of California in Sonora, investigations at La Ciénega and Cerro de Trincheras reveal different ways to build a settlement. At La Ciénega, excavators found earthen architecture along the Cocóspera river valley. At Cerro de Trincheras, communities constructed terraces across a volcanic slope for living, making things and farming. The sites show choices made in particular valleys, even where archaeologists use a common regional label.",
+              "text": "INAH’s preliminary report dates the earthen village of La Ciénega in the Cocóspera Valley to about 800–1200 CE. Farther southwest, residents built nearly 900 stone terraces at Cerro de Trincheras. Some supported homes and workshops, where craftspeople worked shell from the Gulf of California.",
               "sources": [
                 "https://www.gob.mx/cultura/prensa/hallan-aldea-anterior-a-cerro-de-trincheras-y-sitios-con-petrograbados-en-sonora?idiom=es",
-                "https://lugares.inah.gob.mx/es/node/5493"
+                "https://lugares.inah.gob.mx/es/node/5493",
+                "https://inah.gob.mx/images/boletines/2026/89/Boletin_89.pdf"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Space and water at San Javier",
+          "heading": "Loreto and the move to San Francisco Javier",
           "paragraphs": [
             {
-              "text": "By the eighteenth century, missions involved a new spatial pattern, with colonial authorities moving some institutions to locations better suited to farming. The walls visible at San Francisco Javier belong to the later site and took years to build. Compare the building with the existing Loreto record to follow the growth of the mission system without treating the present church as evidence of an exact founding-era footprint.",
+              "text": "Jesuits established Loreto Conchó in 1697 and San Francisco Javier in 1699. San Javier moved before work on the present stone church began in 1744. Published accounts give different completion dates. The Baja California Sur archive dates the church’s blessing to about 1758.",
               "sources": [
-                "https://catalogonacionalmhi.inah.gob.mx/consulta_publica/detalle/1463"
+                "https://catalogonacionalmhi.inah.gob.mx/consulta_publica/detalle/1463",
+                "https://archivohistoricobcs.com.mx/fotografias/ver/64947",
+                "https://sitiosymonumentos.cultura.gob.mx/iii-estudios-monograficos/san-francisco-javier-3/",
+                "https://iris.uniroma1.it/handle/11573/1771764"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Published ranges and open questions",
+          "heading": "How to read the dates",
           "paragraphs": [
             {
-              "text": "The peninsula and Sonoran mainland are both represented, but each has a very different evidentiary record. Work by INAH at La Ciénega was announced with a provisional range. Cerro de Trincheras has a longer excavation and interpretation history. The Bajamar date pertains to an individual burial rather than the beginning or end of a settlement. Follow these ranges alongside existing context for other sites across northern Mexico.",
+              "text": "The Bajamar–Jatay dates come from one burial context. At La Ciénega the dates are preliminary, and INAH’s site guide places the principal Cerro de Trincheras settlement at 1300–1450 CE. The excavation bulletin uses 1200–1500 for the broader Cerro de Trincheras chronology.",
               "sources": [
                 "https://www.inah.gob.mx/images/boletines/2023/769/Boletin%20769.pdf",
                 "https://www.gob.mx/cultura/prensa/hallan-aldea-anterior-a-cerro-de-trincheras-y-sitios-con-petrograbados-en-sonora?idiom=es",
-                "https://lugares.inah.gob.mx/es/node/5493"
+                "https://lugares.inah.gob.mx/es/node/5493",
+                "https://inah.gob.mx/images/boletines/2026/89/Boletin_89.pdf"
               ]
             }
           ],
@@ -15929,37 +15936,43 @@
             {
               "name": "Bajamar–Jatay (northern Baja coast)",
               "dates": "3,660–3,490 BCE",
-              "architecture": "INAH archaeologists report a group of burials placed beneath large grinding stones. They provide a calendar age bracket for one individual.",
-              "limits": "Published age range for one individual, with confidence level unreported in the bulletin.",
+              "architecture": "The site preserves several flexed burials with stones or grinding equipment.",
+              "limits": "The earlier report gives an indirect radiocarbon range for one burial. The 2023 bulletin does not specify its confidence level.",
               "sources": [
-                "https://www.inah.gob.mx/images/boletines/2023/769/Boletin%20769.pdf"
+                "https://www.inah.gob.mx/images/boletines/2023/769/Boletin%20769.pdf",
+                "https://arqueologiamexicana.mx/mexico-antiguo/keruk-tratamiento-mortuorio-entre-los-norbajacalifornianos"
               ]
             },
             {
               "name": "La Ciénega (Cocóspera River valley)",
-              "dates": "800–1,200 CE",
+              "dates": "800–1200 CE",
               "architecture": "INAH excavations identified a village with earthen buildings in the Cocóspera valley. Archaeologists tentatively associate its development with earlier activity of the Trincheras tradition.",
               "limits": "Preliminary archaeological date bracket, as reported by the project.",
               "sources": [
-                "https://www.gob.mx/cultura/prensa/hallan-aldea-anterior-a-cerro-de-trincheras-y-sitios-con-petrograbados-en-sonora?idiom=es"
+                "https://www.gob.mx/cultura/prensa/hallan-aldea-anterior-a-cerro-de-trincheras-y-sitios-con-petrograbados-en-sonora?idiom=es",
+                "https://inah.gob.mx/images/boletines/2026/89/Boletin_89.pdf"
               ]
             },
             {
               "name": "Cerro de Trincheras, Sonora",
-              "dates": "1,300–1,450 CE",
+              "dates": "1300–1450 CE for the principal settlement",
               "architecture": "On the volcanic hillside, residents built terraces that supported domestic, agricultural and craft activities.",
-              "limits": "Approximate principal settlement phase according to INAH’s archaeological interpretation.",
+              "limits": "The new La Ciénega report uses a broader 1200–1500 CE bracket for Cerro de Trincheras.",
               "sources": [
-                "https://lugares.inah.gob.mx/es/node/5493"
+                "https://lugares.inah.gob.mx/es/node/5493",
+                "https://inah.gob.mx/images/boletines/2026/89/Boletin_89.pdf"
               ]
             },
             {
               "name": "San Francisco Javier (Viggé-Biaundó)",
-              "dates": "1,744–1,757 CE",
-              "architecture": "After its move to a place near a water source, work on the mission church began in 1744. The historic catalogue records completion in 1757.",
-              "limits": "Documented construction interval for standing church, distinct from the 1699 mission institution.",
+              "dates": "Construction began in 1744",
+              "architecture": "Builders used stone from the Arroyo de Santo Domingo after the mission moved near a spring.",
+              "limits": "Published dates include 1757 in the architectural study, a blessing around 1758 in the state archive, and completion in 1759 in the national inventory.",
               "sources": [
-                "https://catalogonacionalmhi.inah.gob.mx/consulta_publica/detalle/1463"
+                "https://catalogonacionalmhi.inah.gob.mx/consulta_publica/detalle/1463",
+                "https://iris.uniroma1.it/handle/11573/1771764",
+                "https://archivohistoricobcs.com.mx/fotografias/ver/64947",
+                "https://sitiosymonumentos.cultura.gob.mx/iii-estudios-monograficos/san-francisco-javier-3/"
               ]
             }
           ]
@@ -15981,6 +15994,30 @@
         {
           "url": "https://catalogonacionalmhi.inah.gob.mx/consulta_publica/detalle/1463",
           "title": "Instituto Nacional de Antropología e Historia — Misión de San Francisco Javier, catálogo 1463"
+        },
+        {
+          "url": "https://arqueologiamexicana.mx/mexico-antiguo/keruk-tratamiento-mortuorio-entre-los-norbajacalifornianos",
+          "title": "Arqueología Mexicana: excavation accounts of burial practices in northern Baja California"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/714/",
+          "title": "UNESCO: Rock Paintings of the Sierra de San Francisco"
+        },
+        {
+          "url": "https://inah.gob.mx/images/boletines/2026/89/Boletin_89.pdf",
+          "title": "INAH bulletin 89: early findings at La Ciénega"
+        },
+        {
+          "url": "https://archivohistoricobcs.com.mx/fotografias/ver/64947",
+          "title": "Baja California Sur Historical Archive: San Francisco Javier"
+        },
+        {
+          "url": "https://sitiosymonumentos.cultura.gob.mx/iii-estudios-monograficos/san-francisco-javier-3/",
+          "title": "Secretaría de Cultura: San Francisco Javier architectural history"
+        },
+        {
+          "url": "https://iris.uniroma1.it/handle/11573/1771764",
+          "title": "Sapienza University: architectural study of San Francisco Javier"
         }
       ]
     },
