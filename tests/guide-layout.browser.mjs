@@ -711,6 +711,15 @@ try {
   assert.equal(await page.locator("#reading-2 tbody tr").count(), 3);
   await page.locator("#guide-media img").evaluate(img=>img.decode());
 
+  await page.goto(url + "sites/world-aotearoa-maori-moriori.html");
+  const rekohuMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await rekohuMap.boundingBox()).y<550);
+  assert.equal(await rekohuMap.locator("svg a").count(),7);
+  await page.getByRole("link",{name:"Early settlement at Wairau and Waihemo",exact:true}).click();
+  await page.waitForURL(/#reading-0$/);
+  assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
+  assert.equal(await page.locator("#guide-media img").count(),2);
+  await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
   await page.goto(url + "sites/solomons-vanuatu.html");
   const svTerrain = page.locator("#place-map .guide-place-terrain");
   assert.ok((await svTerrain.boundingBox()).y<550);

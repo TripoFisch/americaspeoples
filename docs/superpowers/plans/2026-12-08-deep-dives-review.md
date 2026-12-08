@@ -107,7 +107,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 
 ### Australia & Pacific
 
-- [ ] [After Lapita in the Solomon Islands and Vanuatu](../../../sites/solomons-vanuatu.html)
+- [x] [After Lapita in the Solomon Islands and Vanuatu](../../../sites/solomons-vanuatu.html)
 - [ ] [Aotearoa & Rēkohu: Polynesian Settlement, Pounamu Networks, Pā Fortifications & Wars](../../../sites/world-aotearoa-maori-moriori.html)
 - [ ] [Aotearoa’s coastal villages, pā and Māori political centers](../../../sites/aotearoa.html)
 - [ ] [Budj Bim: an engineered water landscape](../../../sites/budj-bim.html)

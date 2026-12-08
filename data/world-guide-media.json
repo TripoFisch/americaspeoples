@@ -808,8 +808,7 @@
       "id": "tane-mahuta-waipoua",
       "guideIds": [
         "world-origin-stories-asia-pacific",
-        "world-voyages-asia-pacific",
-        "world-aotearoa-maori-moriori"
+        "world-voyages-asia-pacific"
       ],
       "file": "tane-mahuta-kauri-aotearoa.jpg",
       "width": 900,
@@ -3437,6 +3436,42 @@
       "imageUrl": "https://www.frontiersin.org/files/Articles/939766/xml-images/feart-10-939766-g002.webp",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "media-wairau-river-mouth",
+      "guideIds": [
+        "world-aotearoa-maori-moriori"
+      ],
+      "file": "wairau-river-mouth.jpg",
+      "width": 3213,
+      "height": 2955,
+      "sha256": "dbea08816e428297677a0754e1e25aba7cb40d43fd0b53c26ec83be15e08bd98",
+      "title": "The Wairau River mouth from the air",
+      "alt": "Aerial photograph of the mouth of the Wairau River and its low coastal bar, photographed in September 2026.",
+      "caption": "The Wairau River mouth and coastal bar today, in the landscape around Te Pokohiwi-o-Kupe.",
+      "credit": "Paora",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wairau_Bar_PA01.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Wairau_Bar_PA01.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "media-rekohu-waitangi",
+      "guideIds": [
+        "world-aotearoa-maori-moriori"
+      ],
+      "file": "rekohu-waitangi.jpg",
+      "width": 1200,
+      "height": 397,
+      "sha256": "9ca6e7413f8e4be29cc981d07b646fc7e11f312f7c2482474ec3e0f869ace47f",
+      "title": "Waitangi on Rēkohu",
+      "alt": "Panorama of the modern coastline and settlement at Waitangi, Rēkohu.",
+      "caption": "The modern shoreline at Waitangi on Rēkohu. Read the Moriori history of the islands from the Hokotehi Moriori Trust in the source links.",
+      "credit": "Newsbie Pix",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waitangi,_Chatham_Islands.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Waitangi%2C_Chatham_Islands.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
     }
   ]
 }

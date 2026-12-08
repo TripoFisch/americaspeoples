@@ -75,7 +75,7 @@
             "id": "timor-alor",
             "label": "Asitau Kuru (Timor) & Tron Bon Lei (Alor)",
             "coordinates": [
-              125.0,
+              125,
               -8.35
             ],
             "date": "c. 44–7 ka",
@@ -1622,7 +1622,7 @@
           139.5,
           -11.5,
           153.5,
-          -1.0
+          -1
         ],
         "scope": "Highland wetland basins, Sepik caves, south coast pottery villages, and Milne Bay island chains.",
         "points": [
@@ -2786,198 +2786,179 @@
         "pacific"
       ],
       "category": "places",
-      "title": "Aotearoa & Rēkohu: Polynesian Settlement, Pounamu Networks, Pā Fortifications & Wars",
-      "description": "Rapid ~1280 CE founding settlement, Tūhua obsidian & *pounamu* trade, *pā* hillfort innovation, Musket Wars, New Zealand Wars, and Moriori survival.",
-      "intro": "Aotearoa New Zealand and Rēkohu (Chatham Islands) were Earth's last major habitable landmasses reached by humans, settling c. 1280–1450 CE through skilled two-way double-hulled canoe voyages.",
-      "scope": "Early moa-hunting coastal towns (Wairau Bar, Shag River Mouth), Raoul Island Kermadecs, Mayor Island & Northland obsidian, Westland *pounamu*, *pā* fortifications, 19th-century wars, and Rēkohu.",
+      "title": "Aotearoa and Rēkohu: settlement, stone exchange and living histories",
+      "description": "Locate early Māori settlements, stone sources, the Waikato War and the Moriori homeland, with source-specific dates and original images.",
+      "intro": "Along the Wairau coast, an early settlement preserves some of the first evidence of Māori life in Aotearoa. Farther south, revised radiocarbon dates show repeated visits to Waihemo. Across the ocean, Moriori developed their own history on Rēkohu. The map leads into each place and its evidence.",
+      "scope": "Settlement and exchange in Aotearoa and the Kermadecs, the nineteenth-century Waikato War, and Moriori history on Rēkohu.",
       "map": {
         "bounds": [
           165.5,
           -47.5,
-          185.0,
+          185,
           -28.5
         ],
-        "scope": "Unwrapped from Te Wai Pounamu through Aotearoa North Island, Kermadecs (Raoul), and Rēkohu (Chatham Islands).",
+        "scope": "Modern relief with separate markers for the Wairau and Waihemo settlements, stone sources and Rēkohu. Raoul Island and Rēkohu lie east of the 180° meridian on this map.",
         "points": [
           {
             "id": "shag-wairau",
-            "label": "Wairau Bar & Shag River Mouth",
+            "label": "Te Pokohiwi-o-Kupe · Wairau Bar",
             "coordinates": [
               173.96,
               -41.5
             ],
-            "date": "c. 1280–1420 CE",
-            "description": "Early South Island Polynesian villages preserving imported tropical pearl shell lures, moa bone, and Wairau tsunami strata.",
+            "date": "Around 1280–1300 CE",
+            "description": "An early settlement cared for by Rangitāne o Wairau.",
             "sources": [
-              "https://doi.org/10.1080/03036758.2018.1431293",
-              "https://doi.org/10.1080/15564894.2015.1115788",
-              "https://doi.org/10.70460/jpa.v2i2.54"
+              "https://marlboroughmuseum.org.nz/te-pokohiwi",
+              "https://doi.org/10.1080/03036758.2018.1431293"
+            ]
+          },
+          {
+            "id": "waihemo-shag",
+            "label": "Waihemo · Shag River Mouth",
+            "coordinates": [
+              170.8167,
+              -45.48
+            ],
+            "date": "Repeated use around 1320–1440 CE",
+            "description": "The estuary anchors the early settlement sites on the Otago coast.",
+            "sources": [
+              "https://pacificarchaeology.org/index.php/journal/article/view/412",
+              "https://www.tandfonline.com/doi/full/10.1080/00288306.2012.671181"
             ]
           },
           {
             "id": "tuhua-northland-obsidian",
-            "label": "Tūhua (Mayor Island) & Hauraki *Pā*",
+            "label": "Tūhua · obsidian source",
             "coordinates": [
               176.25,
               -37.29
             ],
-            "date": "c. 1280–1840 CE",
-            "description": "Primary obsidian source supplying early settlements nation-wide alongside later defensive *pā* earthworks across Pōnui and Northland.",
+            "date": "Early and later Māori exchange",
+            "description": "Obsidian from the island has been identified at distant settlements.",
             "sources": [
               "https://doi.org/10.1371/journal.pone.0084302",
-              "https://doi.org/10.1371/journal.pone.0212941",
-              "https://doi.org/10.1080/15564894.2022.2135649",
-              "https://doi.org/10.15286/jps.129.1.29-58"
+              "https://teara.govt.nz/en/kohatu-maori-use-of-stone/print"
             ]
           },
           {
             "id": "pounamu-westland",
-            "label": "Arahura *Pounamu* Workshops (Westland)",
+            "label": "Arahura · pounamu",
             "coordinates": [
               171.03,
               -42.68
             ],
-            "date": "c. 1350–1850 CE",
-            "description": "Specialized South Island nephrite jade workshops exporting prized *toki*, *mere*, and *hei tiki* north via sea and mountain passes.",
+            "date": "Major named stone source",
+            "description": "The river catchment is associated with valued pounamu and with living responsibilities of care.",
             "sources": [
-              "https://doi.org/10.82348/our-archive.00230",
-              "https://doi.org/10.1002/arco.5189",
-              "https://doi.org/10.26686/wgtn.17067854"
+              "https://teara.govt.nz/en/kohatu-maori-use-of-stone/print",
+              "https://ngaitahu.iwi.nz/te-runanga-o-ngai-tahu/our-work-pou/strategy-and-environment/pounamu/"
             ]
           },
           {
             "id": "waikato-musket-wars",
-            "label": "Bay of Islands & Waikato War *Pā*",
+            "label": "Rangiriri · Waikato",
             "coordinates": [
               175.15,
               -37.43
             ],
-            "date": "1807–1872 CE",
-            "description": "Trans-Tasman firearms trade driving the Musket Wars followed by anti-artillery Māori *pā* innovations during the New Zealand Wars.",
+            "date": "1863 CE",
+            "description": "A major site of the British invasion of the Waikato.",
             "sources": [
-              "https://doi.org/10.1111/aehr.12259",
-              "https://doi.org/10.1017/9781108785020.005",
-              "https://doi.org/10.1179/072924701791201503",
-              "https://doi.org/10.15286/jps.125.4.341-357"
+              "https://www.heritage.org.nz/list-details/7720/Rangiriri",
+              "https://nzhistory.govt.nz/media/photo/waikato-war-map"
             ]
           },
           {
             "id": "raoul-kermadecs",
-            "label": "Raoul Island (Kermadec Stepping-Stone)",
+            "label": "Raoul Island · Kermadecs",
             "coordinates": [
               -177.92,
               -29.27
             ],
-            "date": "c. 1300–1420 CE",
-            "description": "Subtropical island staging hub uniting East Polynesian basalt and New Zealand Mayor Island obsidian.",
+            "date": "Early Polynesian archaeology",
+            "description": "Objects from different stone sources document contact across ocean distances.",
             "sources": [
-              "https://doi.org/10.1002/j.1834-4453.1997.tb00389.x",
-              "https://doi.org/10.1002/j.1834-4453.1990.tb00228.x"
+              "https://doi.org/10.1002/j.1834-4453.1997.tb00389.x"
             ]
           },
           {
             "id": "rekohu-moriori",
-            "label": "Rēkohu (Chatham Islands) & *Rākau Momori*",
+            "label": "Rēkohu · Moriori homeland",
             "coordinates": [
               -176.5,
               -43.95
             ],
-            "date": "c. 1450–1900 CE",
-            "description": "Moriori adaptations, living *karaka* tree dendroglyphs, Nunuku's Law of peace, and the 1835 invasion.",
+            "date": "Moriori history continues today",
+            "description": "Regional anchor for the Indigenous homeland of Moriori and their published accounts.",
             "sources": [
-              "https://doi.org/10.1080/14623528.2015.1027073",
-              "https://doi.org/10.1080/00393630.2026.2688964",
-              "https://doi.org/10.1080/15564894.2017.1285833"
+              "https://moriori.org/history",
+              "https://www.tepapa.govt.nz/about/repatriation/repatriation-and-return-karapuna-rekohu"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Rapid colonization, exchange & fortification",
+          "heading": "Early settlement at Wairau and Waihemo",
           "paragraphs": [
             {
-              "text": "Archaeology at Wairau Bar, Ahuahu, Rakaia, and Raoul Island records an extraordinarily interconnected early phase (c. 1280–1450 CE): Mayor Island obsidian and South Island argillite/pounamu traveled thousands of kilometres across coasts and alpine passes.",
+              "text": "Rangitāne o Wairau cares for Te Pokohiwi-o-Kupe at the Wairau River mouth. The Marlborough Museum describes the dated settlement around 1280–1300 CE. Artefacts connect early residents to wider East Polynesia and to stone sources in Aotearoa.",
               "sources": [
-                "https://doi.org/10.1371/journal.pone.0084302",
-                "https://doi.org/10.70460/jpa.v12i1.331",
-                "https://doi.org/10.1002/arco.70013",
-                "https://doi.org/10.82348/our-archive.00230"
-              ]
-            },
-            {
-              "text": "By c. 1450–1500 CE, loss of megafauna and sweet-potato intensification coincided with widespread earthwork *pā* hillfort construction, later transformed into anti-cannon trench complexes during the Musket Wars and British-imperial Waikato/Taranaki Wars.",
-              "sources": [
-                "https://doi.org/10.1016/j.jaa.2019.101113",
-                "https://doi.org/10.1016/j.jas.2013.11.034",
-                "https://doi.org/10.1017/9781108785020.005",
-                "https://doi.org/10.1080/1031461x.2017.1302296"
-              ]
-            }
-          ],
-          "columns": [
-            "Period / Sphere",
-            "Dates",
-            "Archaeological & Archival Markers"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Archaic Colonization & Kermadecs",
-                "1280–1450 CE",
-                "Wairau Bar, Tūhua obsidian, Raoul Island two-way links"
-              ],
-              "sources": [
+                "https://marlboroughmuseum.org.nz/te-pokohiwi",
                 "https://doi.org/10.1080/03036758.2018.1431293",
-                "https://doi.org/10.1002/j.1834-4453.1990.tb00228.x"
+                "https://doi.org/10.1073/pnas.2207609119"
               ]
             },
             {
-              "cells": [
-                "Classic *Pounamu* & *Pā* Hillforts",
-                "1450–1800 CE",
-                "West Coast jade, Pōnui & volcanic cone *pā*"
-              ],
+              "text": "At Waihemo (Shag River Mouth), earlier excavators proposed a short period of occupation in the fourteenth century. Using new dates on twigs, bird bone and moa eggshell and the order of the layers, Petchey and colleagues placed repeated use from about 1320 to 1440 CE.",
               "sources": [
-                "https://doi.org/10.82348/our-archive.00230",
-                "https://doi.org/10.1016/j.jaa.2019.101113"
-              ]
-            },
-            {
-              "cells": [
-                "Musket & New Zealand Wars",
-                "1807–1872 CE",
-                "NSW musket trade, Ruapekapeka, Waikato & Rēkohu 1835"
-              ],
-              "sources": [
-                "https://doi.org/10.1111/aehr.12259",
-                "https://doi.org/10.1017/9781108785020.005"
+                "https://pacificarchaeology.org/index.php/journal/article/view/412",
+                "https://www.tandfonline.com/doi/full/10.1080/00288306.2012.671181"
               ]
             }
           ]
         },
         {
-          "heading": "Tūhua obsidian & West Coast *pounamu* exchange",
+          "heading": "Tūhua obsidian, Arahura pounamu and the sea",
           "paragraphs": [
             {
-              "text": "Social-network XRF analyses track rapid maritime distribution of Mayor Island (*Tūhua*) obsidian alongside Northland Kaeo glass and South Island *pounamu* (nephrite jade) across both islands from 1280 CE onward.",
+              "text": "Obsidian from Tūhua can be identified by its chemical composition. It reached settlements far from the island. Finds from Raoul Island in the Kermadecs preserve further links between Aotearoa and other parts of East Polynesia.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0084302",
-                "https://doi.org/10.82348/our-archive.00230",
-                "https://doi.org/10.1002/arco.70013"
+                "https://teara.govt.nz/en/kohatu-maori-use-of-stone/print",
+                "https://doi.org/10.1002/j.1834-4453.1997.tb00389.x"
+              ]
+            },
+            {
+              "text": "The Arahura catchment is one of the best-known pounamu sources. Pounamu was made into adzes, ornaments and other valued objects. Ngāi Tahu describes the stone’s importance and explains how responsibilities are shared, including the role of Māwhera Corporation at Arahura.",
+              "sources": [
+                "https://teara.govt.nz/en/kohatu-maori-use-of-stone/print",
+                "https://ngaitahu.iwi.nz/te-runanga-o-ngai-tahu/our-work-pou/strategy-and-environment/pounamu/"
               ]
             }
           ]
         },
         {
-          "heading": "Musket Wars, imperial *pā* engineering & Rēkohu",
+          "heading": "Pā and the Waikato War",
           "paragraphs": [
             {
-              "text": "Early 19th-century NSW firearms imports transformed inter-*iwi* warfare before Māori engineers re-designed *pā* trenches to defeat British artillery during the 1845–1872 New Zealand Wars, while isolated Moriori endured the 1835 invasion of Rēkohu.",
+              "text": "Pā were fortified places built and used in different periods. Rangiriri became a major site of the British invasion of the Waikato in 1863. Published plans and heritage records show the archaeological remains in their river and lake setting.",
               "sources": [
-                "https://doi.org/10.1111/aehr.12259",
-                "https://doi.org/10.1017/9781108785020.005",
-                "https://doi.org/10.1080/14623528.2015.1027073"
+                "https://www.heritage.org.nz/list-details/7720/Rangiriri",
+                "https://nzhistory.govt.nz/media/photo/waikato-war-map"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Moriori on Rēkohu",
+          "paragraphs": [
+            {
+              "text": "Moriori are the Indigenous people of Rēkohu and neighboring islands. Moriori histories describe a distinct island society, ecological knowledge and Nunuku’s teachings of peace. The account published by Hokotehi Moriori Trust follows these histories through the 1835 invasion by members of Ngāti Mutunga and Ngāti Tama, the loss of lives and land, and the persistence of Moriori today.",
+              "sources": [
+                "https://moriori.org/history",
+                "https://www.tepapa.govt.nz/about/repatriation/repatriation-and-return-karapuna-rekohu"
               ]
             }
           ]
@@ -2985,130 +2966,84 @@
       ],
       "sources": [
         {
-          "title": "Bruce G. McFadgen (2018) · Tectonic activity and the history of Wairau Bar, New Zealand’s iconic site of early settlement",
+          "title": "Marlborough Museum · Te Pokohiwi-o-Kupe with Rangitāne o Wairau",
+          "url": "https://marlboroughmuseum.org.nz/te-pokohiwi"
+        },
+        {
+          "title": "Hayward et al. · Landscape and early settlement at Wairau Bar",
           "url": "https://doi.org/10.1080/03036758.2018.1431293"
         },
         {
-          "title": "Mark D. McCoy (2015) · The Geographic Range of Interaction Spheres During the Colonization of New Zealand (Aotearoa): New Evidence for Obsidian Circulation in Southern New Zealand",
-          "url": "https://doi.org/10.1080/15564894.2015.1115788"
+          "title": "Petchey et al. · Revised Waihemo chronology (2026)",
+          "url": "https://pacificarchaeology.org/index.php/journal/article/view/412"
         },
         {
-          "title": "Janet Davidson (2011) · Connections with Hawaiki: the Evidence of a Shell Tool from Wairau Bar, Marlborough, New Zealand",
-          "url": "https://doi.org/10.70460/jpa.v2i2.54"
+          "title": "Shag River estuary · Study area and archaeological deposits",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/00288306.2012.671181"
         },
         {
-          "title": "Mark D. McCoy (2014) · Strategies for Obtaining Obsidian in Pre-European Contact Era New Zealand",
+          "title": "Bunbury, Petchey and Bickler · Aotearoa’s settlement chronology",
+          "url": "https://doi.org/10.1073/pnas.2207609119"
+        },
+        {
+          "title": "Obsidian sourcing in early Aotearoa",
           "url": "https://doi.org/10.1371/journal.pone.0084302"
         },
         {
-          "title": "Thegn N. Ladefoged (2019) · Social network analysis of obsidian artefacts and Māori interaction in northern Aotearoa New Zealand",
-          "url": "https://doi.org/10.1371/journal.pone.0212941"
+          "title": "Te Ara · Māori use and exchange of stone",
+          "url": "https://teara.govt.nz/en/kohatu-maori-use-of-stone/print"
         },
         {
-          "title": "Caitlan M. V. Butler (2022) · Temporal patterns in the economization of obsidian use in Aotearoa New Zealand",
-          "url": "https://doi.org/10.1080/15564894.2022.2135649"
+          "title": "Te Rūnanga o Ngāi Tahu · Pounamu",
+          "url": "https://ngaitahu.iwi.nz/te-runanga-o-ngai-tahu/our-work-pou/strategy-and-environment/pounamu/"
         },
         {
-          "title": "Geoffrey J. Irwin (2020) · The archaeology of Māori settlement and pā on Pōnui Island, Inner Hauraki Gulf, AD 1400–1800",
-          "url": "https://doi.org/10.15286/jps.129.1.29-58"
-        },
-        {
-          "title": "Anne-Claire Mauger (2026) · Pounamu in the shaping: An archaeology of specialised jade manufacture in the South Island, New Zealand. Ko te whakairo pounamu: Te mātai whaipara tangata o te mahi to tohunga ki te Waipounamu, Aotearoa",
-          "url": "https://doi.org/10.82348/our-archive.00230"
-        },
-        {
-          "title": "ANDREW BROWN (2019) · Resource procurement and inter‐regional connections in pre‐contact Taranaki, New Zealand: New evidence from geochemical analysis of obsidian",
-          "url": "https://doi.org/10.1002/arco.5189"
-        },
-        {
-          "title": "Kathryn Street (2017) · The Colonial Reinvention of the Hei Tiki: Pounamu, Knowledge and Empire, 1860s-1940s",
-          "url": "https://doi.org/10.26686/wgtn.17067854"
-        },
-        {
-          "title": "Sebastian Hepburn‐Roper (2023) · Musket War and Musket trade: The New South Wales to New Zealand firearms trade, 1829–1840",
-          "url": "https://doi.org/10.1111/aehr.12259"
-        },
-        {
-          "title": "John Crawford (2021) · The New Zealand Wars, 1845–1872",
-          "url": "https://doi.org/10.1017/9781108785020.005"
-        },
-        {
-          "title": "John M. Gates (2001) · James Belich and the Modern Maori Pa: Revisionist History Revised",
-          "url": "https://doi.org/10.1179/072924701791201503"
-        },
-        {
-          "title": "Vincent O’Malley (2016) · A tale of two rangatira: Rewi Maniapoto, Wiremu Tamihana and the Waikato War",
-          "url": "https://doi.org/10.15286/jps.125.4.341-357"
-        },
-        {
-          "title": "Thomas Higham (1997) · The prehistoric chronology of Raoul Island, the Kermadec Group",
+          "title": "Archaeology of Raoul Island, Kermadecs",
           "url": "https://doi.org/10.1002/j.1834-4453.1997.tb00389.x"
         },
         {
-          "title": "Atholl Anderson (1990) · Prehistoric two‐way voyaging between New Zealand and East Polynesia: Mayor Island obsidian on Raoul Island, and possible Raoul Island obsidian in New Zealand",
-          "url": "https://doi.org/10.1002/j.1834-4453.1990.tb00228.x"
+          "title": "Heritage New Zealand · Rangiriri",
+          "url": "https://www.heritage.org.nz/list-details/7720/Rangiriri"
         },
         {
-          "title": "André Brett (2015) · ‘The miserable remnant of this ill-used people’: colonial genocide and the Moriori of New Zealand's Chatham Islands",
-          "url": "https://doi.org/10.1080/14623528.2015.1027073"
+          "title": "NZ History · Waikato War map",
+          "url": "https://nzhistory.govt.nz/media/photo/waikato-war-map"
         },
         {
-          "title": "Nirmala Balram (2026) · Efforts to Conserve Harvested Rākau Momori on the Chatham Islands, Aotearoa New Zealand",
-          "url": "https://doi.org/10.1080/00393630.2026.2688964"
+          "title": "Hokotehi Moriori Trust · Moriori history",
+          "url": "https://moriori.org/history"
         },
         {
-          "title": "Justin J. Maxwell (2017) · The Difficult Place of Deserted Coasts in Archaeology: New Archaeological Research on Cooks Beach (Pukaki), Coromandel Peninsula, New Zealand",
-          "url": "https://doi.org/10.1080/15564894.2017.1285833"
-        },
-        {
-          "title": "John Booth (2021) · Voyaging within Aotearoa New Zealand: pre-Contact transport of resources to and from Te Tai Tokerau",
-          "url": "https://doi.org/10.70460/jpa.v12i1.331"
-        },
-        {
-          "title": "Phillip R. Moore (2025) · The Pre‐European Utilisation of Lithic Resources in Aotearoa New Zealand",
-          "url": "https://doi.org/10.1002/arco.70013"
-        },
-        {
-          "title": "Mark D. McCoy (2019) · In Pursuit of Māori Warfare: New archaeological research on conflict in pre-European contact New Zealand",
-          "url": "https://doi.org/10.1016/j.jaa.2019.101113"
-        },
-        {
-          "title": "Mark D. McCoy (2013) · Does Carneiro's circumscription theory help us understand Maori history? An analysis of the obsidian assemblage from Pouerua Pa, New Zealand (Aotearoa)",
-          "url": "https://doi.org/10.1016/j.jas.2013.11.034"
-        },
-        {
-          "title": "Philippa Mein Smith (2017) · The Great War for New Zealand: Waikato 1800–2000",
-          "url": "https://doi.org/10.1080/1031461x.2017.1302296"
-        },
-        {
-          "title": "Chris Jacomb (2005) · A fourteenth-century house from the Rakaia River Mouth, Canterbury, New Zealand",
-          "url": "https://doi.org/10.1002/j.1834-4453.2005.tb00595.x"
-        },
-        {
-          "title": "Phillip R. Moore (2021) · Regional Variations and Temporal Changes in the Prehistoric Use of Obsidian and Chert in the North Island of New Zealand",
-          "url": "https://doi.org/10.15286/jps.130.2.149-188"
-        },
-        {
-          "title": "Louise L. Furey (2020) · A large trolling lure shank from Ahuahu Great Mercury Island, New Zealand",
-          "url": "https://doi.org/10.15286/jps.129.1.85-112"
-        },
-        {
-          "title": "Rose Laing (2022) · The impact of the Wairau Affray on the New Zealand Company settlement of Wellington, 1843 to 1846",
-          "url": "https://doi.org/10.26686/wgtn.20833081"
-        },
-        {
-          "title": "Rowan Light (2023) · ‘Pou maumahara’, ‘the memory place’: Remembrance and material cultures of colonial conflict at the Auckland War Memorial Museum Tāmaki Paenga Hira",
-          "url": "https://doi.org/10.52289/hej10.211"
-        },
-        {
-          "title": "Vincent O’Malley (2019) · Soldiers, Scouts and Spies: A Military History of the New Zealand Wars 1845–1864",
-          "url": "https://doi.org/10.26686/jnzs.v0ins29.6267"
+          "title": "Te Papa · History and return of Moriori ancestors to Rēkohu",
+          "url": "https://www.tepapa.govt.nz/about/repatriation/repatriation-and-return-karapuna-rekohu"
         }
       ],
       "relatedGuideIds": [
         "world-polynesian-voyaging-east",
         "world-west-polynesia-tonga-fiji-samoa",
         "world-australian-frontier-conflicts"
+      ],
+      "referenceMaps": [
+        {
+          "title": "Te Pokohiwi-o-Kupe, the early Wairau settlement",
+          "url": "https://marlboroughmuseum.org.nz/te-pokohiwi",
+          "description": "Exhibition and photographs developed with Rangitāne o Wairau."
+        },
+        {
+          "title": "The Waihemo dates and excavation sequence",
+          "url": "https://pacificarchaeology.org/index.php/journal/article/view/412",
+          "description": "The 2026 study compares samples and layers and dates repeated activity from about 1320 CE."
+        },
+        {
+          "title": "Waikato War map",
+          "url": "https://nzhistory.govt.nz/media/photo/waikato-war-map",
+          "description": "Historical map with Rangiriri and other places in the invasion of the Waikato."
+        },
+        {
+          "title": "History from the Hokotehi Moriori Trust",
+          "url": "https://moriori.org/history",
+          "description": "Read the Moriori account of Rēkohu, Nunuku’s teachings and the community’s history."
+        }
       ]
     },
     {
@@ -3151,7 +3086,7 @@
             "label": "Eiao Island Basalt Quarry (Marquesas)",
             "coordinates": [
               -140.7,
-              -8.0
+              -8
             ],
             "date": "c. 1200–1550 CE",
             "description": "XRF-sourced fine phonolitic basalt quarry exporting adze blades >2,400 km southwest into the Societies, Tuamotus, and Cooks.",
