@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.60 — December 8, 2026
+
+Adds a Tierradentro ridge map and chamber cutaway, and includes the study dating red paint from Segovia tomb 30.
+
 ## 0.43.59 — December 8, 2026
 
 Adds a linked Sand Canyon Pueblo plan and revises the evidence for the enclosing wall, public buildings and village’s last years.

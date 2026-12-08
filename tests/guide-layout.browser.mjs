@@ -548,6 +548,14 @@ try {
   await page.waitForURL(/#d-shaped-building$/);
   assert.match(await page.locator("#d-shaped-building").textContent(), /1260.*1261.*1270/);
 
+  await page.goto(url + "sites/tierradentro.html");
+  const tierradentroMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await tierradentroMap.boundingBox()).y < 550);
+  assert.equal(await tierradentroMap.getByRole("link").count(), 6);
+  await tierradentroMap.getByRole("link", { name: "Alto de Segovia", exact: true }).click();
+  await page.waitForURL(/#alto-segovia$/);
+  assert.match(await page.locator("#alto-segovia").textContent(), /1070–1150 CE/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

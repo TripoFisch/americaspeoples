@@ -6380,14 +6380,14 @@
     },
     {
       "id": "tierradentro",
-      "title": "Tierradentro",
-      "intro": "Explore named tomb groups alongside settlement evidence, distinguishing uncertain tomb dates from better-resolved local occupation phases.",
+      "title": "Tierradentro: painted tombs and ridge settlements",
+      "intro": "Around San Andrés de Pisimbalá, people carved burial chambers into volcanic rock and set stone figures on nearby ridges. The opening map links four tomb groups and El Tablón’s statuary, with a cutaway showing how a chamber was built.",
       "sections": [
         {
-          "heading": "Named groups and architectural differences",
+          "heading": "Four tomb groups and the El Tablón statues",
           "paragraphs": [
             {
-              "text": "The public archaeological groups preserve different choices in chamber size, roof treatment, supports and decoration. Segovia includes elaborate carved pillars and painted interiors; El Duende D4 has a rectangular room and distinctive roof form; El Aguacate generally has smaller chambers without central columns. These differences deserve comparison without automatically turning them into separate peoples or a precise developmental sequence.",
+              "text": "At Alto de Segovia, painted patterns and carved columns frame some of the largest chambers. El Duende’s D4 has a rectangular plan. El Aguacate’s ridge has many smaller chambers, generally without central columns. At El Tablón, carved stone figures stand above ground.",
               "sources": [
                 "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/81/7?inline=1"
               ]
@@ -6396,20 +6396,19 @@
           "rows": [
             {
               "name": "Alto de Segovia",
-              "dates": "Conventional hypogeum window approximately 600–900 CE, contested",
+              "dates": "Segovia 30 red paint about 1070–1150 CE",
               "architecture": "Named chambers S1, S4 and S9; pillars, niches and painting.",
-              "limits": "Direct chamber construction dates are not established by the guide.",
+              "limits": "The measurement dates paint in one chamber.",
               "sources": [
-                "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/81/7?inline=1",
                 "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/80/6?inline=1",
-                "https://www.redalyc.org/pdf/1050/105012402003.pdf"
+                "https://www.laiesken.net/arqueologia/archivo/2022/4912"
               ]
             },
             {
               "name": "El Duende",
-              "dates": "Same provisional tradition attribution",
+              "dates": "Hypogeum construction date open",
               "architecture": "D4 rectangular chamber, roof treatment and geometric painting.",
-              "limits": "Architectural variation is not itself an absolute date.",
+              "limits": "The rectangular plan distinguishes D4 from rounder chambers.",
               "sources": [
                 "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/81/7?inline=1",
                 "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/80/6?inline=1"
@@ -6417,9 +6416,9 @@
             },
             {
               "name": "El Aguacate",
-              "dates": "Same provisional tradition attribution",
+              "dates": "Precise dates for most chambers unknown",
               "architecture": "Small ridge-top chambers; A0 with distinctive painted motifs.",
-              "limits": "Domestic layer near A60 has no precise date in this source check.",
+              "limits": "A layer near tomb A60 preserves domestic material.",
               "sources": [
                 "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/81/7?inline=1",
                 "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/80/6?inline=1"
@@ -6429,25 +6428,35 @@
               "name": "El Tablón",
               "dates": "Middle settlement context 100–1300 CE",
               "architecture": "Anthropomorphic statuary, often with pectorals.",
-              "limits": "Settlement phase does not directly date carving of individual stones.",
+              "limits": "The ceramic phase dates nearby settlement.",
               "sources": [
                 "https://www.redalyc.org/pdf/1050/105012402003.pdf"
+              ]
+            },
+            {
+              "name": "Alto de San Andrés",
+              "dates": "Hypogeum construction dates open",
+              "architecture": "Hilltop group of carved underground chambers.",
+              "limits": "The older park inventory lists 23 tombs.",
+              "sources": [
+                "https://whc.unesco.org/en/list/743/",
+                "https://whc.unesco.org/document/154166#page=5"
               ]
             }
           ]
         },
         {
-          "heading": "Burial practices and the houses of the living",
+          "heading": "Burial chambers and nearby homes",
           "paragraphs": [
             {
-              "text": "Hypogea could receive human remains after initial burial elsewhere, so a bone’s biological age and its later deposition are different events. Carved architectural forms and painted interiors made the chambers more than storage spaces, but the sources do not preserve a complete account of ceremonies or the identities of participants.",
+              "text": "A shaft and steps lead into each chamber. Some interiors have niches, carved supports and painted bands that recall features of houses. Families placed urns with remains in some chambers after burial elsewhere.",
               "sources": [
                 "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/81/7?inline=1",
                 "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/80/6?inline=1"
               ]
             },
             {
-              "text": "Regional survey places the monuments among changing settlements. Early 3 concentrations at Segovia, Middle-period occupation around El Tablón and later residence near San Andrés prevent the funerary landscape from being treated as isolated from daily life. The domestic layer at El Aguacate is especially useful as a warning against assuming that all tomb groups stood apart from habitation.",
+              "text": "Settlement survey has found earlier ceramics at Segovia, Middle-period occupation near El Tablón and later residence near San Andrés. A buried layer near tomb A60 at El Aguacate also preserves traces of daily activity.",
               "sources": [
                 "https://www.redalyc.org/pdf/1050/105012402003.pdf",
                 "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/81/7?inline=1"
@@ -6457,40 +6466,40 @@
           "rows": []
         },
         {
-          "heading": "Two chronological systems and a translation error",
+          "heading": "When were the tombs carved and painted?",
           "paragraphs": [
             {
-              "text": "The regional study uses Early 3 at 300 BCE–100 CE, Middle at 100–1300 CE and Late at 1300–1650 CE. These local ceramic phases differ from the generalized Alto Magdalena sequence. Their boundaries should not be exchanged merely because period names appear similar.",
+              "text": "The Spanish park guide gives about 600–900 CE as a working estimate for the tomb tradition. The English edition misprints that range as BCE. The regional settlement study uses a separate pottery chronology, including a Middle period from 100 to 1300 CE.",
               "sources": [
-                "https://www.redalyc.org/pdf/1050/105012402003.pdf"
-              ]
-            },
-            {
-              "text": "The English park guide prints 600–900 BC for the hypogea where the Spanish version reads 600–900 d.C. The CE reading is used here, with the uncertainty emphasized in the sources. The regional study also reports contamination problems with extremely early apparent bone dates. Neither the mistranslation nor contaminated samples justify a new early tomb-building episode.",
-              "sources": [
-                "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/81/7?inline=1",
                 "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/80/6?inline=1",
+                "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/81/7?inline=1",
                 "https://www.redalyc.org/pdf/1050/105012402003.pdf"
+              ]
+            },
+            {
+              "text": "A 2022 study of the magnetic record in red pigment proposed 1070–1150 CE for painting in Segovia tomb 30. This date applies to the sampled paint and leaves the date when the chamber was first carved open.",
+              "sources": [
+                "https://www.laiesken.net/arqueologia/archivo/2022/4912"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Living territory and unresolved affiliations",
+          "heading": "A living Nasa territory",
           "paragraphs": [
             {
-              "text": "The archaeological park lies within the Nasa resguardo of San Andrés. That present relationship is essential context for understanding the place, while the checked archaeological sources do not establish a single language or an unbroken named identity for every ancient monument builder. Historical accounts themselves describe several peoples and uncertain territorial limits.",
+              "text": "Tierradentro lies in the Nasa resguardo of San Andrés de Pisimbalá. Its cabildo governs the community through its own institutions, including the Nasa Wala, or assembly.",
               "sources": [
-                "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/81/7?inline=1",
-                "https://www.redalyc.org/pdf/1050/105012402003.pdf"
+                "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/80/6?inline=1",
+                "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=693789783&InCommunity=False&InPaymentGateway=False#page=48"
               ]
             },
             {
-              "text": "Tierradentro and San Agustín share useful points of comparison in statuary, mortuary architecture and the relationship between monuments and settlement. Their local sequences should nevertheless remain separate. More secure dating, contextual research and Indigenous knowledge can refine those relationships without requiring the current gaps to be filled by an invented migration or common political state.",
+              "text": "San Agustín, farther south in the upper Magdalena, offers a nearby comparison. Its burial mounds and stone figures show how a different construction tradition also brought sculpture into funerary places.",
               "sources": [
-                "https://www.redalyc.org/pdf/1050/105012402003.pdf",
-                "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/81/7?inline=1"
+                "https://publicaciones.icanh.gov.co/index.php/picanh/catalog/download/37/80/6?inline=1",
+                "https://whc.unesco.org/en/list/744/"
               ]
             }
           ],
@@ -6516,6 +6525,22 @@
         {
           "url": "https://whc.unesco.org/en/list/743/",
           "title": "UNESCO — National Archeological Park of Tierradentro"
+        },
+        {
+          "title": "UNESCO — San Agustín Archaeological Park",
+          "url": "https://whc.unesco.org/en/list/744/"
+        },
+        {
+          "title": "Cejudo and colleagues — red paint dating at Segovia tomb 30 (2022)",
+          "url": "https://www.laiesken.net/arqueologia/archivo/2022/4912"
+        },
+        {
+          "title": "ICOMOS — Tierradentro park map and hypogeum section",
+          "url": "https://whc.unesco.org/document/154166#page=5"
+        },
+        {
+          "title": "Cabildo Indígena de San Andrés de Pisimbalá — community assembly record",
+          "url": "https://community.secop.gov.co/Public/Archive/RetrieveFile/Index?DocUniqueIdentifier=&DocumentId=693789783&InCommunity=False&InPaymentGateway=False#page=48"
         }
       ]
     },

@@ -83,7 +83,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Québec and the St. Lawrence](../../../sites/canada-st-lawrence.html) · live in v0.43.56
 - [x] [Salmon Pueblo: two kivas and a changing great house](../../../sites/salmon.html) · live in v0.43.57
 - [x] [San Agustín: mounds, households and the carved stream](../../../sites/san-agustin.html) · live in v0.43.58
-- [ ] [Sand Canyon Pueblo](../../../sites/sand-canyon.html)
+- [x] [Sand Canyon Pueblo: village life at the canyon head](../../../sites/sand-canyon.html) · live in v0.43.59
 - [ ] [Tierradentro](../../../sites/tierradentro.html)
 - [ ] [Tiwanaku](../../../sites/tiwanaku.html)
 - [ ] [Upano](../../../sites/upano.html)
