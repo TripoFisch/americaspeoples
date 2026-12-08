@@ -42,6 +42,7 @@ const phases = [
     ["--import", "tsx", "scripts/build.ts", "--selfhost"],
   ],
   ["World hub, human family and four dated studies", node, ["tests/world.browser.mjs"]],
+  ["World Spread movie and evidence reveal", node, ["tests/world-spread.browser.mjs"]],
   ["Atlas navigation, active Europe and remaining previews", node, ["scripts/browser-atlases.mjs"]],
   ["Northern Europe movie, boundaries, networks and population", node, ["tests/europe.browser.mjs"]],
   ["World deep dives, original texts and connected voyages", node, ["tests/world-guides.browser.mjs"]],

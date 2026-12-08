@@ -157,6 +157,7 @@ function renderLandingPage(summary:WorldSummary):string{
   <h1 id="section-alaska-blackfish">The Spread of Peoples<span class="dot">.</span></h1>
   <p class="ap-entry-sub">Interactive Archaeological &amp; Historical Atlas</p>
   <p class="ap-entry-lede">An open-access atlas of archaeological, genomic, linguistic, environmental, and archival evidence across the <strong>Americas</strong>, <strong>Australia &amp; Pacific</strong>, <strong>Africa</strong>, <strong>Europe</strong>, and <strong>Asia</strong>. Spin the globe below and pick a region to open its timeline movie and interactive map. Ordinary maps end in 1900 CE; the separate Hawaiʻi statehood story continues through 1959.</p>
+  <a class="ap-btn-primary" href="${app}/#origins">Play the world movie</a>
  </div>
 </section>
 

@@ -2417,3 +2417,68 @@ body.world-surface .world-top :focus-visible {
     display: none;
   }
 }
+
+.family-world-view {
+  display: inline-flex;
+  gap: .25rem;
+}
+.family-world-view button[aria-pressed="true"] {
+  background: #f1c379;
+  color: #172334;
+  border-color: #f1c379;
+}
+.family-spread-tools {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem .8rem;
+  padding: .5rem .7rem;
+}
+.family-spread-tools[hidden],
+.family-page.is-spread .family-reader,
+.family-page.is-spread #family-facts-toggle,
+.family-page.is-spread .family-map-key {
+  display: none;
+}
+body.world-player-page .family-page.is-spread .family-layout {
+  grid-template-columns: minmax(0, 1fr);
+}
+.family-spread-tools p {
+  margin: 0;
+  font-size: .8rem;
+}
+#family-spread-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem .75rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  font-size: .78rem;
+}
+#family-spread-legend li::before {
+  content: "";
+  display: inline-block;
+  width: .65em;
+  height: .65em;
+  margin-inline-end: .3em;
+  border-radius: 50%;
+  background: var(--lineage-color);
+}
+.family-world-action {
+  display: inline-block;
+  margin-block-start: .6rem;
+  font-weight: 700;
+}
+.spread-patch.dated { opacity: .66; }
+.spread-patch.earlier { opacity: .18; }
+.spread-route {
+  fill: none;
+  opacity: .52;
+  stroke-width: 2;
+  stroke-dasharray: 3 5;
+  vector-effect: non-scaling-stroke;
+}
+.spread-front { opacity: .82; }
+.spread-landfall { opacity: .33; }

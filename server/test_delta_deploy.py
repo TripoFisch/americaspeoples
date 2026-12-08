@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from deploy_remote_ct703 import apply_delta_release  # noqa: E402
+from deploy import collect_release_downloads  # noqa: E402
 
 
 def add_bytes(tar: tarfile.TarFile, name: str, data: bytes) -> None:
@@ -22,6 +23,27 @@ def add_bytes(tar: tarfile.TarFile, name: str, data: bytes) -> None:
 
 def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
+
+
+class ReleaseDownloads(unittest.TestCase):
+    def test_stages_all_manifest_download_assets(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "release").mkdir()
+            (root / "templates").mkdir()
+            filenames = ["atlas-selfhost.zip", "researched.xlsx", "template.xlsx"]
+            for name in filenames[:2]:
+                (root / "release" / name).write_bytes(name.encode())
+            (root / "templates" / filenames[-1]).write_bytes(b"template")
+            (root / "release" / "artifacts.json").write_text(json.dumps({
+                "artifacts": [{"filename": name} for name in filenames],
+            }), encoding="utf-8")
+            (root / "release" / "SHA256SUMS.txt").touch()
+            self.assertEqual([p.name for p in collect_release_downloads(root)],
+                             filenames + ["artifacts.json", "SHA256SUMS.txt"])
+            (root / "release" / filenames[0]).unlink()
+            with self.assertRaises(FileNotFoundError):
+                collect_release_downloads(root)
 
 
 class DeltaDeploySafety(unittest.TestCase):

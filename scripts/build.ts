@@ -272,6 +272,12 @@ if (includeSelfhost) {
     path: `release/${releaseName}`,
     repositoryPath: `downloads/${releaseName}`,
   });
+  const workbook = "release/americas-peoples-researched-import.xlsx";
+  execFileSync(process.execPath, ["--import", "tsx", "scripts/archive/workbook-tables.ts"], {
+    env: { ...process.env, WORKBOOK_OUT: workbook },
+    stdio: "inherit",
+  });
+  artifactFiles.push({ path: workbook, repositoryPath: "downloads/americas-peoples-researched-import.xlsx" });
 }
 const artifacts = await Promise.all(
   artifactFiles.map(async (item) => {
@@ -281,7 +287,7 @@ const artifacts = await Promise.all(
       repositoryPath: item.repositoryPath,
       bytes: bytes.length,
       sha256: createHash("sha256").update(bytes).digest("hex"),
-      url: `https://github.com/gavinfischer-keenan/americaspeoples/raw/refs/tags/v${version}/${item.repositoryPath}`,
+      url: `https://github.com/TripoFisch/americaspeoples/releases/download/v${version}/${path.basename(item.path)}`,
     };
   }),
 );

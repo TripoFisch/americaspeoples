@@ -49,6 +49,8 @@ import {
 import { isPacificPoint } from "./region-partition";
 import { timelinePosition, timelineYear } from "./timeline";
 import { PlaybackController } from "./playback-controller";
+import { spreadColor, spreadFrame, type SpreadFilter } from "./world-spread";
+import { spreadArtwork } from "./world-spread-artwork";
 import "./world-page.css";
 
 async function json(url: string) {
@@ -168,7 +170,7 @@ export function mountWorldHub(
   const libraryHref = appUrl("#library");
   const introHTML = options.globeOnly
     ? ""
-    : `<section class="world-intro"><div><p class="world-kicker">ALASKA BLACKFISH · AN OPEN EDUCATIONAL ATLAS</p><h1>The spread <br>of peoples<span>.</span></h1><p class="world-lede">A world of human stories. Spin the globe or pick any of the five regions on either side to open its timeline movie, evidence, and deep dives.</p><div class="world-stats"><div><strong>${number(summary.records)}</strong><span>evidence records</span></div><div><strong>${number(summary.references)}</strong><span>unique references</span></div><div><strong>${number(summary.guides)}</strong><span>world guides</span></div></div><p class="world-small">Mapped evidence from ~7.24 million years ago through 1900 CE (with Hawaiʻi’s statehood story through 1959).</p></div><aside class="world-provenance"><p class="world-kicker">ATLAS COVERAGE</p><div class="world-coverage-stats"><div><strong>${regions.length}</strong><span>regional entrances</span></div><div><strong>${summary.foundation.taxa}</strong><span>human-family branches</span></div><div><strong>${summary.foundation.evidence}</strong><span>origins evidence anchors</span></div><div><strong>${summary.foundation.waves}</strong><span>dispersal &amp; admixture models</span></div></div><p class="world-coverage-range"><strong>${deepTimeLabel(Math.min(...regions.filter((r) => r.earliest !== null).map((r) => r.earliest!)))}</strong> earliest mapped evidence · through 1900 CE</p><div class="world-consensus" aria-label="Consensus research"><a href="https://consensus.app/" target="_blank" rel="noopener noreferrer">Consensus ↗</a><span><strong>${consensusResearch.deepRuns}+</strong> Deep research runs</span><span><strong>${consensusResearch.citedPaperMatches}</strong> cited papers</span></div><a class="world-credit-link" href="${esc(options.sourcesHref ?? "sites/sources-attributions.html#consensus-discovery")}">Research credits, sources &amp; licenses</a></aside></section>`;
+    : `<section class="world-intro"><div><p class="world-kicker">ALASKA BLACKFISH · AN OPEN EDUCATIONAL ATLAS</p><h1>The spread <br>of peoples<span>.</span></h1><p class="world-lede">A world of human stories. Spin the globe or pick any of the five regions on either side to open its timeline movie, evidence, and deep dives.</p><div class="world-stats"><div><strong>${number(summary.records)}</strong><span>evidence records</span></div><div><strong>${number(summary.references)}</strong><span>unique references</span></div><div><strong>${number(summary.guides)}</strong><span>world guides</span></div></div><p class="world-small">Mapped evidence from ~7.24 million years ago through 1900 CE (with Hawaiʻi’s statehood story through 1959).</p><a class="family-world-action" href="${esc(originsHref)}">Play the world movie</a></div><aside class="world-provenance"><p class="world-kicker">ATLAS COVERAGE</p><div class="world-coverage-stats"><div><strong>${regions.length}</strong><span>regional entrances</span></div><div><strong>${summary.foundation.taxa}</strong><span>human-family branches</span></div><div><strong>${summary.foundation.evidence}</strong><span>origins evidence anchors</span></div><div><strong>${summary.foundation.waves}</strong><span>dispersal &amp; admixture models</span></div></div><p class="world-coverage-range"><strong>${deepTimeLabel(Math.min(...regions.filter((r) => r.earliest !== null).map((r) => r.earliest!)))}</strong> earliest mapped evidence · through 1900 CE</p><div class="world-consensus" aria-label="Consensus research"><a href="https://consensus.app/" target="_blank" rel="noopener noreferrer">Consensus ↗</a><span><strong>${consensusResearch.deepRuns}+</strong> Deep research runs</span><span><strong>${consensusResearch.citedPaperMatches}</strong> cited papers</span></div><a class="world-credit-link" href="${esc(options.sourcesHref ?? "sites/sources-attributions.html#consensus-discovery")}">Research credits, sources &amp; licenses</a></aside></section>`;
   host.innerHTML = `<article class="world-hub${options.globeOnly ? " world-hub-embedded" : ""}">${introHTML}
  <section class="world-atlas"><div class="world-section-head"><div><p class="world-kicker">CHOOSE A REGION TO DIVE IN</p><h2>Spin the globe. Pick a region.</h2></div><div class="world-view-controls"><button id="world-projection" aria-pressed="false">Show all regions</button><button id="world-west">Rotate west</button><button id="world-east">Rotate east</button></div></div><p class="world-map-instruction">Drag the globe to spin it, or select any region on the globe or on either side to open its interactive map and timeline movie.</p><div class="world-stage"><div class="world-region-col world-region-left" aria-label="Americas and Pacific regions">${leftRegions.map(renderRegionCard).join("")}</div><div class="world-globe"><svg id="world-globe" viewBox="0 0 1000 610" aria-label="World atlas regions" role="group"></svg></div><div class="world-region-col world-region-right" aria-label="Europe, Africa, and Asia regions">${rightRegions.map(renderRegionCard).join("")}</div></div><section class="world-dives-note world-stories-strip" aria-label="Deep dives, human family tree, and stories"><div class="world-stories-head"><div><p class="world-kicker">BEYOND THE REGIONAL MAPS</p><h3>Deep Dives, Human Origins &amp; Stories</h3></div><a class="world-stories-all" href="${esc(divesHref)}">Browse all ${number(summary.guides)}+ Deep Dives →</a></div><div class="world-stories-grid"><article class="world-story-card"><span class="world-story-tag">Human Family Tree</span><h4>The Branching Human Family</h4><p>Early human ancestors from ~7.2 million years ago, fossil finds, ancient DNA, and global dispersals.</p><div class="world-story-links"><a href="${esc(originsHref)}">Interactive family map →</a><a href="${esc(guideHref)}">Read illustrated guide ↗</a></div></article><article class="world-story-card"><span class="world-story-tag">Sacred &amp; Oral Traditions</span><h4>Origin Stories Worldwide</h4><p>Where did we come from? Creation, emergence, and ancestral stories from cultures around the world.</p><div class="world-story-links"><a href="${esc(originStoriesHref)}">Explore origin stories →</a></div></article><article class="world-story-card"><span class="world-story-tag">Global Stories &amp; Art</span><h4>Deep Time, Journeys &amp; Rock Art</h4><p>Jump straight into global galleries and playable topic movies spanning continents and oceans.</p><div class="world-story-links"><a href="${esc(pre1MaHref)}">Before 1 Ma →</a><a href="${esc(silkRoadsHref)}">Silk Roads →</a><a href="${esc(rockArtHref)}">Rock Art ↗</a></div></article><article class="world-story-card"><span class="world-story-tag">Earth &amp; Reference</span><h4>Climate, Hazards &amp; Library</h4><p>Ice sheets, sea level, earthquakes, volcanic eruptions, evidence tables, and language indexes.</p><div class="world-story-links"><a href="${esc(climateHref)}">Climate &amp; hazards →</a><a href="${esc(libraryHref)}">Reference library →</a></div></article></div></section><div class="world-atlas-foot"><details class="world-stat-method"><summary>About these counts</summary><p>${esc(summary.method)}</p><p>Earliest dates reflect the oldest site currently mapped in each region; references count distinct cited publications across regional and cross-regional guides.</p></details><p class="world-small world-map-credit">Basemap: Natural Earth (public domain). Dividing lines mark the five regional maps.</p></div></section></article>`;
   const svg = host.querySelector<SVGSVGElement>("#world-globe")!;
@@ -402,6 +404,9 @@ export function mountWorldPlayer(
       selected: "",
       ice: true,
     };
+  const worldMovie = scope === "world" && !study;
+  let showingSpread = false;
+  let spreadFilter: SpreadFilter = "all";
   if (state.ice === undefined) state.ice = true;
   saved.set(saveKey, state);
   let disposed = false,
@@ -513,10 +518,15 @@ export function mountWorldPlayer(
         .join("") +
       `<p><a href="#dives"><strong>Browse all Deep Dives →</strong></a></p>`;
   }
+  if (worldMovie) {
+    host.querySelector("#family-play")!.insertAdjacentHTML("afterend", `<div class="family-world-view" role="group" aria-label="World movie view"><button type="button" id="family-evidence-view" aria-pressed="true">Evidence</button><button type="button" id="family-spread-view" aria-pressed="false">Spread</button></div>`);
+    host.querySelector(".family-transport")!.insertAdjacentHTML("afterend", `<div class="family-spread-tools" hidden><label>Evidence type <select id="family-spread-filter"><option value="all">All evidence</option><option value="fossil">Fossils</option><option value="archaeology">Archaeology</option><option value="genetics">DNA</option></select></label><button type="button" id="family-reveal-evidence">Show evidence at this moment</button><p><strong>Illustrated spread.</strong> Color shows lineage. Soft edges generalize finds, faint patches mark earlier evidence, and dashed paths show modeled movement.</p><ul id="family-spread-legend" aria-label="Lineages in this frame"></ul></div>`);
+  }
   const navigation = mountMapNavigation(
     host.querySelector<HTMLElement>(".family-map-navigation")!,
     {
       region: scope === "world" ? undefined : scope,
+      factsToggleId: "family-facts-toggle",
       settings: [
         host.querySelector<HTMLElement>(".family-filter")!,
         host.querySelector<HTMLElement>(".family-scope")!,
@@ -712,6 +722,35 @@ export function mountWorldPlayer(
     draw();
     host.querySelector(".family-reader")!.scrollTop = 0;
   }
+  const taxonNames = new Map(taxa.map(taxon => [taxon.id, taxon.name]));
+  let spreadLegendKey = "";
+  function drawSpreadFrame() {
+    const layer = svg.querySelector<SVGGElement>("#family-spread-layer");
+    if (!layer) return;
+    const frame = spreadFrame(data.evidence, data.waves, state.year, state.taxon, spreadFilter, [first, last]);
+    const artwork = spreadArtwork(frame, projection, path, state.k);
+    layer.innerHTML = artwork.markup;
+    const legendKey = artwork.lineages.join("|");
+    if (legendKey !== spreadLegendKey) {
+      spreadLegendKey = legendKey;
+      host.querySelector("#family-spread-legend")!.innerHTML = artwork.lineages.map(id => {
+        const label = id === "unassigned" ? "Lineage unassigned" : taxonNames.get(id) ?? id;
+        return `<li style="--lineage-color:${spreadColor(id)}">${esc(label)}</li>`;
+      }).join("");
+    }
+    drawClock();
+    host.querySelector(".family-banner-meta")!.textContent = "Illustrated spread";
+    host.querySelector(".family-banner-year")!.textContent = deepTimeLabel(state.year);
+    host.querySelector(".family-banner-text")!.textContent = artwork.lineages.length ? "" : "No mapped evidence in this frame for this selection";
+  }
+  function drawClock() {
+    const label = deepTimeLabel(state.year);
+    host.querySelector("#family-year")!.textContent = label;
+    slider.value = String(Math.round(timelinePosition(state.year, first, last, "log") * 10000));
+    slider.setAttribute("aria-valuetext", label);
+    host.querySelector<HTMLInputElement>("#family-date")!.value = String(state.year <= 0 ? 1 - state.year : state.year);
+    host.querySelector<HTMLSelectElement>("#family-era-input")!.value = state.year <= 0 ? "BCE" : "CE";
+  }
   function draw() {
     if (disposed) return;
 
@@ -759,11 +798,7 @@ export function mountWorldPlayer(
         return `<text class="family-wave-label" x="${pt[0]}" y="${pt[1] - 6}" transform="translate(${pt[0]},${pt[1]}) scale(${1 / state.k}) translate(${-pt[0]},${-pt[1]})">${esc(label)}</text>`;
       })
       .join("");
-    host.querySelector("#family-year")!.textContent = deepTimeLabel(state.year);
-    slider.value = String(
-      Math.round(timelinePosition(state.year, first, last, "log") * 10000),
-    );
-    slider.setAttribute("aria-valuetext", deepTimeLabel(state.year));
+    drawClock();
     const iceFrame =
       state.ice !== false && scope !== "pacific"
         ? globalIceAtYear(
@@ -785,7 +820,16 @@ export function mountWorldPlayer(
     const topo = topoTilesForView(projection, state.k, familyView, terrainMode, fitScale);
     const creditLine = host.querySelector<HTMLElement>(".family-credit-line");
     if (creditLine) creditLine.textContent = topo.attribution;
-    svg.innerHTML = `<defs><clipPath id="family-land-clip"><path d="${path(currentLand)}"/></clipPath></defs><g transform="translate(${state.x},${state.y}) scale(${state.k})"><rect class="family-ocean-backdrop" x="-3000" y="-3000" width="7000" height="7000"/><path class="family-sea" d="${path({ type: "Sphere" })}"/><path class="family-grid" d="${path(geoGraticule10())}"/><path class="family-land" d="${path(currentLand)}"/><g class="terrain" clip-path="url(#family-land-clip)" aria-hidden="true">${terrainHTML(projection, state.k, familyView)}</g><g class="topo-tiles" aria-hidden="true">${topo.html}</g>${iceLayerHTML}${current.waves.map((w) => `<path data-world-item="${w.id}" tabindex="0" role="button" aria-label="${esc(w.title)}" class="family-wave ${w.kind} ${w.kind === "admixture" ? "admixture" : ""} ${playing ? "moving" : ""} ${state.selected === w.id ? "selected" : ""}" d="${path({ type: "LineString", coordinates: w.coordinates })}"><title>${esc(w.title)} · ${esc(w.dateLabel)}. Schematic connection.</title></path>`).join("")}${waveLabels}${current.evidence
+    const softEdge = showingSpread
+      ? `<filter id="spread-soft-edge" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="${3 / Math.sqrt(state.k)}"/></filter>`
+      : "";
+    const mapBase = `<defs><clipPath id="family-land-clip"><path d="${path(currentLand)}"/></clipPath>${softEdge}</defs><g transform="translate(${state.x},${state.y}) scale(${state.k})"><rect class="family-ocean-backdrop" x="-3000" y="-3000" width="7000" height="7000"/><path class="family-sea" d="${path({ type: "Sphere" })}"/><path class="family-grid" d="${path(geoGraticule10())}"/><path class="family-land" d="${path(currentLand)}"/><g class="terrain" clip-path="url(#family-land-clip)" aria-hidden="true">${terrainHTML(projection, state.k, familyView)}</g><g class="topo-tiles" aria-hidden="true">${topo.html}</g>`;
+    if (showingSpread) {
+      svg.innerHTML = mapBase + '<g id="family-spread-layer" aria-hidden="true"></g></g>';
+      drawSpreadFrame();
+      return;
+    }
+    svg.innerHTML = `${mapBase}${iceLayerHTML}${current.waves.map((w) => `<path data-world-item="${w.id}" tabindex="0" role="button" aria-label="${esc(w.title)}" class="family-wave ${w.kind} ${w.kind === "admixture" ? "admixture" : ""} ${playing ? "moving" : ""} ${state.selected === w.id ? "selected" : ""}" d="${path({ type: "LineString", coordinates: w.coordinates })}"><title>${esc(w.title)} · ${esc(w.dateLabel)}. Schematic connection.</title></path>`).join("")}${waveLabels}${current.evidence
       .map((e) => {
         const p = projection(e.coordinates);
         if (!p) return "";
@@ -796,12 +840,6 @@ export function mountWorldPlayer(
         return `<g data-world-item="${e.id}" role="button" tabindex="0" aria-label="${esc(e.title)}; ${esc(e.dateLabel)}; ${e.phase === "earlier" ? "earlier evidence" : "dating window"}" class="family-point ${e.phase} ${isNew ? "newly-active" : ""} ${selected ? "selected" : ""}" transform="translate(${p[0]},${p[1]}) scale(${1 / state.k})"><circle class="family-hit" r="12"/><circle r="${selected ? 7 : isNew ? 6.5 : 5}"/><title>${esc(e.title)} · ${esc(e.dateLabel)}</title>${showLabel ? `<text class="${selected ? "selected-label" : "active-label"}" x="11" y="-10">${esc(selected ? e.title : shortTitle)}</text>` : ""}</g>`;
       })
       .join("")}</g>`;
-    const dateInput = host.querySelector<HTMLInputElement>("#family-date");
-    const eraInput = host.querySelector<HTMLSelectElement>("#family-era-input");
-    if (dateInput && eraInput) {
-      dateInput.value = String(state.year <= 0 ? 1 - state.year : state.year);
-      eraInput.value = state.year <= 0 ? "BCE" : "CE";
-    }
     const territories = worldTerritories(data, scope, state.taxon).filter(
       (t) => t.start <= state.year && state.year <= t.end,
     );
@@ -939,6 +977,8 @@ export function mountWorldPlayer(
   // One dated change per beat: 2.2 s at normal pace, never faster than 450 ms
   // of wall time. Steps arrive already multiplied by the pace (playback.rate).
   let beat = 0;
+  let spreadPosition = 0;
+  let spreadPaint = 0;
   const playback = new PlaybackController({
     button: host.querySelector<HTMLElement>("#family-play")!,
     container: host.querySelector(".family-page"),
@@ -946,8 +986,20 @@ export function mountWorldPlayer(
       navigation.closeMenus();
       if (state.year >= last) setYear(first);
       beat = 0;
+      spreadPosition = timelinePosition(state.year, first, last, "log");
     },
     onAdvance: (stepMs) => {
+      if (showingSpread) {
+        spreadPosition += stepMs / 90000;
+        spreadPaint += stepMs / playback.rate;
+        if (spreadPaint >= 80 || spreadPosition >= 1) {
+          spreadPaint = 0;
+          state.year = timelineYear(spreadPosition, first, last, "log");
+          drawSpreadFrame();
+          if (spreadPosition >= 1) playback.pause();
+        }
+        return;
+      }
       beat += stepMs;
       if (beat >= Math.max(450 * playback.rate, 2200)) {
         beat = 0;
@@ -959,6 +1011,48 @@ export function mountWorldPlayer(
       draw();
     },
   });
+  if (worldMovie) {
+    const evidenceButton = host.querySelector<HTMLButtonElement>("#family-evidence-view")!;
+    const spreadButton = host.querySelector<HTMLButtonElement>("#family-spread-view")!;
+    const spreadTools = host.querySelector<HTMLElement>(".family-spread-tools")!;
+    function setSpreadView(spread: boolean) {
+      if (spread === showingSpread) return;
+      showingSpread = spread;
+      beat = 0;
+      spreadPaint = 0;
+      spreadPosition = timelinePosition(state.year, first, last, "log");
+      spreadButton.setAttribute("aria-pressed", String(spread));
+      evidenceButton.setAttribute("aria-pressed", String(!spread));
+      spreadTools.hidden = !spread;
+      host.querySelector(".family-page")!.classList.toggle("is-spread", spread);
+      host.querySelector("#family-map-banner")!.setAttribute("aria-live", spread ? "off" : "polite");
+      svg.setAttribute("aria-label", spread ? "Illustrated spread by hominin lineage" : "Human-family evidence map");
+      if (spread) draw();
+      else setYear(state.year);
+    }
+    evidenceButton.onclick = () => setSpreadView(false);
+    spreadButton.onclick = () => setSpreadView(true);
+    for (const id of ["family-date", "family-era-input"]) {
+      host.querySelector<HTMLElement>("#" + id)!.onfocus = () => {
+        if (showingSpread) pause();
+      };
+    }
+    host.querySelector<HTMLSelectElement>("#family-spread-filter")!.onchange = event => {
+      spreadFilter = (event.currentTarget as HTMLSelectElement).value as SpreadFilter;
+      drawSpreadFrame();
+    };
+    host.querySelector<HTMLButtonElement>("#family-reveal-evidence")!.onclick = () => {
+      pause();
+      state.query = "";
+      host.querySelector<HTMLInputElement>("#family-search")!.value = "";
+      setSpreadView(false);
+      navigation.showFacts();
+      host.querySelector<HTMLDetailsElement>(".family-now-section")!.open = true;
+      const frame = host.querySelector<HTMLElement>("#family-happening-now")!;
+      frame.tabIndex = -1;
+      frame.focus();
+    };
+  }
   function pause() {
     playback.pause();
   }

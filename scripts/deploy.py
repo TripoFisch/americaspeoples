@@ -50,6 +50,25 @@ def collect_local_web_files(dist_dir: Path) -> dict[str, Path]:
     return files
 
 
+def collect_release_downloads(root: Path) -> list[Path]:
+    release = root / "release"
+    manifest = release / "artifacts.json"
+    checksums = release / "SHA256SUMS.txt"
+    entries = json.loads(manifest.read_text(encoding="utf-8"))["artifacts"]
+    paths = []
+    for entry in entries:
+        name = entry["filename"]
+        if not name or "/" in name or "\\" in name or name in {".", ".."}:
+            raise ValueError(f"Invalid download filename: {name}")
+        asset = release / name
+        if not asset.is_file():
+            asset = root / "templates" / name
+        if not asset.is_file():
+            raise FileNotFoundError(f"Missing release download: {name}")
+        paths.append(asset)
+    return [*paths, manifest, checksums]
+
+
 def add_tar_file(tar: tarfile.TarFile, src: Path, arcname: str) -> None:
     ti = tar.gettarinfo(str(src), arcname=arcname)
     ti.uid = 0
@@ -99,6 +118,8 @@ def main() -> None:
         record_count = db.execute("SELECT COUNT(*) FROM records").fetchone()[0]
         meta_json = json.loads(db.execute("SELECT value FROM metadata WHERE key='manifest'").fetchone()[0])
         assert meta_json["version"] == version, f"SQLite version {meta_json['version']} != {version}"
+
+    downloads = collect_release_downloads(ROOT)
 
     # 1. Push remote helper and inspect live manifest
     run(["scp", str(REMOTE_SCRIPT), f"{args.host}:/var/tmp/deploy_remote_ct703.py"])
@@ -158,12 +179,8 @@ def main() -> None:
             add_tar_file(tar, db_path, "api/data/atlas.sqlite3")
         for rel, path in changed_web:
             add_tar_file(tar, path, f"web/{rel}")
-        for src, dst_name in (
-            (ROOT / "templates/americas-peoples-import.xlsx", "americas-peoples-import.xlsx"),
-            (ROOT / "release/artifacts.json", "artifacts.json"),
-            (ROOT / "release/SHA256SUMS.txt", "SHA256SUMS.txt"),
-        ):
-            add_tar_file(tar, src, f"web/downloads-v{version}/{dst_name}")
+        for asset in downloads:
+            add_tar_file(tar, asset, f"web/downloads-v{version}/{asset.name}")
 
     plan_summary = {
         "id": rel_id,

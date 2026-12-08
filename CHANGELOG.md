@@ -4,7 +4,9 @@ Release notes, newest first. These paragraphs were moved here from the README, w
 
 ## 0.43.1 — December 7, 2026
 
-Updates the public Chiquihuite Cave record and world map to use the published cave coordinates. The locator represents the cave locality. The dates and evidence interpretation are unchanged.
+- Updates the Chiquihuite Cave record and world map to use the published cave locality.
+- Adds Spread to the world movie, with soft lineage patches, sourced dispersal paths and an evidence view at the same date.
+- Publishes the versioned self-host package and workbooks with checksums.
 
 ## 0.43.0 — December 5, 2026
 
