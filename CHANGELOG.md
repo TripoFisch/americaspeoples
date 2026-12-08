@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.45 — December 8, 2026
+
+Adds a linked schematic of the L’Anse aux Meadows terrace, documents the tree-ring dates, and tightens the Greenland and Iceland chapters.
+
 ## 0.43.44 — December 8, 2026
 
 Adds linked town, treaty and pottery school locations to the Virginia Tidewater opening and brings Patawomeck and Pamunkey accounts into the chapters.

@@ -428,6 +428,14 @@ try {
   await page.waitForURL(/#place-middle-plantation$/);
   assert.match(await page.locator("#place-middle-plantation").textContent(), /29 May 1677/);
 
+  await page.goto(url + "sites/lanse-aux-meadows.html");
+  const lanseMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await lanseMap.boundingBox()).y < 550);
+  assert.equal(await lanseMap.getByRole("link").count(), 4);
+  await lanseMap.getByRole("link", { name: "Hall D and the dated wood" }).click();
+  await page.waitForURL(/#section-1$/);
+  assert.match(await page.locator("#section-1").textContent(), /993.*1021/s);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
