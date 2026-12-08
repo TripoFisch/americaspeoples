@@ -16,6 +16,7 @@ interface Opening {
   terrainAlt?: string;
   mapId?: string;
   verticalCrop?: [number,number];
+  horizontalCrop?: [number,number];
   groups: {heading:string;tone:string;places:Place[]}[];
   links: {href:string;label:string}[];
 }
@@ -504,6 +505,28 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'#section-2',label:'How the village’s ending is dated'},
     ],
   },
+  'chaluka-nikolski': {
+    title: 'Across Nikolski Bay',
+    mapId: 'chaluka-nikolski-area',
+    terrainAlt: 'Relief of Nikolski Bay on Umnak Island and of Ananiuliak Island across the bay',
+    caption: 'Ananiuliak is across the bay from the Chaluka mound and present-day Nikolski. The island marker opens both archaeological chapters, and the village marker opens the church history.',
+    horizontalCrop: [.14,.31],
+    verticalCrop: [.73,.96],
+    groups: [
+      {heading:'Ananiuliak Island',tone:'blue',places:[
+        {id:'ananiuliak',name:'Ananiuliak Island',coordinates:[-168.913,52.9965],section:0,row:null},
+      ]},
+      {heading:'Nikolski on Umnak',tone:'green',places:[
+        {id:'chaluka',name:'Chaluka mound',coordinates:[-168.8635,52.9379],section:1,row:null,offset:[20,12]},
+        {id:'nikolski',name:'Nikolski and St. Nicholas Church',coordinates:[-168.87,52.94],section:2,row:null,offset:[-22,-11]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Village scale and wider island maps'},
+      {href:'https://tile.loc.gov/storage-services/master/pnp/habshaer/ak/ak0200/ak0287/data/ak0287data.pdf',label:'Historic survey of St. Nicholas Church ↗'},
+      {href:'https://www.apiai.org/tribes/niko-lski/',label:'Nikolski community history ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(
@@ -519,6 +542,8 @@ export function siteMapOpening(
   const height=map.pixels?.[1]??600;
   const [cropTop,cropBottom]=config.verticalCrop??[0,1];
   const cropDepth=cropBottom-cropTop;
+  const [cropLeft,cropRight]=config.horizontalCrop??[0,1];
+  const cropWidth=cropRight-cropLeft;
   const rowIds=new Map<string,string>();
   const markers:string[]=[];
   const groups=config.groups.map(group=>{
@@ -535,16 +560,21 @@ export function siteMapOpening(
       const href=place.href??'#'+destination;
       if(!place.href&&place.row!==null)rowIds.set(sectionIndex+'-'+rowIndex,destination);
       const [x,y]=projectGuideMapPoint(map,point);
+      const visibleX=(x/1200-cropLeft)/cropWidth;
       const visibleY=(y/height-cropTop)/cropDepth;
-      if(x<0||x>1200||visibleY<0||visibleY>1)throw Error(`Opening map point outside its bounds for ${id}: ${place.name}`);
+      if(visibleX<0||visibleX>1||visibleY<0||visibleY>1)throw Error(`Opening map point outside its bounds for ${id}: ${place.name}`);
       const [dx,dy]=place.offset??[0,0];
       const leader=place.offset?`<i aria-hidden="true" style="width:${Math.hypot(dx,dy).toFixed(1)}px;transform:rotate(${Math.atan2(dy,dx)}rad)"></i>`:'';
-      markers.push(`<span class="guide-place-position ${group.tone}" style="left:${(x/12).toFixed(3)}%;top:${(visibleY*100).toFixed(3)}%;--pin-x:${dx}px;--pin-y:${dy}px">${leader}<a class="guide-place-number" href="${esc(href)}" aria-label="${esc(place.name)}">${number}</a></span>`);
+      markers.push(`<span class="guide-place-position ${group.tone}" style="left:${(visibleX*100).toFixed(3)}%;top:${(visibleY*100).toFixed(3)}%;--pin-x:${dx}px;--pin-y:${dy}px">${leader}<a class="guide-place-number" href="${esc(href)}" aria-label="${esc(place.name)}">${number}</a></span>`);
       return `<li><a href="${esc(href)}"><span class="guide-place-number" aria-hidden="true">${number}</span>${esc(place.name)}</a></li>`;
     }).join('');
     return `<div class="guide-place-group ${group.tone}"><h4>${esc(group.heading)}</h4><ul>${links}</ul></div>`;
   }).join('');
-  const scale=guideMapScale(map);
+  const [west,south,east,north]=map.bounds;
+  const span=east-west;
+  const scale=guideMapScale(config.horizontalCrop?{
+    ...map,bounds:[west+span*cropLeft,south,west+span*cropRight,north],
+  }:map);
   const links=config.links.map(link=>`<li><a href="${esc(link.href)}">${esc(link.label)}</a></li>`).join('');
   const outlines=id==='machu-picchu'?machuPicchuOutlines:null;
   if(outlines && map.bounds.some((value,index)=>Math.abs(value-outlines.bounds[index])>1e-8)){
@@ -552,8 +582,10 @@ export function siteMapOpening(
   }
   const plan=outlines?`<svg class="guide-place-outlines" viewBox="${outlines.viewBox.join(' ')}" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"><path d="${esc(outlines.walls.join(' '))}" fill="none" stroke="#715d47" stroke-width="2.9" stroke-opacity=".72" stroke-linejoin="round"/><path d="${esc(outlines.buildings.join(' '))}" fill="#a78363" fill-opacity=".8" stroke="#604b3b" stroke-width="1.7" stroke-linejoin="round"/></svg>`:'';
   const planCredit=outlines?` Mapped ruins and walls: <a href="${esc(outlines.licenseUrl)}">${esc(outlines.credit)}</a> · <a href="https://github.com/TripoFisch/americaspeoples/blob/main/data/guide-maps/machu-picchu-osm-outlines.json">Outline data</a>.`:'';
-  const cropStyle=config.verticalCrop?` style="aspect-ratio:1200 / ${height*cropDepth};overflow:hidden"`:'';
-  const cropImageStyle=config.verticalCrop?` style="position:absolute;top:${-100*cropTop/cropDepth}%"`:'';
+  const cropped=config.verticalCrop||config.horizontalCrop;
+  const cropStyle=cropped?` style="aspect-ratio:${1200*cropWidth} / ${height*cropDepth};overflow:hidden"`:'';
+  const horizontalStyle=config.horizontalCrop?`left:${-100*cropLeft/cropWidth}%;width:${100/cropWidth}%;max-width:none;`:'';
+  const cropImageStyle=cropped?` style="position:absolute;${horizontalStyle}top:${-100*cropTop/cropDepth}%"`:'';
   const html=`<section id="place-map" class="guide-place-opening" aria-labelledby="place-map-heading">
     <h2 id="place-map-heading">${esc(config.title)}</h2>
     <div class="guide-place-layout">

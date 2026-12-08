@@ -332,6 +332,14 @@ try {
   await page.waitForURL(/#section-1$/);
   assert.match(await page.locator("#section-1").textContent(), /1228–1232.*1250.*1285/);
 
+  await page.goto(url + "sites/chaluka-nikolski.html");
+  const nikolskiMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await nikolskiMap.boundingBox()).y < 550);
+  assert.equal(await nikolskiMap.getByRole("link").count(), 3);
+  await nikolskiMap.getByRole("link", { name: "Nikolski and St. Nicholas Church" }).click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2").textContent(), /1806.*1828.*1930/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
