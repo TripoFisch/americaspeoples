@@ -22,6 +22,7 @@ import { teotihuacanOpening } from './teotihuacan-opening';
 import { calakmulOpening } from './calakmul-opening';
 import { chanChanOpening } from './chan-chan-opening';
 import { chavinOpening } from './chavin-opening';
+import { copanOpening } from './copan-opening';
 import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
 import { incaRoadOpening, incaRoadOpeningCSS } from './inca-road-opening';
 
@@ -134,6 +135,7 @@ export async function buildSiteGuides():Promise<void> {
       guide.id==='calakmul' ? calakmulOpening() :
       guide.id==='chan-chan' ? chanChanOpening() :
       guide.id==='chavin' ? chavinOpening() :
+      guide.id==='copan' ? copanOpening() :
       sitePlanOpening(guide.id,media)??siteMapOpening(guide.id,maps,content.sections);
     const chronologyOpening=siteChronologyOpening(guide.id);
     const incaRoads=guide.id==='inca-civilization'&&content.roadNetwork;

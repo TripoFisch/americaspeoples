@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.38 — December 8, 2026
+
+Adds a Copan plan from the Great Plaza to Temple 16 and clarifies the two Stairway dedications and settlement debate.
+
 ## 0.43.37 — December 8, 2026
 
 Maps five Venezuelan places from the Barinas llanos and middle Orinoco to the Caribbean and revises the source summaries.

@@ -5623,19 +5623,26 @@
     {
       "id": "copan",
       "title": "Copán",
-      "intro": "Explore buried architectural phases, Oropéndola and the Hieroglyphic Stairway, then the evidence for activity after royal monumental production changed.",
+      "intro": "Copán’s Great Plaza, ballcourt, and inscribed stairway frame the Acropolis. Follow the plan to buried temples, royal inscriptions, and the households that lived beyond the court.",
       "sections": [
         {
           "heading": "Before the royal Acropolis",
           "paragraphs": [
             {
-              "text": "Excavation beneath the Northern Court Complex reaches constructions assigned to approximately 350–400 CE, before the royal Acropolis took its later form. Investigators reached these levels below the later buildings around Court 4 B, including Loro, Tucán and Pato. Their names locate the excavated context but do not give those later buildings the dates of the deposits beneath them. The opening scene establishes a place already being built and used, allowing the subsequent appearance of royal architecture to be understood as a transformation of an earlier landscape.",
+              "text": "Excavations beneath the Northern Court Complex found construction assigned to about 350–400 CE. The earlier walls and deposits lie beneath later buildings around Court 4B. Copán’s terraces and courts grew over a place that people had already built and used.",
               "sources": [
-                "https://www.ancientamericas.org/sites/default/files/96071Sharer01.pdf"
+                "https://www.ancientamericas.org/sites/default/files/96071Sharer01.pdf",
+                "https://www.ancientamericas.org/sites/default/files/CKguidebook_english.compressed.pdf#page=13"
               ]
-            },
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Hunal and the early ballcourt",
+          "paragraphs": [
             {
-              "text": "Viewing year within report's approximate Division VI, 350–400 CE.",
+              "text": "During the early Acropolis sequence, Hunal had a red-painted sloping wall topped with a raised panel, an architectural form known as talud-tablero. Nearby Tartan marked the edge of an earlier ballcourt. The excavators place these buildings in a broad 400–450 CE phase. Hunal resembles work in central Mexico, while the identity and affiliations of its builders remain debated.",
               "sources": [
                 "https://www.ancientamericas.org/sites/default/files/96071Sharer01.pdf"
               ]
@@ -5644,34 +5651,10 @@
           "rows": []
         },
         {
-          "heading": "A new architectural center",
+          "heading": "Oropéndola beneath Temple 16",
           "paragraphs": [
             {
-              "text": "Within the early Acropolis sequence, Hunal stands out for its red-painted talud-tablero façade and north-facing stair. Nearby Tartan marked a boundary between an early ballcourt complex and the Acropolis, while other buildings and drains expanded the constructed setting. These features belong to the report's broad 400–450 CE division. Hunal's architectural form invites comparison with central Mexico, but resemblance alone cannot demonstrate conquest or a person's ethnicity. The building and associated tomb support investigation of dynastic beginnings while leaving their more specific identifications open to additional evidence.",
-              "sources": [
-                "https://www.ancientamericas.org/sites/default/files/96071Sharer01.pdf"
-              ]
-            },
-            {
-              "text": "Viewing frame within Division V, 400–450 CE; not exact Hunal construction or founder accession.",
-              "sources": [
-                "https://www.ancientamericas.org/sites/default/files/96071Sharer01.pdf"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Oropéndola inside the later pyramid",
-          "paragraphs": [
-            {
-              "text": "Builders enclosed Oropéndola within the later Structure 10 L-16 at Copán. Its carved stone mosaic façade differs from the modeled stucco of other early buildings, and its arrangement can be compared with nearby Rosalila. The sequence of buried structures suggests construction around 550–600 CE, supported by lintel samples and pottery. The earlier temple survived because later building projects incorporated it within the growing Acropolis.",
-              "sources": [
-                "https://cienciasespaciales.unah.edu.hn/dmsdocument/14826-otoo-2016-pdf"
-              ]
-            },
-            {
-              "text": "Viewing year within suggested construction window 550–600 CE.",
+              "text": "Later builders buried earlier temples within Temple 16, including Rosalila and Oropéndola. Oropéndola’s façade used carved stone mosaic. Agurcia Fasquelle and Pérez Calderón place its construction around 550–600 CE. Two wooden lintel samples give a wider range of 530–610 CE.",
               "sources": [
                 "https://cienciasespaciales.unah.edu.hn/dmsdocument/14826-otoo-2016-pdf"
               ]
@@ -5680,53 +5663,37 @@
           "rows": []
         },
         {
-          "heading": "A stairway remembers a ruler",
+          "heading": "The first Hieroglyphic Stairway",
           "paragraphs": [
             {
-              "text": "In 710 CE, according to Fash's research account, Ruler 13 dedicated the first Hieroglyphic Stairway to commemorate Ruler 12, who had died in 695. The inscription and architectural sequence connect a public stairway with a royal burial and remembered reign. Archaeological investigation beneath the structure supports the distinction between this first version and its later extension. The stairs thus record an act of making history visible in stone, while the current date belongs to the dedication rather than to every event recalled in its text.",
+              "text": "Barbara Fash dates the first dedication to 710 CE under Ruler 13, in memory of Ruler 12, who died in 695. A separate Peabody essay gives 709 CE. The monument’s inscription connects the stairway with the earlier ruler’s burial and reign.",
               "sources": [
-                "https://peabody.harvard.edu/video-decoding-maya-hieroglyphs-3d-technology"
-              ]
-            },
-            {
-              "text": "Epigraphic dedication year in Fash's 2017 research account.",
-              "sources": [
-                "https://peabody.harvard.edu/video-decoding-maya-hieroglyphs-3d-technology"
+                "https://peabody.harvard.edu/video-decoding-maya-hieroglyphs-3d-technology",
+                "https://peabody.harvard.edu/altar-q-and-cop%C3%A1n"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Rewriting dynastic continuity",
+          "heading": "The expanded stairway and its reconstruction",
           "paragraphs": [
             {
-              "text": "The expanded Hieroglyphic Stairway received another dedication under Ruler 15, dated to 755 CE in Fash's account. Different carving styles help distinguish the earlier and later inscriptions, even though fallen and rearranged blocks complicate their reconstruction. References to Ruler 13's death at the hands of Quiriguá place conflict within the monument's political story. The renewed building effort also demonstrates that defeat did not simply stop dynastic representation. A one-year difference in some institutional summaries is retained as a chronological discrepancy rather than silently resolved.",
+              "text": "Fash dates Ruler 15’s enlarged stairway to 755 CE. The Peabody’s project overview gives 756 CE. Fallen blocks were reset during the twentieth-century reconstruction. Researchers now compare glass-plate photographs with 3D scans and carving styles to recover the original reading order.",
               "sources": [
-                "https://peabody.harvard.edu/video-decoding-maya-hieroglyphs-3d-technology"
-              ]
-            },
-            {
-              "text": "Later dedication year in Fash's 2017 account; one-year variants occur in institutional summaries.",
-              "sources": [
-                "https://peabody.harvard.edu/video-decoding-maya-hieroglyphs-3d-technology"
+                "https://peabody.harvard.edu/video-decoding-maya-hieroglyphs-3d-technology",
+                "https://peabody.harvard.edu/cmhicurrent-researchhieriglyphic-stairway",
+                "https://www.getty.edu/projects/maya-initiative/hieroglyphic-stairway-at-copan/"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Households, rainwater and a changing court",
+          "heading": "Water and households beyond the monuments",
           "paragraphs": [
             {
-              "text": "Copán's residents relied on water collection and distribution as well as the royal monuments that dominate surviving views. Research interprets the East, West and Hieroglyphic Stairway courts as parts of a rainwater-collection system, and investigation near Las Sepulturas supports an ancient pond. Índigo and Temple 22 connect drainage and water imagery; Structure 9 N-82 brings maize and water symbolism into a residential setting. These features link subsistence, community organization and authority, although their exact operating dates and the proposed social relationships are not all independently established.",
-              "sources": [
-                "https://cienciasespaciales.unah.edu.hn/dmsdocument/14826-otoo-2016-pdf",
-                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/settlement-history-and-the-classic-collapse-at-copan-a-redefined-chronological-perspective/064579A73D12BC3BA7FDB6EE7763A827"
-              ]
-            },
-            {
-              "text": "Illustrative late Classic viewing year, supported by existing broad phase and the later-activity model; water features lack independent narrow dates here.",
+              "text": "Fash and Davis-Salazar interpret the East, West and Hieroglyphic Stairway courts as parts of a rainwater system. The residential area known as Las Sepulturas has evidence for a pond. Drainage and water imagery also appear in the Acropolis and in houses, where they connect to everyday needs as well as public ceremony.",
               "sources": [
                 "https://cienciasespaciales.unah.edu.hn/dmsdocument/14826-otoo-2016-pdf",
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/settlement-history-and-the-classic-collapse-at-copan-a-redefined-chronological-perspective/064579A73D12BC3BA7FDB6EE7763A827"
@@ -5739,117 +5706,79 @@
           "heading": "After royal monument building",
           "paragraphs": [
             {
-              "text": "An influential 1990 settlement model separates the decline of royal authority around 800 CE from continuing nonroyal elite activity over roughly two more centuries. Its evidence came from a large program of survey, excavation and obsidian-hydration dating. This makes the wider settlement landscape central to the question of what followed the royal court. The result remains an older, method-dependent model, accessed here through its abstracts. It supports a carefully labeled later-activity scene rather than a claim that a particular palace was still occupied in 950.",
+              "text": "Webster and Freter proposed that nonroyal elites remained active for roughly two centuries after royal power waned around 800 CE. Their chronology relies heavily on obsidian hydration dating. Later researchers questioned how that method accounted for local weathering. Radiocarbon evidence supports some later occupation in the valley, while its duration and extent remain debated.",
               "sources": [
-                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/settlement-history-and-the-classic-collapse-at-copan-a-redefined-chronological-perspective/064579A73D12BC3BA7FDB6EE7763A827"
-              ]
-            },
-            {
-              "text": "Viewing year within an older model of subroyal activity, approximately 800–1000 CE; confidence explicitly limited.",
-              "sources": [
-                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/settlement-history-and-the-classic-collapse-at-copan-a-redefined-chronological-perspective/064579A73D12BC3BA7FDB6EE7763A827"
+                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/settlement-history-and-the-classic-collapse-at-copan-a-redefined-chronological-perspective/064579A73D12BC3BA7FDB6EE7763A827",
+                "https://doi.org/10.1073/pnas.0904760107",
+                "https://www.ancientamericas.org/sites/default/files/95006Webster01.pdf"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Dated observations and named places",
+          "heading": "Dates by structure and source",
           "paragraphs": [],
           "rows": [
             {
               "name": "Pre-Acropolis constructions below the Northern Court Complex",
-              "dates": "350 CE–400 CE. Approximate excavated Division VI phase, CE; dated activity/deposits, not later named buildings.",
+              "dates": "About 350–400 CE",
               "architecture": "Earlier construction and activity occur beneath the Northern Court Complex.",
-              "limits": "No footprint; no assertion that Loro, Tucán or Pato was built in this interval. Approximate excavated Division VI phase, CE; dated activity/deposits, not later named buildings. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Excavators place the buried walls and deposits in this phase. The overlying buildings are later.",
               "sources": [
                 "https://www.ancientamericas.org/sites/default/files/96071Sharer01.pdf"
               ]
             },
             {
               "name": "Hunal in the early Acropolis building sequence",
-              "dates": "400 CE–450 CE. Broad excavated Division V phase; not direct absolute date of every architectural element.",
+              "dates": "About 400–450 CE",
               "architecture": "Hunal's talud-tablero building belongs to the early Acropolis sequence.",
-              "limits": "Founder identification was tentative in this report; architectural resemblance is not a migration path. Broad excavated Division V phase; not direct absolute date of every architectural element. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "The range dates an excavation phase. The exact year of construction remains uncertain.",
               "sources": [
                 "https://www.ancientamericas.org/sites/default/files/96071Sharer01.pdf"
               ]
             },
             {
               "name": "Oropéndola temple construction",
-              "dates": "550 CE–600 CE. Suggested CE construction interval from stratigraphy, radiocarbon and ceramics; English abstract's BCE is a typographical error.",
+              "dates": "About 550–600 CE",
               "architecture": "Oropéndola was built during the later Early Classic sequence.",
-              "limits": "Lintels report 530–610 CE; exact builder and burial year are not secured. Suggested CE construction interval from stratigraphy, radiocarbon and ceramics; English abstract's BCE is a typographical error. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Two lintel measurements give a wider 530–610 CE range. The Spanish text specifies CE.",
               "sources": [
                 "https://cienciasespaciales.unah.edu.hn/dmsdocument/14826-otoo-2016-pdf"
               ]
             },
             {
               "name": "First Hieroglyphic Stairway dedication",
-              "dates": "710 CE. Epigraphic dedication year reported by Fash (2017); event, not occupancy interval.",
+              "dates": "710 CE in Fash’s account",
               "architecture": "Ruler 13 dedicated the initial stairway commemorating Ruler 12.",
-              "limits": "Older summaries give 709; retain source-specific chronology rather than silently reconciling. Epigraphic dedication year reported by Fash (2017); event, not occupancy interval. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Fash gives 710 CE, and a separate Peabody essay gives 709 CE.",
               "sources": [
-                "https://peabody.harvard.edu/video-decoding-maya-hieroglyphs-3d-technology"
+                "https://peabody.harvard.edu/video-decoding-maya-hieroglyphs-3d-technology",
+                "https://peabody.harvard.edu/altar-q-and-cop%C3%A1n"
               ]
             },
             {
               "name": "Later Hieroglyphic Stairway dedication",
-              "dates": "755 CE. Epigraphic dedication year reported by Fash (2017); event, not occupancy interval.",
+              "dates": "755 CE in Fash’s account",
               "architecture": "Ruler 15 dedicated the expanded stairway.",
-              "limits": "Another Peabody overview says 756; source-specific year and discrepancy must remain visible. Epigraphic dedication year reported by Fash (2017); event, not occupancy interval. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Fash gives 755 CE, and the Peabody project page gives 756 CE.",
               "sources": [
-                "https://peabody.harvard.edu/video-decoding-maya-hieroglyphs-3d-technology"
+                "https://peabody.harvard.edu/video-decoding-maya-hieroglyphs-3d-technology",
+                "https://peabody.harvard.edu/cmhicurrent-researchhieriglyphic-stairway"
               ]
             },
             {
               "name": "Reported continuation of nonroyal elite activity",
-              "dates": "800 CE–1,000 CE. Approximate interval inferred in a 1990 obsidian-hydration settlement model; abstract-level access.",
+              "dates": "About 800–1000 CE in the 1990 settlement model",
               "architecture": "Published settlement model reports subroyal elite activity beyond the royal collapse.",
-              "limits": "Lower confidence: older model, full text unavailable; valley/site-scale proxy, no specific household dated; do not infer continued occupation of royal buildings. Approximate interval inferred in a 1990 obsidian-hydration settlement model; abstract-level access. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "The duration proposed in 1990 depends on obsidian hydration dates whose treatment of weathering was later challenged.",
               "sources": [
-                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/settlement-history-and-the-classic-collapse-at-copan-a-redefined-chronological-perspective/064579A73D12BC3BA7FDB6EE7763A827"
+                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/settlement-history-and-the-classic-collapse-at-copan-a-redefined-chronological-perspective/064579A73D12BC3BA7FDB6EE7763A827",
+                "https://doi.org/10.1073/pnas.0904760107",
+                "https://www.ancientamericas.org/sites/default/files/95006Webster01.pdf"
               ]
             }
           ]
-        },
-        {
-          "heading": "Interpretations and remaining questions",
-          "paragraphs": [
-            {
-              "text": "Oropéndola English abstract prints BCE; full Spanish dating section says 550–600 CE. Use CE.",
-              "sources": []
-            },
-            {
-              "text": "Oropéndola burial chronology contains an associated 780–880 sample alongside broader or earlier comparisons; no exact destruction event is supplied.",
-              "sources": []
-            },
-            {
-              "text": "Stairway dates vary by one year across institutional summaries. Primary researcher transcript here supplies 710 and 755.",
-              "sources": []
-            },
-            {
-              "text": "Older hydration-based postroyal chronology is a model, not a demonstrated universal city occupation duration.",
-              "sources": []
-            },
-            {
-              "text": "Hunal's architectural style and possible founder burial cannot alone establish direct Teotihuacan rule or the founder's ethnicity.",
-              "sources": []
-            },
-            {
-              "text": "No independently dated, verified household-specific post-900 occupation record obtained in this pass.",
-              "sources": []
-            },
-            {
-              "text": "Present-day Ch'orti' community perspectives require direct community sources before asserting descent, affiliation or representative views.",
-              "sources": []
-            },
-            {
-              "text": "No precise public coordinate for internal structures was verified; all remain city-scale proxies.",
-              "sources": []
-            }
-          ],
-          "rows": []
         }
       ],
       "sources": [
@@ -5876,6 +5805,30 @@
         {
           "url": "https://whc.unesco.org/en/list/129",
           "title": "UNESCO World Heritage Centre — Maya Site of Copan"
+        },
+        {
+          "url": "https://www.ancientamericas.org/sites/default/files/CKguidebook_english.compressed.pdf#page=13",
+          "title": "Copán guidebook — Survey plan of the Principal Group"
+        },
+        {
+          "url": "https://peabody.harvard.edu/altar-q-and-cop%C3%A1n",
+          "title": "Peabody Museum — Altar Q and Copán"
+        },
+        {
+          "url": "https://peabody.harvard.edu/cmhicurrent-researchhieriglyphic-stairway",
+          "title": "Peabody Museum — Copán’s Hieroglyphic Stairway"
+        },
+        {
+          "url": "https://www.getty.edu/projects/maya-initiative/hieroglyphic-stairway-at-copan/",
+          "title": "Getty Conservation Institute — Hieroglyphic Stairway at Copán"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.0904760107",
+          "title": "McNeil et al. — Evidence disputing deforestation as the cause for Copán’s decline"
+        },
+        {
+          "url": "https://www.ancientamericas.org/sites/default/files/95006Webster01.pdf",
+          "title": "David Webster — Obsidian hydration and radiocarbon dating at Copán"
         }
       ]
     },

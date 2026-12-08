@@ -372,6 +372,14 @@ try {
   await page.waitForURL(/#place-la-tigra$/);
   assert.match(await page.locator("#place-la-tigra").textContent(), /550–1000 CE/);
 
+  await page.goto(url + "sites/copan.html");
+  const copanMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await copanMap.boundingBox()).y < 500);
+  assert.equal(await copanMap.getByRole("link").count(), 4);
+  await copanMap.getByRole("link", { name: "Hieroglyphic Stairway", exact: true }).click();
+  await page.waitForURL(/#section-4$/);
+  assert.match(await page.locator("#section-4").textContent(), /755.*756/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
