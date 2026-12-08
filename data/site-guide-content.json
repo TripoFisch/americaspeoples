@@ -12948,20 +12948,20 @@
     },
     {
       "id": "amaknak-bridge",
-      "title": "Amaknak Bridge: houses built into the hillside",
-      "intro": "At Amaknak Bridge in Unalaska Bay, partly sunken houses once lined a knoll above the channel. Unangan builders laid stone walls against the slope, put hearths next to walls and ran narrow channels beneath floors. The houses overlapped as people repaired and replaced them. Those intersections reveal a village changing over generations.",
+      "title": "Amaknak Bridge",
+      "intro": "Partly sunken houses once lined a knoll above Unalaska Bay. Overlapping walls, hearths and channels show how Unangan builders reshaped the village over generations.",
       "sections": [
         {
           "heading": "A village built in stages",
           "paragraphs": [
             {
-              "text": "Excavations in 2000 and 2003 exposed houses on the knoll, and work in 2006 and 2007 examined most of what remained. The later team documented portions of at least 36 structures. At least 14 were complete or nearly complete, and excavators identified 17 hearths or channels. Some structures survive as little more than an inner curve of stones where the hillside sheltered the wall from erosion. Near the top of the knoll, deeper deposits preserve foundations that cut into or sit directly over one another. Excavation plans show the accumulation of these remains across time.",
+              "text": "Excavations in 2006 and 2007 found parts of at least 36 structures, including 14 that were complete or nearly complete. Deeper deposits near the top of the knoll preserve walls cut by later houses. Downslope, erosion left some buildings as little more than a curve of stones.",
               "sources": [
                 "https://doi.org/10.1353/arc.2012.0004"
               ]
             },
             {
-              "text": "The builders dug pits roughly a metre deep and set stone around their edges. Most houses were round or oval and about three to four metres across. A few were rectangular and reached seven metres in length. Construction varied even within the settlement. Structure A was almost round, four metres across and built in courses of small stones above large uprights. One fragment called Structure 10 used horizontal slabs set into layers of sod. The surviving segment is just over three metres long. The complete outlines of many structures and the materials of their roofs remain uncertain.",
+              "text": "Builders dug pits about a metre deep and lined them with stone. Most houses were round or oval and three to four metres across. Some rectangular buildings reached seven metres. In Structure A, small stones filled courses above large upright stones.",
               "sources": [
                 "https://doi.org/10.1353/arc.2012.0004"
               ]
@@ -12970,17 +12970,17 @@
           "rows": []
         },
         {
-          "heading": "An older structure beside a newer one",
+          "heading": "Did Structure 7 have three side rooms?",
           "paragraphs": [
             {
-              "text": "Structure 7’s main building measured about six by four metres. It had an east-wall hearth, a shaft rising about 1.5 metres through the wall and a channel branching beneath the floor. Stone slabs and whale vertebrae in lines were interpreted as bases for roof supports. The 2003 excavators interpreted three features on the west as rooms within this house, partly because they found step-ups toward the northwest and southwest spaces. The northwest and west features had their own distinctive construction. The west feature also contained a hearth and a pair of floor channels.",
+              "text": "Knecht and Davis interpreted three structures west of the main room as side rooms. They found steps into two of them. The main room measured about six by four metres and contained a hearth, shaft and branching floor channel.",
               "sources": [
                 "https://doi.org/10.1353/arc.0.0003",
                 "https://doi.org/10.1353/arc.2012.0004"
               ]
             },
             {
-              "text": "The 2006–2007 excavators returned to these intersections. They found a smaller hearth underneath the main building and older structures cut by its construction. On the north, the wall of Structure 7 and the adjoining northwest wall abutted and partly overlaid Structure A. The pressure had pushed Structure A’s south wall inward. Rogers favored reading the west and northwest structures as separately built, with the southwest feature also predating construction of the main room. The earlier team had already encountered a replacement south wall parallel to the collapsed one. Taken together, the observations establish an order for some rebuilding while leaving the pattern of shared rooms open.",
+              "text": "Rogers found an older hearth under the main room and showed that walls associated with Structure 7 pressed into Structure A. He argued that the western structures had separate building histories. The overlaps establish some of the sequence, while the relationship between the rooms remains open.",
               "sources": [
                 "https://doi.org/10.1353/arc.0.0003",
                 "https://doi.org/10.1353/arc.2012.0004"
@@ -12990,17 +12990,17 @@
           "rows": []
         },
         {
-          "heading": "Fuel, draft and work at floor level",
+          "heading": "Hearths, air channels and storage",
           "paragraphs": [
             {
-              "text": "The hearths sit between the stone walls and the center of household activity. In larger houses, a channel from the hearth sometimes branched into two arms, often under slabs. Structure 63 had two parallel paths from the hearth along its long axis. Structure V had a wall shaft and a channel system that split into smaller branches. The excavators considered how the channels might draw air to the fire or distribute warmth. Charcoal and hearths show that fires burned inside the houses. The buried parts of the installation leave room for different interpretations of how smoke, air and heat moved.",
+              "text": "Some hearths opened into channels beneath the floor. Structure 63 had two parallel channels. Several others branched, and some were covered with stone slabs. Excavators proposed that the channels pulled air toward the fire, carried heat into the room, or did both.",
               "sources": [
                 "https://doi.org/10.1353/arc.0.0003",
                 "https://doi.org/10.1353/arc.2012.0004"
               ]
             },
             {
-              "text": "People also used the space under floors for storage. Structure 2 had a slab-covered storage pit alongside its hearth system, and Structure 3 preserved caches of cooking stones and a bundle of albatross long bones. The investigators thought the latter could have supplied material for needles. Within Structure 3, posts supported the roof near the center of the room. These floor traces show the labor of furnishing and maintaining a house in a setting where exposed wood and bone seldom keep their original form.",
+              "text": "Structure 2 had a storage pit with a lid of stone slabs. Structure 3 held caches of cooking stones and a bundle of albatross long bones that may have been kept for needle making.",
               "sources": [
                 "https://doi.org/10.1353/arc.0.0003"
               ]
@@ -13009,17 +13009,18 @@
           "rows": []
         },
         {
-          "heading": "What the dates and animal remains show",
+          "heading": "Charcoal dates and evidence for sea ice",
           "paragraphs": [
             {
-              "text": "Charcoal from Structure 7 West has a published calibrated range of 1950–1620 BCE. Charcoal from the main room has a range of 1280–820 BCE. Structure 2’s floor charcoal falls in 1770–1520 BCE, Structure 5’s in 1410–1010 BCE, and Structure 3’s hearth sample in 910–420 BCE. Floor, hearth and fill are different deposits. A branch could have died before someone burned it, while an already-empty pit could have filled with refuse. Crossing walls and overlapping floors offer an independent way to order events that charcoal alone cannot resolve.",
+              "text": "Published charcoal ranges include 1950–1620 BCE from Structure 7 West, 1280–820 BCE from its main room, 1770–1520 BCE from Structure 2’s floor, 1410–1010 BCE from Structure 5’s floor, and 910–420 BCE from Structure 3’s hearth. Each range dates the sampled charcoal. Overlapping walls and floors help place the building work in order.",
               "sources": [
                 "https://doi.org/10.1353/arc.0.0003",
-                "https://doi.org/10.1353/arc.2012.0004"
+                "https://doi.org/10.1353/arc.2012.0004",
+                "https://www.academia.edu/44696116/Amaknak_Bridge_Site_Data_Recovery_Project_Final_Report"
               ]
             },
             {
-              "text": "Shell-rich refuse preserved bones of cod, seabirds, porpoises, seals and other animals. Some of the ringed seal bones were identified as belonging to recently weaned animals. Crockford and Frederick inferred access to seasonal pack ice in spring or early summer. Knecht and Davis also discussed open-water fishing and hunting, based on the animals present and their ages. Those seasonal signals show the range of waters and weather conditions residents had to know. The village’s stonework records another part of that knowledge, built into floors that people returned to, repaired and sometimes replaced.",
+              "text": "Shell-rich refuse preserved remains of cod, seabirds, porpoises and seals. Crockford and Frederick used bones from recently weaned ringed seals to infer access to seasonal pack ice in spring or early summer. Other animal remains show that residents also used open water.",
               "sources": [
                 "https://doi.org/10.1177/0959683607080507",
                 "https://doi.org/10.1353/arc.0.0003",

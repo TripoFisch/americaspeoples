@@ -45,7 +45,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 
 ### Americas
 
-- [ ] [Aleutian and Pribilof Islands](../../../sites/aleutian-islands.html)
+- [x] [Aleutian and Pribilof Islands](../../../sites/aleutian-islands.html) · live in v0.43.21
 - [ ] [Amaknak Bridge](../../../sites/amaknak-bridge.html)
 - [ ] [Arctic Canada: houses, hunting and encounters with the state](../../../sites/canada-arctic.html)
 - [ ] [Atlantic Brazil: mounds, villages and exchange](../../../sites/atlantic-brazil.html)

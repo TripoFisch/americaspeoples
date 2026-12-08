@@ -31,6 +31,15 @@ const hasText = (value: unknown) => typeof value === 'string' && value.trim().le
 const positive = (value: number) => Number.isFinite(value) && value > 0;
 const recordHref = (id: string) => '../#review/' + encodeURIComponent(id);
 
+const amaknakChapters=[
+  ['#section-0','How the village grew'],
+  ['#section-1','The disputed layout of Structure 7'],
+  ['#section-2','Hearths and floor channels'],
+  ['#section-3','Charcoal dates and sea-ice evidence'],
+  ['#site-overview-amaknak-bridge-heading','Detailed terrain map'],
+  ['aleutian-islands.html#place-map','Aleutian and Pribilof Islands ↗'],
+];
+
 function planSourceURL(value: string): string {
   if (typeof value !== 'string' || !/^https?:\/\//i.test(value)) throw new Error('Unsafe village plan source URL');
   return safeSourceURL(value);
@@ -159,15 +168,23 @@ export function villagePlansHTML(guideId: string, plans: VillagePlan[], media: G
     const sources = sourcesHTML(plan);
     const figure = plan.diagram ? diagramHTML(plan, plan.diagram, records) : chartHTML(plan, media);
     const date = plan.surveyDate ? `<p class="village-plan-date"><strong>${plan.diagram ? 'Source date' : 'Survey date'}</strong> ${esc(plan.surveyDate)}</p>` : '';
+    const isAmaknakOpening=plan.id==='amaknak-house-sequence';
+    const placeKey=isAmaknakOpening
+      ? `<nav class="guide-place-key" aria-label="Amaknak Bridge chapters"><h3>Explore the houses</h3><ul class="guide-place-extra">${amaknakChapters.map(([href,label])=>`<li><a href="${esc(href)}">${esc(label)}</a></li>`).join('')}</ul></nav>`
+      : '';
+    const figures=isAmaknakOpening?`<div class="guide-place-layout"><div>${figure}</div>${placeKey}</div>`:figure;
+    const places=`<ul class="village-plan-landmarks">${landmarks}</ul>`;
+    const evidence=isAmaknakOpening
+      ? `<details><summary>Supporting records for the structures</summary>${places}</details>`
+      : `<h4>Places and structures in the atlas</h4>\n  ${places}`;
+    const intro=`<h3>${esc(plan.title)}</h3>${date}\n  <p class="village-plan-description">${esc(plan.description)}</p>`;
     return `<article class="village-plan" id="village-plan-${plan.id}" data-village-plan="${plan.id}">
-  <h3>${esc(plan.title)}</h3>${date}
-  <p class="village-plan-description">${esc(plan.description)}</p>
-  ${figure}${sources}
-  <h4>Places and structures in the atlas</h4>
-  <ul class="village-plan-landmarks">${landmarks}</ul>
+  ${isAmaknakOpening?`${figures}\n  ${intro}`:`${intro}\n  ${figures}`}${sources}
+  ${evidence}
 </article>`;
   }).join('');
-  return `<section id="village-plans" aria-labelledby="village-plans-heading"><h2 id="village-plans-heading">Village plans</h2>${articles}</section>`;
+  const heading=guideId==='amaknak-bridge'?'How the houses fit together':'Village plans';
+  return `<section id="village-plans" aria-labelledby="village-plans-heading"><h2 id="village-plans-heading">${heading}</h2>${articles}</section>`;
 }
 
 export const villagePlanCSS = `

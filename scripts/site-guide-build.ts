@@ -146,6 +146,7 @@ export async function buildSiteGuides():Promise<void> {
     const children=guides.filter(g=>g.parentGuideId===guide.id);
     const regionalNav=`${parent?`<p>Part of <a href="${esc(parent.id)}.html">${esc(parent.title)}</a>${parent.storyId?` · <a href="../#story/${esc(parent.storyId)}">Watch the regional movie ↗</a>`:''}</p>`:''}${children.length?`<section class="notice"><h2>Look closer at the places</h2><p>Explore each local history within this connected region.</p><ul>${children.map(g=>`<li><a href="${esc(g.id)}.html">${esc(g.title)}</a>${g.storyId?` · <a href="../#story/${esc(g.storyId)}">Contextual movie ↗</a>`:''}</li>`).join('')}</ul></section>`:''}`;
     const villagePlans = villageSections.get(guide.id) ?? '';
+    const houseOpening=guide.id==='amaknak-bridge'?villagePlans:'';
     const section3d = site3DHTML(guide.id, site3d, media);
     const narrative = guideNarrativeHTML(guide.id,enrichment,media);
     const furtherReading = guideReadingHTML(guide.id,content.sources,enrichment);
@@ -206,13 +207,13 @@ export async function buildSiteGuides():Promise<void> {
     await writeFile(guide.href,shell(guide.title,`<div class="eyebrow">${esc(guide.region)} · ${guide.kind==='culture'?'CULTURE / CIVILIZATION':guide.kind==='route'?'SEA ROUTES / MARITIME HISTORY':'PLACE / COMPLEX'}</div>
       <h1>${esc(guide.title)}</h1><p class="lead">${esc(content.intro ?? guide.description)}</p>${returnBar}
       <p><a href="../#dives/${category}">Browse ${categoryLabel} deep dives</a>${movie}</p>
-      ${opening?opening.html+'\n      ':''}${chronologyOpening?chronologyOpening+'\n      ':''}${incaRoads?roadSections+'\n      ':''}${guideSectionNavigation(priorityLinks,chapterLinks)}
-      ${chacoRoads?roadSections:''}${villageLeads?villagePlans:''}${terrainMaps}${chacoRoads?'':surveys}${villageLeads?'':villagePlans}
+      ${houseOpening}${opening?opening.html+'\n      ':''}${chronologyOpening?chronologyOpening+'\n      ':''}${incaRoads?roadSections+'\n      ':''}${guideSectionNavigation(priorityLinks,chapterLinks)}
+      ${chacoRoads?roadSections:''}${villageLeads?villagePlans:''}${terrainMaps}${chacoRoads?'':surveys}${villageLeads||houseOpening?'':villagePlans}
       ${regionalNav}${narrative}${section3d}${chacoRoads||incaRoads?'':roadSections}
       <div id="architecture">${sections}</div><section id="evidence"><h2>Places, finds and events on the map</h2>${evidence||'<p>The linked scholarly sources provide background. Map entries use evidence with qualified dates and locations.</p>'}</section>
       ${crossLinks}${related}${furtherReading}
       <section id="research"><h2>Research source</h2><p><a href="reports/${esc(review.id)}.html">Research source and access status ↗</a></p><p>${review.publication==='original-source-review'?'This guide uses original publications and institutional records.':'Consensus helped locate literature for this guide. Access to its research may require an account.'}</p></section>
-      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', (villagePlans?villagePlanCSS:'')+(opening?siteMapOpeningCSS:'')+(chronologyOpening?siteChronologyOpeningCSS:'')+(incaRoads?incaRoadOpeningCSS:'')));
+      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', (villagePlans?villagePlanCSS:'')+(opening||houseOpening?siteMapOpeningCSS:'')+(chronologyOpening?siteChronologyOpeningCSS:'')+(incaRoads?incaRoadOpeningCSS:'')));
   }
   await buildSourceAttributions((title,body)=>shell(title,body,undefined,undefined,'#library'));
   const world=await buildWorldGuides(shell);

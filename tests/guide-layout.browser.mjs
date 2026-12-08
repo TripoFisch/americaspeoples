@@ -229,6 +229,18 @@ try {
   assert.match(await page.locator("#section-2").textContent(), /1786.*1787/);
   assert.equal(await page.locator("#place-map").getByRole("link", { name: "Amaknak Bridge houses" }).getAttribute("href"), "amaknak-bridge.html");
 
+  await page.goto(url + "sites/amaknak-bridge.html");
+  const housePlan = page.locator("#village-plans .village-plan-diagram");
+  const houseKey = page.getByRole("navigation", { name: "Amaknak Bridge chapters" });
+  assert.ok((await housePlan.boundingBox()).y < 550);
+  assert.ok(await housePlan.getByRole("link", { name: /Earlier Structure A/ }).isVisible());
+  await houseKey.getByRole("link", { name: "The disputed layout of Structure 7" }).click();
+  await page.waitForURL(/#section-1$/);
+  assert.match(await page.locator("#section-1").textContent(), /Knecht and Davis.*Rogers/);
+  await houseKey.getByRole("link", { name: "Charcoal dates and sea-ice evidence" }).click();
+  await page.waitForURL(/#section-3$/);
+  assert.match(await page.locator("#section-3").textContent(), /1950–1620.*1280–820/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
