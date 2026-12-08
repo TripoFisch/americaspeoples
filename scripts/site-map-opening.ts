@@ -1,6 +1,7 @@
 import {esc} from '../src/dom';
 import {guideMapScale,projectGuideMapPoint,type GuideMap} from '../src/site-overview-map';
 import machuPicchuOutlines from '../data/guide-maps/machu-picchu-osm-outlines.json';
+import {povertyPointOpening} from './poverty-point-opening';
 
 interface Place {
   id: string;
@@ -162,6 +163,7 @@ export function siteMapOpening(
   maps:readonly GuideMap[],
   sections:readonly {rows:readonly {name:string}[]}[],
 ): {html:string;rowIds:Map<string,string>}|null {
+  if(id==='poverty-point')return povertyPointOpening(sections[0]?.rows??[]);
   const config=openings[id];
   if(!config)return null;
   const map=maps.find(candidate=>candidate.id===id);

@@ -94,6 +94,19 @@ try {
   await page.waitForURL(/#section-2$/);
   assert.match(await page.locator("#section-2 h2").textContent(), /Changes across regions/);
 
+  await page.goto(url + "sites/poverty-point.html");
+  const earthworks = page.locator("#place-map");
+  const layout = earthworks.getByRole("img", { name: /Schematic plan of Poverty Point/ });
+  assert.ok((await layout.boundingBox()).y < 500);
+  const earthworkKey = earthworks.getByRole("navigation", { name: "Earthworks and maps" });
+  await earthworks.locator(".guide-place-terrain").getByRole("link", { name: "Mound A" }).click();
+  await page.waitForURL(/#place-mound-a$/);
+  assert.equal(await page.locator("#place-mound-a th").textContent(), "Mound A");
+  await earthworkKey.getByRole("link", { name: "Dating the earthworks" }).click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2").textContent(), /3535–3430 cal BP/);
+  assert.match(await earthworkKey.getByRole("link", { name: /Lidar site plan/ }).getAttribute("href"), /Poverty_Point\.pdf#page=40$/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

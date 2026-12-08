@@ -6320,19 +6320,19 @@
     {
       "id": "poverty-point",
       "title": "Poverty Point",
-      "intro": "Explore individually dated earthworks and habitation, and the materials connecting Poverty Point with a wider world.",
+      "intro": "At Poverty Point in northeastern Louisiana, people who fished, hunted and gathered built massive earthworks. Six curving ridges frame a plaza beside Bayou Maçon. Start with the layout, then follow the evidence for building, cooking and exchange.",
       "sections": [
         {
-          "heading": "Earthworks and changing spaces",
+          "heading": "Mound A, the ridges and the plaza",
           "paragraphs": [
             {
-              "text": "Six concentric ridge segments and an open central area organized a complex that also included substantial mounds. Mound A has a western cone, an eastern platform and a ramp, with different sediments and construction treatments. Its form should not be reduced to the popular but unproven claim that it was deliberately a bird effigy. Timber-circle traces reveal another architectural medium: wood could mark gathering spaces even when no standing posts survive.",
+              "text": "Six segmented earthen ridges curve around the plaza. Mound A stands to the west and combines a cone, platform and ramp. Postholes in the plaza mark timber circles that once stood there.",
               "sources": [
                 "https://home.nps.gov/subjects/internationalcooperation/upload/Poverty_Point.pdf"
               ]
             },
             {
-              "text": "The 2024 chronology argues for relatively concentrated building. Dates below a mound are older than its construction; they do not directly date its completed surface. That distinction matters when comparing mound construction, plaza filling and use of the ridges.",
+              "text": "Dates from beneath a mound or plaza fill put a limit on how early earthmoving could have begun. Kidder and Grooms use these samples to argue that several earthworks were built late in the site’s occupation.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.85"
               ]
@@ -6341,9 +6341,9 @@
           "rows": [
             {
               "name": "Mound A",
-              "dates": "Main building placed in the approximate 3300–3200 cal BP synthesis",
+              "dates": "Major construction late in the site’s occupation, within the broader earthwork sequence.",
               "architecture": "Cone, platform and ramp; approximately 22 m high.",
-              "limits": "A site-wide construction synthesis is not an independently dated history of each component.",
+              "limits": "The suggestion that the mound represents a bird is debated.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.85",
                 "https://home.nps.gov/subjects/internationalcooperation/upload/Poverty_Point.pdf"
@@ -6353,7 +6353,7 @@
               "name": "Plaza and timber circles",
               "dates": "Late Archaic contexts; some structures precede later plaza filling",
               "architecture": "Post circles and deliberately placed fill.",
-              "limits": "Relative order is clearer than dates for every gathering or reconstruction.",
+              "limits": "The postholes and fill reveal the order of some building work. Individual circle dates are uncertain.",
               "sources": [
                 "https://home.nps.gov/subjects/internationalcooperation/upload/Poverty_Point.pdf"
               ]
@@ -6361,16 +6361,16 @@
           ]
         },
         {
-          "heading": "Food, heat and imported stone",
+          "heading": "Cooking and materials from afar",
           "paragraphs": [
             {
-              "text": "Wetland foods and upland resources supported a substantial settled community. Archaeological syntheses identify fish and other aquatic animals, aquatic plants, nuts, fruits and seeds. Heated clay objects substituted for scarce local cooking stones and could be used in earth ovens. Their abundance reflects repeated food preparation rather than evidence that farming was required to organize monument building.",
+              "text": "People ate fish, other aquatic animals, seeds and nuts. Heated clay objects could do the work of scarce local cooking stones in earth ovens.",
               "sources": [
                 "https://home.nps.gov/subjects/internationalcooperation/upload/Poverty_Point.pdf"
               ]
             },
             {
-              "text": "Imported material was not reserved for one narrow category of prestige object. Tool making, cooking vessels and ornament drew on varied rocks and minerals. Copper provenance is a question about compositional similarity to sampled geological sources, with uncertainty remaining over precise sources and the mechanisms of movement. Neither a chemical group nor a distant source establishes the path taken by an artifact.",
+              "text": "Imported stone went into tools, vessels and ornaments. A chemical study of six copper objects points to probable sources in the Appalachians or Canadian Maritimes. The routes and exchanges that brought them to Louisiana are unknown.",
               "sources": [
                 "https://doi.org/10.1016/j.jasrep.2016.02.030",
                 "https://home.nps.gov/subjects/internationalcooperation/upload/Poverty_Point.pdf"
@@ -6380,16 +6380,17 @@
           "rows": []
         },
         {
-          "heading": "Three clocks that should stay distinct",
+          "heading": "Dating occupation and construction",
           "paragraphs": [
             {
-              "text": "The existing institutional settlement interval, 1700–1100 BCE, is a broad synthesis. Kidder and Grooms instead model a selected sequence, with start-boundary uncertainty at 3535–3430 cal BP and end-boundary uncertainty at 3250–3135 cal BP, both at 95.4% probability. Their approximate 3300–3200 cal BP construction pulse is a third kind of claim. None of these is a dated census of continuous occupation.",
+              "text": "The National Park Service gives about 1700–1100 BCE for occupation and construction. In a separate model of selected radiocarbon samples, Kidder and Grooms place the start at 3535–3430 cal BP and the end at 3250–3135 cal BP, each at 95.4% probability.",
               "sources": [
+                "https://home.nps.gov/articles/000/monumental-earthworks-of-poverty-point-world-heritage-site.htm",
                 "https://doi.org/10.1017/aaq.2023.85"
               ]
             },
             {
-              "text": "Calibrated BP uses 1950 as its reference year. The numbers in the model can therefore be placed on a calendar after calibration; a raw radiocarbon measurement cannot be converted by simply subtracting it from 1950. Earlier dates from residual or naturally burned material need not mark cultural activity or the founding of a mound.",
+              "text": "The authors place rapid changes to several earthworks around 3300–3225 cal BP. Calibrated years before present count back from 1950. The modeled start and end ranges describe occupation, while the later estimate concerns construction.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.85",
                 "https://home.nps.gov/subjects/internationalcooperation/upload/Poverty_Point.pdf"
@@ -6399,16 +6400,16 @@
           "rows": []
         },
         {
-          "heading": "Connections and unresolved social questions",
+          "heading": "Poverty Point and earlier communities",
           "paragraphs": [
             {
-              "text": "Poverty Point belongs in comparisons of community organization and monument building, but similarity to another earthwork landscape does not establish ancestry or direct transmission. Its relationship with earlier Lower Mississippi Valley sites is a chronological research question, not proof that one center invented an entire regional culture.",
+              "text": "At Jaketown, earlier mound building and long-distance material exchange show that some practices associated with Poverty Point were already underway elsewhere in the Lower Mississippi Valley.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.85"
               ]
             },
             {
-              "text": "Labor arrangements, the social obligations behind imported materials and the meaning of repeated timber structures remain open. The evidence supports skill, planning and sustained connections while leaving considerable uncertainty about leadership and ritual. Those limits are more informative than assigning an undocumented king, migration or catastrophic ending.",
+              "text": "The earthworks required coordinated labor. How people organized that work, what obligations shaped exchange and how they used the timber circles remain open questions.",
               "sources": [
                 "https://home.nps.gov/subjects/internationalcooperation/upload/Poverty_Point.pdf",
                 "https://doi.org/10.1017/aaq.2023.85"
@@ -6428,6 +6429,10 @@
           "id": "d19-source-poverty-nomination",
           "title": "Monumental Earthworks of Poverty Point: World Heritage nomination",
           "url": "https://home.nps.gov/subjects/internationalcooperation/upload/Poverty_Point.pdf"
+        },
+        {
+          "url": "https://home.nps.gov/articles/000/monumental-earthworks-of-poverty-point-world-heritage-site.htm",
+          "title": "National Park Service — Poverty Point World Heritage overview"
         },
         {
           "id": "d19-source-poverty-copper",

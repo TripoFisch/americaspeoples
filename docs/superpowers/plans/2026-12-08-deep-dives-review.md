@@ -28,7 +28,7 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 
 - [x] [Cahokia and the American Bottom](../../../sites/cahokia.html) · live in v0.43.9
 - [x] [Machu Picchu and the Inca heartland](../../../sites/machu-picchu.html) · live in v0.43.10
-- [ ] [Mississippian cultures and networks](../../../sites/mississippian-cultures.html)
+- [x] [Mississippian cultures and networks](../../../sites/mississippian-cultures.html) · live in v0.43.11
 - [ ] [Poverty Point](../../../sites/poverty-point.html)
 - [ ] [Hopewell earthworks](../../../sites/hopewell.html)
 - [ ] [Inca civilization and Qhapaq Ñan](../../../sites/inca-civilization.html)
@@ -40,6 +40,8 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 - [ ] [Teotihuacan](../../../sites/teotihuacan.html)
 
 ## Remaining guides by region
+
+An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lacked a substantial visual within the first 600 pixels, and eight had at least one paragraph above 125 words. These are review leads. Each guide still needs an individual reading and source check.
 
 ### Americas
 
