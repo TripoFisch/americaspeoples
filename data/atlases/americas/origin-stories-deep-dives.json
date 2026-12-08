@@ -293,28 +293,42 @@
         "americas"
       ],
       "category": "origin-stories",
-      "title": "Andean, Amazonian & Southern Cone Origin Stories: Viracocha at Lake Titicaca, Pacariqtambo, Huarochirí & the Anaconda Canoe",
-      "description": "Sacred emergence narratives of stone-sculpted nations at Tiwanaku, the Incas' three windows at Pacariqtambo, the Huarochirí Quechua manuscript, the Tukanoan Ancestral Anaconda, Guarani sacred speech (Ayvu Rapyta) and Mapuche flood peaks.",
-      "intro": "Across the Andes, upper Amazon tributaries, and southern beech forests, sacred literatures locate human beginnings not inside a solitary garden, but emerging from high mountain lakes (*qochas*), spring-caves (*paqarinas*), river-voyaging snake canoes, and primordial spoken words.",
-      "scope": "Colonial-recorded Indigenous and ongoing oral cosmologies across Lake Titicaca and Cusco, the central Peruvian highlands (Huarochirí), northwest Amazonia (Vaupés/Rio Negro), Paraguay/Guarani forests, and Mapuche Wallmapu.",
+      "title": "Origin stories of the Andes, Amazon and Southern Cone",
+      "description": "Read six accounts in their own source traditions, with a map linking the Andes, Upper Rio Negro, Mbyá communities and Mapuche lands.",
+      "intro": "Lakes, caves, waterways and hills connect these origin stories to particular places. The map leads to six accounts, from Inca histories written in colonial Peru to an Upper Rio Negro book written by Desana authors.",
+      "scope": "Places named in six versions of origin accounts. The map uses regional anchors for traditions told across multiple communities.",
       "sources": [
         {
-          "id": "ossa-salomon-1991",
-          "title": "Salomon & Urioste (1991) · The Huarochirí Manuscript: A Testament of Ancient and Colonial Andean Religion (Univ. of Texas Press)",
-          "url": "https://utpress.utexas.edu/9780292730533/",
-          "access": "Scholarly Quechua–English edition consulted for Pariacaca, Cuniraya Viracocha, and highland *huaca* creation narratives."
+          "title": "Sarmiento de Gamboa · History of the Incas (colonial text, translated by Clements Markham)",
+          "url": "https://www.gutenberg.org/cache/epub/20218/pg20218.html"
         },
         {
-          "id": "ossa-zhao-2024",
-          "title": "Zhao (2024) · Comparative Creation Traditions of Latin America and East Asia (Language & Literature Studies)",
-          "url": "https://doi.org/10.23977/langl.2024.070506",
-          "access": "Indexed peer-reviewed journal record inspected via Consensus API. Access checked 2026-11-20."
+          "title": "Inca Garcilaso de la Vega · Comentarios reales (Museo Garcilaso)",
+          "url": "https://museogarcilaso.culturacusco.gob.pe/mediaelement/pdf/3-ComentariosReales.pdf"
         },
         {
-          "id": "ossa-leeming-2009",
-          "title": "Leeming (2009) · Creation Myths of the World: An Encyclopedia",
-          "url": "https://doi.org/10.5040/9798400633393",
-          "access": "Indexed scholarly reference record inspected via Consensus API. Access checked 2026-11-20."
+          "title": "Salomon and Urioste · Quechua text and translation of the Huarochirí Manuscript",
+          "url": "https://www.bibliovault.org/BV.book.epl?ISBN=9780292787643"
+        },
+        {
+          "title": "Bibliothèque nationale de France · Manuscript record",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb135539658"
+        },
+        {
+          "title": "Pãrõkumu and Kehíri · Desana-Kehíripõrã account (ICAA archive record)",
+          "url": "https://icaa.mfah.org/s/en/item/1110734"
+        },
+        {
+          "title": "Pãrõkumu and Kehíri · Antes o mundo não existia, Canoa de Transformação",
+          "url": "https://selvagemciclo.org.br/wp-content/uploads/2025/03/Antes_o_mundo_nao_existia_Dantes2019.pdf#page=30"
+        },
+        {
+          "title": "Cadogan and Mbyá narrators · Ayvu Rapyta, collected texts",
+          "url": "https://biblioteca.trabalhoindigenista.org.br/wp-content/uploads/2018/06/AYVU-RAPYTA-Textos-Misticos-de-los.pdf"
+        },
+        {
+          "title": "Museo Chileno de Arte Precolombino · Caicai y Trentren",
+          "url": "https://museo.precolombino.cl/aprende/educacion/lenguaje-de-los-objetos/caicai-y-trentren/"
         }
       ],
       "map": {
@@ -324,201 +338,157 @@
           -50,
           4
         ],
-        "scope": "Symbolic and literary homelands across the Andes, Vaupés–Rio Negro, Guarani Atlantic Forest, and Mapuche lakes.",
+        "scope": "Modern locator map of the places and broader regions associated with the accounts. It shows neither a single journey nor the boundaries of the communities that tell them.",
         "points": [
           {
             "id": "titicaca-tiwanaku",
-            "label": "Lake Titicaca & Tiwanaku (Viracocha)",
+            "label": "Lake Titicaca and Tiwanaku",
             "coordinates": [
               -68.67,
               -16.55
             ],
-            "date": "Pan-Andean Creation Tradition",
-            "description": "Viracocha rising from Lake Titicaca, sculpting nations of stone at Tiwanaku to emerge underground across regional *paqarinas*.",
+            "date": "Viracocha account",
+            "description": "Named places in Sarmiento’s creation account.",
             "sources": [
-              "https://doi.org/10.23977/langl.2024.070506"
+              "https://www.gutenberg.org/cache/epub/20218/pg20218.html"
             ]
           },
           {
             "id": "pacariqtambo-cusco",
-            "label": "Pacariqtambo / Cusco (Tamputoqo Windows)",
+            "label": "Pacariqtambo and Cusco",
             "coordinates": [
               -71.88,
               -13.76
             ],
-            "date": "Inca Dynastic Emergence",
-            "description": "Ayar siblings emerging through the central window Qhapaq T'oqo toward Huanacauri and Cusco Valley.",
+            "date": "Ayar siblings",
+            "description": "Pacariqtambo is named in the story of the siblings’ emergence and journey toward Cusco.",
             "sources": [
-              "https://doi.org/10.5040/9798400633393"
+              "https://www.gutenberg.org/cache/epub/20218/pg20218.html",
+              "https://museogarcilaso.culturacusco.gob.pe/mediaelement/pdf/3-ComentariosReales.pdf"
             ]
           },
           {
             "id": "huarochiri-highlands",
-            "label": "Huarochirí & Mount Pariacaca (Lima Highlands)",
+            "label": "Huarochirí highlands",
             "coordinates": [
               -76.23,
               -12.14
             ],
-            "date": "c. 1598–1608 Quechua MS",
-            "description": "Only surviving full Quechua-authored mythical epic recounting golden-egg storm hero Pariacaca and Chuquisuso irrigation.",
+            "date": "Quechua manuscript",
+            "description": "Regional setting for Pariacaca and Chuqui Suso.",
             "sources": [
-              "https://utpress.utexas.edu/9780292730533/"
+              "https://www.bibliovault.org/BV.book.epl?ISBN=9780292787643",
+              "https://catalogue.bnf.fr/ark:/12148/cb135539658"
             ]
           },
           {
             "id": "vaupes-anaconda",
-            "label": "Vaupés & Upper Rio Negro (Tukanoan Anaconda Canoe)",
+            "label": "Uaupés and Upper Rio Negro",
             "coordinates": [
               -69.1,
               0.2
             ],
-            "date": "Desana / Tukano Oral Cosmology",
-            "description": "Transformer Ye'pá / Ancestral Anaconda swimming from the Milky Way Milk-Lake upriver disembarking Amazonian clans.",
+            "date": "Desana-Kehíripõrã account",
+            "description": "The narrative names waterways and places including Ipanoré.",
             "sources": [
-              "https://doi.org/10.5040/9798400633393"
+              "https://icaa.mfah.org/s/en/item/1110734",
+              "https://selvagemciclo.org.br/wp-content/uploads/2025/03/Antes_o_mundo_nao_existia_Dantes2019.pdf#page=30"
             ]
           },
           {
             "id": "guarani-mbya",
-            "label": "Paraná–Mbyá Forest (Guarani Ayvu Rapyta)",
+            "label": "Mbyá Guaraní region",
             "coordinates": [
               -55.5,
               -25.8
             ],
-            "date": "Guarani Sacred Song Canon",
-            "description": "Ñamandú unfolding inside primal mist, creating sacred speech (*Ayvu*) before Earth, fire, and humankind.",
+            "date": "Ayvu Rapyta",
+            "description": "Regional marker for a collection that includes an account about the origin of speech.",
             "sources": [
-              "https://doi.org/10.5040/9798400633393"
+              "https://biblioteca.trabalhoindigenista.org.br/wp-content/uploads/2018/06/AYVU-RAPYTA-Textos-Misticos-de-los.pdf"
             ]
           },
           {
             "id": "wallmapu-mapuche",
-            "label": "Ngulumapu / Wallmapu (Mapuche Trentren & Caicai)",
+            "label": "Mapuche lands in southern Chile",
             "coordinates": [
               -72.6,
               -38.7
             ],
-            "date": "Mapuche Epew Cosmology",
-            "description": "Twin giant serpents Caicai Vilu (Ocean) and Trentren Vilu (Mountains) raising coastal peaks above rising floods to preserve humanity.",
+            "date": "Trentren and Caicai",
+            "description": "Regional locator for the version presented by the Museo Chileno de Arte Precolombino.",
             "sources": [
-              "https://doi.org/10.5040/9798400633393"
+              "https://museo.precolombino.cl/aprende/educacion/lenguaje-de-los-objetos/caicai-y-trentren/"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "1. Lake Titicaca, Viracocha & Pacariqtambo: Sculpted Nations & Underground Paqarinas",
+          "heading": "Viracocha, Lake Titicaca and Tiwanaku",
           "paragraphs": [
             {
-              "text": "Sixteenth-century Andean chroniclers (Betanzos, Sarmiento de Gamboa, Garcilaso de la Vega, Cobo) recorded layered pre-Inca origin narratives centered around **Lake Titicaca** and the monumental ruins of **Tiwanaku**. In the cold unlit darkness of *Chamay Pacha*, creator **Qun Titi Wiraqocha (Viracocha)** first raised a rough stone race of giants whose disobedience caused him to blot them in floodwaters and stone. Returning onto the **Island of the Sun** inside Lake Titicaca, Viracocha summoned **Inti** (Sun), **Quilla** (Moon), and stars into the sky, walked to Tiwanaku, and sculpted in clay models painted with every regional dress, hairstyle, song, and language before commanding two assistants to call each distinct South American people out underground through their local *paqarina*—whether cave, lake, volcano ridge, or spring—while he himself departed northward teaching justice until striding west across the Pacific foam.",
+              "text": "In Pedro Sarmiento de Gamboa’s account, Viracocha brings light to the world and makes figures at Tiwanaku to represent different peoples. He sends helpers to call them out at the places from which they trace their origins. Sarmiento compiled the history in 1572 for the Spanish viceroy Francisco de Toledo.",
               "sources": [
-                "https://doi.org/10.23977/langl.2024.070506",
-                "https://doi.org/10.5040/9798400633393"
-              ]
-            },
-            {
-              "text": "Inside this plural landscape of regional *paqarinas*, the Inca royal lineage traced its specific origin south of Cusco at **Pacariqtambo ('Inn of Dawn')**. Through three carved cliff windows in Mount Tamputoqo, four Ayar brothers and four sisters stepped out—the central *Qhapaq T'oqo* ('Rich Window') issuing **Ayar Manco (Manco Cápac)** and **Mama Ocllo**, carrying a golden staff (*tupa yauri*) given by Father Sun to sound the earth until it sank effortlessly into deep black loam at Cusco Valley (**Qosqo**), while their brothers petrified into sacred stone guardian mountains (*huacas*) like **Huanacauri** watching over irrigated terraces.",
-              "sources": [
-                "https://doi.org/10.5040/9798400633393"
+                "https://www.gutenberg.org/cache/epub/20218/pg20218.html"
               ]
             }
           ]
         },
         {
-          "heading": "2. The Huarochirí Manuscript, Amazonian Anaconda Canoe, Guarani Ayvu Rapyta & Mapuche Serpents",
+          "heading": "Pacariqtambo and the Inca journey to Cusco",
           "paragraphs": [
             {
-              "text": "Compiled entirely in highland **Quechua** c. 1598–1608 CE by local recorders around Huarochirí east of Lima, the **Huarochirí Manuscript** stands uniquely independent of European Latin prose: it recounts how ancient *Yunca* coastal plains and jagged glaciers belonged to trickster-creator **Cuniraya Viracocha** (who shaped valley irrigation walls and coastal guano islands while disguised in rags) and lightning-and-rain deity **Pariacaca**, hatched from **five golden falcon eggs** atop **Mount Condorcoto**, washing away negligent proud villages in torrents while lovingly helping farmer-girl **Chuquisuso** build enduring mountain stone canals feeding corn fields.",
+              "text": "Sarmiento’s account has the Ayar siblings emerge from the windows of Tampu Tocco near Pacariqtambo and journey toward Cusco. Inca Garcilaso de la Vega records another account, in which the Sun sends Manco Cápac and Mama Ocllo from Lake Titicaca to establish a center where their golden rod sinks into the ground.",
               "sources": [
-                "https://utpress.utexas.edu/9780292730533/"
-              ]
-            },
-            {
-              "text": "East across the dense northwest Amazon basin (Vaupés–Rio Negro), **Tukanoan (Desana, Tukano, Barasana)** creation songs trace ancestors not along roads, but inside the luminescent living belly of the **Pamuri-mahsë (Transformation / Ancestral Anaconda Canoe)** steered by **Yebá Bëló** and **Omuhu'pë** swimming upstream from a distant **Lake of Milk** near the Amazon mouth—depositing ranked language clans (*sibs*) at rapids with coca, manioc tubers (*Manihot*), and Yuruparí flutes along distinct stretches of river-course. Farther south, **Mbyá Guarani** sacred chants (*Ayvu Rapyta*, recorded by León Cadogan) tell how **Ñamandú** unfolded himself inside nocturnal mists through a sunflower crown, creating **the Foundation of Human Language (*Ayvu*)** and love for humanity (*mborayhu*) *even before shaping Earth*; while down across temperate Chile and Argentina (**Wallmapu**), **Mapuche** oral history preserves **Trentren Vilu** (benevolent Earth-Peak Serpent) and **Caicai Vilu** (Fierce Sea-Serpent): as Caicai whipped ocean waves upward in rage, Trentren steadily uplifted coastal hills underneath fleeing humans wearing wooden bowls as sun/rain shields until peace returned, shaping southern Andean ridges and archipelago bays.",
-              "sources": [
-                "https://doi.org/10.5040/9798400633393",
-                "https://doi.org/10.23977/langl.2024.070506"
-              ]
-            }
-          ],
-          "columns": [
-            "Tradition / Culture",
-            "Anchor Site / Source",
-            "Core Creator Figures",
-            "Creation / Emergence Narrative"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Tiwanaku / Pan-Andean",
-                "Lake Titicaca & Island of the Sun",
-                "Viracocha",
-                "Giant cycle ended; clay painted nations sent beneath ground to emerge at local springs/caves (*paqarinas*)"
-              ],
-              "sources": [
-                "https://doi.org/10.23977/langl.2024.070506"
-              ]
-            },
-            {
-              "cells": [
-                "Inca Cusco",
-                "Pacariqtambo (Tamputoqo)",
-                "Manco Cápac, Mama Ocllo & Ayar Siblings",
-                "Exit through three hillside windows carrying golden staff until striking rich Cusco valley loam"
-              ],
-              "sources": [
-                "https://doi.org/10.5040/9798400633393"
-              ]
-            },
-            {
-              "cells": [
-                "Huarochirí Quechua",
-                "Mount Condorcoto / Pariacaca (1598 MS)",
-                "Cuniraya Viracocha & Pariacaca",
-                "Born from five falcon eggs; brings monsoon canal irrigation & sacred landscape *huacas*"
-              ],
-              "sources": [
-                "https://utpress.utexas.edu/9780292730533/"
-              ]
-            },
-            {
-              "cells": [
-                "Tukanoan Amazon & Guarani",
-                "Vaupés River / Paraná Mbyá",
-                "Ancestral Anaconda Canoe; Ñamandú (*Ayvu*)",
-                "Snake canoe navigates upstream disembarking clans; Ñamandú creates spoken *Ayvu* soul-word before Earth"
-              ],
-              "sources": [
-                "https://doi.org/10.5040/9798400633393"
-              ]
-            },
-            {
-              "cells": [
-                "Mapuche (Wallmapu)",
-                "Southern Andes & Chilean Coast",
-                "Trentren Vilu & Caicai Vilu",
-                "Sea serpent floods coast; mountain serpent lifts hills upward safeguarding survivors"
-              ],
-              "sources": [
-                "https://doi.org/10.5040/9798400633393"
+                "https://www.gutenberg.org/cache/epub/20218/pg20218.html",
+                "https://museogarcilaso.culturacusco.gob.pe/mediaelement/pdf/3-ComentariosReales.pdf"
               ]
             }
           ]
         },
         {
-          "heading": "3. Oral Guardianship, Literary Transmission & Keeping Religious Meaning Distinct from Material Dates",
+          "heading": "Pariacaca and Chuqui Suso in the Huarochirí Manuscript",
           "paragraphs": [
             {
-              "text": "Transmission matters when reading Andean, Amazonian & Southern Cone Origin Stories: Viracocha at Lake Titicaca, Pacariqtambo, Huarochirí & the Anaconda Canoe: temple inscriptions, early manuscripts compiled during cultural contact, and living oral recitations often carry poetic genealogies, ethical imperatives toward land and kin, and layered symbolic epochs that lose nuance if flattened into literal geological years.",
+              "text": "In this Quechua manuscript, Pariacaca appears as five eggs at Condor Coto. A later episode tells of Chuqui Suso and a canal that brings water to fields. The manuscript was compiled in the early colonial period. The Salomon and Urioste edition prints the Quechua with a translation and notes.",
               "sources": [
-                "https://utpress.utexas.edu/9780292730533/"
+                "https://www.bibliovault.org/BV.book.epl?ISBN=9780292787643",
+                "https://catalogue.bnf.fr/ark:/12148/cb135539658"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "heading": "The Transformation Canoe in the Upper Rio Negro",
+          "paragraphs": [
             {
-              "text": "By placing these sacred narratives inside the Master Section of Origin Stories alongside links to archaeological companions, readers can honor what communities teach about ultimate purpose and human relatedness while inspecting radiocarbon and fossil dates separately on the atlas.",
+              "text": "The Desana-Kehíripõrã authors Umusï Pãrõkumu and Tõrãmu Kehíri recount how the Transformation Canoe travels through waterways and stops at places where humanity takes form. Their account leads through the Rio Negro and Uaupés to the Ipanoré falls, where people come onto land. The book records a named Desana tradition.",
               "sources": [
-                "https://doi.org/10.23977/langl.2024.070506"
+                "https://icaa.mfah.org/s/en/item/1110734",
+                "https://selvagemciclo.org.br/wp-content/uploads/2025/03/Antes_o_mundo_nao_existia_Dantes2019.pdf#page=30"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The foundation of speech in Ayvu Rapyta",
+          "paragraphs": [
+            {
+              "text": "The Mbyá Guaraní texts published by León Cadogan include an account of the origin of human speech before the creation of the earth. In the explanations Cadogan records from Mbyá speakers, speech carries a spiritual meaning as well as the power to express thought.",
+              "sources": [
+                "https://biblioteca.trabalhoindigenista.org.br/wp-content/uploads/2018/06/AYVU-RAPYTA-Textos-Misticos-de-los.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Trentren and Caicai in Mapuche accounts",
+          "paragraphs": [
+            {
+              "text": "In the version presented by the Museo Chileno de Arte Precolombino, Caicai raises the sea and Trentren raises the hills where people seek refuge. The struggle gives meaning to features of the southern Chilean landscape and to the recurring waves and earthquakes people experience there.",
+              "sources": [
+                "https://museo.precolombino.cl/aprende/educacion/lenguaje-de-los-objetos/caicai-y-trentren/"
               ]
             }
           ]
@@ -526,9 +496,19 @@
       ],
       "referenceMaps": [
         {
-          "title": "University of Texas Press · The Huarochirí Manuscript Edition",
-          "url": "https://utpress.utexas.edu/9780292730533/",
-          "description": "Complete English–Quechua scholarly publication of the central Peruvian highlands' surviving mythical corpus."
+          "title": "The Huarochirí Manuscript, chapter by chapter",
+          "url": "https://www.bibliovault.org/BV.book.epl?ISBN=9780292787643",
+          "description": "Locate the Pariacaca and Chuqui Suso episodes in the Quechua text and English edition."
+        },
+        {
+          "title": "The Desana authors’ published canoe account",
+          "url": "https://selvagemciclo.org.br/wp-content/uploads/2025/03/Antes_o_mundo_nao_existia_Dantes2019.pdf#page=30",
+          "description": "Read the named river places and the story of emergence at Ipanoré in the Portuguese edition."
+        },
+        {
+          "title": "Mapuche objects and the story of Caicai and Trentren",
+          "url": "https://museo.precolombino.cl/aprende/educacion/lenguaje-de-los-objetos/caicai-y-trentren/",
+          "description": "The museum presents a version of the story alongside cultural material."
         }
       ],
       "relatedGuideIds": [

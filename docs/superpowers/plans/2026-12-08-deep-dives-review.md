@@ -101,7 +101,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Chaco culture and regional connections](../../../sites/chaco-culture.html) · live in v0.43.70
 - [x] [Maya cultures and histories](../../../sites/maya-culture.html)
 - [x] [Moche: Huacas de Moche and a long-lived urban landscape](../../../sites/moche.html)
-- [ ] [Wari: cities, households and the Moquegua enclave](../../../sites/wari.html)
+- [x] [Wari: cities, households and the Moquegua enclave](../../../sites/wari.html)
 - [ ] [Andean, Amazonian & Southern Cone Origin Stories: Viracocha at Lake Titicaca, Pacariqtambo, Huarochirí & the Anaconda Canoe](../../../sites/world-origin-stories-south-america.html)
 - [ ] [Mesoamerican & North American Origin Stories: Aztec Five Suns, Maya Popol Vuh, Diné Emergence & Turtle Island](../../../sites/world-origin-stories-americas.html)
 

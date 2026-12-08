@@ -711,6 +711,13 @@ try {
   assert.equal(await page.locator("#reading-2 tbody tr").count(), 3);
   await page.locator("#guide-media img").evaluate(img=>img.decode());
 
+  await page.goto(url + "sites/world-origin-stories-south-america.html");
+  const southStoryMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await southStoryMap.boundingBox()).y<550);
+  assert.equal(await southStoryMap.locator("svg a").count(),6);
+  await page.getByRole("link", { name: "The Transformation Canoe in the Upper Rio Negro", exact: true }).click();
+  await page.waitForURL(/#reading-3$/);
+  assert.match(await page.locator("#reading-3").textContent(),/Ipanoré/);
   await page.goto(url + "sites/wari.html");
   const wariPlan = page.locator("#place-map");
   const wariPlanImage = wariPlan.locator(".guide-place-terrain img");
