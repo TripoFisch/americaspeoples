@@ -5514,19 +5514,13 @@
     {
       "id": "calakmul",
       "title": "Calakmul",
-      "intro": "Follow a Maya centre through construction, murals, royal inscriptions and later use, separating political titles from the lives of the people around them.",
+      "intro": "Calakmul’s pyramids preserve an older city beneath the monuments of its Snake dynasty. Start at the Great Plaza, then head north to the murals of Chiik Nahb.",
       "sections": [
         {
-          "heading": "An older monumental and hydraulic landscape",
+          "heading": "Structure II and the city’s water",
           "paragraphs": [
             {
-              "text": "Structure II preserves sealed Preclassic deposits beneath the later monumental building. That sequence places Calakmul's history before the famous seventh-century Snake court. The surrounding landscape also includes seasonal bajos, reservoirs and canals, connecting urban life with the collection and management of water. Folan and colleagues describe these features at the scale of the settlement and its setting. They do not provide a construction year for every reservoir. The opening scene therefore introduces an established place and its environmental infrastructure without animating all components as one building campaign.",
-              "sources": [
-                "https://www.latinamericanstudies.org/calakmul/Calakmul.pdf"
-              ]
-            },
-            {
-              "text": "Illustrative view in existing Late Preclassic phase; no exact building construction year.",
+              "text": "The Pyramid of Structure II closes the south end of the Great Plaza. Preclassic deposits beneath its later construction show how long this part of Calakmul had been in use before the seventh-century Snake court. Around the city, seasonal wetlands called bajos, reservoirs, and canals helped shape where people built and how they collected water.",
               "sources": [
                 "https://www.latinamericanstudies.org/calakmul/Calakmul.pdf"
               ]
@@ -5535,16 +5529,10 @@
           "rows": []
         },
         {
-          "heading": "Chiik Nahb begins to grow",
+          "heading": "Building at Chiik Nahb",
           "paragraphs": [
             {
-              "text": "Chiik Nahb's Structure 1 was repeatedly rebuilt, preserving earlier versions inside later work. Carrasco Vargas and colleagues place the start of the construction sequence within approximately 420–620 CE. This building history makes a northern complex visible alongside the central monumental group. Its later murals and final remodeling belong to subsequent chapters, rather than being compressed into the date of its first construction. Following one structure through successive transformations gives the guide a concrete architectural thread that continues across changes in the city's court and political fortunes.",
-              "sources": [
-                "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf"
-              ]
-            },
-            {
-              "text": "Ceramic-based start window 420–620 CE.",
+              "text": "Builders repeatedly covered earlier versions of Structure 1 with new masonry. Pottery in the fill places the start of the sequence between about 420 and 620 CE. The city’s northern complex grew as builders continued to reshape the Great Plaza.",
               "sources": [
                 "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf"
               ]
@@ -5553,16 +5541,10 @@
           "rows": []
         },
         {
-          "heading": "Monuments around Structure V",
+          "heading": "Stelae at Structure V",
           "paragraphs": [
             {
-              "text": "The monuments around Structure V establish a sequence of publicly displayed dates. Folan and colleagues identify northern stelae dated to 623 CE, while others around the structure belong to later seventh-century activity. Their positions connect political and ritual statements with movement through the central plaza. This is a narrower observation than saying the whole building was constructed in 623. The scene uses the dedication evidence to show monuments being added to an existing architectural setting, making the plaza a changing record of public memory.",
-              "sources": [
-                "https://www.latinamericanstudies.org/calakmul/Calakmul.pdf"
-              ]
-            },
-            {
-              "text": "Epigraphically dated dedication.",
+              "text": "Structure V divides the Great Plaza. Folan and colleagues date the two stelae on its north side to 623 CE and those to the south to 657–672 CE. These stone monuments record a series of dedications. The platform beneath them may be older.",
               "sources": [
                 "https://www.latinamericanstudies.org/calakmul/Calakmul.pdf"
               ]
@@ -5571,71 +5553,23 @@
           "rows": []
         },
         {
-          "heading": "The Snake court moves",
+          "heading": "The Snake court and Dzibanché",
           "paragraphs": [
             {
-              "text": "Stela 33, erected in 657, looks back to an accession in 579. That retrospective statement must not be mistaken for proof that the earlier king ruled from Calakmul. Martin distinguishes the Kaanu'l, or Snake, polity from the city itself and argues for its earlier seat at Dzibanche before a seventh-century transfer. The scene places the dated monument in Calakmul while allowing its text to refer elsewhere and earlier. Political identity, the location of a court and the age of a settlement consequently remain separate questions.",
+              "text": "Stela 33 was erected in 657 CE and recalls Scroll Serpent’s accession in 579. Simon Martin reads inscriptions from several sites as evidence that the Kaanu’l court moved from Dzibanché to Calakmul in the seventh century. A damaged text mentioning 635 is harder to place. Recent excavations at Dzibanché support the interpretation that one branch of the dynasty stayed there.",
               "sources": [
-                "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/in-search-of-the-serpent-kings-from-dzibanche-to-calakmul/CA64F5753086F211D772C2B38DFF46CF"
-              ]
-            },
-            {
-              "text": "Stela 33 dedication in 657 anchors discussion of the broader seventh-century court transfer.",
-              "sources": [
-                "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/in-search-of-the-serpent-kings-from-dzibanche-to-calakmul/CA64F5753086F211D772C2B38DFF46CF"
+                "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/in-search-of-the-serpent-kings-from-dzibanche-to-calakmul/CA64F5753086F211D772C2B38DFF46CF",
+                "https://inah.gob.mx/boletines/el-inah-descubre-tres-fachadas-con-relieves-alusivos-a-la-dinastia-kaanul-en-la-zona-arqueologica-de-dzibanche"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Food, work and circulation",
+          "heading": "Food and exchange in the murals",
           "paragraphs": [
             {
-              "text": "The murals of Structure 1, Sub 1–4, bring women, men, prepared foods and circulated goods into view. Their painted and written details include maize foods, salt and tobacco. A stylistic date of approximately 620–700 CE anchors this particular remodeling, rather than all activity in Chiik Nahb. The scenes broaden a history often dominated by kings and warfare by showing exchange and consumption. A market interpretation is plausible but debated; the paintings themselves do not establish a permanent market institution or the exact routes by which every commodity arrived.",
-              "sources": [
-                "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf"
-              ]
-            },
-            {
-              "text": "Stylistic mural date 620–700 CE.",
-              "sources": [
-                "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "A defeat within continuing city life",
-          "paragraphs": [
-            {
-              "text": "Calakmul suffered defeat by Tikal in 695 CE, according to INAH’s historical account. The setback occurred while the city remained a place of urban activity and mural painting. Later rebuilding at Chiik Nahb shows that this defeat did not immediately end construction. The history of the royal court therefore unfolded alongside longer histories of people using and changing the city’s buildings.",
-              "sources": [
-                "https://lugares.inah.gob.mx/es/node/4376"
-              ]
-            },
-            {
-              "text": "Military event in institutional synthesis; not a destruction date. Existing urban-phase record provides current city context; no independently added military-event record.",
-              "sources": [
-                "https://lugares.inah.gob.mx/es/node/4376"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Late rebuilding and unfinished work",
-          "paragraphs": [
-            {
-              "text": "The final remodeling of Chiik Nahb's Structure 1 began within the broad 820–1020 CE interval and was left unfinished. This material sequence extends well beyond the old record's selected major-urban-phase endpoint of 700. INAH also reports a last dated stela in 909, a different category of evidence from construction stratigraphy. The two observations help keep late activity visible while resisting a false exact ending. An unfinished project can reveal disrupted work, but it does not identify the last inhabitant or by itself explain why the project stopped.",
-              "sources": [
-                "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf",
-                "https://lugares.inah.gob.mx/es/node/4376"
-              ]
-            },
-            {
-              "text": "Final-remodeling initiation window 820–1020 CE.",
+              "text": "Chiik Nahb’s murals depict people with maize foods, salt, and tobacco. Vessel styles put their decoration around 620–700 CE. The paintings show goods being handled and shared, while the setting remains debated. INAH notes that nearby platforms once used to identify a market had lost their original upper portions.",
               "sources": [
                 "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf",
                 "https://lugares.inah.gob.mx/es/node/4376"
@@ -5645,16 +5579,10 @@
           "rows": []
         },
         {
-          "heading": "Visits to an older sacred city",
+          "heading": "Tikal’s victory in 695",
           "paragraphs": [
             {
-              "text": "INAH recounts that Alonso de Ávila encountered Calakmul’s old city in the early sixteenth century and observed occasional Indigenous ritual visits. The account describes people returning to a sacred place long after its Classic court had ended. Its date is broadly assigned to the first half of the century. This remains an account attributed through INAH; the underlying colonial text has not been independently checked here.",
-              "sources": [
-                "https://lugares.inah.gob.mx/es/node/4376"
-              ]
-            },
-            {
-              "text": "Early 16th-century report;1530 is an orientation year only.",
+              "text": "INAH dates Tikal’s defeat of Calakmul to 695 CE. That defeat changed the fortunes of the ruling court. Builders continued to work at Chiik Nahb in later generations.",
               "sources": [
                 "https://lugares.inah.gob.mx/es/node/4376"
               ]
@@ -5663,59 +5591,84 @@
           "rows": []
         },
         {
-          "heading": "Dated observations and named places",
+          "heading": "Later rebuilding at Chiik Nahb",
+          "paragraphs": [
+            {
+              "text": "Pottery places the start of Structure 1’s final remodeling between 820 and 1020 CE. Builders left the project unfinished. INAH dates the latest known inscribed stela to 909 CE. The two sources date different activities in the later city.",
+              "sources": [
+                "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf",
+                "https://lugares.inah.gob.mx/es/node/4376"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Returns to the old city",
+          "paragraphs": [
+            {
+              "text": "INAH attributes an early-sixteenth-century account to Alonso de Ávila. It describes Indigenous visitors returning to parts of the old city for ceremonies.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4376"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Dates by structure and source",
           "paragraphs": [],
           "rows": [
             {
-              "name": "Calakmul Chiik Nahb Structure 1 — initial construction",
-              "dates": "420 CE–620 CE. Ceramic-based window for beginning of construction.",
-              "architecture": "Structure 1's nested building sequence began within 420–620 CE.",
-              "limits": "A start window, not all phases' occupation interval. Ceramic-based window for beginning of construction. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "name": "Chiik Nahb Structure 1",
+              "dates": "420–620 CE",
+              "architecture": "Pottery in the fill dates the start of the building sequence.",
+              "limits": "The range places the start of several successive rebuilds.",
               "sources": [
                 "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf"
               ]
             },
             {
-              "name": "Calakmul Structure V — northern stelae dedication",
-              "dates": "623 CE. Dated monument dedication.",
-              "architecture": "The two northern stelae of Structure V are dated 623 CE.",
-              "limits": "Dedication dates do not date Structure V's construction. Dated monument dedication. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "name": "Northern stelae at Structure V",
+              "dates": "623 CE",
+              "architecture": "Two monuments on the north side were dedicated in the same year.",
+              "limits": "The plaza platform may be older.",
               "sources": [
                 "https://www.latinamericanstudies.org/calakmul/Calakmul.pdf"
               ]
             },
             {
-              "name": "Calakmul Structure V — Stela 33 dedication",
-              "dates": "657 CE. Epigraphic dedication attestation.",
-              "architecture": "Stela 33 was erected before Structure V in 657.",
-              "limits": "Its 579 accession story is retrospective and is not proof of a 579 Calakmulcapital. Epigraphic dedication attestation. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "name": "Stela 33 at Structure V",
+              "dates": "657 CE",
+              "architecture": "The monument recalls Scroll Serpent’s accession in 579 CE.",
+              "limits": "The inscription leaves the location of his accession uncertain.",
               "sources": [
                 "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/in-search-of-the-serpent-kings-from-dzibanche-to-calakmul/CA64F5753086F211D772C2B38DFF46CF"
               ]
             },
             {
-              "name": "Calakmul Chiik Nahb Sub 1–4 — painted scenes",
-              "dates": "620 CE–700 CE. Stylistic/paleographic decoration estimate.",
-              "architecture": "Sub 1–4's murals depict circulation and consumption of food and other goods.",
-              "limits": "Two painting layers lack separately resolved dates; do not invent a market polygon. Stylistic/paleographic decoration estimate. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "name": "Painted substructure at Chiik Nahb",
+              "dates": "About 620–700 CE",
+              "architecture": "Vessels shown in the murals help date the paintings.",
+              "limits": "Excavators observed two layers of paint. Their individual dates remain unresolved.",
               "sources": [
                 "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf"
               ]
             },
             {
-              "name": "Calakmul Chiik Nahb Structure 1 — unfinished final remodeling",
-              "dates": "820 CE–1,020 CE. Ceramic-based initiation window for seventh/final remodeling.",
-              "architecture": "The final recorded remodeling began within 820–1020 and remained unfinished.",
-              "limits": "Neither 1020 nor a sample endpoint is a city-wide abandonment date. Ceramic-based initiation window for seventh/final remodeling. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "name": "Final remodeling of Chiik Nahb Structure 1",
+              "dates": "820–1020 CE",
+              "architecture": "Pottery dates the start of the last building phase.",
+              "limits": "The project was left unfinished. The date the city fell out of use remains uncertain.",
               "sources": [
                 "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf"
               ]
             },
             {
-              "name": "Early colonial report of ritual visits",
-              "dates": "1,501 CE–1,550 CE. Coarse first-half-sixteenth-century rendering window for INAH's 'early sixteenth century' report; documentary attestation, not continuous occupation.",
-              "architecture": "INAH recounts Alonso de Ávila observing occasional Indigenous ritual visits to parts of the old city.",
-              "limits": "Institutional retelling; original colonial text not checked. Window is deliberately coarse and must not appear as fifty years of habitation. Coarse first-half-sixteenth-century rendering window for INAH's 'early sixteenth century' report; documentary attestation, not continuous occupation. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "name": "Colonial account of ritual visits",
+              "dates": "Early sixteenth century",
+              "architecture": "INAH attributes the account to Alonso de Ávila.",
+              "limits": "It describes occasional visits.",
               "sources": [
                 "https://lugares.inah.gob.mx/es/node/4376"
               ]
@@ -5723,38 +5676,17 @@
           ]
         },
         {
-          "heading": "Interpretations and remaining questions",
+          "heading": "Reading the sources",
+          "rows": [],
           "paragraphs": [
             {
-              "text": "Damage to the 635 inscription limits its interpretation. It cannot securely date the migration of an entire population to that year.",
-              "sources": []
-            },
-            {
-              "text": "A seventh-century dynasty transfer is not a new foundation of Calakmul.",
-              "sources": []
-            },
-            {
-              "text": "The proposed population size and unified territorial state in the 1995 study are interpretations rather than directly observed political boundaries.",
-              "sources": []
-            },
-            {
-              "text": "INAH and the 2009 paper use different names for a mural substructure. Their exact equivalence remains unresolved.",
-              "sources": []
-            },
-            {
-              "text": "The building phases within Structure II and the construction of individual reservoirs remain incompletely dated in the sources used here.",
-              "sources": []
-            },
-            {
-              "text": "The positions of individual internal structures remain approximate.",
-              "sources": []
-            },
-            {
-              "text": "The early-sixteenth-century account of ritual visits is attributed through INAH. The original Alonso de Ávila text has not been independently checked here.",
-              "sources": []
+              "text": "The 2009 excavation paper calls the painted building inside Chiik Nahb Structure 1 Sub 1–4. INAH’s site description uses Sub I-A. The precise relationship between these labels remains unclear.",
+              "sources": [
+                "https://www.mesoweb.org/about/martin/Carrasco-Vasquez-Martin_2009_PNAS_Calakmul.pdf",
+                "https://lugares.inah.gob.mx/es/node/4376"
+              ]
             }
-          ],
-          "rows": []
+          ]
         }
       ],
       "sources": [
@@ -5773,6 +5705,14 @@
         {
           "url": "https://lugares.inah.gob.mx/es/node/4376",
           "title": "Instituto Nacional de Antropología e Historia — Calakmul"
+        },
+        {
+          "url": "https://lugares.inah.gob.mx/sites/default/files/zonasf/226_calakmul.pdf",
+          "title": "INAH — Calakmul archaeological plan and visitor routes"
+        },
+        {
+          "url": "https://inah.gob.mx/boletines/el-inah-descubre-tres-fachadas-con-relieves-alusivos-a-la-dinastia-kaanul-en-la-zona-arqueologica-de-dzibanche",
+          "title": "INAH — Excavations of Kaanu’l reliefs at Dzibanché"
         }
       ]
     },

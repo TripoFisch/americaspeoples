@@ -19,6 +19,7 @@ import { guideSectionNavigation, siteGuideLayoutCSS } from './site-guide-layout'
 import { siteMapOpening, siteMapOpeningCSS } from './site-map-opening';
 import { sitePlanOpening, sitePlanOpeningMediaId } from './site-plan-opening';
 import { teotihuacanOpening } from './teotihuacan-opening';
+import { calakmulOpening } from './calakmul-opening';
 import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
 import { incaRoadOpening, incaRoadOpeningCSS } from './inca-road-opening';
 
@@ -128,6 +129,7 @@ export async function buildSiteGuides():Promise<void> {
     const rows = records.filter(r => includedIds.has(r.id));
     const maps=guide.kind==='culture'?[]:createGuideMaps(guide,records,guides);
     const opening=guide.id==='teotihuacan' ? teotihuacanOpening() :
+      guide.id==='calakmul' ? calakmulOpening() :
       sitePlanOpening(guide.id,media)??siteMapOpening(guide.id,maps,content.sections);
     const chronologyOpening=siteChronologyOpening(guide.id);
     const incaRoads=guide.id==='inca-civilization'&&content.roadNetwork;

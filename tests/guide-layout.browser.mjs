@@ -293,6 +293,14 @@ try {
   await page.waitForURL(/#place-los-adaes$/);
   assert.match(await page.locator("#place-los-adaes").textContent(), /1717.*1721/);
 
+  await page.goto(url + "sites/calakmul.html");
+  const calakmulMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await calakmulMap.boundingBox()).y < 500);
+  assert.equal(await calakmulMap.getByRole("link").count(), 3);
+  await calakmulMap.getByRole("link", { name: "Structure V and Stela 33" }).click();
+  await page.waitForURL(/#stela-33$/);
+  assert.match(await page.locator("#stela-33").textContent(), /657 CE.*579 CE/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

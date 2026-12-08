@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.28 — December 8, 2026
+
+Adds an opening plan of Calakmul and clarifies the chronology of its stelae, murals and later building phases.
+
 ## 0.43.27 — December 8, 2026
 
 Maps four Caddo and colonial places along the Red River and clarifies their dates.
