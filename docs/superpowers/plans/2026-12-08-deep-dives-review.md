@@ -67,7 +67,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Four Corners history and homelands](../../../sites/four-corners.html) · live in v0.43.40
 - [x] [Great Lakes waterways and treaty country](../../../sites/canada-great-lakes.html) · live in v0.43.41
 - [x] [Iliuliuk and Unalaska](../../../sites/unalaska-village.html) · live in v0.43.42
-- [ ] [Indigenous communities of Costa Rica and Panama](../../../sites/lower-central-america.html)
+- [x] [Indigenous communities of Costa Rica and Panama](../../../sites/lower-central-america.html) · live in v0.43.43
 - [ ] [Indigenous town landscapes of the Virginia Tidewater](../../../sites/southeast-tidewater.html)
 - [ ] [L'Anse aux Meadows and the Norse North Atlantic](../../../sites/lanse-aux-meadows.html)
 - [ ] [Leeward islands of the northern Lesser Antilles](../../../sites/northern-lesser-antilles.html)

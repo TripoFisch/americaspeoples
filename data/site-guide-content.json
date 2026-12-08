@@ -16198,26 +16198,27 @@
     },
     {
       "id": "southeast-tidewater",
-      "title": "Indigenous town landscapes of the Virginia Tidewater",
-      "intro": "Palisaded villages, raised and cut earthworks, treaty negotiations and a pottery school connect Indigenous histories across Tidewater waterways.",
+      "title": "Indigenous towns of the Virginia Tidewater",
+      "intro": "Follow the Potomac, York and James rivers to Patawomeck, Werowocomoco and Paspahegh. The map also locates the 1677 Treaty of Middle Plantation and the Pamunkey pottery school founded in 1932.",
       "sections": [
         {
-          "heading": "Lower Potomac towns",
+          "heading": "Patawomeck towns on the lower Potomac",
           "paragraphs": [
             {
-              "text": "The lower Potomac, York and James rivers carried people and goods between distinct Indigenous communities. At Potomac Creek, a Patawomeck village once had lines of palisades. Radiocarbon dates from different features make it possible to describe a period of use and compare the older village with later settlements near the creek.",
+              "text": "At Potomac Creek, excavators found traces of multiple palisades. Eight dates from charred wood place occupation of the excavated village around 1300–1550 CE. The Patawomeck Tribe places the town’s establishment around 1260–1300 and recounts English contact at a nearby village in 1608.",
               "sources": [
-                "https://www.wm.edu/sites/wmcar/research/potomac/"
+                "https://www.wm.edu/sites/wmcar/research/potomac/",
+                "https://www.patawomeckindiantribeofvirginia.net/history"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Earthworks and domestic buildings",
+          "heading": "Werowocomoco and Paspahegh",
           "paragraphs": [
             {
-              "text": "In the York River watershed, paired earthworks at Werowocomoco show the organization of a major Indigenous place before Jamestown existed. The Paspahegh site near the James preserves longhouse patterns and objects that provide another view of life in the generations around English colonization. Together these sites show why a map centered on the colonial fort alone misses established towns and political centers.",
+              "text": "Charcoal from two parallel ditches at Werowocomoco places their construction around 1400–1460 CE. The town later served as Powhatan’s political center. Upriver from Jamestown, Paspahegh longhouse post patterns and pottery record village life in the generations around English arrival. The nomination dates the documented village phase to about 1500–1610 CE.",
               "sources": [
                 "https://powhatan.wm.edu/",
                 "https://www.dhr.virginia.gov/wp-content/uploads/2018/04/047-0098_Paspahegh_Settlement_Site_1993_Final_Nomination_REDACTED.pdf"
@@ -16227,27 +16228,24 @@
           "rows": []
         },
         {
-          "heading": "Pamunkey political history",
+          "heading": "Cockacoeske and the 1677 treaty",
           "paragraphs": [
             {
-              "text": "Cockacoeske, the Pamunkey leader, negotiated the 1677 agreement with colonial officials after Bacon’s Rebellion. The signed manuscript shows political action and its constraints in the parties’ own formal record. Pamunkey accounts and the reservation inventory place that treaty within the longer history of lands along the Pamunkey River. The Pamunkey Pottery School, established in 1932, adds a substantially later local record. The tribal history describes pottery as a way to carry forward a practice and generate income during the Great Depression. The school connects the treaty chapter with a community acting on the same river many generations later.",
+              "text": "After Bacon’s Rebellion, Cockacoeske demanded the return of Pamunkey lands and the release of prisoners. She and other Indigenous leaders signed the Treaty of Middle Plantation on 29 May 1677. The treaty recognized certain land rights, barred settlers from within three miles of Indigenous lands, and required tribute to the English Crown.",
               "sources": [
-                "https://www.lva.virginia.gov/collections/educator-resources/dbva/items/show/329",
-                "https://pamunkey.org/reservation",
-                "https://pamunkey.org/node/10"
+                "https://www.lva.virginia.gov/collections/educator-resources/dbva/items/show/329"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Two generations of evidence at one river",
+          "heading": "Pamunkey pottery and the Depression",
           "paragraphs": [
             {
-              "text": "The two Patawomeck village locations are close. Radiocarbon ages from the palisaded site establish a use period between roughly 1300 and 1550 in the excavation team’s interpretation; a separately documented seventeenth-century encounter occurred at its successor. Likewise, the dated ditches at Werowocomoco belong to one stage of that place’s history. The longer local arcs remain visible when layers of evidence share a region without being merged into one foundation date.",
+              "text": "In 1932, Pamunkey residents worked with Virginia education officials to establish a pottery school on the reservation. The tribe describes how the school developed a tourist market for local wares during the Great Depression.",
               "sources": [
-                "https://www.wm.edu/sites/wmcar/research/potomac/",
-                "https://powhatan.wm.edu/"
+                "https://pamunkey.org/node/10"
               ]
             }
           ],
@@ -16259,16 +16257,16 @@
           "rows": [
             {
               "name": "Potomac Creek (Patawomeck village region)",
-              "dates": "1,300–1,550 CE",
+              "dates": "1300–1550 CE",
               "architecture": "Excavations and radiocarbon evidence document a palisaded village at Potomac Creek. Its setting is near, but distinct from, the village contacted in 1608.",
-              "limits": "Published inferred period of use at 44ST2.",
+              "limits": "Eight radiocarbon samples place use of this excavated village around 1300–1550 CE.",
               "sources": [
                 "https://www.wm.edu/sites/wmcar/research/potomac/"
               ]
             },
             {
               "name": "Werowocomoco, York River, Virginia",
-              "dates": "1,400–1,460 CE",
+              "dates": "1400–1460 CE",
               "architecture": "Paired ditches show how Indigenous residents reshaped this place on the York River before the documented colonial encounters.",
               "limits": "Excavation-based date estimate for the pair of ditches.",
               "sources": [
@@ -16277,7 +16275,7 @@
             },
             {
               "name": "Paspahegh settlement vicinity (James River)",
-              "dates": "1,500–1,610 CE",
+              "dates": "1500–1610 CE",
               "architecture": "Settlement remains include post traces of longhouses along with ceramics and other locally recovered artifacts. The site provides evidence of a village within the Powhatan political landscape.",
               "limits": "Broad ceramic and documentary bracket for the settlement’s later phase.",
               "sources": [
@@ -16286,7 +16284,7 @@
             },
             {
               "name": "Middle Plantation (Williamsburg)",
-              "dates": "1,677 CE",
+              "dates": "29 May 1677",
               "architecture": "Cockacoeske appeared as the Pamunkey leader and joined other parties in signing an agreement with colonial officials that addressed Indigenous land and hunting rights alongside obligations to the Crown.",
               "limits": "Documented date on original treaty signature page.",
               "sources": [
@@ -16295,7 +16293,7 @@
             },
             {
               "name": "Pamunkey Indian Reservation (King William County)",
-              "dates": "1,932 CE",
+              "dates": "1932 CE",
               "architecture": "Pamunkey potters and Virginia education officials organized a school for pottery production on the Pamunkey Reservation. The school helped develop a market for local wares.",
               "limits": "Documented year of the school’s organization.",
               "sources": [
@@ -16329,6 +16327,10 @@
         {
           "url": "https://pamunkey.org/node/10",
           "title": "Pamunkey Indian Tribe — Cultural Resources"
+        },
+        {
+          "title": "Patawomeck Indian Tribe of Virginia — Tribal history",
+          "url": "https://www.patawomeckindiantribeofvirginia.net/history"
         }
       ]
     },

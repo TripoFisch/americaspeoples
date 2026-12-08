@@ -694,6 +694,35 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.laiesken.net/arqueologia/pdf/2016/AI3005.pdf',label:'El Caño Tomb 7 excavation report ↗'},
     ],
   },
+  'southeast-tidewater': {
+    title: 'Towns and treaty places along Tidewater rivers',
+    terrainAlt: 'Relief map of the Virginia Tidewater from the lower Potomac south to the James River and Chesapeake Bay',
+    caption: 'Follow the rivers from the Patawomeck village area on the Potomac to Werowocomoco on the York and Paspahegh on the James. Pins show the general areas of archaeological sites.',
+    horizontalCrop: [.12,.92],
+    verticalCrop: [.05,.94],
+    labels: [
+      {name:'Potomac River',coordinates:[-77.12,38.28]},
+      {name:'Pamunkey River',coordinates:[-77.20,37.52]},
+      {name:'Chesapeake Bay',coordinates:[-76.18,37.83]},
+      {name:'James River',coordinates:[-77.03,37.16]},
+    ],
+    groups: [
+      {heading:'Indigenous towns',tone:'green',places:[
+        {id:'potomac',name:'Potomac Creek village area',record:'cov15-southeast-tidewater-potomac-palisades',section:4,row:'Potomac Creek (Patawomeck village region)'},
+        {id:'werowocomoco',name:'Werowocomoco',record:'cov15-southeast-tidewater-werowocomoco',section:4,row:'Werowocomoco, York River, Virginia'},
+        {id:'paspahegh',name:'Paspahegh village area',record:'cov15-southeast-tidewater-paspahegh',section:4,row:'Paspahegh settlement vicinity (James River)',offset:[-5,4]},
+      ]},
+      {heading:'Treaty and pottery school',tone:'rust',places:[
+        {id:'middle-plantation',name:'Middle Plantation (Williamsburg)',record:'cov15-southeast-tidewater-middle-plantation',section:4,row:'Middle Plantation (Williamsburg)',offset:[9,3]},
+        {id:'pamunkey',name:'Pamunkey Reservation and pottery school',record:'cov15-southeast-tidewater-pamunkey-pottery-school',section:4,row:'Pamunkey Indian Reservation (King William County)'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://www.lva.virginia.gov/collections/educator-resources/dbva/items/show/329',label:'View the 1677 treaty signatures ↗'},
+      {href:'https://pamunkey.org/node/10',label:'Pamunkey history of the pottery school ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

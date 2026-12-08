@@ -420,6 +420,14 @@ try {
   await page.waitForURL(/#section-4$/);
   assert.match(await page.locator("#section-4").textContent(), /Grijalba-2.*2\.57/s);
 
+  await page.goto(url + "sites/southeast-tidewater.html");
+  const tidewaterMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await tidewaterMap.boundingBox()).y < 550);
+  assert.equal(await tidewaterMap.getByRole("link").count(), 5);
+  await tidewaterMap.getByRole("link", { name: "Middle Plantation (Williamsburg)" }).click();
+  await page.waitForURL(/#place-middle-plantation$/);
+  assert.match(await page.locator("#place-middle-plantation").textContent(), /29 May 1677/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
