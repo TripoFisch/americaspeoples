@@ -190,6 +190,17 @@ try {
   const castlePopulation = await page.locator("#section-1").textContent();
   assert.match(castlePopulation, /400–500.*100–150/);
 
+  await page.goto(url + "sites/maya-centers.html");
+  const mayaMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await mayaMap.boundingBox()).y < 500);
+  assert.equal(await mayaMap.getByRole("link").count(), 4);
+  await mayaMap.getByRole("link", { name: "Copán", exact: true }).click();
+  await page.waitForURL(/#place-copan$/);
+  assert.equal(await page.locator("#place-copan th").textContent(), "Copán, Honduras");
+  await mayaMap.getByRole("link", { name: "Chichén Itzá", exact: true }).click();
+  await page.waitForURL(/#place-chichen-itza$/);
+  assert.match(await page.locator("#place-chichen-itza").textContent(), /800–1050.*950–1150/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

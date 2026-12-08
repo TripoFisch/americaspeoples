@@ -245,6 +245,9 @@
         "site-chichen-itza",
         "site-palenque"
       ],
+      "referenceRecordIds": [
+        "site-copan"
+      ],
       "report": "maya",
       "kind": "site",
       "relatedGuideIds": [

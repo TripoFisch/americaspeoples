@@ -253,6 +253,29 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'hovenweep.html#place-map',label:'Map of the wider monument ↗'},
     ],
   },
+  'maya-centers': {
+    title: 'Four Maya cities from Yucatán to Copán',
+    terrainAlt: 'Relief map from the Gulf of Mexico and northern Yucatán to the highlands and Copán Valley',
+    caption: 'Chichén Itzá lies on the northern Yucatán Peninsula. Palenque overlooks the lowlands from the west, Tikal sits in the Petén, and Copán lies in a river valley farther south.',
+    groups: [
+      {heading:'Northern Yucatán',tone:'rust',places:[
+        {id:'chichen-itza',name:'Chichén Itzá',record:'site-chichen-itza',row:'Chichén Itzá, Yucatán, Mexico'},
+      ]},
+      {heading:'Southern lowlands and foothills',tone:'green',places:[
+        {id:'palenque',name:'Palenque',record:'site-palenque',row:'Palenque, Chiapas, Mexico'},
+        {id:'tikal',name:'Tikal',record:'site-tikal',row:'Tikal, Guatemala'},
+      ]},
+      {heading:'Copán Valley',tone:'blue',places:[
+        {id:'copan',name:'Copán',record:'site-copan',row:'Copán, Honduras'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed regional terrain'},
+      {href:'copan.html',label:'Copán’s buildings and stairway ↗'},
+      {href:'maya-culture.html',label:'Maya writing, trade and politics ↗'},
+      {href:'https://whc.unesco.org/en/list/64/maps/',label:'Tikal park maps ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

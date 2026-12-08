@@ -35,7 +35,7 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 - [x] [Caral and the Supe Valley](../../../sites/caral-supe.html) · live in v0.43.15
 - [x] [Aztec Ruins](../../../sites/aztec.html) · live in v0.43.16
 - [x] [Pueblo Bonito](../../../sites/pueblo-bonito.html) · live in v0.43.17
-- [ ] [Hovenweep Castle](../../../sites/hovenweep-castle.html)
+- [x] [Hovenweep Castle](../../../sites/hovenweep-castle.html) · live in v0.43.19
 - [ ] [Maya centers and networks](../../../sites/maya-centers.html)
 - [ ] [Teotihuacan](../../../sites/teotihuacan.html)
 

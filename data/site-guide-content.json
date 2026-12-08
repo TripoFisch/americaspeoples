@@ -2652,13 +2652,13 @@
     {
       "id": "maya-centers",
       "title": "Maya centres: different cities, histories, and monumental plans",
-      "intro": "These four public archaeological centres belong to a much larger Maya world. Their temples, palaces, inscriptions, reservoirs, and open spaces record distinct dynasties and changing regional relationships, rather than one capital governing an unchanging empire.",
+      "intro": "Compare four Maya cities across Mexico, Guatemala and Honduras. Tikal managed water in the forest, Palenque and Copán set royal histories in stone, and Chichén Itzá drew on building traditions across Mesoamerica.",
       "sections": [
         {
-          "heading": "Four centres to compare",
+          "heading": "What survives in each city",
           "paragraphs": [
             {
-              "text": "A site's broad occupation span is not the date of every surviving monument. Buildings could cover earlier structures, and carved texts could commemorate events long before their own dedication. Compare the material sequence, named rulers, and dated inscriptions at each centre before assigning a single founding or ending year to the whole Maya world.",
+              "text": "The courts, reservoirs and monuments in these cities grew over generations. Builders sometimes covered older rooms, while inscriptions could record events long before the stones were carved.",
               "sources": [
                 "https://whc.unesco.org/en/list/064/",
                 "https://whc.unesco.org/en/list/129/"
@@ -2668,18 +2668,19 @@
           "rows": [
             {
               "name": "Tikal, Guatemala",
-              "dates": "Occupation extends from the Preclassic into the early tenth century; the principal monumental ensembles accumulated across many episodes.",
-              "architecture": "The Great Plaza, Lost World complex, twin-pyramid groups, palaces, ball courts, causeways, and reservoirs form parts of a much wider settlement.",
-              "limits": "The park boundary, monumental core, and residential landscape have different extents. Reservoirs and peripheral settlements are essential context; visible pyramids are only part of the city.",
+              "dates": "Preclassic settlement through the city’s decline around 900 CE.",
+              "architecture": "Causeways linked plazas, palaces and temple groups. Reservoirs stored runoff. At Corriental, quartz and zeolite in sediment point to water filtration.",
+              "limits": "The Corriental evidence comes from reservoir sediment. Excavators infer the filtration system from the minerals and their distribution.",
               "sources": [
-                "https://whc.unesco.org/en/list/064/"
+                "https://whc.unesco.org/en/list/064/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC7582844/"
               ]
             },
             {
               "name": "Palenque, Chiapas, Mexico",
-              "dates": "A major Classic-period capital, especially prominent during the sixth through eighth centuries.",
-              "architecture": "The Palace, Temple of the Inscriptions, and Cross Group combine masonry buildings, modeled decoration, and extensive dynastic and mythological texts. Pakal's seventh-century reign is central to its monumental history.",
-              "limits": "A ruler's reign does not date every wall. Tombs, temple superstructures, texts, and later additions need separate archaeological histories.",
+              "dates": "The city reached its height around 500–700 CE.",
+              "architecture": "The Palace, Temple of the Inscriptions and Cross Group preserve dynastic and mythological texts. The Temple of the Inscriptions holds the tomb of the seventh-century ruler Pakal.",
+              "limits": "The tomb, inscribed panels and successive construction phases can be dated separately.",
               "sources": [
                 "https://whc.unesco.org/en/list/411/",
                 "https://www.metmuseum.org/pt/toah/ht/06/caa"
@@ -2687,9 +2688,9 @@
             },
             {
               "name": "Copán, Honduras",
-              "dates": "A Classic dynasty began in the fifth century; the centre's political and monumental history changed substantially before early tenth-century abandonment.",
-              "architecture": "The Acropolis, plazas, sculpted stelae, and Hieroglyphic Stairway connect public space, royal monuments, and written accounts of dynastic authority.",
-              "limits": "The inscribed stairway is a historical monument as well as architecture. Interpretations must consider displaced blocks and reconstruction, rather than assuming the visible stair text survives entirely in original order.",
+              "dates": "The dynasty began in the 420s. The city declined by the early 900s.",
+              "architecture": "The Acropolis, plazas and carved stelae record the royal line. The Hieroglyphic Stairway carries a long dynastic inscription.",
+              "limits": "Displaced stair blocks and later reconstruction leave parts of the original sequence uncertain.",
               "sources": [
                 "https://whc.unesco.org/en/list/129/",
                 "https://peabody.harvard.edu/cmhicurrent-researchhieriglyphic-stairway"
@@ -2697,11 +2698,12 @@
             },
             {
               "name": "Chichén Itzá, Yucatán, Mexico",
-              "dates": "Monumental building spans different phases, including important northern ensembles around the Terminal Classic and Early Postclassic transition.",
-              "architecture": "El Castillo, the Temple of the Warriors, columned spaces, the Great Ball Court, and El Caracol occupy a landscape with cenotes and earlier building groups.",
-              "limits": "Architectural connections with central Mexico do not by themselves prove a single invasion date or the ethnicity of every builder. Later written traditions and archaeological construction sequences should remain distinguishable.",
+              "dates": "One chronology places the major northern phase around 800–1050 CE. INAH and UC San Diego researchers favor 950–1150 CE.",
+              "architecture": "El Castillo, the Temple of the Warriors and the Great Ball Court stand near older building groups and limestone sinkholes called cenotes.",
+              "limits": "Scholars debate how architectural connections with central Mexico arose and how later accounts relate to the building sequence.",
               "sources": [
-                "https://whc.unesco.org/en/list/483/"
+                "https://whc.unesco.org/en/list/483/",
+                "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/debating-chichen-itza/5C57896E402831CDBB0FBB5E2E0D40F8"
               ]
             }
           ]
@@ -2731,6 +2733,14 @@
         {
           "url": "https://peabody.harvard.edu/cmhicurrent-researchhieriglyphic-stairway",
           "title": "Harvard Peabody Museum — Copan Hieroglyphic Stairway; primary epigraphic research and reconstruction history"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7582844/",
+          "title": "Tankersley et al. (2020): Mineral evidence from Tikal’s Corriental reservoir"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/debating-chichen-itza/5C57896E402831CDBB0FBB5E2E0D40F8",
+          "title": "Ringle (2017): Debating Chichen Itza"
         }
       ]
     },

@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.19 — December 8, 2026
+
+Adds a four-city Maya map that reaches Copán and clarifies the chronology and evidence at each city.
+
 ## 0.43.18 — December 8, 2026
 
 Adds a linked canyon map, easier access to measured plans and 3D views, and clearer evidence for the Hovenweep Castle guide.
