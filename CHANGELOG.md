@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.1 — December 7, 2026
+
+Updates the public Chiquihuite Cave record and world map to use the published cave coordinates. The locator represents the cave locality. The dates and evidence interpretation are unchanged.
+
 ## 0.43.0 — December 5, 2026
 
 Adds three interactive 3D models for **Tulum (Zama)** on the Maya Centers guide (`sites/maya-centers.html`) with live **As It IS ↔ ~1450 CE** switching and seaward/plaza `Fly to` viewpoints:
