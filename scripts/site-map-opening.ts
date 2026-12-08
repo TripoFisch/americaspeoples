@@ -574,6 +574,30 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.cambridge.org/core/journals/international-review-of-social-history/article/navigating-labour-shifts-early-modern-pearl-fishing-in-the-caribbean-15211563/0CD94BA698F1762C68C23D3ACCAC3161#fig02',label:'Cubagua and Caribbean pearl fisheries ↗'},
     ],
   },
+  'western-montana': {
+    title: 'Mountain passes, river valleys and meeting places',
+    terrainAlt: 'Relief of western Montana from Lolo Pass and the Bitterroot Valley east to the Big Belt Mountains',
+    caption: 'Lolo Pass reaches the Bitterroot Valley near Travelers’ Rest. Council Grove and Fort Connah lie to the north, the Big Hole valley to the south, and the Big Belts east of the Continental Divide.',
+    verticalCrop: [.04,.96],
+    groups: [
+      {heading:'Passes and older sites',tone:'green',places:[
+        {id:'lolo-pass',name:'Lolo Pass',coordinates:[-114.57972,46.63528],section:0,row:null},
+        {id:'travelers-rest',name:'Travelers’ Rest',coordinates:[-114.09007,46.75306],section:0,row:null,offset:[19,1]},
+        {id:'big-belt',name:'Big Belt Mountains',record:'cov15-western-montana-big-belt-pigment',section:4,row:'Big Belt Mountains (Missouri River reach)'},
+      ]},
+      {heading:'Trade, treaties and displacement',tone:'rust',places:[
+        {id:'fort-connah',name:'Fort Connah',record:'cov15-western-montana-fort-connah',section:4,row:'Fort Connah (Post Creek)'},
+        {id:'fort-owen',name:'Fort Owen',record:'cov15-western-montana-fortowen-post',section:4,row:'Fort Owen'},
+        {id:'council-grove',name:'Council Grove',record:'cov15-western-montana-hellgate-council',section:4,row:'Council Grove (Hellgate Treaty grounds)',offset:[-16,-10]},
+        {id:'big-hole',name:'Big Hole Battlefield',record:'cov15-western-montana-bighole-attack',section:4,row:'Big Hole Battlefield'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'https://www.nps.gov/biho/planyourvisit/park-brochure.htm',label:'National Park Service map of the 1877 flight ↗'},
+      {href:'https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg975.pdf',label:'Read the 1855 Hellgate Treaty ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

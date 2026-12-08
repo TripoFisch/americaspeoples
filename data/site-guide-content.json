@@ -14798,15 +14798,42 @@
     {
       "id": "western-montana",
       "title": "Crossing the mountains in western Montana",
-      "intro": "Painted shelters, trading posts and treaty grounds put several kinds of evidence on the routes across the northern Rocky Mountains.",
+      "intro": "The Bitterroot and Clark Fork valleys form natural corridors through western Montana. Follow an Indigenous crossing at Lolo Pass, painted shelters farther east, and the nineteenth-century sites of trade, treaty-making, and forced removal.",
       "sections": [
         {
-          "heading": "Old sites of the mountain valleys",
+          "heading": "Lolo Pass and the valley crossings",
           "paragraphs": [
             {
-              "text": "The Bitterroot and Clark Fork valleys made corridors through the mountains. Early camps, such as the MacHaffie site in the foothills near the eastern margin of this study area, preserve stone toolmaking and other activity from long before the routes recorded in colonial accounts. The material is fragmentary. Distinct archaeological dates show visits or deposits at specific places, while the extent or duration of local use remains an open question.",
+              "text": "The Nimíipuu used the trail over the Bitterroot Mountains before Lewis and Clark took it in 1805 and 1806. At Travelers’ Rest near the mouth of Lolo Creek, archaeological evidence confirms the expedition’s campsite. Farther east, the MacHaffie site near Helena preserves stone tools from much earlier visits.",
               "sources": [
-                "https://www.thearchcons.org/machaffie-site/",
+                "https://www.nps.gov/nepe/learn/historyculture/lolo-trail-and-pass.htm",
+                "https://fwp.mt.gov/stateparks/travelers-rest",
+                "https://www.thearchcons.org/machaffie-site/"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Trade posts in the Mission and Bitterroot valleys",
+          "paragraphs": [
+            {
+              "text": "The Hudson’s Bay Company began Fort Connah near Post Creek in 1846. Angus McDonald took charge in 1847, when construction was completed. In the Bitterroot Valley, John Owen acquired the former St. Mary’s Mission property in 1850 and established a trading post. The two posts occupied different valley routes.",
+              "sources": [
+                "https://fortconnah.com/about/",
+                "https://mhs.mt.gov/_docs/All-NR-Sign-Texts-April-2019.pdf",
+                "https://npgallery.nps.gov/GetAsset/6b3a6997-7292-4550-88fd-b8fd12b4e341"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Painted shelters in the Big Belts",
+          "paragraphs": [
+            {
+              "text": "Researchers sampled pigment at Hellgate Gulch, Avalanche Mouth and Gates of the Mountains. Three radiocarbon estimates were statistically indistinguishable and together span about 650–990 calibrated CE. They date the sampled paintings. The rock shelters could have been visited at other times.",
+              "sources": [
                 "https://digitalcommons.unl.edu/usdafsfacpub/169/"
               ]
             }
@@ -14814,39 +14841,15 @@
           "rows": []
         },
         {
-          "heading": "Trade and federal pressure",
+          "heading": "Treaty-making and the 1877 flight",
           "paragraphs": [
             {
-              "text": "Salish, Pend d’Oreille and Kootenai leaders met United States officials near Missoula in 1855. The treaty shaped which communities were pressured to relocate and what land they held. In the Bitterroot Valley, Fort Owen grew from a Jesuit mission property into a trading place. In the Big Hole valley, the Army attacked a Nimiipuu camp in 1877 during the flight from forced relocation. It connects the Montana chapter to Idaho’s council and fighting sites across the Bitterroot Mountains.",
+              "text": "At Council Grove, Salish, Pend d’Oreille and Kootenai leaders signed the Hellgate Treaty with the United States on 16 July 1855. The treaty set aside the Flathead Reservation and deferred a decision about a separate reservation in the Bitterroot Valley. During the Nimíipuu flight from forced relocation in 1877, the U.S. Army attacked families camped at Big Hole. Fighting continued on 9 and 10 August.",
               "sources": [
                 "https://cskt.org/wp-content/uploads/2024/01/CSKTCompPlanVolume-1_CSKTClimate.pdf",
-                "https://npgallery.nps.gov/GetAsset/6b3a6997-7292-4550-88fd-b8fd12b4e341",
-                "https://home.nps.gov/articles/725543.htm"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Painted rock in the Big Belts",
-          "paragraphs": [
-            {
-              "text": "The Big Belt sites are outside the Bitterroot Valley but within this western Montana study’s broad geographic frame. Researchers measured pigment from several rock paintings and reported a calibrated age envelope. The dated images give one intermediate chapter between much earlier archaeological evidence and the nineteenth-century records. Their regional pin represents the landscape around the named sites with coarse precision.",
-              "sources": [
-                "https://digitalcommons.unl.edu/usdafsfacpub/169/"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Connections across the Bitterroot",
-          "paragraphs": [
-            {
-              "text": "Fort Connah adds a different part of the nineteenth-century landscape. The Hudson’s Bay Company traded near Post Creek in the same decade that the new international boundary altered the political position of its southern posts. Ten years later tribal leaders encountered a different negotiating partner at the Hellgate council. The two places record distinct changes in trade and government.",
-              "sources": [
-                "https://mhs.mt.gov/_docs/All-NR-Sign-Texts-April-2019.pdf",
-                "https://cskt.org/wp-content/uploads/2024/01/CSKTCompPlanVolume-1_CSKTClimate.pdf"
+                "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg975.pdf",
+                "https://home.nps.gov/articles/725543.htm",
+                "https://www.nps.gov/biho/planyourvisit/park-brochure.htm"
               ]
             }
           ],
@@ -14860,23 +14863,24 @@
               "name": "Big Belt Mountains (Missouri River reach)",
               "dates": "650–990 CE",
               "architecture": "AMS analysis of pigment samples from three places, including Gates of the Mountains, produced overlapping ages. The paintings provide dated examples of activity in the west-central Montana mountain foothills.",
-              "limits": "Combined calibrated envelope published for three statistically indistinguishable estimates.",
+              "limits": "Combined calibrated range for three statistically indistinguishable pigment estimates.",
               "sources": [
                 "https://digitalcommons.unl.edu/usdafsfacpub/169/"
               ]
             },
             {
               "name": "Fort Connah (Post Creek)",
-              "dates": "1,846 CE",
+              "dates": "1846–1847 CE",
               "architecture": "The Hudson’s Bay Company opened a trading post in the Flathead Valley in the same year that the Oregon Treaty set an international boundary farther north.",
-              "limits": "Documented establishment year.",
+              "limits": "Construction began in 1846. The post was completed in 1847.",
               "sources": [
-                "https://mhs.mt.gov/_docs/All-NR-Sign-Texts-April-2019.pdf"
+                "https://mhs.mt.gov/_docs/All-NR-Sign-Texts-April-2019.pdf",
+                "https://fortconnah.com/about/"
               ]
             },
             {
               "name": "Fort Owen",
-              "dates": "1,850 CE",
+              "dates": "1850 CE",
               "architecture": "John Owen bought the former St. Mary’s Mission property and established a trading post in the Bitterroot Valley.",
               "limits": "Documented establishment year.",
               "sources": [
@@ -14885,20 +14889,22 @@
             },
             {
               "name": "Council Grove (Hellgate Treaty grounds)",
-              "dates": "1,855 CE",
+              "dates": "16 July 1855",
               "architecture": "Salish, Pend d’Oreille and Kootenai leaders met territorial officials. The treaty established the Flathead Reservation and left the future of Bitterroot Salish land contingent on a federal survey.",
-              "limits": "Documented treaty year, council held in July.",
+              "limits": "Date the treaty was signed at Hellgate.",
               "sources": [
-                "https://cskt.org/wp-content/uploads/2024/01/CSKTCompPlanVolume-1_CSKTClimate.pdf"
+                "https://cskt.org/wp-content/uploads/2024/01/CSKTCompPlanVolume-1_CSKTClimate.pdf",
+                "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg975.pdf"
               ]
             },
             {
               "name": "Big Hole Battlefield",
-              "dates": "1,877 CE",
+              "dates": "9–10 August 1877",
               "architecture": "United States infantry and volunteers attacked a Nimiipuu camp in the Big Hole valley during the flight of the non-treaty bands. Nimiipuu families and Army troops suffered deaths in two days of fighting.",
-              "limits": "Start day of two-day fighting.",
+              "limits": "The attack on the camp began on 9 August.",
               "sources": [
-                "https://home.nps.gov/articles/725543.htm"
+                "https://home.nps.gov/articles/725543.htm",
+                "https://www.nps.gov/biho/planyourvisit/park-brochure.htm"
               ]
             }
           ]
@@ -14928,6 +14934,26 @@
         {
           "url": "https://mhs.mt.gov/_docs/All-NR-Sign-Texts-April-2019.pdf",
           "title": "Montana Historical Society — National Register sign text: Fort Connah"
+        },
+        {
+          "url": "https://www.nps.gov/nepe/learn/historyculture/lolo-trail-and-pass.htm",
+          "title": "National Park Service — History of Lolo Trail and Lolo Pass"
+        },
+        {
+          "url": "https://fwp.mt.gov/stateparks/travelers-rest",
+          "title": "Montana Fish, Wildlife & Parks — Travelers’ Rest State Park"
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg975.pdf",
+          "title": "U.S. Statutes at Large — Hellgate Treaty, 16 July 1855"
+        },
+        {
+          "url": "https://www.nps.gov/biho/planyourvisit/park-brochure.htm",
+          "title": "National Park Service — Big Hole battlefield brochure and map of the 1877 flight"
+        },
+        {
+          "url": "https://fortconnah.com/about/",
+          "title": "Fort Connah Restoration Society — Founding and construction"
         }
       ]
     },

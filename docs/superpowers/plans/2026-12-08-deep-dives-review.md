@@ -62,7 +62,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Chavín de Huántar](../../../sites/chavin.html) · live in v0.43.35
 - [x] [Communities around Cortez](../../../sites/cortez-area.html) · live in v0.43.36
 - [x] [Venezuela’s rivers, llanos and islands](../../../sites/venezuela.html) · live in v0.43.37
-- [ ] [Copán](../../../sites/copan.html)
+- [x] [Copán](../../../sites/copan.html) · live in v0.43.38
 - [ ] [Crossing the mountains in western Montana](../../../sites/western-montana.html)
 - [ ] [Four Corners: connected histories and continuing homelands](../../../sites/four-corners.html)
 - [ ] [Great Lakes and Ontario: waterways, villages and treaty country](../../../sites/canada-great-lakes.html)
