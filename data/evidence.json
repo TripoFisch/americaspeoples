@@ -22,7 +22,7 @@
         "lon": -101.13,
         "lat": 24.62,
         "precision": "Approximate public locator, rounded to 0.01 degrees; not an excavation point",
-        "provenance": "Evidence of human occupation in Mexico around the Last Glacial Maximum; Reporting summary Location: WGS84 24.61666, -101.13333. https://doi.org/10.1038/s41586-020-2509-0"
+        "provenance": "Evidence of human occupation in Mexico around the Last Glacial Maximum; approximate public locator based on the reporting summary. https://doi.org/10.1038/s41586-020-2509-0"
       },
       "destination": null,
       "routeKind": "schematic",
