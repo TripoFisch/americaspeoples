@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.42 — December 8, 2026
+
+Moves the historic Iliuliuk harbor chart to the opening, adds linked landmarks, and documents both accounts of the early church dates.
+
 ## 0.43.41 — December 8, 2026
 
 Adds a Great Lakes opening map with linked waterways, village sites and treaty chapters, and updates the Jean-Baptiste Lainé chronology.

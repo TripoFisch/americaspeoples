@@ -1,6 +1,23 @@
 import {guideImagePath,htmlEscape as esc,safeSourceURL,type GuideMedia} from './guide-enrichment';
 
 const plans = {
+  'unalaska-village': {
+    mediaId: 'iliuliuk-harbor-1875',
+    title: 'Iliuliuk on the 1875 harbor chart',
+    crop: [8,16,93,82],
+    places: [
+      {label:'Church shown on the survey',x:64.1,y:63.5,href:'#section-2'},
+      {label:'Shoreline buildings',x:60.8,y:58,href:'#section-0'},
+      {label:'Expedition Island',x:39.3,y:55.3,href:'#section-0'},
+      {label:'Amaknak survey station',x:62.4,y:46.8,href:'#section-3'},
+    ],
+    links: [
+      {label:'Full chart and reading notes',href:'#village-plans'},
+      {label:'Reese Bay longhouse',href:'#section-1'},
+      {label:'Amaknak Bridge excavations ↗',href:'amaknak-bridge.html'},
+      {label:'Measured drawings of the standing church ↗',href:'https://www.loc.gov/item/ak0101/'},
+    ],
+  },
   'pueblo-bonito': {
     mediaId: 'pueblo-bonito-nps-plan',
     title: 'Rooms, kivas and courtyards',
@@ -44,16 +61,20 @@ export function sitePlanOpening(id:string,media:GuideMedia):{html:string;rowIds:
   if(!plan)return null;
   const image=media.images.find(image=>image.id===plan.mediaId&&image.role==='site-plan'&&image.guideIds.includes(id));
   if(!image)throw Error('Opening plan image missing for '+id);
+  const [left,top,right,bottom]='crop' in plan?plan.crop:[0,0,100,100];
+  const width=right-left,height=bottom-top;
+  const frame='crop' in plan?` style="overflow:hidden;aspect-ratio:${image.width*width}/${image.height*height}"`:'';
+  const imageStyle='crop' in plan?` style="position:absolute;width:${10000/width}%;max-width:none;left:${-100*left/width}%;top:${-100*top/height}%"`:'';
   const markers=plan.places.map(({label,x,y,href},index)=>
-    `<span class="guide-place-position" style="left:${x}%;top:${y}%;--pin-x:0px;--pin-y:0px"><a class="guide-place-number" href="${esc(href)}" aria-label="${esc(label)}">${index+1}</a></span>`).join('');
+    `<span class="guide-place-position" style="left:${100*(x-left)/width}%;top:${100*(y-top)/height}%;--pin-x:0px;--pin-y:0px"><a class="guide-place-number" href="${esc(href)}" aria-label="${esc(label)}">${index+1}</a></span>`).join('');
   const key=plan.places.map(({label,href},index)=>
     `<li><a href="${esc(href)}"><span class="guide-place-number" aria-hidden="true">${index+1}</span>${esc(label)}</a></li>`).join('');
   const links=plan.links.map(({label,href})=>`<li><a href="${esc(href)}">${esc(label)}</a></li>`).join('');
   const html=`<section id="place-map" class="guide-place-opening" aria-labelledby="place-map-heading">
     <h2 id="place-map-heading">${esc(plan.title)}</h2>
     <div class="guide-place-layout">
-      <figure><div class="guide-place-terrain">
-        <img src="${guideImagePath(image)}" width="${image.width}" height="${image.height}" alt="${esc(image.alt)}" fetchpriority="high">${markers}
+      <figure><div class="guide-place-terrain"${frame}>
+        <img src="${guideImagePath(image)}" width="${image.width}" height="${image.height}" alt="${esc(image.alt)}" fetchpriority="high"${imageStyle}>${markers}
       </div><figcaption>${esc(image.caption)} <a href="${safeSourceURL(image.sourcePage)}">${esc(image.creator)} survey ↗</a> · <a href="${safeSourceURL(image.licenseUrl)}">${esc(image.license)}</a>.</figcaption></figure>
       <nav class="guide-place-key" aria-label="Places and maps"><h3>Places</h3><ul>${key}</ul>
         <h3>Maps and chapters</h3><ul class="guide-place-extra">${links}</ul>

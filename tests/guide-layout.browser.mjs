@@ -404,6 +404,14 @@ try {
   await page.waitForURL(/#section-1$/);
   assert.match(await page.locator("#section-1").textContent(), /1500–1530.*1595–1626/);
 
+  await page.goto(url + "sites/unalaska-village.html");
+  const unalaskaChart = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await unalaskaChart.boundingBox()).y < 550);
+  assert.equal(await unalaskaChart.getByRole("link").count(), 4);
+  await unalaskaChart.getByRole("link", { name: "Church shown on the survey" }).click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2").textContent(), /1825.*1826.*1858/s);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
