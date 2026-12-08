@@ -500,6 +500,14 @@ try {
   await page.waitForURL(/#section-5$/);
   assert.match(await page.locator("#section-5").textContent(), /1301–1397 CE.*95\.4%/s);
 
+  await page.goto(url + "sites/patagonia-tierra-del-fuego.html");
+  const patagoniaMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await patagoniaMap.boundingBox()).y < 550);
+  assert.equal(await patagoniaMap.getByRole("link").count(), 5);
+  await patagoniaMap.getByRole("link", { name: "Puerto Harris" }).click();
+  await page.waitForURL(/#place-dawson$/);
+  assert.match(await page.locator("#place-dawson").textContent(), /11 June 1890/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

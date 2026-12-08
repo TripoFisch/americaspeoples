@@ -875,6 +875,37 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://tsilhqotin.ca/governance/tsilhqotin-rights-title/tsilhqotin-war-timeline/',label:'Tŝilhqot’in Nation’s historical timeline ↗'},
     ],
   },
+  'patagonia-tierra-del-fuego': {
+    title: 'From Santa Cruz to the Beagle Channel',
+    terrainAlt: 'Relief map of southern Patagonia and Tierra del Fuego with the Atlantic coast, the Strait of Magellan and the Beagle Channel',
+    caption: 'Two shell middens record life on the Atlantic coast. Túnel I and Shamakush lie near the Beagle Channel and Dawson Island sits in the Strait of Magellan. Nearby Beagle Channel pins are spaced for selection.',
+    horizontalCrop: [.25,.79],
+    verticalCrop: [.06,.98],
+    labels: [
+      {name:'Atlantic Ocean',coordinates:[-61.65,-49.1]},
+      {name:'Strait of Magellan',coordinates:[-71.75,-53.03]},
+      {name:'Tierra del Fuego',coordinates:[-68.25,-53.65]},
+      {name:'Beagle Channel',coordinates:[-66.08,-55.38]},
+    ],
+    groups: [
+      {heading:'Santa Cruz shell middens',tone:'green',places:[
+        {id:'sitio-moreno',name:'Sitio Moreno',record:'cov15-patagonia-tierra-del-fuego-moreno-bay',section:4,row:'Sitio Moreno (Bahía Lángara vicinity)'},
+        {id:'cabo-blanco',name:'Cabo Blanco',record:'cov15-patagonia-tierra-del-fuego-cabo-blanco',section:4,row:'Cabo Blanco (north coast of Santa Cruz)'},
+      ]},
+      {heading:'Beagle Channel sites',tone:'blue',places:[
+        {id:'tunel',name:'Túnel I',record:'cov15-patagonia-tierra-del-fuego-tunel-third',section:4,row:'Túnel I (Beagle Channel coast)',offset:[-17,-7]},
+        {id:'shamakush',name:'Shamakush X',record:'cov15-patagonia-tierra-del-fuego-shamakush',section:4,row:'Shamakush (Beagle Channel vicinity)',offset:[17,7]},
+      ]},
+      {heading:'Dawson Island',tone:'rust',places:[
+        {id:'dawson',name:'Puerto Harris',record:'cov15-patagonia-tierra-del-fuego-dawson-lease',section:4,row:'Puerto Harris, Dawson Island'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://www.memoriachilena.gob.cl/602/articles-122901_recurso_2.pdf#page=497',label:'Dawson Island lease and historical record ↗'},
+      {href:'https://imcabodehornos.cl/jsmallfib_top/pladetur2017b.pdf#page=97',label:'Bahía Mejillones Yaghan declaration ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

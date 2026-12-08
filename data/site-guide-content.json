@@ -16399,14 +16399,14 @@
     },
     {
       "id": "patagonia-tierra-del-fuego",
-      "title": "Patagonia and Tierra del Fuego from the Atlantic to the Beagle Channel",
-      "intro": "Calibrated evidence from coastal middens and Beagle Channel sites gives depth to a regional chronology that also records later colonial coercion.",
+      "title": "Patagonia and Tierra del Fuego",
+      "intro": "Follow shell middens on Santa Cruz’s Atlantic coast south to the Beagle Channel and Dawson Island. The selected places trace coastal lifeways and the later forced removal of Indigenous people.",
       "sections": [
         {
-          "heading": "Santa Cruz’s Atlantic coast",
+          "heading": "Shell middens on Santa Cruz’s Atlantic coast",
           "paragraphs": [
             {
-              "text": "In Santa Cruz, the Atlantic coast offered changing shoreline habitats. Shell middens show repeated uses of headlands and bays long after the oldest known occupation of Patagonia. The archaeologists who dated Cabo Blanco and Sitio Moreno mapped deposits within coastal landscapes. Their results measure episodes of food preparation and other local work over centuries rather than one migration event.",
+              "text": "Charcoal from a midden at Sitio Moreno dates to 971–780 BCE. At Cabo Blanco 1, a guanaco bone in a lower midden layer dates to 252–475 CE. Together with shell deposits, the bone records how people used land animals as well as coastal food.",
               "sources": [
                 "https://ri.conicet.gov.ar/server/api/core/bitstreams/741cbadc-a9e6-4855-b098-2ff0416b7a5e/content"
               ]
@@ -16418,7 +16418,7 @@
           "heading": "Land and sea in the Beagle Channel",
           "paragraphs": [
             {
-              "text": "Across the Strait of Magellan, published calibrated ages from the Beagle Channel show a long span of activity. At Túnel I, different layers contain evidence from separately dated occupations. At Shamakush, another coastal context records a much later time. The differing proportions of animal remains in such sites raise questions about how canoe-using peoples combined shore, sea and land foods. A date on an animal bone or on charcoal records its deposit and is more precise than regional names for subsistence practices.",
+              "text": "Layers at Túnel I preserve several episodes of activity, including one dated to 3038–2617 BCE. At Shamakush X, a published date falls between 1376 and 1645 CE. The animal remains differ between deposits, recording changes in how people used marine and land resources.",
               "sources": [
                 "https://ri.conicet.gov.ar/bitstream/11336/86435/2/CONICET_Digital_Nro.8ae1c80c-4521-4789-9253-354d538c36b6_A.pdf"
               ]
@@ -16427,26 +16427,27 @@
           "rows": []
         },
         {
-          "heading": "The Dawson Island mission",
+          "heading": "Forced removal to Dawson Island",
           "paragraphs": [
             {
-              "text": "European shipping and pastoral expansion brought violence and displacement. Chile’s 1890 decree granted a lease for the Salesian mission on Dawson Island, a place where Selk’nam people were forcibly confined. That document has a day and named colonial authority. The early archaeology gives other kinds of dates and makes the history of the region’s inhabitants visible long before published outsiders’ accounts.",
+              "text": "The Chilean government granted the Salesians a twenty-year lease of Dawson Island on 11 June 1890, after mission work had begun. During ranching expansion, Selk’nam people were taken by force from Tierra del Fuego to the San Rafael mission at Puerto Harris. Selk’nam and Kawésqar people are buried in the mission cemetery.",
               "sources": [
                 "https://www.memoriachilena.gob.cl/602/articles-122901_recurso_2.pdf",
-                "https://www.memoriachilena.gob.cl/602/w3-article-97554.html"
+                "https://www.memoriachilena.gob.cl/602/w3-article-97554.html",
+                "https://patrimonio.bienes.cl/patrimonio/cementerio-de-puerto-harris/"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Reading radiocarbon across the region",
+          "heading": "Yaghan and Selk’nam communities today",
           "paragraphs": [
             {
-              "text": "Some coastal dates come from land animals or charcoal and others from marine material, which requires reservoir corrections. The entries here use published calibrated windows. Their limits are distinct from dates inferred from rock paintings, from the earliest arrival evidence inland or from recent government records. Even along one shore, rebuilding and erosion can change precisely which activities archaeologists can recover.",
+              "text": "The Bahía Mejillones Yaghan community’s declaration names navigation, food, language and knowledge of significant places as part of its heritage. In Tierra del Fuego, the Selk’nam community of Covadonga Ona works with regional partners to share and protect its living heritage.",
               "sources": [
-                "https://ri.conicet.gov.ar/server/api/core/bitstreams/741cbadc-a9e6-4855-b098-2ff0416b7a5e/content",
-                "https://ri.conicet.gov.ar/bitstream/11336/86435/2/CONICET_Digital_Nro.8ae1c80c-4521-4789-9253-354d538c36b6_A.pdf"
+                "https://imcabodehornos.cl/jsmallfib_top/pladetur2017b.pdf#page=97",
+                "https://programs.wcs.org/chile/Nosotros/Noticias/ID/26522/categoryId/284/Parque-Karukinka-releva-el-patrimonio-biocultural-de-Tierra-del-Fuego-en-el-Dia-Internacional-de-los-Pueblos-Indigenas.aspx"
               ]
             }
           ],
@@ -16458,9 +16459,9 @@
           "rows": [
             {
               "name": "Túnel I (Beagle Channel coast)",
-              "dates": "3,038–2,617 BCE",
+              "dates": "3038–2617 BCE",
               "architecture": "A separately dated component of Túnel I documents Indigenous activity along the Beagle Channel. The table reports animal remains from that archaeological component.",
-              "limits": "Published calibrated interval 4987–4566 cal BP, converted to the atlas’s year scale.",
+              "limits": "One dated layer, published as 4987–4566 calibrated years before 1950.",
               "sources": [
                 "https://ri.conicet.gov.ar/bitstream/11336/86435/2/CONICET_Digital_Nro.8ae1c80c-4521-4789-9253-354d538c36b6_A.pdf"
               ]
@@ -16469,7 +16470,7 @@
               "name": "Sitio Moreno (Bahía Lángara vicinity)",
               "dates": "971–780 BCE",
               "architecture": "Dispersed charcoal from a shell midden at an open-air residential site dates a local episode on the north coast of Santa Cruz.",
-              "limits": "Published calibrated interval 2920–2729 cal BP for LP-206.",
+              "limits": "Charcoal sample LP-206, 2920–2729 calibrated years before 1950.",
               "sources": [
                 "https://ri.conicet.gov.ar/server/api/core/bitstreams/741cbadc-a9e6-4855-b098-2ff0416b7a5e/content"
               ]
@@ -16478,25 +16479,25 @@
               "name": "Cabo Blanco (north coast of Santa Cruz)",
               "dates": "252–475 CE",
               "architecture": "The lower layer at Cabo Blanco 1, an open-air shell midden, contained a dated guanaco bone. Its context documents terrestrial as well as coastal resources.",
-              "limits": "The table gives 1698–1475 calibrated years BP for a lower-level sample, converted against 1950.",
+              "limits": "Guanaco bone, 1698–1475 calibrated years before 1950.",
               "sources": [
                 "https://ri.conicet.gov.ar/server/api/core/bitstreams/741cbadc-a9e6-4855-b098-2ff0416b7a5e/content"
               ]
             },
             {
               "name": "Shamakush (Beagle Channel vicinity)",
-              "dates": "1,376–1,645 CE",
+              "dates": "1376–1645 CE",
               "architecture": "A calibrated date from Shamakush X provides evidence of late use in the Beagle Channel region many centuries after the middle-Holocene contexts at Túnel I.",
-              "limits": "Published 574–305 cal BP sample range, converted against 1950.",
+              "limits": "One sample, 574–305 calibrated years before 1950.",
               "sources": [
                 "https://ri.conicet.gov.ar/bitstream/11336/86435/2/CONICET_Digital_Nro.8ae1c80c-4521-4789-9253-354d538c36b6_A.pdf"
               ]
             },
             {
               "name": "Puerto Harris, Dawson Island",
-              "dates": "1,890 CE",
+              "dates": "11 June 1890",
               "architecture": "Chilean authorities granted a lease for the Salesian mission on Dawson Island. Selk’nam people were later taken to the mission by force.",
-              "limits": "Documented day of the government lease decree, distinct from mission founding or closure.",
+              "limits": "Date of the government lease decree. Mission work began earlier.",
               "sources": [
                 "https://www.memoriachilena.gob.cl/602/articles-122901_recurso_2.pdf"
               ]
@@ -16520,6 +16521,18 @@
         {
           "url": "https://www.memoriachilena.gob.cl/602/w3-article-97554.html",
           "title": "Biblioteca Nacional de Chile — Misiones católicas"
+        },
+        {
+          "title": "Comunidad Indígena Yaghan de Bahía Mejillones — Declaration on Yaghan cultural heritage",
+          "url": "https://imcabodehornos.cl/jsmallfib_top/pladetur2017b.pdf#page=97"
+        },
+        {
+          "title": "Chile Ministry of National Properties — Puerto Harris Cemetery",
+          "url": "https://patrimonio.bienes.cl/patrimonio/cementerio-de-puerto-harris/"
+        },
+        {
+          "title": "Wildlife Conservation Society Chile — Hema’ny Molina on Covadonga Ona and Tierra del Fuego heritage",
+          "url": "https://programs.wcs.org/chile/Nosotros/Noticias/ID/26522/categoryId/284/Parque-Karukinka-releva-el-patrimonio-biocultural-de-Tierra-del-Fuego-en-el-Dia-Internacional-de-los-Pueblos-Indigenas.aspx"
         }
       ]
     },
