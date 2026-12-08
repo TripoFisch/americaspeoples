@@ -90,7 +90,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [El Salvador and Nicaragua: volcanic valleys and lakeshore homes](../../../sites/northern-central-america.html) · live in v0.43.63
 - [x] [Windward Islands and Barbados](../../../sites/southern-lesser-antilles.html) · live in v0.43.64
 - [x] [Trade and exchange in the Americas before 100 CE](../../../sites/world-americas-trade-before-100ce.html) · live in v0.43.65
-- [ ] [Northwest Passage: waterways, Inuit knowledge and the long search](../../../sites/northwest-passage.html)
+- [x] [Northwest Passage: waterways, Inuit knowledge and the long search](../../../sites/northwest-passage.html) · live in v0.43.66
 - [ ] [Pictographs, Petroglyphs & Painted Caves of North America](../../../sites/world-north-america-rock-art.html)
 - [ ] [Southern ocean routes: Magellan, Beagle Channel and Cape Horn](../../../sites/southern-ocean-routes.html)
 - [ ] [The children of the high Andes](../../../sites/world-andean-summit-children.html)

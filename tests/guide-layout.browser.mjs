@@ -604,6 +604,14 @@ try {
   await page.waitForURL(/#section-3$/);
   assert.match(await page.locator("#section-3").textContent(), /22 April 1848/);
 
+  await page.goto(url + "sites/world-north-america-rock-art.html");
+  const rockMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await rockMap.boundingBox()).y < 550);
+  assert.equal(await rockMap.locator("svg a").count(), 22);
+  await page.getByRole("link", { name: "Open the specimen archive" }).click();
+  await page.waitForURL(/#rock-art-gallery$/);
+  assert.match(await page.locator("#reading-0").textContent(), /14,800–13,200 or 11,300–10,500/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
