@@ -3942,10 +3942,10 @@
         "africa"
       ],
       "category": "places",
-      "title": "Aïn Boucherit",
-      "description": "Stone artifacts and butchered bones near Sétif preserve early hominin activity in northern Africa.",
-      "intro": "Two artifact-bearing horizons near Aïn Hanech in Algeria broaden the known geographic distribution of early Oldowan technology. Their animal bones preserve evidence of cutting and breaking carcasses in the Sétif region.",
-      "scope": "The map shows the Aïn Boucherit locality near Aïn Hanech and Sétif.",
+      "title": "Aïn Boucherit: two dated layers of tools and bone",
+      "description": "Explore the Oued Boucherit valley, compare the 2.44- and 1.92-million-year layers, and see photographs of the finds from Algeria.",
+      "intro": "Two layers at Aïn Boucherit preserve stone artifacts and animal bones with cut and impact marks. The lower layer is estimated at 2.44 million years old, the upper at 1.92 million years. Excavation and microscopic study show how toolmakers handled animal carcasses in early North Africa.",
+      "scope": "Aïn Boucherit on the eastern Algerian high plateaus near Sétif, including its setting within the Oued Boucherit and Aïn Hanech sequence.",
       "map": {
         "bounds": [
           5.03,
@@ -3953,7 +3953,7 @@
           5.79,
           36.56
         ],
-        "scope": "Approximate public research locality on a modern terrain map.",
+        "scope": "The terrain map locates the research area northeast of El Eulma. The published field map and section distinguish the lower and upper archaeological deposits.",
         "points": [
           {
             "id": "ain-boucherit",
@@ -3973,12 +3973,36 @@
       },
       "sections": [
         {
-          "heading": "Two episodes at one locality",
-          "paragraphs": [
+          "heading": "Compare the lower and upper levels",
+          "paragraphs": [],
+          "columns": [
+            "Archaeological level",
+            "Age estimate",
+            "Evidence"
+          ],
+          "rows": [
             {
-              "text": "Both levels yielded flaked artifacts associated with animal remains. The published age estimates place the lower level at about 2.4 million years and the upper one at about 1.9 million years, well separated within the sedimentary sequence.",
+              "cells": [
+                "AB-Lw · Lower",
+                "2.44 ± 0.14 million years",
+                "Oldowan cores and flakes. A 2023 study identified 32 cut marks on 18 fossil bones."
+              ],
               "sources": [
-                "https://pubmed.ncbi.nlm.nih.gov/30498166/"
+                "https://pubmed.ncbi.nlm.nih.gov/30498166/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220151/",
+                "https://www.sciencedirect.com/science/article/pii/S0277379121003231"
+              ]
+            },
+            {
+              "cells": [
+                "AB-Up · Upper",
+                "1.92 ± 0.05 million years",
+                "Oldowan artifacts, four bones identified with cut marks and seven with percussion damage in the same study."
+              ],
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/30498166/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220151/",
+                "https://www.sciencedirect.com/science/article/pii/S0277379121003231"
               ]
             }
           ]
@@ -3987,19 +4011,26 @@
           "heading": "How the ages were estimated",
           "paragraphs": [
             {
-              "text": "The team combined the sedimentary sequence with magnetic polarity, faunal comparisons and electron spin resonance information. The resulting ages place toolmakers in North Africa early in the known Oldowan record. The oldest level’s estimated age depends on placing it between dated stratigraphic markers.",
+              "text": "The research team combined magnetic polarity, electron spin resonance dating and fossil animals in an age-depth model. The lower level falls in the early Matuyama reversed interval and the upper near the beginning of the Olduvai normal interval. The levels are about 9 meters apart in the sediment sequence.",
               "sources": [
                 "https://pubmed.ncbi.nlm.nih.gov/30498166/",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220151/"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220151/",
+                "https://www.sciencedirect.com/science/article/pii/S0277379121003231"
               ]
             }
           ]
         },
         {
-          "heading": "Processing animal tissue",
+          "heading": "Cuts, impacts and carnivore damage",
           "paragraphs": [
             {
-              "text": "Marks on bones indicate removal of flesh and the breakage of bone for marrow. Researchers distinguished cut and percussion marks from damage made by carnivores and other processes. The assemblages preserve behavior without identifying the species of toolmaker.",
+              "text": "Microscopic observations helped the team distinguish linear grooves with internal striations from other damage. The locations of cuts include marks the researchers associate with removing flesh, skin and internal organs. Impact pits, scars and refitting bone fragments are evidence of deliberate breakage to reach marrow.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220151/"
+              ]
+            },
+            {
+              "text": "Animal carnivores also damaged the assemblages, particularly in the upper level. The authors infer that toolmakers had early access to some carcasses. The marks do not establish whether each animal was hunted or scavenged.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220151/"
               ]
@@ -4007,25 +4038,13 @@
           ]
         },
         {
-          "heading": "Site, age and evidence",
-          "paragraphs": [],
-          "columns": [
-            "Locality",
-            "Published age",
-            "Evidence",
-            "What the map shows"
-          ],
-          "rows": [
+          "heading": "Why Aïn Boucherit matters",
+          "paragraphs": [
             {
-              "cells": [
-                "Aïn Boucherit",
-                "About 2.4 and 1.9 Ma",
-                "Lower and upper archaeological horizons with Oldowan artifacts and marked bone.",
-                "The map shows the Aïn Boucherit locality near Aïn Hanech and Sétif."
-              ],
+              "text": "The finds extend the securely excavated early Oldowan record into northern Africa. The local sequence continues with younger assemblages at Aïn Hanech and El Kherba. Those layers allow a regional comparison without requiring a single route or toolmaker species.",
               "sources": [
                 "https://pubmed.ncbi.nlm.nih.gov/30498166/",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220151/"
+                "https://www.sciencedirect.com/science/article/pii/S0277379121003231"
               ]
             }
           ]
@@ -4039,6 +4058,10 @@
         {
           "title": "Cáceres et al. · Animal bone damage at Aïn Boucherit (Archaeological and Anthropological Sciences, 2023)",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220151/"
+        },
+        {
+          "title": "Duval et al. · Whole Oued Boucherit sediment sequence (2021)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0277379121003231"
         }
       ],
       "relatedGuideIds": [
@@ -4048,9 +4071,19 @@
       ],
       "referenceMaps": [
         {
-          "title": "Cáceres et al. · Animal bone damage at Aïn Boucherit (Archaeological and Anthropological Sciences, 2023)",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220151/",
-          "description": "The taphonomic study shows the site location, the two archaeological levels and examples of bone damage."
+          "title": "Field map and magnetic stratigraphy",
+          "url": "https://link.springer.com/article/10.1007/s12520-023-01783-8/figures/1",
+          "description": "Locate both excavations and see how their strata connect to Aïn Hanech."
+        },
+        {
+          "title": "Close-up photographs of cuts and percussion marks",
+          "url": "https://link.springer.com/article/10.1007/s12520-023-01783-8/figures/9",
+          "description": "The original figure shows the lower level’s cut marks and the upper level’s impact damage and refitting bone pieces."
+        },
+        {
+          "title": "Stone tools and chronology across Oued Boucherit",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0277379121003231",
+          "description": "The area-wide chronology places Aïn Boucherit alongside the younger Aïn Hanech and El Kherba assemblages."
         }
       ]
     },

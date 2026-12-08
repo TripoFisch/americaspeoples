@@ -3353,18 +3353,18 @@
       "guideIds": [
         "world-ain-boucherit"
       ],
-      "file": "ain-boucherit.jpg",
-      "width": 1200,
-      "height": 900,
-      "sha256": "045f4a40a9f5c1ab8841172346fa1940a4901745f96b1320e0d53aa096f669cc",
-      "title": "Aïn Boucherit",
-      "alt": "This is a photo of a natural site in Algeria identified by the ID",
-      "caption": "This is a photo of a natural site in Algeria identified by the ID",
-      "credit": "Tarek Benmesbah",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teghremt_N%27_Imesbahen,_Beni_Yalla,_S%C3%A9tif,_Algeria.jpg",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Teghremt_N%27_Imesbahen%2C_Beni_Yalla%2C_S%C3%A9tif%2C_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "file": "ain-boucherit-bones.png",
+      "width": 1834,
+      "height": 2740,
+      "sha256": "11e64b31abac988130c67cd9e94e8c18249de81f59504b1d761ea8a41037f7ed",
+      "title": "Animal bones from both Aïn Boucherit levels",
+      "alt": "Specimen photographs and microscope close-up of cut grooves on bones from the lower layer, with impacts and refitting fragments from the upper layer.",
+      "caption": "Cuts on animal bones from the lower layer and impact damage on specimens from the upper layer. Figure 9 from Cáceres et al. (2023).",
+      "credit": "Isabel Cáceres and colleagues, Archaeological and Anthropological Sciences",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s12520-023-01783-8/figures/9",
+      "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs12520-023-01783-8/MediaObjects/12520_2023_1783_Fig9_HTML.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "id": "media-britain-ireland-ice-age",
