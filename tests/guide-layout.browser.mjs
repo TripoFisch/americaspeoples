@@ -83,6 +83,17 @@ try {
   assert.match(await cahokiaTerrain.locator("output").textContent(), /150%/);
   assert.equal(await cahokiaKey.getByRole("link", { name: "Historic Site visitor map" }).getAttribute("href"), "https://cahokiamounds.org/map/");
 
+  await page.goto(url + "sites/mississippian-cultures.html");
+  const chronology = page.locator("#mound-chronology");
+  assert.ok((await chronology.boundingBox()).y < 500);
+  const comparisons = chronology.getByRole("navigation", { name: "Mound centers and dates" });
+  assert.equal(await comparisons.getByRole("link").count(), 3);
+  assert.equal(await comparisons.getByRole("link", { name: /Cahokia/ }).getAttribute("href"), "cahokia.html#place-map");
+  assert.match(await comparisons.getByRole("link", { name: /Emerald Mound/ }).textContent(), /1250–1600/);
+  await chronology.getByRole("link", { name: "Changing centers" }).click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2 h2").textContent(), /Changes across regions/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

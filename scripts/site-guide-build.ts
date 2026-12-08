@@ -17,6 +17,7 @@ import {buildWorldGuides} from './world-guide-build';
 import { copySite3DModels, site3DCSS, site3DHTML, validateSite3DManifest, type Site3DManifest } from './site-3d-build';
 import { guideSectionNavigation, siteGuideLayoutCSS } from './site-guide-layout';
 import { siteMapOpening, siteMapOpeningCSS } from './site-map-opening';
+import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
 
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
 /** Safe rendering for independently authored Markdown. Raw third-party research
@@ -123,6 +124,7 @@ export async function buildSiteGuides():Promise<void> {
     const rows = records.filter(r => includedIds.has(r.id));
     const maps=guide.kind==='culture'?[]:createGuideMaps(guide,records,guides);
     const opening=siteMapOpening(guide.id,maps,content.sections);
+    const chronologyOpening=siteChronologyOpening(guide.id);
     const overviews: {id:string;title:string;html:string}[]=[];
     for(const map of maps){
       const asset=terrain.maps.find(m=>m.id===map.id);
@@ -163,6 +165,7 @@ export async function buildSiteGuides():Promise<void> {
     const geographyLabel=guide.kind==='culture'?'Culture overview':guide.kind==='route'?'Routes & conditions':'Sites & architecture';
     const priorityLinks=[
       ...(chacoRoads?[{id:'roads',label:'Chacoan roads'}]:[]),
+      ...(chronologyOpening?[{id:'mound-chronology',label:'Mound center timeline'}]:[]),
       ...(opening?[{id:'place-map',label:'Place map'}]:leadMap?[{id:`site-overview-${leadMap.id}-heading`,label:chacoRoads?'Canyon terrain':'Terrain map'}]:[]),
       ...(villagePlans?[{id:'village-plans',label:'Village plans'}]:[]),
       {id:'architecture',label:geographyLabel},
@@ -196,13 +199,13 @@ export async function buildSiteGuides():Promise<void> {
     await writeFile(guide.href,shell(guide.title,`<div class="eyebrow">${esc(guide.region)} · ${guide.kind==='culture'?'CULTURE / CIVILIZATION':guide.kind==='route'?'SEA ROUTES / MARITIME HISTORY':'PLACE / COMPLEX'}</div>
       <h1>${esc(guide.title)}</h1><p class="lead">${esc(content.intro ?? guide.description)}</p>${returnBar}
       <p><a href="../#dives/${category}">Browse ${categoryLabel} deep dives</a>${movie}</p>
-      ${opening?opening.html+'\n      ':''}${guideSectionNavigation(priorityLinks,chapterLinks)}
+      ${opening?opening.html+'\n      ':''}${chronologyOpening?chronologyOpening+'\n      ':''}${guideSectionNavigation(priorityLinks,chapterLinks)}
       ${chacoRoads?roadSections:''}${villageLeads?villagePlans:''}${terrainMaps}${chacoRoads?'':surveys}${villageLeads?'':villagePlans}
       ${regionalNav}${narrative}${section3d}${chacoRoads?'':roadSections}
       <div id="architecture">${sections}</div><section id="evidence"><h2>Places, finds and events on the map</h2>${evidence||'<p>The linked scholarly sources provide background. Map entries use evidence with qualified dates and locations.</p>'}</section>
       ${crossLinks}${related}${furtherReading}
       <section id="research"><h2>Research source</h2><p><a href="reports/${esc(review.id)}.html">Research source and access status ↗</a></p><p>${review.publication==='original-source-review'?'This guide uses original publications and institutional records.':'Consensus helped locate literature for this guide. Access to its research may require an account.'}</p></section>
-      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', (villagePlans?villagePlanCSS:'')+(opening?siteMapOpeningCSS:'')));
+      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', (villagePlans?villagePlanCSS:'')+(opening?siteMapOpeningCSS:'')+(chronologyOpening?siteChronologyOpeningCSS:'')));
   }
   await buildSourceAttributions((title,body)=>shell(title,body,undefined,undefined,'#library'));
   const world=await buildWorldGuides(shell);

@@ -11,8 +11,8 @@ Review the published catalogue one guide at a time. Cahokia comes first and Mach
 1. Open the current desktop page. Check the first screen, excessive blank space, captions, navigation and the longest sections. Identify what readers most need to see or reach.
 2. Check key claims against the cited primary studies, original records or responsible institutions. Shorten repetitive copy and keep material uncertainty, competing interpretations and attributed perspectives visible.
 3. Lead with a graphic that serves the guide. Use a locator and direct links for physical places, a route map for voyages, or a timeline, figure or comparison where geography adds little. Reuse existing sourced assets, avoid invented footprints, and keep original maps easy to reach.
-4. Verify the finished guide at 1440 × 950. Open the main links, zoom controls and source maps. Check nearby entries when shared rendering changes. Commit and deploy the guide from main, then verify it live.
-5. Mark the guide complete and proceed to the next. Keep catalogue-only and movie-only entries in the queue until their published reading or viewing experience has been checked.
+4. Verify the finished guide at 1440 × 950. Open the main links, zoom controls and source maps. Check nearby entries when shared rendering changes. Keep each review individually verifiable, deploy ready changes from main, and check them live.
+5. Record each result and proceed to the next guide. Keep catalogue-only and movie-only entries in the queue until their published reading or viewing experience has been checked.
 
 Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` and the assets under `data/guide-maps/` or `data/guide-terrain/`. World guides use their entries in `data/atlases/`, the world guide builder, and their existing media manifests. Verify site openings with `node tests/guide-layout.browser.mjs` after the regular release build. Use the existing world-guide and movie browser checks where they cover the change.
 
@@ -27,7 +27,7 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 ## Next guides
 
 - [x] [Cahokia and the American Bottom](../../../sites/cahokia.html) · live in v0.43.9
-- [ ] [Machu Picchu and the Inca heartland](../../../sites/machu-picchu.html)
+- [x] [Machu Picchu and the Inca heartland](../../../sites/machu-picchu.html) · live in v0.43.10
 - [ ] [Mississippian cultures and networks](../../../sites/mississippian-cultures.html)
 - [ ] [Poverty Point](../../../sites/poverty-point.html)
 - [ ] [Hopewell earthworks](../../../sites/hopewell.html)

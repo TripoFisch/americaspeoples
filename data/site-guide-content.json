@@ -3159,14 +3159,14 @@
     },
     {
       "id": "mississippian-cultures",
-      "title": "Mississippian cultures: connected societies, not one nation",
-      "intro": "Mississippian is an archaeological label for diverse communities sharing aspects of agriculture, settlement, material culture, and ceremony across much of the eastern and southeastern United States. Cahokia was an important centre within this varied world.",
+      "title": "Mississippian cultures and networks",
+      "intro": "From the Mississippi Valley to the Southeast, Indigenous communities built mound centers, farmed and exchanged goods. Their towns rose and changed at different times, and their descendants carry these histories forward.",
       "sections": [
         {
-          "heading": "Religion and ritual",
+          "heading": "Ceremonial life",
           "paragraphs": [
             {
-              "text": "Mounds, public gathering places, mortuary deposits, and images on shell, copper, ceramics, and stone provide evidence of ceremonial life. Illinois State Museum stresses that religious ideas are reconstructed by combining archaeology with historical accounts, not read directly from objects. Shared symbols across regions suggest connections, while local differences and changing practices caution against assuming one uniform religion or an identical role for every mound.",
+              "text": "Mounds, plazas and burial deposits show how people gathered and marked important places. Images on shell, copper, clay and stone traveled between communities. Archaeologists use those objects alongside historical accounts to interpret ceremonies.",
               "sources": [
                 "https://www.museum.state.il.us/RiverWeb/landings/Ambot/prehistory/mississippian/society/pol-religion.html",
                 "https://www.nps.gov/ocmu/learn/historyculture/mississippian-culture.htm"
@@ -3176,11 +3176,12 @@
           "rows": []
         },
         {
-          "heading": "Language and identity",
+          "heading": "Movement, language and identity",
           "paragraphs": [
             {
-              "text": "The archaeological category does not identify a single language or tribe. At Cahokia, researchers infer a population drawn from different regions, likely speaking multiple languages or dialects. No securely deciphered local writing provides a citywide linguistic census. Connections with later Indigenous nations are essential historical evidence, but should not be converted into a simple one-to-one language assignment for every earlier town or ceremonial centre.",
+              "text": "Isotope studies support migration to Greater Cahokia from several regions. The languages people spoke there are unknown. Archaeological evidence and the histories of descendant nations offer different ways to trace connections.",
               "sources": [
+                "https://experts.illinois.edu/en/publications/temporal-patterns-in-diet-and-population-movement-within-greater-/",
                 "https://www.ideals.illinois.edu/items/120988/bitstreams/396823/data.pdf",
                 "https://www.nps.gov/ocmu/learn/historyculture/mississippian-culture.htm"
               ]
@@ -3189,11 +3190,12 @@
           "rows": []
         },
         {
-          "heading": "Rise, changing centres, and continuing communities",
+          "heading": "Changes across regions",
           "paragraphs": [
             {
-              "text": "Maize farming, exchange, migration, and new forms of political organization contributed to the growth of mound-centred communities, with different regional chronologies. At Ocmulgee, the Macon Plateau centre diminished by about 1200 while other Mississippian places continued; Lamar developed later nearby. Warfare, population movement, and colonial violence and disease reshaped communities at different times. The decline of a centre is not the disappearance of its descendants.",
+              "text": "The Macon Plateau town at Ocmulgee had lost its prominence by about 1200. Lamar developed nearby by about 1350, while Emerald Mound became a ceremonial center in the Lower Mississippi Valley. The Natchez people continued traditions linked to Emerald Mound into the colonial period.",
               "sources": [
+                "https://www.nps.gov/ocmu/learn/historyculture/mississippian-culture.htm",
                 "https://www.nps.gov/ocmu/learn/historyculture/upload/Accessible-Mississippian-Period.pdf",
                 "https://home.nps.gov/natr/learn/historyculture/emeraldmound.htm"
               ]
@@ -3218,6 +3220,18 @@
         {
           "url": "https://www.nps.gov/ocmu/learn/historyculture/upload/Accessible-Mississippian-Period.pdf",
           "title": "NPS — Mississippian Time Period site bulletin"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/198/",
+          "title": "UNESCO — Cahokia Mounds State Historic Site and its peak"
+        },
+        {
+          "url": "https://www.nps.gov/natr/learn/news/natchez-trace-parkway-removes-stairs-from-emerald-mound.htm",
+          "title": "National Park Service — Emerald Mound chronology"
+        },
+        {
+          "url": "https://experts.illinois.edu/en/publications/temporal-patterns-in-diet-and-population-movement-within-greater-/",
+          "title": "Hedman and colleagues — Diet and population movement in Greater Cahokia"
         },
         {
           "url": "https://home.nps.gov/natr/learn/historyculture/emeraldmound.htm",
