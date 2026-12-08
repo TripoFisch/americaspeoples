@@ -2812,13 +2812,13 @@
     {
       "id": "cahokia",
       "title": "Cahokia: earthworks and open spaces of a major Mississippian centre",
-      "intro": "Cahokia stands in the American Bottom near present-day Collinsville, Illinois. Its monumental core belonged to a wider agricultural and settlement landscape. Earthwork dimensions and mound totals are architectural evidence, not direct resident counts.",
+      "intro": "Cahokia’s builders reshaped the Mississippi floodplain into a city of earthen mounds, plazas and timber enclosures. Start at Monks Mound and the Grand Plaza, then compare how the smaller monuments were built and used.",
       "sections": [
         {
-          "heading": "Reading three parts of the centre",
+          "heading": "The city’s monumental core",
           "paragraphs": [
             {
-              "text": "UNESCO places Cahokia's greatest prominence around 1050–1150 CE within a longer Mississippian history. Mounds served different purposes: some supported buildings, others contained burials or marked important places. The present protected property, surviving mounds, and the original metropolitan landscape are different inventories. Modern reconstruction, erosion, and excavation also affect what a visitor sees today.",
+              "text": "Cahokia reached its greatest prominence around 1050–1150 CE. Residents built mounds for different purposes, from platforms for buildings to places of burial. The surviving earthworks are part of a larger medieval city.",
               "sources": [
                 "https://whc.unesco.org/en/list/198/"
               ]
@@ -2829,7 +2829,7 @@
               "name": "Monks Mound and the Grand Plaza",
               "dates": "Built and enlarged during Cahokia's Mississippian occupation; not a single construction event.",
               "architecture": "A large, multiterraced earthen platform dominates the central open-space ensemble. Its summit supported a substantial building, while the plaza created space for gathering and public activity.",
-              "limits": "Reconstructing leadership roles requires interpretation of architecture and associated evidence. The modern name refers to much later monks and is not the original Indigenous name.",
+              "limits": "The modern name comes from Trappist monks who lived nearby centuries later.",
               "sources": [
                 "https://cahokiamounds.org/wpress/wp-content/uploads/2015/09/Site-Brochure-8-13.pdf",
                 "https://whc.unesco.org/en/list/198/"
@@ -2839,7 +2839,7 @@
               "name": "Woodhenge",
               "dates": "Mississippian-period post-circle constructions, known through excavated post settings; the standing display is reconstructed.",
               "architecture": "Timber circles west of the monumental centre are interpreted in relation to seasonal solar observations. The reconstructed posts help explain a vanished wooden structure.",
-              "limits": "The modern timber is not original surviving wood. A seasonal alignment supports observation and timekeeping interpretations, but does not independently recover every associated ritual.",
+              "limits": "The solar alignments support a seasonal interpretation. The standing circle reconstructs the third known circle.",
               "sources": [
                 "https://artsandculture.google.com/asset/image-of-the-reconstructed-woodhenge-at-cahokia-mounds-cahokia-mounds-state-historic-site/IwHJ0FE1MGE6wA?hl=en"
               ]
@@ -2848,7 +2848,7 @@
               "name": "Mound 72",
               "dates": "A sequence of mortuary deposits and mound-building episodes within Cahokia's earlier monumental history.",
               "architecture": "A comparatively small ridge-topped mound covered complex burial deposits and associated objects, providing evidence of mortuary ceremony and social distinctions.",
-              "limits": "Later reanalysis revised influential interpretations of the beaded burial. Avoid repeating the older male-warrior-and-retainers narrative as settled fact; biological assessments and social identities are distinct questions.",
+              "limits": "Earlier accounts identified two central male burials. A 2016 reanalysis identified male and female pairs and proposed a different reading of the ceremony.",
               "sources": [
                 "https://cahokiamounds.org/mound/mound-72/",
                 "https://experts.illinois.edu/en/publications/paradigms-lost-reconfiguring-cahokias-mound-72-beaded-burial/"
@@ -2857,10 +2857,10 @@
           ]
         },
         {
-          "heading": "A village beneath the monumental plaza",
+          "heading": "A village beneath the Grand Plaza",
           "paragraphs": [
             {
-              "text": "The Grand Plaza was built over an inhabited landscape. Excavated domestic deposits and ceramics precede fills that reshaped the terrain into a much larger open space. These are two observations at the same place: earlier habitation and later earthmoving. Their overlapping rounded windows reflect archaeological resolution, not a contradiction that must be removed by inventing a precise turnover year.",
+              "text": "Excavators found house deposits and ceramics below the Grand Plaza. By the mid-1000s, builders had filled and leveled the ground to create a large gathering space.",
               "sources": [
                 "https://doi.org/10.1179/009346910X12707321520594"
               ]
@@ -2871,16 +2871,16 @@
               "name": "Pre-plaza habitation",
               "dates": "Merrell and Edelhardt contexts, approximately 950–1050 CE",
               "architecture": "Village deposits and ceramics survive beneath later plaza fill.",
-              "limits": "A sampled occupation context, not every household or an annual residence record.",
+              "limits": "The dates come from sampled deposits at Merrell and Edelhardt.",
               "sources": [
                 "https://doi.org/10.1179/009346910X12707321520594"
               ]
             },
             {
               "name": "Grand Plaza construction",
-              "dates": "Middle 11 th century; display 1025–1075 CE",
+              "dates": "Mid-eleventh century, approximately 1025–1075 CE.",
               "architecture": "Filling and leveling created an extensive engineered open space.",
-              "limits": "The display range is an editorial expression of “middle 11 th century,” not a probability interval.",
+              "limits": "The year range approximates the middle of the eleventh century.",
               "sources": [
                 "https://doi.org/10.1179/009346910X12707321520594"
               ]
@@ -2888,10 +2888,10 @@
           ]
         },
         {
-          "heading": "Monks Mound: separate modeled boundaries",
+          "heading": "When Monks Mound was built",
           "paragraphs": [
             {
-              "text": "A statistical reassessment proposes rapid major construction at Monks Mound. It estimates separate ranges for the beginning of the main mound, its completion, and completion of the first terrace. The ranges express uncertainty about when each event happened, rather than the duration of continuous work.",
+              "text": "Timothy Schilling’s model combines radiocarbon dates and the order of the mound layers. It places the main construction and the first terrace within separate date ranges and suggests a shorter building period than earlier interpretations.",
               "sources": [
                 "https://doi.org/10.1179/sea.2013.32.1.002"
               ]
@@ -2900,27 +2900,27 @@
           "rows": [
             {
               "name": "Main mound start",
-              "dates": "1052–1136 calCE,95.4%",
+              "dates": "1052–1136 cal CE (95.4%)",
               "architecture": "Modeled boundary before the principal mound-building effort.",
-              "limits": "Contextual dates constrain the event; this is not a directly dated basket-load of earth.",
+              "limits": "Radiocarbon dates and layer order constrain this boundary.",
               "sources": [
                 "https://doi.org/10.1179/sea.2013.32.1.002"
               ]
             },
             {
               "name": "Main mound completion",
-              "dates": "1069–1147 calCE,95.4%",
+              "dates": "1069–1147 cal CE (95.4%)",
               "architecture": "Modeled completion of the main body before the separate first-terrace boundary.",
-              "limits": "Overlapping boundary distributions do not reverse the stratigraphic order.",
+              "limits": "The model places completion before the first-terrace boundary, even though their date ranges overlap.",
               "sources": [
                 "https://doi.org/10.1179/sea.2013.32.1.002"
               ]
             },
             {
               "name": "First-terrace completion",
-              "dates": "1101–1167 calCE,95.4%",
+              "dates": "1101–1167 cal CE (95.4%)",
               "architecture": "Completion boundary for the modeled terrace phase.",
-              "limits": "The geographic anchor is mound-wide, not a mapped construction front.",
+              "limits": "The range dates the modeled end of terrace work.",
               "sources": [
                 "https://doi.org/10.1179/sea.2013.32.1.002"
               ]
@@ -2928,10 +2928,10 @@
           ]
         },
         {
-          "heading": "Different mounds preserve different histories",
+          "heading": "Three smaller mounds",
           "paragraphs": [
             {
-              "text": "The smaller mounds cannot all be assigned Monks Mound’s model. Mound 48 has a tentative single-episode interpretation, while Mound 51 preserves at least two stages above a filled borrow pit. Fox Mound is visible in the paired southern group but lacks the excavation history needed for comparable phase dating. The map therefore shows different degrees of chronological confidence.",
+              "text": "Cores from Mound 48 suggest one main building episode. At Persimmon Mound, builders added to an earlier platform above a filled borrow pit. At Fox Mound, the shape and pairing with Round Top are clearer than the construction date.",
               "sources": [
                 "https://cahokiamounds.org/mound/mound-48/",
                 "https://cahokiamounds.org/mound/mound-51/",
@@ -2942,9 +2942,9 @@
           "rows": [
             {
               "name": "Mound 48",
-              "dates": "Probably Lohmann phase,1050–1100 CE",
+              "dates": "Probably Lohmann phase, 1050–1100 CE",
               "architecture": "Coring suggests one main construction episode.",
-              "limits": "“Probably” is retained; the phase window is not a measured construction duration.",
+              "limits": "Coring suggests this phase, with some uncertainty.",
               "sources": [
                 "https://cahokiamounds.org/mound/mound-48/",
                 "https://doi.org/10.1179/009346910X12707321520594"
@@ -2954,7 +2954,7 @@
               "name": "Mound 51 / Persimmon Mound",
               "dates": "Broad urban context 1050–1400 CE",
               "architecture": "Two or more stages, fire features and an underlying filled borrow pit.",
-              "limits": "The individual stages remain undated in the inspected source.",
+              "limits": "The individual building stages remain undated.",
               "sources": [
                 "https://cahokiamounds.org/mound/mound-51/"
               ]
@@ -2963,7 +2963,7 @@
               "name": "Mound 60 / Fox Mound",
               "dates": "Broad urban context 1050–1400 CE",
               "architecture": "Rectangular platform paired with conical Round Top at the southern plaza edge.",
-              "limits": "Form and pairing are better established than exact date or function.",
+              "limits": "The mound’s exact date and use are uncertain.",
               "sources": [
                 "https://cahokiamounds.org/mound/mound-60/"
               ]
@@ -2971,10 +2971,10 @@
           ]
         },
         {
-          "heading": "Timber monuments and an enclosure rebuilt",
+          "heading": "Woodhenge and the palisade",
           "paragraphs": [
             {
-              "text": "Woodhenge and the stockade make vanished wooden architecture visible through post settings and reconstruction. The official brochure assigns the timber-circle sequence to 1100–1200 and the four enclosures to 1175–1275. Both are broad sequences. They show repeated work, but they do not supply an exact construction year for every post or prove an annual threat of attack.",
+              "text": "Excavated post holes record repeated rebuilding. The state site’s brochure dates the Woodhenge sequence to 1100–1200 and four palisades to 1175–1275. The structures visitors see today are reconstructions.",
               "sources": [
                 "https://cahokiamounds.org/wp-content/uploads/2015/09/Site-Brochure-8-13.pdf"
               ]
@@ -2985,16 +2985,16 @@
               "name": "Woodhenge circles",
               "dates": "Official brochure sequence 1100–1200 CE",
               "architecture": "Partly excavated post circles; the standing display reconstructs the third circle.",
-              "limits": "Older institutional date ranges differ. The map labels the public area, not original surviving posts.",
+              "limits": "Older published date ranges differ.",
               "sources": [
                 "https://cahokiamounds.org/wp-content/uploads/2015/09/Site-Brochure-8-13.pdf"
               ]
             },
             {
               "name": "Stockade / palisade",
-              "dates": "Four constructions,1175–1275 CE",
+              "dates": "Four constructions, 1175–1275 CE",
               "architecture": "Successive log enclosures defined the central precinct.",
-              "limits": "The point is a southern public reconstruction; no battle or named attacker is inferred.",
+              "limits": "The marker shows the reconstructed southern section.",
               "sources": [
                 "https://cahokiamounds.org/wp-content/uploads/2015/09/Site-Brochure-8-13.pdf"
               ]
@@ -3002,10 +3002,10 @@
           ]
         },
         {
-          "heading": "Mound 34: activity before and after a platform",
+          "heading": "Buildings and copper working at Mound 34",
           "paragraphs": [
             {
-              "text": "East of Monks Mound, the Ramey Plaza group adds a different local sequence. Mound 34 covers earlier structures, some placed around 1200, and evidence of copper working. The research account then distinguishes an initial platform, a larger mound and adjoining terraces. Burning at a summit building is an observation; its cause cannot be read directly from the burned material.",
+              "text": "East of Monks Mound, buildings and copper working preceded the platform at Mound 34. Builders later enlarged the mound and added terraces. Excavators also found evidence that a summit building burned.",
               "sources": [
                 "https://cahokiamounds.org/mound/mound-34/"
               ]
@@ -3016,16 +3016,16 @@
               "name": "Premound buildings and working area",
               "dates": "Some buildings about 1200 CE; display 1150–1250",
               "architecture": "Wall-trench structures and copper-working evidence precede the mound.",
-              "limits": "The rounded window is not an excavator’s confidence interval or a lifetime for every building.",
+              "limits": "The survey dates some of the buildings to around 1200.",
               "sources": [
                 "https://cahokiamounds.org/mound/mound-34/"
               ]
             },
             {
               "name": "Platform and terrace construction",
-              "dates": "Broad post 1200 urban context, not a direct date",
+              "dates": "After about 1200 CE, broadly dated",
               "architecture": "Successive platform work, terrace additions and a summit building.",
-              "limits": "The outer 1400 limit is contextual; individual stages remain unresolved.",
+              "limits": "The dates of the separate mound stages are unresolved.",
               "sources": [
                 "https://cahokiamounds.org/mound/mound-34/"
               ]
@@ -3033,17 +3033,17 @@
           ]
         },
         {
-          "heading": "After the medieval city, Indigenous histories continue",
+          "heading": "Indigenous histories after the city",
           "paragraphs": [
             {
-              "text": "The River L’Abbe mission was established on Monks Mound’s first terrace in 1735 and operated until 1752. It belongs to Cahokia people of the Illinois Confederation and French mission history, centuries after the main urban phase. Regional evidence also rejects an equation between urban decline and an empty landscape. The Peoria Tribe continues Illinois community histories; the Osage Nation’s account connects ancestral heritage and continuing responsibilities to the mound landscapes around St. Louis.",
+              "text": "The River L’Abbe mission operated on Monks Mound’s first terrace from 1735 to 1752. It was part of the history of the Cahokia people of the Illinois Confederation and French missionaries, centuries after the city’s monumental phase.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2019.103",
                 "https://www.osageculture.com/culture/geography/sugarloaf-mound"
               ]
             },
             {
-              "text": "Mound building linked diverse Mississippian communities across different towns and centuries. These archaeological traditions belong within longer Indigenous histories. Living tribal connections to ancestral landscapes continue beyond the periods when particular monumental centers flourished.",
+              "text": "The Peoria Tribe carries forward Illinois Confederation histories. The Osage Nation describes its own ancestral ties and responsibilities to the mound landscapes around St. Louis.",
               "sources": [
                 "https://www.osageculture.com/culture/geography/sugarloaf-mound"
               ]
@@ -3054,7 +3054,7 @@
               "name": "River L’Abbe mission",
               "dates": "1735–1752 CE",
               "architecture": "A later mission on the first terrace of Monks Mound.",
-              "limits": "Reuse the existing mission record with a refined mound location; do not duplicate it as an ancient construction phase.",
+              "limits": "The mission dates describe the later use of the terrace.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2019.103"
               ]

@@ -56,6 +56,24 @@ try {
     }
   }
 
+  await page.goto(url + "sites/cahokia.html");
+  const cahokiaMap = page.locator("#place-map .guide-place-terrain");
+  const cahokiaKey = page.getByRole("navigation", { name: "Places and maps" });
+  await cahokiaMap.locator("img").evaluate(img => img.decode());
+  const cahokiaMapBox = await cahokiaMap.boundingBox();
+  const cahokiaKeyBox = await cahokiaKey.boundingBox();
+  assert.ok(cahokiaMapBox.y < 500 && cahokiaMapBox.x + cahokiaMapBox.width <= cahokiaKeyBox.x);
+  assert.equal(await cahokiaMap.getByRole("link").count(), 6);
+  await cahokiaMap.getByRole("link", { name: "Grand Plaza", exact: true }).click();
+  await page.waitForURL(/#place-grand-plaza$/);
+  assert.equal(await page.locator("#place-grand-plaza th").textContent(), "Grand Plaza construction");
+  await cahokiaKey.getByRole("link", { name: "Detailed terrain maps" }).click();
+  await page.waitForURL(/#terrain-maps$/);
+  const cahokiaTerrain = page.locator("#terrain-maps [data-map-viewer]").first();
+  await cahokiaTerrain.getByRole("button", { name: "Zoom into map" }).click();
+  assert.match(await cahokiaTerrain.locator("output").textContent(), /150%/);
+  assert.equal(await cahokiaKey.getByRole("link", { name: "Historic Site visitor map" }).getAttribute("href"), "https://cahokiamounds.org/map/");
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

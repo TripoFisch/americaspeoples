@@ -109,6 +109,28 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'#section-4',label:'Forced removal and return'},
     ],
   },
+  cahokia: {
+    title: 'Mounds, plazas and timber circles',
+    terrainAlt: 'Modern shaded relief of Cahokia’s central earthworks',
+    caption: 'Monks Mound rises north of the Grand Plaza. Woodhenge lies to the west, Mound 34 to the northeast, and Fox Mound at the plaza’s southern edge. The stockade marker locates the public reconstruction.',
+    groups: [
+      {heading:'Monumental center',tone:'green',places:[
+        {id:'monks-mound',name:'Monks Mound',record:'g20-cah-monks-start',section:2,row:null},
+        {id:'grand-plaza',name:'Grand Plaza',record:'g20-cah-plaza-construction',section:1,row:'Grand Plaza construction'},
+        {id:'fox-mound',name:'Fox Mound',record:'g20-cah-mound60',section:3,row:'Mound 60 / Fox Mound',offset:[-16,-5]},
+        {id:'stockade',name:'Stockade',record:'g20-cah-stockades',section:4,row:'Stockade / palisade',offset:[17,3]},
+      ]},
+      {heading:'West and northeast of the plaza',tone:'rust',places:[
+        {id:'woodhenge',name:'Woodhenge',record:'g20-cah-woodhenge',section:4,row:'Woodhenge circles'},
+        {id:'mound-34',name:'Mound 34',record:'g20-cah-mound34-platform',section:5,row:null},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'https://cahokiamounds.org/map/',label:'Historic Site visitor map ↗'},
+      {href:'https://doi.org/10.3390/land12020342',label:'Lidar and the American Bottom ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(
