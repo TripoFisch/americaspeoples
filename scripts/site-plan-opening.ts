@@ -17,6 +17,22 @@ const plans = {
       {label:'Ornament making',href:'#section-2'},
     ],
   },
+  casarabe: {
+    mediaId: 'casarabe-causeways-plan',
+    title: 'How causeways reach Landívar and Cotoca',
+    places: [
+      {label:'Landívar (left)',x:32.1,y:52.5,href:'#landivar'},
+      {label:'Cotoca (right)',x:82.6,y:52.3,href:'#cotoca'},
+    ],
+    rowIds: [['0-0','cotoca'],['0-1','landivar']],
+    links: [
+      {label:'Cotoca lidar and sections ↗',href:'https://www.nature.com/articles/s41586-022-04780-4/figures/2'},
+      {label:'Original comparison ↗',href:'https://www.nature.com/articles/s41586-022-04780-4/figures/3'},
+      {label:'Canals and farm ponds',href:'#section-1'},
+      {label:'Settlement network',href:'#section-2'},
+      {label:'Regional terrain map',href:'#terrain-maps'},
+    ],
+  },
 } as const;
 
 export function sitePlanOpeningMediaId(id:string):string|undefined {
@@ -44,5 +60,5 @@ export function sitePlanOpening(id:string,media:GuideMedia):{html:string;rowIds:
       </nav>
     </div>
   </section>`;
-  return {html,rowIds:new Map()};
+  return {html,rowIds:'rowIds' in plan?new Map<string,string>(plan.rowIds):new Map()};
 }

@@ -2,6 +2,31 @@
   "version": 1,
   "images": [
     {
+      "id": "casarabe-causeways-plan",
+      "role": "site-plan",
+      "file": "casarabe-enclosures-and-causeways.png",
+      "title": "Landívar and Cotoca, Prümers et al. figure 3",
+      "creator": "Heiko Prümers, Carla Jaimes Betancourt, José Iriarte, Mark Robinson and Martin Schaich",
+      "creatorUrl": "https://www.nature.com/articles/s41586-022-04780-4",
+      "sourcePage": "https://www.nature.com/articles/s41586-022-04780-4/figures/3",
+      "sourceUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-022-04780-4/MediaObjects/41586_2022_4780_Fig3_HTML.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "Figure 3 of Prümers et al., Nature 606 (2022). The article’s CC BY 4.0 license covers figures without separate rights notices. Figure 3 identifies the TanDEM-X terrain layer and carries no separate rights notice.",
+      "width": 1416,
+      "height": 804,
+      "guideIds": [
+        "casarabe"
+      ],
+      "alt": "Two research maps at the same scale. On the left, red causeways and nested enclosures surround Landívar. On the right, causeways extend around Cotoca toward the wetlands and lake.",
+      "caption": "Landívar is left and Cotoca right. Red lines mark enclosures and causeways, shown at the same scale. Base terrain uses TanDEM-X elevation data.",
+      "checkedAt": "2026-12-08",
+      "changes": "Publisher figure reproduced as supplied. The guide overlays two numbered navigation markers.",
+      "projectLicenseApplies": false,
+      "bytes": 1234728,
+      "sha256": "7a1059a9f1a2f125918ea36018a6865e37f44cdb12710fb58a4a16b9f0ed7e32"
+    },
+    {
       "id": "pueblo-bonito-nps-plan",
       "role": "site-plan",
       "file": "pueblo-bonito-nps-plan.png",

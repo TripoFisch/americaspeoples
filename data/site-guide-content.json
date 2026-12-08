@@ -6765,13 +6765,13 @@
     {
       "id": "casarabe",
       "title": "Casarabe urban landscapes",
-      "intro": "Look at individual centers and engineered landscapes, separating dated construction, regional models and later agricultural evidence.",
+      "intro": "In Bolivia’s seasonally flooded Llanos de Mojos, raised platforms, straight causeways and canals connect a landscape of towns and smaller settlements. Compare the maps of Landívar and Cotoca, then follow the evidence for how people built and farmed.",
       "sections": [
         {
-          "heading": "Five centers with different evidence",
+          "heading": "Five settlements, five kinds of evidence",
           "paragraphs": [
             {
-              "text": "Cotoca and Landívar are major centers, while Cerrito, Santa María and Salvatierra show other scales and configurations of the same broad architectural tradition. Lidar identifies elevated platforms, enclosures and connections; excavation at Salvatierra supplies stratigraphy and dated samples. Combining these approaches reveals a connected landscape without making every mapped structure contemporary.",
+              "text": "Airborne lidar maps the mounds, embankments and long raised causeways around Cotoca and Landívar. Cerrito and Santa María show how smaller centers fit into that landscape. Excavations at Salvatierra document successive building phases and provide dated samples.",
               "sources": [
                 "https://www.nature.com/articles/s41586-022-04780-4"
               ]
@@ -6782,7 +6782,7 @@
               "name": "Cotoca",
               "dates": "Regional association approximately 500–1400 CE",
               "architecture": "Large raised core, U-shaped and other platforms, multiple enclosures and causeways.",
-              "limits": "No directly dated sequence for every enclosure; approximately 147 ha is enclosed area.",
+              "limits": "The outer enclosure covers about 147 hectares. Individual banks lack a full sequence of construction dates.",
               "sources": [
                 "https://www.nature.com/articles/s41586-022-04780-4"
               ]
@@ -6791,7 +6791,7 @@
               "name": "Landívar",
               "dates": "Regional association approximately 500–1400 CE",
               "architecture": "Platforms beside a former channel, three enclosing circuits and raised approaches.",
-              "limits": "315 ha outer enclosure does not measure dense housing or population.",
+              "limits": "The outer enclosure covers about 315 hectares. How many people lived within it remains uncertain.",
               "sources": [
                 "https://www.nature.com/articles/s41586-022-04780-4"
               ]
@@ -6800,7 +6800,7 @@
               "name": "Cerrito",
               "dates": "Regional association approximately 500–1400 CE",
               "architecture": "Raised platform core, substantial structures, enclosure and connected causeways.",
-              "limits": "Individual construction phases remain undated in this source.",
+              "limits": "Individual building phases remain undated in the lidar study.",
               "sources": [
                 "https://www.nature.com/articles/s41586-022-04780-4"
               ]
@@ -6809,7 +6809,7 @@
               "name": "Santa María",
               "dates": "Regional association approximately 500–1400 CE",
               "architecture": "Platforms, dams, reservoirs and enclosing earthwork.",
-              "limits": "Do not confuse its reservoirs with Pond 690 in the separate farming study.",
+              "limits": "Its ponds belong to the settlement’s own water system. The farming study sampled other ponds.",
               "sources": [
                 "https://www.nature.com/articles/s41586-022-04780-4"
               ]
@@ -6818,7 +6818,7 @@
               "name": "Salvatierra",
               "dates": "Selected Phase 1 sample 495–591; Phase 5 sample 1081–1158 CE, modeled 95.4%",
               "architecture": "Excavated deposits within an architectural complex with platforms and water storage.",
-              "limits": "Sample dates do not individually date all buildings or demonstrate uninterrupted occupation.",
+              "limits": "The two modeled charcoal ranges each report 95.4% probability. Their relationship to the dates of individual buildings depends on the excavated context.",
               "sources": [
                 "https://www.nature.com/articles/s41586-022-04780-4"
               ]
@@ -6826,35 +6826,36 @@
           ]
         },
         {
-          "heading": "Seasonal water and agricultural work",
+          "heading": "Draining fields and storing water",
           "paragraphs": [
             {
-              "text": "Water could be both an excess and a scarce resource. Canals could drain savannah soils in wet months, while reservoirs and farm ponds retained water through drier periods. Santa María’s arrangements provide a named architectural example of water management; the separately sampled agricultural ponds address a different scale of evidence. The purposes of every canal and basin should not be treated as identical.",
+              "text": "Canals drained excess water during the rainy season, while farm ponds held water during the dry months. At Santa María, archaeologists mapped channels from an old river course to a pond outside the enclosure. The farm ponds in the 2025 cultivation study were sampled elsewhere.",
               "sources": [
                 "https://www.nature.com/articles/s41586-022-04780-4",
                 "https://www.nature.com/articles/s41586-024-08473-y"
               ]
             },
             {
-              "text": "The 2025 study examined 178 phytolith samples from eighteen profiles. Maize dominates the sampled agricultural evidence, but the body of the paper also reports Cucurbita in two adjacent pond samples and a Manihot pollen grain. The proposed seasonal farming system and possibility of multiple harvests do not establish that all regional food consumption was maize, nor that every household followed one uniform strategy.",
+              "text": "Maize dominates the microbotanical evidence from sampled fields and ponds. The study also reports squash-family remains in two pond samples and a grain of Manihot pollen. The authors propose year-round maize cultivation. Separate isotope work at Salvatierra and Mendoza found maize was important in diets, with its contribution varying over time.",
               "sources": [
-                "https://www.nature.com/articles/s41586-024-08473-y"
+                "https://www.nature.com/articles/s41586-024-08473-y",
+                "https://www.nature.com/articles/s41562-024-02070-9"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Networks, enclosures and political uncertainty",
+          "heading": "Causeways and settlement size",
           "paragraphs": [
             {
-              "text": "Causeways connect some known centers and branch through an engineered landscape. Gaps and platforms near enclosure crossings have been interpreted as restricted access, while some enclosure forms may have had defensive roles. These are functional hypotheses from architecture, not documentation of named wars, armies or boundaries. Other causeways have no identified destination, leaving their daily or ceremonial uses unresolved.",
+              "text": "The large centers had earthen platforms, tall mounds and concentric enclosures. Straight raised causeways crossed the plains, and platforms at some entrances could have helped control access.",
               "sources": [
                 "https://www.nature.com/articles/s41586-022-04780-4"
               ]
             },
             {
-              "text": "The study proposes a settlement hierarchy with several tiers and describes low-density urbanism: monumental centers embedded within a broad modified landscape. That interpretation does not supply a precise population or prove one centralized state. Smaller unmounded settlements may be less visible in lidar, so the mapped hierarchy is also shaped by what the method can detect.",
+              "text": "The lidar study proposes four tiers of settlement, from the largest centers down to much smaller mounds. Its term low-density urbanism refers to monumental centers linked to dispersed settlements and farmland. Communities that left little earthwork are harder to see from the air.",
               "sources": [
                 "https://www.nature.com/articles/s41586-022-04780-4"
               ]
@@ -6863,16 +6864,16 @@
           "rows": []
         },
         {
-          "heading": "Radiocarbon, landforms and later activity",
+          "heading": "Dated deposits and later farming",
           "paragraphs": [
             {
-              "text": "The regional 500–1400 CE horizon comes from dated excavations and archaeological comparisons. At Salvatierra, the selected Phase 1 and Phase 5 contexts are modeled charcoal likelihoods within a stratigraphic sequence. A charcoal age is not automatically the date when a platform was raised, and early samples beneath buildings can represent natural activity or earlier use rather than the Casarabe construction itself.",
+              "text": "The broad Casarabe horizon is roughly 500–1400 CE. At Salvatierra, a modeled charcoal sample from Phase 1 falls in 495–591 CE and another from Phase 5 falls in 1081–1158 CE. These samples date material in excavated layers. Other construction phases require their own dates.",
               "sources": [
                 "https://www.nature.com/articles/s41586-022-04780-4"
               ]
             },
             {
-              "text": "Pond 690’s approximately 1250–1550 calendar CE sequence was modeled from sediment dates. It extends later than the broad urban-system horizon and is retained as its own observation. The result cannot extend the occupation of every town to 1550 or establish the cultural identity of every later pond user. Sampled forest profiles likewise leave other woodland uses possible even where cultivation and fire were not detected.",
+              "text": "Sediment from Pond 690 gives an estimated sequence of about 1250–1550 CE. It extends beyond the usual end of the Casarabe horizon and records a later history at one agricultural feature.",
               "sources": [
                 "https://www.nature.com/articles/s41586-024-08473-y"
               ]
@@ -6895,6 +6896,10 @@
         {
           "url": "https://ddd.uab.cat/pub/artpub/2025/5a30fb088904/Maize_monoculture_supported_pre-Columbian_urbanism_in_southwestern_Amazonia.pdf",
           "title": "Lombardo et al. 2025 — Maize monoculture supported pre-Columbian urbanism in southwestern Amazonia; institutional full text"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41562-024-02070-9",
+          "title": "Hermenegildo et al. — Stable isotope evidence for pre-colonial maize agriculture and animal management in the Bolivian Amazon"
         }
       ]
     },

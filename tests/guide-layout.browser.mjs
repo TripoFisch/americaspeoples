@@ -316,6 +316,14 @@ try {
   await page.waitForURL(/#section-5$/);
   assert.match(await page.locator("#section-5").textContent(), /flooding in 1930/);
 
+  await page.goto(url + "sites/casarabe.html");
+  const casarabeMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await casarabeMap.boundingBox()).y < 500);
+  assert.equal(await casarabeMap.getByRole("link").count(), 2);
+  await casarabeMap.getByRole("link", { name: "Landívar (left)", exact: true }).click();
+  await page.waitForURL(/#landivar$/);
+  assert.match(await page.locator("#landivar").textContent(), /315 hectares/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

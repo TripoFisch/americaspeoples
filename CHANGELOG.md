@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.31 — December 8, 2026
+
+Brings the published Casarabe causeway maps to the opening and updates the farming and chronology chapters.
+
 ## 0.43.30 — December 8, 2026
 
 Maps twelve Canadian Shield places and tightens its accounts of camps, trade, treaties and displacement.

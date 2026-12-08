@@ -54,7 +54,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Caddo communities and inland Louisiana](../../../sites/northern-inland-louisiana.html) · live in v0.43.27
 - [x] [Calakmul](../../../sites/calakmul.html) · live in v0.43.28
 - [x] [Canada: many histories, one shared map](../../../sites/canada.html) · live in v0.43.29
-- [ ] [Canadian Shield — camps, waterways and inland communities](../../../sites/canada-shield.html)
+- [x] [Canadian Shield — camps, waterways and inland communities](../../../sites/canada-shield.html) · live in v0.43.30
 - [ ] [Casarabe urban landscapes](../../../sites/casarabe.html)
 - [ ] [Castle Rock Pueblo](../../../sites/castle-rock.html)
 - [ ] [Chaluka and Nikolski](../../../sites/chaluka-nikolski.html)
