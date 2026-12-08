@@ -303,6 +303,33 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.apiai.org/departments/cultural-heritage-department/culture-history/history/',label:'Unangax̂ history from APIA ↗'},
     ],
   },
+  'canada-arctic': {
+    title: 'Places from Lake Hazen to Hudson Bay',
+    terrainAlt: 'Regional relief of Arctic Canada, with Ellesmere Island to the north, Victoria Island to the west, Baffin Island to the east and Hudson Bay to the south',
+    verticalCrop: [.06,.94],
+    caption: 'The numbered places link to accounts of early settlement, Inuit hunting and housing, commercial whaling, and the arrival of Canadian posts and courts. Archaeological markers locate the wider site areas.',
+    groups: [
+      {heading:'High Arctic',tone:'blue',places:[
+        {id:'hazen',name:'Lake Hazen',record:'canada-rivendell-hazen',section:0,row:null},
+        {id:'somerset',name:'Somerset Island',record:'north-somerset',section:0,row:null},
+      ]},
+      {heading:'Western Arctic',tone:'green',places:[
+        {id:'iqaluktuuq',name:'Iqaluktuuq region',record:'iqaluktuuq-late-dorset',section:0,row:null},
+        {id:'kugluk',name:'Kugluk',record:'canada-kugluk-1771',section:1,row:null},
+      ]},
+      {heading:'Baffin Island and Hudson Bay',tone:'rust',places:[
+        {id:'mittimatalik',name:'Mittimatalik',record:'canada-pond-inlet-trial-1923',section:3,row:null},
+        {id:'cumberland-sound',name:'Cumberland Sound',record:'canada-kekerten-buildings-1857',section:2,row:null,offset:[14,-6]},
+        {id:'qaummaarviit',name:'Qaummaarviit',record:'canada-qaummaarviit-houses',section:1,row:null,offset:[-12,4]},
+        {id:'arviat',name:'Arviat',record:'canada-arviat-post-1921',section:3,row:null},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed regional terrain'},
+      {href:'https://nunavutparks.com/nunavut_parks/qaummaarviit-territorial-park/',label:'Qaummaarviit’s restored houses ↗'},
+      {href:'https://www.qtcommission.ca/sites/default/files/community/community_histories_pond_inlet.pdf#page=17',label:'Mittimatalik community history ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

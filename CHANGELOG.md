@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.23 — December 8, 2026
+
+Adds an opening map for Arctic Canada and tightens the histories of local settlement, hunting, whaling and Canadian institutions.
+
 ## 0.43.22 — December 8, 2026
 
 Moves the Amaknak Bridge house diagram to the opening and clarifies the rebuilding sequence, hearths and dates.

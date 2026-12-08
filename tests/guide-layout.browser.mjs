@@ -241,6 +241,17 @@ try {
   await page.waitForURL(/#section-3$/);
   assert.match(await page.locator("#section-3").textContent(), /1950–1620.*1280–820/);
 
+  await page.goto(url + "sites/canada-arctic.html");
+  const arcticMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await arcticMap.boundingBox()).y < 500);
+  assert.equal(await arcticMap.getByRole("link").count(), 8);
+  await arcticMap.getByRole("link", { name: "Iqaluktuuq region" }).click();
+  await page.waitForURL(/#section-0$/);
+  assert.match(await page.locator("#section-0").textContent(), /after 1300.*overlap/);
+  await arcticMap.getByRole("link", { name: "Mittimatalik" }).click();
+  await page.waitForURL(/#section-3$/);
+  assert.match(await page.locator("#section-3").textContent(), /Nuqallaq.*ten-year/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

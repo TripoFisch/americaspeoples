@@ -11700,21 +11700,21 @@
     },
     {
       "id": "canada-arctic",
-      "title": "Arctic Canada: houses, hunting and encounters with the state",
-      "intro": "Local archaeological sequences, Inuit dwellings, whaling labour, trade and colonial institutions through 1934.",
+      "title": "Arctic Canada",
+      "intro": "Explore Inuit houses, hunting grounds, and whaling stations from Lake Hazen to Hudson Bay. The guide follows each place’s history through the arrival of trading posts and Canadian institutions, ending in 1934.",
       "sections": [
         {
-          "heading": "Different Arctic histories in particular places",
+          "heading": "Early settlements at Lake Hazen and farther south",
           "paragraphs": [
             {
-              "text": "Northern Ellesmere Island has a history of repeated, sometimes widely separated uses. At Rivendell near Lake Hazen, Parks Canada describes occupation about 1050–950 BCE associated with the transition between Independence I and Independence II assemblages. These are archaeological classifications, useful for comparing objects and structures rather than identifying a modern nation. Lake Hazen’s basin also mattered to later Inuit and Inughuit hunters and fishers. Keeping the local observations separate prevents the long regional sequence from becoming a fictional story of continuous settlement or one people simply replacing another everywhere at once.",
+              "text": "At Lake Hazen on Ellesmere Island, Parks Canada dates occupation at Rivendell to about 1050–950 BCE. Tools and other remains show a transition between what archaeologists call Independence I and II. Inuit and Inughuit later hunted and fished in the same basin.",
               "sources": [
                 "https://parks.canada.ca/pn-np/nu/quttinirpaaq/info/plan/gestion-management-2009",
                 "https://www.parks.canada.ca/pn-np/nu/quttinirpaaq/info/plan/gestion-management-2023"
               ]
             },
             {
-              "text": "Iqaluktuuq on Victoria Island brings the chronology forward to Late Dorset evidence after 1300 CE. That finding matters because the timing of Dorset and Thule Inuit histories varies by region, and possible encounters remain subjects of research. Somerset Island’s Thule whaling landscape offers a different form of evidence: houses incorporating bowhead bones and environmental effects around settlements. These places show how archaeology can identify local activities without turning the disappearance of a named material tradition into an unsupported claim about massacre or the fate of every individual.",
+              "text": "Radiocarbon dates from three sites in the Iqaluktuuq region show Late Dorset occupation after 1300 CE. The dates overlap with Thule Inuit settlement in neighbouring regions. The evidence leaves direct encounters open. On Somerset Island, Thule Inuit built winter houses with bowhead bones, and traces of whaling remain in nearby pond sediments.",
               "sources": [
                 "https://www.cambridge.org/core/journals/american-antiquity/article/abs/radiocarbon-evidence-for-fourteenthcentury-dorset-occupation-in-the-eastern-north-american-arctic/FD0F16331937B43B60CF3BE3BC7DF6B7",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC341790/"
@@ -11724,17 +11724,17 @@
           "rows": []
         },
         {
-          "heading": "Houses, hunting grounds and a violent encounter",
+          "heading": "Houses at Qaummaarviit and fishing at Kugluk",
           "paragraphs": [
             {
-              "text": "Near present-day Iqaluit, Qaummaarviit preserves qarmait, tent rings, caches and many kinds of tools. Nunavut Parks describes whale-bone frameworks covered with skins, snow around winter dwellings and warmth from qulliit, the lamps that made indoor life possible. The field-project account places activity from around 1200 CE into the nineteenth century. The houses belonged to a useful hunting setting, near seals on the ice and caribou on the mainland. Some visible structures are restored, so their educational appearance must be distinguished from the archaeological evidence beneath and around them.",
+              "text": "At Qaummaarviit in Frobisher Bay, Inuit built qarmait with whale-bone frames and skin covers. Snow blocks sheltered the houses in winter. Oil lamps called qulliit provided heat and light. Nunavut Parks has restored houses there, alongside surviving tent rings and food caches.",
               "sources": [
                 "https://nunavutparks.com/nunavut_parks/qaummaarviit-territorial-park/",
                 "https://wildarchaeology.com/language-selection-front-page/home-en/s2-episodes-selection/episode-213-en/"
               ]
             },
             {
-              "text": "At Kugluk on the lower Coppermine River, Inuit people fished at the rapids long before the place acquired the English name Bloody Falls. In 1771, Dene companions of Samuel Hearne attacked an Inuit fishing camp there. Hearne’s account and later heritage interpretation document this violent encounter, but it should not stand for all relations between the peoples of the region. The community’s preference for the name Kugluk restores attention to the place itself: fishing, travel and continuing Inuit significance, alongside the remembered violence.",
+              "text": "Inuit fished at the Kugluk rapids on the lower Coppermine River. In 1771, Dene travelling with Samuel Hearne attacked an Inuit fishing camp there. Nunavut Parks uses the name Kugluk and describes the site’s importance for fishing, travel and community history.",
               "sources": [
                 "https://nunavutparks.com/nunavut_parks/kugluk-territorial-park/",
                 "https://nunavutparks.com/wp-content/uploads/2021/09/20220128-MasterPlanKugluk_2022-edit-Final.pdf"
@@ -11744,17 +11744,17 @@
           "rows": []
         },
         {
-          "heading": "Whaling stations and religious encounters",
+          "heading": "Whaling and missions in Cumberland Sound",
           "paragraphs": [
             {
-              "text": "Cumberland Sound became a meeting place between Inuit and commercial whalers. At Qikiqtan, called Kekerten by outsiders, visiting ships began wintering before buildings were added in 1857. Inuit knowledge of whales, waters, clothing and provisioning made the station’s work possible. Surviving foundations and equipment connect the global demand for whale products with labour carried out at this particular island. Commercial whaling brought new materials and relationships, but it neither invented Inuit whaling nor made Inuit expertise a minor addition to an otherwise self-sufficient foreign industry.",
+              "text": "Whaling ships began wintering at Qikiqtan in 1852, and permanent buildings followed in 1857. Inuit hunted bowhead whales and supplied skills, clothing and food. Tent rings, tools and whaling equipment record decades of work at the station.",
               "sources": [
                 "https://nunavutparks.com/nunavut_parks/qikiqtan-territorial-park/",
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=330"
               ]
             },
             {
-              "text": "Across Cumberland Sound, Uumanarjuaq / Blacklead Island acquired an Anglican mission when Edmund James Peck and Joseph Parker arrived in 1894. A sealskin church brought a new religious institution into an existing whaling setting, using locally familiar materials. Missionary work, translation and Inuit responses unfolded over years; arrival does not date the conversion of a whole population. Read beside Qikiqtan, the mission shows how trade and religion could share the same maritime connections while posing different choices and pressures for people living around the sound.",
+              "text": "Edmund James Peck and Joseph Parker arrived on Uumanarjuaq, also called Blacklead Island, in 1894. They established an Anglican mission in the existing whaling settlement and held services in a sealskin church.",
               "sources": [
                 "https://www.biographi.ca/en/bio/peck_edmund_james_15E.html",
                 "https://nunavutparks.com/nunavut_parks/qikiqtan-territorial-park/"
@@ -11764,16 +11764,16 @@
           "rows": []
         },
         {
-          "heading": "Trading posts, trials and Canadian authority",
+          "heading": "Trade, policing and a trial",
           "paragraphs": [
             {
-              "text": "Arviat’s permanent Hudson’s Bay Company post dates to 1921, following earlier seasonal exchange. The hamlet’s history emphasizes Paallirmiut skill as traders moving between inland and coastal worlds, obtaining goods and joining marine hunting with commerce. The post therefore represents a change in the location and permanence of an institution, rather than the founding of Inuit life in the region. Families’ movements cannot be inferred from the presence of a store alone. Later settlement policies and forced relocations require a separate history beyond this guide’s 1934 endpoint.",
+              "text": "Arviat’s permanent Hudson’s Bay Company post opened in 1921 after years of seasonal exchange. The hamlet’s history describes Paallirmiut traders moving between inland and coastal communities and combining trade with hunting.",
               "sources": [
                 "https://www.arviat.ca/visitors/history-of-arviat"
               ]
             },
             {
-              "text": "At Mittimatalik / Pond Inlet, a 1923 trial made Canadian law conspicuously present. Three Inuit were tried over trader Robert Janes’s death in 1920; Nuqallaq received a ten-year prison sentence. Qikiqtani’s history explains the threats attributed to Janes and interprets the trial as a display of state authority. On Devon Island, the opening of the Dundas Harbour RCMP detachment in 1924 added another institutional foothold. Posts, patrols and courts did not arrive in an empty Arctic: they entered places with existing Inuit law, knowledge, movement and relationships.",
+              "text": "At Mittimatalik, three Inuit stood trial in 1923 over trader Robert Janes’s death in 1920. Nuqallaq received a ten-year sentence. The Qikiqtani Truth Commission recounts Janes’s threats and interprets the trial as a display of Canadian authority. A police detachment opened at Dundas Harbour the following year.",
               "sources": [
                 "https://www.qtcommission.ca/sites/default/files/community/community_histories_pond_inlet.pdf",
                 "https://www.qtcommission.ca/sites/default/files/public/thematic_reports/thematic_reports_english_paliisikkut.pdf"
