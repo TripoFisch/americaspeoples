@@ -75,7 +75,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Marshes and homelands of northwestern Nevada](../../../sites/northwestern-nevada.html) · live in v0.43.48
 - [x] [Monte Albán](../../../sites/monte-alban.html) · live in v0.43.49
 - [x] [Northern Idaho’s rivers and gathering places](../../../sites/northern-idaho.html) · live in v0.43.50
-- [ ] [Northwest Canada: tools, trade and changing authority](../../../sites/canada-northwest.html)
+- [x] [Northwest Canada: Yukon and Mackenzie River places](../../../sites/canada-northwest.html) · live in v0.43.51
 - [ ] [Pacific Canada: shorelines, villages and colonial encounters](../../../sites/canada-pacific.html)
 - [ ] [Paquimé](../../../sites/paquime.html)
 - [ ] [Patagonia and Tierra del Fuego from the Atlantic to the Beagle Channel](../../../sites/patagonia-tierra-del-fuego.html)

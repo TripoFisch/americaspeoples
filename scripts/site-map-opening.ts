@@ -841,6 +841,40 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://trondek-klondike.com/index.php/project/jejik-dha-denezhu-kekit-moosehide-village/',label:'Moosehide history from Tr’ondëk-Klondike ↗'},
     ],
   },
+  'canada-pacific': {
+    title: 'Coastal villages and the Fraser interior',
+    terrainAlt: 'Shaded relief from Haida Gwaii in the northwest to Vancouver Island, the lower Fraser and the interior Fraser near Quesnel',
+    caption: 'Follow early footsteps and clam gardens along the coast, then explore Fraser River communities and colonial sites. The Alert Bay and Village Island pins are spaced so both can be selected.',
+    horizontalCrop: [.09,.91],
+    verticalCrop: [.05,.98],
+    labels: [
+      {name:'Pacific Ocean',coordinates:[-132.2,49.45]},
+      {name:'Vancouver Island',coordinates:[-124.8,49.65]},
+      {name:'Fraser River',coordinates:[-120.75,51.6]},
+    ],
+    groups: [
+      {heading:'Early coastal and river sites',tone:'green',places:[
+        {id:'calvert',name:'Calvert Island',coordinates:[-128.1,51.55],section:0,row:null},
+        {id:'quadra',name:'Quadra Island clam gardens',record:'gap-quadra-clam-gardens',section:0,row:null,offset:[13,9]},
+        {id:'keatley',name:'Keatley Creek',record:'canada-keatley-village',section:1,row:null},
+        {id:'sgang-gwaay',name:'SG̱ang Gwaay',record:'canada-sgang-gwaay-houses',section:1,row:null},
+      ]},
+      {heading:'Trade and colonial authority',tone:'rust',places:[
+        {id:'yuquot',name:'Yuquot',record:'context-fur-yuquot-trade',section:1,row:null},
+        {id:'langley',name:'Fort Langley',record:'canada-langley-1827',section:2,row:null},
+        {id:'quesnel',name:'Quesnel',record:'canada-quesnel-chiefs-1864',section:2,row:null},
+      ]},
+      {heading:'School and potlatch',tone:'blue',places:[
+        {id:'alert-bay',name:'St. Michael’s at Alert Bay',record:'canada-alert-bay-school-1894',section:3,row:null,offset:[-21,-10]},
+        {id:'mimkwamlis',name:'ʼMimkwa̱mlis (Village Island)',record:'canada-mimkwamlis-potlatch-1921',section:3,row:null,offset:[17,10]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://www.umista.ca/pages/collection-history',label:'U’mista’s Potlatch Collection history ↗'},
+      {href:'https://tsilhqotin.ca/governance/tsilhqotin-rights-title/tsilhqotin-war-timeline/',label:'Tŝilhqot’in Nation’s historical timeline ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

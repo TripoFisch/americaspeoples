@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.52 — December 8, 2026
+
+Adds nine linked places on the Pacific coast and Fraser River and clarifies the Keatley Creek chronology and Fort Langley’s construction phases.
+
 ## 0.43.51 — December 8, 2026
 
 Adds an opening map of the Yukon and Mackenzie with clearer accounts of Bluefish Caves, the Klondike and Treaty 11.

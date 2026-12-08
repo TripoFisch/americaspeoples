@@ -11085,20 +11085,20 @@
     },
     {
       "id": "canada-pacific",
-      "title": "Pacific Canada: shorelines, villages and colonial encounters",
-      "intro": "Footprints, clam gardens, houses, trade and Indigenous communities across the coast and Fraser interior.",
+      "title": "Pacific Canada: coast and Fraser River",
+      "intro": "Explore footprints on Calvert Island, clam gardens on Quadra Island and housepits above the Fraser. Farther along the coast, Yuquot and Village Island preserve histories of trade, ceremony and colonial pressure.",
       "sections": [
         {
-          "heading": "Shorelines and homes before the trading posts",
+          "heading": "Footprints and clam gardens",
           "paragraphs": [
             {
-              "text": "The Pacific coast opens with people’s footsteps. At Calvert Island, researchers identified 29 impressions made by at least three people, including a juvenile. Pine wood associated with the track surface places this episode between 13,317 and 12,633 calibrated years before 1950. The impressions preserve a brief encounter between feet and wet ground; they cannot tell us how long those people stayed. The setting lies within Heiltsuk and Wuikinuxv homelands, where changing shorelines have shaped which early traces survive and where archaeologists can find them.",
+              "text": "On Calvert Island, researchers found 29 tracks left by at least three people, including a child. Shore pine from the surface and the base of the tracks places them between 13,317 and 12,633 calibrated years before 1950. This stretch of coast lies within Heiltsuk and Wuikinuxv homelands.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0193522"
               ]
             },
             {
-              "text": "Farther south, people remade intertidal beaches. On northern Quadra Island, rock walls retained sediment and created flatter terraces suitable for clams. Research in Kanish and Waiatt bays places some gardens at least 3,500 years ago, with subsequent work extending the construction history to at least 3,800 years. These structures belong to Laich-Kwil-Tach and northern Coast Salish homelands. They show food production through close knowledge of tides, shellfish and sediment, rather than a simple division between farming societies and people who merely collected wild foods.",
+              "text": "On northern Quadra Island, stone walls held sediment to make flatter beaches where clams could grow. Initial dating found gardens at least 3,500 years old. Later work using wall elevations and past sea levels placed building at least 3,800 years ago.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0211194",
                 "https://doi.org/10.3389/feart.2022.988111"
@@ -11108,17 +11108,18 @@
           "rows": []
         },
         {
-          "heading": "Villages, households and ocean connections",
+          "heading": "Fraser housepits and coastal villages",
           "paragraphs": [
             {
-              "text": "In the interior, Keatley Creek’s housepits preserve another form of settled life near the Fraser River. A published radiocarbon model places the aggregated village approximately 250–1150 CE, with interruptions inside that span. Its large houses and household deposits have prompted debate about how people lived together and how inequalities developed. Brian Hayden’s reading of the dates differs from that model. The disagreement concerns particular structures and sequences: the evidence for substantial houses is firmer than a single, uncontested story of when the whole village grew or declined.",
+              "text": "At Keatley Creek, Prentiss and colleagues date the large, clustered village to about 250–1150 CE, with gaps in occupation. Hayden and colleagues argue for a longer development, questioning how the radiocarbon samples were assigned to building and occupation episodes.",
               "sources": [
                 "https://www.cambridge.org/core/journals/american-antiquity/article/abs/calibrated-radiocarbon-dating-at-keatley-creek-the-chronology-of-occupation-at-a-complex-huntergatherer-village/49C454C6848C9361689E01F0902778AA",
-                "https://archpress.lib.sfu.ca/index.php/archpress/catalog/download/62/32/1318?inline=1"
+                "https://archpress.lib.sfu.ca/index.php/archpress/catalog/download/62/32/1318?inline=1",
+                "https://canadianarchaeology.com/publications/canadian-journal-archaeologyjournal-canadien-darcheologie/33/2/281-296"
               ]
             },
             {
-              "text": "The coast also contained large wooden houses, public art and centres of authority. SG̱ang Gwaay preserves nineteenth-century Haida cedar-house remains and carved poles within a place of continuing cultural importance. At Yuquot, Mowachaht leaders dealt with ocean-going traders and competing European powers in the late eighteenth century. Yuquot was a centre of the sea-otter trade in 1785–1795 and the setting for the Vancouver–Quadra negotiations of 1792. These were encounters at established communities whose political and ceremonial lives cannot be reduced to the visiting ships.",
+              "text": "SG̱ang Gwaay preserves Haida cedar-house remains and carved poles. At Yuquot, Mowachaht leaders dealt with sea-otter traders and competing colonial powers. The 1792 meeting between Vancouver and Quadra took place in an established Mowachaht community.",
               "sources": [
                 "https://whc.unesco.org/en/list/157/",
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=54&lang=en"
@@ -11128,16 +11129,17 @@
           "rows": []
         },
         {
-          "heading": "Commerce becomes colonial government",
+          "heading": "Fort Langley and the Tŝilhqot’in War",
           "paragraphs": [
             {
-              "text": "Fort Langley, established by the Hudson’s Bay Company in 1827, brought a different commercial presence to the lower Fraser. Its business included salmon, agricultural produce and overseas shipments as well as furs. The fort’s later moves, rebuilding and changing economic role matter: a modern reconstructed enclosure is not the original 1827 post. Across the river and surrounding valley, Kwantlen and other Stó:lō communities remained essential to the region’s economy. The proclamation of the mainland colony at the fort in 1858 connected commercial infrastructure with a new form of colonial authority.",
+              "text": "The Hudson’s Bay Company opened Fort Langley in 1827 at Derby Reach, moved it upriver in 1839 and rebuilt after a fire in 1840. Kwantlen Chief Whattlekainum urged the company to trade salmon and cranberries. The mainland colony was proclaimed there in 1858.",
               "sources": [
-                "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=66"
+                "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=66",
+                "https://parks.canada.ca/lhn-nhs/bc/langley/info/plan/plan-2024?wbdisable=true"
               ]
             },
             {
-              "text": "In Tŝilhqot’in country, expansion brought armed conflict. During the 1864 war, colonial officials invited leaders into discussions that were presented as peace negotiations. Five war chiefs were subsequently imprisoned, tried and executed at Quesnel on 26 October. Tŝilhqot’in histories remember their defence of land and people, and later provincial statements acknowledge the wrongful hangings. Ahan’s execution at New Westminster in 1865 was a separate event. Keeping the places and dates distinct makes responsibility clearer than treating the entire conflict as one undifferentiated frontier episode.",
+              "text": "Tŝilhqot’in leaders came to discuss peace in 1864 and were arrested. Colonial authorities executed five chiefs at Quesnel on 26 October 1864. A sixth, ʔAhan, was executed at New Westminster on 18 July 1865. The Tŝilhqot’in Nation commemorates the chiefs for defending their land.",
               "sources": [
                 "https://tsilhqotin.ca/governance/tsilhqotin-rights-title/tsilhqotin-war-timeline/",
                 "https://news.gov.bc.ca/releases/2014PREM0109-001604"
@@ -11147,16 +11149,16 @@
           "rows": []
         },
         {
-          "heading": "Children, ceremony and continuing communities",
+          "heading": "Alert Bay school and the Village Island potlatch",
           "paragraphs": [
             {
-              "text": "By 1894, St. Michael’s at Alert Bay appears in the National Centre for Truth and Reconciliation’s register as an operating Anglican residential school. A school is a different kind of historical place from a village or trading station: its institutional presence signals intervention in children’s lives and community relationships. The register supplies a local chronology for an institution whose effects reached across families and generations. Its operation continued far beyond this atlas’s 1934 endpoint, which is a limit of the historical view rather than a closing date.",
+              "text": "The National Centre for Truth and Reconciliation dates the Anglican residential school at Alert Bay to 1894–1974. Its archive documents a school that separated Indigenous children from their families and communities.",
               "sources": [
                 "https://nctr.ca/residential-schools/british-columbia/st-michaels-alert-bay/"
               ]
             },
             {
-              "text": "At ʼMimkwa̱mlis on Village Island, Dan Cranmer hosted a major potlatch in 1921 despite Canada’s ban. Prosecution and the confiscation of regalia followed, sending treasured belongings away from their owners. U’mista’s account explains that songs, dances and masks carried histories and obligations; taking them was an intrusion into how communities transmitted knowledge and authority. The gathering therefore belongs beside houses and food-producing landscapes in this regional history. It also prevents a story ending with colonial institutions from obscuring the people who continued to hold and practise their traditions.",
+              "text": "In 1921, Dan Cranmer hosted a potlatch at ʼMimkwa̱mlis despite the Canadian ban. Authorities prosecuted participants and confiscated regalia. U’mista traces the later work to bring the objects home to the families and communities whose histories they carry.",
               "sources": [
                 "https://www.umista.ca/pages/collection-history",
                 "https://umistapotlatch.ca/nos_masques_come_home-our_masks_come_home-eng.html"
@@ -11220,8 +11222,12 @@
           "title": "Our Masks Come Home"
         },
         {
-          "url": "https://en.wikipedia.org/wiki/History_of_British_Columbia",
-          "title": "Wikipedia — History of British Columbia (further reading)"
+          "title": "Hayden and colleagues — The Rise and Fall of Complex Large Villages on the British Columbian Plateau",
+          "url": "https://canadianarchaeology.com/publications/canadian-journal-archaeologyjournal-canadien-darcheologie/33/2/281-296"
+        },
+        {
+          "title": "Parks Canada — Fort Langley National Historic Site management plan",
+          "url": "https://parks.canada.ca/lhn-nhs/bc/langley/info/plan/plan-2024?wbdisable=true"
         }
       ]
     },
