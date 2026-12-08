@@ -412,6 +412,14 @@ try {
   await page.waitForURL(/#section-2$/);
   assert.match(await page.locator("#section-2").textContent(), /1825.*1826.*1858/s);
 
+  await page.goto(url + "sites/lower-central-america.html");
+  const isthmusMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await isthmusMap.boundingBox()).y < 550);
+  assert.equal(await isthmusMap.getByRole("link").count(), 10);
+  await isthmusMap.getByRole("link", { name: "Finca 6" }).click();
+  await page.waitForURL(/#section-4$/);
+  assert.match(await page.locator("#section-4").textContent(), /Grijalba-2.*2\.57/s);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

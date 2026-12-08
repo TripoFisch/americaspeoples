@@ -660,6 +660,40 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://algomau.ca/research/shingwauk-residential-schools-centre/',label:'Shingwauk Residential Schools Centre ↗'},
     ],
   },
+  'lower-central-america': {
+    title: 'Settlements on both sides of the isthmus',
+    terrainAlt: 'Shaded relief of Costa Rica and Panama with the Caribbean Sea to the northeast and the Pacific Ocean to the south',
+    caption: 'Start with Guayabo’s stone waterways, the Diquís sphere sites or the cemeteries of Gran Coclé. Two nearby Diquís pins are spaced so both can be selected.',
+    horizontalCrop: [.035,.993],
+    verticalCrop: [.085,.96],
+    labels: [
+      {name:'Caribbean Sea',coordinates:[-81.72,10.16]},
+      {name:'Pacific Ocean',coordinates:[-82.03,7.79]},
+    ],
+    groups: [
+      {heading:'Costa Rican river valleys',tone:'green',places:[
+        {id:'lomas',name:'Lomas Entierros',record:'lca-lomas-entierros-households',section:1,row:null},
+        {id:'mercedes',name:'Las Mercedes-1',record:'lca-las-mercedes-building',section:3,row:null,offset:[12,-8]},
+        {id:'guayabo',name:'Guayabo',record:'lca-guayabo-monumental-works',section:3,row:null,offset:[-10,7]},
+      ]},
+      {heading:'Diquís Delta and Chiriquí',tone:'rust',places:[
+        {id:'finca-6',name:'Finca 6',record:'lca-finca-6-ramp',section:4,row:null,offset:[-23,12]},
+        {id:'el-silencio',name:'El Silencio',record:'lca-el-silencio-early-deposit',section:4,row:null,offset:[14,-12]},
+        {id:'barriles',name:'Barriles Bajo',record:'lca-barriles-bajo-postholes',section:1,row:null},
+      ]},
+      {heading:'Panama’s Caribbean and Pacific regions',tone:'blue',places:[
+        {id:'drago',name:'Sitio Drago',record:'lca-sitio-drago-coastal-village',section:5,row:null},
+        {id:'el-cano',name:'El Caño and Sitio Conte',record:'lca-el-cano-tomb-7',section:2,row:null,offset:[4,-8]},
+        {id:'sierra',name:'Sitio Sierra',record:'lca-sitio-sierra-river-food',section:1,row:null,offset:[-11,7]},
+        {id:'panama-viejo',name:'Panamá Viejo',coordinates:[-79.485,9.007],section:5,row:null},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://whc.unesco.org/en/list/1453/maps/',label:'Maps of all four Diquís sites ↗'},
+      {href:'https://www.laiesken.net/arqueologia/pdf/2016/AI3005.pdf',label:'El Caño Tomb 7 excavation report ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(
