@@ -142,7 +142,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [ ] [Aksum, Yeha and the Northern Horn Highlands](../../../sites/world-aksum.html)
 - [x] [Bokol Dora 1, Ledi-Geraru](../../../sites/world-bokol-dora.html)
 - [ ] [Carthage, Leptis Magna & North Africa](../../../sites/world-carthage-leptis-north-africa.html)
-- [ ] [Gona Oldowan localities](../../../sites/world-gona.html)
+- [x] [Gona Oldowan localities](../../../sites/world-gona.html)
 - [ ] [Great Zimbabwe and the Zimbabwe Plateau](../../../sites/world-great-zimbabwe.html)
 - [ ] [Hadar’s Makaamitalu localities](../../../sites/world-hadar-oldowan.html)
 - [ ] [Jenné-jeno and the Inland Niger Delta](../../../sites/world-jenne-jeno.html)

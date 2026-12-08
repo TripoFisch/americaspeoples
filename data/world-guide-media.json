@@ -3401,6 +3401,24 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Resti_di_australopithecus_afarensis_detto_selam%2C_di_tre_anni_circa%2C_da_dikika_%28afar%29%2C_3%2C3_milioni_di_anni_fa.jpg",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "media-bouri-garhi",
+      "guideIds": [
+        "world-bouri-hata"
+      ],
+      "file": "bouri-garhi.jpg",
+      "width": 1890,
+      "height": 2124,
+      "sha256": "994295a62e0d32f18241fe6acdceeb5c238c11682b4ba493dfec813c12fc4bc4",
+      "title": "Australopithecus garhi from Bouri",
+      "alt": "Cranial fragments and upper teeth of Australopithecus garhi on display at the National Museum of Ethiopia.",
+      "caption": "Australopithecus garhi from Bouri in the paleontological collection of the National Museum of Ethiopia. The photographed hominin fossil comes from a separate find from the animal bones with disputed marks.",
+      "credit": "Sailko",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resti_di_australopithecus_garhi,_da_bouri_in_afar,_2,5_milioni_di_anni_fa.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Resti_di_australopithecus_garhi%2C_da_bouri_in_afar%2C_2%2C5_milioni_di_anni_fa.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
     }
   ]
 }

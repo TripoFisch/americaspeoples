@@ -905,6 +905,22 @@
       ]
     },
     {
+      "id": "world-bouri-hata",
+      "atlasIds": [
+        "africa"
+      ],
+      "category": "places",
+      "title": "Bouri’s Hata Member: marks on bones and a separate hominin fossil",
+      "description": "Map the Middle Awash locality, see the fossil attributed to Australopithecus garhi and read why tool use at 2.5 million years remains disputed.",
+      "href": "sites/world-bouri-hata.html",
+      "relatedGuideIds": [
+        "world-dikika-tools",
+        "world-gona",
+        "world-bokol-dora",
+        "world-human-family"
+      ]
+    },
+    {
       "id": "world-origin-stories-compendium",
       "atlasIds": [
         "africa",

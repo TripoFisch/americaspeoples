@@ -403,6 +403,185 @@
         "world-bokol-dora",
         "world-dikika-tools"
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-bouri-hata",
+      "atlasIds": [
+        "africa"
+      ],
+      "category": "places",
+      "title": "Bouri’s Hata Member: marks on bones and a separate hominin fossil",
+      "description": "Map the Middle Awash locality, see the fossil attributed to Australopithecus garhi and read why tool use at 2.5 million years remains disputed.",
+      "intro": "A horse femur and other marked animal bones from the Hata Member of Ethiopia’s Bouri Formation were reported as evidence of butchery and marrow extraction about 2.5 million years ago. Later work found that crocodile bites could account for some of the marks. Nearby, a partial skull documents Australopithecus garhi.",
+      "scope": "The Hata Member of the Bouri Formation in Ethiopia’s Middle Awash and the context for its animal and hominin fossils.",
+      "map": {
+        "bounds": [
+          40.47,
+          10.18,
+          40.67,
+          10.35
+        ],
+        "scope": "Modern relief with the published Hata reference section. The original geological map distinguishes the fossil localities and younger Daka and Herto deposits.",
+        "points": [
+          {
+            "id": "hata",
+            "label": "Bouri peninsula · Hata section",
+            "coordinates": [
+              40.56789,
+              10.25965
+            ],
+            "date": "About 2.5 million years",
+            "description": "The published reference section for the Hata Member. Fossil localities are mapped individually in the original report.",
+            "sources": [
+              "https://pubmed.ncbi.nlm.nih.gov/10213682/",
+              "https://www.researchgate.net/publication/13084047_Environment_and_Behavior_of_25-Million-Year-Old_Bouri_Hominids"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "The evidence for about 2.5 million years",
+          "paragraphs": [
+            {
+              "text": "The original field study combined fossil animals, magnetic polarity and dated volcanic ash. The ash known as the Maoleem Vitric Tuff yielded an argon age of 2.496 ± 0.008 million years in that study. The geological section places the fossil-bearing deposits in the same late Pliocene sequence.",
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/10213682/",
+                "https://www.researchgate.net/publication/13084047_Environment_and_Behavior_of_25-Million-Year-Old_Bouri_Hominids"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The bones and the tool-use debate",
+          "paragraphs": [
+            {
+              "text": "The original team interpreted linear marks as cuts from processing carcasses and some impact damage as evidence of breaking bones for marrow. Subsequent analyses examined the complete pattern of marks against crocodile feeding damage, which can include narrow, striated grooves as well as tooth pits.",
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/10213682/",
+                "https://www.researchgate.net/publication/13084047_Environment_and_Behavior_of_25-Million-Year-Old_Bouri_Hominids",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC5740633/"
+              ]
+            },
+            {
+              "text": "The later assessment emphasized the marks on horse femur BOU-VP-11/15 as compatible with crocodile bites. Experiments and reviews continue to examine how combinations of pits and grooves distinguish tooth damage from butchery. The crocodile interpretation concerns particular specimens and marks within the assemblage.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC5740633/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893542/",
+                "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2026.1681814/full"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "A separate find of Australopithecus garhi",
+          "paragraphs": [
+            {
+              "text": "A partial cranium, BOU-VP-12/130, is the type specimen of Australopithecus garhi. The fossil and the marked animal bones came from the same broad formation. The association leaves open which hominin, if any, made the marks.",
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/10213682/",
+                "https://www.researchgate.net/publication/13084047_Environment_and_Behavior_of_25-Million-Year-Old_Bouri_Hominids",
+                "https://australian.museum/learn/science/human-evolution/australopithecus-garhi/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC5740633/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What each kind of evidence establishes",
+          "paragraphs": [],
+          "columns": [
+            "Find",
+            "Context",
+            "What it can tell us"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Marked horse and bovid bones",
+                "Fossil-bearing Hata deposits",
+                "The bones preserve cuts, grooves and impact damage. The origin of some of the marks is disputed."
+              ],
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/10213682/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC5740633/"
+              ]
+            },
+            {
+              "cells": [
+                "Scattered cores and flakes",
+                "Isolated surface finds near Hata outcrops",
+                "The excavations reported no associated stone artifacts in place beside the marked bones."
+              ],
+              "sources": [
+                "https://www.researchgate.net/publication/13084047_Environment_and_Behavior_of_25-Million-Year-Old_Bouri_Hominids",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC5740633/"
+              ]
+            },
+            {
+              "cells": [
+                "Australopithecus garhi skull",
+                "Separate specimen from the Hata Member",
+                "The fossil documents the species at Bouri. It cannot identify a toolmaker."
+              ],
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/10213682/",
+                "https://australian.museum/learn/science/human-evolution/australopithecus-garhi/"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "de Heinzelin et al. · Environment and behavior of Bouri hominids (Science, 1999)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10213682/"
+        },
+        {
+          "title": "de Heinzelin et al. · Original field maps, dating and specimens",
+          "url": "https://www.researchgate.net/publication/13084047_Environment_and_Behavior_of_25-Million-Year-Old_Bouri_Hominids"
+        },
+        {
+          "title": "Sahle, El Zaatari and White · Reassessment of marks and crocodile damage (PNAS, 2017)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5740633/"
+        },
+        {
+          "title": "Domínguez-Rodrigo and Baquedano · Experimental discrimination of tooth and tool marks",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893542/"
+        },
+        {
+          "title": "Australian Museum · Australopithecus garhi type specimen",
+          "url": "https://australian.museum/learn/science/human-evolution/australopithecus-garhi/"
+        },
+        {
+          "title": "Comparative fossil bone surface modifications (Frontiers, 2026)",
+          "url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2026.1681814/full"
+        }
+      ],
+      "referenceMaps": [
+        {
+          "title": "Bouri peninsula geological map and Hata type section",
+          "url": "https://www.researchgate.net/publication/13084047_Environment_and_Behavior_of_25-Million-Year-Old_Bouri_Hominids",
+          "description": "Figure 1 pairs aerial photographs and the mapped formations with the stratigraphic column and ash date."
+        },
+        {
+          "title": "Close-up photographs of the disputed animal-bone marks",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5740633/",
+          "description": "The reassessment shows pits and grooves on the horse femur and compares them with the damage crocodile teeth can leave."
+        },
+        {
+          "title": "Australopithecus garhi specimen and museum photograph",
+          "url": "https://australian.museum/learn/science/human-evolution/australopithecus-garhi/",
+          "description": "See the type specimen and the anatomical traits on which the identification is based."
+        }
+      ],
+      "relatedGuideIds": [
+        "world-dikika-tools",
+        "world-gona",
+        "world-bokol-dora",
+        "world-human-family"
+      ]
     }
   ]
 }
