@@ -711,6 +711,16 @@ try {
   assert.equal(await page.locator("#reading-2 tbody tr").count(), 3);
   await page.locator("#guide-media img").evaluate(img=>img.decode());
 
+  await page.goto(url + "sites/wari.html");
+  const wariPlan = page.locator("#place-map");
+  const wariPlanImage = wariPlan.locator(".guide-place-terrain img");
+  assert.ok((await wariPlanImage.boundingBox()).y<550);
+  await wariPlanImage.evaluate(img=>img.decode());
+  assert.equal(await wariPlan.locator(".guide-place-terrain a").count(),4);
+  await wariPlan.locator(".guide-place-terrain").getByRole("link", { name: "Cerro Baúl summit", exact: true }).click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2").textContent(),/chicha/);
+  await page.locator("#historical-narrative img").evaluate(img=>img.decode());
   await page.goto(url + "sites/moche.html");
   const mochePlan = page.locator("#place-map");
   const mochePlanImage = mochePlan.locator(".guide-place-terrain img");

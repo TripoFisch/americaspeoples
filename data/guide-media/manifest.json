@@ -1202,6 +1202,55 @@
       "alt": "Excavated low walls of the urban zone in the foreground and the high adobe mass of Huaca del Sol behind them.",
       "caption": "From the urban zone, low house walls lead the eye toward the adobe platform of Huaca del Sol.",
       "changes": "Publisher photograph reproduced as supplied."
+    },
+    {
+      "creator": "Donna J. Nash",
+      "creatorUrl": "https://www.mdpi.com/2673-9461/2/3/8",
+      "sourcePage": "https://mdpi-res.com/humans/humans-02-00008/article_deploy/html/images/humans-02-00008-g002.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "checkedAt": "2026-12-08",
+      "guideIds": [
+        "wari"
+      ],
+      "projectLicenseApplies": false,
+      "id": "wari-moquegua-map",
+      "role": "site-plan",
+      "file": "wari-moquegua-map.png",
+      "title": "Wari and Tiwanaku sites in the Moquegua Valley",
+      "sourceUrl": "https://mdpi-res.com/humans/humans-02-00008/article_deploy/html/images/humans-02-00008-g002.png",
+      "licenseEvidence": "Figure 2 of Nash, Humans 2 (2022). The article applies CC BY 4.0 with no separate exclusion for Figure 2. Publisher article and article license: https://www.mdpi.com/2673-9461/2/3/8",
+      "width": 3797,
+      "height": 4273,
+      "bytes": 1855841,
+      "sha256": "be309f11ca1f15103e69c530fe2f22849f3de74e5d54425476736173643eb62c",
+      "alt": "Map of excavated sites in the Moquegua Valley. Cerro Mejía and Cerro Baúl are in the upper valley, above the Tiwanaku sites of Chen Chen and Omo.",
+      "caption": "Circles mark Wari sites, squares mark Tiwanaku sites, hexagons mark local settlements and triangles mark buried terraces. Open the full map to follow the river to the Pacific.",
+      "changes": "Original figure reproduced as supplied. The guide crops the display to the upper and middle valley and overlays chapter links."
+    },
+    {
+      "creator": "Donna J. Nash",
+      "creatorUrl": "https://www.mdpi.com/2673-9461/2/3/8",
+      "sourcePage": "https://mdpi-res.com/humans/humans-02-00008/article_deploy/html/images/humans-02-00008-g003.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "checkedAt": "2026-12-08",
+      "guideIds": [
+        "wari"
+      ],
+      "projectLicenseApplies": false,
+      "id": "wari-cerro-mejia-summit",
+      "file": "wari-cerro-mejia-summit.png",
+      "title": "Measured plan of houses on Cerro Mejía",
+      "sourceUrl": "https://mdpi-res.com/humans/humans-02-00008/article_deploy/html/images/humans-02-00008-g003.png",
+      "licenseEvidence": "Figure 3 of Nash, Humans 2 (2022). The plan is published under the article’s CC BY 4.0 license. Publisher article and article license: https://www.mdpi.com/2673-9461/2/3/8",
+      "width": 3706,
+      "height": 4277,
+      "bytes": 1505902,
+      "sha256": "9eb42751be0ebb9cee6db9759f64ce843faccc1fe214a129dbbcfd028276bda4",
+      "alt": "Measured plan of summit architecture at Cerro Mejía showing numbered excavation units and walls defining the summit area.",
+      "caption": "Units 136 and 145 include Wari-style patio groups. The remaining buildings show other layouts and uses across the summit.",
+      "changes": "Publisher figure reproduced as supplied."
     }
   ]
 }

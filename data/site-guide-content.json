@@ -4505,20 +4505,40 @@
     },
     {
       "id": "wari",
-      "title": "Wari: cities, households and the Moquegua enclave",
-      "intro": "Compare planned places and local observations in the Moquegua enclave. Separate building phases, household histories, exchange and evidence that remains unplaced.",
+      "title": "Wari in Moquegua: canals, hilltop homes and Cerro Baúl",
+      "intro": "A canal system opened fields along the upper Moquegua Valley. At Cerro Baúl, Wari officials built a hilltop center. At nearby Cerro Mejía, households differed in how they built, cooked and used pottery. Use the map to locate both sites and the communities downstream.",
       "sections": [
         {
-          "heading": "Making an irrigated colonial landscape",
+          "heading": "Irrigation and settlement in the Torata Valley",
           "paragraphs": [
             {
-              "text": "People in the Wari-associated Moquegua enclave built and maintained an agricultural landscape around their hilltop complexes. Nash describes a canal longer than 20 kilometers that brought at least 700 hectares into cultivation, with part operating by around AD 650. Cerro Baúl and nearby Cerro Mejía were settled before 700. Water management, farming, and household work sustained these neighboring settlements. The canal and buildings developed through their own sequences, and their broad dates do not establish a single founding campaign.",
+              "text": "The study of the Moquegua enclave identifies more than 20 km of irrigation works that supplied at least 700 hectares. Dates from buried terraces suggest part of the system was operating around 650 CE. The upper-valley settlements lay upstream from communities with local Huaracane and Tiwanaku histories.",
               "sources": [
                 "https://www.mdpi.com/2673-9461/2/3/8"
               ]
             },
             {
-              "text": "650 is an approximate by-then operating statement for part of the irrigation system.",
+              "text": "The Moquegua enclave lay more than 500 km from the Wari capital at Huari, in Ayacucho. Wari expansion took different forms elsewhere, including planned installations in southern Nasca and settlements connected by exchange.",
+              "sources": [
+                "https://www.mdpi.com/2673-9461/2/3/8",
+                "https://www.cambridge.org/core/journals/antiquity/article/early-imperialism-in-the-andes-wari-colonisation-of-nasca/26211E836214FF4A39194FAF8EEAC360"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "The households of Cerro Mejía",
+          "paragraphs": [
+            {
+              "text": "Excavated houses use different layouts, pottery fabrics and tool types. Some have Wari-style patio groups. Others reflect different practices of food preparation, craft and ritual. Nash interprets the variation as evidence of households with different origins and ties to the Wari administration.",
+              "sources": [
+                "https://www.mdpi.com/2673-9461/2/3/8",
+                "https://libres.uncg.edu/ir/uncg/f/D_Nash_Informe3_2010.pdf"
+              ]
+            },
+            {
+              "text": "A burned seed from one late Cerro Mejía household yielded a calibrated range of 882–995 CE for 90.2% of its date distribution. It dates a particular context within the broader settlement history.",
               "sources": [
                 "https://www.mdpi.com/2673-9461/2/3/8"
               ]
@@ -4527,16 +4547,28 @@
           "rows": []
         },
         {
-          "heading": "Households with different ways of living",
+          "heading": "Cerro Baúl’s brewery and summit buildings",
           "paragraphs": [
             {
-              "text": "Households in the Moquegua enclave differed in their architecture, diets, and ways of preparing food. Cooking, storage, work, and access to water were central to everyday life at Cerro Baúl and Cerro Mejía. Nash interprets this variety as evidence of a polyethnic colonial community: people with different backgrounds living within the enclave. The household comparison concerns a broad archaeological phase around the period of irrigation development. It does not identify the birthplace, language, or reasons for moving of each resident.",
+              "text": "Excavation on the mesa recorded temple rooms, residences and space for brewing. The 2005 study places a major rebuilding near 800 CE and the later brewery phase broadly between 800 and 1000 CE. Vessels, charred plant remains and the building layout help reconstruct how people prepared chicha and served it at gatherings.",
               "sources": [
-                "https://www.mdpi.com/2673-9461/2/3/8"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/"
               ]
             },
             {
-              "text": "Shares the approximately 650 irrigation orientation. Household diversity summarizes the wider enclave phase; it is not a census or a claim that each household existed in 650.",
+              "text": "The excavators interpreted broken serving vessels and the burned brewery as a closing ceremony around 1000 CE. Their account describes the end of this building’s use.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "An unfinished project at Cerro Petroglifo",
+          "paragraphs": [
+            {
+              "text": "A construction offering at Cerro Petroglifo returned calibrated ranges of 1045–1090 CE and 1102–1223 CE. Nash interprets it as evidence of later plans to expand settlement. The project remained unfinished. The dated offering and the earlier brewery closure record separate events.",
               "sources": [
                 "https://www.mdpi.com/2673-9461/2/3/8"
               ]
@@ -4545,181 +4577,83 @@
           "rows": []
         },
         {
-          "heading": "Rebuilding Cerro Baúl’s summit",
-          "paragraphs": [
-            {
-              "text": "Moseley and colleagues describe major reorganization around AD 800, when earlier Cerro Baúl summit structures were leveled or replaced. The later complex brought ceremonial buildings, residences and productive areas into a changed arrangement. D-shaped temples and a pottery workshop with raw materials and tools document different activities. A Nazca-style drum in a ceremonial context provides an object connection, without establishing the language or ethnicity of everyone present. This was rebuilding of an existing colony, rather than evidence of a single master plan completed in one year. The approximate phase does not directly date every wall or demonstrate that nearby settlements followed the same schedule.",
-              "sources": [
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/",
-                "https://www.mdpi.com/2673-9461/2/3/8"
-              ]
-            },
-            {
-              "text": "Approximate contextual rebuilding phase; no precise common foundation for every component.",
-              "sources": [
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/",
-                "https://www.mdpi.com/2673-9461/2/3/8"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Work in the brewery and later hillside homes",
-          "paragraphs": [
-            {
-              "text": "Milling, boiling and fermentation took place in distinct areas of Cerro Baúl’s brewery. Seven boiling firepits and molle remains support a specific account of preparation, while serving vessels and feasting evidence connect that work to gatherings. Nearby Cerro Mejía has later household evidence than the older early-only model allowed. A burnt-seed sample from a late Unit 17 context has a reported calibrated component at AD 882–995, representing 90.2 percent probability. These are different observations: the summit brewery’s contextual phase is not the same measurement as the hillside household’s seed sample. Together they reveal varied productive and domestic activity across the enclave.",
-              "sources": [
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/",
-                "https://www.mdpi.com/2673-9461/2/3/8"
-              ]
-            },
-            {
-              "text": "900 is a shared orientation point; brewery phase and Mejía calibrated seed range have distinct semantics.",
-              "sources": [
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/",
-                "https://www.mdpi.com/2673-9461/2/3/8"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Closing a brewery, not erasing a region",
-          "paragraphs": [
-            {
-              "text": "Burning in the brewery and the breaking of serving vessels underpin an interpretation of ceremonial closure around AD 1000. The sequence does not establish a battle, identify an attacking army or show that every Wari-associated household left Moquegua simultaneously. The approximate date also comes from an older chronological synthesis. Later research emphasizes varied local histories, including later Cerro Mejía household samples and an unfinished project at Cerro Petroglifo. The brewery’s termination is therefore one building’s history within a wider changing region. Other communities and activities cannot be assigned the same ending simply because they participated in the Wari-associated enclave.",
-              "sources": [
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/",
-                "https://www.mdpi.com/2673-9461/2/3/8"
-              ]
-            },
-            {
-              "text": "Approximate closure interpretation in older synthesis, not an exact radiocarbon year.",
-              "sources": [
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/",
-                "https://www.mdpi.com/2673-9461/2/3/8"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Dated observations and named places",
+          "heading": "Dated excavations and finds",
           "paragraphs": [],
           "rows": [
             {
-              "name": "Wari Moquegua enclave: irrigated fields and colonization",
+              "name": "Early irrigation",
               "dates": "Part of the irrigation system operating by around AD 650",
               "architecture": "A canal longer than 20 km brought at least 700 hectares into the enclave’s irrigated landscape, with part operating by around 650. Cerro Baúl and Cerro Mejía were settled before 700; neither the complete route nor each household’s arrival is dated by that statement.",
-              "limits": "Broad colony-area point; no invented canal route or terrace endpoint. Approximate terminus statement in Nash 2022, not the date of the whole canal. Buried terrace carbon is a different sampled context and is not substituted for construction. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Published estimate for early operation of part of the canal system.",
               "sources": [
                 "https://www.mdpi.com/2673-9461/2/3/8"
               ]
             },
             {
-              "name": "Cerro Baúl: major reorganization of the summit",
+              "name": "Cerro Baúl summit remodeling",
               "dates": "Around AD 800 in the 2005 synthesis",
               "architecture": "Major rebuilding around AD 800 leveled or replaced earlier summit structures. The visible later complex included ceremonial, residential and productive spaces; separate components should not all inherit an exact construction year.",
-              "limits": "Approximate contextual phase of rebuilding, not a year-precise architectural event. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Approximate phase in the 2005 excavation synthesis.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/"
               ]
             },
             {
-              "name": "Cerro Baúl: brewing and provisioning in the later complex",
+              "name": "Brewery and provisioning",
               "dates": "Later summit phase, broadly around AD 800–1000 in the older synthesis",
               "architecture": "Separate milling, boiling and fermentation spaces, including seven boiling firepits and molle remains, document brewing work at Cerro Baúl. Associated feasting and serving vessels support ceremonial provisioning, without fixing the identities or political obligations of all participants.",
-              "limits": "Site-area reference only; exact brewery coordinate deliberately not invented. Contextual architectural-use range, not direct dates of every batch, firepit or vessel; later regional chronology differs. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "A broad phase estimate for the later summit buildings.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/"
               ]
             },
             {
-              "name": "Cerro Baúl: interpreted ceremonial brewery closure",
+              "name": "Brewery closure",
               "dates": "Around AD 1000 in Moseley et al. 2005",
               "architecture": "Burned brewery architecture and broken serving vessels are interpreted as a ceremonial termination around AD 1000 in the older study. This does not demonstrate an enemy attack or the simultaneous ending of all Wari-associated activity in Moquegua.",
-              "limits": "Approximate contextual closure interpretation. Burning and smashing support a sequence; no exact calibrated calendar day/year is established. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "The excavators’ interpretation of the burning and vessel breakage.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/",
                 "https://www.mdpi.com/2673-9461/2/3/8"
               ]
             },
             {
-              "name": "Cerro Mejía: late household-context radiocarbon evidence",
+              "name": "Cerro Mejía household",
               "dates": "AD 882–995, reported 90.2% probability component for AA 90356",
               "architecture": "A late Cerro Mejía household-context burnt-seed sample calibrates primarily to AD 882–995. It challenges the older claim that all Mejía occupation ended before 800 and records activity later than the original early-colony model allowed.",
-              "limits": "Named public settlement but no canonical precise point recovered. Keep unplaced or at clearly labeled regional extent; do not assign this to the Cerro Baúl summit coordinate. SHCal 20/OxCal 4.4 calibration of burnt seeds from a late Unit 17 context. Not the full 95.4% distribution and not the complete occupation of the household. No verified public site coordinate has been recovered. Retained as geographically unplaced evidence; no substitute point is drawn.",
+              "limits": "A 90.2% calibrated range for one burned seed.",
               "sources": [
                 "https://www.mdpi.com/2673-9461/2/3/8"
               ]
             },
             {
-              "name": "Cerro Petroglifo: offering for an unfinished project",
+              "name": "Cerro Petroglifo offering",
               "dates": "Cal AD 1045–1090 (21.8%) and 1102–1223 (73.6%)",
               "architecture": "A construction-related offering at Cerro Petroglifo dates an unfinished project in the later enclave sequence. The locality was not occupied; the offering cannot be converted into a settlement founding date or continuous occupation lasting to 1223.",
-              "limits": "Discontinuous reported calibrated components; outer envelope is indexing convenience, not continuous probability or occupation. Author interprets unfinished construction after 1050. No verified public site coordinate has been recovered. Retained as geographically unplaced evidence; no substitute point is drawn.",
+              "limits": "Two calibrated ranges for an offering at an unfinished project.",
               "sources": [
                 "https://www.mdpi.com/2673-9461/2/3/8"
               ]
             }
           ]
-        },
-        {
-          "heading": "Interpretations and remaining questions",
-          "paragraphs": [
-            {
-              "text": "Cerro Baúl and Cerro Mejía preserve a local Moquegua sequence within the wider Wari-associated world. Huari and Pikillacta offer other settings whose histories should be compared without assuming that every center developed simultaneously.",
-              "sources": []
-            },
-            {
-              "text": "Nash’s later household dates extend Cerro Mejía’s history beyond the earlier interpretation that occupation ended before 800. Old wood and reused beams can be older than the buildings in which they were placed.",
-              "sources": []
-            },
-            {
-              "text": "The published ranges 882–995 and 887–995 contain 90.2% and 88.5% of their samples’ dating probability. They are parts of broader date distributions, rather than complete 95.4% ranges.",
-              "sources": []
-            },
-            {
-              "text": "An offering at Cerro Petroglifo dates activity at an unfinished project rather than occupation of completed houses. Its possible dates fall in separated intervals within the broad 1045–1223 span.",
-              "sources": []
-            },
-            {
-              "text": "Precise locations for particular houses, brewery spaces, and canal segments are not established here. Cerro Mejía and Cerro Petroglifo have archaeological evidence but lack verified public coordinates in this study.",
-              "sources": []
-            },
-            {
-              "text": "Polyethnic is an archaeological interpretation; forced versus voluntary migration, languages and exact origins remain unresolved.",
-              "sources": []
-            },
-            {
-              "text": "The earthquake chronology proposed for Pikillacta remains unverified in the sources used here.",
-              "sources": []
-            }
-          ],
-          "rows": []
         }
       ],
       "sources": [
         {
-          "url": "https://www.mdpi.com/2673-9461/2/3/8",
-          "title": "Donna J. Nash — Considering Imperial Complexity in Prehistory: A Polyethnic Wari Enclave in Moquegua, Peru"
+          "title": "Nash · Household archaeology, irrigation and calibrated dates in Moquegua",
+          "url": "https://www.mdpi.com/2673-9461/2/3/8"
         },
         {
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/",
-          "title": "Michael E. Moseley Donna J. Nash Patrick Ryan Williams Susan D. deFrance Ana Miranda Mario Ruales — Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baúl, Peru"
+          "title": "Moseley et al. · Excavated summit buildings and brewery",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/"
         },
         {
-          "url": "https://onlinelibrary.wiley.com/doi/full/10.1155/2017/3597297",
-          "title": "Lidio M. Valdez Julio Ernesto Valdez — From Rural to Urban: Archaeological Research in the Periphery of Huari, Ayacucho Valley, Peru"
+          "title": "Nash · Cerro Mejía archaeological field reports",
+          "url": "https://libres.uncg.edu/ir/uncg/f/D_Nash_Informe3_2010.pdf"
         },
         {
-          "url": "https://www.academia.edu/1910197/Social_Pluralism_and_Lithic_Economy_at_Cerro_Baul_Peru",
-          "title": "Benjamin R. Vining — Social Pluralism and Lithic Economy at Cerro Baúl, Peru"
-        },
-        {
-          "url": "https://libres.uncg.edu/ir/uncg/f/D_Nash_Informe3_2010.pdf",
-          "title": "Donna J. Nash — Asentamientos en Cerro Mejía, segunda temporada: Informe final"
+          "title": "Edwards and Schreiber · Wari expansion in Nasca",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/early-imperialism-in-the-andes-wari-colonisation-of-nasca/26211E836214FF4A39194FAF8EEAC360"
         }
       ]
     },

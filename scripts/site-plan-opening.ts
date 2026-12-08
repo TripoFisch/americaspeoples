@@ -1,6 +1,23 @@
 import {guideImagePath,htmlEscape as esc,safeSourceURL,type GuideMedia} from './guide-enrichment';
 
 const plans = {
+  wari: {
+    mediaId: 'wari-moquegua-map',
+    title: 'Wari places in the Moquegua Valley',
+    crop: [41,15,96,46],
+    places: [
+      {label:'Cerro Mejía households',x:55.0,y:21.4,href:'#section-1'},
+      {label:'Cerro Baúl summit',x:75.5,y:35.9,href:'#section-2'},
+      {label:'Upper-valley terraces',x:75.8,y:21.5,href:'#section-0'},
+      {label:'Chen Chen and the middle valley',x:52.2,y:36.2,href:'#section-0'},
+    ],
+    links: [
+      {label:'Open the full Moquegua survey map',href:'guide-media/wari-moquegua-map.png'},
+      {label:'Measured house plan of Cerro Mejía',href:'#historical-narrative'},
+      {label:'Published Cerro Baúl brewery and summit plans ↗',href:'https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/'},
+      {label:'The unfinished Cerro Petroglifo project',href:'#section-3'},
+    ],
+  },
   moche: {
     mediaId: 'moche-site-plan',
     title: 'From Huaca del Sol to Cerro Blanco',
