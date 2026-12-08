@@ -4725,81 +4725,42 @@
     },
     {
       "id": "moche",
-      "title": "Moche: Huacas de Moche and a long-lived urban landscape",
-      "intro": "Follow particular north-coast communities and construction contexts, rather than assigning every place to one uniform Moche state or one shared ending.",
+      "title": "Huacas de Moche: temples, households and later burial grounds",
+      "intro": "Huaca del Sol and Huaca de la Luna face each other across the remains of a city in Peru’s Moche Valley. Follow the excavated avenues and house compounds on the plan, then see how temples, textiles and burials record different eras of the site.",
       "sections": [
         {
-          "heading": "Settlement before the monumental city",
+          "heading": "Old Temple, New Temple and the Uhle Platform",
           "paragraphs": [
             {
-              "text": "Huacas de Moche has a history longer than the monumental Moche phases that make the place famous. Rengifo and colleagues identify early settlement evidence on Cerro Blanco, including components designated PCB 1 and PCB 2 and stone-built rectilinear spaces. Their synthesis places Salinar within a broad regional phase of about 400 BCE to AD 50. That range describes an archaeological tradition and context, not the continuous life of one excavated house. The same study distinguishes the absence of diagnostic Gallinazo negative-painted pottery at Huacas proper from Gallinazo evidence at nearby Huaca Las Estrellas. Early inhabitants therefore belong in the story, with differences between neighboring places preserved rather than folded into an uninterrupted generic occupation.",
-              "sources": [
-                "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf"
-              ]
-            },
-            {
-              "text": "400 BCE is a broad phase anchor; integer -399 uses astronomical numbering.",
-              "sources": [
-                "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Marine foods in an urban household compound",
-          "paragraphs": [
-            {
-              "text": "Architectural Compound 9 connects the city to daily preparation, storage and eating. The studied complex covered about 656 square meters and contained 48 spaces with residential, kitchen, storage and burial functions. Roselló and colleagues assigned its sampled contexts to AD 470–600 using the chronology available in 2001. Donax clams and hake dominate the marine assemblage, alongside many less common taxa. Those remains show that coastal resources reached an urban community, while the authors’ proposals about selection and redistribution remain interpretations of the pattern. The dates here are the study’s contextual chronology, not newly calibrated measurements; the original radiocarbon BP ages must not be converted to calendar years by simple subtraction.",
-              "sources": [
-                "https://www.academia.edu/78547437/Marine_resources_from_an_urban_Moche_470_600_ad_area_in_the_Huacas_del_Sol_y_de_la_Luna_archaeological_complex_Trujillo_Peru_",
-                "https://pure.psu.edu/en/publications/moche-chronology-of-ancient-peru-bayesian-assessment-of-radiocarb/"
-              ]
-            },
-            {
-              "text": "470 anchors the 2001 study’s 470–600 contextual interval; no new calibration was performed.",
-              "sources": [
-                "https://www.academia.edu/78547437/Marine_resources_from_an_urban_Moche_470_600_ad_area_in_the_Huacas_del_Sol_y_de_la_Luna_archaeological_complex_Trujillo_Peru_",
-                "https://pure.psu.edu/en/publications/moche-chronology-of-ancient-peru-bayesian-assessment-of-radiocarb/"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "A new temple and a changing urban sequence",
-          "paragraphs": [
-            {
-              "text": "The site synthesis distinguishes the Old Temple from a New Temple phase placed around AD 700–850. This was a landscape repeatedly transformed: superposed urban floors and contexts of craft and food preparation record changes beyond the monumental façades. A recent textile study summarizes the Old Temple’s cessation closer to 650, illustrating why one exact rebuilding date would be misleading. Both sources point to architectural change, but their broad summaries and chronological purposes differ. Later residential contraction around 850 also does not mean every activity stopped. The synthesis identifies subsequent funerary and ritual reuse, including architectural compounds 45 and 47 and parts of Huaca del Sol, preserving the distinction between a changed city and an empty site.",
+              "text": "Huaca de la Luna stands at the foot of Cerro Blanco. Its Old Temple grew through successive building campaigns. The New Temple stands just east of it. Rengifo and colleagues place the New Temple phase around 700–850 CE. Quilter and colleagues summarize the end of construction at the Old Temple around 650 CE. The studies date different aspects of the transition.",
               "sources": [
                 "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf",
-                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BE1A3AC5B9F77AC315A14EF72C11F4A6/S0003598X24001388a.pdf/textiles_dates_and_identity_in_the_late_occupation_of_the_huacas_de_moche_peru.pdf"
+                "https://www.cambridge.org/core/journals/antiquity/article/textiles-dates-and-identity-in-the-late-occupation-of-the-huacas-de-moche-peru/BE1A3AC5B9F77AC315A14EF72C11F4A6"
               ]
             },
             {
-              "text": "700 anchors the synthesis’s 700–850 phase; alternative transition around 650 remains explicit.",
+              "text": "The Uhle Platform lies between the Old Temple and the urban compounds. Excavations exposed architecture, burials and parts of the ceremonial landscape beside the temple.",
               "sources": [
-                "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf",
-                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BE1A3AC5B9F77AC315A14EF72C11F4A6/S0003598X24001388a.pdf/textiles_dates_and_identity_in_the_late_occupation_of_the_huacas_de_moche_peru.pdf"
+                "https://repositorio.pucp.edu.pe/server/api/core/bitstreams/177a84ee-dbbe-4611-8c96-d8d5d1a0fee4/content#page=4",
+                "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Textiles extend the history of Moche practice",
+          "heading": "A city of households and workshops",
           "paragraphs": [
             {
-              "text": "Textiles from Huaca del Sol’s Section 4 reveal a later history than older narratives of abrupt Moche disappearance allowed. Twenty AMS measurements on selected pieces from an assemblage of more than 200 fragments concentrate in the tenth century, with some distributions extending across AD 1000. Techniques and imagery include locally S-spun cotton Moche forms, Highland Moche combinations, Moche-Wari forms and Wari material. These are useful categories for practices and objects, not direct labels for each person’s ethnicity or language. Dates measure fibre growth rather than death or burial; reopened tombs and possible heirlooms complicate deposition. The evidence nevertheless supports continued, changing traditions in a place whose major urban and temple phases had already shifted.",
+              "text": "Architectural Compound 9 contained 48 spaces, including kitchens, storage areas and residences. Its sampled deposits, assigned to approximately 470–600 CE in the original study, contained abundant Donax clams and hake. These remains connect the households with fishing and shellfish gathering on the nearby coast.",
               "sources": [
-                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BE1A3AC5B9F77AC315A14EF72C11F4A6/S0003598X24001388a.pdf/textiles_dates_and_identity_in_the_late_occupation_of_the_huacas_de_moche_peru.pdf",
+                "https://www.academia.edu/78547437/Marine_resources_from_an_urban_Moche_470_600_ad_area_in_the_Huacas_del_Sol_y_de_la_Luna_archaeological_complex_Trujillo_Peru_",
                 "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf"
               ]
             },
             {
-              "text": "950 anchors the tenth-century concentration; individual calibrated ranges and burial histories differ.",
+              "text": "Stratified floors show that people rebuilt the urban compounds while the temples changed. The excavated houses and workspaces give a view of the city beyond its monumental walls.",
               "sources": [
-                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BE1A3AC5B9F77AC315A14EF72C11F4A6/S0003598X24001388a.pdf/textiles_dates_and_identity_in_the_late_occupation_of_the_huacas_de_moche_peru.pdf",
                 "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf"
               ]
             }
@@ -4807,34 +4768,28 @@
           "rows": []
         },
         {
-          "heading": "Chimú families use the older sacred landscape",
+          "heading": "Huaca del Sol and the later textiles",
           "paragraphs": [
             {
-              "text": "Later cemetery evidence shows that the significance of Huacas de Moche did not end with the contraction of its Moche-period city. Rengifo and colleagues assign an Early Chimú group of 25 individuals to approximately AD 1100–1250, supported by two radiocarbon determinations. This does not date every person to the same moment, but it establishes another phase of funerary use in the inherited landscape. The authors distinguish a subsequent Middle Chimú group of eighteen burials, dated relatively rather than by radiocarbon. Keeping those methods separate matters: an archaeological phase can organize the narrative without creating laboratory precision that the evidence does not have. The continuity is one of place and practice, not proof that political institutions or personal identities remained unchanged.",
+              "text": "Huaca del Sol is on the western edge of the urban zone. Twenty radiocarbon measurements from textiles found on its southern terrace cluster in the tenth century, with some extending beyond 1000 CE. The textiles include local Moche forms and designs with Wari affinities. The dates record fiber growth, and some tombs were reopened, so the samples cannot give an exact burial year.",
               "sources": [
-                "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf"
-              ]
-            },
-            {
-              "text": "1150 is a contextual anchor within the 1100–1250 phase supported by two dates.",
-              "sources": [
-                "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf"
+                "https://www.cambridge.org/core/journals/antiquity/article/textiles-dates-and-identity-in-the-late-occupation-of-the-huacas-de-moche-peru/BE1A3AC5B9F77AC315A14EF72C11F4A6"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Late Chimú activity in an enduring place",
+          "heading": "Before and after the monumental city",
           "paragraphs": [
             {
-              "text": "A hearth in Architectural Compound 43 supplies a specific late Chimú observation within this long-lived landscape. The published charcoal determination has a calibrated component of AD 1390–1451 representing 90.2 percent probability; it is not the complete 95.4 percent distribution, nor a direct date for every activity in the compound. The broader site synthesis also describes late offerings involving miniature objects, Spondylus and feathered garments, followed by evidence associated with the Chimú-Inca period. These different contexts show continued use but must not be merged into one ceremony. Nearby Huanchaquito-Las Llamas is a separate archaeological locality, and no evidence here makes its mass killing an event inside Compound 43 or identifies the hearth’s particular users.",
+              "text": "On Cerro Blanco, stone-built spaces preserve an early settlement associated with Salinar material. The broad Salinar phase spans about 400 BCE to 50 CE in the site synthesis.",
               "sources": [
                 "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf"
               ]
             },
             {
-              "text": "1420 anchors a reported 1390–1451 calibrated component; probability and charcoal-context caveats remain explicit.",
+              "text": "The synthesis dates an Early Chimú burial group to about 1100–1250 CE. Centuries later, charcoal from a hearth in Compound 43 yielded a calibrated interval of 1390–1451 CE for the largest component of its probability distribution. The burials and hearth show two different forms of later use.",
               "sources": [
                 "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf"
               ]
@@ -4843,34 +4798,34 @@
           "rows": []
         },
         {
-          "heading": "Dated observations and named places",
+          "heading": "Dated excavations and finds",
           "paragraphs": [],
           "rows": [
             {
-              "name": "Cerro Blanco: early Salinar settlement context",
+              "name": "Cerro Blanco",
               "dates": "Regional Salinar phase approximately 400 BCE–AD 50",
               "architecture": "Early settlement evidence at Cerro Blanco includes PCB 1 and PCB 2, with stone-built rectilinear spaces and Salinar associations. This precedes the monumental Moche city; nearby Gallinazo evidence must not be generalized automatically to Huacas proper.",
-              "limits": "Published complex-area satellite-frame proxy, approximately 2 km radius; not the location of the specific excavated context. Broad archaeological phase assigned to early settlement components; not a single house’s occupation interval or a directly measured 450-year sequence. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Broad Salinar phase, rather than a direct age for the buildings.",
               "sources": [
                 "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf",
                 "https://iris.cnr.it/retrieve/a602c432-33f9-4924-860d-3eeaaa04612e/Landscape%20Modifications%20Ascribed%20to%20El%20Ni%C3%B1o%20Events_compressed.pdf"
               ]
             },
             {
-              "name": "Huacas de Moche CA 9: marine foods in an urban compound",
+              "name": "Compound 9",
               "dates": "AD 470–600 as assigned in the 2001 study",
               "architecture": "Architectural Compound 9 combined domestic, storage, kitchen and burial spaces. Its marine assemblage is dominated by Donax clams and hake, with a wider range of secondary taxa; selection and distribution models address access to coastal foods without establishing a specific route.",
-              "limits": "Published complex-area satellite-frame proxy, approximately 2 km radius; not the location of the specific excavated context. Authors’ contextual calendar chronology, not newly calibrated ranges. Raw radiocarbon ages were not converted by subtraction. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Dates assigned to the sampled deposits in the original study.",
               "sources": [
                 "https://www.academia.edu/78547437/Marine_resources_from_an_urban_Moche_470_600_ad_area_in_the_Huacas_del_Sol_y_de_la_Luna_archaeological_complex_Trujillo_Peru_",
                 "https://iris.cnr.it/retrieve/a602c432-33f9-4924-860d-3eeaaa04612e/Landscape%20Modifications%20Ascribed%20to%20El%20Ni%C3%B1o%20Events_compressed.pdf"
               ]
             },
             {
-              "name": "Huacas de Moche: New Temple phase in the site synthesis",
+              "name": "New Temple",
               "dates": "Approximately AD 700–850 in Rengifo et al. 2022",
               "architecture": "The site synthesis distinguishes an Old Temple phase from a New Temple phase placed around 700–850. A later textile paper summarizes the transition around 650; this disagreement warns against one exact temple-replacement date.",
-              "limits": "Published complex-area satellite-frame proxy, approximately 2 km radius; not the location of the specific excavated context. Broad published architectural phase; Quilter et al. 2024 summarize transition around 650. Both estimates should be attributed rather than averaged. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "The other study places the end of Old Temple building near 650 CE.",
               "sources": [
                 "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf",
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BE1A3AC5B9F77AC315A14EF72C11F4A6/S0003598X24001388a.pdf/textiles_dates_and_identity_in_the_late_occupation_of_the_huacas_de_moche_peru.pdf",
@@ -4878,10 +4833,10 @@
               ]
             },
             {
-              "name": "Huaca del Sol: tenth-century textile evidence in later funerary contexts",
+              "name": "Huaca del Sol",
               "dates": "Broad tenth-century concentration; some individual distributions extend beyond AD 1000",
               "architecture": "Twenty AMS textile dates from Huaca del Sol Section 4 support substantial tenth-century activity, with some material extending into the early eleventh century. Moche, Highland Moche, Moche-Wari and Wari textile forms coexist in the studied assemblage; fibre dates, reopened tombs and possible heirlooms prevent exact burial dates or fixed ethnic assignments.",
-              "limits": "Published complex-area satellite-frame proxy, approximately 2 km radius; not the location of the specific excavated context. Descriptive century-scale concentration, not a combined calibrated 95% interval, complete burial interval or ending boundary. Individual SHCal 20/OxCal 4.4 distributions differ. Prefer individual Table 1 dates for precise event ingestion. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Dates refer to fibers. Tombs were reopened and some objects may have been kept for years.",
               "sources": [
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BE1A3AC5B9F77AC315A14EF72C11F4A6/S0003598X24001388a.pdf/textiles_dates_and_identity_in_the_late_occupation_of_the_huacas_de_moche_peru.pdf",
                 "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf",
@@ -4889,94 +4844,44 @@
               ]
             },
             {
-              "name": "Huacas de Moche: Early Chimú cemetery activity",
+              "name": "Early Chimú burials",
               "dates": "Approximately AD 1100–1250",
               "architecture": "An Early Chimú cemetery group of 25 individuals is assigned approximately to 1100–1250. Later burial at the same archaeological landscape demonstrates that the end of Moche temple-centered phases did not end its funerary significance.",
-              "limits": "Published complex-area satellite-frame proxy, approximately 2 km radius; not the location of the specific excavated context. Site synthesis phase supported by two radiocarbon determinations; not an identical date for all 25 people. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "A phase estimated from the cemetery context and two radiocarbon samples.",
               "sources": [
                 "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf",
                 "https://iris.cnr.it/retrieve/a602c432-33f9-4924-860d-3eeaaa04612e/Landscape%20Modifications%20Ascribed%20to%20El%20Ni%C3%B1o%20Events_compressed.pdf"
               ]
             },
             {
-              "name": "Huacas de Moche CA 43: late Chimú hearth context",
+              "name": "Compound 43 hearth",
               "dates": "Cal AD 1390–1451, 90.2% reported probability component, Beta-250412",
               "architecture": "A hearth in Architectural Compound 43 provides radiocarbon evidence for late Chimú activity at Huacas de Moche. This sampled burning context should be distinguished from broad cultural periods and from the separate Huanchaquito-Las Llamas mass-killing site.",
-              "limits": "Published complex-area satellite-frame proxy, approximately 2 km radius; not the location of the specific excavated context. Published calibrated component for charcoal 560±40 BP; not the complete 95.4% distribution, not independently recalibrated, and subject to wood-age/context limits. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "The quoted range is the 90.2% component of the charcoal result.",
               "sources": [
                 "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf",
                 "https://iris.cnr.it/retrieve/a602c432-33f9-4924-860d-3eeaaa04612e/Landscape%20Modifications%20Ascribed%20to%20El%20Ni%C3%B1o%20Events_compressed.pdf"
               ]
             }
           ]
-        },
-        {
-          "heading": "Interpretations and remaining questions",
-          "paragraphs": [
-            {
-              "text": "Valley-specific Moche chronologies remain beyond what can be established from the available abstract of Koons’s 2024 study.",
-              "sources": []
-            },
-            {
-              "text": "Rengifo places the Old Temple in 50–700 and the New Temple in 700–850. Quilter instead summarizes major building in the third and fourth centuries and a transition around 650. These accounts do not establish one agreed rebuilding year.",
-              "sources": []
-            },
-            {
-              "text": "The dated textiles concentrate in the tenth century, with some possible sample dates extending beyond 1000. Their distributions do not establish a single ending year for textile use or deposition.",
-              "sources": []
-            },
-            {
-              "text": "Fibre-growth dates, reopened tombs and possible heirlooms do not give exact deaths or a single simultaneous cemetery event. Textile categories are not direct ethnic/language assignments.",
-              "sources": []
-            },
-            {
-              "text": "CA 43 and CA 42 reported calibrated components carry 90.2% and 84%, not complete 95.4% distributions.",
-              "sources": []
-            },
-            {
-              "text": "Some official visitor descriptions differ from the primary studies on dimensions, temple names, and the extent of Gallinazo occupation. Those differences remain unresolved.",
-              "sources": []
-            },
-            {
-              "text": "A wooden-model burial has a broad date range of 1449–1648, spanning periods before and after Spanish arrival. Elsewhere at the site, later activity continued after residential contraction around 850.",
-              "sources": []
-            },
-            {
-              "text": "The location represents the area containing both huacas, with an approximate two-kilometer radius. It does not pinpoint an excavated room or deposit.",
-              "sources": []
-            }
-          ],
-          "rows": []
         }
       ],
       "sources": [
         {
-          "url": "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf",
-          "title": "Carlos Rengifo Henry Gayoso-Rullier Feren Castillo — Huacas de Moche: Dos mil años de ocupación prehispánica desde una perspectiva arqueológica"
+          "title": "Rengifo, Gayoso-Rullier and Castillo · Huacas de Moche across two millennia",
+          "url": "https://www.scielo.cl/pdf/eatacam/v68/0718-1043-eatacam-68-25.pdf"
         },
         {
-          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/BE1A3AC5B9F77AC315A14EF72C11F4A6/S0003598X24001388a.pdf/textiles_dates_and_identity_in_the_late_occupation_of_the_huacas_de_moche_peru.pdf",
-          "title": "Jeffrey Quilter Carlos Rengifo Moisés Tufinio Enrique Zavaleta Amy Oakland Lizbeth Pariona Muñoz Paul Szpak Maria Goretti Mieites Alonso Nobuko Shibayama Anahi Maturana-Fernandez — Textiles, dates and identity in the late occupation of the Huacas de Moche, Peru"
+          "title": "Quilter et al. · Archaeological plan and dated Huaca del Sol textiles",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/textiles-dates-and-identity-in-the-late-occupation-of-the-huacas-de-moche-peru/BE1A3AC5B9F77AC315A14EF72C11F4A6"
         },
         {
-          "url": "https://pure.psu.edu/en/publications/moche-chronology-of-ancient-peru-bayesian-assessment-of-radiocarb/",
-          "title": "Michele L. Koons Branden Cesare Rizzuto Lisa Trever Alicia Boswell Augusto Bazán Pérez Luis A. Muro Ynoñán Gabriel Prieto Carlos Rengifo Kayeleigh Sharp Edward Swenson Hugo Ikehara-Tsukayama Jessica Ortiz Zevallos Tirza Cotrina Roncal Richard J. George Jose M. Capriles Fuyuki Tokanai — Moche chronology of ancient Peru: Bayesian assessment of radiocarbon dates and ceramic styles from north to south"
+          "title": "Roselló et al. · Marine resources from Architectural Compound 9",
+          "url": "https://www.academia.edu/78547437/Marine_resources_from_an_urban_Moche_470_600_ad_area_in_the_Huacas_del_Sol_y_de_la_Luna_archaeological_complex_Trujillo_Peru_"
         },
         {
-          "url": "https://www.academia.edu/78547437/Marine_resources_from_an_urban_Moche_470_600_ad_area_in_the_Huacas_del_Sol_y_de_la_Luna_archaeological_complex_Trujillo_Peru_",
-          "title": "E. Roselló V. Vásquez A. Morales T. Rosales — Marine Resources from an Urban Moche (470–600 AD) Area in the Huacas del Sol y de la Luna Archaeological Complex (Trujillo, Peru)"
-        },
-        {
-          "url": "https://repositorio.uam.es/bitstream/handle/10486/672052/rosales_tham_teresa.pdf?isAllowed=y&sequence=1",
-          "title": "Teresa Rosales Tham — La industria ósea de la zona urbana Moche, Complejo Arqueológico Huacas del Sol y la Luna, Trujillo-Perú"
-        },
-        {
-          "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=114",
-          "title": "Ministerio de Comercio Exterior y Turismo del Perú — Inventario turístico: Huacas del Sol y de la Luna"
-        },
-        {
-          "url": "https://iris.cnr.it/retrieve/a602c432-33f9-4924-860d-3eeaaa04612e/Landscape%20Modifications%20Ascribed%20to%20El%20Ni%C3%B1o%20Events_compressed.pdf",
-          "title": "Marco Delle Rose — Landscape Modifications Ascribed to El Niño Events in Late Pre-Hispanic Coastal Peru"
+          "title": "Programa Internacional Moche · Survey of the Uhle Platform",
+          "url": "https://repositorio.pucp.edu.pe/server/api/core/bitstreams/177a84ee-dbbe-4611-8c96-d8d5d1a0fee4/content#page=4"
         }
       ]
     },

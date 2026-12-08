@@ -40,7 +40,9 @@
       "licenseEvidence": "National Park Service architectural survey, published as figure 4.17 in the agency’s 1984 Great Pueblo Architecture of Chaco Canyon. The plate carries no third-party image credit.",
       "width": 1620,
       "height": 1185,
-      "guideIds": ["pueblo-bonito"],
+      "guideIds": [
+        "pueblo-bonito"
+      ],
       "alt": "Measured plan of the D-shaped Pueblo Bonito great house, with numbered rooms along its arc, circular kivas and two courts divided by a central wing.",
       "caption": "The oldest rooms sit within the northern arc. A central row of rooms divides the West and East Courts. Circles mark kivas and other round features recorded in the plan.",
       "bytes": 140799,
@@ -1151,6 +1153,55 @@
       "bytes": 211061,
       "sha256": "911d6a3e3b9046bac4e0bb6078bf0af515fc69df408041ecae8407ea09a30843",
       "projectLicenseApplies": false
+    },
+    {
+      "creatorUrl": "https://www.cambridge.org/core/journals/antiquity/article/textiles-dates-and-identity-in-the-late-occupation-of-the-huacas-de-moche-peru/BE1A3AC5B9F77AC315A14EF72C11F4A6",
+      "sourcePage": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20250123073139764-0453%3AS0003598X24001388%3AS0003598X24001388_fig2.png?pub-status=live",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "checkedAt": "2026-12-08",
+      "guideIds": [
+        "moche"
+      ],
+      "projectLicenseApplies": false,
+      "id": "moche-site-plan",
+      "role": "site-plan",
+      "file": "moche-site-plan.png",
+      "title": "Excavated compounds of Huacas de Moche",
+      "creator": "Huacas de Moche Archaeological Project",
+      "sourceUrl": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20250123073139764-0453%3AS0003598X24001388%3AS0003598X24001388_fig2.png?pub-status=live",
+      "licenseEvidence": "Figure 2 of Quilter et al., Antiquity 98 (2024). The article gives the project a figure credit and applies CC BY 4.0, with no separate restriction on this figure. Publisher article and article license: https://www.cambridge.org/core/journals/antiquity/article/textiles-dates-and-identity-in-the-late-occupation-of-the-huacas-de-moche-peru/BE1A3AC5B9F77AC315A14EF72C11F4A6",
+      "width": 1583,
+      "height": 1081,
+      "bytes": 336055,
+      "sha256": "582b29f13f63bbfcfe029fc143a3cdb7c0919aa8b6411c7009b39fe5d752f477",
+      "alt": "Excavation plan with Huaca del Sol at left, the urban compounds in the middle, and the Old and New Temples of Huaca de la Luna at right.",
+      "caption": "The project plan shows the city's excavated buildings, its avenues and the two main huacas. Select a marker to read about that part of the site.",
+      "changes": "Publisher figure reproduced as supplied. The guide overlays numbered navigation markers."
+    },
+    {
+      "creatorUrl": "https://www.cambridge.org/core/journals/antiquity/article/textiles-dates-and-identity-in-the-late-occupation-of-the-huacas-de-moche-peru/BE1A3AC5B9F77AC315A14EF72C11F4A6",
+      "sourcePage": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20250123073139764-0453%3AS0003598X24001388%3AS0003598X24001388_fig3.png?pub-status=live",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "checkedAt": "2026-12-08",
+      "guideIds": [
+        "moche"
+      ],
+      "projectLicenseApplies": false,
+      "id": "moche-sol-urban-photo",
+      "file": "moche-sol-urban-photo.png",
+      "title": "Huaca del Sol beyond the urban compounds",
+      "creator": "Jeffrey Quilter and colleagues",
+      "sourceUrl": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20250123073139764-0453%3AS0003598X24001388%3AS0003598X24001388_fig3.png?pub-status=live",
+      "licenseEvidence": "Figure 3 of Quilter et al., Antiquity 98 (2024), an authors’ photograph distributed with the paper under CC BY 4.0. Publisher article and article license: https://www.cambridge.org/core/journals/antiquity/article/textiles-dates-and-identity-in-the-late-occupation-of-the-huacas-de-moche-peru/BE1A3AC5B9F77AC315A14EF72C11F4A6",
+      "width": 1583,
+      "height": 673,
+      "bytes": 1723555,
+      "sha256": "bde83d4635c31bbc7829a16265a932c2c15d971ff6d0ebb4790f26530928adaf",
+      "alt": "Excavated low walls of the urban zone in the foreground and the high adobe mass of Huaca del Sol behind them.",
+      "caption": "From the urban zone, low house walls lead the eye toward the adobe platform of Huaca del Sol.",
+      "changes": "Publisher photograph reproduced as supplied."
     }
   ]
 }

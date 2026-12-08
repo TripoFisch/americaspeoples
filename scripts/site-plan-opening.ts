@@ -1,6 +1,24 @@
 import {guideImagePath,htmlEscape as esc,safeSourceURL,type GuideMedia} from './guide-enrichment';
 
 const plans = {
+  moche: {
+    mediaId: 'moche-site-plan',
+    title: 'From Huaca del Sol to Cerro Blanco',
+    places: [
+      {label:'Huaca del Sol and the southern terrace',x:12.5,y:65,href:'#section-2'},
+      {label:'Urban zone and Compound 9',x:53.7,y:78.5,href:'#section-1'},
+      {label:'Uhle Platform',x:70.8,y:70.5,href:'#section-0'},
+      {label:'Old Temple of Huaca de la Luna',x:80.1,y:43.2,href:'#section-0'},
+      {label:'New Temple of Huaca de la Luna',x:94.9,y:44.7,href:'#section-0'},
+      {label:'Cerro Blanco hillside',x:93.5,y:29.3,href:'#section-3'},
+    ],
+    links: [
+      {label:'Open the full-size excavation plan',href:'guide-media/moche-site-plan.png'},
+      {label:'Photograph from the urban zone',href:'#historical-narrative'},
+      {label:'Terrain around Huacas de Moche',href:'#terrain-maps'},
+      {label:'Wari cities and connections ↗',href:'wari.html'},
+    ],
+  },
   'unalaska-village': {
     mediaId: 'iliuliuk-harbor-1875',
     title: 'Iliuliuk on the 1875 harbor chart',

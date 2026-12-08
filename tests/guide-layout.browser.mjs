@@ -711,6 +711,16 @@ try {
   assert.equal(await page.locator("#reading-2 tbody tr").count(), 3);
   await page.locator("#guide-media img").evaluate(img=>img.decode());
 
+  await page.goto(url + "sites/moche.html");
+  const mochePlan = page.locator("#place-map");
+  const mochePlanImage = mochePlan.locator(".guide-place-terrain img");
+  assert.ok((await mochePlanImage.boundingBox()).y<550);
+  await mochePlanImage.evaluate(img=>img.decode());
+  assert.equal(await mochePlan.locator(".guide-place-terrain a").count(),6);
+  await mochePlan.getByRole("link", { name: "Huaca del Sol and the southern terrace", exact: true }).first().click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2").textContent(),/tenth century/);
+  await page.locator("#historical-narrative img").evaluate(img=>img.decode());
   await page.goto(url + "sites/maya-culture.html");
   const historyTimeline = page.locator("#maya-chronology");
   assert.ok((await historyTimeline.boundingBox()).y < 650);
