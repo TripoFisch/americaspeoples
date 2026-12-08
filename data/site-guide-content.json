@@ -5776,21 +5776,16 @@
     {
       "id": "paquime",
       "title": "Paquimé",
-      "intro": "Follow earlier houses, the multistorey town, animal husbandry and a directly dated interment. Wider connections did not make this place a copy of another city.",
+      "intro": "At Paquimé, earthen houses framed courtyards, canals supplied water, and people raised macaws. Start at the Central Plaza, then follow the evidence for how the town grew and how people used its buildings.",
       "sections": [
         {
-          "heading": "Settlements beside water",
+          "heading": "Pit houses near water",
           "paragraphs": [
             {
-              "text": "INAH's account begins with pit-house settlements near streams and springs around 600 CE, well before the surviving multistory town. Their setting puts access to water and everyday settlement choices at the beginning of the story. Around 900, the institutional sequence describes a change toward earthen courtyard houses. The early interval is a broad place-area phase, not a direct date for the later public buildings. Keeping it separate makes Paquimé's development visible without projecting its eventual monumental form backward over several centuries.",
+              "text": "INAH describes early villages near streams and springs from about 600 CE. People dug shallow pits and roofed them with branches and earth. These villages preceded the multistory town visible today.",
               "sources": [
-                "https://lugares.inah.gob.mx/es/node/4353"
-              ]
-            },
-            {
-              "text": "Illustrative frame within official early-settlement account, approximately 600–900 CE.",
-              "sources": [
-                "https://lugares.inah.gob.mx/es/node/4353"
+                "https://lugares.inah.gob.mx/es/node/4353",
+                "https://lugares.inah.gob.mx/es/node/5624"
               ]
             }
           ],
@@ -5800,17 +5795,11 @@
           "heading": "Courtyards and earthen walls",
           "paragraphs": [
             {
-              "text": "Around 900 CE, the official sequence describes a transition from pit houses to earthen-walled houses arranged around courtyards. Household and workshop spaces provide a view of architecture organized around recurring activities rather than isolated monuments. The approximate date marks a change in the settlement account; it is not evidence that every household rebuilt at once. Later mitochondrial research also challenges a simple population-replacement explanation for Paquimé's growth, although those maternal-line results cannot assign identities or origins to the occupants of any particular courtyard.",
+              "text": "Around 900 CE, INAH’s sequence shows a shift toward earthen rooms grouped around courtyards. Larger community rooms carried forward earlier gathering practices. Mitochondrial DNA from earlier and later burials supports continuity among the maternal lines sampled, with room for smaller-scale migration.",
               "sources": [
                 "https://lugares.inah.gob.mx/es/node/4353",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478173/"
-              ]
-            },
-            {
-              "text": "Approximate change around 900 CE; not an exactly dated citywide rebuilding.",
-              "sources": [
-                "https://lugares.inah.gob.mx/es/node/4353",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478173/"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478173/",
+                "https://lugares.inah.gob.mx/es/node/5624"
               ]
             }
           ],
@@ -5820,90 +5809,61 @@
           "heading": "The Medio town",
           "paragraphs": [
             {
-              "text": "During the Medio period, large residential units, plazas, specialized buildings and public works transformed Paquimé's scale. Casa Amurallada is a named component that INAH assigns to this phase, while the existing town record supplies the conventional 1200–1450 CE frame. Some regional chronologies begin the phase closer to 1150, so the starting boundary remains approximate. Recent mitochondrial results suggest substantial maternal-line continuity across the town's rise. Architectural elaboration and increasing connections therefore need not be narrated as a new population simply replacing an older one.",
+              "text": "Many chronologies date the town’s main building phase to 1200–1450 CE. Some researchers place the Medio phase’s start around 1150. Work in the House of the Pillars adds new radiocarbon evidence, and repeated remodeling makes it possible to trace several phases within the same building.",
               "sources": [
                 "https://lugares.inah.gob.mx/es/node/4353",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478173/"
-              ]
-            },
-            {
-              "text": "Viewing year near conventional Medio onset; regional chronology can start around 1150 or 1200.",
-              "sources": [
-                "https://lugares.inah.gob.mx/es/node/4353",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478173/"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Water through the town",
-          "paragraphs": [
-            {
-              "text": "The water system connected collection, filtering, storage and distribution with life inside the town. INAH describes the Depósito de Agua, a principal reservoir and channels supplying residential spaces. These components help explain the maintenance and coordination needed to sustain dense earthen architecture. Irrigation also belongs to the wider agricultural account, but it should not be confused with a fully reconstructed street-by-street supply network. The viewing year falls within the town's broad phase; no independent narrow construction date was verified for each tank, filter or channel.",
-              "sources": [
-                "https://lugares.inah.gob.mx/es/node/4353"
-              ]
-            },
-            {
-              "text": "Illustrative view within the broad town phase; no independently dated construction year for each channel.",
-              "sources": [
-                "https://lugares.inah.gob.mx/es/node/4353"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Raising macaws and moving knowledge",
-          "paragraphs": [
-            {
-              "text": "Scarlet macaws connect Paquimé's architecture with animal care, specialized labor and wider circulation. Casa de las Guacamayas provides a named setting for bird keeping, while isotope research on 29 specimens indicates that most were probably raised locally, with some possible nonlocal origins. The checked abstract does not establish that every sampled bird came from that house. Nor do strontium values trace a unique trade route. The scene therefore brings local husbandry into the exchange story rather than treating every exotic bird as a newly imported object.",
-              "sources": [
-                "https://asu.elsevierpure.com/en/publications/investigating-pre-hispanic-scarlet-macaw-origins-through-radiogen/",
-                "https://lugares.inah.gob.mx/es/node/4353"
-              ]
-            },
-            {
-              "text": "Illustrative Medio-phase frame; isotope specimens are not independently assigned to 1320.",
-              "sources": [
-                "https://asu.elsevierpure.com/en/publications/investigating-pre-hispanic-scarlet-macaw-origins-through-radiogen/",
-                "https://lugares.inah.gob.mx/es/node/4353"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "A dated act at the House of the Well",
-          "paragraphs": [
-            {
-              "text": "The House of the Well contains an activity dated more directly than many of the town's architectural phases: an interment associated with its central roof-support post. The radiocarbon result calibrates to 1301–1397 CE at 95.4% probability. Tree-ring measurements from the building are older and lack outer rings, preventing their simple use as exact construction dates. The source interprets the interment in relation to ritual and the building's erection. Those interpretations remain distinct from the measured dating result and from claims about the entire community.",
-              "sources": [
-                "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2024_Sedig_Antiquity_Pacquime.pdf"
-              ]
-            },
-            {
-              "text": "Viewing frame within calibrated 1301–1397 CE, 95.4% probability.",
-              "sources": [
-                "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2024_Sedig_Antiquity_Pacquime.pdf"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Decline without an invented disappearance",
-          "paragraphs": [
-            {
-              "text": "Paquimé’s large-scale occupation declined during the fifteenth century, bringing its main town phase to an end around the conventional date of 1450. Its households, water systems, bird keeping, and ritual spaces had developed through different histories. The changing use of this built landscape transformed the regional center, although the available evidence does not establish one final departure date or a single cause of decline.",
-              "sources": [
-                "https://whc.unesco.org/en/list/560",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478173/",
+                "https://www.revistas.inah.gob.mx/index.php/ventana/article/view/17351",
                 "https://asu.elsevierpure.com/en/publications/investigating-pre-hispanic-scarlet-macaw-origins-through-radiogen/"
               ]
-            },
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Water through town",
+          "paragraphs": [
             {
-              "text": "Late-phase viewing frame; approximately fifteenth-century decline, not a last-person date.",
+              "text": "An aqueduct carried water from a spring northwest of Paquimé. Reservoirs held it, and channels carried it to residential areas. Irrigation served fields beyond the dense town. The published plans show how the waterworks fit the town, while the construction dates of individual channels remain open.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4353",
+                "https://lugares.inah.gob.mx/sites/default/files/zonasf/203_paquime.pdf#page=3",
+                "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2024_Sedig_Antiquity_Pacquime.pdf"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Raising macaws",
+          "paragraphs": [
+            {
+              "text": "The House of the Macaws preserves pens that INAH associates with keeping birds. Strontium measurements from scarlet macaws recovered at Paquimé suggest that most were raised locally, with a few possible arrivals from elsewhere. The results leave the origins of individual nonlocal birds open.",
+              "sources": [
+                "https://asu.elsevierpure.com/en/publications/investigating-pre-hispanic-scarlet-macaw-origins-through-radiogen/",
+                "https://lugares.inah.gob.mx/es/node/4353"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "A dated burial at the House of the Well",
+          "paragraphs": [
+            {
+              "text": "Radiocarbon analysis dates a child’s burial beside the main roof-support post to 1301–1397 CE at 95.4% probability. The post’s last surviving rings are older, and trimming could have removed later rings. Sedig and colleagues propose that the burial and erection of the post happened together.",
+              "sources": [
+                "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2024_Sedig_Antiquity_Pacquime.pdf"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "The end of the main town phase",
+          "paragraphs": [
+            {
+              "text": "The large settlement declined during the fifteenth century. About 1450 is a conventional endpoint for its main urban phase. The date of the last departure and the causes of decline remain uncertain.",
               "sources": [
                 "https://whc.unesco.org/en/list/560",
                 "https://asu.elsevierpure.com/en/publications/investigating-pre-hispanic-scarlet-macaw-origins-through-radiogen/"
@@ -5918,27 +5878,27 @@
           "rows": [
             {
               "name": "Early pit-house settlement phase",
-              "dates": "600 CE–900 CE. Approximate official historical phase in CE; site-area narrative, not a direct sample or date for surviving multistory units.",
+              "dates": "About 600–900 CE",
               "architecture": "INAH describes pit-house settlements near water before the courtyard-house transformation.",
-              "limits": "Location is a broad place proxy; do not turn this into a mapped extent or every building's chronology. Approximate official historical phase in CE; site-area narrative, not a direct sample or date for surviving multistory units. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Regional phase for earlier villages.",
               "sources": [
                 "https://lugares.inah.gob.mx/es/node/4353"
               ]
             },
             {
               "name": "Transition toward courtyard houses",
-              "dates": "900 CE. Approximate occurrence around 900 CE; point event indicates conventional transition, not exact synchronized rebuilding.",
+              "dates": "About 900 CE",
               "architecture": "Earthen courtyard-house arrangements replace the earlier pit-house pattern in the official sequence.",
-              "limits": "No household-specific absolute construction date. Approximate occurrence around 900 CE; point event indicates conventional transition, not exact synchronized rebuilding. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Approximate transition in INAH’s account.",
               "sources": [
                 "https://lugares.inah.gob.mx/es/node/4353"
               ]
             },
             {
               "name": "Casa Amurallada within the Medio phase",
-              "dates": "1,200 CE–1,450 CE. Building assigned to Medio; conventional phase bracket 1200–1450 CE, not measured duration of occupation of every room.",
+              "dates": "1200–1450 CE",
               "architecture": "INAH explicitly places construction of Casa Amurallada in the Medio period.",
-              "limits": "Keep phase-association label; the source does not establish exact construction or abandonment years. Building assigned to Medio; conventional phase bracket 1200–1450 CE, not measured duration of occupation of every room. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Conventional dates for the phase that includes this building.",
               "sources": [
                 "https://lugares.inah.gob.mx/es/node/4353",
                 "https://whc.unesco.org/en/list/560"
@@ -5946,65 +5906,23 @@
             },
             {
               "name": "Medio-period macaw raising",
-              "dates": "1,200 CE–1,450 CE. Phase-associated activity; accessed source gives approximately 1150/1200–1450 CE, use shared 1200–1450 conventional window.",
+              "dates": "About 1150 or 1200–1450 CE",
               "architecture": "Macaw isotope results support mainly local raising with some possible nonlocal birds.",
-              "limits": "Full provenience and chronology tables not accessed; do not claim continuous breeding throughout the whole interval or a specific distant source route. Phase-associated activity; accessed source gives approximately 1150/1200–1450 CE, use shared 1200–1450 conventional window. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Broad phase in the isotope study. Some birds may have come from elsewhere.",
               "sources": [
                 "https://asu.elsevierpure.com/en/publications/investigating-pre-hispanic-scarlet-macaw-origins-through-radiogen/"
               ]
             },
             {
               "name": "House of the Well dated interment",
-              "dates": "1,301 CE–1,397 CE. Calibrated CE, 95.4% interval, IntCal 20/OxCal 4.4.4; raw measurement is 620±15 radiocarbon BP and must not be subtracted directly from 1950.",
+              "dates": "1301–1397 CE, 95.4% probability",
               "architecture": "A directly dated interment is associated with the central support post of the House of the Well.",
-              "limits": "Interval is a dating probability, not duration of activity; sacrifice, social status and contemporaneous post erection are interpretations. Calibrated CE, 95.4% interval, IntCal 20/OxCal 4.4.4; raw measurement is 620±15 radiocarbon BP and must not be subtracted directly from 1950. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "The calibrated date applies to the burial. Its relationship to the erection of the post is an interpretation.",
               "sources": [
                 "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2024_Sedig_Antiquity_Pacquime.pdf"
               ]
             }
           ]
-        },
-        {
-          "heading": "Interpretations and remaining questions",
-          "paragraphs": [
-            {
-              "text": "Scholars place the beginning of the Medio phase around either 1150 or 1200. Its chronology therefore remains broader than a single agreed starting year.",
-              "sources": []
-            },
-            {
-              "text": "Timbers from the House of the Well lack their outer rings, so their tree-ring dates do not identify the exact year of construction.",
-              "sources": []
-            },
-            {
-              "text": "One individual's close parental relatedness cannot establish all Paquimé residents' marriage practices, status or identity.",
-              "sources": []
-            },
-            {
-              "text": "Macaw isotope values constrain possible origins, not a unique source locality or drawn trade route.",
-              "sources": []
-            },
-            {
-              "text": "Maternal mitochondrial continuity does not demonstrate absence of all migration, language continuity, or an ethnic identification.",
-              "sources": []
-            },
-            {
-              "text": "No verified source here establishes one citywide massacre or the disappearance of everyone at 1450.",
-              "sources": []
-            },
-            {
-              "text": "The construction dates of individual water-management features and their precise locations remain unresolved in the available documentation.",
-              "sources": []
-            },
-            {
-              "text": "Verified descendant perspectives remain an important gap in the sources presented here.",
-              "sources": []
-            },
-            {
-              "text": "Isotope measurements help investigate origins and diets. Their implications for elite ritual and political organization require additional interpretation.",
-              "sources": []
-            }
-          ],
-          "rows": []
         }
       ],
       "sources": [
@@ -6027,6 +5945,18 @@
         {
           "url": "https://whc.unesco.org/en/list/560",
           "title": "UNESCO World Heritage Centre — Archaeological Zone of Paquimé, Casas Grandes"
+        },
+        {
+          "title": "INAH — Paquimé site plan and short route",
+          "url": "https://lugares.inah.gob.mx/sites/default/files/zonasf/203_paquime.pdf#page=3"
+        },
+        {
+          "title": "INAH — Recent radiocarbon dates from the House of the Pillars",
+          "url": "https://www.revistas.inah.gob.mx/index.php/ventana/article/view/17351"
+        },
+        {
+          "title": "INAH — The architecture of Paquimé and changes in social life",
+          "url": "https://lugares.inah.gob.mx/es/node/5624"
         }
       ]
     },

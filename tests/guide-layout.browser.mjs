@@ -492,6 +492,14 @@ try {
   await page.waitForURL(/#section-2$/);
   assert.match(await page.locator("#section-2").textContent(), /1827.*1839.*1840.*1858/s);
 
+  await page.goto(url + "sites/paquime.html");
+  const paquimeMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await paquimeMap.boundingBox()).y < 550);
+  assert.equal(await paquimeMap.getByRole("link").count(), 7);
+  await paquimeMap.getByRole("link", { name: "House of the Well" }).click();
+  await page.waitForURL(/#section-5$/);
+  assert.match(await page.locator("#section-5").textContent(), /1301–1397 CE.*95\.4%/s);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

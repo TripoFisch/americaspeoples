@@ -76,7 +76,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Monte Albán](../../../sites/monte-alban.html) · live in v0.43.49
 - [x] [Northern Idaho’s rivers and gathering places](../../../sites/northern-idaho.html) · live in v0.43.50
 - [x] [Northwest Canada: Yukon and Mackenzie River places](../../../sites/canada-northwest.html) · live in v0.43.51
-- [ ] [Pacific Canada: shorelines, villages and colonial encounters](../../../sites/canada-pacific.html)
+- [x] [Pacific Canada: coast and Fraser River](../../../sites/canada-pacific.html) · live in v0.43.52
 - [ ] [Paquimé](../../../sites/paquime.html)
 - [ ] [Patagonia and Tierra del Fuego from the Atlantic to the Beagle Channel](../../../sites/patagonia-tierra-del-fuego.html)
 - [ ] [Prairie Canada: foodways, Métis settlements and treaty encounters](../../../sites/canada-prairies.html)
