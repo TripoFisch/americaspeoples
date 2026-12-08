@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.56 — December 8, 2026
+
+Adds ten linked places along the St. Lawrence and tightens the chapters on Iroquoian communities, diplomacy and continuing homelands.
+
 ## 0.43.55 — December 8, 2026
 
 Adds a linked map of Canadian prairie sites and clarifies the evidence for local cultivation, Métis settlements and treaty negotiations.

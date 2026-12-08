@@ -940,6 +940,41 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.rcaanc-cirnac.gc.ca/eng/1100100028793/1581292336658',label:'Read Treaty 7 ↗'},
     ],
   },
+  'canada-st-lawrence': {
+    title: 'Villages and alliances along the St. Lawrence',
+    terrainAlt: 'Relief map of the St. Lawrence valley from the Ottawa River and Montréal to Rimouski, with the Saguenay and Lac Saint-Jean to the north',
+    caption: 'Follow stone-working sites, St. Lawrence Iroquoian villages, places of diplomacy and continuing Indigenous communities. The Saint-Anicet marker opens all three nearby excavated villages.',
+    horizontalCrop: [.12,.94],
+    verticalCrop: [.04,.95],
+    labels: [
+      {name:'Ottawa River',coordinates:[-75.37,45.76]},
+      {name:'St. Lawrence River',coordinates:[-70.75,47.35]},
+      {name:'Lac Saint-Jean',coordinates:[-71.90,48.76]},
+    ],
+    groups: [
+      {heading:'Archaeological places',tone:'green',places:[
+        {id:'saint-anicet',name:'Saint-Anicet villages',record:'canada-east-droulers-village',section:0,row:null},
+        {id:'kruger',name:'Kruger 2 site area',record:'northeast-kruger2-context',section:0,row:null,offset:[-12,14]},
+        {id:'rimouski',name:'Rimouski site area',record:'northeast-rimouski-context',section:0,row:null},
+      ]},
+      {heading:'Colonial encounters and diplomacy',tone:'rust',places:[
+        {id:'cap-rouge',name:'Cap-Rouge',record:'canada-east-caprouge-1541',section:1,row:null,offset:[-14,16]},
+        {id:'alouettes',name:'Pointe aux Alouettes',record:'canada-east-tadoussac-1603',section:1,row:null},
+        {id:'montreal',name:'Montréal and the Great Peace',record:'canada-east-great-peace-1701',section:2,row:null},
+        {id:'wendake',name:'Wendake',record:'canada-east-wendake-1697',section:2,row:null,offset:[14,-11]},
+        {id:'odanak',name:'Odanak',record:'canada-east-odanak-1759',section:2,row:null,offset:[11,-12]},
+      ]},
+      {heading:'Continuing homelands',tone:'blue',places:[
+        {id:'kitigan-zibi',name:'Kitigan Zibi',record:'canada-east-kitigan-zibi-1853',section:3,row:null},
+        {id:'mashteuiatsh',name:'Mashteuiatsh',record:'canada-east-mashteuiatsh-1856',section:3,row:null},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://pacmusee.qc.ca/en/treaty-great-peace-montreal/',label:'Read the Great Peace of Montréal ↗'},
+      {href:'https://www.surlestracesilnu.ca/en/sedentarisation/creation-ministere-affaires-indiennes/mashteuiatsh.php',label:'Pekuakamiulnuatsh history of Mashteuiatsh ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

@@ -516,6 +516,14 @@ try {
   await page.waitForURL(/#section-3$/);
   assert.match(await page.locator("#section-3").textContent(), /3 August 1871.*outside the written treaty.*22 September 1877/s);
 
+  await page.goto(url + "sites/canada-st-lawrence.html");
+  const stLawrenceMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await stLawrenceMap.boundingBox()).y < 550);
+  assert.equal(await stLawrenceMap.getByRole("link").count(), 10);
+  await stLawrenceMap.getByRole("link", { name: "Montréal and the Great Peace" }).click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2").textContent(), /4 August 1701.*Kondiaronk/s);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
