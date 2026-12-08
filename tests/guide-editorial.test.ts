@@ -52,6 +52,31 @@ test('fossil catalogue introductions distinguish map markers from catalogue entr
  }
 });
 
+test('fossil catalogue entries carry complete summaries and keep key dating disputes visible', () => {
+ const fossilGuides = [...guides('africa/hominin-fossils-deep-dives'), ...guides('europe/neanderthal-fossils-deep-dives')];
+ for (const guide of fossilGuides) {
+  for (const {cells, sources} of guide.sections.at(-1)!.rows!) {
+   assert.ok(cells.every(cell => !/…|\.{3}/.test(cell)), `${guide.id}: ${cells[0]}`);
+   assert.ok(sources.length > 0, `${guide.id}: ${cells[0]} needs a citation`);
+  }
+ }
+ const australopiths = fossilGuides.find(guide => guide.id === 'world-australopithecus-fossils')!;
+ const rows = australopiths.sections.at(-1)!.rows!;
+ const member4 = rows.find(row => row.cells[0].startsWith('Sterkfontein Member 4'))!;
+ assert.match(member4.cells.join(' '), /cosmogenic/i);
+ assert.match(member4.cells.join(' '), /fossil-animal|faun|biochron/i);
+ assert.equal(member4.sources.some(url => url.includes('2123516119')), true);
+ assert.equal(member4.sources.some(url => url.includes('2210627119')), true);
+ const early = fossilGuides.find(guide => guide.id === 'world-pre-1ma-world')!;
+ const kozarnika = early.sections.at(-1)!.rows!.find(row => row.cells[0].startsWith('Kozarnika Cave'))!;
+ assert.match(kozarnika.cells.join(' '), /0\.75.*1\.6|1\.6.*0\.75/);
+ assert.match(kozarnika.cells.join(' '), /magnetostratigraphy/i);
+ const neanderthals = fossilGuides.find(guide => guide.id === 'world-neanderthal-fossils')!;
+ const qaleh = neanderthals.sections.at(-1)!.rows!.find(row => row.cells[0].startsWith('Qaleh Kurd'))!;
+ assert.match(qaleh.cells.join(' '), /molar/i);
+ assert.doesNotMatch(qaleh.cells.join(' '), /canine/i);
+});
+
 test('Grăunceanu describes the evidence and cites the published disagreement', () => {
  const guide = guides('africa/hominin-fossils-deep-dives').find(item => item.id === 'world-pre-1ma-world')!;
  const row = guide.sections.at(-1)!.rows!.find(item => item.cells[0].startsWith('Grăunceanu'))!;

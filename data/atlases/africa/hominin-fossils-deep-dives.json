@@ -22,14 +22,15 @@
         "points": [
           {
             "id": "koro-toro",
-            "label": "Koro Toro KT 12/13/40, Chad",
+            "label": "Koro Toro, Chad",
             "coordinates": [
               18.88,
               16.0
             ],
-            "date": "~3.58 Ma (10Be/9Be)",
-            "description": "Westernmost Australopithecus (A. bahrelghazali 'Abel') 2,500 km west of the Rift Valley.",
+            "date": "3.58 ± 0.27 Ma at KT 12",
+            "description": "Cosmogenic dating of sediment at KT 12 gives the age estimate for the site that yielded the Abel jaw.",
             "sources": [
+              "https://doi.org/10.1038/378273a0",
               "https://doi.org/10.1073/pnas.0708015105"
             ]
           },
@@ -41,7 +42,7 @@
               11.47
             ],
             "date": "3.8–3.3 Ma (40Ar/39Ar)",
-            "description": "Coexistence of late A. anamensis (MRD), early A. afarensis (Kadanuumuu), and A. deyiremeda (Burtele foot).",
+            "description": "The region yielded the MRD cranium of A. anamensis, the Korsi Dora skeleton of A. afarensis, and fossils assigned to A. deyiremeda at other localities.",
             "sources": [
               "https://doi.org/10.1038/s41586-019-1513-8",
               "https://doi.org/10.1038/s41586-025-09714-4"
@@ -94,10 +95,10 @@
               40.48,
               9.75
             ],
-            "date": "~4.2–3.9 Ma",
-            "description": "Southeastern Afar margin early Australopithecus teeth and femur.",
+            "date": "Early Pliocene",
+            "description": "A lower molar is assigned to Australopithecus, with a tentative resemblance to A. afarensis.",
             "sources": [
-              "https://doi.org/10.1537/ase.070426"
+              "https://hrcak.srce.hr/file/44068"
             ]
           },
           {
@@ -108,10 +109,12 @@
               5.02
             ],
             "date": "4.18–2.95 Ma",
-            "description": "Fejej 4.18 Ma A. anamensis and Omo Usno/Shungura Members A–B A. afarensis.",
+            "description": "A dental analysis found the Fejej teeth closer to A. anamensis. Teeth from early Usno and Shungura deposits have been assigned to A. afarensis.",
             "sources": [
               "https://doi.org/10.1016/0047-2484(91)90005-G",
-              "https://doi.org/10.1007/978-94-007-5919-0_2"
+              "https://doi.org/10.1006/jhev.1996.0010",
+              "https://doi.org/10.1016/j.jhevol.2014.05.008",
+              "https://cir.cenieh.es/handle/20.500.12136/3298"
             ]
           },
           {
@@ -149,10 +152,11 @@
               35.92,
               0.72
             ],
-            "date": "~4.45–3.2 Ma",
-            "description": "KNM-TH 13150 mandible (~4.45 Ma) and Baringo mid-Pliocene Australopithecus fossils.",
+            "date": "About 4.4–3.0 Ma",
+            "description": "The Tabarin jaw has been compared with both Ardipithecus and early australopiths. The younger Sinibo jaw is a separate find.",
             "sources": [
               "https://doi.org/10.1002/ajpa.1330720104",
+              "https://doi.org/10.4207/PA.2015.ART94",
               "https://doi.org/10.37520/fi.2022.020"
             ]
           },
@@ -203,11 +207,18 @@
               27.74,
               -26.0
             ],
-            "date": "3.76–1.977 Ma",
-            "description": "Sterkfontein Little Foot, Jacovec & Member 4 (Sts 5), Gladysvale, and 1.98 Ma Malapa A. sediba.",
+            "date": "About 3.7–2.0 Ma across dated contexts",
+            "description": "Sterkfontein, Gladysvale and Malapa preserve different australopith assemblages. Published dates for some Sterkfontein deposits disagree.",
             "sources": [
+              "https://doi.org/10.1016/j.jhevol.2018.04.004",
               "https://doi.org/10.1073/pnas.2123516119",
-              "https://doi.org/10.1126/science.1184950"
+              "https://doi.org/10.1038/nature14268",
+              "https://doi.org/10.17159/sajs.2017/20160085",
+              "https://doi.org/10.1002/evan.22049",
+              "https://doi.org/10.1073/pnas.2210627119",
+              "https://doi.org/10.1002/evan.21972",
+              "https://doi.org/10.1002/ajpa.1330920109",
+              "https://wiredspace.wits.ac.za/server/api/core/bitstreams/ee0b26ff-47e9-40fd-9cbd-c7ccffbdafc6/content"
             ]
           },
           {
@@ -227,24 +238,29 @@
       },
       "sections": [
         {
-          "heading": "Origins & Australopithecus anamensis (5.0–3.8 Ma)",
+          "heading": "Early jaws and Australopithecus anamensis",
           "paragraphs": [
             {
-              "text": "Fragmentary cf. anamensis jaws at Lothagam (~5.0–4.2 Ma) and Tabarin (~4.45 Ma) precede the first rich radiation of Australopithecus anamensis across the East African Rift between ~4.3 Ma (Ileret mandible, Lewis et al. 2024) and ~3.8 Ma (Woranso-Mille MRD cranium). Along the Awash and Turkana rivers—at Kanapoi (type site, 4.17–4.07 Ma), Asa Issie (4.2–4.1 Ma directly above Ardipithecus ramidus), Fejej, Galili, and Allia Bay—thickened molar enamel and human-like hindlimb tibiae confirm habitual bipedalism in woodland-bushland corridors.",
+              "text": "The partial jaws from Lothagam and Tabarin are hard to classify. The earliest securely assigned A. anamensis specimen in this catalogue is the 4.3-million-year-old Ileret jaw. Kanapoi, Allia Bay and Asa Issie add jaws, teeth and limb bones. The Kanapoi tibia supports habitual upright walking.",
               "sources": [
+                "https://doi.org/10.1002/ajpa.1330700406",
+                "https://doi.org/10.4207/PA.2015.ART94",
+                "https://doi.org/10.1002/ajpa.1330720104",
                 "https://doi.org/10.1016/j.jhevol.2024.103579",
+                "https://doi.org/10.1007/978-94-007-5919-0_2",
                 "https://doi.org/10.1038/nature04629",
+                "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-anamensis",
                 "https://doi.org/10.1038/376565a0",
-                "https://doi.org/10.1038/s41586-019-1513-8"
+                "https://doi.org/10.1038/29972"
               ]
             }
           ]
         },
         {
-          "heading": "Mid-Pliocene Radiation: A. afarensis, A. deyiremeda, A. bahrelghazali & Late Survivors (3.85–2.5 Ma)",
+          "heading": "Australopiths across eastern and central Africa",
           "paragraphs": [
             {
-              "text": "Australopithecus afarensis endured for nearly a million years from Belohdelie (~3.89 Ma) and Laetoli (3.85–3.46 Ma) through Woranso-Mille KSD-VP-1/1 ('Kadanuumuu'), Maka (3.4 Ma), Dikika ('Selam'), Hadar (AL 129, Lucy AL 288-1, AL 333 'First Family'), Omo Usno/Shungura, Koobi Fora Tulu Bor, Chemeron, and Kantis near Nairobi (~1,740 m upland Rift shoulder). Yet Woranso-Mille proves mid-Pliocene diversity: between 3.5 and 3.3 Ma, A. afarensis lived side-by-side with A. deyiremeda, whose climbing-adapted Burtele foot was firmly attributed in 2025.",
+              "text": "A. afarensis is known from Laetoli, Woranso-Mille, Maka, Dikika and Hadar, with additional specimens from Kenya. A. deyiremeda overlaps it in time at Woranso-Mille. A later study linked the Burtele foot to A. deyiremeda based on teeth and jaws found at Burtele.",
               "sources": [
                 "https://doi.org/10.1002/ajpa.21183",
                 "https://doi.org/10.1016/j.jhevol.2016.01.006",
@@ -252,7 +268,7 @@
               ]
             },
             {
-              "text": "Far west in Chad, the Koro Toro sites (KT 12 'Abel', KT 13, KT 40; ~3.58 Ma) reveal an australopith population (A. bahrelghazali) flourishing along Lake Chad woodland-sedgelands 2,500 km from the Rift. Later still, after 2.8 Ma, Bouri yields megadont A. garhi (~2.5 Ma) while Villmoare et al. (2025) documented a late non-afarensis Australopithecus overlapping chronologically with earliest Homo at Ledi-Geraru (~2.78–2.59 Ma).",
+              "text": "The Abel jaw from KT 12 documents Australopithecus in the Chad Basin. In Ethiopia, Bouri preserves A. garhi. Teeth from Ledi-Geraru show that Australopithecus and early Homo were both present in the Afar region before 2.5 million years ago.",
               "sources": [
                 "https://doi.org/10.1073/pnas.0708015105",
                 "https://doi.org/10.1038/s41586-025-09390-4"
@@ -261,20 +277,22 @@
           ]
         },
         {
-          "heading": "Southern African Karst Caves & Dating Controversies (3.76–1.98 Ma)",
+          "heading": "Southern African cave fossils and their dates",
           "paragraphs": [
             {
-              "text": "Southern Africa's Australopithecus fossils accumulated inside dolomitic limestone sinkholes at Taung, Makapansgat, Sterkfontein (Jacovec Cavern, Member 2 Silberberg 'Little Foot', Member 4 Sts 5 'Mrs. Ples', Member 5), Gladysvale, and Malapa (1.977 Ma A. sediba). Because caves lack volcanic tuffs, chronology hinges on uranium-lead flowstone dating, mammalian biochronology (~3.0–2.0 Ma for Taung/Makapansgat/Member 4), and 26Al/10Be cosmogenic nuclide burial ages pushing Member 2 'Little Foot' (~3.67 Ma), Jacovec (~3.76 Ma), and Member 4 (~3.4 Ma) back to the Mid-Pliocene.",
+              "text": "Caves at Sterkfontein, Gladysvale and Malapa preserve several australopith assemblages. Cosmogenic burial estimates put sampled sediment at Jacovec at about 3.61 million years and parts of Sterkfontein Member 4 at about 3.5–3.4 million. Comparisons with fossil animals and dates from cave flowstone have been used to argue for younger ages at Member 4. Researchers disagree over how the dated material relates to the fossils.",
               "sources": [
+                "https://doi.org/10.1016/j.jhevol.2018.04.004",
                 "https://doi.org/10.1073/pnas.2123516119",
-                "https://doi.org/10.1073/pnas.2210627119",
+                "https://doi.org/10.1038/nature14268",
+                "https://doi.org/10.17159/sajs.2017/20160085",
                 "https://doi.org/10.1002/evan.22049",
-                "https://doi.org/10.1126/science.1184950",
-                "https://doi.org/10.1098/rsbl.2024.0185"
+                "https://doi.org/10.1073/pnas.2210627119",
+                "https://doi.org/10.1002/evan.21972"
               ]
             },
             {
-              "text": "Alongside age disputes, Ronald Clarke and colleagues distinguish two southern species—A. prometheus (StW 573 'Little Foot' and Makapansgat) and A. africanus—whereas Beaudet (2023) and others interpret the Sterkfontein variation as a single variable species. Newly verified 2025 enamel palaeoproteomic peptides from Member 4 open new biomolecular windows into South African australopiths.",
+              "text": "Researchers also disagree about species. Some assign Little Foot to A. prometheus. Other analyses treat much of the Sterkfontein material as variation within A. africanus. Dating the deposits and identifying the fossils are separate questions.",
               "sources": [
                 "https://doi.org/10.1002/evan.21972",
                 "https://doi.org/10.17159/sajs.2025/18571"
@@ -304,25 +322,25 @@
             {
               "cells": [
                 "Lothagam (Apak / Nawata, West Turkana, Kenya)",
-                "Australopithecus Anamensis, Australopithecus Unassigned",
-                "~5.0–4.2 million years ago (Tephrostratigraphy (basal Apak Member / Upper Nawata) & mammalian biochronology)",
-                "The KNM-LT 329 right mandibular corpus fragment with M1 (discovered 1967) and isolated teeth represent one of the earliest post-Miocene East African hominins bridging Ardipithecus/late…"
+                "Unassigned early hominin",
+                "About 4.9–4.2 million years ago • geological bracket",
+                "The partial lower jaw KNM-LT 329 preserves its first molar. Its size is unlike that of Ardipithecus in a later comparison. The jaw’s age and species remain uncertain."
               ],
               "sources": [
                 "https://doi.org/10.1002/ajpa.1330700406",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.4207/PA.2015.ART94"
               ]
             },
             {
               "cells": [
                 "Tabarin (Chemeron Formation, Tugen Hills, Kenya)",
-                "Australopithecus Anamensis, Australopithecus Unassigned",
-                "~4.48–4.41 million years ago (40Ar/39Ar single-crystal laser-fusion tuff dating in the Baringo/Tugen Hills sequence)",
-                "Right mandibular fragment with heavily worn M1–M2 recovered at Tabarin in the Baringo Basin; variably assigned to Ardipithecus ramidus or cf. Australopithecus anamensis right around the…"
+                "Early hominin, possibly Ardipithecus",
+                "About 4.4 million years ago • Chemeron Formation",
+                "The partial lower jaw KNM-TH 13150 preserves two molars. Ward and Hill compared it with early australopiths. A later analysis found that its molar size also fits Ardipithecus."
               ],
               "sources": [
                 "https://doi.org/10.1002/ajpa.1330720104",
-                "https://doi.org/10.37520/fi.2022.020"
+                "https://doi.org/10.4207/PA.2015.ART94"
               ]
             },
             {
@@ -340,25 +358,23 @@
             {
               "cells": [
                 "Asa Issie & Aramis (Middle Awash, Ethiopia)",
-                "Australopithecus Anamensis",
-                "~4.2–4.1 million years ago (40Ar/39Ar tuff correlation above the 4.4 Ma Aramis Ardipithecus ramidus beds)",
-                "Over 30 A. anamensis specimens (ASI-VP-2/2 maxilla/dentition, femur shaft, foot phalanx) stratified directly above 4.4 Ma Ardipithecus ramidus in the Middle Awash, evidencing an evolutionary…"
+                "Australopithecus anamensis at Asa Issie, Ardipithecus ramidus at Aramis",
+                "About 4.2–4.1 million years ago at Asa Issie, 4.4 million at Aramis",
+                "The Asa Issie teeth, jaws and limb fragments occur in younger deposits than the Aramis Ardipithecus fossils. White and colleagues proposed an evolutionary succession from this sequence."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature04629",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1038/nature04629"
               ]
             },
             {
               "cells": [
                 "Galili (Somali Region, Southern Afar, Ethiopia)",
-                "Australopithecus Anamensis, Australopithecus Unassigned",
-                "~4.2–3.9 million years ago (Basalt 40Ar/39Ar geochronology & Pliocene suid/proboscidean biochronology)",
-                "Dental remains and proximal femur fragments from the Mount Galili Formation on the southeastern Afar margin, documenting early Pliocene Australopithecus across lake-margin and woodland…"
+                "Australopithecus, tentative resemblance to A. afarensis",
+                "Early Pliocene",
+                "The lower third molar GLL 33 has thick enamel and a crown shape consistent with Australopithecus. The describing team tentatively compared it with A. afarensis."
               ],
               "sources": [
-                "https://doi.org/10.1537/ase.070426",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://hrcak.srce.hr/file/44068"
               ]
             },
             {
@@ -375,21 +391,22 @@
             {
               "cells": [
                 "Fejej FJ-4 (South Omo, Ethiopia)",
-                "Australopithecus Anamensis",
-                "~4.18–4.0 million years ago (40Ar/39Ar dating of overlying basalts capping the FJ-4 fossiliferous sand)",
-                "Five associated mandibular teeth (FJ-4-SB-1 to 5) recovered north of the Kenyan border in southern Ethiopia, matching Kanapoi and Asa Issie Australopithecus anamensis dental proportions."
+                "Australopithecus, probably A. anamensis",
+                "About 4.2–4.0 million years ago • geological estimate",
+                "The Fejej lower teeth were first compared with A. afarensis. A later dental analysis found a closer match to A. anamensis."
               ],
               "sources": [
                 "https://doi.org/10.1016/0047-2484(91)90005-G",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1006/jhev.1996.0010",
+                "https://doi.org/10.1016/j.jhevol.2014.05.008"
               ]
             },
             {
               "cells": [
                 "Allia Bay Area 261 (East Turkana, Kenya)",
-                "Australopithecus Anamensis",
-                "~3.97 million years ago (40Ar/39Ar dating of the Moiti Tuff immediately overlying the fossil-bearing bonebed)",
-                "Over two dozen craniodental and postcranial specimens (KNM-ER 30200 maxilla, radius, teeth) from Allia Bay on the east shore of Lake Turkana, forming the paratype hypodigm alongside Kanapoi…"
+                "Australopithecus anamensis",
+                "About 3.9–4.0 million years ago",
+                "The Allia Bay jaws, teeth and other fossils helped define A. anamensis alongside the Kanapoi material. Later fieldwork added specimens to the original sample."
               ],
               "sources": [
                 "https://doi.org/10.1038/376565a0",
@@ -399,9 +416,9 @@
             {
               "cells": [
                 "Belohdelie (Middle Awash, Ethiopia)",
-                "Australopithecus Afarensis, Australopithecus Anamensis",
-                "~3.89 million years ago (40Ar/39Ar dating of the Cindery Tuff (~3.85 Ma) and adjacent basalt/tuffs in the Sagantole Formation)",
-                "Partial frontal cranium (BEL-VP-1/1) preserving supraorbital brow and frontal squama morphology closely aligning with Australopithecus afarensis during its temporal transition/overlap with…"
+                "Australopithecus afarensis, proposed",
+                "About 3.9 million years ago",
+                "BEL-VP-1/1 preserves the forehead and brow region. A comparison with the 3.8-million-year-old Woranso-Mille skull assigned the frontal to A. afarensis, supporting possible overlap with A. anamensis."
               ],
               "sources": [
                 "https://doi.org/10.1016/0047-2484(87)90049-X",
@@ -422,9 +439,9 @@
             {
               "cells": [
                 "Laetoli & Garusi (Northern Tanzania)",
-                "Australopithecus Afarensis",
-                "3.85–3.46 million years ago (40Ar/39Ar dating of Tuff 7 (3.66 Ma) and Lower/Upper Laetolil Beds volcanic ashes)",
-                "Beside the Site G and Site S footprint trails, Laetoli yielded Garusi 1 (1939 Kohl-Larsen maxilla) and Mary Leakey's 1974–1979 Upper Laetolil skeletal/dental series including LH 4 — the…"
+                "Australopithecus afarensis fossils, footprint makers inferred",
+                "Pliocene fossil beds • tracks about 3.66 million years ago",
+                "Laetoli yielded the type jaw LH 4. Researchers attribute the Site G and S trails to upright hominins. The team that reexamined Site A argued that a different kind of hominin made those prints."
               ],
               "sources": [
                 "https://doi.org/10.1002/ajpa.21183",
@@ -446,28 +463,26 @@
             {
               "cells": [
                 "Sterkfontein Jacovec Cavern (Gauteng, South Africa)",
-                "Australopithecus Africanus, Australopithecus Prometheus",
-                "~3.76 Ma (cosmogenic) vs ~2.8–2.6 Ma (debated) (Cosmogenic 26Al/10Be burial dating of quartz breccia vs paleomagnetic/faunal correlation)",
-                "Deep chamber in the Sterkfontein cave system yielding the StW 578 partial cranium, clavicle, and limb bones; cosmogenic burial dates (~3.76 Ma) challenge faunal/U-Pb estimates by suggesting…"
+                "Australopithecus",
+                "3.61 ± 0.09 million years ago • dated sediment sample",
+                "StW 578 preserves part of the cranial vault. The 2022 cosmogenic estimate dates the sampled cave sediment. It is distinct from the age estimates for Little Foot and Member 4."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2018.04.004",
-                "https://doi.org/10.1073/pnas.2123516119",
-                "https://doi.org/10.1007/978-94-007-5919-0_3"
+                "https://doi.org/10.1073/pnas.2123516119"
               ]
             },
             {
               "cells": [
                 "Sterkfontein Member 2 Silberberg Grotto (South Africa)",
-                "Australopithecus Prometheus, Australopithecus Africanus",
-                "~3.67 Ma (cosmogenic) vs ~2.8–2.2 Ma (U-Pb/faunal debate) (Isochron 26Al/10Be burial dating (~3.67 Ma) vs flowstone U-Pb (~2.8–2.2 Ma) & biochronology)",
-                "At >90% anatomical completeness, StW 573 ('Little Foot', an elderly adult female excavated over 20 years from dolomitic breccia by Ronald Clarke) is the most complete Australopithecus…"
+                "Australopithecus, species debated",
+                "3.67 ± 0.16 million years ago by cosmogenic burial dating • younger estimates disputed",
+                "StW 573, or Little Foot, preserves much of the skeleton. Granger’s team dated the enclosing sediment to about 3.67 million years. Kramers and Dirks argued that inherited material could make the fossil younger. Its assignment to A. prometheus remains debated."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2019.05.008",
+                "https://doi.org/10.1038/nature14268",
                 "https://doi.org/10.17159/sajs.2017/20160085",
-                "https://doi.org/10.1002/evan.22049",
-                "https://doi.org/10.1073/pnas.2210627119"
+                "https://doi.org/10.1002/evan.22049"
               ]
             },
             {
@@ -483,58 +498,55 @@
             },
             {
               "cells": [
-                "Koro Toro KT 13 & KT 40 (Bahr el Ghazal, Chad)",
-                "Australopithecus Bahrelghazali",
-                "~3.58 million years ago (Cosmogenic 10Be/9Be sediment nuclide dating & biochronological fauna correlation)",
-                "Companion localities to KT 12 ('Abel') in the Bahr el Ghazal basin (~2,500 km west of the East African Rift), yielding additional dental/gnathic remains and C4 savanna-wetland isotope…"
+                "Koro Toro localities (Chad Basin)",
+                "Australopithecus bahrelghazali, species distinction debated",
+                "Pliocene • the 3.58 ± 0.27 million year estimate is for KT 12",
+                "The KT 12 jaw is the type fossil. Nearby Koro Toro material adds to the west-central African sample. The dated sediment at KT 12 does not give each nearby find the same age."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.0708015105",
-                "https://doi.org/10.5852/cr-palevol2024v23a29"
+                "https://doi.org/10.1038/378273a0",
+                "https://doi.org/10.1073/pnas.0708015105"
               ]
             },
             {
               "cells": [
                 "Omo Usno & Shungura Members A–B (Lower Omo Valley, Ethiopia)",
-                "Australopithecus Afarensis, Australopithecus Unassigned",
-                "~3.6–2.95 million years ago (40Ar/39Ar dating of Tuffs U-10, A, B, and C across the Shungura master section)",
-                "Isolated Australopithecus molars and premolars (e.g., W-752, L-1, Omo 28) from the lower Shungura and Usno formations bridging the Pliocene transition before Paranthropus aethiopicus and…"
+                "Australopithecus afarensis and less diagnostic teeth",
+                "About 3.4 million years ago onward in the published dental sample",
+                "A comparative study of the Usno and Shungura teeth assigns the oldest diagnostic specimens to A. afarensis. Isolated teeth from other levels offer less secure identifications."
               ],
               "sources": [
-                "https://doi.org/10.1007/978-94-007-5919-0_2",
-                "https://doi.org/10.1002/ajpa.21183"
+                "https://cir.cenieh.es/handle/20.500.12136/3298"
               ]
             },
             {
               "cells": [
                 "Woranso-Mille Korsi Dora (Afar, Ethiopia)",
-                "Australopithecus Afarensis",
-                "~3.58 million years ago (Single-crystal 40Ar/39Ar ash dating and paleomagnetic reversal stratigraphy)",
-                "Partial large adult skeleton (~1.5–1.6 m tall) KSD-VP-1/1 ('Kadanuumuu', meaning 'big man'), preserving scapula, ribs, clavicle, pelvis, tibia, and arm bones 400 kyr older than Lucy,…"
+                "Australopithecus afarensis",
+                "About 3.58 million years ago",
+                "KSD-VP-1/1 is a partial adult skeleton with shoulder, trunk and limb bones. Its lower limb and pelvis add evidence for upright walking in A. afarensis before Lucy."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.1004527107",
-                "https://doi.org/10.1038/s41586-025-09714-4"
+                "https://doi.org/10.1073/pnas.1004527107"
               ]
             },
             {
               "cells": [
                 "Kantis Fossil Site (Ongata Rongai, Nairobi Margin, Kenya)",
-                "Australopithecus Afarensis",
-                "~3.5 million years ago (K-Ar/40Ar-39Ar volcanic tuff dating & Pliocene mammalian biochronology)",
-                "First Australopithecus afarensis locality discovered on the elevated eastern shoulder of the Kenya Rift Valley near Nairobi (~1,740 m modern elevation), yielding KNM-KN 46421 forearm ulna and…"
+                "Australopithecus afarensis",
+                "About 3.5 million years ago",
+                "Teeth and a fragmentary forearm bone extend the known range of A. afarensis to the Kenyan Rift shoulder. Associated animals indicate a more grass-rich setting than at some contemporary Rift floor sites."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2016.01.006",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1016/j.jhevol.2016.01.006"
               ]
             },
             {
               "cells": [
                 "Woranso-Mille Leado Dido'a & Mesgid Dora (Afar, Ethiopia)",
-                "Australopithecus Afarensis, Australopithecus Deyiremeda, Australopithecus Unassigned",
-                "3.5–3.3 million years ago (40Ar/39Ar volcanic tuff correlation across the Woranso-Mille fault blocks)",
-                "Craniodental and postcranial finds reported by Melillo et al. (2021) and Haile-Selassie et al. (2025) from Leado Dido'a and Mesgid Dora, confirming that up to three distinct hominin adaptive…"
+                "Australopithecus afarensis at Leado Dido’a, A. deyiremeda elsewhere at Woranso-Mille",
+                "About 3.5–3.3 million years ago",
+                "Melillo and colleagues assigned the Leado Dido’a fossils to A. afarensis. Separate Woranso-Mille finds underpin A. deyiremeda, including teeth and the foot that a later study tentatively assigned to it at Burtele."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2021.102956",
@@ -544,9 +556,9 @@
             {
               "cells": [
                 "Chemeron Formation Localities (Baringo Basin, Kenya)",
-                "Australopithecus Unassigned, Australopithecus Afarensis",
-                "~3.5–3.2 million years ago (Pliocene biochronology and Chemeron Formation tephrostratigraphy)",
-                "Additional mid-Pliocene hominid molars/premolar specimens documented by Pickford, Senut & colleagues (2022) from Baringo County, linking Kenya's Central Rift to contemporary Ethiopian Afar…"
+                "Unassigned hominin jaw, compared with Australopithecus",
+                "About 3.4–3.0 million years ago • Sinibo Member",
+                "The Sinibo jaw is larger than the older jaw fragments in the study. Its teeth compare in size with large A. afarensis specimens, but the comparison leaves the species open."
               ],
               "sources": [
                 "https://doi.org/10.37520/fi.2022.020"
@@ -578,25 +590,24 @@
             {
               "cells": [
                 "Hadar Locality AL 129 (Sidi Hakoma Member, Ethiopia)",
-                "Australopithecus Afarensis",
-                "~3.4 million years ago (40Ar/39Ar Sidi Hakoma Tuff (3.42 Ma) & Denen Dora stratigraphy)",
-                "Discovered in October 1973 a year before Lucy, the AL 129-1 distal femur and proximal tibia demonstrated an unmistakably human-like bicondylar valgus knee angle in a small ~3.4 Ma Pliocene…"
+                "Australopithecus afarensis",
+                "About 3.4 million years ago",
+                "The A.L. 129-1 knee includes parts of the femur and tibia. Its angled femur carries the knee beneath the trunk, supporting habitual upright walking."
               ],
               "sources": [
-                "https://doi.org/10.1002/ajpa.21183",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1038/260293a0",
+                "https://doi.org/10.1002/ajpa.21183"
               ]
             },
             {
               "cells": [
                 "Maka (Middle Awash, Ethiopia)",
-                "Australopithecus Afarensis",
-                "~3.4 million years ago (40Ar/39Ar dating of the Sidi Hakoma Tuff / Maka sand unit)",
-                "Key early-to-mid-sequence A. afarensis collection (MAK-VP-1/12 complete mandible, femur, humerus, ulna) proving morphological unity between Tanzanian Laetoli (~3.66 Ma) and Ethiopian Hadar…"
+                "Australopithecus afarensis",
+                "About 3.4 million years ago",
+                "The Maka fossils include a well-preserved lower jaw and limb fragments. The describing team placed the jaw within A. afarensis alongside the Laetoli and Hadar samples."
               ],
               "sources": [
-                "https://doi.org/10.1038/366261a0",
-                "https://doi.org/10.1002/ajpa.21183"
+                "https://doi.org/10.1038/366261a0"
               ]
             },
             {
@@ -613,27 +624,26 @@
             {
               "cells": [
                 "Koobi Fora Lokochot & Tulu Bor Members (East Turkana, Kenya)",
-                "Australopithecus Afarensis, Australopithecus Unassigned",
-                "~3.4–3.0 million years ago (40Ar/39Ar dating of Tulu Bor Tuff (3.44 Ma) & Lokochot tephra correlations)",
-                "Rare mid-Pliocene cranial and dental fragments (including KNM-ER 2602 temporal/parietal fragments and Area 117/129/204 specimens) documenting Australopithecus presence in East Turkana…"
+                "Australopithecus afarensis and unassigned hominin",
+                "Middle Pliocene • Lokochot and Tulu Bor members",
+                "The cranial fragment KNM-ER 2602 from Tulu Bor was assigned to A. afarensis. The Lokochot molar fragment KNM-ER 2603 is less diagnostic."
               ],
               "sources": [
-                "https://doi.org/10.5852/cr-palevol2024v23a29",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://www.sciencedirect.com/science/article/pii/004724848890022X",
+                "https://doi.org/10.1016/j.jhevol.2025.103731"
               ]
             },
             {
               "cells": [
                 "Sterkfontein Member 4 (Gauteng, South Africa)",
-                "Australopithecus Africanus, Australopithecus Prometheus",
-                "~3.4 Ma (cosmogenic 2022) vs ~2.6–2.07 Ma (U-Pb & monkey biochronology) (26Al/10Be cosmogenic nuclides (Granger 2022) vs flowstone U-Pb & cercopithecid biochronology (Frost 2022))",
-                "Richest single Australopithecus assemblage on Earth (>500 specimens across decades of work by Broom, Robinson, Tobias & Clarke), including Sts 5 ('Mrs. Ples'), Sts 14 pelvis/spine, Sts 71,…"
+                "Australopithecus africanus, with other assignments proposed",
+                "3.49–3.41 million years ago in the cosmogenic study • earlier studies favored younger ages",
+                "Member 4 includes Sts 5, or Mrs. Ples. Granger’s team dated the cave breccia to about 3.5–3.4 million years and argued that younger flowstones formed later. Fossil-animal comparisons and flowstone-based chronologies support younger estimates."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.2123516119",
                 "https://doi.org/10.1073/pnas.2210627119",
-                "https://doi.org/10.1002/evan.21972",
-                "https://doi.org/10.17159/sajs.2025/18571"
+                "https://doi.org/10.1002/evan.21972"
               ]
             },
             {
@@ -650,13 +660,13 @@
             {
               "cells": [
                 "Hadar AL 333 ('First Family') & AL 444-2 (Ethiopia)",
-                "Australopithecus Afarensis",
-                "3.2–3.0 million years ago (40Ar/39Ar Kadar Hadar Member tuffs (BKT-2, Kada Hadar Tuff 3.20 Ma))",
-                "AL 333 yielded >240 bones of at least 17 individuals (adults and juveniles) deposited rapidly in one sheetflood channel ~3.2 Ma, while nearby AL 444-2 (3.0 Ma) preserves the most complete…"
+                "Australopithecus afarensis",
+                "About 3.2 million years ago at A.L. 333, about 3.0 million at A.L. 444-2",
+                "A.L. 333 preserves the remains of several individuals. A study of the deposit found evidence of stream processes and burial, leaving the cause and timing of their deaths open. A.L. 444-2 is a separate, younger skull."
               ],
               "sources": [
-                "https://doi.org/10.1002/ajpa.21183",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1038/368449a0",
+                "https://repository.si.edu/bitstream/handle/10088/8443/paleo_2008_GSA_SPE446-09.pdf"
               ]
             },
             {
@@ -697,10 +707,10 @@
             },
             {
               "cells": [
-                "Ledi-Geraru Gurumaha & Lee Adoyta (Afar, Ethiopia)",
-                "Australopithecus Unassigned, Early Homo",
-                "2.78–2.59 million years ago (40Ar/39Ar Gurumaha & Lee Adoyta volcanic tuff tephrochronology)",
-                "Ten new hominin teeth reported by Villmoare et al. (2025, Nature) at ~2.78 and ~2.59 Ma proving that a late-surviving, previously undescribed non-afarensis species of Australopithecus…"
+                "Ledi-Geraru, Gurumaha, Lee Adoyta and Giddi Sands (Afar, Ethiopia)",
+                "Australopithecus and early Homo",
+                "About 2.78–2.59 million years ago • several dated horizons",
+                "Isolated teeth attributed to Homo come from deposits about 2.78 and 2.59 million years old. Teeth from Lee Adoyta at about 2.63 million years resemble Australopithecus but differ from known A. afarensis teeth."
               ],
               "sources": [
                 "https://doi.org/10.1038/s41586-025-09390-4"
@@ -731,25 +741,26 @@
             {
               "cells": [
                 "Gladysvale Cave (Gauteng, South Africa)",
-                "Australopithecus Africanus",
-                "~2.4–2.0 million years ago (ESR, paleomagnetism & flowstone U-series/U-Pb stratigraphy)",
-                "Recognized in 1992 by Lee Berger and Phillip Tobias as the first new Australopithecus cave discovered in the Cradle of Humankind in 44 years, yielding A. africanus teeth (GVH-1, GVH-2) and…"
+                "Australopithecus cf. africanus",
+                "About 2.5–1.7 million years ago, a preliminary estimate from associated mammals.",
+                "Two isolated teeth were attributed to Australopithecus with possible A. africanus affinities. The early estimate comes from fauna in breccia samples, and the cave also contains much younger deposits."
               ],
               "sources": [
-                "https://doi.org/10.1002/evan.10054",
-                "https://doi.org/10.1007/978-94-007-5919-0_3"
+                "https://doi.org/10.1002/ajpa.1330920109",
+                "https://wiredspace.wits.ac.za/server/api/core/bitstreams/ee0b26ff-47e9-40fd-9cbd-c7ccffbdafc6/content"
               ]
             },
             {
               "cells": [
                 "Sterkfontein Member 5 / StW 53 Infill (South Africa)",
-                "Australopithecus Africanus, Early Homo",
-                "~2.18–1.7 million years ago (Cosmogenic nuclide burial & U-Pb flowstone constraints)",
-                "Crushed StW 53 cranium and Oldowan-bearing Member 5 East deposits marking the late Pliocene–Early Pleistocene boundary at Sterkfontein, variably attributed to terminal A. africanus or…"
+                "Australopithecus or early Homo, disputed",
+                "The StW 53 infill has competing estimates, about 2.6–2.0 or 1.78–1.49 million years ago",
+                "The StW 53 cranium has been assigned to both Australopithecus and Homo habilis. It came from an infill distinct from the nearby Oldowan deposits. The original stratigraphic report records no tools in place in the fossil’s infill."
               ],
               "sources": [
-                "https://doi.org/10.1007/978-94-007-5919-0_3",
-                "https://doi.org/10.1002/evan.21972"
+                "https://www.sciencedirect.com/science/article/pii/S0047248499903925",
+                "https://doi.org/10.1016/j.jhevol.2010.09.001",
+                "https://www.sciencedirect.com/science/article/pii/S0305440325002389"
               ]
             },
             {
@@ -975,6 +986,78 @@
         {
           "title": "Rowan, J. & Wood, B. A. (2024). Dart and the Taung juvenile: making sense of a century-old record of hominin evolution in Africa. Biology Letters.",
           "url": "https://doi.org/10.1098/rsbl.2024.0185"
+        },
+        {
+          "url": "https://doi.org/10.4207/PA.2015.ART94",
+          "title": "Kissel and Hawks (2015) · What are the Lothagam and Tabarin mandibles?"
+        },
+        {
+          "url": "https://hrcak.srce.hr/file/44068",
+          "title": "Macchiarelli et al. (2004) · Early Pliocene hominid tooth from Galili, Somali Region, Ethiopia"
+        },
+        {
+          "url": "https://doi.org/10.1038/nature14268",
+          "title": "Granger et al. (2015) · New cosmogenic burial ages for Sterkfontein Member 2 Australopithecus and Member 5 Oldowan"
+        },
+        {
+          "url": "https://doi.org/10.1038/378273a0",
+          "title": "Brunet et al. (1995) · The first australopithecine 2,500 kilometres west of the Rift Valley"
+        },
+        {
+          "url": "https://cir.cenieh.es/handle/20.500.12136/3298",
+          "title": "Hlusko et al. (2024) · Taxonomic assignments for the 3.4 Ma to 1.1 Ma hominin postcanine teeth from the Usno and Shungura formations"
+        },
+        {
+          "url": "https://doi.org/10.1038/260293a0",
+          "title": "Johanson and Taieb (1976) · Plio-Pleistocene hominid discoveries in Hadar, Ethiopia"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/004724848890022X",
+          "title": "Kimbel (1988) · Identification of a partial cranium of Australopithecus afarensis from the Koobi Fora Formation, Kenya"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2025.103731",
+          "title": "Hominin fossil record of the Omo–Turkana Basin (Journal of Human Evolution, 2025)"
+        },
+        {
+          "url": "https://doi.org/10.1038/368449a0",
+          "title": "Kimbel, Johanson and Rak (1994) · The first skull and other new discoveries of Australopithecus afarensis at Hadar"
+        },
+        {
+          "url": "https://repository.si.edu/bitstream/handle/10088/8443/paleo_2008_GSA_SPE446-09.pdf",
+          "title": "Behrensmeyer (2008) · Paleoenvironmental context of the Pliocene A.L. 333 hominin locality"
+        },
+        {
+          "url": "https://profleeberger.com/files/gvoriginal_description.pdf",
+          "title": "Berger et al. (1993) · Gladysvale: First early hominid site discovered in South Africa since 1948"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0047248499903925",
+          "title": "Kuman and Clarke (2000) · Stratigraphy, artefact industries and hominid associations for Sterkfontein, Member 5"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2010.09.001",
+          "title": "Herries and Shaw (2011) · Palaeomagnetic analysis of the Sterkfontein palaeocave deposits"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0305440325002389",
+          "title": "Is the StW 53 cranium the earliest evidence of tool-assisted hominin modification? · A reanalysis of the surface marks and stratigraphic context"
+        },
+        {
+          "url": "https://doi.org/10.1002/ajpa.1330920109",
+          "title": "Berger and Tobias (1993) · Gladysvale: first early hominid site discovered in South Africa since 1948"
+        },
+        {
+          "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/ee0b26ff-47e9-40fd-9cbd-c7ccffbdafc6/content",
+          "title": "Berger (1993) · A preliminary estimate of the age of the Gladysvale australopithecine site"
+        },
+        {
+          "url": "https://doi.org/10.1006/jhev.1996.0010",
+          "title": "Kappelman et al. (1996) · Age of Australopithecus afarensis from Fejej, Ethiopia"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2014.05.008",
+          "title": "Ward et al. (2014) · Taxonomic affinity of the Pliocene hominin fossils from Fejej, Ethiopia"
         }
       ],
       "relatedGuideIds": [
@@ -1026,7 +1109,7 @@
               4.3
             ],
             "date": "6.0–1.0 Ma",
-            "description": "Orrorin, Ardipithecus, A. anamensis/afarensis, Lomekwi 3 (3.3 Ma), Oldowan, Ledi-Geraru Homo (2.8 Ma), and Ileret H. erectus tracks (1.5 Ma).",
+            "description": "Fossils from the Afar and Turkana basins include early australopiths and early Homo. Lomekwi preserves stone tools, and Ileret preserves footprints whose makers are inferred from track shape.",
             "sources": [
               "https://doi.org/10.1038/nature14464",
               "https://doi.org/10.1126/science.ado5275"
@@ -1040,7 +1123,7 @@
               -2.99
             ],
             "date": "3.66–1.4 Ma",
-            "description": "Laetoli tracks, ~2.9 Ma Nyayanga Paranthropus Oldowan, H. habilis/P. boisei, and 1.7 Ma FLK West Acheulean.",
+            "description": "Laetoli preserves footprints. Nyayanga preserves Oldowan tools and separate Paranthropus teeth. Olduvai preserves early Homo and Paranthropus fossils and later Acheulean tools.",
             "sources": [
               "https://doi.org/10.1126/science.abo7452",
               "https://doi.org/10.1038/srep17839"
@@ -1067,7 +1150,7 @@
               36.21
             ],
             "date": "2.44–1.3 Ma",
-            "description": "Trans-Saharan Oldowan at Aïn Boucherit (2.44 & 1.92 Ma) and 1.3 Ma Morocco Acheulean.",
+            "description": "Aïn Boucherit preserves Oldowan tools and marked bones in two dated horizons. Thomas Quarry I preserves a later Acheulean record in Morocco.",
             "sources": [
               "https://doi.org/10.1126/science.aau0008"
             ]
@@ -1102,13 +1185,13 @@
           },
           {
             "id": "graunceanu-korolevo",
-            "label": "Grăunceanu, Kozarnika & Korolevo (1.95–1.4 Ma)",
+            "label": "Grăunceanu and Korolevo",
             "coordinates": [
               23.5,
               45.8
             ],
             "date": "1.95–1.4 Ma",
-            "description": "Possible tool marks on bones at Grăunceanu are disputed. This regional marker also includes Korolevo, where stone tools date to about 1.42 million years ago.",
+            "description": "Researchers disagree about marks on animal bones at Grăunceanu. At Korolevo, sediment dating places stone tools at about 1.42 million years ago.",
             "sources": [
               "https://doi.org/10.1038/s41467-025-56154-9",
               "https://www.sciencedirect.com/science/article/abs/pii/S0047248425001393",
@@ -1117,16 +1200,21 @@
           },
           {
             "id": "pirro-vallonnet",
-            "label": "Pirro Nord, Monte Poggiolo & Vallonnet (1.6–1.0 Ma)",
+            "label": "Pirro Nord, Monte Poggiolo and Vallonnet",
             "coordinates": [
               11.9,
               44.0
             ],
-            "date": "1.6–1.0 Ma",
-            "description": "Circum-Adriatic & Ligurian coastal Mode 1 gates into western/southern Europe.",
+            "date": "Early Pleistocene • site ages differ",
+            "description": "Stone artifacts were found in Italy and southeastern France. At Pirro Nord, fossil-based estimates and numerical dating have yielded different ages.",
             "sources": [
-              "https://doi.org/10.1127/pala/298/2013/107",
-              "https://doi.org/10.1038/s41598-017-10178-4"
+              "https://www.sciencedirect.com/science/article/pii/S1040618211000681",
+              "https://doi.org/10.1016/j.quageo.2024.101519",
+              "https://www.sciencedirect.com/science/article/pii/S104061821000087X",
+              "https://www.sciencedirect.com/science/article/pii/S0277379117307382",
+              "https://doi.org/10.1038/s41598-017-10178-4",
+              "https://doi.org/10.1016/j.epsl.2011.05.025",
+              "https://doi.org/10.1016/j.quascirev.2017.10.031"
             ]
           },
           {
@@ -1244,26 +1332,26 @@
           },
           {
             "id": "wallacea-pre1m",
-            "label": "Calio (Sulawesi) & Wolo Sege (Flores), Wallacea (1.48–1.02 Ma)",
+            "label": "Calio (Sulawesi) and Wolo Sege (Flores)",
             "coordinates": [
               120.5,
               -6.5
             ],
-            "date": "1.48–1.02 Ma",
-            "description": "Oceanic island colonization across deep Wallace's Line trenches by >1.04 Ma (Calio) and 1.02 Ma (Wolo Sege).",
+            "date": "At least about 1 million years ago",
+            "description": "The two island sites preserve stone tools. The Calio age estimate spans about 1.48–1.04 million years. A volcanic layer above the Wolo Sege tools dates to about 1.02 million years.",
             "sources": [
               "https://doi.org/10.1038/s41586-025-09348-6",
-              "https://doi.org/10.1016/j.quascirev.2022.107721"
+              "https://doi.org/10.1038/nature08844"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "African Deep Roots: Hominins, Earliest Tools & Trans-Saharan Spread (7.0–1.0 Ma)",
+          "heading": "Early fossils and tools in Africa",
           "paragraphs": [
             {
-              "text": "All firmly established hominin evolutionary origins prior to ~2.5 million years ago took place inside Africa: Sahelanthropus tchadensis (~7 Ma, Chad), Orrorin tugenensis (~6 Ma, Kenya), Ardipithecus kadabba and ramidus (5.8–4.3 Ma, Ethiopia), Australopithecus (~4.3–1.98 Ma across Chad, East Africa, and South Africa), Kenyanthropus platyops (~3.5 Ma), and Paranthropus (~2.9–1.0 Ma). Stone-tool behavior emerged by ~3.3 Ma at Lomekwi 3 (unknown Pliocene maker, possibly Kenyanthropus or A. afarensis), followed by ~3.0–2.6 Ma early Oldowan flake-and-core assemblages at Nyayanga (with Paranthropus!), Namorotukunan, Ledi-Geraru Bokol Dora, East Gona, and Omo Member F.",
+              "text": "African fossil sites document Sahelanthropus, Orrorin, Ardipithecus, Australopithecus, Kenyanthropus and Paranthropus over several million years. Stone tools date to about 3.3 million years ago at Lomekwi 3. Nyayanga, Namorotukunan and sites in Ethiopia preserve later Oldowan tools. The presence of a fossil nearby rarely identifies the toolmaker.",
               "sources": [
                 "https://doi.org/10.1038/nature14464",
                 "https://doi.org/10.1126/science.abo7452",
@@ -1271,7 +1359,7 @@
               ]
             },
             {
-              "text": "By ~2.44 Ma, hominin toolmakers had already crossed a humid 'Green Sahara' corridor to reach Mediterranean Algeria at Aïn Boucherit (Sahnouni et al. 2018), while by 1.76–1.3 Ma early Homo erectus carried Large Cutting Tools (Early Acheulean handaxes and cleavers) from Kokiselei 4, Olduvai FLK West, and Konso to high 2,000–2,400 m Ethiopian plateaus (Melka Kunture & Gadeb), South Africa's Rietputs 15 Vaal gravels (~1.55 Ma), and Thomas Quarry I in Morocco (~1.3 Ma).",
+              "text": "The Aïn Boucherit deposits in Algeria preserve Oldowan tools and marked bones. Later, large cutting tools appear at Kokiselei, Olduvai and Konso, with Acheulean sites documented elsewhere in eastern, southern and northern Africa. The finds establish where and when tools occur. They leave the routes and toolmakers open in most cases.",
               "sources": [
                 "https://doi.org/10.1126/science.aau0008",
                 "https://doi.org/10.1126/science.add9115",
@@ -1304,12 +1392,20 @@
               ]
             },
             {
-              "text": "Transparent boundaries on contested claims & empty continents: Several claimed pre-2 Ma Eurasian/Crete traces—including Crete Trachilos prints (~5.7 Ma), NW India Masol (~2.6 Ma), Germany Untermaßfeld (~1.05 Ma), Taman Kermek/Dagestan Muhkai, and China Renzidong/Longgupo mandible affinities—are plotted explicitly with clear cautions because geofact fracture kinematics, stratigraphic reworking, or non-hominin anatomy remain unresolved. Conversely, Zero confirmed >1 Ma hominin sites exist in the Americas, Sahul/Australia, Pacific islands, Greenland, or high Arctic tundra, which were not reached until Homo sapiens (or Denisovan/Siberian ancestors in northeast Eurasia) much later.",
+              "text": "Several early claims remain disputed. At Trachilos, researchers debate the age and maker of the impressions. At Masol and Untermaßfeld, disagreement concerns whether marks on bones record human activity. At Longgupo, researchers have proposed different identities for the jaw fragment. The catalogue gives these qualifications with each entry.",
               "sources": [
                 "https://doi.org/10.1016/j.pgeola.2017.07.006",
+                "https://doi.org/10.1038/s41598-021-98618-0",
+                "https://doi.org/10.1038/s41598-022-23296-5",
                 "https://doi.org/10.1016/j.anthro.2021.102846",
+                "https://www.sciencedirect.com/science/article/pii/S1367912023003450",
+                "https://doi.org/10.15184/aqy.2017.43",
+                "https://doi.org/10.1002/jqs.3483",
+                "https://doi.org/10.3389/feart.2022.939766",
+                "https://www.anthropol.ac.cn/EN/Y2000/V19/I01/1",
                 "https://doi.org/10.1007/s41982-017-0003-5",
-                "https://doi.org/10.3389/feart.2022.939766"
+                "https://www.sciencedirect.com/science/article/pii/S0047248416000269",
+                "https://pubmed.ncbi.nlm.nih.gov/29146006/"
               ]
             }
           ]
@@ -1358,12 +1454,14 @@
             {
               "cells": [
                 "Trachilos (Western Crete, Greece) [Strongly Contested]",
-                "~6.05–5.6 million years ago (strongly contested)",
-                "Hominins Unassigned",
-                "Over 50 carbonate shoreline trackways near Kissamos described by Gierliński et al. (2017) with adducted hallux and plantar ball impressions interpreted by the authors as hominin-like. How it… (Strongly contested: most paleoanthropologists question hominin attribution (potentially convergent primate or bear/mammal print or taphonomic erosion); listed for completeness alongside African Miocene anchors)"
+                "About 5.7 million years ago in the original study • about 6.05 million in a later model",
+                "Trackmaker disputed",
+                "The describing team interpreted these impressions as tracks of a biped with a humanlike foot. A later study proposed an older age. Other researchers question the dating and the attribution to a hominin."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.pgeola.2017.07.006"
+                "https://doi.org/10.1016/j.pgeola.2017.07.006",
+                "https://doi.org/10.1038/s41598-021-98618-0",
+                "https://doi.org/10.1038/s41598-022-23296-5"
               ]
             },
             {
@@ -1380,37 +1478,37 @@
             {
               "cells": [
                 "Lothagam (Apak / Nawata, West Turkana, Kenya)",
-                "~5.0–4.2 million years ago",
-                "Australopithecus Anamensis, Australopithecus Unassigned",
-                "The KNM-LT 329 right mandibular corpus fragment with M1 (discovered 1967) and isolated teeth represent one of the earliest post-Miocene East African hominins bridging Ardipithecus/late… (Fragmentary specimen; debated between late Miocene cf)"
+                "About 4.9–4.2 million years ago • geological bracket",
+                "Unassigned early hominin",
+                "The partial lower jaw KNM-LT 329 preserves its first molar. Its size is unlike that of Ardipithecus in a later comparison. The jaw’s age and species remain uncertain."
               ],
               "sources": [
                 "https://doi.org/10.1002/ajpa.1330700406",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.4207/PA.2015.ART94"
               ]
             },
             {
               "cells": [
                 "Gona Western Margin As Duma (Afar, Ethiopia)",
-                "4.51–4.32 million years ago",
-                "Ardipithecus Ramidus",
-                "Jaws, teeth, and foot phalanges of Ardipithecus ramidus from As Duma along the Afar Rift scarp ~75 km north of Aramis. How they got there: Autochthonous Afar woodland/riparian rift-valley… (Isolated partial elements compared with the Aramis AR2 partial skeleton)"
+                "About 4.5–4.3 million years ago • original As Duma assemblage",
+                "Ardipithecus ramidus",
+                "As Duma yielded teeth and fragmentary bones. The original team identified Ardipithecus ramidus from the molars and premolars."
               ],
               "sources": [
-                "https://doi.org/10.1126/science.add9115",
-                "https://doi.org/10.1038/s41467-025-64244-x"
+                "https://doi.org/10.1038/nature03177",
+                "https://www.sciencedirect.com/science/article/pii/S004724841730444X"
               ]
             },
             {
               "cells": [
                 "Tabarin (Chemeron Formation, Tugen Hills, Kenya)",
-                "~4.48–4.41 million years ago",
-                "Australopithecus Anamensis, Australopithecus Unassigned",
-                "Right mandibular fragment with heavily worn M1–M2 recovered at Tabarin in the Baringo Basin; variably assigned to Ardipithecus ramidus or cf. Australopithecus anamensis right around the… (Single partial mandible without anterior dentition; generic assignment (Ardipithecus vs Australopithecus) remains debated)"
+                "About 4.4 million years ago • Chemeron Formation",
+                "Early hominin, possibly Ardipithecus",
+                "The partial lower jaw KNM-TH 13150 preserves two molars. Ward and Hill compared it with early australopiths. A later analysis found that its molar size also fits Ardipithecus."
               ],
               "sources": [
                 "https://doi.org/10.1002/ajpa.1330720104",
-                "https://doi.org/10.37520/fi.2022.020"
+                "https://doi.org/10.4207/PA.2015.ART94"
               ]
             },
             {
@@ -1427,37 +1525,34 @@
             {
               "cells": [
                 "Ileret Area 8 (East Turkana, Kenya)",
-                "~4.3 million years ago",
-                "Australopithecus Anamensis",
-                "A 4.3-million-year-old Australopithecus anamensis mandible described by Lewis, Ward & colleagues (2024) from Ileret, extending the Turkana Basin record of A. anamensis slightly earlier than… (Single mandibular specimen; illustrates how scarce ~4)"
+                "About 4.3 million years ago",
+                "Australopithecus anamensis",
+                "A lower jaw from Ileret is the oldest specimen assigned to A. anamensis in the study. Sediments and nearby fossils help establish its setting."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2024.103579",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1016/j.jhevol.2024.103579"
               ]
             },
             {
               "cells": [
                 "Asa Issie & Aramis (Middle Awash, Ethiopia)",
-                "~4.2–4.1 million years ago",
-                "Australopithecus Anamensis",
-                "Over 30 A. anamensis specimens (ASI-VP-2/2 maxilla/dentition, femur shaft, foot phalanx) stratified directly above 4.4 Ma Ardipithecus ramidus in the Middle Awash, evidencing an evolutionary… (Debated whether the stratigraphic succession Ar)"
+                "About 4.2–4.1 million years ago at Asa Issie, 4.4 million at Aramis",
+                "Australopithecus anamensis at Asa Issie, Ardipithecus ramidus at Aramis",
+                "The Asa Issie teeth, jaws and limb fragments occur in younger deposits than the Aramis Ardipithecus fossils. White and colleagues proposed an evolutionary succession from this sequence."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature04629",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1038/nature04629"
               ]
             },
             {
               "cells": [
                 "Galili (Somali Region, Southern Afar, Ethiopia)",
-                "~4.2–3.9 million years ago",
-                "Australopithecus Anamensis, Australopithecus Unassigned",
-                "Dental remains and proximal femur fragments from the Mount Galili Formation on the southeastern Afar margin, documenting early Pliocene Australopithecus across lake-margin and woodland… (Sample consists mainly of isolated teeth and postcranial fragments spanning multiple volcaniclastic members)"
+                "Early Pliocene",
+                "Australopithecus, tentative resemblance to A. afarensis",
+                "The lower third molar GLL 33 has thick enamel and a crown shape consistent with Australopithecus. The describing team tentatively compared it with A. afarensis."
               ],
               "sources": [
-                "https://doi.org/10.1537/ase.070426",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://hrcak.srce.hr/file/44068"
               ]
             },
             {
@@ -1474,21 +1569,22 @@
             {
               "cells": [
                 "Fejej FJ-4 (South Omo, Ethiopia)",
-                "~4.18–4.0 million years ago",
-                "Australopithecus Anamensis",
-                "Five associated mandibular teeth (FJ-4-SB-1 to 5) recovered north of the Kenyan border in southern Ethiopia, matching Kanapoi and Asa Issie Australopithecus anamensis dental proportions. (Originally provisionally compared with A)"
+                "About 4.2–4.0 million years ago • geological estimate",
+                "Australopithecus, probably A. anamensis",
+                "The Fejej lower teeth were first compared with A. afarensis. A later dental analysis found a closer match to A. anamensis."
               ],
               "sources": [
                 "https://doi.org/10.1016/0047-2484(91)90005-G",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1006/jhev.1996.0010",
+                "https://doi.org/10.1016/j.jhevol.2014.05.008"
               ]
             },
             {
               "cells": [
                 "Allia Bay Area 261 (East Turkana, Kenya)",
-                "~3.97 million years ago",
-                "Australopithecus Anamensis",
-                "Over two dozen craniodental and postcranial specimens (KNM-ER 30200 maxilla, radius, teeth) from Allia Bay on the east shore of Lake Turkana, forming the paratype hypodigm alongside Kanapoi… (Fluvial deltaic channel concentration mixes remains across a narrow stratigraphic horizon beneath the Moiti Tuff)"
+                "About 3.9–4.0 million years ago",
+                "Australopithecus anamensis",
+                "The Allia Bay jaws, teeth and other fossils helped define A. anamensis alongside the Kanapoi material. Later fieldwork added specimens to the original sample."
               ],
               "sources": [
                 "https://doi.org/10.1038/376565a0",
@@ -1498,9 +1594,9 @@
             {
               "cells": [
                 "Belohdelie (Middle Awash, Ethiopia)",
-                "~3.89 million years ago",
-                "Australopithecus Afarensis, Australopithecus Anamensis",
-                "Partial frontal cranium (BEL-VP-1/1) preserving supraorbital brow and frontal squama morphology closely aligning with Australopithecus afarensis during its temporal transition/overlap with… (Lacks associated dentition, making unambiguous species-level separation between earliest A)"
+                "About 3.9 million years ago",
+                "Australopithecus afarensis, proposed",
+                "BEL-VP-1/1 preserves the forehead and brow region. A comparison with the 3.8-million-year-old Woranso-Mille skull assigned the frontal to A. afarensis, supporting possible overlap with A. anamensis."
               ],
               "sources": [
                 "https://doi.org/10.1016/0047-2484(87)90049-X",
@@ -1521,9 +1617,9 @@
             {
               "cells": [
                 "Laetoli & Garusi (Northern Tanzania)",
-                "3.85–3.46 million years ago",
-                "Australopithecus Afarensis",
-                "Beside the Site G and Site S footprint trails, Laetoli yielded Garusi 1 (1939 Kohl-Larsen maxilla) and Mary Leakey's 1974–1979 Upper Laetolil skeletal/dental series including LH 4 — the… (Site A tracks (McNutt et al)"
+                "Pliocene fossil beds • tracks about 3.66 million years ago",
+                "Australopithecus afarensis fossils, footprint makers inferred",
+                "Laetoli yielded the type jaw LH 4. Researchers attribute the Site G and S trails to upright hominins. The team that reexamined Site A argued that a different kind of hominin made those prints."
               ],
               "sources": [
                 "https://doi.org/10.1002/ajpa.21183",
@@ -1545,28 +1641,26 @@
             {
               "cells": [
                 "Sterkfontein Jacovec Cavern (Gauteng, South Africa)",
-                "~3.76 Ma (cosmogenic) vs ~2.8–2.6 Ma (debated)",
-                "Australopithecus Africanus, Australopithecus Prometheus",
-                "Deep chamber in the Sterkfontein cave system yielding the StW 578 partial cranium, clavicle, and limb bones; cosmogenic burial dates (~3.76 Ma) challenge faunal/U-Pb estimates by suggesting… (Intensely debated whether cosmogenic nuclide burial ages reflect original sediment entry (~3)"
+                "3.61 ± 0.09 million years ago • dated sediment sample",
+                "Australopithecus",
+                "StW 578 preserves part of the cranial vault. The 2022 cosmogenic estimate dates the sampled cave sediment. It is distinct from the age estimates for Little Foot and Member 4."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2018.04.004",
-                "https://doi.org/10.1073/pnas.2123516119",
-                "https://doi.org/10.1007/978-94-007-5919-0_3"
+                "https://doi.org/10.1073/pnas.2123516119"
               ]
             },
             {
               "cells": [
                 "Sterkfontein Member 2 Silberberg Grotto (South Africa)",
-                "~3.67 Ma (cosmogenic) vs ~2.8–2.2 Ma (U-Pb/faunal debate)",
-                "Australopithecus Prometheus, Australopithecus Africanus",
-                "At >90% anatomical completeness, StW 573 ('Little Foot', an elderly adult female excavated over 20 years from dolomitic breccia by Ronald Clarke) is the most complete Australopithecus… (Two major disputes: age (~3)"
+                "3.67 ± 0.16 million years ago by cosmogenic burial dating • younger estimates disputed",
+                "Australopithecus, species debated",
+                "StW 573, or Little Foot, preserves much of the skeleton. Granger’s team dated the enclosing sediment to about 3.67 million years. Kramers and Dirks argued that inherited material could make the fossil younger. Its assignment to A. prometheus remains debated."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2019.05.008",
+                "https://doi.org/10.1038/nature14268",
                 "https://doi.org/10.17159/sajs.2017/20160085",
-                "https://doi.org/10.1002/evan.22049",
-                "https://doi.org/10.1073/pnas.2210627119"
+                "https://doi.org/10.1002/evan.22049"
               ]
             },
             {
@@ -1582,58 +1676,55 @@
             },
             {
               "cells": [
-                "Koro Toro KT 13 & KT 40 (Bahr el Ghazal, Chad)",
-                "~3.58 million years ago",
-                "Australopithecus Bahrelghazali",
-                "Companion localities to KT 12 ('Abel') in the Bahr el Ghazal basin (~2,500 km west of the East African Rift), yielding additional dental/gnathic remains and C4 savanna-wetland isotope… (Sparse isolated material; some specialists treat A)"
+                "Koro Toro localities (Chad Basin)",
+                "Pliocene • the 3.58 ± 0.27 million year estimate is for KT 12",
+                "Australopithecus bahrelghazali, species distinction debated",
+                "The KT 12 jaw is the type fossil. Nearby Koro Toro material adds to the west-central African sample. The dated sediment at KT 12 does not give each nearby find the same age."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.0708015105",
-                "https://doi.org/10.5852/cr-palevol2024v23a29"
+                "https://doi.org/10.1038/378273a0",
+                "https://doi.org/10.1073/pnas.0708015105"
               ]
             },
             {
               "cells": [
                 "Omo Usno & Shungura Members A–B (Lower Omo Valley, Ethiopia)",
-                "~3.6–2.95 million years ago",
-                "Australopithecus Afarensis, Australopithecus Unassigned",
-                "Isolated Australopithecus molars and premolars (e.g., W-752, L-1, Omo 28) from the lower Shungura and Usno formations bridging the Pliocene transition before Paranthropus aethiopicus and… (Almost exclusively isolated teeth due to high-energy braided-river transport)"
+                "About 3.4 million years ago onward in the published dental sample",
+                "Australopithecus afarensis and less diagnostic teeth",
+                "A comparative study of the Usno and Shungura teeth assigns the oldest diagnostic specimens to A. afarensis. Isolated teeth from other levels offer less secure identifications."
               ],
               "sources": [
-                "https://doi.org/10.1007/978-94-007-5919-0_2",
-                "https://doi.org/10.1002/ajpa.21183"
+                "https://cir.cenieh.es/handle/20.500.12136/3298"
               ]
             },
             {
               "cells": [
                 "Woranso-Mille Korsi Dora (Afar, Ethiopia)",
-                "~3.58 million years ago",
-                "Australopithecus Afarensis",
-                "Partial large adult skeleton (~1.5–1.6 m tall) KSD-VP-1/1 ('Kadanuumuu', meaning 'big man'), preserving scapula, ribs, clavicle, pelvis, tibia, and arm bones 400 kyr older than Lucy,… (Lacks cranium and feet; reveals stronger sexual dimorphism / larger male stature than expected from Hadar's Lucy alone)"
+                "About 3.58 million years ago",
+                "Australopithecus afarensis",
+                "KSD-VP-1/1 is a partial adult skeleton with shoulder, trunk and limb bones. Its lower limb and pelvis add evidence for upright walking in A. afarensis before Lucy."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.1004527107",
-                "https://doi.org/10.1038/s41586-025-09714-4"
+                "https://doi.org/10.1073/pnas.1004527107"
               ]
             },
             {
               "cells": [
                 "Kantis Fossil Site (Ongata Rongai, Nairobi Margin, Kenya)",
-                "~3.5 million years ago",
-                "Australopithecus Afarensis",
-                "First Australopithecus afarensis locality discovered on the elevated eastern shoulder of the Kenya Rift Valley near Nairobi (~1,740 m modern elevation), yielding KNM-KN 46421 forearm ulna and… (Small hominin sample size (proximal ulna, juvenile/adult teeth) compared with lowland Afar research areas)"
+                "About 3.5 million years ago",
+                "Australopithecus afarensis",
+                "Teeth and a fragmentary forearm bone extend the known range of A. afarensis to the Kenyan Rift shoulder. Associated animals indicate a more grass-rich setting than at some contemporary Rift floor sites."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2016.01.006",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1016/j.jhevol.2016.01.006"
               ]
             },
             {
               "cells": [
                 "Woranso-Mille Leado Dido'a & Mesgid Dora (Afar, Ethiopia)",
-                "3.5–3.3 million years ago",
-                "Australopithecus Afarensis, Australopithecus Deyiremeda, Australopithecus Unassigned",
-                "Craniodental and postcranial finds reported by Melillo et al. (2021) and Haile-Selassie et al. (2025) from Leado Dido'a and Mesgid Dora, confirming that up to three distinct hominin adaptive… (Some fragmentary remains from Leado Dido'a cannot yet be assigned with certainty between A)"
+                "About 3.5–3.3 million years ago",
+                "Australopithecus afarensis at Leado Dido’a, A. deyiremeda elsewhere at Woranso-Mille",
+                "Melillo and colleagues assigned the Leado Dido’a fossils to A. afarensis. Separate Woranso-Mille finds underpin A. deyiremeda, including teeth and the foot that a later study tentatively assigned to it at Burtele."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2021.102956",
@@ -1643,9 +1734,9 @@
             {
               "cells": [
                 "Chemeron Formation Localities (Baringo Basin, Kenya)",
-                "~3.5–3.2 million years ago",
-                "Australopithecus Unassigned, Australopithecus Afarensis",
-                "Additional mid-Pliocene hominid molars/premolar specimens documented by Pickford, Senut & colleagues (2022) from Baringo County, linking Kenya's Central Rift to contemporary Ethiopian Afar… (Isolated teeth; species-level assignment between A)"
+                "About 3.4–3.0 million years ago • Sinibo Member",
+                "Unassigned hominin jaw, compared with Australopithecus",
+                "The Sinibo jaw is larger than the older jaw fragments in the study. Its teeth compare in size with large A. afarensis specimens, but the comparison leaves the species open."
               ],
               "sources": [
                 "https://doi.org/10.37520/fi.2022.020"
@@ -1677,36 +1768,36 @@
             {
               "cells": [
                 "Dikika DIK-55 (Afar, Ethiopia) [Contested Cutmarks]",
-                "~3.39 million years ago (cutmark claim debated)",
-                "Australopithecus Afarensis, Hominins Unassigned",
-                "Bovid rib and femur shaft bearing linear V-shaped grooves and percussion fractures reported by McPherron et al. (2010) as stone-tool cutmarks possibly made by Australopithecus afarensis prior… (Taphonomic critics argue coarse-sand trampling or crocodile bite marks mimic stone-tool grooves; no in situ stone tools were found in the bed)"
+                "About 3.39 million years ago • interpretation disputed",
+                "Maker unidentified",
+                "McPherron and colleagues interpreted grooves on two bones as marks from stone tools. An experimental reanalysis argued that trampling can produce similar scratches. The marked bones leave the agent and the toolmaker unresolved."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature09248"
+                "https://doi.org/10.1038/nature09248",
+                "https://doi.org/10.1073/pnas.1013711107"
               ]
             },
             {
               "cells": [
                 "Hadar Locality AL 129 (Sidi Hakoma Member, Ethiopia)",
-                "~3.4 million years ago",
-                "Australopithecus Afarensis",
-                "Discovered in October 1973 a year before Lucy, the AL 129-1 distal femur and proximal tibia demonstrated an unmistakably human-like bicondylar valgus knee angle in a small ~3.4 Ma Pliocene… (Single partial knee joint from a juvenile/small adult; taxonomy awaited the broader AL 333 and Laetoli A)"
+                "About 3.4 million years ago",
+                "Australopithecus afarensis",
+                "The A.L. 129-1 knee includes parts of the femur and tibia. Its angled femur carries the knee beneath the trunk, supporting habitual upright walking."
               ],
               "sources": [
-                "https://doi.org/10.1002/ajpa.21183",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1038/260293a0",
+                "https://doi.org/10.1002/ajpa.21183"
               ]
             },
             {
               "cells": [
                 "Maka (Middle Awash, Ethiopia)",
-                "~3.4 million years ago",
-                "Australopithecus Afarensis",
-                "Key early-to-mid-sequence A. afarensis collection (MAK-VP-1/12 complete mandible, femur, humerus, ulna) proving morphological unity between Tanzanian Laetoli (~3.66 Ma) and Ethiopian Hadar… (Concentrated within a single fluvial horizon; reinforces intraspecific variation debate in A)"
+                "About 3.4 million years ago",
+                "Australopithecus afarensis",
+                "The Maka fossils include a well-preserved lower jaw and limb fragments. The describing team placed the jaw within A. afarensis alongside the Laetoli and Hadar samples."
               ],
               "sources": [
-                "https://doi.org/10.1038/366261a0",
-                "https://doi.org/10.1002/ajpa.21183"
+                "https://doi.org/10.1038/366261a0"
               ]
             },
             {
@@ -1723,27 +1814,26 @@
             {
               "cells": [
                 "Koobi Fora Lokochot & Tulu Bor Members (East Turkana, Kenya)",
-                "~3.4–3.0 million years ago",
-                "Australopithecus Afarensis, Australopithecus Unassigned",
-                "Rare mid-Pliocene cranial and dental fragments (including KNM-ER 2602 temporal/parietal fragments and Area 117/129/204 specimens) documenting Australopithecus presence in East Turkana… (High morphological fragmentation makes some mid-Pliocene East Turkana fossils ambiguous between A)"
+                "Middle Pliocene • Lokochot and Tulu Bor members",
+                "Australopithecus afarensis and unassigned hominin",
+                "The cranial fragment KNM-ER 2602 from Tulu Bor was assigned to A. afarensis. The Lokochot molar fragment KNM-ER 2603 is less diagnostic."
               ],
               "sources": [
-                "https://doi.org/10.5852/cr-palevol2024v23a29",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://www.sciencedirect.com/science/article/pii/004724848890022X",
+                "https://doi.org/10.1016/j.jhevol.2025.103731"
               ]
             },
             {
               "cells": [
                 "Sterkfontein Member 4 (Gauteng, South Africa)",
-                "~3.4 Ma (cosmogenic 2022) vs ~2.6–2.07 Ma (U-Pb & monkey biochronology)",
-                "Australopithecus Africanus, Australopithecus Prometheus",
-                "Richest single Australopithecus assemblage on Earth (>500 specimens across decades of work by Broom, Robinson, Tobias & Clarke), including Sts 5 ('Mrs. Ples'), Sts 14 pelvis/spine, Sts 71,… (Stratigraphic/chronological battleground: Granger et al)"
+                "3.49–3.41 million years ago in the cosmogenic study • earlier studies favored younger ages",
+                "Australopithecus africanus, with other assignments proposed",
+                "Member 4 includes Sts 5, or Mrs. Ples. Granger’s team dated the cave breccia to about 3.5–3.4 million years and argued that younger flowstones formed later. Fossil-animal comparisons and flowstone-based chronologies support younger estimates."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.2123516119",
                 "https://doi.org/10.1073/pnas.2210627119",
-                "https://doi.org/10.1002/evan.21972",
-                "https://doi.org/10.17159/sajs.2025/18571"
+                "https://doi.org/10.1002/evan.21972"
               ]
             },
             {
@@ -1771,13 +1861,13 @@
             {
               "cells": [
                 "Hadar AL 333 ('First Family') & AL 444-2 (Ethiopia)",
-                "3.2–3.0 million years ago",
-                "Australopithecus Afarensis",
-                "AL 333 yielded >240 bones of at least 17 individuals (adults and juveniles) deposited rapidly in one sheetflood channel ~3.2 Ma, while nearby AL 444-2 (3.0 Ma) preserves the most complete… (Whether AL 333 represents a single social group caught in a flash flood or time-averaged accumulation remains discussed, though deposition was geologically brief)"
+                "About 3.2 million years ago at A.L. 333, about 3.0 million at A.L. 444-2",
+                "Australopithecus afarensis",
+                "A.L. 333 preserves the remains of several individuals. A study of the deposit found evidence of stream processes and burial, leaving the cause and timing of their deaths open. A.L. 444-2 is a separate, younger skull."
               ],
               "sources": [
-                "https://doi.org/10.1002/ajpa.21183",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://doi.org/10.1038/368449a0",
+                "https://repository.si.edu/bitstream/handle/10088/8443/paleo_2008_GSA_SPE446-09.pdf"
               ]
             },
             {
@@ -1829,22 +1919,21 @@
             },
             {
               "cells": [
-                "Omo Shungura Formation (Lower Omo Valley, Ethiopia)",
-                "c. 2.8–1.4 million years ago",
-                "Paranthropus Boisei, Early Homo",
-                "Longest continuously tuff-calibrated Pliocene–Early Pleistocene sequence in eastern Africa yielding >200 hominin fossils (Paranthropus aethiopicus/boisei and early Homo) alongside Member F… (Isolated teeth predominate over complete crania, limiting intra-member morphological sampling)"
+                "Shungura Formation (Lower Omo Valley, Ethiopia)",
+                "Late Pliocene to Early Pleistocene. An associated skeleton is about 1.84 million years old.",
+                "Paranthropus aethiopicus, Paranthropus boisei, early Homo",
+                "The formation preserves hominin teeth and bones across multiple dated volcanic layers. Associated adult limb and shoulder remains described in 2026 were attributed to early Homo."
               ],
               "sources": [
-                "https://doi.org/10.5852/cr-palevol2026v25a12",
-                "https://doi.org/10.1038/s41586-021-04275-8"
+                "https://doi.org/10.5852/cr-palevol2026v25a12"
               ]
             },
             {
               "cells": [
                 "Ledi-Geraru",
-                "About 2.80–2.75 Ma",
+                "About 2.80–2.75 million years ago",
                 "Early Homo",
-                "A partial mandible combines more ancestral jaw traits with dental features supporting assignment to Homo. (Genus-level identification does not make it H)"
+                "The LD 350-1 lower jaw combines australopith-like and derived dental features. Its describers assigned it to early Homo at genus level."
               ],
               "sources": [
                 "https://pubmed.ncbi.nlm.nih.gov/25739410/"
@@ -1852,10 +1941,10 @@
             },
             {
               "cells": [
-                "Ledi-Geraru Gurumaha & Lee Adoyta (Afar, Ethiopia)",
-                "2.78–2.59 million years ago",
-                "Australopithecus Unassigned, Early Homo",
-                "Ten new hominin teeth reported by Villmoare et al. (2025, Nature) at ~2.78 and ~2.59 Ma proving that a late-surviving, previously undescribed non-afarensis species of Australopithecus… (Dental specimens are morphologically distinct from A)"
+                "Ledi-Geraru, Gurumaha, Lee Adoyta and Giddi Sands (Afar, Ethiopia)",
+                "About 2.78–2.59 million years ago • several dated horizons",
+                "Australopithecus and early Homo",
+                "Isolated teeth attributed to Homo come from deposits about 2.78 and 2.59 million years old. Teeth from Lee Adoyta at about 2.63 million years resemble Australopithecus but differ from known A. afarensis teeth."
               ],
               "sources": [
                 "https://doi.org/10.1038/s41586-025-09390-4"
@@ -1874,14 +1963,15 @@
             },
             {
               "cells": [
-                "Masol (Siwalik Frontal Range, Punjab, NW India) [Contested]",
-                "~2.6 million years ago (strongly contested)",
-                "Hominins Unassigned",
-                "Chopper-cores and purported cut-marked bovid/equid bones reported by Dambricourt Malassé and Cauche (2016, 2021) in 2.6 Ma sub-Himalayan Siwalik silts. How they got there (if confirmed): Late… (Strongly contested by most South Asian paleoanthropologists, who question whether quartz cobbles and bone grooves weathered out in situ from 2)"
+                "Masol (Siwalik foothills, India)",
+                "Pliocene deposits. The proposed age of the marked bones is 2.95–2.68 million years, if their association is secure.",
+                "Toolmaker unknown",
+                "The excavators reported quartzite artifacts and grooves on animal bones that they interpreted as butchery marks. Critics argue that slope deposits could have mixed younger stone artifacts with Pliocene fossils."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.anthro.2021.102846",
-                "https://doi.org/10.1086/203666"
+                "https://www.sciencedirect.com/science/article/pii/S1367912023003450",
+                "https://doi.org/10.15184/aqy.2017.43"
               ]
             },
             {
@@ -1920,9 +2010,9 @@
             {
               "cells": [
                 "Namorotukunan NMT2",
-                "Approximately 2.60–2.58 million years ago",
-                "Hominins Unassigned",
-                "Stone artifacts and cutmarked animal bone occur in the middle horizon. (The paper gives about 2)"
+                "About 2.6 million years ago • age model for the middle horizon",
+                "Toolmaker unidentified",
+                "The middle of three Namorotukunan horizons contains an Oldowan assemblage. The excavators also report marked animal bone from the site."
               ],
               "sources": [
                 "https://www.nature.com/articles/s41467-025-64244-x"
@@ -1987,34 +2077,34 @@
             },
             {
               "cells": [
-                "Longgupo Cave (Wushan, Three Gorges, China) [Taxon Debated]",
-                "~2.48–2.0 million years ago (mandible identity debated)",
-                "Early Homo, Hominins Unassigned",
-                "Deep Three Gorges karst fissure yielding stone cobble artifacts and the famous Longgupo mandible fragment with P4–M1 alongside Gigantopithecus fauna. How they got there: South Asian /… (Taxonomic identity of the Longgupo mandible is heavily debated between early Homo/hominin and an extinct Miocene-relict Asian ape (Lufengpithecus-like), though lithic artifacts in upper levels are widely accepted)"
+                "Longgupo Cave (Wushan, Three Gorges, China)",
+                "About 2.5–2.0 million years ago, based on magnetic polarity and dating of associated fauna.",
+                "Hominin or nonhuman ape (jaw identification debated)",
+                "A jaw fragment with two teeth was originally attributed to early Homo. A later dental analysis favored a nonhuman ape. Excavators have also reported stone artifacts from the cave."
               ],
               "sources": [
+                "https://doi.org/10.1002/jqs.3483",
                 "https://doi.org/10.3389/feart.2022.939766",
-                "https://doi.org/10.1002/jqs.3483"
+                "https://www.anthropol.ac.cn/EN/Y2000/V19/I01/1"
               ]
             },
             {
               "cells": [
-                "Zarqa Valley / Dawqara Formation (Jordan)",
-                "2.48–1.95 million years ago (mean ~2.1–2.0 Ma)",
-                "Early Homo, Hominins Unassigned",
-                "Core-and-flake chert Oldowan artifacts and cut-marked Mammuthus meridionalis fauna in fluvial terraces along the Zarqa River (Scardia et al. 2019), pushing hominin presence at Asia's western… (Debated whether earliest Zone 1 conglomerates span 2)"
+                "Dawqara Formation, Zarqa Valley (Jordan)",
+                "About 2.48–1.95 million years ago for the artifact-bearing levels, interpolated from dates on the sediments.",
+                "Toolmaker unknown",
+                "Choppers, cores and flakes occur at five levels in ancient river gravels. Many pieces show river transport, and the proposed ages apply to the gravel layers."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.quascirev.2019.06.007",
-                "https://doi.org/10.1002/evan.21863"
+                "https://doi.org/10.1016/j.quascirev.2019.06.007"
               ]
             },
             {
               "cells": [
-                "Yiron (Upper Galilee Plateau, Israel) [Strongly Debated]",
-                "~2.4 million years ago (strongly debated)",
-                "Early Homo, Hominins Unassigned",
-                "Claimed flint artifacts eroding beneath a ~2.4 Ma basalt sheet on the Galilee plateau, often cited alongside Zarqa Valley (~2.48–1.95 Ma) in debates over pre-2 Ma Out of Africa I dispersals.… (Strongly debated: critics caution small flint sample size and uncertain sub-basalt intrusive context compared with in situ Zarqa excavations)"
+                "Yiron (Upper Galilee, Israel)",
+                "Nearby basalt dated to about 2.47 ± 0.07 million years ago. The relationship to the artifacts is disputed.",
+                "Toolmaker unknown",
+                "A small collection of flint flakes and tools was reported from gravel thought to underlie the basalt. Whether the dated flow actually covered the findspot remains uncertain."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.crpv.2005.11.005",
@@ -2047,25 +2137,25 @@
             {
               "cells": [
                 "Xihoudu (Ruicheng, Shanxi, China)",
-                "~2.43 Ma (26Al/10Be 2020) vs ~1.27 Ma (paleomagnetism)",
-                "Early Homo, Homo Erectus",
-                "Flaked quartzite cores, scrapers, and burnt deer antlers in cross-bedded Yellow River sands. Shen et al.'s (2020) isochron 26Al/10Be age of 2.43 ± 0.06 Ma would surpass Shangchen as East… (Wide gap between earlier paleomagnetic age (~1)"
+                "2.43 ± 0.06 million years ago from cosmogenic burial dating. Earlier magnetostratigraphy put the site at about 1.27 million years.",
+                "Toolmaker unknown",
+                "The excavation yielded cores and flakes in river gravels. The contrasting ages come from different approaches to dating the deposits, and no hominin fossil identifies the toolmaker."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.anthro.2020.102790",
-                "https://doi.org/10.1038/s41586-018-0299-4"
+                "https://www.sciencedirect.com/science/article/pii/S0012825202001320"
               ]
             },
             {
               "cells": [
                 "Gladysvale Cave (Gauteng, South Africa)",
-                "~2.4–2.0 million years ago",
-                "Australopithecus Africanus",
-                "Recognized in 1992 by Lee Berger and Phillip Tobias as the first new Australopithecus cave discovered in the Cradle of Humankind in 44 years, yielding A. africanus teeth (GVH-1, GVH-2) and… (Hominin fossils derive mostly from ex-situ miner's dumps alongside stratified internal breccias)"
+                "About 2.5–1.7 million years ago, a preliminary estimate from associated mammals.",
+                "Australopithecus cf. africanus",
+                "Two isolated teeth were attributed to Australopithecus with possible A. africanus affinities. The early estimate comes from fauna in breccia samples, and the cave also contains much younger deposits."
               ],
               "sources": [
-                "https://doi.org/10.1002/evan.10054",
-                "https://doi.org/10.1007/978-94-007-5919-0_3"
+                "https://doi.org/10.1002/ajpa.1330920109",
+                "https://wiredspace.wits.ac.za/server/api/core/bitstreams/ee0b26ff-47e9-40fd-9cbd-c7ccffbdafc6/content"
               ]
             },
             {
@@ -2081,37 +2171,37 @@
             },
             {
               "cells": [
-                "Omo Shungura Member F (Omo 57 & 123, Ethiopia)",
-                "~2.34–2.30 million years ago",
-                "Hominins Unassigned, Early Homo, Paranthropus Aethiopicus",
-                "Tiny sharp quartz flakes and bipolar cores stratified above Tuff F in the Lower Omo Valley where Paranthropus aethiopicus and early Homo coexisted. How they got there: Riparian Omo–Turkana… (Both early Homo and Paranthropus appear in Member F strata; neither taxon is uniquely proven as sole knapper)"
+                "Shungura Formation, Member F, Omo 57 and 123 (Lower Omo Valley, Ethiopia)",
+                "About 2.34–2.32 million years ago, between two dated volcanic tuffs.",
+                "Toolmaker unknown",
+                "Omo 57 and Omo 123 preserve predominantly quartz Oldowan cores and flakes. Omo 57 includes material redeposited in a river channel, while Omo 123 has a better-preserved primary context."
               ],
               "sources": [
-                "https://doi.org/10.1126/science.abo7452",
-                "https://doi.org/10.1038/s41467-025-64244-x"
+                "https://riull.ull.es/xmlui/bitstream/handle/915/18198/TB_14%20%282005%29_01.pdf"
               ]
             },
             {
               "cells": [
-                "Senga 5A (Upper Semliki, DR Congo) [Age Debated]",
-                "~2.3–2.0 Ma (biochronology; reworking debated)",
-                "Hominins Unassigned",
-                "Quartz Oldowan flakes and choppers recovered from the Lusso Beds in the Albertine/Western Rift along Lake Edward. How they got there: Forest-savanna mosaic corridor linking Lake Victoria/Rift… (Geoarchaeological debate over whether younger artifacts intruded or washed onto Pliocene fossil surfaces)"
+                "Senga 5A (Upper Semliki, Democratic Republic of the Congo)",
+                "About 2.3–2.0 million years ago, estimated through faunal correlation.",
+                "Toolmaker unknown",
+                "Excavations recovered Oldowan quartz artifacts with animal fossils in the Lusso Beds. The chronology is based on the associated fauna, so it depends on the finds’ depositional relationship."
               ],
               "sources": [
-                "https://doi.org/10.1126/science.abo7452"
+                "https://doi.org/10.1016/0047-2484(87)90020-0"
               ]
             },
             {
               "cells": [
-                "Renzidong Cave (Fanchang, Anhui, China) [Disputed]",
-                "~2.2–2.0 million years ago (anthropic origin debated)",
-                "Early Homo, Hominins Unassigned",
-                "Vertical karst fissure near the Lower Yangtze yielding >60 chert/bone items interpreted by Chinese excavators as early Mode 1 artifacts alongside cold-and-warm Early Pleistocene mammals. How… (No hominin fossils; many researchers question whether fractured chert/bone reflects natural karst collapse rather than knapping)"
+                "Renzidong Cave (Fanchang, Anhui, China)",
+                "Early Pleistocene, based on comparisons among fossil mammals.",
+                "Toolmaker unknown",
+                "A fossil-rich cave fissure yielded stone and bone pieces interpreted by excavators as artifacts. The 2020–2024 excavations reported additional stone pieces with features the team attributed to knapping. No diagnostic hominin fossil has been reported."
               ],
               "sources": [
-                "https://doi.org/10.1038/s41586-018-0299-4",
-                "https://doi.org/10.3389/feart.2022.939766"
+                "https://doi.org/10.16359/j.cnki.cn11-1963/q.2000.03.001",
+                "https://www.anthropol.ac.cn/EN/Y2000/V19/I03/184",
+                "https://doi.org/10.11928/j.issn.1001-7410.2026.04.20"
               ]
             },
             {
@@ -2129,37 +2219,40 @@
             },
             {
               "cells": [
-                "Pabbi Hills (Punjab, Northern Pakistan)",
-                "2.2–1.2 million years ago (most 1.4–1.2 Ma)",
-                "Early Homo, Homo Erectus",
-                "Surface and sandstone-horizon Mode 1 flakes and choppers eroding from well-dated Early Pleistocene fluvial sands along the Jhelum margin (Rendell & Dennell 1989). How they got there:… (Surface artifacts lack dense living-floor clustering and no hominin bone has been recovered)"
+                "Pabbi Hills (Punjab, Pakistan)",
+                "The main associated mammal groups date to 2.2–1.8 and 1.4–1.2 million years ago. The tools are undated.",
+                "Toolmaker unknown",
+                "The survey recovered hundreds of mainly quartzite flakes and tools from eroding surfaces. Their original layers could not be established, and the finds do not identify a hominin species."
               ],
               "sources": [
-                "https://doi.org/10.1086/203666",
-                "https://doi.org/10.1038/s41586-018-0299-4"
+                "https://www.barpublishing.com/book/early-hominin-landscapes-in-northern-pakistan/",
+                "https://whc.unesco.org/document/134443#page=89"
               ]
             },
             {
               "cells": [
                 "Sterkfontein Member 5 / StW 53 Infill (South Africa)",
-                "~2.18–1.7 million years ago",
-                "Australopithecus Africanus, Early Homo",
-                "Crushed StW 53 cranium and Oldowan-bearing Member 5 East deposits marking the late Pliocene–Early Pleistocene boundary at Sterkfontein, variably attributed to terminal A. africanus or… (Complex karst collapse and infill boundaries caused decades of debate over StW 53's taxonomic status and association with Oldowan tools)"
+                "The StW 53 infill has competing estimates, about 2.6–2.0 or 1.78–1.49 million years ago",
+                "Australopithecus or early Homo, disputed",
+                "The StW 53 cranium has been assigned to both Australopithecus and Homo habilis. It came from an infill distinct from the nearby Oldowan deposits. The original stratigraphic report records no tools in place in the fossil’s infill."
               ],
               "sources": [
-                "https://doi.org/10.1007/978-94-007-5919-0_3",
-                "https://doi.org/10.1002/evan.21972"
+                "https://www.sciencedirect.com/science/article/pii/S0047248499903925",
+                "https://doi.org/10.1016/j.jhevol.2010.09.001",
+                "https://www.sciencedirect.com/science/article/pii/S0305440325002389"
               ]
             },
             {
               "cells": [
                 "Longgudong Cave (Jianshi, Hubei, China)",
-                "~2.15–1.8 million years ago (taxon debated)",
-                "Early Homo, Hominins Unassigned",
-                "Three isolated bunodont/hominin-like molars (PA 1277–1279) and stone flakes from southwestern Hubei stratified with Stegodon-Ailuropoda fauna. How they got there: Subtropical Three… (Isolated teeth spark ongoing taxonomic debate between early Homo, Homo erectus, and fossil orangutan (Pongo))"
+                "About 1.51 and 1.04 million years ago for two dated cave layers. Earlier magnetic correlations suggested an age above 2.14 million years for the fossil layer.",
+                "Possible early Homo (teeth debated)",
+                "Excavations recovered stone artifacts, possible hominin teeth and remains of the giant ape Gigantopithecus. The radiometric ages come from other mammal teeth, and the hominin identification remains provisional."
               ],
               "sources": [
-                "https://doi.org/10.1007/s11430-016-0181-1"
+                "https://doi.org/10.1007/s11430-016-0181-1",
+                "https://doi.org/10.1016/j.quageo.2024.101573",
+                "https://doi.org/10.3389/feart.2022.939766"
               ]
             },
             {
@@ -2176,14 +2269,14 @@
             },
             {
               "cells": [
-                "Kermek, Bogatyri & Rodniki 1 (Taman Peninsula, Sea of Azov, Russia)",
-                "~2.1–1.2 million years ago (age/anthropic origin debated)",
-                "Early Homo, Homo Erectus, Hominins Unassigned",
-                "Dolomite choppers, picks, and flakes associated with southern mammoth/elasmothere bones in Azov coastal lagoon beds reported by Shchelinsky et al. If confirmed, they document the earliest… (Geoarchaeological critics debate natural high-energy wave-fracturing (geofacts) vs intentional knapping and caution on secondary marine re-deposition)"
+                "Kermek, Bogatyri and Rodniki 1 (Taman Peninsula, Sea of Azov, Russia)",
+                "About 2.1–2.0 million years ago at Kermek. Published estimates for nearby Bogatyri and Rodniki range from about 1.6 to 1.0 million years.",
+                "Toolmaker unknown",
+                "Kermek yielded chipped stone in coastal deposits, including large flakes. Bogatyri and Rodniki preserve younger assemblages with heavy-duty tools. Their dating depends on correlations among local deposits, fossils and magnetic polarity."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.earscirev.2024.104855",
-                "https://doi.org/10.1038/s41467-025-56154-9"
+                "https://doi.org/10.1016/j.quaint.2015.10.032",
+                "https://www.sciencedirect.com/science/article/pii/S0003552121001771"
               ]
             },
             {
@@ -2222,14 +2315,14 @@
             },
             {
               "cells": [
-                "Kromdraai B (Gauteng, South Africa)",
-                "c. 2.0–1.7 million years ago",
-                "Paranthropus Robustus, Early Homo",
-                "Type locality where Robert Broom identified Paranthropus robustus (TM 1517) in 1938; recent excavations recovered juvenile KW 9600/KW 10840 craniofacial blocks revealing distinct Early… (Karst breccia blocks mix fine decalcified seams with eroded talus fills)"
+                "Kromdraai and the northern extension (Gauteng, South Africa)",
+                "Early Pleistocene. Uranium–lead dating brackets one fossil-bearing block in the northern extension at about 2.67–1.94 million years ago.",
+                "Paranthropus robustus, possible early Homo",
+                "Kromdraai B yielded the P. robustus type specimen, TM 1517. An older deposit in the northern extension preserves P. robustus juveniles and a young jaw, KW 7000, with possible Homo erectus affinities."
               ],
               "sources": [
                 "https://doi.org/10.1038/s41467-025-59734-x",
-                "https://doi.org/10.1073/pnas.2111212119"
+                "https://doi.org/10.1038/s40494-026-03075-5"
               ]
             },
             {
@@ -2256,14 +2349,14 @@
             },
             {
               "cells": [
-                "Muhkai II & Ainikab 1 (Central Dagestan, North Caucasus, Russia)",
-                "~2.0–1.5 million years ago (age/taphonomy debated)",
-                "Early Homo, Hominins Unassigned",
-                "Over 30 stacked flint-bearing horizons at 1,600 m in Dagestan (Muhkai II, Ainikab 1–2, Gegalashur) excavated by Amirkhanov et al., proposing a major Early Pleistocene route east of the… (Magnetostratigraphy and raw flint frost/slope fracturing vs anthropogenic knapping remain actively scrutinized outside Russia)"
+                "Muhkai II and Ainikab 1 (Dagestan, Russia)",
+                "Muhkai II layer 80 is estimated at 2.1–1.7 million years ago, and Ainikab 1 at 1.8–1.2 million years.",
+                "Toolmaker unknown",
+                "The excavators reported cores and flakes across multiple sediment layers. Layer 80 at Muhkai II contains a dense stone and animal-bone assemblage. The ages rely on geology, magnetic polarity and regional comparisons."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.earscirev.2024.104855",
-                "https://doi.org/10.1038/s41467-025-56154-9"
+                "https://www.ra.iaran.ru/?page_id=5779&lang=en",
+                "https://archaeolog.ru/media/books_sov_archaeology/RA_2011_1.pdf#page=6"
               ]
             },
             {
@@ -2293,13 +2386,13 @@
             {
               "cells": [
                 "Erq el-Ahmar (Central Jordan Valley, Israel)",
-                "~1.96–1.78 million years ago",
-                "Early Homo, Hominins Unassigned",
-                "Flint core-choppers and flakes in paleolake Erq el-Ahmar beds spanning the Olduvai magnetic polarity subchron just south of the Sea of Galilee. How they got there: Northward along the Dead… (Small lithic sample; ongoing discussion over exact correlation of artifact horizon to dated magnetic cores)"
+                "Early Pleistocene. The formation has magnetic and burial ages, but the reported artifacts lack a secure age.",
+                "Hominins unassigned",
+                "Two possible pebble tools have been reported from deposits correlated with the Erq el-Ahmar Formation. The relationship between the tools and the dated paleolake sequence remains debated."
               ],
               "sources": [
-                "https://doi.org/10.1029/2001GL014038",
-                "https://doi.org/10.1038/s41598-022-05712-y"
+                "https://www.tau.ac.il/~shmulikm/Publications/Braun-Magnetostratigraphy-Erk-el-Ahmar-1991.pdf",
+                "https://doi.org/10.1029/2001GL014038"
               ]
             },
             {
@@ -2316,13 +2409,13 @@
             {
               "cells": [
                 "Koobi Fora Area 123 & FxJj 1/3/50 (East Turkana, Kenya)",
-                "1.95–1.50 million years ago",
-                "Homo Habilis, Early Homo",
-                "KBS-Member Homo habilis cranium KNM-ER 1813 (~1.9–1.8 Ma, ~510 cc brain) alongside refitted Oldowan butchery sites FxJj 1, FxJj 3, and FxJj 50. How they got there: Indigenous radiation of… (Persistent morphological gap between small-brained KNM-ER 1813 (H)"
+                "~1.9 million years ago for KNM-ER 1813. Nearby Oldowan assemblages span younger levels.",
+                "Homo habilis. Toolmakers unassigned.",
+                "Area 123 yielded the small-brained cranium KNM-ER 1813. Other East Turkana localities preserve Oldowan tools and modified animal bones, including refitted flakes and butchered fauna at FxJj 50. The toolmakers’ species is unknown."
               ],
               "sources": [
-                "https://doi.org/10.3389/feart.2019.00230",
-                "https://doi.org/10.1038/s41598-022-05712-y"
+                "https://pubmed.ncbi.nlm.nih.gov/19604540/",
+                "https://doi.org/10.1080/00438243.1980.9979787"
               ]
             },
             {
@@ -2340,34 +2433,36 @@
             {
               "cells": [
                 "Riwat & Pabbi Hills (Potwar Plateau, Pakistan)",
-                "c. 1.9–1.2 million years ago",
-                "Hominins Unassigned, Homo Erectus",
-                "Deep-channel Siwalik conglomerate embedded quartzite cores and flakes cited as evidence for very early Pliocene–Early Pleistocene hominin dispersal into the northern Indian Subcontinent ahead… (Small sample size (handful of undisputed artifacts in conglomerate) sustains debates on natural river percussion)"
+                "Riwat ~2 million years ago proposed. The Pabbi Hills survey sampled deposits of varied ages.",
+                "Hominins unassigned",
+                "Researchers identified a small set of quartzite pieces from Riwat as deliberately flaked and assigned them to old river deposits. Pabbi Hills survey finds come from a longer fluvial sequence. Natural breakage and the age of individual pieces remain disputed."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2022.103279",
-                "https://doi.org/10.1016/j.quascirev.2023.108379"
+                "https://doi.org/10.1017/S0003598X00073555",
+                "https://www.barpublishing.com/book/early-hominin-landscapes-in-northern-pakistan/"
               ]
             },
             {
               "cells": [
-                "Gondolin GD 2 (North West, South Africa)",
-                "~1.8 million years ago",
-                "Paranthropus Robustus",
-                "In situ megadont mandibular molar GDA-2 establishing Paranthropus robustus presence northeast of Sterkfontein during Olduvai Subchron warming/drying cycles. How they got there: Southern… (Lacks stone tools; small hominin fossil count from GD 2 breccia)"
+                "Gondolin Dump A (North West, South Africa)",
+                "Early Pleistocene (precise ages uncertain for the teeth).",
+                "Paranthropus sp. (GD A-2), hominin indeterminate (GD A-1)",
+                "Two isolated hominin teeth came from discarded mining deposits. GD A-2, a large lower molar, is assigned to Paranthropus, but its species and original layer are uncertain. The age of the nearby in situ GD 2 deposit does not directly date either tooth."
               ],
               "sources": [
-                "https://doi.org/10.1006/jhev.1999.0329"
+                "https://doi.org/10.1006/jhev.1999.0329",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6084286/"
               ]
             },
             {
               "cells": [
                 "Koobi Fora",
-                "About 1.9 Ma",
-                "Homo Rudolfensis",
-                "A relatively large-brained early Homo cranium anchors discussion of H. rudolfensis. (The species distinction from H)"
+                "About 1.9 million years ago",
+                "Homo rudolfensis, species distinction debated",
+                "The large, broad-faced KNM-ER 1470 cranium is the principal specimen used to define H. rudolfensis. Whether it represents a species distinct from H. habilis has been debated."
               ],
               "sources": [
+                "https://doi.org/10.1038/242447a0",
                 "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-er-1470"
               ]
             },
@@ -2431,13 +2526,13 @@
             {
               "cells": [
                 "Dmanisi",
-                "Main fossils about 1.78–1.76 Ma",
-                "Homo Erectus, Early Homo",
-                "Multiple crania and other remains document early Homo outside Africa; archaeological occupations at the locality began earlier. (The grouping includes fossils also called H)"
+                "Fossils about 1.77 million years ago • earlier occupations about 1.85–1.78 million years ago",
+                "Early Homo, species assignment debated",
+                "Five crania and other bones document early Homo at Dmanisi. The Skull 5 team interpreted their variation as one population. Tools in lower layers record earlier visits to the site."
               ],
               "sources": [
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC3127884/",
-                "https://www.nature.com/articles/s41586-020-2153-8"
+                "https://doi.org/10.1126/science.1238484",
+                "https://doi.org/10.1073/pnas.1106638108"
               ]
             },
             {
@@ -2453,14 +2548,13 @@
             },
             {
               "cells": [
-                "Koobi Fora Area 104 & 130 (Kenya)",
-                "1.78–1.55 million years ago",
-                "Homo Erectus, Paranthropus Boisei",
-                "Landmark early African Homo erectus cranium KNM-ER 3733 (~1.78 Ma, ~848 cc) found in stratigraphic contemporaneity with Paranthropus boisei cranium KNM-ER 406, demonstrating niche… (Dating of isolated crania relies on local tuff correlation across faulted Area 104/130 outcrops)"
+                "Koobi Fora (East Turkana, Kenya)",
+                "~1.63 million years ago for KNM-ER 3733.",
+                "Homo erectus, Paranthropus boisei",
+                "Area 104 yielded the Homo erectus skull KNM-ER 3733. Reassessment of its stratigraphic position substantially revised its age. The wider Koobi Fora region also yielded the Paranthropus boisei skull KNM-ER 406."
               ],
               "sources": [
-                "https://doi.org/10.3389/feart.2019.00230",
-                "https://doi.org/10.1126/science.ado5275"
+                "https://pubmed.ncbi.nlm.nih.gov/26190282/"
               ]
             },
             {
@@ -2490,13 +2584,13 @@
             {
               "cells": [
                 "Yuanmou Basin (Yunnan, SW China)",
-                "c. 1.7 million years ago",
-                "Homo Erectus",
-                "Two shovel-shaped Homo erectus upper central incisors paired with simple quartz/quartzite core-flake artifacts, marking Early Pleistocene colonization of southwestern China's mountain-river… (Two isolated teeth afford restricted cranial anatomy beyond Homo erectus affinity)"
+                "~1.7 million years ago (magnetostratigraphy and cosmogenic burial dating).",
+                "Homo erectus affinity",
+                "Two upper central incisors resemble those assigned to Homo erectus elsewhere in China. Cosmogenic burial dating of the deposits supports the older magnetostratigraphic age estimate. An earlier magnetostratigraphic interpretation put the teeth at about 700,000 years."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.quageo.2019.101022",
-                "https://doi.org/10.1016/j.quascirev.2023.108379"
+                "https://pubmed.ncbi.nlm.nih.gov/12098208/"
               ]
             },
             {
@@ -2512,37 +2606,38 @@
             },
             {
               "cells": [
-                "Melka Kunture Gombore I & Garba XII (Ethiopian Highlands)",
-                "1.75–1.45 million years ago",
-                "Homo Erectus, Early Homo",
-                "Gombore I Oldowan camp with Homo erectus humerus (1.6 Ma) and Garba XII early-to-Acheulean levels on the cool 2,000 m Ethiopian plateau (Mussi et al. 2023 Science). How they got there:… (Volcanic alluvial reworking requires fine stratigraphic micro-excavation between ash units)"
+                "Melka Kunture, Gombore I and Garba XII (Ethiopian Highlands)",
+                "Early Pleistocene (local volcanic ash correlations and magnetostratigraphy).",
+                "Homo cf. erectus",
+                "Gombore I yielded a distal humerus tentatively assigned to Homo erectus. Garba XII contains a separate Acheulean-bearing level. The fossil and Oldowan-to-Acheulean transition studied elsewhere at Melka Kunture come from Garba IV."
               ],
               "sources": [
+                "https://doi.org/10.1016/j.quascirev.2021.107259",
                 "https://doi.org/10.1126/science.add9115",
-                "https://doi.org/10.1016/j.quascirev.2021.107259"
+                "https://doi.org/10.1007/s12520-023-01879-1"
               ]
             },
             {
               "cells": [
-                "Olduvai Gorge Lower Bed II FLK West (Tanzania)",
-                "~1.70–1.66 million years ago",
-                "Homo Erectus, Homo Habilis",
-                "Rich assemblage of large Acheulean handaxes and cleavers alongside butchered megafauna (Díez-Martín et al. 2015), contemporaneous with Turkana Kokiselei 4. How they got there: Technological… (Direct skeletal remains of the handaxe makers are sparse within FLK West Trench 1)"
+                "FLK West, Olduvai Gorge (Tanzania)",
+                "~1.7 million years ago (dated volcanic tuffs).",
+                "Hominins unassigned",
+                "Lower Bed II preserves early Acheulean handaxes and other large cutting tools alongside animal bones bearing evidence of processing. The assemblage documents carcass processing at an early Acheulean site."
               ],
               "sources": [
-                "https://doi.org/10.1038/srep17839",
-                "https://doi.org/10.1111/bor.12243"
+                "https://doi.org/10.1038/srep17839"
               ]
             },
             {
               "cells": [
                 "Rietputs 15 (Vaal River, Northern Cape, South Africa)",
-                "~1.7–1.3 million years ago (1.55 ± 0.16 Ma mean)",
-                "Homo Erectus, Hominins Unassigned",
-                "Hornfels/andesite Acheulean handaxes and cleavers buried in deep Vaal River diamond-bearing gravels dated cosmogenically by Gibbon et al. (2009), proving Acheulean handaxe makers reached… (Alluvial terrace gravels lack preserved hominin bone; artifacts mildly rolled)"
+                "~1.57 ± 0.22 million years ago for the dated gravel unit. Pit 5 ~1.31 ± 0.21 million years ago.",
+                "Hominins unassigned",
+                "Vaal River gravels contain early Acheulean handaxes, cleavers and picks. Pit 5 also preserves cores showing organized flake removal. The river deposits accumulated over time, and burial dates constrain the age of the tools."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2008.09.006"
+                "https://doi.org/10.1016/j.jhevol.2008.09.006",
+                "https://www.sciencedirect.com/science/article/pii/S1040618216302257"
               ]
             },
             {
@@ -2560,13 +2655,12 @@
             {
               "cells": [
                 "Gongwangling (Lantian, Shaanxi, China)",
-                "~1.63 million years ago",
-                "Homo Erectus",
-                "Thick-walled partial adult calvaria (~780 cc) and maxilla/teeth revised by Zhu et al. (2015) and Pan et al. (2022) from ~1.15 Ma back to ~1.63 Ma on the Qinling foothills—just 20 km from 2.12… (Slightly distorted vault and associated subtropical/warm fauna indicating humid interglacial survival)"
+                "~1.63 million years ago (magnetostratigraphy and loess–paleosol correlation).",
+                "Homo erectus",
+                "Gongwangling yielded a partial cranium and facial remains assigned to Homo erectus. Renewed sampling and correlation of the loess sequence moved the fossil age substantially earlier than the previous estimate of about 1.15 million years."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2014.10.001",
-                "https://doi.org/10.1016/j.jhevol.2022.103212"
+                "https://doi.org/10.1016/j.jhevol.2014.10.001"
               ]
             },
             {
@@ -2586,9 +2680,9 @@
             {
               "cells": [
                 "Bizat Ruhama (Northern Negev, Israel)",
-                "~1.6–1.2 million years ago",
-                "Homo Erectus, Early Homo",
-                "Expedient bipolar small-chert flake workshop beside seasonal wetlands in the semiarid Negev coastal plain (Zaidner 2013), showing early Eurasian hominins succeeded outside Rift lakes using… (No hominin skeletal fossils recovered; broad Early Pleistocene age bracket)"
+                "~1.6–1.2 million years ago (faunal correlation and paleomagnetism).",
+                "Hominins unassigned",
+                "Excavations recovered cores and flakes in an open, semiarid setting. Knappers reused some flakes as cores and struck small flakes by placing the cores against an anvil. The tools provide evidence of occupation without identifying the makers."
               ],
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0066851"
@@ -2608,9 +2702,9 @@
             {
               "cells": [
                 "Kocabaş (Denizli Basin, SW Turkey)",
-                "~1.6–1.11 million years ago (at least >1.1 Ma)",
-                "Homo Erectus",
-                "Partial Homo erectus braincase preserved in commercial travertine blocks in southwestern Anatolia (Lebatard et al. 2014), preserving morphological affinities with African KNM-ER 3733 / OH 9… (Recovered during quarry sawing without micro-contextual stone tools in direct contact)"
+                "At least ~1.1 million years ago in the revised travertine chronology.",
+                "Homo erectus affinity",
+                "Quarry workers recovered pieces of a cranium in commercially cut travertine. Cranial comparisons suggest Homo erectus affinities. Paleomagnetic and burial-dating evidence supports a considerably older age than the first estimate of about 500,000 years."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.epsl.2013.12.031",
@@ -2620,13 +2714,13 @@
             {
               "cells": [
                 "Kozarnika Cave (NW Bulgaria)",
-                "1.6–1.4 million years ago",
-                "Early Homo, Hominins Unassigned",
-                "Deep Danubian limestone cave containing >1,500 flint Mode 1 flakes, cores, and disputed intentionally incised animal bone in its oldest Level 13 (~1.6–1.4 Ma), anchoring the Balkan gateway… (Small-mammal biochronological dating of Basal Level 13 has not yet been supplemented by cosmogenic nuclides)"
+                "~0.75 million years ago or younger by magnetostratigraphy. Earlier faunal estimates were ~1.6–1.4 million years.",
+                "Hominins unassigned",
+                "The cave’s lowest tool-bearing layers contain flint cores and flakes. The magnetostratigraphic profile places those layers above the Brunhes–Matuyama reversal, younger than the previous faunal chronology."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.earscirev.2024.104855",
-                "https://doi.org/10.1038/s41586-024-07151-3"
+                "https://air.unimi.it/handle/2434/542026",
+                "https://doi.org/10.1016/j.quaint.2010.02.023"
               ]
             },
             {
@@ -2643,66 +2737,68 @@
             {
               "cells": [
                 "Nyabusosi NY 18 (Toro-Semliki, Western Uganda)",
-                "~1.5 million years ago",
-                "Hominins Unassigned",
-                "In situ quartz Oldowan cores and flakes stratified in Albertine Rift lakebeds north of the Rwenzori Mountains. How they got there: Dispersal from Eastern Rift into tropical Albertine… (No associated hominin bones preserved in acidic Western Rift silts)"
+                "~1.5 million years ago (correlation of volcanic deposits).",
+                "Hominins unassigned",
+                "Excavations at NY 18 yielded a stratified Oldowan assemblage of quartz cores and flakes. Comparable volcanic ash in the Turkana Basin provides a minimum age for the lower Nyabusosi Formation."
               ],
               "sources": [
-                "https://doi.org/10.1126/science.abo7452"
+                "https://www.persee.fr/doc/cras_1251-8050_1995_num_320_7_27552"
               ]
             },
             {
               "cells": [
                 "Pirro Nord P13 (Gargano Peninsula, Apulia, Italy)",
-                "1.6–1.3 million years ago",
-                "Early Homo, Hominins Unassigned",
-                "Over 340 bipolar/centripetal flint artifacts inside fissure P13 along the Gargano paleoisland/peninsula alongside giant geladas (Theropithecus), sabertooths, and African-derived fauna (Rook &… (Fissure-fill karst context relies on mammalian biochronology rather than radiometric ashes)"
+                "~1.6–1.3 million years ago (associated mammal fauna).",
+                "Hominins unassigned",
+                "Flint cores, flakes and debris were excavated from fissure P13 in association with Early Pleistocene fauna. Additional artifacts came from reworked deposits. Faunal correlation supplies the age estimate."
               ],
               "sources": [
-                "https://doi.org/10.1127/pala/298/2013/107",
-                "https://doi.org/10.1016/j.earscirev.2024.104855"
+                "https://www.sciencedirect.com/science/article/pii/S1040618211000681"
               ]
             },
             {
               "cells": [
                 "Lézignan-la-Cèbe / Bois-de-Riquet (Hérault, Southern France)",
-                "~1.57 Ma (basalt 40Ar/39Ar) to ~1.2 Ma (faunal revision)",
-                "Early Homo, Hominins Unassigned",
-                "Basalt and quartz Mode 1 artifacts alongside >20 Late Villafranchian mammal species at Bois-de-Riquet / Lézignan-la-Cèbe in Mediterranean France (Crochet et al. 2009). How they got there:… (US-2 hominin artifacts may be slightly younger (~1)"
+                "~1.3–1.2 million years ago for the lower archaeological unit (faunal correlation).",
+                "Hominins unassigned",
+                "Excavations recorded flaked basalt and stone-tool debris with Early Pleistocene mammal remains. The basalt flow formed about 1.57 million years ago and predates the fill containing the artifacts."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.crpv.2009.06.004",
-                "https://doi.org/10.1016/j.earscirev.2024.104855"
+                "https://doi.org/10.1016/j.quaint.2015.06.037"
               ]
             },
             {
               "cells": [
                 "Cooper's D (Bloubank Valley, Gauteng, South Africa)",
-                "~1.5–1.4 million years ago",
-                "Paranthropus Robustus, Early Homo",
-                "Paranthropus robustus skull COB 101 and teeth alongside Early Pleistocene Oldowan/Early Acheulean stone and termite-digging bone tools. How they got there: Bloubank Valley karst springs and… (Bone tools could relate to either P)"
+                "~1.4–1.0 million years ago (revised uranium–lead age and faunal correlation).",
+                "Paranthropus robustus and indeterminate hominin",
+                "Cave deposits yielded several fossils assigned to Paranthropus robustus, one indeterminate hominin fossil, and a small stone-tool assemblage. A worked bone is also reported. The makers of the tools remain unknown."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2009.01.009"
+                "https://doi.org/10.1016/j.jhevol.2009.01.009",
+                "https://www.sciencedirect.com/science/article/abs/pii/S0047248421001688"
               ]
             },
             {
               "cells": [
                 "Peninj (West Lake Natron, Tanzania)",
-                "~1.55–1.40 million years ago",
-                "Paranthropus Boisei, Homo Erectus",
-                "Robust P. boisei mandible (Peninj 1, 1964) and lakeside RHS-Mugulud / MHS-Bayasi Acheulean handaxe sites preserving phytolith traces of acacia woodworking. How they got there: Gregory Rift… (P)"
+                "Early Pleistocene. Published age estimates for some tool-bearing deposits range from ~1.7–1.4 to ~1.2–1.1 million years ago.",
+                "Paranthropus boisei. Toolmakers unassigned.",
+                "Peninj yielded a robust lower jaw assigned to Paranthropus boisei. Separate localities preserve Acheulean tools. Researchers interpreted plant silica residues on some handaxes as evidence of woodworking."
               ],
               "sources": [
-                "https://doi.org/10.1017/CBO9781139149327.012"
+                "https://www.sciencedirect.com/science/article/pii/S0278416507000530",
+                "https://doi.org/10.1006/jhev.2000.0466",
+                "https://www.persee.fr/doc/sgeol_0302-2692_1987_num_40_1_1760?pageId=T1_204"
               ]
             },
             {
               "cells": [
                 "ʿUbeidiya UB 10749 (Jordan Valley, Israel)",
-                "~1.5 million years ago",
-                "Homo Erectus",
-                "Juvenile lumbar vertebra UB 10749 analyzed by Barash et al. (2022) proving a distinct Out-of-Africa dispersal of large-bodied East African-grade Homo erectus carrying Early Acheulean handaxes… (Single vertebral specimen from museum re-study; complements rich Acheulean lithic strata)"
+                "~1.5 million years ago (site stratigraphy and faunal chronology).",
+                "Early Homo, species uncertain",
+                "UB 10749 is a juvenile lumbar vertebra from an Acheulean-bearing level. Its size and development indicate a large-bodied individual. The researchers proposed that differences from Dmanisi reflect separate dispersals out of Africa."
               ],
               "sources": [
                 "https://doi.org/10.1038/s41598-022-05712-y"
@@ -2711,9 +2807,9 @@
             {
               "cells": [
                 "Ileret FwJj14E (East Turkana, Kenya)",
-                "~1.52 million years ago",
-                "Homo Erectus, Paranthropus Boisei",
-                "Dozens of modern-striding Homo erectus footprints (Bennett et al. 2009) plus 2024 Science confirmation (Hatala et al. 2024) that a distinct Paranthropus boisei gait crossed the very same… (Two separate species track-makers inferred quantitatively from hallux adduction and arch biomechanics)"
+                "~1.5 million years ago (stratigraphy of the footprint-bearing surfaces).",
+                "Homo erectus and Paranthropus boisei (proposed)",
+                "Lake-margin sediments preserve two distinct patterns of bipedal footprints on the same surfaces. Comparisons with fossil and recent feet led researchers to propose Homo erectus and Paranthropus boisei as the trackmakers."
               ],
               "sources": [
                 "https://doi.org/10.1126/science.1168132",
@@ -2723,14 +2819,13 @@
             {
               "cells": [
                 "Attirampakkam (Tamil Nadu, South India)",
-                "c. 1.51 Ma–172,000 years ago",
-                "Homo Erectus, Hominins Unassigned",
-                "Establishes one of Asia’s oldest securely dated Acheulean biface records by ~1.51 Ma, later transitioning in situ by ~385 ka to preferential Levallois points and blades without requiring… (Fluvial ferricrete silt lacks preserved human skeletal remains at Attirampakkam)"
+                "Acheulean ~1.51 million years ago. Middle Paleolithic ~385–172 thousand years ago.",
+                "Hominins unassigned",
+                "Cosmogenic burial dating places Acheulean handaxes and cleavers in the Early Pleistocene. Luminescence dating places overlying Middle Paleolithic assemblages with prepared-core technology much later. The site has no associated hominin fossils."
               ],
               "sources": [
                 "https://doi.org/10.1126/science.1200183",
-                "https://doi.org/10.1038/nature25444",
-                "https://doi.org/10.1057/s41599-021-00735-8"
+                "https://doi.org/10.1038/nature25444"
               ]
             },
             {
@@ -2757,10 +2852,10 @@
             },
             {
               "cells": [
-                "Mojokerto (Perning) & Sambungmacan (East/Central Java)",
-                "c. 1.49 million–150 thousand years ago",
-                "Homo Erectus",
-                "Mojokerto's Perning juvenile H. erectus braincase (~1.49–1.3 Ma) plus submerged Sunda/Madura Strait fossils reveal Javanese Homo erectus adapted to coastal mangrove-and-riverine Sundaland for… (Pleistocene delta reworking makes exact 1)"
+                "Mojokerto (Perning) and Sambungmacan (Java, Indonesia)",
+                "Mojokerto debated: published estimates include <1.49 million years and ~550 thousand years. Sambungmacan is younger.",
+                "Homo erectus",
+                "Mojokerto yielded a juvenile cranial vault. Reinterpretation of the river deposits proposed a substantially younger age than earlier radiometric work. Sambungmacan crania provide comparisons with younger Homo erectus fossils from the Madura Strait."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.quascirev.2022.107692",
@@ -2770,9 +2865,9 @@
             {
               "cells": [
                 "Calio (Walanae Basin, South Sulawesi, Indonesia)",
-                "1.48–1.04 million years ago",
-                "Hominins Unassigned, Homo Erectus",
-                "Seven sharp-edged chert flakes from fluvial sandstones at Calio (Hakim et al. 2025, Nature) pushed hominin colonization of oceanic Sulawesi past 1.04 Ma—older than Wolo Sege on Flores! How… (Hominin skeletal fossils have not yet been found in Early Pleistocene Walanae strata to reveal whether islanders resembled H)"
+                "At least 1.04 million years ago, possibly as old as 1.48 million years.",
+                "Hominins unassigned",
+                "Stone flakes were recovered in place in fossil-bearing river sandstones. Paleomagnetism and combined uranium-series and electron spin resonance dating on animal teeth constrain their age. The site has yielded no hominin fossils."
               ],
               "sources": [
                 "https://doi.org/10.1038/s41586-025-09348-6"
@@ -2781,32 +2876,32 @@
             {
               "cells": [
                 "Korolevo I (Transcarpathia, Western Ukraine)",
-                "c. 1.42 million years ago",
-                "Homo Erectus, Hominins Unassigned",
-                "Oldest securely dated hominin stone-tool presence anywhere in Europe (1.42 ± 0.10 Ma), proving an East-to-West Danubian/Carpathian warm-interglacial dispersal before Western European… (Loess soil acidity dissolved hominin fossils; species assignment (presumed H)"
+                "~1.42 million years ago (cosmogenic burial dating of Level VII sediments).",
+                "Hominins unassigned",
+                "Simple stone tools occur in alluvial deposits beneath loess. Two burial-dating methods place the artifact-bearing unit among Europe’s earliest dated occupations. The study proposed east-to-west dispersal as an explanation for the site’s age and location."
               ],
               "sources": [
-                "https://doi.org/10.1038/s41586-024-07151-3",
-                "https://doi.org/10.1016/j.jhevol.2022.103279"
+                "https://doi.org/10.1038/s41586-024-07151-3"
               ]
             },
             {
               "cells": [
                 "Chesowanja (Baringo Basin, Kenya)",
-                "~1.42 million years ago",
-                "Paranthropus Boisei, Homo Erectus",
-                "Crushed P. boisei cranium (KNM-CH 1 / CH 304) and Oldowan/Developed Oldowan tools clustered around thermally altered (~400°C) burnt clay lumps reported by Gowlett et al. (1981). How they got… (Whether baked clay reflects controlled hominin campfires or smoldering wild tree-stump fires remains debated)"
+                "Older than the overlying basalt dated to 1.42 ± 0.07 million years ago",
+                "Paranthropus boisei; toolmakers unassigned",
+                "The formation preserves a fragmentary Paranthropus boisei cranium and Oldowan-type artifacts. At the GnJi 1/6E artifact locality, baked clay occurs with stone tools and animal remains. The clay records heating, and its origin in deliberate fire use remains debated."
               ],
               "sources": [
-                "https://doi.org/10.1038/294125a0"
+                "https://doi.org/10.1038/294125a0",
+                "https://doi.org/10.1038/282710a0"
               ]
             },
             {
               "cells": [
                 "Gadeb Plain (Bale Highlands, Ethiopia)",
-                "1.45–1.0 million years ago",
-                "Homo Erectus, Hominins Unassigned",
-                "Basalt and welded-ignimbrite Acheulean handaxes, cleavers, and burnt rocks on the cool Bale paleolake plain (de la Torre 2011), proving early Homo mastered high-altitude cold plateau… (Lacks direct hominin skeletal fossils; toolmaker inferred as Homo erectus)"
+                "About 1.45–0.70 million years ago across the sites",
+                "Hominins unassigned",
+                "Stone tools from the Ethiopian highlands document the production of small flakes and large cutting tools, including Acheulean handaxes. The assemblages inform debate about how the Developed Oldowan relates to early Acheulean technology. The tools provide the evidence for hominin presence."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2011.01.009"
@@ -2815,23 +2910,25 @@
             {
               "cells": [
                 "Konso-Gardula KGA10-525 (Ethiopia)",
-                "~1.43 million years ago",
-                "Paranthropus Boisei, Homo Erectus",
-                "Well-preserved adult male Paranthropus boisei cranium and mandible (KGA10-525) alongside earliest Homo erectus mandibles and Acheulean bifaces in southern Ethiopia. How they got there:… (Rich Acheulean bifaces were mostly made by sympatric H)"
+                "About 1.4 million years ago",
+                "Paranthropus boisei; Homo erectus also present at Konso",
+                "KGA10-525 preserves a Paranthropus boisei skull and lower jaw. Separate craniodental finds in the Konso deposits were attributed to Homo erectus. The fossils document both taxa in the region, while the makers of nearby stone tools remain uncertain."
               ],
               "sources": [
+                "https://www.nature.com/articles/39037",
                 "https://doi.org/10.1537/ase.061203"
               ]
             },
             {
               "cells": [
                 "Olduvai Gorge LLK Upper Bed II (OH 9, Tanzania)",
-                "~1.4 million years ago",
-                "Homo Erectus",
-                "Thick-browed, ~1,067 cc adult Homo erectus braincase ('Chellean Man' OH 9) excavated by Louis Leakey in 1960 in association with classic Acheulean large cutting tools. How they got there:… (Single surface-eroded calvaria lacking face and postcrania)"
+                "About 1.4 million years ago",
+                "Homo erectus",
+                "Louis Leakey recovered OH 9 in 1960 from upper Bed II at Olduvai. The partial braincase has a massive brow ridge and is among the more substantial African Homo erectus cranial fossils. Its age comes from geological context."
               ],
               "sources": [
-                "https://doi.org/10.1038/srep17839"
+                "https://humanorigins.si.edu/evidence/human-fossils/fossils/oh-9",
+                "https://discovery.ucl.ac.uk/id/eprint/1474882/"
               ]
             },
             {
@@ -2850,12 +2947,15 @@
             {
               "cells": [
                 "Pirro Nord (Gargano, Italy) & Kozarnika Cave (Bulgaria)",
-                "c. 1.4–1.0 million years ago",
-                "Early Homo",
-                "Marks early Mode 1 core-and-flake expansion across Mediterranean and Danubian–Balkan gateways (including incised bones and flints at Kozarnika and flint cores at Pirro Nord) prior to northern… (Sparse tephra markers in early fissures produce wider confidence intervals (~1)"
+                "Pirro Nord: about 1.6–1.3 million years by fauna, with numerical ages near 0.8 million. Kozarnika: about 1.6–1.4 million years by fauna, or younger than 0.78 million by palaeomagnetism.",
+                "Hominins unassigned",
+                "Pirro Nord’s fissure fills preserve core-and-flake tools, and Kozarnika’s lower deposits preserve stone artifacts. New dating at Pirro Nord permits older fossils to have been redeposited in younger sediment. At Kozarnika, mammal-based and palaeomagnetic estimates disagree on the age of the tool-bearing sequence."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.earscirev.2024.104855"
+                "https://www.sciencedirect.com/science/article/pii/S1040618211000681",
+                "https://doi.org/10.1016/j.quageo.2024.101519",
+                "https://www.sciencedirect.com/science/article/pii/S104061821000087X",
+                "https://www.sciencedirect.com/science/article/pii/S0277379117307382"
               ]
             },
             {
@@ -2897,72 +2997,74 @@
             {
               "cells": [
                 "Morgaon & Bori (Deccan Basalt, Maharashtra, India) [Age Debated]",
-                "~1.4–0.8 million years ago (tephra age debated)",
-                "Homo Erectus, Hominins Unassigned",
-                "In situ basalt-flake Acheulean cleavers and handaxes buried below reverse-polarity alluvial clays on the Karha and Kukdi rivers alongside Attirampakkam (1.5 Ma) and Isampur (1.2 Ma). How they… (YTT-like (74 ka) vs Early Pleistocene reworked tephra dates remain actively debated at Bori)"
+                "Acheulean. The proposed age of the tool-bearing deposits remains disputed.",
+                "Hominins unassigned",
+                "The Bori and Morgaon river deposits preserve Acheulean stone tools and volcanic ash. Published dates for the ash vary widely, and a fission-track study identified grains at both sites as Youngest Toba Tuff. The ash therefore provides an uncertain basis for dating the tools."
               ],
               "sources": [
-                "https://doi.org/10.1126/science.1200183"
+                "https://doi.org/10.1144/SP515-2020-208",
+                "https://doi.org/10.1016/j.yqres.2014.07.001"
               ]
             },
             {
               "cells": [
                 "Sima del Elefante TE7 (Atapuerca, Spain)",
-                "~1.4–1.1 million years ago",
-                "Homo Erectus, Early Homo",
-                "Recovered in Level TE7 beneath the 1.2 Ma TE9c mandible, the ATE7-1 adult left maxilla and zygomatic ('Pink', Huguet et al. 2025 Nature) is the oldest human facial fossil in Western… (Severe Early Pleistocene cooling events (~1)"
+                "About 1.4–1.1 million years ago",
+                "Homo aff. erectus (provisional)",
+                "ATE7-1 is a fragmentary left midface from level TE7 at Sima del Elefante. The authors provisionally placed it near Homo erectus and found that it differs from the more modern-looking midface of Homo antecessor at nearby Gran Dolina. It comes from below the TE9 mandible-bearing horizon."
               ],
               "sources": [
                 "https://doi.org/10.1038/s41586-025-08681-0",
-                "https://doi.org/10.1038/nature06815",
-                "https://doi.org/10.1126/science.adf4445"
+                "https://doi.org/10.1038/nature06815"
               ]
             },
             {
               "cells": [
                 "Xiaochangliang (Nihewan Basin, Hebei, China)",
-                "~1.36 million years ago",
-                "Homo Erectus, Early Homo",
-                "Landmark >3,000-artifact small-chert bipolar Mode 1 assemblage showing sustained hominin survival near 40°N despite harsh winter-monsoon seasonality. How they got there: Northeastward… (No skeletal hominin remains recovered in Nihewan fluvio-lacustrine silts)"
+                "About 1.36 million years ago by magnetostratigraphy",
+                "Hominins unassigned",
+                "The Nihewan Basin deposits yielded cores, flakes and fragments made mainly from local stone. Analysis identified both freehand and bipolar flaking. The artifacts document early hominin activity in northern China, with the toolmakers’ species undetermined."
               ],
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0155793",
-                "https://doi.org/10.1016/j.quageo.2013.06.004"
+                "https://www.nature.com/articles/35096551"
               ]
             },
             {
               "cells": [
                 "Ash-Shuwayhitiyah (Al-Jawf, N. Saudi Arabia) [Age Debated]",
-                "~1.3–1.0 Ma (provisional; radiometric age debated)",
-                "Homo Erectus, Hominins Unassigned",
-                "Quartzite choppers, polyhedrons, and spheroids discovered along northern Arabian drainage channels (Whalen 1986; Petraglia 2003), frequently invoked for the 'Green Arabia' corridor linking… (Surface lag context lacks direct burial OSL/cosmogenic chronology, leaving its true pre-1 Ma vs Middle Pleistocene age unresolved)"
+                "Lower Palaeolithic attribution proposed. No secure numerical age for the stone-tool scatters.",
+                "Hominins unassigned",
+                "Surveys in northern Arabia reported concentrations of quartzite cores and heavy-duty tools, including choppers and polyhedrons. Comparisons with Oldowan-type assemblages prompted a proposed Early Pleistocene age. The surface contexts provide limited chronological evidence."
               ],
               "sources": [
-                "https://doi.org/10.1023/a:1025849206519"
+                "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=6120379",
+                "https://www.academia.edu/471293/The_Lower_Paleolithic_of_the_Arabian_peninsula_occupations_adaptations_and_dispersals",
+                "https://archive.aramcoworld.com/issue/199204/early.mankind.in.arabia.htm"
               ]
             },
             {
               "cells": [
                 "Banshan (1.32 Ma) & Feiliang (1.2 Ma), Nihewan Basin (Hebei, China)",
-                "1.32–1.20 million years ago",
-                "Homo Erectus",
-                "Successive fine-grained lakeshore horizons with high artifact-refitting sets proving systematic local chert procurement and short-term carcass processing across seasonal paleolake… (Lithic-only assemblages; seasonality constraints remain modeled from pollen/faunal teeth)"
+                "About 1.32 million years ago at Banshan and about 1.2 million at Feiliang",
+                "Hominins unassigned",
+                "The two Nihewan Basin sites preserve cores, flakes and other stone artifacts. At Feiliang, excavation and sediment study document several archaeological horizons and allow assessment of how the artifacts accumulated. These finds establish early hominin activity in the basin."
               ],
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0187251",
-                "https://doi.org/10.1016/j.quageo.2013.06.004"
+                "https://www.anthropol.ac.cn/EN/Y2025/V44/I02/193"
               ]
             },
             {
               "cells": [
                 "Fuente Nueva-3 (Orce, Guadix-Baza Basin, Spain)",
-                "~1.3–1.2 million years ago",
-                "Early Homo, Homo Antecessor",
-                "Limestone hammerstones and flint Mode 1 flakes clustered directly around a Mammuthus meridionalis carcass scavenged competitively with giant hyenas (Pachycrocuta brevirostris), complementing… (Radiometric/ESR age uncertainties place Orce between ~1)"
+                "About 1.2 million years ago. One published age estimate is 1.19 ± 0.21 million years.",
+                "Hominins unassigned",
+                "Early core-and-flake tools and cut-marked animal bones record carcass processing at this Orce locality. An upper horizon also yielded a southern mammoth skeleton and abundant giant-hyena coprolites. Researchers have proposed that both hominins and hyenas used the locality, and debate how the remains accumulated."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2013.01.012",
-                "https://doi.org/10.1038/s41598-019-51957-5"
+                "https://doi.org/10.1038/s41598-019-51957-5",
+                "https://doi.org/10.1007/s41513-024-00241-1"
               ]
             },
             {
@@ -2990,9 +3092,9 @@
             {
               "cells": [
                 "Gediz River / Kula (Manisa, Western Anatolia, Turkey)",
-                "1.24–1.17 million years ago",
-                "Homo Erectus, Hominins Unassigned",
-                "In situ struck quartzite flake discovered stratified directly beneath precisely 40Ar/39Ar-dated basalt lava terraces along the Gediz River (Maddy et al. 2015), providing an unimpeachably… (Single diagnostic artifact recovered directly within the basalt-bracketed river gravel)"
+                "About 1.24–1.17 million years ago",
+                "Hominins unassigned",
+                "A single quartz flake from ancient Gediz River gravel was interpreted as the product of hard-hammer percussion. Argon dating of the volcanic sequence and palaeomagnetism bracket the gravel and provide the age estimate. The find’s evidence for occupation rests on this one artifact."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.quascirev.2014.11.021"
@@ -3001,9 +3103,9 @@
             {
               "cells": [
                 "Grotte du Vallonnet (Roquebrune-Cap-Martin, SE France)",
-                "1.2–1.1 million years ago",
-                "Early Homo, Homo Antecessor",
-                "Coastal Ligurian limestone cave sealed beneath U-Pb-dated stalagmites (~1.22–1.13 Ma, Michel et al. 2017) containing limestone/quartzite choppers, flakes, and cut-marked deer/bovid bones. How… (Modest artifact assemblage (~100 pieces); debate over minor marine beach-cobble component)"
+                "About 1.2–1.1 million years ago",
+                "Hominins unassigned",
+                "Stone tools and cut-marked animal bones occur in the cave deposits at Le Vallonnet. Uranium–lead dating of flowstones above and below the archaeological deposit brackets this early evidence of hominin activity in southeastern France."
               ],
               "sources": [
                 "https://doi.org/10.1038/s41598-017-10178-4"
@@ -3024,12 +3126,14 @@
             {
               "cells": [
                 "Olorgesailie Member 1–7 (Southern Kenya Rift)",
-                "1.20–0.99 million years ago",
-                "Homo Erectus, Hominins Unassigned",
-                "Dense carpets of hundreds of volcanic-lava Acheulean handaxes (Member 1 dated ~992 ka) paired with Theropithecus oswaldi baboon and hippo butchery. How they got there: Thriving seasonal Rift… (Later KNM-OG 45500 hominin frontal (~900 ka) postdates Member 1 slightly)"
+                "About 0.99–0.78 million years ago for the studied archaeological intervals. Basal Member 1 sediments are about 1.2 million years old.",
+                "Hominins unassigned; a local later skull is assigned to Homo erectus",
+                "Layers in Members 1 and 7 preserve abundant Acheulean handaxes and animal fossils. The upper Member 1 buried soil retains a particularly extensive archaeological surface. The partial cranium KNM-OL 45500 came from the Member 5–7 contact and dates to about 0.97–0.90 million years ago."
               ],
               "sources": [
-                "https://doi.org/10.1016/0047-2484(89)90076-6"
+                "https://repository.si.edu/bitstream/10088/6933/1/Owen_et_al_2008_diatomaceous_sediments_and_environmental_change_in.pdf",
+                "https://doi.org/10.1126/science.1097661",
+                "https://www.sciencedirect.com/science/article/pii/S0047248499903445"
               ]
             },
             {
@@ -3046,126 +3150,131 @@
             {
               "cells": [
                 "Cenjiawan & Donggutuo (Nihewan Basin, Hebei, China)",
-                "~1.1 million years ago",
-                "Homo Erectus",
-                "3D technological refitting at Cenjiawan (~1.1 Ma, Ma et al. 2024 PNAS) uncovered predetermined core-preparation strategies ~300 kyr before Europe/Africa, demonstrating unexpected East Asian… (Lithic refits without associated human skulls; Donggutuo wedges (~1)"
+                "About 1.1 million years ago",
+                "Hominins unassigned",
+                "At Cenjiawan, refitted pieces reveal how knappers prepared stone cores to control the form of flakes. The Donggutuo assemblage includes small shaped cores and provides a separate record of toolmaking in the same basin. The species of the toolmakers is unknown."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.2313123121",
-                "https://doi.org/10.1016/j.quageo.2013.06.004"
+                "https://doi.org/10.1371/journal.pone.0185101"
               ]
             },
             {
               "cells": [
                 "Kilombe & Kariandusi (Central Kenya Rift)",
-                "~1.1–0.99 million years ago",
-                "Homo Erectus, Hominins Unassigned",
-                "Hundreds of standardized trachyphonolite and obsidian Acheulean handaxes clustered around extinct Kilombe volcano foothills and Lake Elmenteita shores. How they got there: High-elevation… (Lacks associated hominin skeletal fossils; toolmaker attributed to African H)"
+                "About 1.0 million years ago for the two main Acheulean assemblages",
+                "Hominins unassigned",
+                "The Kilombe Main Site and Kariandusi preserve extensive Acheulean handaxe assemblages. Dating at Kilombe also documents other occupations at the volcano, including older stone-tool occurrences; the roughly million-year date applies to its Main Site."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jas.2020.105273"
+                "https://doi.org/10.1016/j.jas.2020.105273",
+                "https://pcwww.liv.ac.uk/~gowlett/gowlett-crompton-kariandusi-aar1994.pdf"
               ]
             },
             {
               "cells": [
                 "Pont-de-Lavaud & Lunery (Loire Valley / Berry, Central France)",
-                "~1.1–1.05 million years ago",
-                "Early Homo, Homo Antecessor",
-                "Northwesternmost confirmed pre-1 Ma sites in Europe (~47°N), yielding >8,000 bipolar quartz Mode 1 pieces on high Creuse and Cher river terraces (Despriée et al. 2006, 2018). How they got… (No hominin skeletal remains preserved in acidic Loire quartz gravels)"
+                "About 1.1 million years ago for the early terrace assemblages",
+                "Hominins unassigned",
+                "Quartz tools recovered at Pont-de-Lavaud on the Creuse and Lunery-Rosières on the Cher document early hominin activity on the northern margin of the Massif Central. Electron spin resonance dating of sedimentary quartz and terrace stratigraphy constrain their age."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.crpv.2006.03.001",
-                "https://doi.org/10.1016/j.earscirev.2024.104855"
+                "https://pubmed.ncbi.nlm.nih.gov/39043764/"
               ]
             },
             {
               "cells": [
                 "Untermaßfeld (Thuringia, Germany) [Disputed]",
-                "~1.05 million years ago (anthropic claim strongly disputed)",
-                "Hominins Unassigned",
-                "Exceptionally rich Werra River floodplain bonebed (~1.05 Ma) where García et al. argued for rare stone tools and hominin cutmarks. If verified, it would mark >50°N Early Pleistocene hominin… (Excavation director R)"
+                "About 1.05 million years ago for the fossil deposit. Evidence of hominin activity remains disputed.",
+                "Hominins unassigned",
+                "Landeck and Garcia Garriga interpreted marks on animal bones as butchery and reported possible stone tools. Roebroeks and colleagues challenged the specimens’ provenance and identified some marks as recent damage. The journal issued an expression of concern about the butchery paper, and the site’s evidence for hominin activity remains unconfirmed."
               ],
               "sources": [
-                "https://doi.org/10.1007/s41982-017-0003-5"
+                "https://doi.org/10.1007/s41982-017-0003-5",
+                "https://www.sciencedirect.com/science/article/pii/S0047248416000269",
+                "https://pubmed.ncbi.nlm.nih.gov/29146006/"
               ]
             },
             {
               "cells": [
                 "Wolo Sege (So'a Basin, Flores, Indonesia)",
-                "c. 1.02 million years ago",
-                "Hominins Unassigned, Homo Erectus",
-                "Proves hominins crossed deep tectonic straits east of Wallace's Line to settle Flores by one million years ago—ancestral to later small-bodied Mata Menge (~700 ka) and Homo floresiensis (~60 ka). (Basaltic stone artifacts without associated skeletal fossils in 1)"
+                "At least 1.02 ± 0.02 million years old • dated overlying volcanic deposit",
+                "Toolmaker unidentified",
+                "Stone flakes were excavated below a volcanic deposit dated to 1.02 million years ago. The tools establish an early presence on Flores. The makers’ species and relationship to later Flores fossils remain unknown."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature08844",
-                "https://doi.org/10.1038/s41586-025-09348-6"
+                "https://doi.org/10.1038/nature08844"
               ]
             },
             {
               "cells": [
                 "Dursunlu (Konya Basin, Central Anatolia, Turkey)",
-                "~1.0–0.9 million years ago",
-                "Homo Erectus, Hominins Unassigned",
-                "Quartz core-and-flake assemblage and butchered wetland mammals recovered deep within Central Anatolian lignite seams (Güleç et al. 1999). How they got there: Across Central Anatolian lake… (Chronology rests on biochronological vole/mammal correlation and Matuyama polarity prior to Jaramillo-Brunhes shifts)"
+                "Late Early Pleistocene, commonly placed around 1.0–0.9 million years ago",
+                "Hominins unassigned",
+                "The lignite quarry yielded a small assemblage of mostly quartz artifacts and animal fossils from a former wetland. Palaeomagnetism and comparison of the fauna with other sites constrain the age. The artifacts provide evidence of hominin activity."
               ],
               "sources": [
-                "https://doi.org/10.1501/antro_0000000205",
-                "https://doi.org/10.1016/j.epsl.2013.12.031"
+                "https://www.cambridge.org/core/journals/antiquity/article/abs/lower-pleistocene-lithic-assemblage-from-dursunlu-konya-central-anatolia-turkey/C1578214457B2B1C8143A972168CB100",
+                "https://doi.org/10.3390/d17090631"
               ]
             },
             {
               "cells": [
                 "Engel Ela & Mulhuli-Amo (Danakil Depression, Eritrea)",
-                "~1.0 million years ago",
-                "Homo Erectus",
-                "UA 31 cranium/pelvis (Buia) and nearby Mulhuli-Amo parietal/occipital bones with Acheulean handaxes directly overlooking the Red Sea coastal margin of Eritrea. How they got there: Northern… (Morphology blends classic African H)"
+                "About 1.0 million years ago",
+                "Early Homo, with Homo erectus affinities",
+                "The Danakil Depression preserves the nearly complete UA 31 cranium from Uadi Aalad near Buia and separate hominin remains from nearby Mulhuli-Amo. Comparisons describe an erectus-like cranial form and a mixture of archaic traits in the teeth."
               ],
               "sources": [
-                "https://doi.org/10.1038/393458a0"
+                "https://doi.org/10.1038/393458a0",
+                "https://doi.org/10.1016/j.jhevol.2014.04.005",
+                "https://doi.org/10.1002/ajpa.22983"
               ]
             },
             {
               "cells": [
                 "Trinil (Solo River, East Java, Indonesia)",
-                "~1.0 Ma–500 ka (shell engraving 540–430 ka)",
-                "Homo Erectus",
-                "Eugène Dubois's 1891 discovery of the holotype Homo erectus skullcap (Trinil 2) and femur, plus Joordens et al.'s (2015) zigzag-engraved freshwater Pseudodon mussel shell. How they got there:… (Old 1890s Main Bonebed excavation spans ~1)"
+                "About 830–773 and 560–380 thousand years ago for two separate channel fills. The shell assemblage was dated to about 540–430 thousand years ago.",
+                "Homo erectus",
+                "Trinil 2, the skullcap Dubois recovered in 1891, is the type specimen of Homo erectus. The historical collection also includes a freshwater shell with an engraved zigzag. Recent mapping found two fossil-bearing channels, complicating the assignment of the skullcap and femur to specific deposits."
               ],
               "sources": [
                 "https://doi.org/10.1038/nature13962",
-                "https://doi.org/10.1126/science.aau8556"
+                "https://doi.org/10.1016/j.quascirev.2022.107908",
+                "https://pubmed.ncbi.nlm.nih.gov/36745959/"
               ]
             },
             {
               "cells": [
                 "Vallparadís (Terrassa, Catalonia, Spain)",
-                "~1.0–0.83 million years ago",
-                "Early Homo, Homo Antecessor",
-                "Deep lakeside Mode 1 quartz/flint flake sequence alongside butchered hippopotamus and rhinoceros remains in NE Iberia immediately before the Matuyama–Brunhes reversal. How they got there:… (Combined ESR/magnetostratigraphic revisions bracket peak Layer EVT7 close to ~0)"
+                "858 ± 87 thousand years ago for the main archaeological layer EVT7",
+                "Hominins unassigned",
+                "Stone flakes and cores occur with abundant mammal remains in the Vallparadís deposits. Excavators interpreted some bone modifications as evidence of carcass processing. Electron spin resonance and magnetostratigraphy place the main horizon late in the Early Pleistocene."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.0913856107",
-                "https://doi.org/10.1016/j.earscirev.2024.104855"
+                "https://doi.org/10.1016/j.quaint.2014.08.054"
               ]
             },
             {
               "cells": [
                 "Ca' Belvedere di Monte Poggiolo (Emilia-Romagna, Italy)",
-                "~1.0–0.85 million years ago",
-                "Early Homo, Homo Antecessor",
-                "Over 4,000 exceptionally sharp refitting flint flakes and unidirectional cores deposited in paleo-coastal gravels during northern Adriatic Po Plain lowstands. How they got there: Early… (Debate persists over whether age sits right before the ~0)"
+                "About 850 thousand years ago by palaeomagnetic and regional stratigraphic correlation",
+                "Hominins unassigned",
+                "The Ca’ Belvedere gravels preserve flint cores and flakes, some of which refit and preserve evidence of knapping. Palaeomagnetic work places the tool-bearing deposits in the late Matuyama interval. The numerical estimate depends on correlating that stratigraphy with regional deposits."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.quascirev.2017.10.031",
-                "https://doi.org/10.1016/j.earscirev.2024.104855"
+                "https://doi.org/10.1016/j.epsl.2011.05.025",
+                "https://doi.org/10.1016/j.quascirev.2017.10.031"
               ]
             },
             {
               "cells": [
                 "Evron Quarry (Western Galilee Coastal Plain, Israel)",
-                "~1.0–0.8 million years ago",
-                "Homo Erectus",
-                "Mediterranean coastal-plain Acheulean bifaces, small flakes, and fauna preserving AI-detected invisible heat-exposure signatures (~500 °C) on flint and bone (Stepka et al. 2022). How they got… (Absence of visible hearth ash lenses means heat signatures could involve earliest opportunistic or incipient fire control)"
+                "About 1.0–0.8 million years ago",
+                "Hominins unassigned",
+                "Spectroscopic analysis at this open-air site found signatures of heating in flint artifacts and animal remains even though visible burning was absent. The results document heat exposure. Whether people made or managed the fires remains uncertain."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.2123439119"
@@ -3186,9 +3295,9 @@
             {
               "cells": [
                 "Barranc de la Boella (Tarragona, Spain)",
-                "~1.0–0.8 million years ago (Unit II ~0.99 Ma)",
-                "Early Homo, Homo Antecessor",
-                "Large Acheulean schist picks and crude cleavers alongside a butchered Mammuthus meridionalis skeleton on an ancient Francolí delta (Vallverdú et al. 2014; Ollé et al. 2023)—Europe's oldest… (Span across the Matuyama-Jaramillo transition permits dates between ~1)"
+                "About 990–780 thousand years ago",
+                "Hominins unassigned",
+                "The river-delta deposits preserve early Acheulean tools, including large shaped picks and a cleaver. At Pit 1, researchers found stone tools alongside a southern mammoth carcass and interpreted the association as a butchery episode. Separate excavations yielded other stone tools and modified bones."
               ],
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0103634",
@@ -3988,6 +4097,370 @@
         {
           "title": "Duval, M. et al. (2021). The Plio-Pleistocene sequence of Oued Boucherit (Algeria): A unique chronologically-constrained record in North Africa. QSR.",
           "url": "https://doi.org/10.1016/j.quascirev.2021.107116"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1367912023003450",
+          "title": "Magnetostratigraphy of the Pliocene Masol Formation, Siwalik Frontal Range, India"
+        },
+        {
+          "url": "https://doi.org/10.15184/aqy.2017.43",
+          "title": "Soni and Soni (2017) · On the Late Pliocene stone tools of the Quranwala Zone, north-west sub-Himalayas, India"
+        },
+        {
+          "url": "https://www.anthropol.ac.cn/EN/Y2000/V19/I01/1",
+          "title": "Wu (2000) · Longgupo hominoid mandible belongs to ape"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0012825202001320",
+          "title": "Zhu et al. (2003) · Magnetostratigraphic dating of early humans in China"
+        },
+        {
+          "url": "https://doi.org/10.1002/ajpa.1330920109",
+          "title": "Berger and Tobias (1993) · Gladysvale: first early hominid site discovered in South Africa since 1948"
+        },
+        {
+          "url": "https://wiredspace.wits.ac.za/server/api/core/bitstreams/ee0b26ff-47e9-40fd-9cbd-c7ccffbdafc6/content",
+          "title": "Berger (1993) · A preliminary estimate of the age of the Gladysvale australopithecine site"
+        },
+        {
+          "url": "https://riull.ull.es/xmlui/bitstream/handle/915/18198/TB_14%20%282005%29_01.pdf",
+          "title": "Estudio tecnológico de los yacimientos olduvayenses de Omo (sur de Etiopía)"
+        },
+        {
+          "url": "https://doi.org/10.1016/0047-2484(87)90020-0",
+          "title": "Harris et al. (1987) · Late Pliocene hominid occupation in Central Africa: the Senga 5A site"
+        },
+        {
+          "url": "https://doi.org/10.16359/j.cnki.cn11-1963/q.2000.03.001",
+          "title": "On the artifacts unearthed from the Renzidong cave"
+        },
+        {
+          "url": "https://www.anthropol.ac.cn/EN/Y2000/V19/I03/184",
+          "title": "Jin et al. (2000) · The Early Pleistocene deposits and mammalian fauna from Renzidong"
+        },
+        {
+          "url": "https://doi.org/10.11928/j.issn.1001-7410.2026.04.20",
+          "title": "Wang et al. (2026) · Preliminary report on the 2020–2024 excavation of Renzidong Cave"
+        },
+        {
+          "url": "https://www.barpublishing.com/book/early-hominin-landscapes-in-northern-pakistan/",
+          "title": "Dennell (2004) · Early hominin landscapes in northern Pakistan: investigations in the Pabbi Hills"
+        },
+        {
+          "url": "https://whc.unesco.org/document/134443#page=89",
+          "title": "Dennell · The Pabbi Hills, in Human origin sites and the World Heritage Convention in Asia"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0047248499903925",
+          "title": "Kuman and Clarke (2000) · Stratigraphy, artefact industries and hominid associations for Sterkfontein, Member 5"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2010.09.001",
+          "title": "Herries and Shaw (2011) · Palaeomagnetic analysis of the Sterkfontein palaeocave deposits"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0305440325002389",
+          "title": "Is the StW 53 cranium the earliest evidence of tool-assisted hominin modification? · A reanalysis of the surface marks and stratigraphic context"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.quageo.2024.101573",
+          "title": "Han et al. (2024) · Coupled ESR and U-series dating of the northernmost evidence of Gigantopithecus from Jianshi Longgudong"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.quaint.2015.10.032",
+          "title": "Shchelinsky et al. (2016) · The Early Pleistocene site of Kermek in western Ciscaucasia"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0003552121001771",
+          "title": "The birth of the Acheulian techno-complex in the Caucasus region"
+        },
+        {
+          "url": "https://doi.org/10.1038/s40494-026-03075-5",
+          "title": "First U–Pb dating of Kromdraai cave in the Cradle of Humankind UNESCO World Heritage Site"
+        },
+        {
+          "url": "https://www.ra.iaran.ru/?page_id=5779&lang=en",
+          "title": "Lithic tools of the Oldowan site Muhkai II, layer 80 (Northeastern Caucasus)"
+        },
+        {
+          "url": "https://archaeolog.ru/media/books_sov_archaeology/RA_2011_1.pdf#page=6",
+          "title": "Ainikab 1 Early Palaeolithic site, original excavation report (Russian Archaeology, 2011)"
+        },
+        {
+          "url": "https://www.tau.ac.il/~shmulikm/Publications/Braun-Magnetostratigraphy-Erk-el-Ahmar-1991.pdf",
+          "title": "Braun et al. (1991). Magnetostratigraphy of the hominid tool-bearing Erk el Ahmar Formation in the northern Dead Sea Rift."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19604540/",
+          "title": "Feibel et al. (2009). Stratigraphy, correlation, and age estimates for fossils from Area 123, Koobi Fora."
+        },
+        {
+          "url": "https://doi.org/10.1080/00438243.1980.9979787",
+          "title": "Bunn et al. (1980). FxJj50: An early Pleistocene site in northern Kenya."
+        },
+        {
+          "url": "https://doi.org/10.1017/S0003598X00073555",
+          "title": "Dennell et al. (1988). Early tool-making in Asia: two-million-year-old artefacts in Pakistan."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6084286/",
+          "title": "Adams (2018). Fossil mammals from the Gondolin Dump A ex situ hominin deposits, South Africa."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26190282/",
+          "title": "Lepre and Kent (2015). Chronostratigraphy of KNM-ER 3733 and other Area 104 hominins from Koobi Fora."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12098208/",
+          "title": "Hyodo et al. (2002). Paleomagnetic dates of hominid remains from Yuanmou, China, and other Asian sites."
+        },
+        {
+          "url": "https://doi.org/10.1007/s12520-023-01879-1",
+          "title": "Stable-isotope analysis of Early Acheulean fauna at Melka Kunture (2023)."
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1040618216302257",
+          "title": "Leader et al. (2018). Early Acheulean organised core knapping strategies ca. 1.3 Ma at Rietputs 15."
+        },
+        {
+          "url": "https://air.unimi.it/handle/2434/542026",
+          "title": "Muttoni et al. (2017). An early Brunhes (<0.78 Ma) age for the Lower Paleolithic tool-bearing Kozarnika cave sediments, Bulgaria."
+        },
+        {
+          "url": "https://doi.org/10.1016/j.quaint.2010.02.023",
+          "title": "Sirakov et al. (2010). Lower Paleolithic levels at Kozarnika and early settlement in the Balkans."
+        },
+        {
+          "url": "https://www.persee.fr/doc/cras_1251-8050_1995_num_320_7_27552",
+          "title": "Texier (1995). The Oldowan assemblage from NY 18 site at Nyabusosi (Toro-Uganda)."
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1040618211000681",
+          "title": "Arzarello et al. (2012). Evidence of an Early Pleistocene hominin presence at Pirro Nord: P13 site."
+        },
+        {
+          "url": "https://doi.org/10.1016/j.quaint.2015.06.037",
+          "title": "Bourguignon et al. (2016). Bois-de-Riquet: A late Early Pleistocene archaeological occurrence in southern France."
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047248421001688",
+          "title": "Early Pleistocene hominin subsistence behaviors in South Africa: Evidence from the hominin-bearing deposit of Cooper’s D."
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0278416507000530",
+          "title": "de la Torre et al. (2008). The early Acheulean in Peninj, Lake Natron, Tanzania."
+        },
+        {
+          "url": "https://doi.org/10.1006/jhev.2000.0466",
+          "title": "Domínguez-Rodrigo et al. (2001). Woodworking activities by early humans: Plant residue analysis on Acheulian stone tools from Peninj."
+        },
+        {
+          "url": "https://www.persee.fr/doc/sgeol_0302-2692_1987_num_40_1_1760?pageId=T1_204",
+          "title": "Paleofauna composition and paleoenvironment of Peninj, West Lake Natron basin."
+        },
+        {
+          "url": "https://doi.org/10.1038/282710a0",
+          "title": "Chesowanja · Potassium–argon dating of the fossil hominin site (1979)"
+        },
+        {
+          "url": "https://www.nature.com/articles/39037",
+          "title": "Suwa et al. · The first skull of Australopithecus boisei (1997)"
+        },
+        {
+          "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/oh-9",
+          "title": "Smithsonian Human Origins Program · OH 9"
+        },
+        {
+          "url": "https://discovery.ucl.ac.uk/id/eprint/1474882/",
+          "title": "De la Torre et al. · Geochemical fingerprints for Olduvai Gorge Bed II tuffs"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.quageo.2024.101519",
+          "title": "Duval et al. · New dating results from Pirro Nord (2024)"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S104061821000087X",
+          "title": "Sirakov et al. · Lower Palaeolithic levels of Kozarnika cave (2010)"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0277379117307382",
+          "title": "Muttoni et al. · An early Brunhes age for the tool-bearing sediments at Kozarnika (2017)"
+        },
+        {
+          "url": "https://doi.org/10.1144/SP515-2020-208",
+          "title": "Bori and Morgaon · Acheulian artefacts and tephra from upland western Maharashtra"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.yqres.2014.07.001",
+          "title": "Primary fission-track comparison of Youngest and Oldest Toba Tuff glass"
+        },
+        {
+          "url": "https://www.nature.com/articles/35096551",
+          "title": "Zhu et al. · Earliest presence of humans in northeast Asia (2001)"
+        },
+        {
+          "url": "https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=6120379",
+          "title": "Whalen, Davis and Pease · Early Pleistocene migrations into Saudi Arabia (1989)"
+        },
+        {
+          "url": "https://www.academia.edu/471293/The_Lower_Paleolithic_of_the_Arabian_peninsula_occupations_adaptations_and_dispersals",
+          "title": "Petraglia · The Lower Paleolithic of the Arabian peninsula (2003)"
+        },
+        {
+          "url": "https://archive.aramcoworld.com/issue/199204/early.mankind.in.arabia.htm",
+          "title": "Whalen and Pease · First-hand account of the Shuwayhitiyah survey (1992)"
+        },
+        {
+          "url": "https://www.anthropol.ac.cn/EN/Y2025/V44/I02/193",
+          "title": "Banshan · The stone artifacts of the 2003 excavation (2025)"
+        },
+        {
+          "url": "https://doi.org/10.1007/s41513-024-00241-1",
+          "title": "Fuente Nueva-3 · Taphonomic study of a possible hyena latrine and megaherbivore trap (2024)"
+        },
+        {
+          "url": "https://repository.si.edu/bitstream/10088/6933/1/Owen_et_al_2008_diatomaceous_sediments_and_environmental_change_in.pdf",
+          "title": "Owen et al. · Diatomaceous sediments and environmental change in the Olorgesailie Formation (2008)"
+        },
+        {
+          "url": "https://doi.org/10.1126/science.1097661",
+          "title": "Potts et al. · Small mid-Pleistocene hominin associated with East African Acheulean technology (2004)"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0047248499903445",
+          "title": "Potts et al. · Early Pleistocene hominin activities in Olorgesailie Members 1 and 7 (1999)"
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pone.0185101",
+          "title": "Donggutuo · Lithic assemblages and knapping skills of Early Pleistocene hominins (2017)"
+        },
+        {
+          "url": "https://pcwww.liv.ac.uk/~gowlett/gowlett-crompton-kariandusi-aar1994.pdf",
+          "title": "Gowlett and Crompton · Kariandusi Acheulean morphology and allometry (1994)"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39043764/",
+          "title": "Lunery-Rosières · Early occupations and stone-tool technology above 45°N (2024)"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0047248416000269",
+          "title": "Landeck and Garcia Garriga · Claimed hominin butchery at Untermassfeld (2016)"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29146006/",
+          "title": "Journal of Human Evolution · Expression of concern concerning the Untermassfeld butchery paper"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/lower-pleistocene-lithic-assemblage-from-dursunlu-konya-central-anatolia-turkey/C1578214457B2B1C8143A972168CB100",
+          "title": "Güleç et al. · The Lower Pleistocene lithic assemblage from Dursunlu (2009)"
+        },
+        {
+          "url": "https://doi.org/10.3390/d17090631",
+          "title": "Luján et al. · Integrated palaeoenvironmental reconstruction of Dursunlu (2025)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2014.04.005",
+          "title": "Dental remains from Uadi Aalad and Mulhuli-Amo (2014)"
+        },
+        {
+          "url": "https://doi.org/10.1002/ajpa.22983",
+          "title": "The endocast of the one-million-year-old human cranium from Buia (2016)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.quascirev.2022.107908",
+          "title": "Trinil · Revised age and stratigraphy of the fossil-bearing succession (2023)"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36745959/",
+          "title": "Trinil · Reconstruction of fossil provenance from historical and recent excavations (2023)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.quaint.2014.08.054",
+          "title": "Duval et al. · Revisiting the ESR chronology of Vallparadís (2015)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.epsl.2011.05.025",
+          "title": "Muttoni et al. · First dated human occupation of Italy at about 0.85 Ma (2011)"
+        },
+        {
+          "url": "https://doi.org/10.4207/PA.2015.ART94",
+          "title": "Kissel and Hawks (2015) · What are the Lothagam and Tabarin mandibles?"
+        },
+        {
+          "url": "https://hrcak.srce.hr/file/44068",
+          "title": "Macchiarelli et al. (2004) · Early Pliocene hominid tooth from Galili, Somali Region, Ethiopia"
+        },
+        {
+          "url": "https://doi.org/10.1038/nature14268",
+          "title": "Granger et al. (2015) · New cosmogenic burial ages for Sterkfontein Member 2 Australopithecus and Member 5 Oldowan"
+        },
+        {
+          "url": "https://doi.org/10.1038/378273a0",
+          "title": "Brunet et al. (1995) · The first australopithecine 2,500 kilometres west of the Rift Valley"
+        },
+        {
+          "url": "https://cir.cenieh.es/handle/20.500.12136/3298",
+          "title": "Hlusko et al. (2024) · Taxonomic assignments for the 3.4 Ma to 1.1 Ma hominin postcanine teeth from the Usno and Shungura formations"
+        },
+        {
+          "url": "https://doi.org/10.1038/260293a0",
+          "title": "Johanson and Taieb (1976) · Plio-Pleistocene hominid discoveries in Hadar, Ethiopia"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/004724848890022X",
+          "title": "Kimbel (1988) · Identification of a partial cranium of Australopithecus afarensis from the Koobi Fora Formation, Kenya"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2025.103731",
+          "title": "Hominin fossil record of the Omo–Turkana Basin (Journal of Human Evolution, 2025)"
+        },
+        {
+          "url": "https://doi.org/10.1038/368449a0",
+          "title": "Kimbel, Johanson and Rak (1994) · The first skull and other new discoveries of Australopithecus afarensis at Hadar"
+        },
+        {
+          "url": "https://repository.si.edu/bitstream/handle/10088/8443/paleo_2008_GSA_SPE446-09.pdf",
+          "title": "Behrensmeyer (2008) · Paleoenvironmental context of the Pliocene A.L. 333 hominin locality"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-021-98618-0",
+          "title": "Kirscher et al. (2021) · Age constraints for the Trachilos footprints from Crete"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-022-23296-5",
+          "title": "About the age and depositional depth of the sediments with reported bipedal footprints at Trachilos (Scientific Reports, 2022)"
+        },
+        {
+          "url": "https://doi.org/10.1038/nature03177",
+          "title": "Semaw et al. (2005) · Early Pliocene hominids from Gona, Ethiopia"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S004724841730444X",
+          "title": "Simpson et al. (2019) · Ardipithecus ramidus postcrania from the Gona Project area"
+        },
+        {
+          "url": "https://doi.org/10.1006/jhev.1996.0010",
+          "title": "Kappelman et al. (1996) · Age of Australopithecus afarensis from Fejej, Ethiopia"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2014.05.008",
+          "title": "Ward et al. (2014) · Taxonomic affinity of the Pliocene hominin fossils from Fejej, Ethiopia"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.1013711107",
+          "title": "Domínguez-Rodrigo et al. (2010) · Configurational approach to identifying the earliest hominin butchers"
+        },
+        {
+          "url": "https://doi.org/10.1038/242447a0",
+          "title": "Leakey (1973) · Evidence for an advanced Plio-Pleistocene hominid from East Rudolf, Kenya"
+        },
+        {
+          "url": "https://doi.org/10.1126/science.1238484",
+          "title": "Lordkipanidze et al. (2013) · A complete skull from Dmanisi, Georgia, and the evolutionary biology of early Homo"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.1106638108",
+          "title": "Ferring et al. (2011) · Earliest human occupations at Dmanisi dated to 1.85–1.78 Ma"
         }
       ],
       "relatedGuideIds": [

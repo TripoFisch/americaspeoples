@@ -37,7 +37,7 @@
             "description": "Atlantic shell-gathering sites and historic 1848 Forbes' Quarry / Devil's Tower aDNA skulls.",
             "sources": [
               "https://doi.org/10.1002/ajpa.20669",
-              "https://doi.org/10.1073/pnas.1903994116"
+              "https://doi.org/10.1073/pnas.1903984116"
             ]
           },
           {
@@ -391,12 +391,13 @@
             {
               "cells": [
                 "Qaleh Kurd Cave (Qazvin, Iranian Central Plateau)",
-                "c. 450,000–150,000 years ago (Middle Pleistocene) (Electron spin resonance and uranium-series dating on horse teeth associated with an archaic Homo deciduous canine on the Iranian Plateau.)",
-                "Establishes the oldest securely dated stratified hominin fossil and Mousterian-like hunted equid assemblage on the Iranian Central Plateau east of the Zagros.",
-                "A single deciduous tooth leaves fine species resolution between H. heidelbergensis and early Neanderthals open."
+                "About 205–165 thousand years ago for the tooth-bearing deposits. The cave sequence spans about 452–165 thousand years ago.",
+                "Excavators recovered a child’s upper first milk molar with early Middle Palaeolithic stone tools and animal bones, including butchered horses. The cave holds the earliest dated evidence of human occupation on the Iranian Central Plateau.",
+                "Wear and cavities prevent a species assignment. The tooth’s age comes from its context."
               ],
               "sources": [
-                "https://doi.org/10.1007/s41982-024-00180-4"
+                "https://doi.org/10.1007/s41982-024-00180-4",
+                "https://archeologie.culture.gouv.fr/monde/fr/qaleh-kurd"
               ]
             },
             {
@@ -424,15 +425,14 @@
             },
             {
               "cells": [
-                "Pešturina & Velika/Mala Balanica (Jelašnica Gorge, Serbia)",
-                "~400–45 thousand years ago (TL, ESR & Lindal (2020) / Radović (2025 AJPA))",
-                "Mala Balanica (~400 ka BH-1 mandible lacking derived Neanderthal traits) and Velika Balanica (~300 ka) contrast with late Pleistocene Pešturina's true Neanderthal molar and bone bearing…",
-                "Deeply fractured Balkan karst sequence spans Middle Pleistocene isolation vs Late Pleistocene Neanderthal gene flow."
+                "Pešturina, Velika Balanica and Mala Balanica (southern Serbia)",
+                "Mala Balanica’s minimum age is estimated at 397–525 thousand years, Velika Balanica is about 300 thousand years old, and Pešturina’s molar layer is dated to 111 ± 11 thousand years.",
+                "Velika Balanica teeth show early Neanderthal traits, and Pešturina yielded a Neanderthal upper first molar.",
+                "The older Mala Balanica BH-1 jaw lacks derived Neanderthal traits. The sites preserve separate episodes of occupation."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.quaint.2020.02.019",
-                "https://doi.org/10.1002/ajpa.70133",
-                "https://doi.org/10.1007/s10963-023-09179-1"
+                "https://doi.org/10.1371/journal.pone.0054608",
+                "https://doi.org/10.1002/ajpa.70133"
               ]
             },
             {
@@ -463,13 +463,12 @@
             {
               "cells": [
                 "Steinheim an der Murr (Baden-Württemberg, Germany)",
-                "~320–240 thousand years ago (Holsteinian/MIS 9–7 terrace stratigraphy & Buzi et al. (2021) retrodeformation)",
-                "Remarkably complete crushed adult cranium (Steinheim 1, 1933) exhibiting incipient Neanderthal lambdoid/supraorbital traits alongside more globular midface anatomy—pivotal anchor for the…",
-                "Post-depositional compression deformed left side of face prior to digital retrodeformation."
+                "About 320–250 thousand years ago, estimated from the associated fauna.",
+                "The adult cranium combines a relatively primitive braincase with traits that place it on the Neanderthal lineage in a 2021 digital reconstruction.",
+                "The skull was heavily distorted after burial, and the reconstruction could correct only part of the deformation."
               ],
               "sources": [
-                "https://doi.org/10.3390/sym13091611",
-                "https://doi.org/10.1073/pnas.1521269113"
+                "https://doi.org/10.3390/sym13091611"
               ]
             },
             {
@@ -487,10 +486,10 @@
             },
             {
               "cells": [
-                "Saccopastore 1 & 2 (Aniene River, Rome, Italy)",
-                "~255–220 thousand years ago (Revised MIS 7 40Ar/39Ar fluvial terrace dating (Marra et al. 2015 QSR))",
-                "Two exceptionally preserved crania (1929 female Saccopastore 1, 1935 male Saccopastore 2) recovered in Roman gravel quarries; 2015 revision pushed them back from MIS 5e to ~250 ka MIS 7,…",
-                "Modern urban Rome now overlies the original Aniene gravel pit."
+                "Saccopastore 1 and 2 (Aniene Valley, Rome, Italy)",
+                "About 250 thousand years ago (MIS 7), based on correlation with argon-dated river deposits.",
+                "Two early Neanderthal crania were recovered from quarried gravels in 1929 and 1935.",
+                "The revised stratigraphic age replaces an earlier estimate of about 130 thousand years. The skulls themselves were undated."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.quascirev.2015.10.027"
@@ -522,20 +521,21 @@
             {
               "cells": [
                 "La Cotte de St Brelade (Jersey, Channel Islands)",
-                "~240–48 thousand years ago (OSL, TL & Compton et al. (2021) JHE dental morphology)",
-                "Dramatic granite sea-ravine ambush site preserving mammoth/woolly-rhino stampede cliffs (~240–130 ka) and 13 permanent teeth (1910/1911) recently re-analyzed in 2021 as <48 ka late…",
-                "Pre-war 1910–11 trenching separated teeth slightly from later mammoth bonebed levels."
+                "The tooth-bearing deposits probably postdate 48 thousand years ago, based on luminescence dating of nearby sediment.",
+                "The surviving human teeth represent at least two adults. Their roots are consistent with Neanderthal ancestry and some crown-neck features resemble those of Homo sapiens.",
+                "The mixture of dental traits raises the possibility of shared ancestry. A later occipital fragment has no diagnostic Neanderthal traits."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2020.102939"
+                "https://doi.org/10.1016/j.jhevol.2020.102939",
+                "https://doi.org/10.1002/jqs.2669"
               ]
             },
             {
               "cells": [
                 "La Niche at Montmaurin (Haute-Garonne, France)",
-                "~240–120 thousand years ago (U-series, biostratigraphy & Vialet et al. (2018) PLOS ONE)",
-                "Complete adult mandible (Montmaurin-La Niche, MIS 7 ~200–240 ka) with archaic-to-Neanderthal mosaic symphysis and incipient retromolar space bridging Middle Pleistocene lineages into…",
-                "Vertical chimney breccia lacked direct radiometric ash."
+                "Possibly 240–190 thousand years ago (MIS 7), based on geology and associated fauna.",
+                "The young adult’s jaw retains mainly primitive features, while its molars resemble those of Neanderthals and the Sima de los Huesos hominins.",
+                "The fossil lacks a direct radiometric date. The stone tools allow a broader Middle Pleistocene age."
               ],
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0189714"
@@ -543,24 +543,27 @@
             },
             {
               "cells": [
-                "Biache-Saint-Vaast (Pas-de-Calais, Northern France)",
-                "~230–180 thousand years ago (TL, ESR & Martín-Francés et al. (2022))",
-                "Two partial skulls (BSV 1 young female, BSV 2 older individual) excavated cleanly from alluvial silt with Levallois points showing unmistakable Neanderthal occipital bunning and inner-ear…",
-                "Partial crania without mandibles."
+                "Biache-Saint-Vaast (Pas-de-Calais, France)",
+                "About 240 thousand years ago (MIS 7), from electron spin resonance and uranium-series dating of associated fauna.",
+                "Two partial crania and eleven teeth document Middle Pleistocene hominins with clear Neanderthal dental affinities.",
+                "One associated animal tooth gave an older age of 332 ± 28 thousand years, so an earlier chronology remains possible."
               ],
               "sources": [
-                "https://doi.org/10.1007/s12520-022-01680-6"
+                "https://doi.org/10.1007/s12520-022-01680-6",
+                "https://doi.org/10.1016/j.quageo.2015.02.020"
               ]
             },
             {
               "cells": [
-                "Ehringsdorf & Taubach (Weimar, Thuringia, Germany)",
-                "~230–120 thousand years ago (U-series Lower Travertine ~230 ka (Blackwell & Schwarcz 1986) / MIS 5e Taubach)",
-                "Adult parietal/mandibles/crania from Ehringsdorf (~230 ka MIS 7 interglacial travertine) showing mixed archaic/derived Neanderthal anatomy plus cut/burnt trauma, paired with MIS 5e ~125 ka…",
-                "Commercial travertine quarrying disturbed exact micro-provenance between lower and upper travertines."
+                "Ehringsdorf and Taubach (Weimar, Thuringia, Germany)",
+                "About 230 thousand years ago for Ehringsdorf’s lower travertine. Taubach belongs to the Last Interglacial, about 125 thousand years ago.",
+                "Ehringsdorf yielded a partial skull and jaws with Neanderthal affinities. Taubach yielded isolated human teeth and animal bones with butchery marks.",
+                "Uranium-series ages varied across Ehringsdorf’s travertine samples. The estimate of about 230 thousand years comes from comparing isotope ratios."
               ],
               "sources": [
-                "https://doi.org/10.1016/0033-5894(86)90058-X"
+                "https://doi.org/10.1016/0033-5894(86)90058-X",
+                "https://doi.org/10.1073/pnas.2309427120",
+                "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/b/504/files/2023/11/3.pdf"
               ]
             },
             {
@@ -577,12 +580,13 @@
             {
               "cells": [
                 "Apidima Cave (Mani Peninsula, Greece)",
-                "c. 210,000–160,000 years ago (Uranium-series dating and virtual 3D morphometric reconstruction of breccia-embedded Apidima 1 (~210 ka) and Apidima 2 (~170 ka) posterior crania.)",
-                "Raises the landmark hypothesis that an early out-of-Africa Homo sapiens dispersal reached southern Greece by ~210,000 years ago before subsequent replacement by late Middle Pleistocene…",
-                "No stone tools accompany the sea-cliff breccia pocket, and some specialists caution that post-mortem distortion in Apidima 1 merits conservative species interpretation."
+                "Uranium-series dating places Apidima 1 at more than 210 thousand years old and Apidima 2 at more than 170 thousand years old.",
+                "Apidima 2 has Neanderthal features. Harvati and colleagues identified the less complete Apidima 1 as early Homo sapiens.",
+                "Rosas and Bastir interpreted Apidima 1 as Neanderthal. The two incomplete crania were recovered together in breccia and lack associated stone tools."
               ],
               "sources": [
-                "https://doi.org/10.1038/s41586-019-1376-z"
+                "https://doi.org/10.1038/s41586-019-1376-z",
+                "https://www.sciencedirect.com/science/article/pii/S0003552120300042"
               ]
             },
             {
@@ -598,22 +602,24 @@
             },
             {
               "cells": [
-                "Sakajia, Djruchula, Bronze & Bondi Caves (Georgia) & Azokh (Armenia/Caucasus)",
-                "~200–40 thousand years ago (TL, ESR & Pleurdeau/Tushabramishvili (2012 JHE))",
-                "Dense Georgian Southern Caucasus cluster: Sakajia maxilla/teeth, Djruchula early elongated-blade Mousterian molar (~140–200 ka), Bronze Cave child tooth, Bondi Cave tooth/obsidian, and Lesser…",
-                "Small dental collections spanning broad Middle-to-Upper Pleistocene phases."
+                "Sakajia, Djruchula, Bronze and Bondi caves (Georgia) and Azokh Cave (Azerbaijan, southern Caucasus)",
+                "Middle to Late Pleistocene. Azokh’s fossil-bearing sequence is dated to about 300–100 thousand years ago.",
+                "Sakajia’s partial upper jaw and isolated teeth from Djruchula and Bronze Cave have been assigned to Neanderthals. At Azokh, a higher layer yielded a Neanderthal molar above an older archaic jaw.",
+                "Many Georgian finds have only broad contextual ages. The Upper Palaeolithic Bondi tooth is generally attributed to Homo sapiens, though its original description left the species open."
               ],
               "sources": [
+                "https://doi.org/10.1016/j.jhevol.2012.08.004",
                 "https://doi.org/10.1016/j.jhevol.2011.11.001",
-                "https://doi.org/10.1016/j.jhevol.2020.102908"
+                "https://doi.org/10.1007/978-3-319-24924-7",
+                "https://www.sciencedirect.com/science/article/pii/S0047248416302391"
               ]
             },
             {
               "cells": [
-                "Bau de l'Aubesier (Vaucluse, Provence, France)",
-                "~190–100 thousand years ago (TL burnt-flint dating (~190–140 ka) & Lebel/Trinkaus (2001 PNAS))",
-                "Twelve human teeth and the famous Aubesier 11 adult mandible preserving extreme antemortem tooth loss and alveolar resorption proving compassionate caregiving for disabled elders nearly 200…",
-                "Mandibular fragments derived from complex Mont Ventoux rockfall deposits."
+                "Bau de l’Aubesier (Vaucluse, France)",
+                "Heated flint near the older fossils gave thermoluminescence estimates of 169 ± 17 to 191 ± 15 thousand years. A separate level is Late Pleistocene.",
+                "The older fossils include the Aubesier 11 jaw, whose owner survived extensive tooth loss, and two isolated teeth. A younger level yielded eight Neanderthal teeth.",
+                "The jaw records impaired chewing and survival. The authors proposed social support, but the bones cannot establish how the individual managed to eat."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.181353998"
@@ -644,13 +650,14 @@
             },
             {
               "cells": [
-                "Altamura Man / Grotta di Lamalunga (Apulia, Italy)",
-                "~172–130 thousand years ago (U-Th calcite coralloid dating & Profico et al. (2023 Commun. Biol.))",
-                "The most complete early Neanderthal skeleton known globally, still fused by sparkling calcite 'cave popcorn' deep in an underground karst shaft at Altamura; 2015 extraction yielded oldest…",
-                "Encrusted in situ under protected UNESCO-style karst rules; only small scapula fragment physically sampled."
+                "Altamura Man, Grotta di Lamalunga (Apulia, Italy)",
+                "About 172–130 thousand years ago, inferred from uranium-thorium dating of cave calcite.",
+                "A nearly complete Neanderthal skeleton is still embedded in cave deposits. A small shoulder-blade fragment yielded mitochondrial DNA, and imaging recovered details of the skull.",
+                "The calcite gives age bounds for the burial context. Encrustation and limited access constrain direct study of the skeleton."
               ],
               "sources": [
-                "https://doi.org/10.1038/s42003-023-04644-1"
+                "https://doi.org/10.1038/s42003-023-04644-1",
+                "https://doi.org/10.1016/j.jhevol.2015.02.007"
               ]
             },
             {
@@ -668,37 +675,36 @@
             {
               "cells": [
                 "Combe-Grenal (Domme, Dordogne, France)",
-                "~150–45 thousand years ago (TL, ESR & François Bordes master sequence (Levels 1–65))",
-                "Over 65 stratified Mousterian horizons preserving classic Neanderthal teeth, mandibular fragments, and cutmarked bone documenting climate-driven shifts between Quina, Ferrassie, and…",
-                "Sparse hominin bone count relative to vast lithic/faunal recovery."
+                "Late Pleistocene Mousterian fossil levels, dated mainly by stratigraphic context.",
+                "The site yielded Neanderthal teeth and fragmented bones from several levels. Most of the recorded remains came from Mousterian level 25.",
+                "The broader stratigraphic sequence includes earlier Acheulean deposits. The age and context of the human bones depend on their individual find levels."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature13621",
-                "https://doi.org/10.1016/j.quascirev.2014.08.011"
+                "https://doi.org/10.3406/pal.2000.1603"
               ]
             },
             {
               "cells": [
                 "Fontéchevade (Montbron, Charente, France)",
-                "~150–40 thousand years ago (Chase et al. (2009) ESR/OSL & radiocarbon revision)",
-                "Historically misinterpreted in 1947 as evidence of an ancient 'pre-sapiens' vault without browridges (Fontéchevade II); modern micro-CT/redating confirmed classic Neanderthal affinities…",
-                "Mixed cave-roof breccias complicated 1947 age assignment."
+                "Probably MIS 3, based on electron spin resonance and radiocarbon dating of associated animal remains.",
+                "The small, browless Fontéchevade I fragment is compatible with Homo sapiens. Fontéchevade II is a separate, thicker skullcap often attributed to Neanderthals.",
+                "Neither skull fragment was directly dated. The revisions weakened the original argument for a Middle Pleistocene ancestor of modern Europeans."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.2520565123",
-                "https://doi.org/10.1016/j.quascirev.2014.08.011"
+                "https://doi.org/10.1016/j.jhevol.2006.09.003",
+                "https://www.cambridge.org/core/books/abs/cave-of-fontechevade/fossil-human-remains/6A76C547F52EA40CD9491BE8A16F12FB"
               ]
             },
             {
               "cells": [
                 "Krapina (Hušnjakovo Rock Shelter, Croatia)",
-                "c. 135,000–120,000 years ago (MIS 5e) (ESR and U-series dating of sandstone shelter deposits yielding >800 remains of dozens of Neanderthals and polished/cutmarks on white-tailed eagle talons.)",
-                "Forms Europe’s largest single-site Neanderthal skeletal sample (~130 ka), exhibiting healing injuries, stone-tool cutmarks and curated white-tailed sea eagle talons interpreted as personal…",
-                "1899–1905 Gorjanović-Kramberger stratigraphic records predate modern micro-taphonomic provenance mapping."
+                "About 130 thousand years ago, based on electron spin resonance dating.",
+                "One of the largest Neanderthal skeletal collections comes from this shelter. Eight white-tailed eagle talons bear polish or abrasion, and four have smoothed cut marks.",
+                "The talon modifications suggest that the claws may have been assembled as ornaments. The exact arrangement is unknown."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature26151",
-                "https://humanorigins.si.edu/evidence/human-fossils/species/homo-neanderthalensis"
+                "https://doi.org/10.1038/378024a0",
+                "https://doi.org/10.1371/journal.pone.0119802"
               ]
             },
             {
@@ -714,22 +720,22 @@
             },
             {
               "cells": [
-                "Denisova Cave East Chamber (Altai, Siberia)",
-                "~130–90 thousand years ago (OSL, U-Th & Prüfer/Massilani (2014–2026) high-coverage nuclear genome)",
-                "Adult female pedal phalanx (Denisova 5, East Chamber Layer 11.4, ~120 ka) delivering the foundational high-coverage 'Altai Neanderthal' nuclear genome revealing high inbreeding (half-sibling…",
-                "Co-occupied the same cave system intermittently with Denisovans across ~200 kyr."
+                "Denisova Cave, East Chamber (Altai Mountains, Russia)",
+                "About 118 and 110 thousand years ago, based on nuclear DNA age estimates.",
+                "The Denisova 5 toe bone and Denisova 17 bone fragment yielded high-coverage genomes of a female and a male Neanderthal. Both carried Denisovan ancestry.",
+                "The two individuals came from related populations, and their estimated age ranges overlap. Close parental relatedness can be inferred for Denisova 5, although its exact degree is uncertain."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.1918047117",
+                "https://doi.org/10.1038/nature12886",
                 "https://doi.org/10.1073/pnas.2534576123"
               ]
             },
             {
               "cells": [
                 "Hohlenstein-Stadel (Lone Valley, Swabian Jura, Germany)",
-                "~130–115 thousand years ago (Posth et al. (2017 Nature Comm.) molecular clock & Peyrégne (2019))",
-                "Isolated 124 ka right femoral shaft ('HST') carrying an extraordinarily divergent mitochondrial haplotype splitting ~270 ka from other Neanderthals—implying an early African gene flow into…",
-                "Only a carnivore-gnawed femur shaft preserved in basal Mousterian layer."
+                "About 120 thousand years ago, estimated from genetic data.",
+                "A femur preserves a mitochondrial lineage that split from other known Neanderthal maternal lineages about 270 thousand years ago. Nuclear DNA places the individual closer to later European Neanderthals than to an early Siberian Neanderthal.",
+                "The mitochondrial result is consistent with ancient gene flow from an African lineage. Other demographic models can also explain the divergent lineage."
               ],
               "sources": [
                 "https://doi.org/10.1038/ncomms16046",
@@ -751,13 +757,13 @@
             {
               "cells": [
                 "Scladina Cave (Sclayn, Andenne, Belgium)",
-                "~130–120 thousand years ago (Gamma spectrometry, TL & Peyrégne et al. (2019 Sci. Adv.) nuclear genome)",
-                "Right mandible, maxilla, and 16 teeth of an 8-year-old child (~127 ka Unit 4A) providing the oldest Belgian nuclear genome, linking early Western European Neanderthals to later 40 ka…",
-                "Disarticulated juvenile jaw fragments in flowstone/alluvial clay."
+                "About 120 thousand years ago, based on associated deposits and genetic evidence.",
+                "Jaw fragments and teeth came from an approximately eight-year-old Neanderthal. Nuclear DNA links the child more closely to later European Neanderthals than to an early Siberian Neanderthal.",
+                "The child’s age at death comes from tooth growth. Fossil age estimates have wide uncertainties."
               ],
               "sources": [
                 "https://doi.org/10.1126/sciadv.aaw5873",
-                "https://doi.org/10.1073/pnas.2022466118"
+                "https://doi.org/10.1073/pnas.0707051104"
               ]
             },
             {
@@ -786,13 +792,14 @@
             },
             {
               "cells": [
-                "Gánovce (Poprad) & Šaľa (Slovakia)",
-                "~120–70 thousand years ago (U-series MIS 5e travertine & Eisová et al. (2019) paleoneurology)",
-                "Natural calcite mineral endocast preserving cortical convolutions inside MIS 5e–5d travertine at Gánovce (~105 ka) plus Šaľa 1 & 2 frontals/parietal dredged from Váh River gravels in western…",
-                "Travertine cast preserves external brain/meningeal anatomy without intact cranial bone table."
+                "Gánovce (Poprad) and Šaľa (Slovakia)",
+                "About 105 thousand years ago at Gánovce, based on dated travertine. Direct radiocarbon dating puts the Šaľa finds at more than 44,800 and 45,100 radiocarbon years BP.",
+                "Gánovce preserves a natural mineral cast of a Neanderthal braincase. Šaľa I and II are separate cranial fragments from Váh River gravels.",
+                "The Šaľa radiocarbon results are minimum ages. Morphology and possible faunal associations suggest that the fragments are younger than 100 thousand years."
               ],
               "sources": [
-                "https://doi.org/10.4436/JASS.97005"
+                "https://doi.org/10.4436/JASS.97005",
+                "https://doi.org/10.1017/RDC.2021.113"
               ]
             },
             {
@@ -810,9 +817,9 @@
             {
               "cells": [
                 "Stajnia Cave (Kraków-Częstochowa Upland, Poland)",
-                "~120–45 thousand years ago (U-series, aDNA molecular clock & Picin et al. (2020 Sci. Rep.; 2026 Curr. Biol.))",
-                "Three Neanderthal molars including S5000 (~116–82 ka) yielding the oldest central/eastern European Neanderthal mtDNA genome and showing multi-individual maternal turnover linking Poland with…",
-                "Isolated teeth excavated with Micoquian bifacial knives in periglacial cave silt."
+                "About 120–92 thousand years ago (MIS 5), based on mitochondrial DNA age estimates.",
+                "A 2026 study examined nine Neanderthal teeth. Their mitochondrial genomes represent at least seven individuals and show affinities with lineages found elsewhere in Europe and the Caucasus.",
+                "The dates are model estimates with wide uncertainty. Three teeth share identical mitochondrial DNA and could come from the same person or maternal relatives."
               ],
               "sources": [
                 "https://doi.org/10.1038/s41598-020-71504-x",
@@ -822,25 +829,28 @@
             {
               "cells": [
                 "Gruta da Figueira Brava (Setúbal, Portugal)",
-                "c. 106–86 thousand years ago (MIS 5c–5b) (U-series and OSL dating on coastal karst cave chambers rich in charred brown-crab claws, pine nuts, and limpets.)",
-                "Conclusive Atlantic coastal evidence proving Last Interglacial Neanderthals systematically harvested roasted brown crabs, mussels, limpets, seals, seabirds, and roasted stone-pine…",
-                "Post-glacial sea-level rise flooded lower outer coastal caves across the same Arrábida cliff."
+                "~106–86 thousand years ago (U-series on flowstone and luminescence dating of sediments)",
+                "Shells, fish bones and plant remains document coastal foraging. Burnt and deliberately broken claws indicate that the occupants roasted and opened large brown crabs.",
+                "The Neanderthal attribution is based on the Middle Paleolithic occupation context."
               ],
               "sources": [
+                "https://doi.org/10.1126/science.aaz7943",
                 "https://doi.org/10.3389/fearc.2023.1097815",
                 "https://doi.org/10.3389/fearc.2025.1564495"
               ]
             },
             {
               "cells": [
-                "Gorham’s & Vanguard Caves (Gibraltar)",
-                "c. 100,000–30,000 years ago (OSL/radiocarbon chronologies of Mousterian coastal middens (monk seal, dolphin, Limpet shells), raptor-feather cutmarks and bedrock geometric hatchings.)",
-                "Sea-level coastal caves at the Strait of Gibraltar show Neanderthals harvesting coastal marine resources, capturing corvid/raptor wing feathers, distilling birch/rockrose tar in small hearths…",
-                "Late persistence debates (<32 ka) remain sensitive to subtle radiocarbon contamination filtering."
+                "Gorham’s and Vanguard caves (Gibraltar)",
+                "Late Pleistocene (Mousterian layers dated using radiocarbon and stratigraphy)",
+                "Modified seal and dolphin bones and shellfish remains document coastal resource use. Gorham’s Cave also preserves a deliberate crosshatched bedrock engraving beneath a Mousterian layer.",
+                "Claims of survival as late as 28,000 uncalibrated radiocarbon years ago rely on charcoal associated with stone tools. The association and chronology have been challenged."
               ],
               "sources": [
-                "https://doi.org/10.1038/s41559-023-01987-0",
-                "https://whc.unesco.org/en/list/1500/"
+                "https://doi.org/10.1073/pnas.0805474105",
+                "https://doi.org/10.1073/pnas.1411529111",
+                "https://doi.org/10.1038/nature05195",
+                "https://doi.org/10.1073/pnas.1207656110"
               ]
             },
             {
@@ -858,14 +868,14 @@
             },
             {
               "cells": [
-                "Kalamakia & Lakonis Caves (Mani Peninsula, Greece)",
-                "~100–40 thousand years ago (ESR, U-series, OSL & Panagopoulou (2002) / Harvati (2013))",
-                "Fourteen Neanderthal teeth and cranial fragments from Kalamakia (~100–40 ka) plus a strontium-isotope mobile ~44–40 ka Neanderthal molar from Lakonis I, proving southern Greece served as a…",
-                "Submerged lower coastal karst shelves conceal additional Pleistocene shore camps."
+                "Kalamakia and Lakonis caves (Mani Peninsula, Greece)",
+                "Kalamakia ~100 to more than 39 thousand years ago (occupation deposits). Lakonis ~40 thousand radiocarbon years ago (associated charcoal).",
+                "At Kalamakia, teeth and a foot bone show Neanderthal features. A lower third molar from Lakonis has enamel strontium values consistent with childhood residence away from the cave.",
+                "The ages come from the deposits. Strontium constrains the geological setting of childhood residence more securely than a specific route."
               ],
               "sources": [
-                "https://doi.org/10.1179/jfa.2004.29.3-4.323",
-                "https://doi.org/10.1007/s10963-023-09179-1"
+                "https://doi.org/10.1016/j.jhevol.2013.02.002",
+                "https://doi.org/10.1016/j.jas.2007.08.018"
               ]
             },
             {
@@ -893,13 +903,14 @@
             },
             {
               "cells": [
-                "Obi-Rakhmat Grotto (Paltau Valley, Tashkent, Uzbekistan)",
-                "~90–60 thousand years ago (U-series, ESR & Glantz et al. (2008 JHE) / Krivoshapkin (2010))",
-                "Over 150 cranial fragments and six maxillary teeth (OR-1, ~9–12-year-old child) pairing classic Neanderthal huge dentition with atypically thin, high/globular parietal vaults along the Tian…",
-                "No nuclear DNA extracted yet from OR-1 to distinguish archaic drift from introgression."
+                "Obi-Rakhmat Grotto (Paltau Valley, Uzbekistan)",
+                "Older than about 49 thousand radiocarbon years by stratigraphic comparison with overlying deposits. Electron spin resonance models give differing ages.",
+                "OR-1, a child about 9–12 years old, preserves six upper teeth and fragments of the skull. The teeth are Neanderthal-like and the cranial anatomy is harder to classify.",
+                "The taxonomic attribution remains uncertain. Dating methods disagree and the fossil lacks a direct age."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2007.12.007",
+                "https://pubmed.ncbi.nlm.nih.gov/18486185/",
                 "https://doi.org/10.1017/s0033822200045586"
               ]
             },
@@ -939,14 +950,13 @@
             },
             {
               "cells": [
-                "Forbes' Quarry (Gibraltar)",
-                "~80–45 thousand years ago (Morphology, breccia context & Bokelmann et al. (2019) endogenous aDNA)",
-                "Discovered in 1848 eight years before Feldhofer (recognized later), Gibraltar 1 is the first adult Neanderthal skull ever found; 2019 PNAS genome sequencing confirmed maternal female identity…",
-                "Uncertain exact 19th-century breccia horizon without direct radiocarbon collagen."
+                "Forbes’ Quarry (Gibraltar)",
+                "Age uncertain. Genetic affinities suggest the fossil may predate late European Neanderthals.",
+                "Gibraltar 1 is a partial adult skull discovered in 1848. Ancient nuclear DNA identifies the individual as female and links her more closely to several older Neanderthals than to later European specimens.",
+                "The discovery lacks a securely recorded layer and the skull has no direct date."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.1903994116",
-                "https://humanorigins.si.edu/evidence/human-fossils/species/homo-neanderthalensis"
+                "https://doi.org/10.1073/pnas.1903984116"
               ]
             },
             {
@@ -962,14 +972,14 @@
             },
             {
               "cells": [
-                "Rozhok I (Azov Coast) & Sukhaya Mechetka (Volga, Russia)",
-                "~80–45 thousand years ago (Eemian/Early Valdai terrace & Volga loess stratigraphy)",
-                "Northern Black Sea / Azov permanent molar (Rozhok I, Micoquian Level IV) and nearby Volga open-air mammoth/bison camp Sukhaya Mechetka anchoring the Russian Plain corridor east toward…",
-                "Sukhaya Mechetka preserves hearths & Micoquian bifaces rather than intact bones; Rozhok contributes direct dental fossil evidence."
+                "Rozhok I (Azov Coast) and Sukhaya Mechetka (Volga, Russia)",
+                "Middle Paleolithic (stratigraphy and stone-tool assemblages)",
+                "Rozhok I yielded a permanent upper second molar from a Micoquian layer. Comparisons of its internal structure support a Neanderthal attribution. Sukhaya Mechetka preserves an open-air occupation with artifacts and animal remains.",
+                "The fossil evidence comes from Rozhok I. Comparisons with teeth from Siberia suggest affinities rather than a demonstrated migration route."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.2518974122",
-                "https://doi.org/10.1073/pnas.1918047117"
+                "https://doi.org/10.1016/j.jhevol.2022.103209",
+                "https://doi.org/10.31250/2658-3828-2021-1-25-46"
               ]
             },
             {
@@ -997,25 +1007,27 @@
             },
             {
               "cells": [
-                "Regourdou (Montignac-sur-Vézère, Dordogne, France)",
-                "~75–65 thousand years ago (MIS 4/5a biostratigraphy & Pablos/Gómez-Olivencia (2013–2019))",
-                "Partial adult skeleton (Regourdou 1 mandible, arms, axial spine, feet) intentionally placed beneath a limestone slab cairn next to a stone-lined chamber holding brown bear bones—adjacent to…",
-                "Whether bear pit and Neanderthal burial were strictly ritual-linked remains debated."
+                "Regourdou (Montignac, Dordogne, France)",
+                "Late Middle Paleolithic (Layer IV, dated indirectly)",
+                "Regourdou 1 is a partial adult Neanderthal skeleton including a mandible, ribs and foot bones. The excavators interpreted its context as a deliberate burial.",
+                "Burrowing and mixed deposits complicate the burial interpretation and the proposed association with bear remains."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2018.11.003"
+                "https://doi.org/10.1016/j.jhevol.2018.11.003",
+                "https://pubmed.ncbi.nlm.nih.gov/28778459/"
               ]
             },
             {
               "cells": [
                 "Shanidar Cave (Bradost Mountain, Iraqi Kurdistan)",
-                "~75–45 thousand years ago (OSL, 14C & Pomeroy et al. (2020 Antiquity; 2025) renewed excavations)",
-                "Ten classic skeletons (1953–60 Ralph Solecki: 'Nandy' Shanidar 1 blind/amputee elder cared for years, Shanidar 3 rib spear wound, Shanidar 4 'flower burial' cluster) joined by 2018–2025…",
-                "Renewed sedimentology tests insect/burrowing vs intentional wildflower placement for Shanidar 4 pollen."
+                "Late Pleistocene (sediment luminescence places the Shanidar 4 cluster near 75 thousand years ago)",
+                "Excavations recovered several adults and children. Renewed work found Shanidar Z and Shanidar A among closely clustered remains. Their positions and sediments support deliberate placement of bodies.",
+                "Pollen clumps around Shanidar 4 have been interpreted as a flower offering. A pollen study found that nesting bees could have introduced at least some of the pollen."
               ],
               "sources": [
                 "https://doi.org/10.15184/aqy.2019.207",
-                "https://doi.org/10.4000/13pt3"
+                "https://doi.org/10.1016/j.jas.2023.105822",
+                "https://doi.org/10.1038/s41598-026-69193-z"
               ]
             },
             {
@@ -1044,25 +1056,26 @@
             },
             {
               "cells": [
-                "Bisitun Cave (Kermanshah, Western Iran)",
-                "~70–45 thousand years ago (Trinkaus & Biglari (2006 Paléorient))",
-                "Cranial incisor and proximal right radius shaft (Carleton Coon 1949), re-established in 2006 as the first morphologically confirmed Neanderthal skeletal remains inside Iran along the High…",
-                "1949 trench excavation lacks fine modern radiometric age control."
+                "Bisitun Cave (Kermanshah, Iran)",
+                "Middle Paleolithic (Layer F+, no direct fossil date)",
+                "A fragment of a human right radius has dimensions closer to Neanderthals than to the sampled early modern humans from the Middle Paleolithic of Southwest Asia. A tooth originally described as human came from a bovid.",
+                "The radius overlaps some Upper Paleolithic modern humans in size, which limits the strength of the attribution."
               ],
               "sources": [
-                "https://doi.org/10.3406/paleo.2006.5192",
-                "https://doi.org/10.1371/journal.pone.0281978"
+                "https://doi.org/10.3406/paleo.2006.5192"
               ]
             },
             {
               "cells": [
-                "Dederiyeh Cave (Afrin Valley, NW Syria)",
-                "~70–50 thousand years ago (ESR & Levantine Mousterian stratigraphy (Akazawa et al. 1993))",
-                "Two remarkably complete (~2-year-old) infant Neanderthal skeletons excavated in deliberate burial pits (Dederiyeh 1 extended on its back with a limestone slab beneath its head and a flint…",
-                "Northern Levantine karst bridge between Israel/Lebanon and Caucasus/Zagros."
+                "Dederiyeh Cave (Afrin Valley, Syria)",
+                "Preliminary thermoluminescence ages of ~90–60 thousand years for deposits around Dederiyeh 1.",
+                "Excavators documented two Neanderthal children, both roughly two years old, in separate burial contexts. Dederiyeh 1 lay on its back with extended arms and flexed legs.",
+                "A limestone slab above the first child’s head and a flint near the chest were documented. Their role in burial is uncertain."
               ],
               "sources": [
-                "https://doi.org/10.1537/ase.101.361"
+                "https://www.persee.fr/doc/paleo_0153-9345_1995_num_21_2_4619?pageId=T1_79",
+                "https://doi.org/10.3406/paleo.1999.4691",
+                "https://www.persee.fr/doc/paleo_0153-9345_2004_num_30_1_4776"
               ]
             },
             {
@@ -1078,57 +1091,60 @@
             },
             {
               "cells": [
-                "Mezmaiskaya Cave (Krasnodar, North Caucasus, Russia)",
-                "~70–42 thousand years ago (ESR, Pinhasi et al. (2011 PNAS) & Andreeva et al. (2022 Sci. Rep.))",
-                "Exquisitely preserved Layer 3 neonate burial (~70–60 ka Mezmaiskaya 1) and Layer 2 infant (~45–43 ka Mezmaiskaya 2), yielding foundational Caucasus nuclear/mtDNA genomes linking North…",
-                "Early ~29 ka claim refuted by 2011 ultrafiltered 14C (~40–43 ka extinction)."
+                "Mezmaiskaya Cave (North Caucasus, Russia)",
+                "Mezmaiskaya 1 ~70–60 thousand years ago (layer estimates). Mezmaiskaya 2 ~45.6–42.3 thousand calibrated years ago (direct radiocarbon, 95.4% interval).",
+                "Layer 3 yielded a neonatal skeleton. Layer 2 yielded remains of a second young Neanderthal. Ancient DNA from both contributes to comparisons of Neanderthal populations.",
+                "An earlier date of about 29,000 radiocarbon years for Mezmaiskaya 1 conflicts with layer order and the older direct date for Mezmaiskaya 2."
               ],
               "sources": [
-                "https://doi.org/10.1086/515805",
                 "https://doi.org/10.1073/pnas.1018938108",
-                "https://doi.org/10.1038/s41598-022-16164-9"
+                "https://doi.org/10.1038/nature26151",
+                "https://doi.org/10.1073/pnas.1903984116"
               ]
             },
             {
               "cells": [
-                "Roc de Marsal (Campagne-du-Bugue, Dordogne, France)",
-                "~70–50 thousand years ago (TL & OSL (~65–50 ka) & Sandgathe et al. (2011) reassessment)",
-                "Exceptionally complete 2–4-year-old Neanderthal child skeleton discovered in 1961 within an asymmetric karst depression; 2011 reassessment questioned deliberate grave-digging vs natural pit…",
-                "Highlights thin line between intentional pit interment and rapid sediment covering."
+                "Roc de Marsal (Campagne, Dordogne, France)",
+                "Late Pleistocene (luminescence dating of the Mousterian deposits)",
+                "A largely articulated skeleton of a young Neanderthal child was found in 1961 in a shallow depression in the cave floor.",
+                "The original excavator interpreted the depression as a grave. A reassessment of the sediments and excavation records found natural deposition plausible."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2011.04.003"
+                "https://doi.org/10.1016/j.jhevol.2011.04.003",
+                "https://doi.org/10.1016/j.jas.2012.04.047"
               ]
             },
             {
               "cells": [
-                "Shukbah Cave (Wadi en-Natuf, West Bank/Palestine)",
-                "~70–48 thousand years ago (Dorothy Garrod 1928 find & Blinkhorn/Zanolli (2021 Sci. Rep.))",
-                "Micro-CT restudy by Blinkhorn & Zanolli (2021) verified Garrod's large Shukbah D molar (~7–12 yr child) as diagnostic Neanderthal paired with 'Nubian Levallois' stone points—extending…",
-                "1928 breccia pit context lacks direct modern radiometric sample."
+                "Shukbah Cave (Wadi en-Natuf, West Bank)",
+                "Middle Paleolithic (Layer D, no direct fossil date)",
+                "A lower first molar recovered in 1928 has Neanderthal features. Blinkhorn and colleagues identified Nubian Levallois technology in the associated stone-tool collection.",
+                "Hallinan and colleagues disputed the classification of the tools and the integrity of the layer association. Blinkhorn and colleagues defended both."
               ],
               "sources": [
-                "https://doi.org/10.1038/s41598-021-82257-6"
+                "https://doi.org/10.1038/s41598-021-82257-6",
+                "https://doi.org/10.1038/s41598-022-05072-7",
+                "https://doi.org/10.1038/s41598-022-05049-6"
               ]
             },
             {
               "cells": [
                 "Teshik-Tash Grotto (Baisun Range, Uzbekistan)",
-                "~70–50 thousand years ago (Krause et al. (2007 Nature) mtDNA & Central Asian Mousterian context)",
-                "Excavated in 1938: ~9-year-old child cranium and skeleton buried amid five ringed pairs of Siberian mountain-goat (ibex) horns; 2007 mtDNA confirmed Teshik-Tash belongs closely to European…",
-                "Modern direct collagen date remains elusive; ring of horns debated between ritual burial and cave-wall taphonomy."
+                "Late Pleistocene (Middle Paleolithic context, no secure direct date)",
+                "A partial cranium and skeleton from a child about nine years old yielded mitochondrial DNA within known Neanderthal variation. Ibex horn cores were reported around the remains.",
+                "Researchers debate whether the horn cores were deliberately arranged. Cranial comparisons alone have given ambiguous results."
               ],
               "sources": [
                 "https://doi.org/10.1038/nature06193",
-                "https://doi.org/10.1371/journal.pone.0281978"
+                "https://pubmed.ncbi.nlm.nih.gov/18711730/"
               ]
             },
             {
               "cells": [
-                "Wezmeh Cave (Islamabad-e Gharb, Kermanshah, Iran)",
-                "~70–40 thousand years ago (Micro-CT enamel morphometrics & U-series (Zanolli et al. 2019 JHE))",
-                "Unerupted maxillary right fourth premolar (Wezmeh 1) definitively verified by 3D enamel-dentine junction imaging (2019) as a 6–10-year-old Zagros Neanderthal child—earlier misattributed to H.…",
-                "Hyena-accumulated carnivore den context."
+                "Wezmeh Cave (Kermanshah, Iran)",
+                "Late Pleistocene (cave fauna yielded uranium-series estimates of ~70–11 thousand years)",
+                "Wezmeh 1 is an unerupted upper premolar from a child estimated to have been 6–10 years old. Micro-CT comparisons of its internal structure support a Neanderthal attribution.",
+                "The fauna date a mixed carnivore-rich deposit. These ages do not establish the tooth’s age."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2019.102643"
@@ -1136,10 +1152,10 @@
             },
             {
               "cells": [
-                "Zeeland Ridges / North Sea ('Krijn', Doggerland, Netherlands)",
-                "~70–45 thousand years ago (Morphology & stable nitrogen/carbon isotopes (Hublin et al. 2009 JHE))",
-                "Supraorbital frontal fragment of a young adult male nicknamed 'Krijn', dredged from the North Sea floor ~15 km off Zeeland—preserving a benign intradiploic epidermoid cyst above his right…",
-                "Dredged offshore Doggerland sediment without direct collagen 14C date."
+                "Zeeland Ridges, North Sea (Netherlands)",
+                "Late Pleistocene (inferred from dredged deposits and associated fauna)",
+                "The frontal bone fragment nicknamed ‘Krijn’ preserves a Neanderthal brow ridge. A small lesion above it was interpreted as a possible epidermoid cyst within the bone.",
+                "Dredging removed the specimen from its original layer, so its exact age remains uncertain."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2009.09.001"
@@ -1204,12 +1220,15 @@
             {
               "cells": [
                 "Grotta del Cavallo (Nardò, Apulia, Italy)",
-                "~65–45 thousand years ago (14C & tephra Campanian Ignimbrite (Benazzi et al. 2011 Nature))",
-                "Lower Mousterian Layer F yielded true Neanderthal deciduous molars directly beneath Layer E Uluzzian teeth proven in 2011 to belong to >43 ka early Homo sapiens—anchoring Italy's replacement…",
-                "Earlier decades misattributed overlying Uluzzian teeth to Neanderthals until 2011 micro-CT."
+                "Late Middle Paleolithic (Layer FII). Overlying Uluzzian tooth contexts date to ~45–43 thousand calibrated years ago.",
+                "A deciduous incisor from Mousterian Layer FII is attributed to a Neanderthal. Micro-CT studies assign two deciduous molars from the overlying Uluzzian deposits to Homo sapiens.",
+                "The assignment of the Uluzzian industry to modern humans has been challenged on stratigraphic grounds."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature10617"
+                "https://doi.org/10.1038/nature10617",
+                "https://pubmed.ncbi.nlm.nih.gov/27365292/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC11399134/",
+                "https://doi.org/10.1371/journal.pone.0131181"
               ]
             },
             {
@@ -1226,13 +1245,13 @@
             {
               "cells": [
                 "Kiik-Koba Grotto (Crimea)",
-                "~65–40 thousand years ago (AMS 14C & Crimean Micoquian stratigraphy)",
-                "Discovered 1924: deeply dug burial pit holding the lower limbs, hands, and teeth of an adult male (Kiik-Koba 1, showing unusually massive muscular attachments and hyperostosis) alongside a…",
-                "Early excavation separated skull from postcrania before modern documentation."
+                "Late Middle Paleolithic (Micoquian context). The ages of the skeletons are uncertain.",
+                "Two partial Neanderthal skeletons, an adult and a child estimated at 4–6 months old, were found about a meter apart. Excavators interpreted both contexts as burials.",
+                "Their layer assignments remain disputed. A late radiocarbon age reported for Layer IV dates the context and cannot directly date either skeleton."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.2518974122",
-                "https://doi.org/10.1038/nature13621"
+                "https://doi.org/10.1371/journal.pone.0195049",
+                "https://paleoanthropology.org/ojs/index.php/paleo/article/view/749"
               ]
             },
             {
@@ -1250,13 +1269,14 @@
             {
               "cells": [
                 "Kebara Cave (Mount Carmel, Israel)",
-                "~64–48 thousand years ago (TL & ESR (Bar-Yosef, Vandermeersch et al. 1992 Curr. Anthropol.))",
-                "Iconic KMH2 adult male burial preserving complete ribcage, spine, pelvis, mandible, and the FIRST Neanderthal hyoid bone (matching modern speech-tract anatomy!), missing only the cranium…",
-                "Intentional skull retrieval vs post-burial disturbance discussed alongside KMH1 infant."
+                "~60 thousand years ago for Kebara 2 (thermoluminescence on burnt flint and ESR on nearby material)",
+                "The partial adult skeleton Kebara 2 preserves a mandible, much of the trunk and an intact hyoid. The hyoid resembles that of modern humans.",
+                "The skull vault is absent. Its removal has been discussed, and the hyoid alone cannot establish what speech sounded like or whether language was present."
               ],
               "sources": [
                 "https://doi.org/10.1086/204112",
-                "https://doi.org/10.1016/j.jhevol.2003.09.004"
+                "https://doi.org/10.1016/0305-4403(89)90029-0",
+                "https://doi.org/10.1038/338758a0"
               ]
             },
             {
@@ -1323,7 +1343,7 @@
                 "Radiocarbon on travertine matrix carries broad uncertainty."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.1903994116",
+                "https://doi.org/10.1073/pnas.1903984116",
                 "https://doi.org/10.1016/j.quascirev.2021.107098"
               ]
             },
@@ -1364,25 +1384,27 @@
             {
               "cells": [
                 "La Chapelle-aux-Saints (Corrèze, France)",
-                "~60–47 thousand years ago (ESR tooth dating & Rendu et al. (2014) PNAS taphonomic re-excavation)",
-                "Iconic 1908 virtually complete skeleton of an elderly arthritic, nearly toothless adult male Neanderthal ('Old Man') deliberately placed inside an excavated rectangular pit with unmodified…",
-                "Pathologies early skewed popular reconstructions toward an incorrect stooped stereotype; 2014 re-excavation vindicated intentional burial."
+                "About 47 ± 3 or 56 ± 4 thousand years ago, depending on the uranium-uptake model used for electron spin resonance dating.",
+                "The adult male skeleton found in 1908 preserves evidence of degenerative joint disease. Rendu and colleagues argued that a pit and the condition of the bones indicate deliberate burial.",
+                "Dibble and colleagues questioned whether the pit was dug by people and whether the bone preservation establishes burial."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.1316780110",
-                "https://humanorigins.si.edu/evidence/human-fossils/species/homo-neanderthalensis"
+                "https://www.sciencedirect.com/science/article/abs/pii/S030544031400154X",
+                "https://doi.org/10.1038/s41598-021-99289-7"
               ]
             },
             {
               "cells": [
                 "Riparo Mezzena & Riparo Tagliente (Verona, Italy)",
-                "~60–40 thousand years ago (Condemi/Caramelli (2013 PLOS ONE) & Longo (2012 Quat. Int.))",
-                "Mezzena adult mandible & cranial fragments (once debated for late interbreeding chin morphology, though recent collagen/14C shows complex chronology) alongside Tagliente Mousterian teeth and…",
-                "2013–2016 redating debates historical interbreeding interpretations on Mezzena jaw."
+                "Middle Palaeolithic context for the Tagliente teeth. Direct radiocarbon dated the Mezzena mandible to the Holocene.",
+                "Riparo Tagliente yielded a milk molar and a milk canine attributed to Neanderthals. At nearby Riparo Mezzena, the mandible used in a 2013 interbreeding argument was subsequently identified as Homo sapiens.",
+                "The Mezzena reassessment found both human and animal remains among the specimens originally attributed to Neanderthals. Some fragments lacked sufficient biomolecular evidence for identification."
               ],
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0059781",
-                "https://doi.org/10.1016/j.quaint.2012.01.011"
+                "https://doi.org/10.1038/srep29144",
+                "https://doi.org/10.1016/j.quaint.2016.09.009"
               ]
             },
             {
@@ -1433,9 +1455,9 @@
             {
               "cells": [
                 "La Ferrassie (Savignac-de-Miremont, Dordogne, France)",
-                "~58–40 thousand years ago (OSL & ultrafiltration 14C (LF1–LF8 ~54–41 ka, Balzeau 2020; Gómez-Olivencia 2018))",
-                "Premier Neanderthal family cemetery: 8 individuals (two adults, six children/neonates, incl. LF1 complete adult male skeleton & LF8 child buried at ~41.7 ka) revealing sexual dimorphism,…",
-                "Early 1909–1921 trenching lacked fine sediment geochemistry until Balzeau's 2010–2020 re-excavations."
+                "About 41.7–40.8 thousand calibrated years BP for the directly dated Neanderthal fragment in the La Ferrassie 8 context.",
+                "The rock shelter yielded adults and children, including the well-preserved adult La Ferrassie 1. At La Ferrassie 8, the position of the two-year-old child and a bone younger than the surrounding deposit support intentional burial.",
+                "The date and pit evidence concern La Ferrassie 8. Other individuals require their own chronological and taphonomic assessment."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2017.12.004",
@@ -1516,13 +1538,13 @@
             {
               "cells": [
                 "Grottes de l'Hyène & du Bison at Arcy-sur-Cure (Yonne, France)",
-                "~55–42 thousand years ago (Leroi-Gourhan Mousterian & early Châtelperronian levels below Grotte du Renne)",
-                "Directly adjoining Grotte du Renne along the Cure River cliffs, Grotte de l'Hyène and Grotte du Bison yielded classic Mousterian Neanderthal mandibles and teeth preceding the final ~42 ka…",
-                "Legacy Cure-bank stratigraphy."
+                "Mousterian contexts. Grotte de l’Hyène’s fossil level and the late Mousterian levels at Grotte du Bison have separate chronologies.",
+                "Grotte de l’Hyène yielded a mandible, an upper jaw and other remains from level IVb6. Grotte du Bison yielded 49 Neanderthal remains, including numerous teeth and upper-jaw fragments.",
+                "The fossils come from distinct cave sequences. Their ages depend on local stratigraphy."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature13621",
-                "https://doi.org/10.1016/j.quascirev.2014.08.011"
+                "https://www.persee.fr/doc/galip_0072-0100_1978_sup_11_1",
+                "https://doi.org/10.1016/j.jhevol.2024.103631"
               ]
             },
             {
@@ -1587,37 +1609,40 @@
             {
               "cells": [
                 "Trou de La Naulette (Dinant, Belgium) & Fonds-de-Forêt / Trou Walou",
-                "~55–40 thousand years ago (1866 mandible discovery & Devièse (2021) Belgian synthesis)",
-                "Excavated in 1866 along the Lesse River, La Naulette's chinless mandible gave critical early anatomical proof of Neanderthal antiquity, alongside Fonds-de-Forêt's ~44 ka femur and…",
-                "Fragmentary postcranial/dental items from classic 19th-century Belgian digs."
+                "La Naulette is undated and may belong to Marine Isotope Stage 5 or earlier. Fonds-de-Forêt and Walou preserve later Neanderthal evidence.",
+                "The La Naulette mandible, found in 1866, helped establish the antiquity of fossil humans. At Fonds-de-Forêt a femur yielded Neanderthal mitochondrial DNA, and at Walou an isolated lower premolar has Neanderthal morphology.",
+                "La Naulette’s age rests on contextual evidence. Dates from Fonds-de-Forêt and Walou apply to separate finds."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.2022466118",
-                "https://doi.org/10.1002/ajpa.20954"
+                "https://popups.uliege.be/3041-5527/index.php?id=2689",
+                "https://doi.org/10.1002/ajpa.23252"
               ]
             },
             {
               "cells": [
                 "El Sidrón Cave (Borines, Asturias, Spain)",
-                "~52–46 thousand years ago (ESR, OSL & amino-acid racemization (~49 ka))",
-                "More than 2,500 exquisitely preserved bones of 13 related Neanderthals (3 men, 3 adolescent boys, 4 women, 3 infants) revealing patrilocal kin groups, chamomile/poplar dental calculus…",
-                "Secondary karst collapse flushed the group rapidly into Gallery III."
+                "48,400 ± 3,200 radiocarbon years BP for one bone fragment, after ultrafiltration pretreatment.",
+                "The ossuary preserves the remains of at least 13 Neanderthals. Mitochondrial DNA from a sample of 12 revealed three maternal lineages. The adult males sampled shared a lineage, a pattern consistent with women moving between groups.",
+                "A karst collapse moved the bones into the ossuary. The genetic pattern describes this assemblage and provides limited evidence for broader social practices."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature13621",
-                "https://doi.org/10.1073/pnas.2520565123"
+                "https://doi.org/10.1111/j.1475-4754.2012.00671.x",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC3017130/",
+                "https://doi.org/10.3390/geosciences11100413"
               ]
             },
             {
               "cells": [
                 "Grotte Mandrin (Malataverne, Rhône Valley, France)",
-                "~52–42 thousand years ago (Bayesian 14C, OSL & Slimak/Fuchs/Sikora (2022–2024))",
-                "Partial cranium, maxilla, and 31 teeth of adult male 'Thorin' stratified above the ephemeral ~54 ka H. sapiens Neronian excursion; 2024 Cell Genomics DNA revealed a deeply divergent…",
-                "Single genome revolutionizes extinction models by proving fractured small local populations lacked inter-group gene flow."
+                "About 52–42 thousand years ago for Thorin’s archaeological context. The authors favor an age near the younger end of that range.",
+                "The partial adult Neanderthal nicknamed Thorin yielded teeth and a nuclear genome from a deeply divergent western European lineage. The excavators assign an older occupation horizon at Mandrin to Homo sapiens, at about 54 thousand years ago.",
+                "The genomic study found no detectable recent gene flow between Thorin’s lineage and the sampled late Neanderthal lineages. The duration of isolation depends on the model and the age of the fossil."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2024.103599",
-                "https://doi.org/10.1126/sciadv.abj9496"
+                "https://doi.org/10.1126/sciadv.abj9496",
+                "https://doi.org/10.1016/j.xgen.2024.100593"
               ]
             },
             {
@@ -1646,34 +1671,33 @@
             {
               "cells": [
                 "Okladnikov Cave (Sibiryachikha, Altai, Siberia)",
-                "~50–40 thousand years ago (Krause et al. (2007 Nature) mtDNA, Kolobova (2020) & Skov/Massilani (2022–2026))",
-                "Humeri, juvenile femur, and teeth associated with Sibiryachikha/Micoquian tools representing the EASTERNMOST confirmed Neanderthal skeletal fossils known on Earth (~51.7°N, 84°E)—genetically…",
-                "Subadult fragmentary limbs alongside fauna; sits ~100 km northwest of Denisova Cave."
+                "At least 44 thousand years ago for three directly dated Neanderthal specimens, based on hydroxyproline radiocarbon dating.",
+                "Mitochondrial DNA identified Okladnikov bone fragments as Neanderthal. Later genome-wide work placed the Okladnikov and Chagyrskaya communities in the same broader Altai population, while distinguishing the two local groups.",
+                "The caves preserve geographically distinct samples. Denisova Cave, farther east, also preserves Neanderthal fossils."
               ],
               "sources": [
                 "https://doi.org/10.1038/nature06193",
-                "https://doi.org/10.1073/pnas.1918047117",
-                "https://doi.org/10.1073/pnas.2534576123"
+                "https://doi.org/10.1038/s41586-022-05283-y"
               ]
             },
             {
               "cells": [
                 "Vindija Cave (Croatia)",
-                "c. 48,000–40,000 years ago (Hydroxyproline single-amino-acid AMS redating and 30x high-coverage nuclear genome assembly of specimen Vindija 33.19.)",
-                "Supplied the highest-precision genetic portrait of late European Neanderthals immediately prior to disappearance, clarifying shared ancestry (~50–45 ka) with the Neanderthals who admixed with…",
-                "Cryoturbation inside karst G3/G1 boundaries mixes late Mousterian and early Upper Paleolithic split-base points unless bones are directly dated."
+                "Older than about 44 thousand years ago for the directly redated remains. The Vindija 33.19 genome study estimated an age of about 50 thousand years.",
+                "Vindija 33.19 yielded a roughly 30-fold nuclear genome from a female Neanderthal. The genome showed a closer relationship than the earlier Altai genome to the Neanderthal population that contributed ancestry to present-day people outside Africa.",
+                "Single-amino-acid dating gave older ages than earlier collagen measurements. The dates suggest mixing between layers that contain Neanderthal bones and Upper Palaeolithic bone tools."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature26151",
-                "https://doi.org/10.1073/pnas.2520565123"
+                "https://doi.org/10.1073/pnas.1709235114",
+                "https://doi.org/10.1126/science.aao1887"
               ]
             },
             {
               "cells": [
                 "Starosele (Bakhchisarai, Crimea)",
-                "~48–40 thousand years ago (Pigott et al. (2025 PNAS) ZooMS, direct 14C & mitogenome)",
-                "ZooMS peptide screening of unrecognized bone splinters uncovered a new ~46–45 ka late Neanderthal femoral shaft ('Starosele 3') whose mitochondrial genome falls close to…",
-                "Distinguishes authentic ~45 ka Neanderthal femur from a historically intrusive Holocene child burial at Starosele."
+                "46.1–45.0 thousand calibrated years BP for Star 1, directly dated at 95.4% probability.",
+                "Collagen peptide screening flagged a fragment interpreted as part of a femoral shaft. Its mitochondrial genome identifies a Neanderthal and groups with sampled Neanderthal mitochondrial lineages from the Altai.",
+                "Star 1 is distinct from the much younger child burial historically associated with the shelter. The genetic result traces a maternal lineage."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.2518974122"
@@ -1682,22 +1706,23 @@
             {
               "cells": [
                 "Grotte du Renne at Arcy-sur-Cure (Yonne, France)",
-                "c. 45.5–40.5 thousand years ago (High-precision collagen ultrafiltration AMS dates (Hublin 2012) paired with 2023 identification of modern-human neonate ilium.)",
-                "Most celebrated European transition debate site: pierced fox-canine pendants, ring-grooved ivory pins, and bone awls in Level X, yielding both Neanderthal temporal bones/proteomes and a newly…",
-                "Contested whether pendants reflect independent Neanderthal symbolism, acculturation, or fine-scale Aurignacian mixing."
+                "About 42.3–40.7 thousand calibrated years BP for the directly dated Neanderthal fragment AR-14.",
+                "Châtelperronian layers yielded ornaments, bone tools and Neanderthal remains supported by dental morphology, proteins and mitochondrial DNA. Morphological analysis assigned a neonatal hip-bone fragment from level Xb2 to Homo sapiens.",
+                "The modern-human fragment lacks a direct date. The extent of movement between layers and the makers of individual ornaments remain debated."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.1212924109",
                 "https://doi.org/10.1038/s41598-023-39767-2",
-                "https://doi.org/10.1371/journal.pone.0277444"
+                "https://doi.org/10.1073/pnas.1605834113",
+                "https://doi.org/10.1073/pnas.1007963107"
               ]
             },
             {
               "cells": [
                 "Engis Cave ('Engis 2', Awirs, Liège, Belgium)",
-                "~46–40 thousand years ago (Schmerling (1833) / Devièse et al. (2021 PNAS) CSRA ~44–40.6 ka)",
-                "Excavated by Philippe-Charles Schmerling in 1829—nearly 30 years BEFORE Feldhofer! Engis 2 (~4–6-year-old Neanderthal child cranium) sat unrecognized alongside Pleistocene rhino bones until…",
-                "Historically commingled with Neolithic Engis 1 burial until careful fluorine/14C work separated them."
+                "39,900 ± 1,700 radiocarbon years BP for a lower milk molar from Engis 2, directly dated using hydroxyproline.",
+                "Schmerling recovered the Engis 2 child’s remains in 1829–1830, decades before the discovery at Feldhofer. The child’s skull was recognized as Neanderthal about a century later.",
+                "An earlier date from the child’s skull was substantially younger. The 2021 study used a different specimen and a method designed to remove contamination."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.2022466118"
@@ -1717,57 +1742,55 @@
             {
               "cells": [
                 "Bawa Yawan Rockshelter (Nawdarwan Valley, Kermanshah, Iran)",
-                "~45–41 thousand years ago (Direct TL/OSL & Bayesian 14C (Heydari-Guran 2021 PLOS ONE; 2024))",
-                "Left lower deciduous canine sealed in situ inside Zagros Mousterian levels dated ~43.6–41.5 ka cal BP just beneath early Baradostian/Upper Paleolithic layers—first stratified in situ Iranian…",
-                "Single pediatric canine directly below UP transition."
+                "About 43.6–41.5 thousand calibrated years BP, based on the radiocarbon chronology of the tooth-bearing layer.",
+                "BY1, a lower milk canine recovered in place with Zagros Mousterian tools, has dental features that support its attribution to a Neanderthal child.",
+                "The age is an indirect estimate from the surrounding deposits. The excavators treated the bracket as preliminary."
               ],
               "sources": [
-                "https://doi.org/10.1371/journal.pone.0253708",
-                "https://doi.org/10.1371/journal.pone.0281978"
+                "https://doi.org/10.1371/journal.pone.0253708"
               ]
             },
             {
               "cells": [
                 "Goyet Troisième Caverne (Gesves, Namur, Belgium)",
-                "~45–40 thousand years ago (Direct collagen 14C & Rougier et al. (2016) Sci. Rep.)",
-                "Largest northern European late Neanderthal fossil cluster (~99 specimens from >=5 individuals), extensively cut-marked, fractured for marrow, and fashioned into four retouchers (bone tools…",
-                "Ex-situ 1868 Dupont excavation boxes reassembled via ancient DNA & direct AMS 14C."
+                "About 45.5–40.5 thousand calibrated years BP, based on directly dated bones.",
+                "Researchers identified 99 Neanderthal remains among the historical collections. Cut marks, fresh-bone breakage and percussion damage support cannibalism. Four of the bones also served as retouchers for stone tools.",
+                "A 2025 reassessment identified at least six individuals and argued that the women and juveniles whose bones show processing came from outside the local group."
               ],
               "sources": [
                 "https://doi.org/10.1038/srep29005",
-                "https://doi.org/10.1073/pnas.2022466118"
+                "https://doi.org/10.1038/s41598-025-24460-3"
               ]
             },
             {
               "cells": [
                 "Kleine Feldhofer Grotte (Neander Valley, Düsseldorf, Germany)",
-                "~45–39.5 thousand years ago (AMS 14C & Schmitz et al. (2002 PNAS) 1997 cave-dump re-excavation)",
-                "The August 1856 quarry discovery ('Neanderthal 1', holotype of Homo neanderthalensis, named by William King 1864). Schmitz & Thissen (1997) dramatically relocated the destroyed cave's dumped…",
-                "Quarrying destroyed the original limestone cliff in 1856; all context stems from sediment screening & direct 14C/aDNA."
+                "About 40 thousand radiocarbon years BP for Neanderthal 1 and a second individual, based on direct AMS measurements.",
+                "Quarry workers uncovered Neanderthal 1 in 1856. The specimen became the type of Homo neanderthalensis. Excavations started in 1997 recovered bones from quarry spoil, including fragments that fit the original skeleton and remains of other individuals.",
+                "Quarrying destroyed the original cave deposits. Bone refits, direct dates and ancient DNA constrain the interpretation of the recovered material."
               ],
               "sources": [
-                "https://doi.org/10.1073/pnas.192464099",
-                "https://doi.org/10.1038/nature13621"
+                "https://doi.org/10.1073/pnas.192464099"
               ]
             },
             {
               "cells": [
                 "La Roche à Pierrot (Saint-Césaire, Charente-Maritime, France)",
-                "~44–39 thousand years ago (TL & ultrafiltration direct collagen 14C (42–40 ka cal BP))",
-                "Crushed partial adult skeleton ('Pierrette') excavated in 1979 from Châtelperronian levels, demonstrating Neanderthals persisted alongside or immediately after the arrival of Aurignacian…",
-                "Minor stratigraphic mixing debate between underlying Denticulate Mousterian and Châtelperronian units."
+                "About 42.0–40.7 thousand calibrated years BP in the main probability interval of the published direct radiocarbon date.",
+                "The partial Neanderthal skeleton found in 1979 was originally assigned to a Châtelperronian deposit. Its direct age places it near the Middle-to-Upper Palaeolithic transition in western France.",
+                "A later study of artifact distributions, refits and sediment disturbance found that the association with Châtelperronian tools could not be established securely."
               ],
               "sources": [
-                "https://doi.org/10.1038/nature13621",
-                "https://doi.org/10.1016/j.quascirev.2014.08.011"
+                "https://doi.org/10.1073/pnas.1212924109",
+                "https://doi.org/10.1038/s41598-018-33084-9"
               ]
             },
             {
               "cells": [
                 "Spy Cave (Betch aux Rotches, Namur, Belgium)",
-                "~44–40.5 thousand years ago (Devièse et al. (2021 PNAS) hydroxyproline single-amino-acid 14C)",
-                "Discovered in 1886, Spy I and Spy II proved scientifically that Neanderthals were truly fossil Pleistocene humans buried with cold-steppe fauna and Mousterian tools; 2021 compound-specific…",
-                "Earlier bulk collagen 14C gave falsely young ~36 ka ages due to bovine museum glue contamination."
+                "The 2021 study placed regional Neanderthal disappearance at 44.2–40.6 thousand calibrated years BP using dates from Spy, Engis and Fonds-de-Forêt.",
+                "The Spy I and Spy II remains found in 1886 helped establish that Neanderthals were Pleistocene humans. Hydroxyproline dating of several Spy specimens produced substantially older ages than some earlier estimates.",
+                "The dates depend on the specimen and pretreatment. The study identified bovine-derived conservation material on one bone, alongside other sources of contamination."
               ],
               "sources": [
                 "https://doi.org/10.1073/pnas.2022466118",
@@ -1788,13 +1811,13 @@
             {
               "cells": [
                 "Subalyuk Cave (Bükk Mountains, Northern Hungary)",
-                "~42–38 thousand years ago (Direct ultrafiltered 14C dating (Mester et al. 2023))",
-                "Adult female sacrum/teeth and ~3-year-old child cranium/mandible (Subalyuk 1 & 2); 2023 direct radiocarbon dating confirms Subalyuk among the very youngest Neanderthals in the Carpathian…",
-                "Original 1932 excavation limited spatial plotting between late Mousterian sublayers."
+                "Direct radiocarbon dates of 39.73–39.08 thousand calibrated years BP for the adult and 36.12–35.39 thousand for the child.",
+                "The cave yielded a young adult woman and a child about three to four years old, both assigned to Neanderthals and associated in the excavation record with late Mousterian industry.",
+                "The dating team cautioned that residual conservation varnish could make the child’s unusually young result appear younger than its true age."
               ],
               "sources": [
                 "https://doi.org/10.1127/anthranz/2023/1716",
-                "https://doi.org/10.1038/nature13621"
+                "https://doi.org/10.1016/j.tube.2023.102420"
               ]
             }
           ]
@@ -1923,7 +1946,7 @@
         },
         {
           "title": "Bokelmann, L. et al. (2019). A genetic analysis of the Gibraltar Neanderthals (Forbes' Quarry & Devil's Tower). PNAS 116: 15610–15615.",
-          "url": "https://doi.org/10.1073/pnas.1903994116"
+          "url": "https://doi.org/10.1073/pnas.1903984116"
         },
         {
           "title": "Blasco, R., Fernández-Peris, J. & Rosell, J. (2010). Several strategies, same purpose: Bolomor Cave (Valencia) MIS 9–5e Neanderthal foraging. C. R. Palevol.",
@@ -2038,7 +2061,7 @@
           "url": "https://doi.org/10.1371/journal.pone.0104111"
         },
         {
-          "title": "Martín-Francés, L. et al. (2022). Middle Pleistocene hominin teeth from Biache-Saint-Vaast, France (~200 ka). Archaeol. Anthropol. Sci.",
+          "title": "Martín-Francés, L. et al. (2022). Middle Pleistocene hominin teeth from Biache-Saint-Vaast, France. Archaeol. Anthropol. Sci.",
           "url": "https://doi.org/10.1007/s12520-022-01680-6"
         },
         {
@@ -2308,6 +2331,258 @@
         {
           "title": "Devièse, T., Karavanić, I. et al. (2017). Direct dating of Neanderthal remains from Vindija Cave (~44–42 ka). PNAS 114: 10606–10611.",
           "url": "https://doi.org/10.1073/pnas.1709235114"
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pone.0054608",
+          "title": "Rink et al. (2013) · New radiometric ages for the BH-1 hominin from Balanica (Serbia)"
+        },
+        {
+          "url": "https://doi.org/10.1002/jqs.2669",
+          "title": "Bates et al. (2013) · Late Neanderthal occupation in North-West Europe: dating the La Cotte de Saint Brelade sequence"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.quageo.2015.02.020",
+          "title": "Bahain et al. (2015) · ESR/U-series dating of faunal remains from Biache-Saint-Vaast"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.2309427120",
+          "title": "Gaudzinski-Windheuser et al. (2023) · Widespread evidence for elephant exploitation by Last Interglacial Neanderthals"
+        },
+        {
+          "url": "https://bpb-us-e1.wpmucdn.com/sites.harvard.edu/dist/b/504/files/2023/11/3.pdf",
+          "title": "Ehringsdorf quarry report · Bulletin of the American School of Prehistoric Research"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0003552120300042",
+          "title": "Rosas and Bastir (2020) · An assessment of the late Middle Pleistocene occipital from Apidima 1 skull (Greece)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2012.08.004",
+          "title": "Pinhasi et al. (2012) · New chronology for the Middle Palaeolithic of the southern Caucasus"
+        },
+        {
+          "url": "https://doi.org/10.1007/978-3-319-24924-7",
+          "title": "Fernández-Jalvo et al. (2016) · Azokh Cave and the Transcaucasian Corridor"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0047248416302391",
+          "title": "Morphological description and morphometric analyses of the Upper Palaeolithic human remains from Dzudzuana and Satsurblia caves, western Georgia"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2015.02.007",
+          "title": "Lari et al. (2015) · The Neanderthal in the karst: first dating and morphogenetic analysis of the Altamura skeleton"
+        },
+        {
+          "url": "https://doi.org/10.3406/pal.2000.1603",
+          "title": "Garralda and Vandermeersch (2000) · The Neanderthals from Combe-Grenal cave"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2006.09.003",
+          "title": "Chase et al. (2007) · New dates for the Fontéchevade (Charente, France) Homo remains"
+        },
+        {
+          "url": "https://www.cambridge.org/core/books/abs/cave-of-fontechevade/fossil-human-remains/6A76C547F52EA40CD9491BE8A16F12FB",
+          "title": "Chase et al. (2009) · The fossil human remains, in The Cave of Fontéchevade"
+        },
+        {
+          "url": "https://doi.org/10.1038/378024a0",
+          "title": "Rink et al. (1995) · ESR ages for Krapina hominids"
+        },
+        {
+          "url": "https://doi.org/10.1038/nature12886",
+          "title": "Prüfer et al. (2014) · The complete genome sequence of a Neanderthal from the Altai Mountains"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.0707051104",
+          "title": "Smith et al. (2007) · Rapid dental development in a Middle Paleolithic Belgian Neanderthal"
+        },
+        {
+          "url": "https://doi.org/10.1017/RDC.2021.113",
+          "title": "Hopkins et al. (2022) · Single amino acid radiocarbon dating of two Neanderthals found at Šaľa (Slovakia)"
+        },
+        {
+          "url": "https://doi.org/10.1126/science.aaz7943",
+          "title": "Zilhão et al. (2020). Last Interglacial Iberian Neandertals as fisher-hunter-gatherers."
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.0805474105",
+          "title": "Stringer et al. (2008). Neanderthal exploitation of marine mammals in Gibraltar."
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.1411529111",
+          "title": "Rodríguez-Vidal et al. (2014). A rock engraving made by Neanderthals in Gibraltar."
+        },
+        {
+          "url": "https://doi.org/10.1038/nature05195",
+          "title": "Finlayson et al. (2006). Late survival of Neanderthals at the southernmost extreme of Europe."
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2013.02.002",
+          "title": "Harvati et al. (2013). New Neanderthal remains from Mani peninsula, Southern Greece: The Kalamakia Middle Paleolithic cave site."
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jas.2007.08.018",
+          "title": "Richards et al. (2008). Strontium isotope evidence of Neanderthal mobility at the site of Lakonis, Greece using laser-ablation PIMMS."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18486185/",
+          "title": "Bailey et al. (2008). The affinity of the dental remains from Obi-Rakhmat Grotto, Uzbekistan."
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2022.103209",
+          "title": "Larionova et al. (2022). Maxillary second molar from the Rozhok I Micoquian site (Azov Sea region): Another link between Eastern Europe and Siberia."
+        },
+        {
+          "url": "https://doi.org/10.31250/2658-3828-2021-1-25-46",
+          "title": "Larionova (2021). Preliminary data on preservation of the cultural layer of the Middle Paleolithic site of Sukhaya Mechetka (excavation 1)."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28778459/",
+          "title": "Royer et al. (2017). Rabbits in the grave! Consequences of bioturbation on the Neandertal ‘burial’ at Regourdou."
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jas.2023.105822",
+          "title": "Hunt et al. (2023). Shanidar et ses fleurs? Reflections on the palynology of the Neanderthal ‘Flower Burial’ hypothesis."
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-026-69193-z",
+          "title": "Pomeroy et al. (2026). Evidence for funerary behaviour and lethal trauma in a new Neanderthal individual from Shanidar Cave."
+        },
+        {
+          "url": "https://www.persee.fr/doc/paleo_0153-9345_1995_num_21_2_4619?pageId=T1_79",
+          "title": "Akazawa et al. (1995). Neanderthal infant burial from the Dederiyeh Cave in Syria."
+        },
+        {
+          "url": "https://doi.org/10.3406/paleo.1999.4691",
+          "title": "Akazawa et al. (1999). New discovery of a Neanderthal child burial from the Dederiyeh Cave in Syria."
+        },
+        {
+          "url": "https://www.persee.fr/doc/paleo_0153-9345_2004_num_30_1_4776",
+          "title": "Griggo (2004). Mousterian fauna from Dederiyeh Cave and comparisons with fauna from Umm El Tlel and Douara Cave."
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jas.2012.04.047",
+          "title": "Guérin et al. (2012). Multi-method, multi-material dating of the Mousterian site of Roc de Marsal."
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-022-05072-7",
+          "title": "Hallinan et al. (2022). No direct evidence for the presence of Nubian Levallois technology and its association with Neanderthals at Shukbah Cave."
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-022-05049-6",
+          "title": "Blinkhorn et al. (2022). Reply to Hallinan et al. on Nubian Levallois technology at Shukbah Cave."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18711730/",
+          "title": "Glantz et al. (2009). Is Central Asia the eastern outpost of the Neandertal range? A reassessment of the Teshik-Tash child."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27365292/",
+          "title": "Fabbri et al. (2016). Middle Paleolithic human deciduous incisor from Grotta del Cavallo, Italy."
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11399134/",
+          "title": "Chronometric data and stratigraphic evidence support discontinuity between Neanderthals and early Homo sapiens in the Italian Peninsula (2024)."
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pone.0131181",
+          "title": "Zilhão et al. (2015). Analysis of site formation and assemblage integrity at Grotta del Cavallo."
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pone.0195049",
+          "title": "Majkić et al. (2018). Assessing the significance of Palaeolithic engraved cortexes: Kiik-Koba, Crimea."
+        },
+        {
+          "url": "https://paleoanthropology.org/ojs/index.php/paleo/article/view/749",
+          "title": "Trinkaus et al. (2016). The appendicular remains of the Kiik-Koba 2 Neandertal infant."
+        },
+        {
+          "url": "https://doi.org/10.1016/0305-4403(89)90029-0",
+          "title": "Schwarcz et al. (1989). ESR dating of the Neanderthal site, Kebara Cave, Israel."
+        },
+        {
+          "url": "https://doi.org/10.1038/338758a0",
+          "title": "Arensburg et al. (1989). A Middle Palaeolithic human hyoid bone."
+        },
+        {
+          "url": "https://archeologie.culture.gouv.fr/monde/fr/qaleh-kurd",
+          "title": "French–Iranian Palaeoanthropological Project · Qaleh Kurd cave and its human tooth"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S030544031400154X",
+          "title": "Dibble et al. · A critical look at evidence for burial at La Chapelle-aux-Saints"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-021-99289-7",
+          "title": "Rothschild and Haeusler · Possible vertebral brucellosis in a Neanderthal (2021)"
+        },
+        {
+          "url": "https://doi.org/10.1038/srep29144",
+          "title": "Talamo et al. · Direct radiocarbon dating and genetic analyses of the Riparo Mezzena mandible (2016)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.quaint.2016.09.009",
+          "title": "Riparo Tagliente · Reexamination of the Middle Palaeolithic human remains (2016)"
+        },
+        {
+          "url": "https://www.persee.fr/doc/galip_0072-0100_1978_sup_11_1",
+          "title": "Girard · Les industries moustériennes de la grotte de l’Hyène à Arcy-sur-Cure (1978)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jhevol.2024.103631",
+          "title": "Henrion et al. · The Grotte du Bison Neandertals (2025)"
+        },
+        {
+          "url": "https://popups.uliege.be/3041-5527/index.php?id=2689",
+          "title": "Toussaint and Pirson · Chronological context of the Neanderthals from the Belgian Meuse Valley"
+        },
+        {
+          "url": "https://doi.org/10.1002/ajpa.23252",
+          "title": "Walou Cave · The Late Neandertal lower premolar and its context (2017)"
+        },
+        {
+          "url": "https://doi.org/10.1111/j.1475-4754.2012.00671.x",
+          "title": "Wood et al. · A new date for the Neanderthals from El Sidrón Cave (2013)"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3017130/",
+          "title": "Lalueza-Fox et al. · Genetic evidence for patrilocal mating behavior among Neandertal groups (2011)"
+        },
+        {
+          "url": "https://doi.org/10.3390/geosciences11100413",
+          "title": "El Sidrón · Micromorphological study of site formation processes (2021)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.xgen.2024.100593",
+          "title": "Slimak et al. · Long genetic and social isolation in Neanderthals before their extinction (2024)"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41586-022-05283-y",
+          "title": "Skov et al. · Genetic insights into the social organization of Neanderthals (2022)"
+        },
+        {
+          "url": "https://doi.org/10.1126/science.aao1887",
+          "title": "Prüfer et al. · A high-coverage Neandertal genome from Vindija Cave in Croatia (2017)"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.1605834113",
+          "title": "Welker et al. · Palaeoproteomic evidence from the Châtelperronian at Grotte du Renne (2016)"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.1007963107",
+          "title": "Higham et al. · Chronology of the Grotte du Renne and the context of ornaments and human remains (2010)"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-025-24460-3",
+          "title": "Goyet · Highly selective cannibalism in the Late Pleistocene of Northern Europe (2025)"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41598-018-33084-9",
+          "title": "Gravina et al. · Reassessment of the Neanderthal–Châtelperronian association at Saint-Césaire (2018)"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.tube.2023.102420",
+          "title": "Lee et al. · Sensitive lipid biomarker detection for tuberculosis in late Neanderthal skeletons from Subalyuk Cave (2023)"
         }
       ],
       "relatedGuideIds": [
