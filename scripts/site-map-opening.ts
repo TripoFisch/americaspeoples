@@ -17,6 +17,7 @@ interface Opening {
   mapId?: string;
   verticalCrop?: [number,number];
   horizontalCrop?: [number,number];
+  labels?: {name:string;coordinates:[number,number]}[];
   groups: {heading:string;tone:string;places:Place[]}[];
   links: {href:string;label:string}[];
 }
@@ -627,6 +628,38 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://courts.navajo-nsn.gov/Treaty1868.htm',label:'Navajo Nation text of the 1868 treaty ↗'},
     ],
   },
+  'canada-great-lakes': {
+    title: 'Great Lakes waterways and communities',
+    terrainAlt: 'Map of the Great Lakes from Lake Superior and Fort William through Sault Ste. Marie and Lake Huron to the settlements and fishing places of southern Ontario',
+    caption: 'Read west to east from Fort William and the Sault to the narrows at Mnjikaning, the Wendat villages and Rice Lake. Closely spaced pins have short lines back to their individual locations.',
+    horizontalCrop: [.13,.92],
+    verticalCrop: [.035,.96],
+    labels: [
+      {name:'Lake Superior',coordinates:[-87.0,47.7]},
+      {name:'Lake Huron',coordinates:[-82.9,45.65]},
+      {name:'Lake Ontario',coordinates:[-77.82,43.57]},
+    ],
+    groups: [
+      {heading:'Working shores and villages',tone:'green',places:[
+        {id:'obsidian',name:'Submerged Lake Huron site',record:'r5-huron-obsidian',section:0,row:null},
+        {id:'mnjikaning',name:'Mnjikaning fish weirs',record:'canada-east-mnjikaning-early',section:0,row:null,offset:[-10,6]},
+        {id:'serpent-mounds',name:'Serpent Mounds',record:'canada-east-serpent-mounds',section:0,row:null,offset:[14,0]},
+        {id:'laine',name:'Jean-Baptiste Lainé village',record:'canada-east-mantle-dated',section:1,row:null,offset:[4,19]},
+      ]},
+      {heading:'Missions, commerce and treaty places',tone:'rust',places:[
+        {id:'saint-louis',name:'Saint-Louis',record:'canada-east-saint-louis-1649',section:2,row:null,offset:[-32,-16]},
+        {id:'william',name:'Fort William',record:'canada-east-fort-william',section:2,row:null},
+        {id:'robinson-huron',name:'Robinson-Huron Treaty',record:'canada-east-robinson-huron',section:3,row:null,offset:[-24,-9]},
+        {id:'shingwauk',name:'Shingwauk Home',record:'canada-east-shingwauk-1875',section:3,row:null,offset:[24,9]},
+        {id:'rama',name:'Rama and the Williams Treaties',record:'canada-east-williams-rama',section:3,row:null,offset:[30,-26]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://cirnac.gc.ca/eng/1100100028984/1581293724401',label:'Read the Robinson-Huron Treaty ↗'},
+      {href:'https://algomau.ca/research/shingwauk-residential-schools-centre/',label:'Shingwauk Residential Schools Centre ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(
@@ -646,6 +679,13 @@ export function siteMapOpening(
   const cropWidth=cropRight-cropLeft;
   const rowIds=new Map<string,string>();
   const markers:string[]=[];
+  const geographicLabels=(config.labels??[]).map(({name,coordinates:[lon,lat]})=>{
+    const [x,y]=projectGuideMapPoint(map,{lon,lat});
+    const left=(x/1200-cropLeft)/cropWidth*100;
+    const top=(y/height-cropTop)/cropDepth*100;
+    if(left<0||left>100||top<0||top>100)throw Error(`Opening map label outside its bounds for ${id}: ${name}`);
+    return `<span aria-hidden="true" style="position:absolute;left:${left}%;top:${top}%;transform:translate(-50%,-50%);color:#153e57;background:#eef6f6e8;border-radius:.2rem;padding:.13rem .3rem;font-size:.85rem;font-weight:700;white-space:nowrap;pointer-events:none">${esc(name)}</span>`;
+  }).join('');
   const groups=config.groups.map(group=>{
     const links=group.places.map(place=>{
       const sectionIndex=place.section??0;
@@ -689,7 +729,7 @@ export function siteMapOpening(
   const html=`<section id="place-map" class="guide-place-opening" aria-labelledby="place-map-heading">
     <h2 id="place-map-heading">${esc(config.title)}</h2>
     <div class="guide-place-layout">
-      <figure><div class="guide-place-terrain"${cropStyle}><img src="../guide-terrain/${esc(map.id)}.webp" width="1200" height="${height}" alt="${esc(config.terrainAlt??(id==='mesa-verde'?'Modern shaded relief of Mesa Verde':'Modern shaded relief of the Hovenweep area'))}" fetchpriority="high"${cropImageStyle}>${plan}${markers.join('')}<span class="guide-place-north" aria-label="North">↑ N</span><span class="guide-place-scale" style="--scale-width:${(scale.pixels/12).toFixed(2)}%" aria-label="Approximate scale ${esc(scale.label)}">${esc(scale.label)}</span></div>
+      <figure><div class="guide-place-terrain"${cropStyle}><img src="../guide-terrain/${esc(map.id)}.webp" width="1200" height="${height}" alt="${esc(config.terrainAlt??(id==='mesa-verde'?'Modern shaded relief of Mesa Verde':'Modern shaded relief of the Hovenweep area'))}" fetchpriority="high"${cropImageStyle}>${plan}${markers.join('')}${geographicLabels}<span class="guide-place-north" aria-label="North">↑ N</span><span class="guide-place-scale" style="--scale-width:${(scale.pixels/12).toFixed(2)}%" aria-label="Approximate scale ${esc(scale.label)}">${esc(scale.label)}</span></div>
       <figcaption>${esc(config.caption)} <a href="../guide-terrain/sources.json">Terrain sources</a>.${planCredit}</figcaption></figure>
       <nav class="guide-place-key" aria-label="Places and maps"><h3>Places</h3>${groups}<h3>Maps and views</h3><ul class="guide-place-extra">${links}</ul></nav>
     </div>

@@ -64,7 +64,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Venezuela’s rivers, llanos and islands](../../../sites/venezuela.html) · live in v0.43.37
 - [x] [Copán](../../../sites/copan.html) · live in v0.43.38
 - [x] [Crossing the mountains in western Montana](../../../sites/western-montana.html) · live in v0.43.39
-- [ ] [Four Corners: connected histories and continuing homelands](../../../sites/four-corners.html)
+- [x] [Four Corners history and homelands](../../../sites/four-corners.html) · live in v0.43.40
 - [ ] [Great Lakes and Ontario: waterways, villages and treaty country](../../../sites/canada-great-lakes.html)
 - [ ] [Iliuliuk and Unalaska](../../../sites/unalaska-village.html)
 - [ ] [Indigenous communities of Costa Rica and Panama](../../../sites/lower-central-america.html)

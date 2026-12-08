@@ -10481,20 +10481,20 @@
     },
     {
       "id": "canada-great-lakes",
-      "title": "Great Lakes and Ontario: waterways, villages and treaty country",
-      "intro": "Fish fences, longhouse villages, canoe commerce and colonial institutions reveal a Great Lakes world built through work, diplomacy, conflict and continuing Indigenous community life.",
+      "title": "Great Lakes waterways and treaty country",
+      "intro": "Explore Indigenous fishing places, longhouse villages, trading routes and treaty grounds around the Great Lakes. The map links settlements from Lake Superior to southern Ontario.",
       "sections": [
         {
-          "heading": "Waterways, fish fences and gathering places",
+          "heading": "Waterways, fishing places and ancient shores",
           "paragraphs": [
             {
-              "text": "The Great Lakes were connected working landscapes long before colonial forts appeared. Two tiny obsidian flakes from a now-submerged Lake Huron setting were traced chemically to a source in central Oregon, more than 4,000 kilometres away. Their early-Holocene context gives material evidence of far-reaching connections. The objects do not tell us that one person travelled the entire distance: repeated exchange could also move stone across great stretches of country. A lake that now looks like a barrier once held different shorelines and places where people worked, travelled and made tools.",
+              "text": "About 9,000 years ago, the Alpena–Amberley Ridge was dry land in what is now Lake Huron. Two small obsidian flakes found underwater originated in central Oregon, over 4,000 kilometres away. The flakes show how far the material moved. The people and exchanges that carried it remain unknown.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0250840"
               ]
             },
             {
-              "text": "At Mnjikaning, the narrow channel between Lakes Simcoe and Couchiching concentrated fish and human activity. Wooden stakes survive beneath the water from a fishing system whose earliest dated evidence is placed around 3300 BCE. Fish fences required knowledge of water, seasons and animal movement as well as physical construction. Later Huron-Wendat use and Anishinaabeg stewardship connect the material remains to a sacred gathering place. Around Rice Lake, the Serpent Mounds complex adds pottery, pipes, worked bone, antler and food refuse to the regional story between roughly 50 BCE and 300 CE.",
+              "text": "Underwater stakes at Mnjikaning preserve fish weirs built across the channel between two lakes. The oldest evidence dates to about 3300 BCE. Huron-Wendat communities later used the weirs, and Anishinaabeg are their present stewards. At Rice Lake, Serpent Mounds preserves pottery, tools and food remains from a later period.",
               "sources": [
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=341",
                 "https://www.ramafirstnation.ca/wp-content/uploads/2021/03/Consultation-and-Accomodation-Protocol-for-publication.pdf",
@@ -10508,26 +10508,27 @@
           "heading": "Fields and longhouse villages",
           "paragraphs": [
             {
-              "text": "Maize cultivation and longhouse villages changed the organization of life in southern Ontario over many centuries. A regional archaeological synthesis describes maize farming in the lower Grand River area by about 500 CE and substantial longhouse villages after 1000. Houses brought multiple families into shared domestic spaces; fields, fishing places and hunting grounds supplied a varied economy. These developments did not produce one uniform Great Lakes society. Different communities continued to use waterways, maintain trading relationships and make choices about where to gather and when to relocate.",
+              "text": "In parts of southern Ontario, including the lower Grand River, people grew maize by about 500 CE. Larger longhouse villages developed after 1000 CE. Households combined farming with fishing, hunting and trade.",
               "sources": [
                 "https://doi.org/10.1023/A:1011137725917"
               ]
             },
             {
-              "text": "Jean-Baptiste Lainé, also called Mantle in archaeological literature, makes village scale tangible. Longhouses were arranged around a plaza, with a palisade, ditch and embankment defining the defended settlement. The village’s few European objects once encouraged an early-sixteenth-century date. Radiocarbon modeling instead places its most likely date around the late sixteenth and early seventeenth centuries. This revision matters: communities with broad Indigenous networks did not all acquire European goods at the same pace. A village could be highly connected while following a different commercial history from another settlement nearby.",
+              "text": "Longhouses at Jean-Baptiste Lainé stood within a palisaded village. Older studies dated the site about 1500–1530 CE, partly from the scarcity of European goods. In 2022, Manning and Birch favored around 1595–1626 CE at 95.4 percent probability after including charcoal evidence. Dates on short-lived plants alone can fit either century.",
               "sources": [
                 "https://doi.org/10.1126/sciadv.aav0280",
-                "https://www.newswire.ca/news-releases/provincial-plaques-commemorate-the-jean-baptiste-laine-site-641742203.html"
+                "https://www.newswire.ca/news-releases/provincial-plaques-commemorate-the-jean-baptiste-laine-site-641742203.html",
+                "https://www.cambridge.org/core/journals/radiocarbon/article/centennial-ambiguity-the-challenge-of-resolving-the-date-of-the-jeanbaptiste-laine-mantle-ontario-sitearound-ad-1500-or-ad-1600and-the-case-for-woodcharcoal-as-a-terminus-post-quem/5E7AEFFEB823EB962B128338837CDD13"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "War, dispersal and new centres",
+          "heading": "Wendat villages, war and canoe commerce",
           "paragraphs": [
             {
-              "text": "The seventeenth century brought French missions into an already organized Wendat world. Sainte-Marie began as a Jesuit headquarters in 1639. A decade later, a Five Nations Haudenosaunee force attacked Saint-Ignace and Saint-Louis on 16 March 1649; the latter was a Wendat village with its own homes, hearths and defences. Warfare, captivity and displacement transformed communities. The Jesuits burned and left Sainte-Marie in 1649. These endings must be followed by the histories of the people who survived them: the linked St. Lawrence guide traces the community established at Wendake in 1697.",
+              "text": "The French Jesuits established Sainte-Marie in 1639 within Wendat country. A Haudenosaunee force attacked the Wendat village of Saint-Louis and nearby Saint-Ignace on 16 March 1649. The Jesuits burned and left Sainte-Marie that year. Wendat survivors built communities elsewhere, including Wendake near Québec City.",
               "sources": [
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=834&lang=en",
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=562",
@@ -10535,7 +10536,7 @@
               ]
             },
             {
-              "text": "Later wars also redrew settlement without removing Indigenous political actors. Haudenosaunee families built communities along the Grand River after the American Revolution, with the 1784 Haldimand Proclamation central to that history. In 1812, Haudenosaunee allies fought alongside British regulars and Canadian militia at Queenston Heights. Farther west, Fort William operated as the North West Company’s inland headquarters from 1803 to 1821. Its rendezvous joined Indigenous suppliers, Métis and French voyageurs, and company partners in a system that moved furs toward Montreal and supplies toward western trading posts.",
+              "text": "The 1784 Haldimand Proclamation was central to Haudenosaunee settlement along the Grand River. Haudenosaunee allies fought at Queenston Heights in 1812. At Fort William, the North West Company’s inland headquarters from 1803 to 1821 linked Indigenous suppliers, voyageurs and company partners to Montreal and the western posts.",
               "sources": [
                 "https://www.ontario.ca/page/six-nations-grand-river",
                 "https://parks.canada.ca/lhn-nhs/on/queenston/culture",
@@ -10546,22 +10547,24 @@
           "rows": []
         },
         {
-          "heading": "Treaties, schools and control of livelihoods",
+          "heading": "Treaty grounds and residential schooling",
           "paragraphs": [
             {
-              "text": "The upper lakes remained inhabited homelands as mining and settlement interests expanded. The Robinson-Huron Treaty was signed at Sault Ste. Marie on 9 September 1850 after negotiations concerning land, payments and reserves. A reserve’s surveyed area was not the full extent of a nation’s movements, harvesting or obligations to place. The documentary signing belongs to a relationship with continuing consequences. Farther south, the Williams Treaty signing at Rama on 7 November 1923 concerned claimed land and harvesting rights in country already extensively used by settlers, governments and resource industries.",
+              "text": "The Robinson-Huron Treaty was signed at Sault Ste. Marie on 9 September 1850. Its written terms include land, reserves, annuities and harvesting. The Williams Treaties took in lands farther south, with one signing at Rama on 7 November 1923.",
               "sources": [
                 "https://www.cirnac.gc.ca/eng/1360945974712/1544619909155",
                 "https://rcaanc-cirnac.gc.ca/eng/1100100029004/1581292197513",
-                "https://www.cirnac.gc.ca/eng/1100100029000/1564415701529"
+                "https://www.cirnac.gc.ca/eng/1100100029000/1564415701529",
+                "https://cirnac.gc.ca/eng/1100100028984/1581293724401"
               ]
             },
             {
-              "text": "Schools became another means of imposing colonial authority. The rebuilt Shingwauk Home opened at Sault Ste. Marie in August 1875, following the destruction of the earlier Garden River building. Shingwaukonse’s hopes for useful education for his people differed from a residential-school system directed toward assimilation. Children’s labour was part of institutional life: the school’s print shop operated between 1876 and 1883, producing missionary publications. By the atlas endpoint of 1934, restrictions on land, livelihoods and family authority coexisted with enduring communities. Survivor-led archives make individual experiences visible within that larger history.",
+              "text": "The Anglican-run Shingwauk Home opened at the Sault in 1875. Chief Shingwaukonse had sought education that would serve his people. The residential school separated children from their families, and students labored in its print shop from 1876 to 1883. Survivor-led work at the Shingwauk Residential Schools Centre records these experiences.",
               "sources": [
                 "https://algomau.ca/special-mission/",
                 "https://algomau.ca/research/shingwauk-residential-schools-centre/",
-                "https://ecampusontario.pressbooks.pub/shingwauknarratives/chapter/print-shop/"
+                "https://ecampusontario.pressbooks.pub/shingwauknarratives/chapter/print-shop/",
+                "https://parks.canada.ca/culture/designation/lieu-site/pensionnat-shingwauk-residential-school"
               ]
             }
           ],
@@ -10648,6 +10651,18 @@
         {
           "url": "https://en.wikipedia.org/wiki/History_of_Ontario",
           "title": "Wikipedia — History of Ontario (further reading)"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/radiocarbon/article/centennial-ambiguity-the-challenge-of-resolving-the-date-of-the-jeanbaptiste-laine-mantle-ontario-sitearound-ad-1500-or-ad-1600and-the-case-for-woodcharcoal-as-a-terminus-post-quem/5E7AEFFEB823EB962B128338837CDD13",
+          "title": "Sturt W. Manning and Jennifer Birch — Revised dating of Jean-Baptiste Lainé"
+        },
+        {
+          "url": "https://cirnac.gc.ca/eng/1100100028984/1581293724401",
+          "title": "Crown–Indigenous Relations and Northern Affairs Canada — Text of the Robinson-Huron Treaty"
+        },
+        {
+          "url": "https://parks.canada.ca/culture/designation/lieu-site/pensionnat-shingwauk-residential-school",
+          "title": "Parks Canada — Former Shingwauk Indian Residential School"
         }
       ],
       "relatedLinks": [

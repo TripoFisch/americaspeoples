@@ -396,6 +396,14 @@ try {
   await page.waitForURL(/#section-2$/);
   assert.match(await page.locator("#section-2").textContent(), /turkeys.*Picuris Pueblo/);
 
+  await page.goto(url + "sites/canada-great-lakes.html");
+  const greatLakesMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await greatLakesMap.boundingBox()).y < 550);
+  assert.equal(await greatLakesMap.getByRole("link").count(), 9);
+  await greatLakesMap.getByRole("link", { name: "Jean-Baptiste Lainé village" }).click();
+  await page.waitForURL(/#section-1$/);
+  assert.match(await page.locator("#section-1").textContent(), /1500–1530.*1595–1626/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
