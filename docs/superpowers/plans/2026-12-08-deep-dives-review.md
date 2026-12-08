@@ -84,7 +84,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Salmon Pueblo: two kivas and a changing great house](../../../sites/salmon.html) · live in v0.43.57
 - [x] [San Agustín: mounds, households and the carved stream](../../../sites/san-agustin.html) · live in v0.43.58
 - [x] [Sand Canyon Pueblo: village life at the canyon head](../../../sites/sand-canyon.html) · live in v0.43.59
-- [ ] [Tierradentro](../../../sites/tierradentro.html)
+- [x] [Tierradentro: painted tombs and ridge settlements](../../../sites/tierradentro.html) · live in v0.43.60
 - [ ] [Tiwanaku](../../../sites/tiwanaku.html)
 - [ ] [Upano](../../../sites/upano.html)
 - [ ] [Volcanic valleys and lakeshore communities in El Salvador and Nicaragua](../../../sites/northern-central-america.html)

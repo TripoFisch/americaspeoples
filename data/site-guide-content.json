@@ -4045,234 +4045,154 @@
     },
     {
       "id": "tiwanaku",
-      "title": "Tiwanaku",
-      "intro": "A changing urban community, major monuments and later activity: follow what separate kinds of evidence say about the city’s growth and transformation.",
+      "title": "Tiwanaku: stone monuments and the city around them",
+      "intro": "On the southern Lake Titicaca plain, Tiwanaku grew from a settlement into an Andean city. Its sunken courts, stepped platforms and house compounds tell different parts of the story.",
       "sections": [
         {
-          "heading": "A settlement before the monumental capital",
+          "heading": "From settlement to city",
           "paragraphs": [
             {
-              "text": "People established a settlement at Tiwanaku before its best-known stone monuments were built. Later construction and immigration transformed it into a planned center in the Titicaca basin. A statistical model combining radiocarbon dates estimates foundation around AD 180; the broad 400–900 urban phase describes the later city. The earlier estimate does not identify a first house or a founding ethnic group. Settlement, monument building, and the growth of a political center unfolded through related stages of the place’s history.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305498"
-              ]
-            },
-            {
-              "text": "Approximate modeled boundary; no exact founding event or invented confidence range.",
+              "text": "Marsh and colleagues’ corrected radiocarbon model places Tiwanaku’s beginnings around 180 CE. Around 600 CE it became a major destination for migrants in the region. At Akapana East and elsewhere, stone foundations outline groups of adobe houses built around shared courtyards.",
               "sources": [
                 "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
                 "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305498"
               ]
             }
           ],
-          "rows": []
-        },
-        {
-          "heading": "Making Pumapunku",
-          "paragraphs": [
-            {
-              "text": "Stoneworkers at Pumapunku shaped blocks into carefully worked forms and assembled a major monument within Tiwanaku. Marsh and colleagues estimate the start of construction near AD 580. Later damage and displacement separated many blocks from their original positions. Vranich uses the surviving pieces to explore how the building may once have fitted together. The blocks themselves preserve the builders’ work; the reconstructed arrangement remains a hypothesis where the original masonry no longer survives in place.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-                "https://www.nature.com/articles/s40494-018-0231-0.pdf"
-              ]
-            },
-            {
-              "text": "580 is a boundary median, not a precise construction ceremony.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-                "https://www.nature.com/articles/s40494-018-0231-0.pdf"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Reworking stone in a growing ceremonial city",
-          "paragraphs": [
-            {
-              "text": "A surface within Pumapunku’s sequence around modeled median AD 630 separates the last phase using newly quarried and carved stone from subsequent reuse. Builders continued to work with an inherited stock of masonry. Nearby monuments, including Akapana, Kalasasaya, the Semi-subterranean Temple and Putuni, have their own architectural histories rather than one shared foundation date. The model places Pumapunku’s main construction end around 710 and the citywide major construction boundary around 720. Those endpoints concern a particular scale and category of work. Later people still altered spaces and reused stone, so an end to major new monument building does not mean an end to all communal construction.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-                "https://www.nature.com/articles/s40494-018-0231-0.pdf"
-              ]
-            },
-            {
-              "text": "630, 710 and 720 are approximate modeled medians; scene anchor only.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-                "https://www.nature.com/articles/s40494-018-0231-0.pdf"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Later communities remake older places",
-          "paragraphs": [
-            {
-              "text": "The ninth and tenth centuries included new communal work in an already old city. The current synthesis identifies later projects around AD 920–970 that reused inherited stone and spaces. At Putuni, earlier kitchens, stone-lined drains and mortuary activities were followed by razing, filling and construction of a large courtyard. Dated burials and a burned beam constrain parts of that sequence, but neither dates every wall or proves one destructive fire. People were selectively rebuilding and changing uses after the main period of new monument construction. A wood sample may predate the action associated with it, making context as important as the laboratory measurement.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798"
-              ]
-            },
-            {
-              "text": "940 is an orientation point within the contextual 920–970 range, not a directly dated project.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Permanent neighborhoods come to an end",
-          "paragraphs": [
-            {
-              "text": "The combined residential model places a major change near AD 1010: permanent residential activity in the sampled central neighborhoods ends within a main-text 95 percent interval of 970–1060. The abstract instead prints 970–1050. This is a bounded claim about permanent residence, not evidence that every person left on the same day. Individual neighborhoods have wider uncertainty ranges, and later small camps and burials represent different forms of presence. Long-lived house floors and rebuilt walls preserve evidence of continuing households; a short-lived hearth in an older ruin records another kind of activity. The end of the capital’s permanent neighborhoods was therefore not the end of all human connection to the place.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305498"
-              ]
-            },
-            {
-              "text": "1010 is the combined modeled median; main text 970–1060 at 95%, abstract 970–1050.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305498"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Different practices end at different times",
-          "paragraphs": [
-            {
-              "text": "The last permanent houses and the last sampled redware discard have different modeled endings. Redware discard has a median around AD 1040 and a 1010–1080 95 percent interval. A vessel could remain in use, survive as an heirloom or enter later deposits, so this is not a universal last manufacturing date. The center’s contraction also differed from the wider basin’s history. Ceramic practices and raised-field activity continued at Lukurmata and Tiraska, while genomic work finds continuity among a small set of sampled Lukurmata individuals. Continued farming and sampled ancestry do not establish continued imperial government, and neither identifies a community’s language.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462900/"
-              ]
-            },
-            {
-              "text": "1040 is a modeled last-discard median; regional continuity is discussed without inventing new local dates.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462900/"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Monuments become an inherited and recorded landscape",
-          "paragraphs": [
-            {
-              "text": "An early Spanish description in 1549 belongs to the later history of Tiwanaku’s monumental landscape. By then, its buildings already carried histories of reuse, damage and interpretation. Vranich’s architectural study draws on documentary evidence to explain why displaced and incomplete masonry requires careful reconstruction. The account is evidence of people encountering the remains, rather than an unfiltered picture of the original city. Subsequent looting and movement of blocks further changed what survives, although the study does not date every disturbance. Standing and fallen monuments continued to matter long after the ending of permanent residence in the ancient capital.",
-              "sources": [
-                "https://www.nature.com/articles/s40494-018-0231-0.pdf"
-              ]
-            },
-            {
-              "text": "Documentary year, not an ancient architectural phase.",
-              "sources": [
-                "https://www.nature.com/articles/s40494-018-0231-0.pdf"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Dated observations and named places",
-          "paragraphs": [],
           "rows": [
             {
-              "name": "Tiwanaku: modeled early settlement boundary",
-              "dates": "Around AD 180",
-              "architecture": "The corrected current article places the start of Tiwanaku around AD 180, preceding the familiar 400–900 monumental-city overview. This is a model-based approximate foundation, not a dated ceremony.",
-              "limits": "Current article abstract’s approximate modeled foundation; confidence range not reproduced in inspected abstract, so retain approximate singleton rather than invent one. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "name": "Akapana East house compounds",
+              "dates": "Occupation and later short visits",
+              "architecture": "Stone foundations around family courtyards.",
+              "limits": "Several excavated phases preserve different uses of the area.",
               "sources": [
                 "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305498"
+                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798#pone-0288798-g001"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kalasasaya and the sunken court",
+          "paragraphs": [
+            {
+              "text": "The Semi-subterranean Temple stands east of Kalasasaya. The Bennett monolith was found in the sunken temple and is now in the site museum. The Ponce monolith was found in the Kalasasaya enclosure and stands there today, where excavators re-erected it during twentieth-century restoration.",
+              "sources": [
+                "https://doi.org/10.1017/laq.2023.72"
+              ]
+            }
+          ],
+          "rows": [
+            {
+              "name": "Kalasasaya",
+              "dates": "Early monumental phase",
+              "architecture": "Enclosed court with the Ponce monolith.",
+              "limits": "Some walls and the monolith were reassembled in the twentieth century.",
+              "sources": [
+                "https://doi.org/10.1017/laq.2023.72"
               ]
             },
             {
-              "name": "Pumapunku: construction and reuse sequence",
-              "dates": "Modeled construction boundaries around AD 580–710",
-              "architecture": "Pumapunku’s construction sequence includes a change from newly quarried/carved stone to reuse, with major construction ending around modeled median AD 710. Its surviving displaced blocks do not justify a fully certain reconstruction.",
-              "limits": "Boundary medians, not full confidence limits or exact start/end years; newly carved stone ceases near median 630, followed by reuse. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "name": "Semi-subterranean Temple",
+              "dates": "Early monumental phase",
+              "architecture": "Sunken court where the Bennett monolith was found.",
+              "limits": "The monolith now stands in the site museum.",
+              "sources": [
+                "https://doi.org/10.1017/laq.2023.72"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Building Akapana and Pumapunku",
+          "paragraphs": [
+            {
+              "text": "Akapana rose about 17 metres over seven terraces. Stone conduits drained the structure from within. Construction deposits and early offerings point to major work in the 600s, with wide uncertainty for individual stages.",
+              "sources": [
+                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798"
+              ]
+            },
+            {
+              "text": "The model places Pumapunku’s main building period around 580–710 CE. Stratified deposits put the shift from newly quarried stone to reused blocks near 630. Alexei Vranich used models of the surviving blocks to test possible arrangements of the now-displaced stonework.",
               "sources": [
                 "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
                 "https://www.nature.com/articles/s40494-018-0231-0.pdf"
               ]
-            },
+            }
+          ],
+          "rows": [
             {
-              "name": "Tiwanaku: late communal projects using existing stone",
-              "dates": "Approximately AD 920–970",
-              "architecture": "Later projects around 920–970 demonstrate renewed communal work after the main period of new monument construction. At Putuni, rebuilding involved razed/fill deposits, a large courtyard and reused stone; dated wood and burials constrain contexts rather than every wall.",
-              "limits": "Authors’ contextual range for later communal projects; not the complete construction span of Putuni or every named building. Public place reference only; the named structure or excavated sample is not separately geolocated.",
-              "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798"
-              ]
-            },
-            {
-              "name": "Tiwanaku: modeled end of permanent residence",
-              "dates": "AD 970–1060, 95% main-text interval; median about 1010",
-              "architecture": "The combined model places the end of permanent residential activity near AD 1010, with the main-text 95% interval 970–1060. Small later camps, burials and practices in neighboring communities must remain distinct from the ending of the capital’s permanent neighborhoods.",
-              "limits": "Modeled ending boundary for sampled permanent residence; abstract instead prints 970–1050. It is not an interval of continued occupation everywhere, nor the end of later visits. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "name": "Akapana",
+              "dates": "Much of the work in the 600s CE",
+              "architecture": "Seven terraces and internal stone drainage.",
+              "limits": "Offerings give age estimates for several building stages.",
               "sources": [
                 "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
                 "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305498"
               ]
             },
             {
-              "name": "Tiwanaku: modeled last redware discard",
-              "dates": "AD 1010–1080, 95%; median around 1040",
-              "architecture": "Redware discard at central Tiwanaku ends near modeled median AD 1040. Later ceramics can be heirlooms or redeposited, and redware practices continue at other Titicaca settlements. This is an activity-specific boundary, not the extinction of a population or tradition.",
-              "limits": "Modeled last discard of sampled local redwares, not a universal last manufacture date; heirloom/redeposition questions remain. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "name": "Pumapunku",
+              "dates": "Main construction about 580–710 CE",
+              "architecture": "Stepped platform with accurately fitted stonework.",
+              "limits": "The model places the shift to reused stone around 630.",
               "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798"
-              ]
-            },
-            {
-              "name": "Tiwanaku: an early Spanish description of the monuments",
-              "dates": "AD 1549",
-              "architecture": "An early Spanish description in 1549 belongs to the later history of how Tiwanaku’s ruins were seen and recorded. Subsequent displacement and looting complicate reconstruction of ancient building arrangements.",
-              "limits": "Historical documentary date reported in the original architectural study; not a construction date. Public place reference only; the named structure or excavated sample is not separately geolocated.",
-              "sources": [
+                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
                 "https://www.nature.com/articles/s40494-018-0231-0.pdf"
               ]
             }
           ]
         },
         {
-          "heading": "Interpretations and remaining questions",
+          "heading": "Putuni and the reuse of older stone",
           "paragraphs": [
             {
-              "text": "Use corrected current 2023 article, read with 2024 correction; original figures and supplements were replaced.",
-              "sources": []
+              "text": "Large new monuments ceased to be built around 720 CE. Later projects reused stone and altered older buildings, including work around 920–970. At Putuni, kitchens and stone-lined drains preceded a later courtyard built over filled deposits.",
+              "sources": [
+                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798"
+              ]
+            }
+          ],
+          "rows": [
+            {
+              "name": "Putuni",
+              "dates": "Courtyard added in the later city",
+              "architecture": "Earlier kitchens and drains beneath a rebuilt courtyard.",
+              "limits": "Dated deposits constrain parts of the sequence.",
+              "sources": [
+                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The end of permanent residence",
+          "paragraphs": [
+            {
+              "text": "The model places the shift from permanent homes to short visits around 1010 CE. The paper’s main text gives a 95% interval of 970–1060 CE, while its abstract prints 970–1050. Redware discard continued until around 1040 CE. Temporary camps and burials record continued visits.",
+              "sources": [
+                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
+                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305498"
+              ]
             },
             {
-              "text": "Residential boundary discrepancy: body 970–1060 95%, abstract 970–1050. Keep it explicit; do not invent a corrected confidence bound.",
-              "sources": []
-            },
+              "text": "The authors put the city’s contraction before the major decline in rainfall proposed by earlier accounts. Farming and ceramic traditions persisted at other Titicaca communities, including Lukurmata and Tiraska. A small sample of genomes from Lukurmata also showed local continuity.",
+              "sources": [
+                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462900/"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "The ruins in later accounts",
+          "paragraphs": [
             {
-              "text": "Model medians 180, 580, 630, 710, 720, 1010 and 1040 are not exact dated events. Bayesian priors, calibration mixture and sample context matter.",
-              "sources": []
-            },
-            {
-              "text": "Major-monument construction ending near 720 does not contradict later projects using reused stone around 920–970.",
-              "sources": []
-            },
-            {
-              "text": "Do not infer whole-population disappearance, language or migration motives from seventeen genomes or end of central residence.",
-              "sources": []
-            },
-            {
-              "text": "The sources do not establish a single conquest or drought as a complete explanation; local violent deaths and climate correlations are not a demonstrated empire-wide mechanism.",
-              "sources": []
+              "text": "An early Spanish description from 1549 records how people encountered the monuments centuries after the capital’s decline. Later movements of the blocks and restoration of the buildings help explain why the original layout can be difficult to recover.",
+              "sources": [
+                "https://www.nature.com/articles/s40494-018-0231-0.pdf"
+              ]
             }
           ],
           "rows": []
@@ -4281,7 +4201,7 @@
       "sources": [
         {
           "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798",
-          "title": "Erik J. Marsh Alexei Vranich Deborah Blom Maria Bruno Katharine Davis Jonah Augustine Nicole C. Couture Santiago Ancapichún Kelly J. Knudson Danijela Popović Gianni Cunietti — The center cannot hold: A Bayesian chronology for the collapse of Tiwanaku"
+          "title": "Marsh and colleagues — radiocarbon chronology of Tiwanaku (2023, corrected 2024)"
         },
         {
           "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305498",
@@ -4293,11 +4213,23 @@
         },
         {
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462900/",
-          "title": "Danijela Popović Martyna Molak Mariusz Ziółkowski Alexei Vranich Maciej Sobczyk Delfor Ulloa Vidaurre Guido Agresti Magdalena Skrzypczak Krzysztof Ginalski Thiseas Christos Lamnidis Nathan Nakatsuka Swapan Mallick Mateusz Baca — Ancient genomes reveal long-range influence of the pre-Columbian culture and site of Tiwanaku"
+          "title": "Popović and colleagues — genomic evidence from Tiwanaku and Lukurmata (2021)"
         },
         {
           "url": "https://whc.unesco.org/en/list/567/",
           "title": "UNESCO World Heritage Centre — Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture"
+        },
+        {
+          "title": "UNESCO — San Agustín Archaeological Park",
+          "url": "https://whc.unesco.org/en/list/744/"
+        },
+        {
+          "title": "Marsh and colleagues — excavation sectors and aerial map, Figure 1",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288798#pone-0288798-g001"
+        },
+        {
+          "title": "Juan Villanueva Criales — the Bennett and Ponce monoliths",
+          "url": "https://doi.org/10.1017/laq.2023.72"
         }
       ]
     },

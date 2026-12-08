@@ -556,6 +556,14 @@ try {
   await page.waitForURL(/#alto-segovia$/);
   assert.match(await page.locator("#alto-segovia").textContent(), /1070–1150 CE/);
 
+  await page.goto(url + "sites/tiwanaku.html");
+  const tiwanakuMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await tiwanakuMap.boundingBox()).y < 550);
+  assert.equal(await tiwanakuMap.getByRole("link").count(), 6);
+  await tiwanakuMap.getByRole("link", { name: "Pumapunku", exact: true }).click();
+  await page.waitForURL(/#pumapunku$/);
+  assert.match(await page.locator("#pumapunku").textContent(), /580–710 CE/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

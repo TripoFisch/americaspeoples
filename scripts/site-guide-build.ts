@@ -31,6 +31,7 @@ import { salmonOpening } from './salmon-opening';
 import { sanAgustinOpening } from './san-agustin-opening';
 import { sandCanyonOpening } from './sand-canyon-opening';
 import { tierradentroOpening } from './tierradentro-opening';
+import { tiwanakuOpening } from './tiwanaku-opening';
 import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
 import { incaRoadOpening, incaRoadOpeningCSS } from './inca-road-opening';
 
@@ -152,6 +153,7 @@ export async function buildSiteGuides():Promise<void> {
       guide.id==='san-agustin' ? sanAgustinOpening() :
       guide.id==='sand-canyon' ? sandCanyonOpening() :
       guide.id==='tierradentro' ? tierradentroOpening() :
+      guide.id==='tiwanaku' ? tiwanakuOpening() :
       sitePlanOpening(guide.id,media)??siteMapOpening(guide.id,maps,content.sections);
     const chronologyOpening=siteChronologyOpening(guide.id);
     const incaRoads=guide.id==='inca-civilization'&&content.roadNetwork;
