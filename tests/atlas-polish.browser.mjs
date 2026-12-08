@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import { once } from "node:events";
+import { createServer } from "node:http";
 import { browserFixture } from "../scripts/browser-fixture.mjs";
 
 const fixture = await browserFixture({ viewport: { width: 390, height: 844 } });
@@ -10,6 +12,51 @@ async function check(name, run) {
 }
 
 try {
+  await check("a returning visitor sees the contested label on ordinary navigation", async () => {
+    const landing = "/tripofisch-site/spread-of-peoples/";
+    const summaryPath = landing + "world-summary.json";
+    const current = await (await fetch(new URL(summaryPath, url))).text();
+    const label = "Contested hominin candidate";
+    assert.ok(current.includes(label));
+    const stale = current.replaceAll(" · " + label, "");
+    let updated = false;
+    let summaryRequests = 0;
+    const historyServer = createServer(async (request, response) => {
+      const pathname = new URL(request.url, url).pathname;
+      if (pathname === "/") {
+        response.setHeader("Content-Type", "text/html");
+        response.end('<a href="' + landing + '">Visit Spread of Peoples</a>');
+      } else if (pathname === summaryPath) {
+        summaryRequests++;
+        response.setHeader("Content-Type", "application/json");
+        response.setHeader("Cache-Control", "max-age=3600");
+        response.end(updated ? current : stale);
+      } else {
+        const asset = await fetch(new URL(request.url, url));
+        response.writeHead(asset.status, { "Content-Type": asset.headers.get("content-type") ?? "text/plain" });
+        response.end(Buffer.from(await asset.arrayBuffer()));
+      }
+    });
+    historyServer.listen(0, "127.0.0.1");
+    await once(historyServer, "listening");
+    try {
+      await page.goto("http://127.0.0.1:" + historyServer.address().port);
+      const warmCache = () => page.evaluate(async (summaryUrl) => (await fetch(summaryUrl)).text(), summaryPath);
+      assert.ok(!(await warmCache()).includes(label));
+      updated = true;
+      assert.ok(!(await warmCache()).includes(label), "the browser must hold a fresh but outdated response");
+      assert.equal(summaryRequests, 1);
+      await page.getByRole("link", { name: "Visit Spread of Peoples" }).click();
+      const date = page.locator('.world-region-card[data-region="europe"] .world-region-date');
+      await date.waitFor({ timeout: 10000 });
+      assert.ok((await date.textContent()).includes(label), "the landing page displayed stale region data");
+      const summaryUrl = await page.locator("#world-site").getAttribute("data-summary-url");
+      assert.equal(new URL(summaryUrl, page.url()).searchParams.get("v"), JSON.parse(current).version);
+    } finally {
+      historyServer.closeAllConnections();
+      await new Promise((resolve, reject) => historyServer.close((error) => error ? reject(error) : resolve()));
+    }
+  });
   await check("mobile region picker precedes the globe", async () => {
     await page.goto(url + "tripofisch-site/spread-of-peoples/");
     const picker = page.getByRole("navigation", { name: "Choose a region" });

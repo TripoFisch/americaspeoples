@@ -164,7 +164,7 @@ function renderLandingPage(summary:WorldSummary):string{
 </section>
 
 <section class="ap-globe-section" id="section-world-entry" aria-label="World globe and regional atlases">
- <div id="world-site" class="world-surface" data-summary-url="./world-summary.json" data-catalogue-url="./world-catalogue.json" data-base-root="${base}" data-app-origin="${app}">${fallback}</div>
+ <div id="world-site" class="world-surface" data-summary-url="./world-summary.json?v=${esc(summary.version)}" data-catalogue-url="./world-catalogue.json?v=${esc(summary.version)}" data-base-root="${base}" data-app-origin="${app}">${fallback}</div>
 </section>
 
 <section class="provenance-box" id="section-where-the-data-came-from" aria-labelledby="provenance-heading">

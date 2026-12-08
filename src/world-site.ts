@@ -5,7 +5,7 @@ const root = document.getElementById("world-site")!;
 root.classList.add("world-surface");
 const origin =
   root.dataset.appOrigin ?? "https://americaspeoples.11mosswood.us";
-fetch(root.dataset.summaryUrl ?? "./world-summary.json")
+fetch(root.dataset.summaryUrl ?? "./world-summary.json", { cache: "no-cache" })
   .then((r) => {
     if (!r.ok) throw Error("Summary unavailable");
     return r.json() as Promise<WorldSummary>;
