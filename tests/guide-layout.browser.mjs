@@ -564,6 +564,14 @@ try {
   await page.waitForURL(/#pumapunku$/);
   assert.match(await page.locator("#pumapunku").textContent(), /580–710 CE/);
 
+  await page.goto(url + "sites/upano.html");
+  const upanoMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await upanoMap.boundingBox()).y < 550);
+  assert.equal(await upanoMap.getByRole("link").count(), 6);
+  await upanoMap.getByRole("link", { name: "Kilamope–Kunguints road", exact: true }).click();
+  await page.waitForURL(/#kilamope-kunguints$/);
+  assert.match(await page.locator("#kilamope-kunguints").textContent(), /over 25 km/i);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

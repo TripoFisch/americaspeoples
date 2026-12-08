@@ -3726,20 +3726,21 @@
     },
     {
       "id": "upano",
-      "title": "Upano: individual centres in a connected landscape",
-      "intro": "People built settlements, roads, and engineered fields in the Upano Valley. Excavation reveals local construction and occupation, while nearby lake sediments preserve cultivation and forest use. The proposed regional chronology remains disputed.",
+      "title": "Upano Valley: settlements, roads and fields",
+      "intro": "Each earthen platform group tells a local story. Together, the roads, fields and settled terraces of Ecuador’s Upano Valley show how communities built across the eastern Andean foothills.",
       "sections": [
         {
-          "heading": "Sangay and Kilamope are different places",
+          "heading": "The excavated platforms at Sangay and Kilamope",
           "paragraphs": [
             {
-              "text": "At Sangay, also called Huapula, the excavated Complex XI lies beside the Huapula stream. Platforms surround low plazas, and a path links the complex to the stream. This local arrangement sits within a much larger settlement of platform groups and streets.",
+              "text": "At Sangay, also known as Huapula or Wapula, Complex XI sits beside the Huapula stream. Raised platforms surround low plazas, and a path leads toward the water. Excavation found a later Huapula occupation on top of earlier layers.",
               "sources": [
-                "https://doi.org/10.1126/science.adi6317"
+                "https://doi.org/10.1126/science.adi6317",
+                "https://revistas.patrimoniocultural.gob.ec/ojs/index.php/strata/article/view/7"
               ]
             },
             {
-              "text": "At Kilamope, the excavated western complex has two sunken plazas and a central platform bounded by elongated mounds. Excavation on the southern platform revealed a housing structure. This is evidence of domestic activity at a particular centre, not merely a diffuse zone of cultural influence.",
+              "text": "At Kilamope, two sunken plazas and a central platform lie between elongated mounds. Excavation on the southern platform found remains of a house, evidence that people lived among the earthworks.",
               "sources": [
                 "https://doi.org/10.1126/science.adi6317"
               ]
@@ -3750,7 +3751,7 @@
               "name": "Sangay / Huapula, Complex XI",
               "dates": "Contextualized within the proposed 500 BCE–300/600 CE Kilamope/Upano horizon",
               "architecture": "Platform group, plazas, path to stream and domestic evidence.",
-              "limits": "The public coordinate locates Complex XI. Regional phase dates do not directly date each platform.",
+              "limits": "The excavated deposits date parts of Complex XI.",
               "sources": [
                 "https://doi.org/10.1126/science.adi6317"
               ]
@@ -3759,7 +3760,7 @@
               "name": "Kilamope, western complex",
               "dates": "Contextualized within the same proposed early horizon",
               "architecture": "Two plazas, peripheral platforms and excavated house evidence.",
-              "limits": "A separate settlement down the valley; the reference point does not outline every building.",
+              "limits": "The house was found on the southern platform.",
               "sources": [
                 "https://doi.org/10.1126/science.adi6317"
               ]
@@ -3768,7 +3769,7 @@
               "name": "Later Huapula occupation",
               "dates": "Proposed 800–1200 CE phase",
               "architecture": "Reuse of earlier mounds, with a different settlement pattern.",
-              "limits": "Not proof of violent replacement or a secure language assignment.",
+              "limits": "Later ceramics and floors mark renewed use.",
               "sources": [
                 "https://doi.org/10.1126/science.adi6317"
               ]
@@ -3776,35 +3777,58 @@
           ]
         },
         {
-          "heading": "How strong is the timeline?",
+          "heading": "How the roads connected the valley",
           "paragraphs": [
             {
-              "text": "Rostain and colleagues proposed a sequence based on stratigraphy, pottery and radiocarbon work. A 2024 scholarly e-letter challenges consistency between the narrative and supporting chronology. The atlas retains the mapped earthworks while explicitly qualifying the dates and cultural assignments; it does not replace one uncertain sequence with another invented one.",
+              "text": "LiDAR revealed dug streets, roads that cross long stretches of the valley, and terraces and drainage features near settlements. Rostain and colleagues traced two long corridors. They estimate over 25 km for Kilamope–Kunguints and over 14 km for Uyunts–Jurumbono, despite breaks in survey coverage. The surveys show where the earthworks survive. Excavations are needed to date particular road segments.",
               "sources": [
                 "https://doi.org/10.1126/science.adi6317",
-                "https://puceinvestiga.puce.edu.ec/es/publications/e-letter-concerning-the-consistency-of-the-cultural-sequence-in-s/"
+                "https://images.nyr.ruv.is/media/public/documents/science.adi6317_sm.pdf"
               ]
             },
             {
-              "text": "LiDAR describes surviving landforms. It cannot tell us by itself when each structure was built, how many people occupied every platform, what language they spoke, or whether a mapped road was active throughout a regional phase. The current movie shows named excavated centres; detailed surveyed road geometry and building-specific chronology remain expansion work.",
+              "text": "The 2024 study places the main early phase from around 500 BCE to between 300 and 600 CE. A scholarly response questions how the dates and pottery in its supplement support that sequence. Earlier Ecuadorian work summarized a Kilamope ceramic phase around 400–700 CE, compared with the 2024 study’s proposal that Kilamope mound builders were present from about 500 BCE.",
               "sources": [
-                "https://doi.org/10.1126/science.adi6317"
+                "https://doi.org/10.1126/science.adi6317",
+                "https://puceinvestiga.puce.edu.ec/es/publications/e-letter-concerning-the-consistency-of-the-cultural-sequence-in-s/",
+                "https://revistas.patrimoniocultural.gob.ec/ojs/index.php/Strata/article/download/8/33/47#page=2"
               ]
             }
           ],
-          "rows": []
+          "rows": [
+            {
+              "name": "Kilamope–Kunguints road",
+              "dates": "Length estimated at over 25 km",
+              "architecture": "Long dug corridor traced in the LiDAR survey.",
+              "limits": "The survey has gaps, and the road may extend beyond its limits.",
+              "sources": [
+                "https://doi.org/10.1126/science.adi6317",
+                "https://images.nyr.ruv.is/media/public/documents/science.adi6317_sm.pdf"
+              ]
+            },
+            {
+              "name": "Uyunts–Jurumbono road",
+              "dates": "Length estimated at over 14 km",
+              "architecture": "Long corridor connecting settlements.",
+              "limits": "The length is a survey estimate; the road’s use dates remain open.",
+              "sources": [
+                "https://doi.org/10.1126/science.adi6317",
+                "https://images.nyr.ruv.is/media/public/documents/science.adi6317_sm.pdf"
+              ]
+            }
+          ]
         },
         {
-          "heading": "A lake record adds a different kind of continuity",
+          "heading": "What the sediments at Lake Cormorán record",
           "paragraphs": [
             {
-              "text": "A 2025 study of Lake Cormorán identifies crop microfossils and changes in vegetation. It places local cultivation from about 570 BCE and a decline ending around 550 CE. Because the evidence comes from a lake catchment, it cannot establish that all settlements across the Upano Valley were simultaneously abandoned.",
+              "text": "Pollen and other microfossils show maize cultivation near the lake by about 570 BCE. The local record indicates declining activity by about 550 CE and forest recovery afterward.",
               "sources": [
                 "https://doi.org/10.1038/s41467-025-62315-7"
               ]
             },
             {
-              "text": "The same study identifies a later wave of land use beginning around 1500 CE. This provides evidence of activity after the famous mound-building period. It does not identify the farmers’ language, ancestry or relationship to colonial government, and its environmental signal is not an excavated town.",
+              "text": "Cultivation and disturbance returned around 1500 CE. The lake records changes in its own catchment, adding a local history alongside the dates excavated from settlement platforms.",
               "sources": [
                 "https://doi.org/10.1038/s41467-025-62315-7"
               ]
@@ -3815,7 +3839,7 @@
               "name": "Lake Cormorán: early cultivation",
               "dates": "Approximately 570 BCE–550 CE",
               "architecture": "Maize indicators and vegetation changes within the catchment.",
-              "limits": "Age-model and catchment limits; not a universal urban chronology.",
+              "limits": "Pollen records the lake’s catchment.",
               "sources": [
                 "https://doi.org/10.1038/s41467-025-62315-7"
               ]
@@ -3824,7 +3848,7 @@
               "name": "Lake Cormorán: later land use",
               "dates": "Approximately 1500–1900 CE",
               "architecture": "Renewed cultivation and disturbance after a long local interval.",
-              "limits": "No ethnic label or colonial consent inferred from pollen.",
+              "limits": "The sediments track local vegetation and cultivation.",
               "sources": [
                 "https://doi.org/10.1038/s41467-025-62315-7"
               ]
@@ -3832,13 +3856,13 @@
           ]
         },
         {
-          "heading": "Keeping the wider world present",
+          "heading": "The farms around the settlements",
           "paragraphs": [
             {
-              "text": "Upano’s named centers formed part of a wider Amazonian history of settlement and landscape engineering. Roads and fields connected built places, while environmental evidence records changing land use. The sequence of individual centers and the periods when particular roads were used remain incompletely dated.",
+              "text": "Raised or terraced ground and networks of ditches are visible around some settlements. Their distribution shows how places for living and farming were interwoven in the valley. Excavation can help establish which fields, roads and platforms were in use together.",
               "sources": [
                 "https://doi.org/10.1126/science.adi6317",
-                "https://doi.org/10.1038/s41467-025-62315-7"
+                "https://revistas.patrimoniocultural.gob.ec/ojs/index.php/Strata/article/download/8/33/47#page=2"
               ]
             }
           ],
@@ -3852,7 +3876,7 @@
         },
         {
           "url": "https://puceinvestiga.puce.edu.ec/es/publications/e-letter-concerning-the-consistency-of-the-cultural-sequence-in-s/",
-          "title": "Alden Mauro Yépez et al. — E-letter concerning the consistency of the cultural sequence in the Upano supplement"
+          "title": "Sarmiento, Delgado, Mothes and colleagues — critique of the Upano sequence (2024)"
         },
         {
           "url": "https://doi.org/10.1038/s41467-025-62315-7",
@@ -3861,6 +3885,22 @@
         {
           "url": "https://news.cnrs.fr/articles/ancient-cities-in-the-amazon",
           "title": "CNRS News — Ancient Cities in the Amazon: interview with Stéphen Rostain"
+        },
+        {
+          "title": "UNESCO — San Agustín Archaeological Park",
+          "url": "https://whc.unesco.org/en/list/744/"
+        },
+        {
+          "title": "Rostain and colleagues — fieldwork and LiDAR maps, supporting materials",
+          "url": "https://images.nyr.ruv.is/media/public/documents/science.adi6317_sm.pdf"
+        },
+        {
+          "title": "Sánchez-Polo and Álvarez Litben — Upano LiDAR survey and earlier chronology",
+          "url": "https://revistas.patrimoniocultural.gob.ec/ojs/index.php/Strata/article/download/8/33/47#page=2"
+        },
+        {
+          "title": "Stéphen Rostain — platform excavations and house remains",
+          "url": "https://revistas.patrimoniocultural.gob.ec/ojs/index.php/strata/article/view/7"
         }
       ]
     },
