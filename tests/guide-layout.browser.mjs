@@ -540,6 +540,14 @@ try {
   await page.waitForURL(/#alto-lavapatas$/);
   assert.match(await page.locator("#alto-lavapatas").textContent(), /3300 BCE/);
 
+  await page.goto(url + "sites/sand-canyon.html");
+  const sandCanyonMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await sandCanyonMap.boundingBox()).y < 550);
+  assert.equal(await sandCanyonMap.getByRole("link").count(), 6);
+  await sandCanyonMap.getByRole("link", { name: "D-shaped building", exact: true }).click();
+  await page.waitForURL(/#d-shaped-building$/);
+  assert.match(await page.locator("#d-shaped-building").textContent(), /1260.*1261.*1270/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

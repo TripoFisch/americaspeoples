@@ -82,7 +82,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Prairie Canada: farming, Métis towns and treaties](../../../sites/canada-prairies.html) · live in v0.43.55
 - [x] [Québec and the St. Lawrence](../../../sites/canada-st-lawrence.html) · live in v0.43.56
 - [x] [Salmon Pueblo: two kivas and a changing great house](../../../sites/salmon.html) · live in v0.43.57
-- [ ] [San Agustín](../../../sites/san-agustin.html)
+- [x] [San Agustín: mounds, households and the carved stream](../../../sites/san-agustin.html) · live in v0.43.58
 - [ ] [Sand Canyon Pueblo](../../../sites/sand-canyon.html)
 - [ ] [Tierradentro](../../../sites/tierradentro.html)
 - [ ] [Tiwanaku](../../../sites/tiwanaku.html)

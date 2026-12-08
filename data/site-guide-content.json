@@ -8271,38 +8271,90 @@
     },
     {
       "id": "sand-canyon",
-      "title": "Sand Canyon Pueblo",
-      "intro": "A large thirteenth-century village whose household evidence and terminal history require different readings.",
+      "title": "Sand Canyon Pueblo: village life at the canyon head",
+      "intro": "Pueblo families built a village along both sides of a ravine near the head of Sand Canyon in the mid-1200s. Its spring, enclosing wall, homes and gathering places help explain how people built a community here over a few decades.",
       "sections": [
         {
-          "heading": "Construction and reused wood",
+          "heading": "A village takes shape",
           "paragraphs": [
             {
-              "text": "Crow Canyon’s synthesis dates the main building span to the late 1240s or early 1250s through the late 1270s. Older timbers may be salvaged. The latest sample, 1277vv, is not an exact cutting date, and the movie’s round years do not improve its precision.",
+              "text": "Tree-ring dates put the main building period between the late 1240s or early 1250s and the late 1270s. Builders probably reused some older beams from nearby farmsteads. Early excavators proposed that people built the enclosing wall first as one project. Crow Canyon’s final report finds several construction episodes and suggests that the Great Kiva and two towers may be older than the wall.",
               "sources": [
-                "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions"
+                "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
+                "https://lstage.crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary.php"
               ]
             }
           ],
-          "rows": []
+          "rows": [
+            {
+              "name": "Spring and ravine",
+              "dates": "Mid- to late 1200s village",
+              "architecture": "Building clusters on both sides of a canyon-head drainage.",
+              "limits": "The ravine divided the landscape, with homes on both sides.",
+              "sources": [
+                "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
+                "https://crowcanyon.org/wp-content/uploads/ccac/data/attz7W5B4qgsfJpoB/thirteenth_century_pueblo_aggregation_and_organizational_change_in_southwestern_colorado_huber_edgar_kurt.pdf#page=30"
+              ]
+            },
+            {
+              "name": "Enclosing wall",
+              "dates": "Mostly 1250s or 1260s",
+              "architecture": "Large sections of masonry enclosed much of the village.",
+              "limits": "Walls that meet without interlocking helped establish the building sequence.",
+              "sources": [
+                "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
+                "https://lstage.crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary.php"
+              ]
+            }
+          ]
         },
         {
-          "heading": "A lived village",
+          "heading": "Homes and gathering places",
           "paragraphs": [
             {
-              "text": "Residential suites, refuse deposits, and shared structures reveal domestic and ceremonial activity within Sand Canyon Pueblo. Its great kiva was one communal space within an inhabited village, alongside rooms where households lived and worked.",
+              "text": "Crow Canyon mapped roughly 420 rooms and 90 kivas. Household compounds stood on both sides of the ravine, where refuse deposits record everyday work and meals. The west side also held two public buildings. In the D-shaped block, a broad doorway faced the plaza, and later occupants narrowed it and sealed other doors as the building took on more residential uses.",
               "sources": [
-                "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions"
+                "https://lstage.crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary.php",
+                "https://lstage.crowcanyon.org/ResearchReports/dbw/dbw_overview/5MT765"
               ]
             }
           ],
-          "rows": []
+          "rows": [
+            {
+              "name": "Great Kiva 800",
+              "dates": "Possibly among the earliest village buildings",
+              "architecture": "Masonry bench, floor pillars, vault and surrounding rooms.",
+              "limits": "Built before adjacent rooms.",
+              "sources": [
+                "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
+                "https://lstage.crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary.php"
+              ]
+            },
+            {
+              "name": "D-shaped building",
+              "dates": "About 1260–1261; second kiva about 1270",
+              "architecture": "Two kivas, curved perimeter rooms and an entrance toward the plaza.",
+              "limits": "The exact role of the building changed over time.",
+              "sources": [
+                "https://lstage.crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary.php"
+              ]
+            },
+            {
+              "name": "Block 1200 homes",
+              "dates": "Mid- to late 1200s village",
+              "architecture": "Household rooms, a tower and Kiva 1206 on the east side.",
+              "limits": "Hearths help identify places used for warmth and cooking.",
+              "sources": [
+                "https://lstage.crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary.php"
+              ]
+            }
+          ]
         },
         {
-          "heading": "The terminal evidence",
+          "heading": "The village’s last years",
           "paragraphs": [
             {
-              "text": "Violent deaths and the conditions of final deposits affect how excavators interpret the village’s ending. Neither attacker identity nor a single regional cause follows from that evidence. Movement and continuing Pueblo histories appear in the regional guide as separate questions.",
+              "text": "The latest surviving ring on a timber is from 1277. The outer wood is incomplete, so the tree’s cutting year is unknown. Several people whose remains were found in the village’s final deposits died violently. Crow Canyon interprets this as evidence of an attack near the end of occupation. The report also describes food stress and the departure of families in the final years.",
               "sources": [
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
                 "https://www.nps.gov/subjects/swscience/ancestral-puebloan.htm"
@@ -8328,6 +8380,18 @@
         {
           "url": "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_faunalremains",
           "title": "Crow Canyon — Sand Canyon Pueblo: Faunal Remains"
+        },
+        {
+          "title": "Crow Canyon — Sand Canyon Pueblo excavation summaries and building sequence",
+          "url": "https://lstage.crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary.php"
+        },
+        {
+          "title": "Crow Canyon archive — Sand Canyon Pueblo plan, Figure 1.3",
+          "url": "https://crowcanyon.org/wp-content/uploads/ccac/data/attz7W5B4qgsfJpoB/thirteenth_century_pueblo_aggregation_and_organizational_change_in_southwestern_colorado_huber_edgar_kurt.pdf#page=30"
+        },
+        {
+          "title": "Crow Canyon — Sand Canyon Pueblo site overview and architecture",
+          "url": "https://lstage.crowcanyon.org/ResearchReports/dbw/dbw_overview/5MT765"
         }
       ]
     },
