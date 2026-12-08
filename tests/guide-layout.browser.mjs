@@ -436,6 +436,14 @@ try {
   await page.waitForURL(/#section-1$/);
   assert.match(await page.locator("#section-1").textContent(), /993.*1021/s);
 
+  await page.goto(url + "sites/northern-lesser-antilles.html");
+  const leewardMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await leewardMap.boundingBox()).y < 550);
+  assert.equal(await leewardMap.getByRole("link").count(), 4);
+  await leewardMap.getByRole("link", { name: "English Harbour" }).click();
+  await page.waitForURL(/#place-english-harbour$/);
+  assert.match(await page.locator("#place-english-harbour").textContent(), /1725.*St. Helena/s);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

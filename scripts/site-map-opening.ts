@@ -723,6 +723,31 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://pamunkey.org/node/10',label:'Pamunkey history of the pottery school ↗'},
     ],
   },
+  'northern-lesser-antilles': {
+    title: 'Four landmarks across the Leeward Islands',
+    terrainAlt: 'Relief map of Saint Kitts, Nevis, Antigua, Montserrat and Guadeloupe across the northeastern Caribbean',
+    caption: 'The map locates two excavated Indigenous settlements and two later British military sites. Select a marker to read about the evidence and its date.',
+    labels: [
+      {name:'Northeastern Caribbean',coordinates:[-62.13,16.4]},
+      {name:'Atlantic Ocean',coordinates:[-61.46,17.34]},
+    ],
+    groups: [
+      {heading:'Indigenous coastal settlements',tone:'green',places:[
+        {id:'trants',name:'Trants',record:'cov15-northern-lesser-antilles-trants-ceramics',section:4,row:'Trants, Montserrat'},
+        {id:'anse-gourde',name:'Anse à la Gourde',record:'cov15-northern-lesser-antilles-anse-gourde-village',section:4,row:'Anse à la Gourde, Guadeloupe'},
+      ]},
+      {heading:'Fortress and naval dockyard',tone:'rust',places:[
+        {id:'brimstone',name:'Brimstone Hill',record:'cov15-northern-lesser-antilles-brimstone-hill',section:4,row:'Brimstone Hill, Saint Kitts'},
+        {id:'english-harbour',name:'English Harbour',record:'cov15-northern-lesser-antilles-english-harbour-works',section:4,row:'English Harbour, Antigua'},
+      ]},
+    ],
+    links: [
+      {href:'#section-0',label:'Upper Blakes and Trants'},
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://whc.unesco.org/document/152804',label:'English Harbour site plans and chronology ↗'},
+      {href:'southern-lesser-antilles.html',label:'Explore the southern Lesser Antilles ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

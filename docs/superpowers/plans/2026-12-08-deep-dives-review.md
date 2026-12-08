@@ -69,7 +69,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Iliuliuk and Unalaska](../../../sites/unalaska-village.html) · live in v0.43.42
 - [x] [Indigenous communities of Costa Rica and Panama](../../../sites/lower-central-america.html) · live in v0.43.43
 - [x] [Indigenous towns of the Virginia Tidewater](../../../sites/southeast-tidewater.html) · live in v0.43.44
-- [ ] [L'Anse aux Meadows and the Norse North Atlantic](../../../sites/lanse-aux-meadows.html)
+- [x] [L’Anse aux Meadows and the Norse North Atlantic](../../../sites/lanse-aux-meadows.html) · live in v0.43.45
 - [ ] [Leeward islands of the northern Lesser Antilles](../../../sites/northern-lesser-antilles.html)
 - [ ] [Lowry Pueblo](../../../sites/lowry.html)
 - [ ] [Marshes and homelands of northwestern Nevada](../../../sites/northwestern-nevada.html)

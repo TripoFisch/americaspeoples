@@ -15415,15 +15415,40 @@
     {
       "id": "northern-lesser-antilles",
       "title": "Leeward islands of the northern Lesser Antilles",
-      "intro": "Early ceramic-age sites and coastal settlements predate the forts and naval works built with enslaved labor.",
+      "intro": "Trace Indigenous settlements on Montserrat and Guadeloupe, then explore the fortress and naval dockyard that enslaved Africans built and worked on Saint Kitts and Antigua.",
       "sections": [
         {
-          "heading": "Early ceramic sites",
+          "heading": "Upper Blakes and Trants on Montserrat",
           "paragraphs": [
             {
-              "text": "Montserrat’s Trants site provides a local reference for early pottery-using communities. Toolmaking evidence elsewhere on Montserrat may be older, though the surface material does not carry the same dating confidence. In Guadeloupe, excavation at Anse à la Gourde recovered building traces and domestic material in a much longer ceramic sequence. The island chain links very different sites, so ceramic similarities can support a question about contact without establishing an exact voyage.",
+              "text": "Tools from Upper Blakes first suggested an early occupation. Later excavators dated charcoal from a toolmaking area to 2880–2625 BCE, strengthening that interpretation. At coastal Trants, radiocarbon dates around 500 BCE place the village among the earliest sites with Saladoid pottery in the eastern Caribbean.",
               "sources": [
                 "https://sites.brown.edu/archaeology/fieldwork/montserrat/montserrats-archaeological-resources/",
+                "https://ufdcimages.uflib.ufl.edu/AA/00/06/19/61/01085/9_Cherry%20and%20Ryzewski.pdf#page=8"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Who built Brimstone Hill Fortress",
+          "paragraphs": [
+            {
+              "text": "British forces first placed cannon on Brimstone Hill in 1690. Construction continued in stages through the 1790s, with a more intensive period after 1782. The fortress depended on enslaved Africans, and excavations also document free Africans within the military community.",
+              "sources": [
+                "https://whc.unesco.org/en/list/910/",
+                "https://brimstonehillfortress.org/statement-of-significance"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Anse à la Gourde on a reef-sheltered bay",
+          "paragraphs": [
+            {
+              "text": "On Guadeloupe’s Grande-Terre, people lived behind coastal dunes on a narrow peninsula. Excavations found house traces and objects spanning about 400–1400 CE. The reef-sheltered bay gave access to fishing grounds and nearby islands.",
+              "sources": [
                 "https://www.archaeoconchology.com/wp-content/uploads/2020/05/18-13.pdf"
               ]
             }
@@ -15431,39 +15456,12 @@
           "rows": []
         },
         {
-          "heading": "Forts and labor",
+          "heading": "Work at English Harbour",
           "paragraphs": [
             {
-              "text": "Saint Kitts and Antigua became prominent military and naval centers during struggles over the islands. At Brimstone Hill and English Harbour, permanent works took shape through the skills and coerced labor of enslaved Africans. Their builders are part of the place history. The dated institutions belong alongside the earlier community evidence rather than defining where the history begins.",
+              "text": "The first documented dockyard works date to 1725 at St. Helena. Much of the surviving naval and defensive complex took shape in the late eighteenth and early nineteenth centuries. Enslaved Africans built and worked these facilities, where the British navy sheltered and repaired ships.",
               "sources": [
-                "https://whc.unesco.org/en/list/910/",
                 "https://whc.unesco.org/document/152804"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Anse à la Gourde’s coast",
-          "paragraphs": [
-            {
-              "text": "The scale of Anse à la Gourde’s coastal habitation is visible through excavated traces of domestic structures. Its long sequence combines people’s activities from multiple periods. The earliest ceramic context at Trants and the later structures in Guadeloupe provide a starting point for comparing local pottery, food and house histories, with several centuries of evidence still thin between some islands.",
-              "sources": [
-                "https://www.archaeoconchology.com/wp-content/uploads/2020/05/18-13.pdf",
-                "https://sites.brown.edu/archaeology/fieldwork/montserrat/montserrats-archaeological-resources/"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Working across small islands",
-          "paragraphs": [
-            {
-              "text": "Northern Lesser Antillean islands were close enough to enable frequent crossings, especially among neighboring groups. Similar finds across islands can suggest ties when supported by archaeology, while dated activities at ports and forts tell a later institutional history. At Brimstone Hill, the earliest known British cannon emplacement is one moment in the much longer creation of the fortress.",
-              "sources": [
-                "https://www.archaeoconchology.com/wp-content/uploads/2020/05/18-13.pdf",
-                "https://whc.unesco.org/en/list/910/"
               ]
             }
           ],
@@ -15475,36 +15473,36 @@
           "rows": [
             {
               "name": "Trants, Montserrat",
-              "dates": "500 BCE",
+              "dates": "Around 500 BCE",
               "architecture": "Excavation and radiocarbon evidence place Trants among the earlier Saladoid-associated sites of the eastern Caribbean.",
-              "limits": "Approximate archaeological timeline date; does not establish an exact occupation onset.",
+              "limits": "Approximate age of the early ceramic deposits.",
               "sources": [
                 "https://sites.brown.edu/archaeology/fieldwork/montserrat/montserrats-archaeological-resources/"
               ]
             },
             {
               "name": "Anse à la Gourde, Guadeloupe",
-              "dates": "400–1,400 CE",
+              "dates": "400–1400 CE",
               "architecture": "Excavation along the coast at Anse à la Gourde found habitation structures and material from different periods of settlement.",
-              "limits": "Approximate range of dated and archaeologically assigned contexts.",
+              "limits": "Range of excavated contexts from several phases.",
               "sources": [
                 "https://www.archaeoconchology.com/wp-content/uploads/2020/05/18-13.pdf"
               ]
             },
             {
               "name": "Brimstone Hill, Saint Kitts",
-              "dates": "1,690 CE",
+              "dates": "1690 CE",
               "architecture": "British forces installed a cannon at Brimstone Hill in 1690. The larger fortress took shape in later phases through the labor of enslaved Africans.",
-              "limits": "First documented military use of the hill, when British forces mounted a cannon. The larger surviving fortress developed in later phases.",
+              "limits": "First documented military use, with construction continuing into the 1790s.",
               "sources": [
                 "https://whc.unesco.org/en/list/910/"
               ]
             },
             {
               "name": "English Harbour, Antigua",
-              "dates": "1,725 CE",
-              "architecture": "British works began at English Harbour in 1725 as the navy developed a repair and support base. Enslaved workers supplied essential construction and maritime skills.",
-              "limits": "Documented year of early naval works, distinct from the standing complex’s later construction.",
+              "dates": "1725 CE",
+              "architecture": "The first dockyard works were at St. Helena. Enslaved Africans built and worked naval facilities across English Harbour.",
+              "limits": "Date of the first dockyard works. Most structures visible today were built later.",
               "sources": [
                 "https://whc.unesco.org/document/152804"
               ]
@@ -15519,7 +15517,7 @@
         },
         {
           "url": "https://www.archaeoconchology.com/wp-content/uploads/2020/05/18-13.pdf",
-          "title": "Corinne L. Hofman and Menno L. P. Hoogland — The archaeology of Anse à la Gourde"
+          "title": "André Delpuech, Corinne L. Hofman and Menno L. P. Hoogland — Excavations at Anse à la Gourde"
         },
         {
           "url": "https://whc.unesco.org/en/list/910/",
@@ -15528,6 +15526,14 @@
         {
           "url": "https://whc.unesco.org/document/152804",
           "title": "International Council on Monuments and Sites — Antigua Naval Dockyard and Related Archaeological Sites: Evaluation"
+        },
+        {
+          "title": "John F. Cherry and Krysta Ryzewski — Excavations at Upper Blakes, Montserrat",
+          "url": "https://ufdcimages.uflib.ufl.edu/AA/00/06/19/61/01085/9_Cherry%20and%20Ryzewski.pdf#page=8"
+        },
+        {
+          "title": "Brimstone Hill Fortress National Park Society — Statement of Significance",
+          "url": "https://brimstonehillfortress.org/statement-of-significance"
         }
       ]
     },
