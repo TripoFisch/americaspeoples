@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.71 — December 8, 2026
+
+Adds a dedicated Dikika guide, with a site locator, fossil photograph, chronological evidence and the competing interpretations of the bone marks.
+
 ## 0.43.70 — December 8, 2026
 
 Adds a Chaco-to-San Juan opening map linked to the detailed road surveys and updates the Deep Dives queue.

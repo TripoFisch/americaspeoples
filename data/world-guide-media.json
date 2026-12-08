@@ -3383,6 +3383,24 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gough%27s_Cave%2C_Alladdin%27s_Cave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "dikika-selam-museum-fossil",
+      "guideIds": [
+        "world-dikika-tools"
+      ],
+      "file": "dikika-selam.jpg",
+      "width": 4500,
+      "height": 1530,
+      "sha256": "d002b7b98782ac8a4da51b939d10e82ea5853ba6df847eec401fbaffd7b5cec3",
+      "title": "Selam, the juvenile fossil from a separate Dikika locality",
+      "alt": "The National Museum of Ethiopia display of fossil bones from the Selam skeleton",
+      "caption": "Selam helps place the DIK-55 debate in the wider fossil landscape of Dikika. The marked animal bones discussed in the guide came from a separate locality.",
+      "credit": "Sailko",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resti_di_australopithecus_afarensis_detto_selam%2C_di_tre_anni_circa%2C_da_dikika_%28afar%29%2C_3%2C3_milioni_di_anni_fa.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Resti_di_australopithecus_afarensis_detto_selam%2C_di_tre_anni_circa%2C_da_dikika_%28afar%29%2C_3%2C3_milioni_di_anni_fa.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
     }
   ]
 }

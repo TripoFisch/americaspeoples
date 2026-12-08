@@ -98,7 +98,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Rock art of North America](../../../sites/world-north-america-rock-art.html) · live in v0.43.67
 - [x] [Southern ocean routes: Magellan, Beagle Channel and Cape Horn](../../../sites/southern-ocean-routes.html) · live in v0.43.68
 - [x] [The children of the high Andes](../../../sites/world-andean-summit-children.html) · live in v0.43.69
-- [ ] [Chaco culture and regional connections](../../../sites/chaco-culture.html)
+- [x] [Chaco culture and regional connections](../../../sites/chaco-culture.html) · live in v0.43.70
 - [ ] [Maya cultures and histories](../../../sites/maya-culture.html)
 - [ ] [Moche: Huacas de Moche and a long-lived urban landscape](../../../sites/moche.html)
 - [ ] [Wari: cities, households and the Moquegua enclave](../../../sites/wari.html)

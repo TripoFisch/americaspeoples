@@ -873,6 +873,22 @@
       ]
     },
     {
+      "id": "world-dikika-tools",
+      "atlasIds": [
+        "africa"
+      ],
+      "category": "places",
+      "title": "Dikika: marks on two bones and the earliest tool-use debate",
+      "description": "A locator map, fossil photograph and published specimen figures explain the competing interpretations of animal bones from Ethiopia’s Afar.",
+      "href": "sites/world-dikika-tools.html",
+      "relatedGuideIds": [
+        "world-lucy",
+        "world-lomekwi",
+        "world-nyayanga",
+        "world-gona"
+      ]
+    },
+    {
       "id": "world-origin-stories-compendium",
       "atlasIds": [
         "africa",

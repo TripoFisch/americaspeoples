@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "guides": [
+    {
+      "schemaVersion": 1,
+      "id": "world-dikika-tools",
+      "atlasIds": [
+        "africa"
+      ],
+      "category": "places",
+      "title": "Dikika: marks on two bones and the earliest tool-use debate",
+      "description": "A locator map, fossil photograph and published specimen figures explain the competing interpretations of animal bones from Ethiopia’s Afar.",
+      "intro": "Two animal bones from Dikika bear grooves that one team interpreted as stone-tool marks more than 3.39 million years old. Other researchers argued that trampling could have made similar grooves. See the find area, the specimens and the evidence behind both readings.",
+      "scope": "Dikika and neighboring Hadar in the Afar, with links to the early excavated tools at Gona, Lomekwi and Nyayanga.",
+      "map": {
+        "bounds": [
+          40.44,
+          10.98,
+          40.77,
+          11.26
+        ],
+        "scope": "The map shows the public Dikika research area south of the Awash and Hadar to its north. Markers locate research areas at this scale.",
+        "points": [
+          {
+            "id": "dikika",
+            "label": "Dikika research area",
+            "coordinates": [
+              40.62,
+              11.08
+            ],
+            "date": "Deposits about 3.42–3.24 Ma",
+            "description": "Two marked animal bones came from locality DIK-55. A separate Dikika locality yielded the juvenile skeleton known as Selam.",
+            "sources": [
+              "https://www.nature.com/articles/nature09248",
+              "https://www.nature.com/articles/nature05047",
+              "https://www.nature.com/articles/nature05048"
+            ]
+          },
+          {
+            "id": "hadar",
+            "label": "Hadar research area",
+            "coordinates": [
+              40.61,
+              11.15
+            ],
+            "date": "Pliocene deposits",
+            "description": "The Hadar Formation includes the Sidi Hakoma Member used to reconstruct the context at Dikika.",
+            "sources": [
+              "https://www.nature.com/articles/nature09248",
+              "https://www.nature.com/articles/nature05048"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "The two bones from DIK-55",
+          "paragraphs": [
+            {
+              "text": "The team reported a rib from a large hoofed animal and a shaft fragment from a smaller animal’s long bone. The specimens were found on the surface. Researchers used the nearby outcrops and preservation of the bones to assign them to the Sidi Hakoma Member of the Hadar Formation.",
+              "sources": [
+                "https://www.nature.com/articles/nature09248",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC3000273/"
+              ]
+            },
+            {
+              "text": "The authors examined the grooves with low-power and environmental scanning electron microscopy. They identified features they interpreted as cuts from removing flesh and impacts associated with breaking bone. The assemblage did not include recovered stone tools.",
+              "sources": [
+                "https://www.nature.com/articles/nature09248"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What was dated",
+          "paragraphs": [
+            {
+              "text": "Argon dating of volcanic ash layers gave a geological bracket of about 3.42–3.24 million years for the member. McPherron and colleagues used the stratigraphic position they assigned to the bones to argue that the specimens were older than 3.39 million years. The date comes from the surrounding sequence and the inferred position of the find.",
+              "sources": [
+                "https://www.nature.com/articles/nature09248",
+                "https://www.nature.com/articles/nature05048"
+              ]
+            }
+          ],
+          "columns": [
+            "Evidence",
+            "How it constrains the date",
+            "Published result"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Volcanic ash layers",
+                "Argon dating brackets the Sidi Hakoma Member.",
+                "About 3.42–3.24 million years."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/nature09248"
+              ]
+            },
+            {
+              "cells": [
+                "DIK-55 animal bone fragments",
+                "The original team inferred their source layer from the outcrop and the bones.",
+                "Older than roughly 3.39 million years in the original interpretation."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/nature09248",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC3000273/"
+              ]
+            },
+            {
+              "cells": [
+                "Selam, DIK-1-1",
+                "A juvenile skeleton from a separate fossil locality.",
+                "About 3.3 million years old."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/nature05047",
+                "https://www.nature.com/articles/nature05048"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Why the marks are disputed",
+          "paragraphs": [
+            {
+              "text": "Domínguez-Rodrigo and colleagues found that experimental trampling could produce grooves with shapes and internal scratches similar to several marks at Dikika. They questioned whether surface preservation and the sandy context allowed a confident identification of butchery.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC3000273/"
+              ]
+            },
+            {
+              "text": "Thompson and colleagues later compared the marks with damage on other fossils from Dikika. They found that these grooves were unusual in that broader sample and argued that trampling alone was a less likely explanation. The disagreement concerns how the grooves formed and the confidence with which surface finds can be placed in their original deposits.",
+              "sources": [
+                "https://www.sciencedirect.com/science/article/pii/S0047248415001657",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC3000273/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Selam and the nearby evidence",
+          "paragraphs": [
+            {
+              "text": "Selam was a young Australopithecus afarensis whose partial skeleton was found at another Dikika locality. The photograph above shows the fossil display at the National Museum of Ethiopia. The child’s skeleton and the DIK-55 animal bones answer separate questions.",
+              "sources": [
+                "https://www.nature.com/articles/nature05047",
+                "https://www.nature.com/articles/nature05048"
+              ]
+            },
+            {
+              "text": "At Gona, excavations later in the region’s archaeological record recovered flaked stone from dated layers. The find contexts at Gona, Lomekwi and Nyayanga make it possible to compare actual tools with the traces proposed at Dikika.",
+              "sources": [
+                "https://www.sciencedirect.com/science/article/abs/pii/S0047248403000939",
+                "https://www.nature.com/articles/nature09248"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "McPherron and colleagues — original interpretation and stratigraphic figures (2010)",
+          "url": "https://www.nature.com/articles/nature09248"
+        },
+        {
+          "title": "Domínguez-Rodrigo and colleagues — experimental trampling critique (2010)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3000273/"
+        },
+        {
+          "title": "Thompson and colleagues — fossil damage across the Dikika deposits (2015)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0047248415001657"
+        },
+        {
+          "title": "Alemseged and colleagues — Selam, a juvenile skeleton from Dikika (2006)",
+          "url": "https://www.nature.com/articles/nature05047"
+        },
+        {
+          "title": "Wynn and colleagues — the geology of Selam’s find area (2006)",
+          "url": "https://www.nature.com/articles/nature05048"
+        },
+        {
+          "title": "Semaw and colleagues — excavation of early tools at Gona (2003)",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047248403000939"
+        }
+      ],
+      "relatedGuideIds": [
+        "world-lucy",
+        "world-lomekwi",
+        "world-nyayanga",
+        "world-gona"
+      ],
+      "referenceMaps": [
+        {
+          "title": "DIK-55 locality map and deposit sequence",
+          "url": "https://www.nature.com/articles/nature09248/figures/1",
+          "description": "The field paper shows where the surface finds were recorded in relation to the dated outcrops."
+        },
+        {
+          "title": "The animal rib and its grooves",
+          "url": "https://www.nature.com/articles/nature09248/figures/2",
+          "description": "The original specimen photographs and microscopy support the authors’ reading of the marks."
+        },
+        {
+          "title": "Experimental and fossil marks side by side",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3000273/#F1",
+          "description": "The published critique compares groove shapes and internal scratches."
+        }
+      ],
+      "exploreBounds": {
+        "from": -3420000,
+        "to": -3240000
+      }
+    }
+  ]
+}

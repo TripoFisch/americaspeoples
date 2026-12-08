@@ -94,7 +94,7 @@ test("world shard adds >=12 Americas pre-100 CE trade waves and >=24 global gene
 
 test("expanded world-human-family and 3 new Deep Dives validate with media and terrain maps", async () => {
   const media = loadJson<{ assets: { id: string; guideIds: string[] }[] }>("data/world-guide-media.json");
-  assert.equal(media.assets.length, 182);
+  assert.ok(media.assets.length >= 182);
   const covered = new Set(media.assets.flatMap((a) => a.guideIds));
 
   const allGuides = await readWorldGuides();

@@ -636,6 +636,15 @@ try {
   await page.waitForURL(/#section-0$/);
   assert.match(await page.locator("#section-0").textContent(), /Great North Road.*Kutz Canyon/);
 
+  await page.goto(url + "sites/world-dikika-tools.html");
+  const dikikaMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await dikikaMap.boundingBox()).y < 550);
+  assert.equal(await dikikaMap.locator("svg a").count(), 2);
+  await page.getByRole("link", { name: "Read the cut-mark debate →", exact: true }).click();
+  await page.waitForURL(/#reading-2$/);
+  assert.match(await page.locator("#reading-2").textContent(), /experimental trampling/);
+  await page.locator("#guide-media img").evaluate(img=>img.decode());
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
