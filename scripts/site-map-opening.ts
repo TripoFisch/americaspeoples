@@ -748,6 +748,34 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'southern-lesser-antilles.html',label:'Explore the southern Lesser Antilles ↗'},
     ],
   },
+  'northwestern-nevada': {
+    title: 'Wetlands and Northern Paiute homelands',
+    terrainAlt: 'Relief map of northwestern Nevada showing Pyramid Lake, the Humboldt Sink and the Carson River valley',
+    caption: 'Lovelock Cave overlooks the Humboldt Sink. Farther west, the map follows Pyramid Lake and the Truckee River; to the south it locates Fort Churchill and the Stewart Indian School.',
+    horizontalCrop: [.09,.89],
+    verticalCrop: [.05,.96],
+    labels: [
+      {name:'Humboldt Sink',coordinates:[-118.60,39.78]},
+      {name:'Truckee River',coordinates:[-119.78,39.65]},
+      {name:'Carson River',coordinates:[-118.87,39.26]},
+    ],
+    groups: [
+      {heading:'Marshes and homeland',tone:'green',places:[
+        {id:'lovelock-cave',name:'Lovelock Cave',record:'cov15-northwestern-nevada-lovelock-decoy',section:4,row:'Lovelock Cave'},
+        {id:'pyramid-lake',name:'Pyramid Lake',record:'cov15-northwestern-nevada-pyramid-conflict',section:4,row:'Pyramid Lake'},
+      ]},
+      {heading:'Schools and fort',tone:'rust',places:[
+        {id:'winnemucca-school',name:'Sarah Winnemucca’s school area',record:'cov15-northwestern-nevada-winnemucca-school',section:4,row:'Lovelock (Sarah Winnemucca school area)'},
+        {id:'fort-churchill',name:'Fort Churchill',record:'cov15-northwestern-nevada-fort-churchill',section:4,row:'Fort Churchill'},
+        {id:'stewart',name:'Stewart Indian School',record:'cov15-northwestern-nevada-stewart-school',section:4,row:'Stewart Indian School (Carson City)'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://americanindian.si.edu/exhibitions/infinityofnations/california-greatbasin/134512.html',label:'See the Lovelock duck decoys ↗'},
+      {href:'https://stewartindianschool.com/podcasts/',label:'Hear from Stewart alumni ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

@@ -15296,28 +15296,42 @@
     {
       "id": "northwestern-nevada",
       "title": "Marshes and homelands of northwestern Nevada",
-      "intro": "The western Great Basin’s wetlands supported skilled work. Later sources follow Northern Paiute resistance and educational initiatives alongside military and federal institutions.",
+      "intro": "Wetlands around the Humboldt Sink sustained fishing, hunting and tule weaving. The map also follows Northern Paiute histories at Pyramid Lake and Lovelock and the opening of the federal boarding school at Stewart.",
       "sections": [
         {
-          "heading": "Wetland tools at Lovelock",
+          "heading": "Tule decoys at Lovelock Cave",
           "paragraphs": [
             {
-              "text": "Wetlands around the Humboldt Sink and Carson Desert supplied resources whose distribution shifted as lake levels changed. The crafted duck decoys of Lovelock Cave show how people turned tule into specialized hunting equipment. The survival of such organic materials is unusual, so a cave assemblage gives an especially close view of activities that were more widely distributed than the preserved objects.",
+              "text": "Lovelock Cave preserved duck decoys folded from tule, tied with cordage and in some cases fitted with feathers. The Smithsonian catalogs two examples at 400 BCE to 1 CE and gives a broader approximate range to 100 CE in its exhibition. Lois George-Kane of the Fallon Paiute–Shoshone Tribe describes the craft’s continued use at Stillwater Marsh.",
               "sources": [
-                "https://collections.si.edu/search/results.htm?fq=object_type%3A%22Decoys%22&fq=online_media_type%3A%22Images%22&q=%22probably+Western+Archaic+%28attributed%29%22"
+                "https://collections.si.edu/search/results.htm?fq=object_type%3A%22Decoys%22&fq=online_media_type%3A%22Images%22&q=%22probably+Western+Archaic+%28attributed%29%22",
+                "https://americanindian.si.edu/exhibitions/infinityofnations/california-greatbasin/134512.html"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Encroachment and Paiute leadership",
+          "heading": "Pyramid Lake and Fort Churchill",
           "paragraphs": [
             {
-              "text": "Pyramid Lake is a Northern Paiute homeland. Armed conflict around the lake in 1860 came with growing encroachment. The United States built Fort Churchill elsewhere in the region that year. Near Lovelock, Sarah Winnemucca organized a school for Paiute children. That effort gives a local example of Paiute educational leadership before federal authorities opened the Stewart boarding school south of Carson City.",
+              "text": "Pyramid Lake is home to the Kooyooe Tukadu. The tribe records two battles along the Truckee River near present-day Nixon, on 12 May and 2 June 1860, amid settler encroachment. The US Army established Fort Churchill on the Carson River the following month.",
               "sources": [
                 "https://plpt.nsn.us/pyramid-lake-paiute-tribe-war-memorial/",
                 "https://parks.nv.gov/parks/fort-churchill",
+                "https://www.gutenberg.org/files/57526/57526-h/57526-h.htm",
+                "https://plpt.nsn.us/thpo/"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Sarah Winnemucca’s school near Lovelock",
+          "paragraphs": [
+            {
+              "text": "Sarah Winnemucca organized a school for Paiute children. A contemporary letter published by Elizabeth Palmer Peabody describes a visit to the school in February 1886. The correspondence records the school in operation at that date.",
+              "sources": [
                 "https://www.gutenberg.org/files/57526/57526-h/57526-h.htm"
               ]
             }
@@ -15325,25 +15339,15 @@
           "rows": []
         },
         {
-          "heading": "Two different school histories",
+          "heading": "Stewart Indian School",
           "paragraphs": [
             {
-              "text": "Sarah Winnemucca’s school near Lovelock and the Stewart boarding school came from different authorities and approaches to education. A letter published by Elizabeth Peabody records the local initiative in the 1880s. State historic inventories document a federal boarding institution south of Carson City in 1890. The two records have different dates, locations and institutional histories, even where their students came from some of the same regional communities.",
+              "text": "The federal boarding school near Carson City began regular classes on 17 December 1890. Its first 37 students came from Washoe, Paiute and Western Shoshone communities. The Stewart Cultural Center and Museum records alumni experiences of a school that removed children from their families and communities.",
               "sources": [
-                "https://www.gutenberg.org/files/57526/57526-h/57526-h.htm",
-                "https://publicworks.nv.gov/uploadedFiles/publicworksnvgov/content/Documents/03_Historic_Resources_Inventory_1982_Page_141.pdf"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Cave deposits and the life of a place",
-          "paragraphs": [
-            {
-              "text": "An object’s survival can produce a spectacular but partial record. A duck decoy gives both a date and a specific example of craft knowledge. The location where it was deposited is only one place within a much larger wetland economy. Nearby communities and sheltered sites have their own timelines, while nineteenth-century records involve a different historical source base.",
-              "sources": [
-                "https://collections.si.edu/search/results.htm?fq=object_type%3A%22Decoys%22&fq=online_media_type%3A%22Images%22&q=%22probably+Western+Archaic+%28attributed%29%22"
+                "https://publicworks.nv.gov/uploadedFiles/publicworksnvgov/content/Documents/03_Historic_Resources_Inventory_1982_Page_141.pdf",
+                "https://stewartindianschool.com/wp-content/uploads/2021/10/The_Nevada_American_Vol._1_No._1_November_15_1913_Carson_Indian_Training_School_United_States_Indian_School_Stewart_Nevada.pdf#page=2",
+                "https://stewartindianschool.com/podcasts/",
+                "https://stewartindianschool.com/history/"
               ]
             }
           ],
@@ -15357,23 +15361,24 @@
               "name": "Lovelock Cave",
               "dates": "400 BCE to 1 CE",
               "architecture": "The Smithsonian holds a Lovelock Cave decoy. Its shaping and material illustrate how Great Basin people used a wetland plant to make hunting equipment.",
-              "limits": "Museum age bracket for this object.",
+              "limits": "Catalog date for the decoy. The Smithsonian exhibition uses a broader date range.",
               "sources": [
-                "https://collections.si.edu/search/results.htm?fq=object_type%3A%22Decoys%22&fq=online_media_type%3A%22Images%22&q=%22probably+Western+Archaic+%28attributed%29%22"
+                "https://collections.si.edu/search/results.htm?fq=object_type%3A%22Decoys%22&fq=online_media_type%3A%22Images%22&q=%22probably+Western+Archaic+%28attributed%29%22",
+                "https://americanindian.si.edu/exhibitions/infinityofnations/california-greatbasin/134512.html"
               ]
             },
             {
               "name": "Pyramid Lake",
-              "dates": "1,860 CE",
+              "dates": "12 May and 2 June 1860",
               "architecture": "Northern Paiute and settlers fought around Pyramid Lake in 1860 amid encroachment and violence.",
-              "limits": "Documented year of conflict.",
+              "limits": "Dates of the two battles recorded by the tribe.",
               "sources": [
                 "https://plpt.nsn.us/pyramid-lake-paiute-tribe-war-memorial/"
               ]
             },
             {
               "name": "Fort Churchill",
-              "dates": "1,860 CE",
+              "dates": "July 1860",
               "architecture": "The Army constructed Fort Churchill to protect settlers and emigrant routes and to guard communication lines.",
               "limits": "Documented construction year.",
               "sources": [
@@ -15382,20 +15387,21 @@
             },
             {
               "name": "Lovelock (Sarah Winnemucca school area)",
-              "dates": "1,886 CE",
+              "dates": "February 1886",
               "architecture": "Sarah Winnemucca organized a school for Paiute children. Her ally Elizabeth Palmer Peabody documented the school in 1886.",
-              "limits": "Year covered in the school report and correspondence.",
+              "limits": "Date of a letter describing a visit to the school.",
               "sources": [
                 "https://www.gutenberg.org/files/57526/57526-h/57526-h.htm"
               ]
             },
             {
               "name": "Stewart Indian School (Carson City)",
-              "dates": "1,890 CE",
+              "dates": "17 December 1890",
               "architecture": "The federal boarding school near Carson City opened for Native children in December 1890.",
-              "limits": "Documented opening date.",
+              "limits": "Beginning of regular classes recorded in the school’s 1913 newspaper.",
               "sources": [
-                "https://publicworks.nv.gov/uploadedFiles/publicworksnvgov/content/Documents/03_Historic_Resources_Inventory_1982_Page_141.pdf"
+                "https://publicworks.nv.gov/uploadedFiles/publicworksnvgov/content/Documents/03_Historic_Resources_Inventory_1982_Page_141.pdf",
+                "https://stewartindianschool.com/wp-content/uploads/2021/10/The_Nevada_American_Vol._1_No._1_November_15_1913_Carson_Indian_Training_School_United_States_Indian_School_Stewart_Nevada.pdf#page=2"
               ]
             }
           ]
@@ -15421,6 +15427,26 @@
         {
           "url": "https://publicworks.nv.gov/uploadedFiles/publicworksnvgov/content/Documents/03_Historic_Resources_Inventory_1982_Page_141.pdf",
           "title": "Nevada State Public Works — Historic Resources Inventory: Stewart Indian School"
+        },
+        {
+          "title": "National Museum of the American Indian — Duck decoys and the Stillwater tradition",
+          "url": "https://americanindian.si.edu/exhibitions/infinityofnations/california-greatbasin/134512.html"
+        },
+        {
+          "title": "Pyramid Lake Paiute Tribe — Tribal Historic Preservation Office",
+          "url": "https://plpt.nsn.us/thpo/"
+        },
+        {
+          "title": "Carson Indian Training School students — The Nevada American, 1913 school history",
+          "url": "https://stewartindianschool.com/wp-content/uploads/2021/10/The_Nevada_American_Vol._1_No._1_November_15_1913_Carson_Indian_Training_School_United_States_Indian_School_Stewart_Nevada.pdf#page=2"
+        },
+        {
+          "title": "Stewart Indian School Cultural Center and Museum — Alumni accounts",
+          "url": "https://stewartindianschool.com/podcasts/"
+        },
+        {
+          "title": "Stewart Indian School Cultural Center and Museum — School history",
+          "url": "https://stewartindianschool.com/history/"
         }
       ]
     },

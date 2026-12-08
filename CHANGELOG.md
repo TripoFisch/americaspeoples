@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.48 — December 8, 2026
+
+Adds a five-place map of northwestern Nevada with tighter evidence for the Lovelock decoys and the histories of both schools.
+
 ## 0.43.47 — December 8, 2026
 
 Adds a plan of Lowry Pueblo with links to the Great House, Kiva B and Great Kiva, and clarifies differences between published structural counts.

@@ -452,6 +452,14 @@ try {
   await page.waitForURL(/#great-kiva$/);
   assert.match(await page.locator("#great-kiva").textContent(), /1086.*1160–1170/s);
 
+  await page.goto(url + "sites/northwestern-nevada.html");
+  const nevadaMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await nevadaMap.boundingBox()).y < 550);
+  assert.equal(await nevadaMap.getByRole("link").count(), 5);
+  await nevadaMap.getByRole("link", { name: "Stewart Indian School" }).click();
+  await page.waitForURL(/#place-stewart$/);
+  assert.match(await page.locator("#place-stewart").textContent(), /17 December 1890/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
