@@ -805,6 +805,42 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.cdatribe-nsn.gov/public-works/wp-content/uploads/sites/16/2020/03/Final_Approved_Version_of_the_CDA_Res_Tourism_Plan.pdf#page=15',label:'Coeur d’Alene Tribe’s Cataldo account ↗'},
     ],
   },
+  'canada-northwest': {
+    title: 'Yukon and Mackenzie River places',
+    terrainAlt: 'Relief map from the Yukon River in the west to the Mackenzie River and Great Slave Lake, with the Beaufort Sea to the north',
+    caption: 'The map links places where evidence survives for hunting, trade, displacement and Treaty 11. The ice-patch dart is located only at the scale of southern Yukon. Nearby pins are spaced so each can be selected.',
+    horizontalCrop: [.16,.89],
+    verticalCrop: [.035,.96],
+    labels: [
+      {name:'Beaufort Sea',coordinates:[-139.5,69.8]},
+      {name:'Yukon River',coordinates:[-141.2,63.0]},
+      {name:'Mackenzie River',coordinates:[-126.0,64.6]},
+      {name:'Great Slave Lake',coordinates:[-113,62.1]},
+    ],
+    groups: [
+      {heading:'Ancient evidence',tone:'green',places:[
+        {id:'bluefish',name:'Bluefish Caves region',coordinates:[-140.2,67.2],section:0,row:null},
+        {id:'dart',name:'Southern Yukon dart region',record:'canada-yukon-composite-dart',section:0,row:null,offset:[-23,14]},
+      ]},
+      {heading:'Trade and Klondike displacement',tone:'rust',places:[
+        {id:'reliance',name:'Fort Reliance',record:'canada-reliance-post-1874',section:2,row:null,offset:[-18,-15]},
+        {id:'moosehide',name:'Moosehide Village',record:'canada-moosehide-move-1897',section:2,row:null,offset:[18,4]},
+        {id:'selkirk',name:'Fort Selkirk',record:'canada-selkirk-1852',section:1,row:null,offset:[12,4]},
+        {id:'mcpherson',name:'Teetł’it zheh / Fort McPherson',record:'canada-mcpherson-post-1840',section:1,row:null},
+      ]},
+      {heading:'Northern communities and Treaty 11',tone:'blue',places:[
+        {id:'chooutla',name:'Chooutla residential school',record:'canada-chooutla-1911',section:3,row:null,offset:[20,-12]},
+        {id:'aklavik',name:'Aktlarvik / Aklavik',record:'canada-aklavik-1912',section:3,row:null},
+        {id:'fort-providence',name:'Fort Providence',record:'canada-fort-providence-treaty11',section:3,row:null},
+        {id:'tuktut',name:'Tuktut Nogait',record:'north-tuktut',href:'canada-arctic.html'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://www.cirnac.gc.ca/eng/1100100028916/1581294101357',label:'Read Treaty 11 ↗'},
+      {href:'https://trondek-klondike.com/index.php/project/jejik-dha-denezhu-kekit-moosehide-village/',label:'Moosehide history from Tr’ondëk-Klondike ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

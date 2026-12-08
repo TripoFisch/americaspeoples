@@ -476,6 +476,14 @@ try {
   await page.waitForURL(/#place-weippe$/);
   assert.match(await page.locator("#place-weippe").textContent(), /20 September 1805/);
 
+  await page.goto(url + "sites/canada-northwest.html");
+  const northwestMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await northwestMap.boundingBox()).y < 550);
+  assert.equal(await northwestMap.getByRole("link").count(), 10);
+  await northwestMap.getByRole("link", { name: "Fort Providence" }).click();
+  await page.waitForURL(/#section-3$/);
+  assert.match(await page.locator("#section-3").textContent(), /27 June 1921.*peace and friendship/s);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

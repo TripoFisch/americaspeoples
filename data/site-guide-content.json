@@ -11367,21 +11367,21 @@
     },
     {
       "id": "canada-northwest",
-      "title": "Northwest Canada: tools, trade and changing authority",
-      "intro": "Ancient hunting technology, northern exchange, Klondike displacement and treaty encounters.",
+      "title": "Northwest Canada: Yukon and Mackenzie River places",
+      "intro": "Follow a hunting dart preserved in southern Yukon ice, Gwich’in trade on the Peel River, and the Tr’ondëk Hwëch’in move to Moosehide. Farther east, Fort Providence opens the Treaty 11 chapter.",
       "sections": [
         {
-          "heading": "Northern technology and the limits of early evidence",
+          "heading": "A disputed bone and a dart preserved in ice",
           "paragraphs": [
             {
-              "text": "The Yukon’s deep history begins here with two very different kinds of preserved evidence. Bluefish Cave II holds a dated horse mandible whose surface marks have been argued to show human butchering during the last glacial maximum. The human interpretation remains debated because natural processes can also mark bone and the archaeological context matters. Farther south, ice preserved a composite hunting dart with wooden shaft sections, sinew, a stone point and feathers. These objects belong to different times and questions; neither should become a claim that one camp remained occupied throughout the intervening millennia.",
+              "text": "At Bluefish Cave II, a horse jawbone dates to about 24,000 years ago. Bourgeon and colleagues interpret grooves on the jaw as butchery marks. A later experiment found that falling limestone was unlikely to make the same marks. The marks’ origin and the evidence for human activity at that date remain debated.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0169486",
-                "https://yukon.ca/sites/default/files/2025-09/tc-heritage-conversations-volume-2.pdf"
+                "https://www.sciencedirect.com/science/article/pii/S0305440323001401"
               ]
             },
             {
-              "text": "The southern Yukon dart has a published calibrated date of 6131–5995 years before 1950. Chemical work identified beaver castoreum on the artifact, adding a material that usually leaves little trace in stone-tool histories. Its construction brings together knowledge of wood, animals, attachment and flight. The location is deliberately shown only at a broad southern-Yukon scale, within Kwanlin Dün and Carcross/Tagish homelands. Protecting the findspot does not prevent telling the technological story, and identifying the residue does not establish a single purpose for its use.",
+              "text": "Farther south, a dart preserved in ice dates to 6131–5995 calibrated years before 1950. Wood, sinew, a stone point and feathers make up the dart. Chemical analysis identified beaver castoreum on it. What the residue was used for remains open.",
               "sources": [
                 "https://doi.org/10.1016/j.jasrep.2021.102949",
                 "https://yukon.ca/sites/default/files/2025-09/tc-heritage-conversations-volume-2.pdf"
@@ -11391,36 +11391,37 @@
           "rows": []
         },
         {
-          "heading": "Trade along rivers and across mountains",
+          "heading": "Trade along the Peel, Yukon and Pelly",
           "paragraphs": [
             {
-              "text": "At Teetł’it zheh / Fort McPherson, a Hudson’s Bay Company post opened in 1840 to trade with Gwich’in and Inuvialuit. The post moved about six kilometres in 1848, so its founding and the later community’s position must be distinguished. The Peel River connected this enterprise to established northern movement and exchange. The Gwich’in Social & Cultural Institute places the town within Teetł’it Gwich’in history, rather than treating the company’s arrival as the beginning of local life. The company established a new institution within an older homeland.",
+              "text": "The Hudson’s Bay Company opened a post in Teetł’it Gwich’in country in 1840, where it traded with Gwich’in and Inuvialuit. The post moved about six kilometres in 1848 to what is now Teetł’it zheh, or Fort McPherson.",
               "sources": [
                 "https://gwichin.ca/node/205",
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?i=68814&id=324"
               ]
             },
             {
-              "text": "Fort Selkirk illustrates conflict over those trading relationships. Northern Tutchone people used the Yukon–Pelly confluence for fishing, visiting and exchange, while Chilkat Tlingit traders connected the interior with the coast. The Hudson’s Bay Company established a post in 1848. In 1852, Chilkat Tlingit traders attacked it and expelled its occupants. Accounts differ over the exact day and details of the fort’s relocation, but the year and trading conflict are clear. The company’s departure did not mean the region became empty or that Indigenous commerce came to an end.",
+              "text": "Northern Tutchone communities used the Yukon–Pelly confluence for fishing and exchange. Chilkat Tlingit traders connected the interior with the coast. A Hudson’s Bay Company post entered those networks in 1848. Chilkat traders drove the company out in August 1852.",
               "sources": [
                 "https://yukon.ca/sites/default/files/tc/tc-hs-fort-selkirk-sheet_0.pdf",
-                "https://sightsandsites.ca/rivers/site/fort-selkirk"
+                "https://sightsandsites.ca/rivers/site/fort-selkirk",
+                "https://register.yukonhistoricplaces.ca/Print/1170"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Cooperation, gold and displacement in the Klondike",
+          "heading": "From Fort Reliance to Moosehide",
           "paragraphs": [
             {
-              "text": "Fort Reliance began in August 1874 after Tr’ondëk Hwëch’in leader Gàh Ts’yàt sought a trading station near his home. The World Heritage account describes an early period of mutually beneficial exchange with the Alaska Commercial Company. Archaeological remains include Indigenous housing forms and commercial cabins, giving physical expression to people living and working alongside one another. This matters for a history often dominated by the gold rush: local leaders made choices about trade before the much larger influx of newcomers transformed the region’s balance of power.",
+              "text": "Tr’ondëk Hwëch’in leader Gàh Ts’yàt asked the Alaska Commercial Company to establish a post near his home. Traders opened Fort Reliance in August 1874. House pits and cabin remains preserve traces of the people who worked and lived at the post.",
               "sources": [
                 "https://trondek-klondike.com/index.php/project/fort-reliance/"
               ]
             },
             {
-              "text": "The gold rush brought a sharper rupture. Newcomers displaced Tr’ondëk Hwëch’in from their seasonal fishing place at Tr’ochëk in 1896. After an initial move near Dawson and negotiations involving leaders, government and church officials, families relocated to Moosehide in spring 1897. They continued travelling to fish camps, hunting areas and gathering places. Moosehide became a year-round village without reducing people’s lives to a single settlement dot. Moosehide remains a living community with a continuing relationship to the river, and access is governed by the people who care for the place.",
+              "text": "Newcomers displaced Tr’ondëk Hwëch’in families from their Tr’ochëk fishing grounds in 1896. After a move near Dawson, families relocated to Moosehide in spring 1897. They continued to travel to fish camps and hunting grounds. The village remains an active community and gathering place.",
               "sources": [
                 "https://trondek-klondike.com/index.php/project/jejik-dha-denezhu-kekit-moosehide-village/"
               ]
@@ -11429,21 +11430,21 @@
           "rows": []
         },
         {
-          "heading": "Institutions, households and treaty promises",
+          "heading": "Chooutla, Aklavik and Treaty 11",
           "paragraphs": [
             {
-              "text": "Carcross/Tagish First Nation dates the Chooutla residential school’s operation from 1911 under Anglican administration. The school belonged to a changing network of institutions that reached into Yukon family life, and its different buildings should not be collapsed into one timeless structure. In the Mackenzie Delta, the Greenland and Pokiak families established Aktlarvik / Aklavik, where the Hudson’s Bay Company opened a post in 1912. These neighbouring decades thus include both institutional intervention and Indigenous community-building, with different local actors and consequences rather than one uniform northern experience.",
+              "text": "Carcross/Tagish First Nation dates the opening of the Anglican-run Chooutla residential school to 1911. In the Mackenzie Delta, the Greenland and Pokiak families founded Aktlarvik, or Aklavik, where the Hudson’s Bay Company opened a post in 1912.",
               "sources": [
                 "https://www.ctfn.ca/media/documents/NR_Chooutla_Gathering.pdf",
                 "https://inuvialuitlivinghistory.ca/our-timeline/"
               ]
             },
             {
-              "text": "Treaty 11 was signed at Fort Providence on 27 June 1921, followed by meetings in other northern communities. Commissioner Henry Conroy recorded questions about hunting, fishing, trapping and freedom of movement, alongside requests for medical care and support. His report is valuable evidence of the negotiations but remains a colonial official’s account. It cannot substitute for Dene understandings of the relationship. The northern story through 1934 therefore closes with unresolved political obligations, while the Tuktut Nogait coastal sites keep Inuit seasonal settlement visible alongside the inland institutions.",
+              "text": "Treaty 11 was signed at Fort Providence on 27 June 1921. Commissioner Henry Conroy records questions about hunting, fishing, trapping, travel and medical care. Dene leaders and elders describe a peace and friendship agreement, while the written Crown text claims surrender of land. These accounts explain why the treaty’s meaning remains disputed.",
               "sources": [
                 "https://www.rcaanc-cirnac.gc.ca/eng/1100100028916/1581294101357",
                 "https://www.gov.nt.ca/en/newsroom/treaty-11-document-returns-nwt-after-100-years",
-                "https://parks.canada.ca/pn-np/nt/tuktutnogait/culture"
+                "https://www.nwttimeline.ca/stories/treaty-11/"
               ]
             }
           ],
@@ -11508,8 +11509,16 @@
           "title": "Fort McPherson National Historic Site of Canada"
         },
         {
-          "url": "https://en.wikipedia.org/wiki/History_of_Yukon",
-          "title": "Wikipedia — History of Yukon (further reading)"
+          "title": "Experimental taphonomy — Rockfall and bone marks at Bluefish Caves",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0305440323001401"
+        },
+        {
+          "title": "NWT Timeline — Treaty 11 and Dene understandings",
+          "url": "https://www.nwttimeline.ca/stories/treaty-11/"
+        },
+        {
+          "title": "Yukon Register of Historic Places — Fort Selkirk",
+          "url": "https://register.yukonhistoricplaces.ca/Print/1170"
         }
       ]
     },
