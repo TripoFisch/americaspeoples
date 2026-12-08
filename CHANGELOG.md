@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.86 — December 8, 2026
+
+Adds an eight-place opening map and clearer access to the published site plans for the Solomon Islands and Vanuatu.
+
 ## 0.43.85 — December 8, 2026
 
 Updates North American and Mesoamerican origin accounts with publicly shared editions, community sources and precise regional map labels.

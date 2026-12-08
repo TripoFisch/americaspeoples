@@ -255,6 +255,33 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'hovenweep.html#place-map',label:'Map of the wider monument ↗'},
     ],
   },
+  'solomons-vanuatu': {
+    title: 'From Roviana Lagoon to the gardens of Aneityum',
+    terrainAlt: 'Relief and ocean map of the Solomon Islands and Vanuatu, with the Reef and Duff Islands and Tikopia between the two main island chains',
+    caption: 'Follow the numbered islands to the village floors, garden soils, shrines and exchanged objects described in the guide.',
+    groups: [
+      {heading:'Western Solomon Islands',tone:'green',places:[
+        {id:'roviana',name:'Nusa Roviana · lagoon shrines',record:'sv-nusa-roviana-fort',section:4,row:null},
+        {id:'sikopo',name:'Sikopo · transported obsidian',record:'sv-sikopo-obsidian',section:5,row:null},
+      ]},
+      {heading:'Eastern Solomon Islands',tone:'blue',places:[
+        {id:'taumako',name:'Taumako · rebuilt village floors',record:'sv-lakao-village',section:1,row:null,offset:[15,-18]},
+        {id:'nenumbo',name:'Nenumbo · lagoon settlement',record:'sv-nenumbo-horticulture',section:0,row:null,offset:[-15,13]},
+        {id:'tikopia',name:'Tikopia · island pottery',record:'sv-tikopia-sinapupu',section:2,row:null},
+      ]},
+      {heading:'Vanuatu',tone:'rust',places:[
+        {id:'mafilau',name:'Mafilau, Epi · cooking and craft',record:'sv-mafilau-erueti',section:0,row:null,offset:[-20,-6]},
+        {id:'mangaas',name:'Mangaas, Efate · Roi Mata',record:'sv-mangaas-residence',section:6,row:null,offset:[18,14]},
+        {id:'ivanaud',name:'Ivanaud, Aneityum · garden drains',record:'sv-ivanaud-gardens',section:3,row:null},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and all evidence points'},
+      {href:'https://whc.unesco.org/en/list/1280/maps/',label:'Official maps of Chief Roi Mata’s Domain ↗'},
+      {href:'https://doi.org/10.3853/j.0812-7387.29.2004.1408',label:'Roviana field maps and archaeology ↗'},
+      {href:'../#story/solomons-vanuatu',label:'Play this region’s history ↗'},
+    ],
+  },
   'maya-centers': {
     title: 'Four Maya cities from Yucatán to Copán',
     terrainAlt: 'Relief map from the Gulf of Mexico and northern Yucatán to the highlands and Copán Valley',

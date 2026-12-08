@@ -711,6 +711,14 @@ try {
   assert.equal(await page.locator("#reading-2 tbody tr").count(), 3);
   await page.locator("#guide-media img").evaluate(img=>img.decode());
 
+  await page.goto(url + "sites/solomons-vanuatu.html");
+  const svTerrain = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await svTerrain.boundingBox()).y<550);
+  await svTerrain.locator("img").evaluate(img=>img.decode());
+  assert.equal(await svTerrain.getByRole("link").count(),8);
+  await svTerrain.getByRole("link",{name:"Mangaas, Efate · Roi Mata"}).click();
+  await page.waitForURL(/#section-6$/);
+  assert.match(await page.locator("#section-6").textContent(),/Artok/);
   await page.goto(url + "sites/world-origin-stories-americas.html");
   const northStoryMap = page.locator(".world-guide-opening #area-map");
   assert.ok((await northStoryMap.boundingBox()).y<550);

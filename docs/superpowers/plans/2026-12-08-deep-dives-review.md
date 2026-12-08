@@ -103,7 +103,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Moche: Huacas de Moche and a long-lived urban landscape](../../../sites/moche.html)
 - [x] [Wari: cities, households and the Moquegua enclave](../../../sites/wari.html)
 - [x] [Andean, Amazonian & Southern Cone Origin Stories: Viracocha at Lake Titicaca, Pacariqtambo, Huarochirí & the Anaconda Canoe](../../../sites/world-origin-stories-south-america.html)
-- [ ] [Mesoamerican & North American Origin Stories: Aztec Five Suns, Maya Popol Vuh, Diné Emergence & Turtle Island](../../../sites/world-origin-stories-americas.html)
+- [x] [Mesoamerican & North American Origin Stories: Aztec Five Suns, Maya Popol Vuh, Diné Emergence & Turtle Island](../../../sites/world-origin-stories-americas.html)
 
 ### Australia & Pacific
 
