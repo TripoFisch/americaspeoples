@@ -432,6 +432,30 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.nps.gov/places/los-adaes-state-historic-site.htm',label:'Los Adaes State Historic Site ↗'},
     ],
   },
+  canada: {
+    title: 'Eight regional histories',
+    terrainAlt: 'Relief map of northern North America from the Pacific to the Atlantic, including the Arctic archipelago, Hudson Bay and the Great Lakes',
+    caption: 'Each number marks one place to start a regional guide. The guides cover eight overlapping histories across waterways, coasts and interior routes.',
+    verticalCrop: [.20,.92],
+    groups: [
+      {heading:'Pacific, interior and north',tone:'green',places:[
+        {id:'pacific',name:'Pacific coast · Calvert Island',coordinates:[-128,51.6],href:'canada-pacific.html'},
+        {id:'prairies',name:'Prairies · Batoche',coordinates:[-106.1,52.73],href:'canada-prairies.html'},
+        {id:'northwest',name:'Northwest · Fort Selkirk',coordinates:[-137.39,62.77],href:'canada-northwest.html'},
+        {id:'arctic',name:'Arctic · Qaummaarviit',coordinates:[-68.5,63.7],href:'canada-arctic.html'},
+      ]},
+      {heading:'Shield, Great Lakes and east',tone:'blue',places:[
+        {id:'shield',name:'Canadian Shield · Kay-Nah-Chi-Wah-Nung',coordinates:[-94.07,48.65],href:'canada-shield.html'},
+        {id:'great-lakes',name:'Great Lakes · Mnjikaning',coordinates:[-79.37,44.6],href:'canada-great-lakes.html',offset:[-13,-8]},
+        {id:'st-lawrence',name:'St. Lawrence · Droulers',coordinates:[-74.31497,45.08297],href:'canada-st-lawrence.html',offset:[8,-8]},
+        {id:'atlantic',name:'Atlantic · Grand-Pré',coordinates:[-64.31,45.1],href:'canada-atlantic.html'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'../#story/canada',label:'Watch the Canada movie ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

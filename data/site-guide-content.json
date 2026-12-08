@@ -12040,13 +12040,13 @@
     {
       "id": "canada",
       "title": "Canada: many histories, one shared map",
-      "intro": "Explore eight regional histories in the area now known as Canada. The shared map lets you move between places at the same point in time, from early camps and houses to trade, community life and the effects of colonial rule.",
+      "intro": "Start anywhere on the map to explore eight regional histories, from ancient shorelines and fishing places to trade, diplomacy, and the effects of colonial rule. The atlas follows these histories through 1934.",
       "sections": [
         {
-          "heading": "Making a living on the Pacific coast",
+          "heading": "Pacific coast",
           "paragraphs": [
             {
-              "text": "Footprints at Calvert Island preserve a brief moment on an early shoreline. Much later, stone-walled clam gardens enlarged productive beaches, while large houses anchored communities on the coast and in the Fraser interior. These histories make the coast a place of engineering, skilled work and political life long before European trading ships. At Yuquot, visitors entered a Mowachaht centre with its own authority and relationships. Forts, the fur trade and colonial government changed those relationships; the execution of Tŝilhqot’in leaders and the suppression of potlatches show the force behind that change.",
+              "text": "On Calvert Island, 29 footprints preserve a moment on a shoreline about 13,000 years ago. Much later, First Nations built stone walls to enlarge productive clam beaches. At Yuquot, European ships entered a Mowachaht centre with its own authority and trading relationships.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0193522",
                 "https://doi.org/10.1371/journal.pone.0211194",
@@ -12067,10 +12067,10 @@
           "rows": []
         },
         {
-          "heading": "Prairie histories beyond one way of life",
+          "heading": "Prairies",
           "paragraphs": [
             {
-              "text": "The Prairie record includes ancient horse and camel hunting, places where people processed animal bodies, and later villages where maize was grown and stored. It is a history of different ways of using land, not a single timeless hunting society. Pemmican connected food production to continental commerce and Métis political life. Batoche began as a ferry and trading settlement before it became a battlefield in 1885. Treaty meetings and residential schools belong beside these places on the map: colonial expansion altered access to land, family life and the terms on which people could live together.",
+              "text": "At Wally’s Beach, directly dated horse and camel bones preserve evidence of late Ice Age hunting. Later communities farmed maize in parts of the Prairies. Batoche grew around a ferry and river-lot farms, then became a centre of Métis resistance in 1885. The Métis community endured after the battle.",
               "sources": [
                 "https://doi.org/10.1073/pnas.1420650112",
                 "https://doi.org/10.1179/pan.2009.54.209.004",
@@ -12090,10 +12090,10 @@
           "rows": []
         },
         {
-          "heading": "Northern tools and established trading worlds",
+          "heading": "Northwest",
           "paragraphs": [
             {
-              "text": "A composite dart from southern Yukon reveals a carefully assembled tool made from wood, stone and binding materials. Centuries of northern history cannot be reduced to outsiders’ arrivals. Gwich’in, Inuvialuit, Tlingit and Tutchone relationships shaped the trading worlds that company posts entered. At Fort Selkirk, Chilkat traders challenged a company’s intrusion in 1852. The Klondike rush later brought another scale of pressure to Tr’ondëk Hwëch’in country. Moosehide’s history records a community’s move in that setting, while northern school and treaty histories expose the reach of colonial institutions.",
+              "text": "A southern Yukon dart preserves the wood, stone and binding of a carefully assembled hunting tool. In 1852, Chilkat traders challenged the Hudson’s Bay Company at Fort Selkirk. The Klondike rush later brought new pressures to Tr’ondëk Hwëch’in country, where families moved from Tr’ochëk to Moosehide.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0169486",
                 "https://yukon.ca/sites/default/files/2025-09/tc-heritage-conversations-volume-2.pdf",
@@ -12115,10 +12115,10 @@
           "rows": []
         },
         {
-          "heading": "Homes, sea mammals and authority in the Arctic",
+          "heading": "Arctic",
           "paragraphs": [
             {
-              "text": "Arctic archaeology includes hunting tools, carefully built dwellings and settlements that differ across islands and centuries. The Rivendell evidence beside Lake Hazen and the houses at Qaummaarviit belong to local sequences; they do not describe one synchronized change across the entire north. At Qaummaarviit, house construction made warmth and access to hunting grounds part of everyday design. Later whaling stations relied on Inuit knowledge and labour. Missions, trading posts, courts and police brought new demands into places already inhabited. The regional guide follows those encounters through the early twentieth century without treating a new post as the beginning of local history.",
+              "text": "On Qaummaarviit in Frobisher Bay, people built qarmait with whale bones and sealskin near seal and caribou hunting grounds. Inuit knowledge and labour later supported commercial whaling. The Arctic guide follows these local histories through trading posts, missions and the arrival of Canadian courts and police.",
               "sources": [
                 "https://parks.canada.ca/pn-np/nu/quttinirpaaq/info/plan/gestion-management-2009",
                 "https://www.parks.canada.ca/pn-np/nu/quttinirpaaq/info/plan/gestion-management-2023",
@@ -12140,10 +12140,10 @@
           "rows": []
         },
         {
-          "heading": "Waterways join villages, work and diplomacy",
+          "heading": "Great Lakes",
           "paragraphs": [
             {
-              "text": "Obsidian from a distant western source reached the Lake Huron region, and wooden fish fences survived beneath the Narrows at Mnjikaning. These findings reveal movement and collective work at very different times. Later longhouse villages brought households, food production and political relationships together. Revised dating at the Jean-Baptiste Lainé village changes where that community falls within contact-era history. Conflict in seventeenth-century Wendat country caused deaths and displacement, but community history continued elsewhere. Canoe commerce, the War of 1812, treaties and residential schools then changed the Great Lakes world in different, connected ways.",
+              "text": "Wooden fish-weir stakes survive beneath the Narrows at Mnjikaning. Parks Canada describes two groups of radiocarbon dates and identifies the Anishinaabeg as the site’s present stewards. At the Jean-Baptiste Lainé village, new dating has moved the settlement later than older estimates based on artifact styles.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0250840",
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=341",
@@ -12170,10 +12170,10 @@
           "rows": []
         },
         {
-          "heading": "A river already full of communities",
+          "heading": "St. Lawrence River",
           "paragraphs": [
             {
-              "text": "McDonald, Droulers and Mailhot-Curran preserve longhouses, food remains and everyday tools from St. Lawrence Iroquoian communities. Cartier’s visits entered a river world supplied and governed by its residents. Later French establishments depended on diplomacy as well as building. Wendake records community rebuilding; the Great Peace of Montréal records negotiations involving many nations. War reached both colonial towns and Indigenous homes, including Odanak in 1759. The nineteenth-century creation of reserves at Kitigan Zibi and Mashteuiatsh placed new administrative boundaries across older homelands rather than creating those peoples’ relationships with the land.",
+              "text": "At Droulers–Tsiionhiakwatha, longhouses and food remains document a St. Lawrence Iroquoian village. Cartier entered an inhabited river valley. In 1701, the Great Peace of Montréal brought French officials and representatives of many Indigenous nations together to negotiate.",
               "sources": [
                 "https://doi.org/10.1080/20555563.2024.2403888",
                 "https://doi.org/10.1080/20555563.2016.1212178",
@@ -12195,17 +12195,18 @@
                 "https://parks.canada.ca/lhn-nhs/qc/ristigouche/culture/histoire-history/contexte",
                 "https://natural-resources.canada.ca/sites/nrcan/files/earthsciences/pdf/land-surveys/KITIGAN_ZIBI_ANG.pdf",
                 "https://www.surlestracesilnu.ca/en/sedentarisation/creation-ministere-affaires-indiennes/mashteuiatsh.php",
-                "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=139590"
+                "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=139590",
+                "https://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=99048&methode=consulter&type=bien"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Many Atlantic histories at once",
+          "heading": "Atlantic",
           "paragraphs": [
             {
-              "text": "Debert’s stone tools, the coastal settlement at Phillip’s Garden and Norse woodworking at L’Anse aux Meadows belong to widely separated chapters. In the sixteenth century, Basque crews at Red Bay turned whales into an Atlantic commodity. Later fishing settlements, Mi’kmaq and Beothuk communities, Acadian farms and colonial forts coexisted around the region. British conquest brought forced departures from Grand-Pré and Île Saint-Jean. Nain’s mission history sits within Inuit Labrador, not outside it. The opening of Shubenacadie’s residential school in 1930 connects this regional history to the wider system that separated Indigenous children from families and communities.",
+              "text": "Debert’s stone tools, Phillip’s Garden’s coastal settlement and Norse woodworking at L’Anse aux Meadows document different periods. Basque crews processed whales at Red Bay centuries later. Forced departures at Grand-Pré began in 1755. Shubenacadie’s residential school opened in 1930.",
               "sources": [
                 "https://doi.org/10.1080/20555563.2016.1212178",
                 "https://www.penn.museum/sites/expedition/the-debert-site/",
@@ -12242,10 +12243,10 @@
           "rows": []
         },
         {
-          "heading": "Camps, gathering places and inland routes",
+          "heading": "Canadian Shield",
           "paragraphs": [
             {
-              "text": "Across the Shield, harvests brought families back to particular places. At Kamestastin in Labrador, quartz and charcoal mark ancient work beside a caribou crossing. At Kay-Nah-Chi-Wah-Nung on the Rainy River, sturgeon drew seasonal gatherings, and generations of people lived and raised mounds near the rapids. In later centuries, inland trade dealers, governments and missions used waterways already familiar to Indigenous families. Lac Seul shows what was at stake when a dam flooded homes, gardens, harvesting places and graves in the 1930s.",
+              "text": "At Kamestastin in Labrador, quartz and charcoal mark work near a caribou crossing. At Kay-Nah-Chi-Wah-Nung, spring sturgeon runs brought people to the Rainy River. At Lac Seul, flooding in the 1930s displaced families and submerged homes, gardens, harvesting places, and graves.",
               "sources": [
                 "https://www.gov.nl.ca/tcar/files/Vol-18-2019.pdf#page=140",
                 "https://www.gov.nl.ca/tcar/files/PAO-Review-Vol-21-2022.pdf#page=180",
@@ -12883,6 +12884,10 @@
         {
           "url": "https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2024/05/lac-seul-first-nation-and-canada-settle-flooding-claim.html",
           "title": "Lac Seul First Nation and Canada Settle Flooding Claim"
+        },
+        {
+          "url": "https://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=99048&methode=consulter&type=bien",
+          "title": "Québec cultural heritage register — Droulers–Tsiionhiakwatha archaeological site"
         }
       ]
     },
