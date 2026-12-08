@@ -8284,15 +8284,16 @@
     {
       "id": "lowry",
       "title": "Lowry Pueblo",
-      "intro": "A local sequence of roomblocks and gathering spaces within the northern world connected to Chaco.",
+      "intro": "At Lowry Pueblo, rooms and small kivas grew around an early building core. A much larger kiva stood separately to the southeast. The plan shows how those places fit together on Colorado’s Great Sage Plain.",
       "sections": [
         {
-          "heading": "A building that grew",
+          "heading": "Rooms and gathering spaces",
           "paragraphs": [
             {
-              "text": "The BLM brochure places initial construction around 1060 and additions between about 1085 and 1170. The eventual complex contained roughly forty rooms and eight smaller kivas alongside the great kiva. That final inventory is not a population count or the plan of the first phase.",
+              "text": "The Bureau of Land Management dates the small initial pueblo to around 1060 and additions to about 1085–1170. It describes about 40 rooms, eight smaller kivas and the Great Kiva. The later measured survey counts 39 masonry surface rooms and seven masonry kivas, with a tower and the separate Great Kiva.",
               "sources": [
-                "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf"
+                "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf",
+                "https://www.loc.gov/resource/hhh.co1027.sheet/?st=gallery"
               ]
             }
           ],
@@ -8301,7 +8302,7 @@
               "name": "Pueblo",
               "dates": "About 1060; additions about 1085–1170",
               "architecture": "An initial group of rooms and a kiva grew into a larger complex.",
-              "limits": "Public site anchor; no new room coordinates.",
+              "limits": "Dates are the BLM’s estimates for the earlier core and later additions.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf"
               ]
@@ -8309,31 +8310,34 @@
             {
               "name": "Great kiva",
               "dates": "About 1086; last roof work 1160–1170",
-              "architecture": "A distinct larger gathering structure with later maintenance.",
-              "limits": "Gathering function is an interpretation, not an attendance census.",
+              "architecture": "A separate circular structure about 47 feet across, probably used for community gatherings.",
+              "limits": "Roof timbers date later construction to about 1160–1170.",
               "sources": [
-                "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf"
+                "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf",
+                "https://www.loc.gov/resource/hhh.co1027.sheet/?st=gallery",
+                "https://open.uapress.arizona.edu/read/great-house-communities-across-the-chacoan-landscape/section/a3d4c6fc-a08d-40e7-b2d6-99b54841515c"
               ]
             }
           ]
         },
         {
-          "heading": "Chaco connections with alternatives",
+          "heading": "Masonry and connections with Chaco",
           "paragraphs": [
             {
-              "text": "The institutional account presents several explanations for Chaco-like masonry, including a colony, trade and local emulation. Later masonry differed. Those alternatives should remain visible rather than turning an architectural label into a proven political dependency.",
+              "text": "Some walls use alternating bands of sandstone like those at Chaco Canyon. Later additions use a local block style. The Bureau of Land Management discusses a Chaco colony, a trading center or local adoption of Chaco masonry as possible explanations. Regional excavations also place Lowry among smaller households and other great houses.",
               "sources": [
-                "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf"
+                "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf",
+                "https://open.uapress.arizona.edu/read/great-house-communities-across-the-chacoan-landscape/section/a3d4c6fc-a08d-40e7-b2d6-99b54841515c"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Conservation and continuing significance",
+          "heading": "Painted Kiva B and preservation",
           "paragraphs": [
             {
-              "text": "The modern protective structure and removed mural sections belong to the history of preservation, not the ancient plan. Pueblo contributors to the BLM interpretation also describe Lowry’s enduring sacred importance. The last archaeological date does not end that relationship.",
+              "text": "People entered Kiva B by ladder through the roof. The roof now over it protects surviving plaster and masonry. A section of the excavated mural is conserved at the Canyons of the Ancients Visitor Center and Museum. In the site brochure, Tito Naranjo of Santa Clara Pueblo describes Lowry’s continuing sacred significance.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf"
               ]
@@ -8350,6 +8354,14 @@
         {
           "url": "https://www.blm.gov/visit/lowry-pueblo-national-historic-landmark",
           "title": "BLM — Lowry Pueblo National Historic Landmark"
+        },
+        {
+          "title": "Historic American Buildings Survey — Lowry Pueblo measured drawings, HABS CO-230",
+          "url": "https://www.loc.gov/resource/hhh.co1027.sheet/?st=gallery"
+        },
+        {
+          "title": "Great House Communities across the Chacoan Landscape — Household economic autonomy and great house development in the Lowry area",
+          "url": "https://open.uapress.arizona.edu/read/great-house-communities-across-the-chacoan-landscape/section/a3d4c6fc-a08d-40e7-b2d6-99b54841515c"
         }
       ]
     },

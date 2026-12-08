@@ -70,7 +70,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Indigenous communities of Costa Rica and Panama](../../../sites/lower-central-america.html) · live in v0.43.43
 - [x] [Indigenous towns of the Virginia Tidewater](../../../sites/southeast-tidewater.html) · live in v0.43.44
 - [x] [L’Anse aux Meadows and the Norse North Atlantic](../../../sites/lanse-aux-meadows.html) · live in v0.43.45
-- [ ] [Leeward islands of the northern Lesser Antilles](../../../sites/northern-lesser-antilles.html)
+- [x] [Leeward islands of the northern Lesser Antilles](../../../sites/northern-lesser-antilles.html) · live in v0.43.46
 - [ ] [Lowry Pueblo](../../../sites/lowry.html)
 - [ ] [Marshes and homelands of northwestern Nevada](../../../sites/northwestern-nevada.html)
 - [ ] [Monte Albán](../../../sites/monte-alban.html)

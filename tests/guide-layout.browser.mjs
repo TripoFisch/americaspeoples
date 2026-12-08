@@ -444,6 +444,14 @@ try {
   await page.waitForURL(/#place-english-harbour$/);
   assert.match(await page.locator("#place-english-harbour").textContent(), /1725.*St. Helena/s);
 
+  await page.goto(url + "sites/lowry.html");
+  const lowryMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await lowryMap.boundingBox()).y < 550);
+  assert.equal(await lowryMap.getByRole("link").count(), 3);
+  await lowryMap.getByRole("link", { name: "Great Kiva",exact:true }).click();
+  await page.waitForURL(/#great-kiva$/);
+  assert.match(await page.locator("#great-kiva").textContent(), /1086.*1160–1170/s);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
