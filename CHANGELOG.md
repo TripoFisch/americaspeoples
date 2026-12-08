@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.25 — December 8, 2026
+
+Adds an Atlantic Canada opening map with chapter links and clarifies the evidence for coastal settlement, treaty diplomacy and forced removal.
+
 ## 0.43.24 — December 8, 2026
 
 Adds a map from the Maranhão wetlands to the Santa Catarina lagoons and tightens Atlantic Brazil’s archaeological chapters.

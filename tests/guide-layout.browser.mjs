@@ -263,6 +263,17 @@ try {
   await page.waitForURL(/#section-6$/);
   assert.match(await page.locator("#section-6").textContent(), /fourteenth century.*contamination/);
 
+  await page.goto(url + "sites/canada-atlantic.html");
+  const atlanticMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await atlanticMap.boundingBox()).y < 500);
+  assert.equal(await atlanticMap.getByRole("link").count(), 10);
+  await atlanticMap.getByRole("link", { name: "L’Anse aux Meadows" }).click();
+  await page.waitForURL(/#section-1$/);
+  assert.match(await page.locator("#section-1").textContent(), /wood.*1021 CE/);
+  await atlanticMap.getByRole("link", { name: "Grand-Pré" }).click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2").textContent(), /5 September 1755/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

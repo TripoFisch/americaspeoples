@@ -11029,14 +11029,14 @@
     },
     {
       "id": "canada-atlantic",
-      "title": "Atlantic Canada: coastal communities, fisheries and displacement",
-      "intro": "Deep coastal evidence, sea-going work and living Indigenous communities connect with colonial fisheries, Acadian displacement, treaty diplomacy and imposed schooling through 1934.",
+      "title": "Atlantic Canada",
+      "intro": "From early toolmaking at Debert to fisheries, treaty diplomacy, and forced removals, follow the coastal communities of the Maritimes, Newfoundland, and Labrador through 1934.",
       "sections": [
         {
-          "heading": "Long coastal histories",
+          "heading": "Early communities on the coast",
           "paragraphs": [
             {
-              "text": "Debert in Nova Scotia preserves an early landscape of stone-tool use. A modern calibrated synthesis places its pooled age around 12,630 calendar years before 1950, roughly 10,680 BCE. The excavations did not recover animal bones, so the familiar image of a caribou-hunting camp is an interpretation rather than a direct faunal observation there. Farther north, the Atlantic coast supported very different communities through time. At Phillip’s Garden on Newfoundland, dwellings, middens and abundant seal remains document Dorset settlement and hunting during a later sequence extending approximately from 40 BCE to 770 CE.",
+              "text": "At Debert in Nova Scotia, stone tools date to around 10,680 BCE in a calibrated synthesis. The site has been interpreted as a caribou-hunting camp, though excavators recovered no animal bones. At Phillip’s Garden in Newfoundland, Dorset houses, middens and seal remains date to about 40 BCE–770 CE.",
               "sources": [
                 "https://doi.org/10.1080/20555563.2016.1212178",
                 "https://www.penn.museum/sites/expedition/the-debert-site/",
@@ -11046,7 +11046,7 @@
               ]
             },
             {
-              "text": "Metepenagiag in New Brunswick brings community knowledge into the history of archaeological recognition. Elder Joe Augustine remembered what earlier generations had told him about a sacred place; this helped identify the mound now bearing his name. Textiles, basketry, copper ornaments and distinctive pipes preserve ceremonial practices and distant material connections. The community’s history places the cemetery before 600 BCE, while heritage accounts also use a rounded age of 2,500 years. Neither estimate dates the beginning of Mi’kmaq presence. The nearby Oxbow settlement and the living community give the mound a broader human setting.",
+              "text": "At Metepenagiag, Mi’kmaq Elder Joe Augustine used knowledge passed down by earlier generations to identify the cemetery now called Augustine Mound. The community dates it to before 600 BCE. Parks Canada gives a rounded age of about 2,500 years. Textile fragments, basketry and copper ornaments survive there, while the nearby Oxbow site preserves village life.",
               "sources": [
                 "https://www.metpark.ca/",
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=193"
@@ -11056,10 +11056,10 @@
           "rows": []
         },
         {
-          "heading": "Voyages, fisheries and lived settlements",
+          "heading": "Atlantic voyages, fisheries and settlements",
           "paragraphs": [
             {
-              "text": "Norse woodcutting at L’Anse aux Meadows is securely fixed to 1021 CE by tree-ring evidence. That precise year dates an activity, not the full lifespan of the settlement or an unlimited European presence. Later Basque crews at Red Bay built a seasonal whaling industry in Labrador: ovens rendered blubber, coopers assembled barrels, and vessels carried oil to European markets. The surviving shore structures and wrecks make this work unusually tangible. Both places belong within a longer Atlantic world, whose Indigenous histories are not suspended when a European ship appears.",
+              "text": "Trees cut at L’Anse aux Meadows date Norse woodworking there to 1021 CE. The dated pieces mark one episode at the settlement. Centuries later, Basque crews at Red Bay rendered whale blubber in shore ovens, barrelled the oil, and shipped it to Europe.",
               "sources": [
                 "https://doi.org/10.1038/s41586-021-03972-8",
                 "https://whc.unesco.org/en/list/4/",
@@ -11067,7 +11067,7 @@
               ]
             },
             {
-              "text": "French colonists established the Port-Royal habitation in Mi’kma’ki in 1605, with Mi’kmaq relationships and Membertou central to its circumstances. At Ferryland, Calvert’s plantation began in 1621 and continued as a fishing and commercial place after he left. These colonial ventures did not exhaust the island’s settlement history. Boyd’s Cove preserves Beothuk housepits attributed to roughly 1650–1720, showing an Indigenous community living through the age of expanding fisheries. Buildings, seasonal work and local knowledge followed different rhythms at each place; a colonial foundation date should not stand for the beginning of human occupation.",
+              "text": "French settlers established the Port-Royal habitation in 1605 in Mi’kma’ki, where they relied on ties with Mi’kmaq people including Membertou. Calvert’s Ferryland plantation began in 1621 and continued as a fishing settlement after he left. Beothuk housepits at Boyd’s Cove date roughly to 1650–1720, during the expansion of the fisheries.",
               "sources": [
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=311",
                 "https://parks.canada.ca/lhn-nhs/ns/portroyal/activ/edu/~/media/7c02e69a40d1455aa2a47bb9826f4dad.ashx",
@@ -11080,10 +11080,10 @@
           "rows": []
         },
         {
-          "heading": "Military ports, treaties and forced removal",
+          "heading": "Treaties, forts and Acadian deportation",
           "paragraphs": [
             {
-              "text": "Britain’s Halifax expedition entered Kjipuktuk in June 1749, bringing a fortified colonial settlement into a harbour already used by Mi’kmaq people. Diplomacy continued amid conflict. Jean-Baptiste Cope and Governor Hopson concluded the 1752 Peace and Friendship Treaty at Halifax; its written provisions addressed hunting, fishing, exchange and peace. This relationship differed from a blanket surrender of Mi’kma’ki. On Epekwitk, Skmaqn/Port-la-Joye was a meeting place where Mi’kmaq and French representatives renewed their alliance. Colonial administration and military competition grew around these existing relationships, rather than replacing Indigenous politics with an exclusively European story.",
+              "text": "A British expedition established a fortified settlement at Kjipuktuk in 1749. At Halifax in 1752, Jean-Baptiste Cope and Governor Hopson agreed to peace and provisions for hunting, fishing and trade. At Skmaqn on Epekwitk, Mi’kmaq and French representatives renewed their alliance.",
               "sources": [
                 "https://www.parks.canada.ca/lhn-nhs/ns/halifax/culture/histoire-history/citadelles-4-citadels",
                 "https://www.bac-lac.gc.ca/eng/discover/directories-collection/Pages/directories-collection-cityscapes-halifax.aspx",
@@ -11093,7 +11093,7 @@
               ]
             },
             {
-              "text": "The fall of Fort Beauséjour on 16 June 1755 intensified British control at Chignecto. At Grand-Pré on 5 September, Acadian men and boys were confined and informed of deportation. They belonged to a society that had turned tidal marsh into farmland using dykes and wooden sluices. Removing households therefore also severed relationships to an engineered agricultural landscape. After Louisbourg fell in 1758, British authorities organized another mass removal from Île Saint-Jean, now Prince Edward Island. More than 3,000 French and Acadian inhabitants were deported; shipwreck and illness made the sea journey deadly.",
+              "text": "Fort Beauséjour fell in June 1755. On 5 September 1755, British troops confined Acadian men and boys at Grand-Pré and announced their deportation. They had farmed marshes reclaimed with dykes and wooden sluices. In 1758, British authorities organized the deportation of more than 3,000 people from Île Saint-Jean. Shipwrecks and illness killed many.",
               "sources": [
                 "https://www.unb.ca/nbmhp-database/westmorland-county/points-of-interest/fort-beausejour-fort-cumberland-national-historic-site.php",
                 "https://patrimoineacadien.ca/en/sentier/les-etapes-du-sentier",
@@ -11107,10 +11107,10 @@
           "rows": []
         },
         {
-          "heading": "Continuing communities under new pressures",
+          "heading": "Communities, missions and residential schooling",
           "paragraphs": [
             {
-              "text": "The effects of conquest were different for different peoples. Mi’kmaq history on Epekwitk continued after the Acadian deportation, even as British surveys failed to reserve island land for Indigenous people. Acadian return, dispersal and renewed settlements also continued beyond the departures. In Labrador, Moravian missionaries established themselves at Nain in 1771, where Inuit were already living. Nunatsiavut’s own account keeps Inuit language, work and community at the centre of that history. A mission brought new trade and religious institutions to an existing place; it did not create Inuit society or erase the people living there.",
+              "text": "Mi’kmaq communities remained on Epekwitk after the Acadian deportation, though British land surveys set aside no land for them. Farther north, Moravian missionaries established a mission in the Inuit community of Nain in 1771. The present mission house dates to around 1922 and incorporates materials salvaged from Okak.",
               "sources": [
                 "https://www.parcs.canada.ca/lhn-nhs/cadre-framework/histoires-skmaqn-stories",
                 "https://nunatsiavut.com/wp-content/uploads/2025/10/2025-Nunatsiavut-Visitor-Guide.pdf",
@@ -11118,7 +11118,7 @@
               ]
             },
             {
-              "text": "By 1930, the colonial intervention into Indigenous family life included the opening of Shubenacadie residential school. Many Mi’kmaw and Wolastoqkew children were compelled to attend this federally funded, church-run institution. Constructed in 1928–1929, it enrolled students from 1930 and continued long after this atlas’s 1934 endpoint. The account developed with Survivors and descendants describes an assimilation project directed at cultures and identities, not simply a school building. Ending the map’s chronology in 1934 leaves that history ongoing, alongside communities whose fishing, language, kinship and cultural life persisted through profound disruption.",
+              "text": "Shubenacadie residential school began admitting students in 1930. Many Mi’kmaq, Wolastoqiyik and other Indigenous children were forced to attend the federally funded, church-run institution. The school sought to suppress their languages and cultures. Survivor and descendant accounts document the harm and the legacies that continued after the school closed in 1967.",
               "sources": [
                 "https://parks.canada.ca/culture/designation/lieu-site/pensionnat-shubenacadie-residential-school"
               ]
@@ -11258,7 +11258,7 @@
         {
           "id": "canada-arctic",
           "kind": "guide",
-          "reason": "Follow Inuit histories north from Labrador while keeping Dorset and Inuit evidence distinct; verify final guide slug."
+          "reason": "Follow Inuit histories north from Labrador to the Arctic."
         },
         {
           "id": "forced-relocations",

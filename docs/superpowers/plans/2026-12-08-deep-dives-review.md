@@ -35,9 +35,9 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 - [x] [Caral and the Supe Valley](../../../sites/caral-supe.html) · live in v0.43.15
 - [x] [Aztec Ruins](../../../sites/aztec.html) · live in v0.43.16
 - [x] [Pueblo Bonito](../../../sites/pueblo-bonito.html) · live in v0.43.17
-- [x] [Hovenweep Castle](../../../sites/hovenweep-castle.html) · live in v0.43.19
-- [x] [Maya centers and networks](../../../sites/maya-centers.html) · live in v0.43.20
-- [x] [Teotihuacan](../../../sites/teotihuacan.html) · live in v0.43.21
+- [x] [Hovenweep Castle](../../../sites/hovenweep-castle.html) · live in v0.43.18
+- [x] [Maya centers and networks](../../../sites/maya-centers.html) · live in v0.43.19
+- [x] [Teotihuacan](../../../sites/teotihuacan.html) · live in v0.43.20
 
 ## Remaining guides by region
 
@@ -46,10 +46,10 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 ### Americas
 
 - [x] [Aleutian and Pribilof Islands](../../../sites/aleutian-islands.html) · live in v0.43.21
-- [x] [Amaknak Bridge](../../../sites/amaknak-bridge.html) · live in v0.43.23
-- [x] [Arctic Canada](../../../sites/canada-arctic.html) · live in v0.43.24
-- [ ] [Atlantic Brazil](../../../sites/atlantic-brazil.html)
-- [ ] [Atlantic Canada: coastal communities, fisheries and displacement](../../../sites/canada-atlantic.html)
+- [x] [Amaknak Bridge](../../../sites/amaknak-bridge.html) · live in v0.43.22
+- [x] [Arctic Canada](../../../sites/canada-arctic.html) · live in v0.43.23
+- [x] [Atlantic Brazil](../../../sites/atlantic-brazil.html) · live in v0.43.24
+- [ ] [Atlantic Canada](../../../sites/canada-atlantic.html)
 - [ ] [Baja California and the Sonoran desert](../../../sites/northern-mexico-baja.html)
 - [ ] [Caddo communities and inland Louisiana](../../../sites/northern-inland-louisiana.html)
 - [ ] [Calakmul](../../../sites/calakmul.html)

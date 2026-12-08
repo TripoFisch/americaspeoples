@@ -360,6 +360,34 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'#section-10',label:'Potters and burials inland'},
     ],
   },
+  'canada-atlantic': {
+    title: 'Coasts, ports and communities',
+    terrainAlt: 'Relief map of Atlantic Canada from Nain on the Labrador coast to the Bay of Fundy and Nova Scotia',
+    caption: 'Nain and Red Bay lie on the Labrador coast. Across the Strait of Belle Isle, the Newfoundland sites follow a different history. The southern markers lead to Mi’kmaq communities, treaty diplomacy and Acadian deportation.',
+    groups: [
+      {heading:'Labrador',tone:'blue',places:[
+        {id:'nain',name:'Nain',record:'canada-east-nain-1771',section:3,row:null},
+        {id:'red-bay',name:'Red Bay',record:'canada-east-red-bay-whaling',section:1,row:null,offset:[-15,-11]},
+      ]},
+      {heading:'Newfoundland',tone:'green',places:[
+        {id:'lanse',name:'L’Anse aux Meadows',record:'lanse-1021',section:1,row:null,offset:[18,12]},
+        {id:'boyds-cove',name:'Boyd’s Cove',record:'canada-east-boyds-cove',section:1,row:null},
+        {id:'ferryland',name:'Ferryland',record:'canada-east-ferryland-1621',section:1,row:null},
+      ]},
+      {heading:'Maritimes',tone:'rust',places:[
+        {id:'metepenagiag',name:'Metepenagiag',record:'canada-east-augustine-threshold',section:0,row:null,offset:[-19,-10]},
+        {id:'skmaqn',name:'Skmaqn',record:'canada-east-skmaqn-1758',section:2,row:null,offset:[22,-24]},
+        {id:'grand-pre',name:'Grand-Pré',record:'canada-east-grand-pre-1755',section:2,row:null,offset:[-35,7]},
+        {id:'halifax',name:'Kjipuktuk / Halifax',record:'canada-east-halifax-treaty-1752',section:2,row:null,offset:[11,22]},
+        {id:'shubenacadie',name:'Shubenacadie',record:'canada-east-shubenacadie-1930',section:3,row:null,offset:[44,-4]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed regional terrain'},
+      {href:'https://www.metpark.ca/',label:'Metepenagiag Heritage Park ↗'},
+      {href:'https://www.rcaanc-cirnac.gc.ca/eng/1100100029040/1581293867988',label:'Read the 1752 treaty ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(
