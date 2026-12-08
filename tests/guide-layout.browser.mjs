@@ -285,6 +285,14 @@ try {
   await page.waitForURL(/#place-la-cienega$/);
   assert.match(await page.locator("#place-la-cienega").textContent(), /800–1200/);
 
+  await page.goto(url + "sites/northern-inland-louisiana.html");
+  const caddoMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await caddoMap.boundingBox()).y < 550);
+  assert.equal(await caddoMap.getByRole("link").count(), 4);
+  await caddoMap.getByRole("link", { name: "Los Adaes" }).click();
+  await page.waitForURL(/#place-los-adaes$/);
+  assert.match(await page.locator("#place-los-adaes").textContent(), /1717.*1721/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

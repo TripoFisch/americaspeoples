@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.27 — December 8, 2026
+
+Maps four Caddo and colonial places along the Red River and clarifies their dates.
+
 ## 0.43.26 — December 8, 2026
 
 Maps six places across Baja and northern Mexico and clarifies burial, terrace, settlement and mission dates.

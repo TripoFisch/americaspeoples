@@ -15237,39 +15237,42 @@
     {
       "id": "northern-inland-louisiana",
       "title": "Caddo communities and inland Louisiana",
-      "intro": "Red River evidence follows Caddo mound and village landscapes into the trading frontier between the French and Spanish outposts.",
+      "intro": "Follow the Red River from ancestral Caddo mound communities near Shreveport to the eighteenth-century trading posts at Natchitoches and Los Adaes.",
       "sections": [
         {
-          "heading": "Caddo places on the Red River",
+          "heading": "Mounds and houses along the Red River",
           "paragraphs": [
             {
-              "text": "The Red River connects older Caddo places to later trade posts. Early Caddo communities built mounds, maintained gathering places and left a diverse material record at Mounds Plantation. Belcher preserves evidence from a later period, including pots and food remains that document events at a particular Red River site. Those places put locally dated activity between inland Louisiana’s older monumental sites and its eighteenth-century accounts.",
+              "text": "Mounds Plantation grew into an early Caddo ceremonial center on a river corridor that people had used for generations. Farther north, Clarence Webb’s excavations at Belcher revealed successive house floors beneath mound fill. His pottery study drew on sherds from those floors and on vessels from burials.",
               "sources": [
                 "https://www.crt.louisiana.gov/Assets/OCD/archaeology/discoverarchaeology/virtual-books/PDFs/Caddo.pdf",
-                "https://www.govinfo.gov/content/pkg/FR-2001-06-21/pdf/01-15562.pdf"
+                "https://www.govinfo.gov/content/pkg/FR-2001-06-21/pdf/01-15562.pdf",
+                "https://www.cambridge.org/core/journals/memoirs-of-the-society-for-american-archaeology/article/abs/5-pottery/B3FF0F6C9143483C03FE0D2ADE54E77E"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Two colonial posts",
+          "heading": "Two posts across a colonial border",
           "paragraphs": [
             {
-              "text": "The French post at Natchitoches and the Spanish presidio at Los Adaes were close enough for exchange across ever-changing colonial claims. Indigenous communities traded with both. Recording the dates of the posts helps tell this political history while the Caddo evidence gives the guide a much earlier starting point.",
+              "text": "In 1716 the French sent soldiers to build and garrison a fort at Natchitoches. A Spanish mission stood in Adaes territory by 1717. After the French raid of 1719, Aguayo reestablished the mission in 1721, and troops built the nearby presidio over the following years.",
               "sources": [
                 "https://www.lastateparks.com/historic-sites/fort-st-jean-baptiste-state-historic-site",
-                "https://www.texasbeyondhistory.net/adaes/setting.html"
+                "https://www.texasbeyondhistory.net/adaes/setting.html",
+                "https://www.texasbeyondhistory.net/adaes/time.html",
+                "https://www.nps.gov/places/los-adaes-state-historic-site.htm"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Evidence from different kinds of sites",
+          "heading": "What the dates measure",
           "paragraphs": [
             {
-              "text": "A mound assembled over time, an excavated funerary context and the first known use of a trade post each support a different type of statement. Mounds Plantation data date particular archaeological material, with a narrower age published for some tomb logs. Belcher has a broad archaeological phase whose limits derive from comparisons across excavated finds. The reference points keep sensitive contexts at an appropriate public scale.",
+              "text": "A federal repatriation notice places the early ceremonial center at Mounds Plantation around 900–1000 CE. Webb and Gregory summarize radiocarbon results from tomb logs as 1000–1100 CE. The estimates refer to different evidence. At Belcher, pottery comparisons date the region’s Belcher phase from about 1400 into the seventeenth century.",
               "sources": [
                 "https://www.crt.louisiana.gov/Assets/OCD/archaeology/discoverarchaeology/virtual-books/PDFs/Caddo.pdf",
                 "https://www.govinfo.gov/content/pkg/FR-2001-06-21/pdf/01-15562.pdf"
@@ -15279,13 +15282,15 @@
           "rows": []
         },
         {
-          "heading": "People and trade across the line",
+          "heading": "Trade and a living Caddo homeland",
           "paragraphs": [
             {
-              "text": "Los Adaes and Natchitoches sat near each other across a contested edge of colonial authority. Their buildings required neighbors and supplies. The Texas Archeological Research Laboratory’s local account describes a frontier where people could sell, buy, barter and seek practical help on both sides. The two posts feature in the atlas alongside the longer chronology of Caddo communities.",
+              "text": "French traders supplied Los Adaes when long overland shipments ran short. The Spanish exchanged livestock and services, and deer hides and tobacco became important in trade with Caddo-speaking groups. Today the Caddo Nation’s Historic Preservation Office works from Binger, Oklahoma, with agencies responsible for protecting cultural and historic sites.",
               "sources": [
                 "https://www.texasbeyondhistory.net/adaes/setting.html",
-                "https://www.lastateparks.com/historic-sites/fort-st-jean-baptiste-state-historic-site"
+                "https://www.lastateparks.com/historic-sites/fort-st-jean-baptiste-state-historic-site",
+                "https://www.texasbeyondhistory.net/adaes/time.html",
+                "https://mycaddonation.com/historic-preservation"
               ]
             }
           ],
@@ -15297,38 +15302,42 @@
           "rows": [
             {
               "name": "Mounds Plantation (north of Shreveport)",
-              "dates": "900–1,200 CE",
-              "architecture": "The Red River mound center preserves early Caddo archaeological material associated with funerary contexts.",
-              "limits": "Approximate Caddo-period assignment for the archaeological material.",
+              "dates": "About 900–1000 CE for the early ceremonial center",
+              "architecture": "A federal repatriation notice describes burial objects recovered from a log tomb.",
+              "limits": "Webb and Gregory summarize radiocarbon results from tomb logs as 1000–1100 CE.",
               "sources": [
-                "https://www.govinfo.gov/content/pkg/FR-2001-06-21/pdf/01-15562.pdf"
-              ]
-            },
-            {
-              "name": "Belcher mound site (Belcher area)",
-              "dates": "1,400–1,699 CE",
-              "architecture": "Pottery, food remains and structures at Belcher document a later phase in the Red River valley.",
-              "limits": "Broad period for the archaeological phase named for the site.",
-              "sources": [
+                "https://www.govinfo.gov/content/pkg/FR-2001-06-21/pdf/01-15562.pdf",
                 "https://www.crt.louisiana.gov/Assets/OCD/archaeology/discoverarchaeology/virtual-books/PDFs/Caddo.pdf"
               ]
             },
             {
+              "name": "Belcher mound site (Belcher area)",
+              "dates": "About 1400 CE into the seventeenth century",
+              "architecture": "Excavations recorded successive houses, fill, pottery and burials.",
+              "limits": "Approximate range for the archaeological phase named for Belcher.",
+              "sources": [
+                "https://www.crt.louisiana.gov/Assets/OCD/archaeology/discoverarchaeology/virtual-books/PDFs/Caddo.pdf",
+                "https://www.cambridge.org/core/journals/memoirs-of-the-society-for-american-archaeology/article/abs/5-pottery/B3FF0F6C9143483C03FE0D2ADE54E77E"
+              ]
+            },
+            {
               "name": "Fort St. Jean Baptiste (Natchitoches)",
-              "dates": "1,716 CE",
+              "dates": "1716 CE",
               "architecture": "The French dispatched Charles Claude Dutisné and soldiers to build and garrison an outpost on the Red River at Natchitoches.",
-              "limits": "Year the construction and garrison party was sent.",
+              "limits": "Year the construction party was sent. The state park interprets the fort through a reconstruction.",
               "sources": [
                 "https://www.lastateparks.com/historic-sites/fort-st-jean-baptiste-state-historic-site"
               ]
             },
             {
               "name": "Los Adaes",
-              "dates": "1,721–1,723 CE",
-              "architecture": "Spanish authorities built a mission and presidio near Natchitoches, where exchanges with neighboring peoples linked communities across the frontier.",
-              "limits": "Historical construction bracket.",
+              "dates": "1717 mission, 1721 return and presidio founding",
+              "architecture": "After rebuilding the mission, Spanish troops built a nearby timber fort over several years.",
+              "limits": "The dates distinguish the original mission, the return after the 1719 raid and the ensuing construction.",
               "sources": [
-                "https://www.texasbeyondhistory.net/adaes/setting.html"
+                "https://www.texasbeyondhistory.net/adaes/setting.html",
+                "https://www.texasbeyondhistory.net/adaes/time.html",
+                "https://www.nps.gov/places/los-adaes-state-historic-site.htm"
               ]
             }
           ]
@@ -15350,6 +15359,22 @@
         {
           "url": "https://www.texasbeyondhistory.net/adaes/setting.html",
           "title": "Texas Archeological Research Laboratory — Los Adaes: Setting"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/memoirs-of-the-society-for-american-archaeology/article/abs/5-pottery/B3FF0F6C9143483C03FE0D2ADE54E77E",
+          "title": "Clarence H. Webb — The Belcher Mound: Pottery"
+        },
+        {
+          "url": "https://www.texasbeyondhistory.net/adaes/time.html",
+          "title": "Texas Archeological Research Laboratory — Los Adaes Through Time"
+        },
+        {
+          "url": "https://www.nps.gov/places/los-adaes-state-historic-site.htm",
+          "title": "National Park Service — Los Adaes State Historic Site"
+        },
+        {
+          "url": "https://mycaddonation.com/historic-preservation",
+          "title": "Caddo Nation — Historic Preservation Office"
         }
       ]
     },

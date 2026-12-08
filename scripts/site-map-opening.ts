@@ -411,6 +411,27 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://lugares.inah.gob.mx/es/node/5493',label:'INAH terrace survey ↗'},
     ],
   },
+  'northern-inland-louisiana': {
+    title: 'Caddo communities along the Red River',
+    terrainAlt: 'Relief map from the Belcher area and Shreveport south to Natchitoches and Robeline',
+    caption: 'Read the map from north to south. Belcher and Mounds Plantation mark different periods of Caddo history. Natchitoches and Los Adaes were eighteenth-century trading neighbors. The two mound markers show their general areas.',
+    verticalCrop: [.05,.94],
+    groups: [
+      {heading:'Caddo mound communities',tone:'green',places:[
+        {id:'mounds-plantation',name:'Mounds Plantation',record:'cov15-northern-inland-louisiana-mounds-plantation',section:4,row:'Mounds Plantation (north of Shreveport)'},
+        {id:'belcher',name:'Belcher',record:'cov15-northern-inland-louisiana-belcher-mound',section:4,row:'Belcher mound site (Belcher area)'},
+      ]},
+      {heading:'Colonial posts and trade',tone:'rust',places:[
+        {id:'fort-st-jean',name:'Fort St. Jean Baptiste',record:'cov15-northern-inland-louisiana-fort-st-jean',section:4,row:'Fort St. Jean Baptiste (Natchitoches)',offset:[18,-9]},
+        {id:'los-adaes',name:'Los Adaes',record:'cov15-northern-inland-louisiana-los-adaes',section:4,row:'Los Adaes',offset:[-18,0]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'https://www.texasbeyondhistory.net/adaes/maps.html',label:'Eighteenth-century maps ↗'},
+      {href:'https://www.nps.gov/places/los-adaes-state-historic-site.htm',label:'Los Adaes State Historic Site ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(
