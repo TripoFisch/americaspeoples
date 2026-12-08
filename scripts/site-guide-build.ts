@@ -25,6 +25,7 @@ import { chavinOpening } from './chavin-opening';
 import { copanOpening } from './copan-opening';
 import { lanseOpening } from './lanse-opening';
 import { lowryOpening } from './lowry-opening';
+import { monteAlbanOpening } from './monte-alban-opening';
 import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
 import { incaRoadOpening, incaRoadOpeningCSS } from './inca-road-opening';
 
@@ -140,6 +141,7 @@ export async function buildSiteGuides():Promise<void> {
       guide.id==='copan' ? copanOpening() :
       guide.id==='lanse-aux-meadows' ? lanseOpening() :
       guide.id==='lowry' ? lowryOpening() :
+      guide.id==='monte-alban' ? monteAlbanOpening() :
       sitePlanOpening(guide.id,media)??siteMapOpening(guide.id,maps,content.sections);
     const chronologyOpening=siteChronologyOpening(guide.id);
     const incaRoads=guide.id==='inca-civilization'&&content.roadNetwork;

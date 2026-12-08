@@ -460,6 +460,14 @@ try {
   await page.waitForURL(/#place-stewart$/);
   assert.match(await page.locator("#place-stewart").textContent(), /17 December 1890/);
 
+  await page.goto(url + "sites/monte-alban.html");
+  const monteAlbanMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await monteAlbanMap.boundingBox()).y < 550);
+  assert.equal(await monteAlbanMap.getByRole("link").count(), 6);
+  await monteAlbanMap.getByRole("link", { name: "Building J inscriptions" }).click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2").textContent(), /300–100 BCE.*Carter/s);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

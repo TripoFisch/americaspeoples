@@ -5189,19 +5189,13 @@
     {
       "id": "monte-alban",
       "title": "Monte Albán",
-      "intro": "Explore a hilltop city’s household works, inscriptions, ballcourt and tomb reuse, with competing interpretations of government and conquest.",
+      "intro": "Cross the hilltop plaza to find the Danzantes carvings, the angled walls of Building J and the ballcourt. Nearby homes and tombs trace how people built Monte Albán and returned after its political center declined.",
       "sections": [
         {
-          "heading": "A new hilltop city",
+          "heading": "Building a hilltop city",
           "paragraphs": [
             {
-              "text": "Around 500 BCE, Monte Albán's founders established a hilltop city whose residential terraces transformed a demanding setting. Households shared retaining walls and drainage arrangements, while farming and small-scale irrigation tied the settlement to surrounding land. Nicholas and Feinman use these material relationships to argue that coordinated production and comparatively collective institutions helped the city grow. Their argument redirects attention from a single ruler to the work needed to sustain neighborhoods. The approximate foundation date introduces this process rather than dating every terrace or irrigation feature.",
-              "sources": [
-                "https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2022.805047/full"
-              ]
-            },
-            {
-              "text": "Approximate foundation 500 BCE, encoded 1−500=-499.",
+              "text": "Around 500 BCE, people began turning the hilltop into a city. On the slopes, households shared retaining walls and drainage. Farming and small irrigation works connected the city with nearby land. Nicholas and Feinman argue that this coordinated labor and comparatively collective government helped Monte Albán grow.",
               "sources": [
                 "https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2022.805047/full"
               ]
@@ -5210,34 +5204,23 @@
           "rows": []
         },
         {
-          "heading": "Images made and remade",
+          "heading": "Who were the Danzantes?",
           "paragraphs": [
             {
-              "text": "Monte Albán’s Danzantes carvings were moved and reused in later buildings. Winter argues that their original wall was dismantled after a relatively short period, giving the earlier images new settings for remembrance. The figures’ meanings remain disputed: Winter’s interpretation as remembered founding participants differs from readings that emphasize captives and violence. The sequence of dismantling and reuse is better established than an exact demolition year.",
+              "text": "The Danzantes were carved into stone slabs and set into an early wall. Marcus Winter interprets the figures as remembered participants in the city’s founding. Other researchers see captives or images of violence. The wall was partly dismantled within a few generations, and slabs were reused in other settings.",
               "sources": [
-                "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/social-memory-and-the-origins-of-monte-alban/839572BC3580E7459C5716489DBE0B48"
-              ]
-            },
-            {
-              "text": "Early urban era; relative sequence, not a dated demolition. The viewing year anchors the existing city phase, not the relative wall-reuse event.",
-              "sources": [
-                "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/social-memory-and-the-origins-of-monte-alban/839572BC3580E7459C5716489DBE0B48"
+                "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/social-memory-and-the-origins-of-monte-alban/839572BC3580E7459C5716489DBE0B48",
+                "https://www.metmuseum.org/essays/monte-albn-sacred-architecture"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Structure J and uncertain place names",
+          "heading": "Reading Building J",
           "paragraphs": [
             {
-              "text": "Structure J incorporates carved monuments whose texts and images have often been read as a register of conquered places. Carter reassesses the proposed readings and the certainty of those identifications. The carvings are attributed to the Pe phase, approximately 300–100 BCE, but that estimate is not automatically the construction date of the entire building. Visitors can examine a specific material source for political claims while seeing why uncertain place names cannot safely become an imperial territory drawn on the map.",
-              "sources": [
-                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/66C6449E2CEC4AFC4FBE06743CD82FC6/S0959774317000063a.pdf/epigraphy_and_empire_reassessing_textual_evidence_for_formative_zapotec_imperialism.pdf"
-              ]
-            },
-            {
-              "text": "Pe-phase carving estimate 300–100 BCE; not automatically Structure J construction.",
+              "text": "The angled walls of Building J incorporate carved stones probably made around 300–100 BCE. Alfonso Caso read the inscriptions as records of conquered places. Nicholas Carter argues that proposed readings of the place names conflict with one another and with Zapotec writing conventions. The inscriptions remain undeciphered, and the carving date gives one phase of the building’s history.",
               "sources": [
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/66C6449E2CEC4AFC4FBE06743CD82FC6/S0959774317000063a.pdf/epigraphy_and_empire_reassessing_textual_evidence_for_formative_zapotec_imperialism.pdf"
               ]
@@ -5246,16 +5229,10 @@
           "rows": []
         },
         {
-          "heading": "A ballcourt and public space",
+          "heading": "The main ballcourt",
           "paragraphs": [
             {
-              "text": "Builders added a ballcourt beside Monte Albán’s North Platform around 100 BCE, according to INAH. The court joined the city’s expanding landscape of public structures, residential terraces, and plaza buildings. Its construction records one particular addition to a city that had already been inhabited for centuries.",
-              "sources": [
-                "https://lugares.inah.gob.mx/es/node/4351"
-              ]
-            },
-            {
-              "text": "Approximate construction 100 BCE.",
+              "text": "INAH dates the ballcourt by the northeast side of the plaza to about 100 BCE. Its central lane and crosspieces form a double T. The court was one of five identified at Monte Albán.",
               "sources": [
                 "https://lugares.inah.gob.mx/es/node/4351"
               ]
@@ -5264,17 +5241,10 @@
           "rows": []
         },
         {
-          "heading": "Homes, ancestors and intercity contacts",
+          "heading": "Homes, painted tombs and other cities",
           "paragraphs": [
             {
-              "text": "The residence associated with Tomb 105 connected elite domestic life with the commemoration of ancestors at Monte Albán. Its construction is broadly dated to 500–800 CE. Residence, burial space, and the surrounding terrace landscape formed parts of the same urban community, sustained by household work and food production. INAH also describes earlier connections with Teotihuacan, although those relationships do not establish that outside powers directed every local political change.",
-              "sources": [
-                "https://lugares.inah.gob.mx/es/node/4351",
-                "https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2022.805047/full"
-              ]
-            },
-            {
-              "text": "Residence construction window 500–800; earlier contacts 200–500 are retrospective context.",
+              "text": "INAH dates the residence above Tomb 105 to 500–800 CE. The tomb’s painted walls depict rain and maize gods. In the North Platform’s sunken court, INAH identifies Teotihuacan influence adapted to the needs of a local ceremonial space.",
               "sources": [
                 "https://lugares.inah.gob.mx/es/node/4351",
                 "https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2022.805047/full"
@@ -5284,36 +5254,25 @@
           "rows": []
         },
         {
-          "heading": "Political decentralization",
+          "heading": "When political power shifted",
           "paragraphs": [
             {
-              "text": "Between roughly 800 and 900 CE, Monte Albán lost population and much of its monumental prominence as people and institutions became concentrated elsewhere in the Oaxaca Valley. Feinman and Nicholas challenge the older explanation of a simple Mixtec invasion replacing Zapotec society. They instead emphasize changes in regional settlement and political organization. The city’s decline formed part of this wider reorganization of inhabited communities.",
+              "text": "Monte Albán lost population and prominence around 800–900 CE. A longstanding interpretation blamed a Mixtec invasion. Feinman and Nicholas argue that settlements and political authority shifted across the valley, with a later Mixtec presence in particular places.",
               "sources": [
-                "https://libros.conaliteg.gob.mx/at1.pdf"
-              ]
-            },
-            {
-              "text": "Approximate demographic/monumental change 800–900.",
-              "sources": [
-                "https://libros.conaliteg.gob.mx/at1.pdf"
+                "https://www.sciencedirect.com/science/article/pii/S0185122516300066"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Reusing an ancestral tomb",
+          "heading": "How Tomb 7 was reused",
           "paragraphs": [
             {
-              "text": "Tomb 7 combines an older burial structure with later Postclassic objects and activity. The broad 900–1520 CE interval describes that later assemblage and reuse, not the original construction of the tomb or a precisely dated single burial. This layered setting gives the final scene a different purpose from the earlier story of city growth. Localized Mixtec presence, particularly in later centuries, must be considered alongside continuing Zapotec communities. The site's ancestral significance could persist even as its former urban and political role changed.",
+              "text": "People placed Postclassic objects in an older tomb. The broad 900–1520 CE range is the period assigned to the later materials. Excavators and later researchers have debated whether remains were moved there or whether people returned repeatedly to bury their dead.",
               "sources": [
-                "https://libros.conaliteg.gob.mx/at1.pdf"
-              ]
-            },
-            {
-              "text": "Viewing year within broad Postclassic assemblage 900–1520; not precise burial date.",
-              "sources": [
-                "https://libros.conaliteg.gob.mx/at1.pdf"
+                "https://www.sciencedirect.com/science/article/pii/S0185122516300066",
+                "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/tomb-use-and-reuse-in-oaxaca-mexico/FA0E99728E387E2714C54A8CE4E1AEA0"
               ]
             }
           ],
@@ -5325,71 +5284,41 @@
           "rows": [
             {
               "name": "Monte Albán — foundation and terraced settlement",
-              "dates": "500 BCE. Approximate foundation event around 500 BCE; astronomical encoding.",
+              "dates": "About 500 BCE",
               "architecture": "The hilltop centre's establishment brought terraced households and small irrigation works.",
-              "limits": "Date is an approximate foundation marker, not an exact year for every wall or irrigation feature. Approximate foundation event around 500 BCE; astronomical encoding. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Approximate foundation date. Terraces were built and modified over time.",
               "sources": [
                 "https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2022.805047/full"
               ]
             },
             {
               "name": "Monte Albán Structure J — incorporated Pe-phase inscriptions",
-              "dates": "300 BCE–100 BCE. Proposed carving window 300–100 BCE; astronomical encoding.",
+              "dates": "300–100 BCE",
               "architecture": "Structure J incorporates inscriptions attributed to the Pe ceramic phase.",
-              "limits": "Probable carving date only; no dates for the whole structure or mapped conquests. Proposed carving window 300–100 BCE; astronomical encoding. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "The estimate dates the carvings incorporated in the building. Their place names remain unresolved.",
               "sources": [
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/66C6449E2CEC4AFC4FBE06743CD82FC6/S0959774317000063a.pdf/epigraphy_and_empire_reassessing_textual_evidence_for_formative_zapotec_imperialism.pdf"
               ]
             },
             {
               "name": "Monte Albán — North Platform ballcourt construction",
-              "dates": "100 BCE. Institutional approximate construction date 100 BCE.",
+              "dates": "About 100 BCE",
               "architecture": "INAH dates this ballcourt's construction to approximately 100 BCE.",
-              "limits": "No sample-level dating supplied; public site proxy, not a surveyed court point. Institutional approximate construction date 100 BCE. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Approximate construction date given by INAH.",
               "sources": [
                 "https://lugares.inah.gob.mx/es/node/4351"
               ]
             },
             {
               "name": "Monte Albán Tomb 7 — Postclassic reuse",
-              "dates": "900 CE–1,520 CE. Broad archaeological period of later assemblage; deposition/use evidence.",
+              "dates": "900–1520 CE",
               "architecture": "Postclassic materials were deposited in an earlier Classic-period tomb.",
-              "limits": "Do not assert continuous burial activity throughout this window, precise ethnicity of every individual, or replacement of Zapotec populations. Broad archaeological period of later assemblage; deposition/use evidence. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Broad date range of the later objects. The timing of individual burials remains open.",
               "sources": [
-                "https://libros.conaliteg.gob.mx/at1.pdf"
+                "https://www.sciencedirect.com/science/article/pii/S0185122516300066"
               ]
             }
           ]
-        },
-        {
-          "heading": "Interpretations and remaining questions",
-          "paragraphs": [
-            {
-              "text": "Governance models range from coercive central control to collective institutions; present Nicholas/Feinman's argument as interpretation.",
-              "sources": []
-            },
-            {
-              "text": "Danzantes identities and Structure J conquest readings remain disputed.",
-              "sources": []
-            },
-            {
-              "text": "INAH describes a Teotihuacan invasion, but the evidence reviewed here does not independently establish that conflict.",
-              "sources": []
-            },
-            {
-              "text": "The Danzantes stones were reused, but the timing of that reuse lacks a securely established calendar range.",
-              "sources": []
-            },
-            {
-              "text": "Tomb 7’s later objects and reuse are broadly assigned to the Postclassic period. Their more precise deposition dates remain unresolved here.",
-              "sources": []
-            },
-            {
-              "text": "The locations of particular buildings and ancient fields are not precise enough here to reconstruct territorial boundaries.",
-              "sources": []
-            }
-          ],
-          "rows": []
         }
       ],
       "sources": [
@@ -5406,12 +5335,24 @@
           "title": "Nicholas P. Carter — Epigraphy and Empire: Reassessing Textual Evidence for Formative Zapotec Imperialism"
         },
         {
-          "url": "https://libros.conaliteg.gob.mx/at1.pdf",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0185122516300066",
           "title": "Gary M. Feinman Linda M. Nicholas — Reconsiderando la «invasión mixteca» del valle de Oaxaca en el Posclásico"
         },
         {
           "url": "https://lugares.inah.gob.mx/es/node/4351",
           "title": "Instituto Nacional de Antropología e Historia — Monte Albán"
+        },
+        {
+          "title": "INAH — Monte Albán site plan and visitor route",
+          "url": "https://lugares.inah.gob.mx/sites/default/files/zonasf/201_monte_alban.pdf#page=2"
+        },
+        {
+          "title": "The Metropolitan Museum of Art — Monte Albán: Sacred Architecture",
+          "url": "https://www.metmuseum.org/essays/monte-albn-sacred-architecture"
+        },
+        {
+          "title": "William D. Middleton and colleagues — Tomb Use and Reuse in Oaxaca, Mexico",
+          "url": "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/tomb-use-and-reuse-in-oaxaca-mexico/FA0E99728E387E2714C54A8CE4E1AEA0"
         }
       ]
     },

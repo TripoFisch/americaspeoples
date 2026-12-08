@@ -72,7 +72,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [L’Anse aux Meadows and the Norse North Atlantic](../../../sites/lanse-aux-meadows.html) · live in v0.43.45
 - [x] [Leeward islands of the northern Lesser Antilles](../../../sites/northern-lesser-antilles.html) · live in v0.43.46
 - [x] [Lowry Pueblo](../../../sites/lowry.html) · live in v0.43.47
-- [ ] [Marshes and homelands of northwestern Nevada](../../../sites/northwestern-nevada.html)
+- [x] [Marshes and homelands of northwestern Nevada](../../../sites/northwestern-nevada.html) · live in v0.43.48
 - [ ] [Monte Albán](../../../sites/monte-alban.html)
 - [ ] [Northern Idaho’s rivers and gathering places](../../../sites/northern-idaho.html)
 - [ ] [Northwest Canada: tools, trade and changing authority](../../../sites/canada-northwest.html)
