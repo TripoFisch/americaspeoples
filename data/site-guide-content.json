@@ -7384,20 +7384,20 @@
     },
     {
       "id": "aztec",
-      "title": "Aztec: building and remaking an Animas community",
-      "intro": "A local chronology of construction, alteration, communal use, and living Pueblo connections at Aztec Ruins.",
+      "title": "Aztec Ruins",
+      "intro": "Ancestral Pueblo builders raised several great houses in the Animas Valley. Explore West Ruin’s building phases, the Great Kiva in its plaza, and the neighboring structures at Hubbard and Aztec East.",
       "sections": [
         {
-          "heading": "An Animas River community, not an Aztec city",
+          "heading": "An ancestral Pueblo community on the Animas",
           "paragraphs": [
             {
-              "text": "Aztec Ruins is an ancestral Pueblo place in the Animas River valley. Its modern name came from an incorrect association with Mexico’s Aztec Empire. Several great houses, smaller dwellings, roads, and communal structures formed a planned community whose history connects to Chaco Canyon while developing its own local pattern.",
+              "text": "Aztec Ruins takes its name from the modern New Mexico town. Ancestral Pueblo builders laid out great houses, smaller dwellings, roads and gathering places. The architecture shares features with Chaco Canyon and preserves building practices local to the Animas Valley.",
               "sources": [
                 "https://www.nps.gov/azru/learn/historyculture/people.htm"
               ]
             },
             {
-              "text": "West Ruin’s hundreds of rooms did not all serve the same purpose. The National Park Service describes gathering, ceremony, work, exchange, and storage; its interpretation places much early domestic life in nearby smaller buildings. Later room alterations make the functions of a particular chamber more informative than treating the entire great house as a single apartment block.",
+              "text": "West Ruin’s rooms served gatherings, ceremonies, work, exchange and storage. The Park Service places much early household life in smaller buildings nearby. Some rooms in the great house may have become living quarters later.",
               "sources": [
                 "https://www.nps.gov/azru/learn/historyculture/engineering-in-aztec-ruins.htm"
               ]
@@ -7406,18 +7406,18 @@
           "rows": []
         },
         {
-          "heading": "West Ruin was built in stages",
+          "heading": "How West Ruin took shape",
           "paragraphs": [
             {
-              "text": "Builders assembled West Ruin in stages: Kiva L, the north and east wings, and the west wing preserve distinct construction observations. Later alterations changed the great house after this initial building sequence.",
+              "text": "Construction began around Kiva L, spread through the north and east wings, and continued into the west wing. The Park Service dates most of this work to about 1100–1130.",
               "sources": [
                 "https://npshistory.com/publications/azru/brochures/designing-aztec-ruins.pdf"
               ]
             },
             {
-              "text": "Tree-ring dates are especially informative here, but their relationship to construction still requires architectural evidence. Walls can abut older work, and a roof timber can be stored or reused. The surviving plan also contains centuries of changes, so it cannot be read as a picture of one founding moment.",
+              "text": "Tree rings can date the cutting of a roof beam. Archaeologists compare those dates with joints between walls to work out when rooms went up and where builders reused older wood.",
               "sources": [
-                "https://www.npshistory.com/publications/azru/timber-procurement.pdf",
+                "https://npshistory.com/publications/azru/timber-procurement.pdf",
                 "https://www.archaeologysouthwest.org/wp-content/uploads/arch-sw-v28-no1.pdf"
               ]
             }
@@ -7427,7 +7427,7 @@
               "name": "Kiva L",
               "dates": "1100–1109",
               "architecture": "Early circular structure in the main core.",
-              "limits": "An early construction phase, not completion of West Ruin.",
+              "limits": "Earliest Park Service construction phase.",
               "sources": [
                 "https://www.nps.gov/azru/learn/historyculture/engineering-in-aztec-ruins.htm"
               ]
@@ -7436,7 +7436,7 @@
               "name": "North and east wings",
               "dates": "1110–1120",
               "architecture": "Large multistory room blocks.",
-              "limits": "The wings belong to West Ruin; they are not Aztec East.",
+              "limits": "Aztec East is a separate great house.",
               "sources": [
                 "https://www.nps.gov/azru/learn/historyculture/engineering-in-aztec-ruins.htm"
               ]
@@ -7445,7 +7445,7 @@
               "name": "West wing",
               "dates": "1118–1130",
               "architecture": "Further multistory construction westward.",
-              "limits": "NPS rounds this phase to 1120–1130.",
+              "limits": "Park Service phase: about 1120–1130.",
               "sources": [
                 "https://www.archaeologysouthwest.org/wp-content/uploads/arch-sw-v28-no1.pdf",
                 "https://www.nps.gov/azru/learn/historyculture/engineering-in-aztec-ruins.htm"
@@ -7454,18 +7454,18 @@
           ]
         },
         {
-          "heading": "A changing plan and a longer-lived neighbor",
+          "heading": "Remodeling West Ruin and building Aztec East",
           "paragraphs": [
             {
-              "text": "Renovation changed circulation and room use at West Ruin. New plaza-facing rooms and inserted kivas could close off earlier spaces; later partitions produced smaller chambers. A style name such as McElmo or Mesa Verde describes an archaeological pattern and does not by itself demonstrate that one population replaced another.",
+              "text": "In the late 1100s, builders added plaza-facing rooms and inserted kivas. By the mid-1200s, they had subdivided rooms and replaced roofs. Archaeologists call these architectural phases McElmo and Mesa Verde. The masonry alone leaves the builders’ origins open.",
               "sources": [
                 "https://www.nps.gov/azru/learn/historyculture/engineering-in-aztec-ruins.htm"
               ]
             },
             {
-              "text": "Aztec East followed a different tempo. Its masonry and timber sequence extends from an early core through repeated later additions. Much remains unexcavated, so a broad sequence is more defensible than a precise date for its whole footprint. The chronology of old beams must be considered together with the walls that hold them.",
+              "text": "Aztec East grew through repeated additions. Excavation has exposed only part of its layout, and the surviving timbers date specific parts of the building.",
               "sources": [
-                "https://www.npshistory.com/publications/azru/timber-procurement.pdf"
+                "https://npshistory.com/publications/azru/timber-procurement.pdf"
               ]
             }
           ],
@@ -7493,25 +7493,25 @@
               "name": "Aztec East",
               "dates": "Broadly 1120s–late 1200s",
               "architecture": "A great house enlarged and remodeled over generations.",
-              "limits": "Published summaries differ in the last construction decade; the broad envelope is explicit.",
+              "limits": "The timber study puts construction through the 1260s. Archaeology Southwest describes major work into the 1270s and remodeling later.",
               "sources": [
-                "https://www.npshistory.com/publications/azru/timber-procurement.pdf",
+                "https://npshistory.com/publications/azru/timber-procurement.pdf",
                 "https://www.archaeologysouthwest.org/wp-content/uploads/arch-sw-v28-no1.pdf"
               ]
             }
           ]
         },
         {
-          "heading": "Communal architecture beyond ordinary rooms",
+          "heading": "Hubbard and the Great Kiva",
           "paragraphs": [
             {
-              "text": "Hubbard’s concentric walls and central kiva make it a distinct feature rather than another wing of West Ruin. Earlier adobe architecture lies underneath. The Great Kiva stands separately in West Ruin’s plaza and continued to serve gatherings while other parts of the complex changed.",
+              "text": "Hubbard’s concentric walls surround a kiva. Beneath them, excavators found an earlier adobe kiva and a separate adobe room block. The larger Great Kiva stands in West Ruin’s plaza.",
               "sources": [
                 "https://www.archaeologysouthwest.org/wp-content/uploads/arch-sw-v28-no1.pdf"
               ]
             },
             {
-              "text": "The Great Kiva seen today includes a 1934 reconstruction supervised by Earl Morris. Excavated features informed that work, but the modern roof and upper walls should not be confused with intact twelfth-century fabric. Its architecture helps visitors understand scale while also requiring interpretation of what is original, rebuilt, or uncertain.",
+              "text": "Earl Morris excavated the Great Kiva in 1921 and oversaw its reconstruction in 1934. Burned roof timbers and surviving plaster helped guide the work. The roof and upper walls visitors see today date to the reconstruction.",
               "sources": [
                 "https://www.nps.gov/places/aztec-west-audio-tour-stop-4.htm",
                 "https://www.nps.gov/azru/learn/historyculture/earl-morris.htm"
@@ -7523,16 +7523,17 @@
               "name": "Hubbard Tri-wall",
               "dates": "1130–1200 in the specialist synthesis",
               "architecture": "Concentric-walled structure above earlier adobe buildings.",
-              "limits": "A broad architectural date, with a conflicting earlier estimate on a general NPS travel page.",
+              "limits": "The Park Service overview gives an earlier estimate of the early 1100s.",
               "sources": [
-                "https://www.archaeologysouthwest.org/wp-content/uploads/arch-sw-v28-no1.pdf"
+                "https://www.archaeologysouthwest.org/wp-content/uploads/arch-sw-v28-no1.pdf",
+                "https://www.nps.gov/articles/aztec.htm"
               ]
             },
             {
               "name": "West Great Kiva",
               "dates": "Later twelfth and thirteenth centuries of communal use",
               "architecture": "Large plaza chamber with surrounding surface rooms and substantial roof supports.",
-              "limits": "The purpose of individual surrounding rooms is unresolved; reconstruction dates to 1934.",
+              "limits": "The outer rooms’ uses are uncertain. The visible roof and upper walls date to 1934.",
               "sources": [
                 "https://www.archaeologysouthwest.org/wp-content/uploads/arch-sw-v28-no1.pdf",
                 "https://www.nps.gov/places/aztec-west-audio-tour-stop-4.htm"
@@ -7541,16 +7542,16 @@
           ]
         },
         {
-          "heading": "Departure and relationships that continue",
+          "heading": "Migration and living Pueblo ties",
           "paragraphs": [
             {
-              "text": "The end of settlement in the late thirteenth century did not end Pueblo history. NPS connects regional migration with existing communities along the Rio Grande, in the Zuni region, and at Hopi villages. These are broad historical connections, not individually documented routes from each room at Aztec.",
+              "text": "Pueblo families left the Animas community by the end of the 1200s. The Park Service describes broader migrations toward the Rio Grande, the Zuni region and Hopi villages.",
               "sources": [
                 "https://www.nps.gov/azru/learn/historyculture/people.htm"
               ]
             },
             {
-              "text": "Many Southwestern Native peoples maintain spiritual relationships with this ancestral place through oral traditions, prayer, and ceremony. Archaeological dates explain episodes of building and use; they do not place an expiration date on those relationships. Read this local study alongside the Four Corners parent guide and the separate Chaco and Salmon studies.",
+              "text": "Southwestern Native communities maintain ties to Aztec Ruins through oral tradition, prayer and ceremony.",
               "sources": [
                 "https://www.nps.gov/azru/learn/historyculture/people.htm"
               ]
@@ -7573,7 +7574,7 @@
           "title": "Designing Aztec Ruins"
         },
         {
-          "url": "https://www.npshistory.com/publications/azru/timber-procurement.pdf",
+          "url": "https://npshistory.com/publications/azru/timber-procurement.pdf",
           "title": "Timber procurement dynamics at the descendant Chacoan cultural center of Aztec Ruins, New Mexico"
         },
         {
@@ -7587,6 +7588,10 @@
         {
           "url": "https://www.nps.gov/azru/learn/historyculture/earl-morris.htm",
           "title": "Earl Morris"
+        },
+        {
+          "url": "https://www.nps.gov/articles/aztec.htm",
+          "title": "Aztec Ruins National Monument overview"
         }
       ]
     },

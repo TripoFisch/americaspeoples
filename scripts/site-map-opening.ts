@@ -208,6 +208,27 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'#section-2',label:'Later occupation at Vichama'},
     ],
   },
+  aztec: {
+    title: 'Great houses in the Animas Valley',
+    terrainAlt: 'Shaded relief at Aztec Ruins showing West Ruin, its Great Kiva, Hubbard Tri-wall and Aztec East',
+    caption: 'The Great Kiva stands in West Ruin’s plaza. Hubbard lies just to the northwest, while Aztec East is a separate great house farther east.',
+    groups: [
+      {heading:'West Ruin',tone:'green',places:[
+        {id:'west-ruin',name:'West Ruin',record:'g20-aztec-kiva-l-first',section:1,row:null,offset:[-26,-6]},
+        {id:'west-great-kiva',name:'Great Kiva',record:'g20-aztec-great-kiva-late-use',section:3,row:'West Great Kiva',offset:[24,10]},
+      ]},
+      {heading:'Nearby structures',tone:'rust',places:[
+        {id:'hubbard',name:'Hubbard Tri-wall',record:'g20-aztec-hubbard-triwall',section:3},
+        {id:'aztec-east',name:'Aztec East',record:'g20-aztec-east-growth',section:2},
+      ]},
+    ],
+    links: [
+      {href:'https://www.nps.gov/npgallery/GetAsset/62b6a7fb-ca0a-4b18-9804-135f302fb985',label:'Park Service site plan ↗'},
+      {href:'https://www.nps.gov/azru/learn/historyculture/engineering-in-aztec-ruins.htm',label:'West Ruin construction plans ↗'},
+      {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'#section-4',label:'Pueblo migrations and connections'},
+    ],
+  },
 };
 
 export function siteMapOpening(

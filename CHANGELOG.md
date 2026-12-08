@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.16 — December 8, 2026
+
+Adds a linked map of Aztec Ruins, Park Service construction plans, and clearer explanations of the site’s building dates.
+
 ## 0.43.15 — December 8, 2026
 
 Adds a linked coast-to-valley map and clearer construction and occupation dates to the Caral and Supe Valley guide.

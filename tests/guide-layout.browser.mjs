@@ -152,6 +152,18 @@ try {
   assert.equal(await page.locator("#place-vichama th").textContent(), "Vichama: early sequence");
   assert.equal(await page.getByRole("link", { name: "UNESCO property map" }).getAttribute("href"), "https://whc.unesco.org/en/list/1269/maps/");
 
+  await page.goto(url + "sites/aztec.html");
+  const aztecMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await aztecMap.boundingBox()).y < 500);
+  assert.equal(await aztecMap.getByRole("link").count(), 4);
+  await aztecMap.getByRole("link", { name: "Great Kiva", exact: true }).click();
+  await page.waitForURL(/#place-west-great-kiva$/);
+  assert.match(await page.locator("#place-west-great-kiva").textContent(), /1934/);
+  await aztecMap.getByRole("link", { name: "Aztec East", exact: true }).click();
+  await page.waitForURL(/#place-aztec-east$/);
+  assert.equal(await page.locator("#place-aztec-east th").textContent(), "Aztec East");
+  assert.match(await page.getByRole("link", { name: "Park Service site plan" }).getAttribute("href"), /^https:\/\/www\.nps\.gov\/npgallery\//);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

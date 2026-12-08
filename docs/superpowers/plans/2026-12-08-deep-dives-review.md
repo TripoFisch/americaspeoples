@@ -32,8 +32,8 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 - [x] [Poverty Point](../../../sites/poverty-point.html) · live in v0.43.12
 - [x] [Hopewell earthworks](../../../sites/hopewell.html) · live in v0.43.13
 - [x] [Inca civilization and Qhapaq Ñan](../../../sites/inca-civilization.html) · live in v0.43.14
-- [ ] [Caral and the Supe Valley](../../../sites/caral-supe.html)
-- [ ] [Aztec: building and remaking an Animas community](../../../sites/aztec.html)
+- [x] [Caral and the Supe Valley](../../../sites/caral-supe.html) · live in v0.43.15
+- [ ] [Aztec Ruins](../../../sites/aztec.html)
 - [ ] [Pueblo Bonito: one house, several histories](../../../sites/pueblo-bonito.html)
 - [ ] [Hovenweep Castle & Square Tower Group](../../../sites/hovenweep-castle.html)
 - [ ] [Maya centers and networks](../../../sites/maya-centers.html)
