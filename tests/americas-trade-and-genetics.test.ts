@@ -118,6 +118,6 @@ test("expanded world-human-family and 3 new Deep Dives validate with media and t
     const layout = worldMapLayout(g);
     assert.ok(layout.height >= 400 && layout.height <= 1400, `${gid} height=${layout.height}`);
     const html = worldGuideHTML(g, allGuides, land);
-    assert.match(html, /<h2>The whole area in view<\/h2>/);
+    assert.match(html, /<h2>Map and dated finds<\/h2>/);
   }
 });

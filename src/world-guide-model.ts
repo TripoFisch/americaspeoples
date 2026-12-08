@@ -3,6 +3,8 @@ export interface WorldGuide {
  id:string;atlasIds:AtlasId[];category:'places'|'subjects'|'cultures'|'languages'|'origin-stories';title:string;description:string;intro:string;scope:string;
  map:{bounds:[number,number,number,number];scope:string;points:{id:string;label:string;coordinates:[number,number];date:string;description:string;sources:string[]}[]};
  sections:{heading:string;paragraphs:{text:string;sources:string[]}[];columns?:string[];rows?:{cells:string[];sources:string[]}[]}[];
+ sectionAliases?:Record<string,string>;
+ exploreBounds?:{from:number;to:number};
  sources:{title:string;url:string}[];relatedGuideIds?:string[];referenceMaps?:{title:string;url:string;description:string}[];voyageIds?:string[];
 }
 export type WorldGuideIndex=Pick<WorldGuide,'id'|'atlasIds'|'category'|'title'|'description'|'relatedGuideIds'|'voyageIds'>&{href:string};
@@ -37,6 +39,15 @@ export function validateWorldGuides(input:unknown):WorldGuide[]{
   for(const s of g.sections){
    if(!text(s.heading)||!Array.isArray(s.paragraphs)||s.paragraphs.some(p=>!text(p.text)||!cited(p.sources)))fail('uncited section');
    if(s.rows?.length&&(!s.columns?.length||s.rows.some(r=>r.cells.length!==s.columns!.length||!r.cells.every(text)||!cited(r.sources))))fail('invalid table');
+  }
+  if(g.sectionAliases!==undefined){
+   const aliases=g.sectionAliases;
+   const targets=new Set(['area-map',...g.sections.map((_,i)=>`reading-${i}`)]);
+   if(!aliases||typeof aliases!=='object'||Array.isArray(aliases)||Object.entries(aliases).some(([id,target])=>!/^reading-\d+$/.test(id)||targets.has(id)||!targets.has(target)))fail('invalid section alias');
+  }
+  if(g.exploreBounds!==undefined){
+   const range=g.exploreBounds;
+   if(!range||!Number.isInteger(range.from)||!Number.isInteger(range.to)||range.from< -7238050||range.to>1900||range.from>range.to)fail('invalid Explore bounds');
   }
   if(g.referenceMaps?.some(m=>!text(m.title)||!text(m.description)||!safeURL(m.url)))fail('invalid reference map');
   if(g.relatedGuideIds?.some(id=>!idPattern.test(id)||id===g.id))fail('invalid related guide');

@@ -9,10 +9,14 @@
         "asia-pacific"
       ],
       "category": "subjects",
-      "title": "Homo neanderthalensis: Every Mapped Fossil & aDNA Locality Across Eurasia",
-      "description": "Comprehensive Eurasian atlas of 121 confirmed Neanderthal skeletal, dental, and ancient-DNA localities from Portugal, Gibraltar, Wales, and submerged Doggerland across Europe, Crimea, Caucasus, Levant, and Zagros to Uzbekistan and Altai Siberia (~430–37 ka).",
-      "intro": "For roughly 400,000 years, Neanderthals (Homo neanderthalensis) inhabited an immense Eurasian belt stretching nearly 7,000 km from Atlantic Portugal and Wales to Siberia's Altai Mountains, and south to Gibraltar, Sicily/Calabria, Crete-adjacent Mani, Shukbah in Palestine, and the Iranian Zagros. Here we catalogue 121 major and regional confirmed skeletal, dental, and genetic localities across 11 provinces—separating verified human remains from purely lithic Mousterian scatter sites.",
-      "scope": "All 121 mapped confirmed Neanderthal fossil and ancient-DNA localities across Western Europe, Central/Eastern Europe, Balkans, Crimea, Caucasus, Anatolia, Levant, Zagros, Central Asia, and Altai Siberia (~430–37 ka).",
+      "title": "Neanderthal fossils and ancient DNA across Eurasia",
+      "description": "Explore fossil and ancient-DNA evidence from western Europe to the Altai Mountains.",
+      "intro": "Bones, teeth and ancient DNA trace Neanderthal populations across Eurasia. The record reaches back about 430,000 years to Sima de los Huesos in Spain. The last well-dated Neanderthal populations lived around 40,000 years ago.",
+      "scope": "The map has 19 regional markers. The catalogue has 121 entries with fossil or ancient-DNA evidence, including sites with debated dates or identifications.",
+      "exploreBounds": {
+        "from": -428050,
+        "to": -38050
+      },
       "map": {
         "bounds": [
           -11.0,
@@ -296,7 +300,7 @@
       },
       "sections": [
         {
-          "heading": "Emergence & Accretion: Sima de los Huesos to MIS 5e (430–120 ka)",
+          "heading": "Early Neanderthal evidence",
           "paragraphs": [
             {
               "text": "Neanderthal nuclear DNA divergence from Denisovans dates deep into the Middle Pleistocene (>430 ka): Sima de los Huesos in northern Spain already carries early Neanderthal nuclear DNA and derived mandibles by 430 ka, accompanied by transitional European fossils at Swanscombe (~400 ka), Steinheim (~300–250 ka), Saccopastore (~250 ka MIS 7), Pontnewydd (~225 ka), Biache-Saint-Vaast and Tourville-la-Rivière (~200 ka), Ehringsdorf (~230 ka), and early Southwest Asian teeth at Qaleh Kurd (Iran) and Tabun.",
@@ -345,19 +349,20 @@
           ]
         },
         {
-          "heading": "Demographic Isolation, Overlap & Disappearance (~45–38 ka) — Scope Note on Minor Fragments",
+          "heading": "Late populations and their disappearance",
           "paragraphs": [
             {
-              "text": "High-resolution hydroxyproline radiocarbon dating (Spy/Engis/Goyet ~44–40.6 ka, Vindija ~44–42 ka, Subalyuk ~40 ka, Sima de las Palomas ~43–40 ka, Bawa Yawan ~43–41 ka) combined with 2024 genomic sequencing of 'Thorin' from Grotte Mandrin (50,000 years isolated from contemporary late French groups!) reveals that final European Neanderthal populations splintered into tiny, genetically isolated pockets prior to ~40–39 ka, even as arriving Homo sapiens incorporated ~2% Neanderthal ancestry (captured directly in ~40 ka Peștera cu Oase 1 in Romania).",
+              "text": "Improved radiocarbon dating moved some European Neanderthal remains to earlier dates. DNA shows that some late populations had long histories of isolation. Neanderthals and modern humans also met and had children, as a genome from Peștera cu Oase in Romania shows.",
               "sources": [
                 "https://doi.org/10.1073/pnas.2022466118",
                 "https://doi.org/10.1016/j.jhevol.2024.103599",
                 "https://doi.org/10.1038/nature13621",
+                "https://doi.org/10.1038/s41586-026-10625-1",
                 "https://doi.org/10.1073/pnas.2520565123"
               ]
             },
             {
-              "text": "Transparency on scope: This atlas maps every major and regionally diagnostic confirmed Neanderthal skeletal, dental, and aDNA locality (121 named sites). Hundreds of additional tiny single-tooth museum fragments without firm stratigraphic dates (mostly within already mapped Dordogne/Charente/Belgian/Italian river valleys) and >1,000 purely stone-tool Mousterian sites lacking human bones are intentionally kept distinct from confirmed fossil sites.",
+              "text": "The catalogue focuses on remains and ancient DNA. Sites known only from stone tools and many undated fragments in museum collections fall outside its scope.",
               "sources": [
                 "https://doi.org/10.1038/nature13621",
                 "https://doi.org/10.1073/pnas.1521269113"
@@ -366,10 +371,10 @@
           ]
         },
         {
-          "heading": "Complete Eurasian Catalogue: All 121 Mapped Confirmed Neanderthal Localities",
+          "heading": "Catalogue of fossils and ancient DNA",
           "paragraphs": [
             {
-              "text": "Chronological listing of all 121 confirmed fossil and ancient-DNA localities visualized interactively inside #study/neanderthals.",
+              "text": "The table gives the site, estimated age and evidence, with a note about disputed dates or identifications where relevant.",
               "sources": [
                 "https://doi.org/10.1073/pnas.2520565123",
                 "https://doi.org/10.1038/nature13621"
@@ -398,7 +403,7 @@
               "cells": [
                 "Sima de los Huesos",
                 "About 430 ka (Rounded geological age of the fossil assemblage; DNA gives affinity rather than a direct date.)",
-                "Nuclear DNA places the Sima hominins on the Neanderthal side of the Neanderthal–Denisovan division.",
+                "Nuclear DNA from the Sima fossils shows a closer relationship to Neanderthals than to Denisovans.",
                 "Their mitochondrial affinity differs; one maternal lineage cannot stand in for the population history. Coordinates mark an approximate public locality, not a surveyed fossil position."
               ],
               "sources": [
@@ -408,9 +413,9 @@
             {
               "cells": [
                 "Barnfield Pit, Swanscombe (Kent, England)",
-                "c. 400 thousand years ago (MIS 11 Hoxnian) (Biostratigraphy, amino-acid racemization, and Hoxnian interglacial Thames terrace correlation.)",
-                "Three refitting parietal and occipital skull bones of a young woman discovered between 1935 and 1955 showing early incipient Neanderthal occipital traits amid pointed Acheulean handaxes above…",
-                "Facial skeleton absent; phylogenetic placement debates stem Neanderthal vs. broader H. heidelbergensis."
+                "About 400,000 years ago, based on the association with Thames terrace deposits from a warm period.",
+                "Three pieces from the back and sides of one skull were found between 1935 and 1955. The back of the skull has features associated with Neanderthals.",
+                "The face is missing. Researchers have proposed different classifications."
               ],
               "sources": [
                 "https://doi.org/10.1111/1467-9655.70142",
@@ -470,13 +475,14 @@
             {
               "cells": [
                 "Cova Negra (Xàtiva, Valencia, Spain)",
-                "c. 273–146 thousand years ago (OSL, ESR, and micro-CT paleopathology of CN-42170 temporal labyrinth inside Iberian Mousterian levels.)",
-                "Multilayered Iberian Neanderthal cave preserving rare inner-ear Down syndrome labyrinth anatomy in an ~6-year-old child who survived well beyond infancy thanks to compassionate collective…",
-                "Sparse absolute C14 dates in deep strata rely on combined ESR/OSL sediment series."
+                "About 273,000–146,000 years ago for the cave deposits.",
+                "An inner-ear bone (CN-46700) belonged to a Neanderthal child who lived to at least six years of age. Researchers identified features consistent with Down syndrome.",
+                "The child's survival suggests they received care. The fossil cannot identify who provided it."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2022.103279",
-                "https://doi.org/10.1016/j.quascirev.2023.108379"
+                "https://doi.org/10.1016/j.quascirev.2023.108379",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC11204207/"
               ]
             },
             {
@@ -1798,6 +1804,14 @@
         {
           "title": "Meyer et al. · Nuclear DNA sequences from Sima de los Huesos (Nature, 2016)",
           "url": "https://www.nature.com/articles/nature17405"
+        },
+        {
+          "title": "Iasi et al. · Genetic diversity of late Neanderthals in northwestern Europe (Nature, 2026)",
+          "url": "https://doi.org/10.1038/s41586-026-10625-1"
+        },
+        {
+          "title": "Conde-Valverde et al. · The child who lived: Down syndrome among Neanderthals? (Science Advances, 2024)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11204207/"
         },
         {
           "title": "Bird, E. E. et al. (2026). The Swanscombe fossil at 90: phylogeny, taxonomy, and place in human origins.",

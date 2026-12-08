@@ -1,0 +1,58 @@
+import assert from "node:assert/strict";
+import { browserFixture } from "../scripts/browser-fixture.mjs";
+
+const fixture = await browserFixture({ viewport: { width: 1440, height: 950 } });
+const { page, url } = fixture;
+const checkWideOpening = async () => {
+  const visual = await page.locator(".world-guide-visual").boundingBox();
+  const navigation = await page.getByRole("navigation", { name: "Page sections" }).boundingBox();
+  assert.ok(visual && navigation);
+  assert.ok(Math.abs(visual.y - navigation.y) < 30, "the chapter menu sits beside the opening visual");
+  assert.ok(navigation.x >= visual.x + visual.width, "the two desktop columns do not overlap");
+  assert.ok(navigation.y < 700, "the section links start in the first screen");
+};
+
+try {
+  await page.goto(url + "sites/chaco.html");
+  const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
+  assert.ok((await chacoRoads.boundingBox()).y < 650);
+  await chacoRoads.click();
+  const survey = page.getByRole("navigation", { name: "Chaco road survey sheets" });
+  const side = await survey.boundingBox();
+  const plate = await page.locator("#map-chaco-ancient-roads-san-juan-basin img").boundingBox();
+  assert.ok(plate.x + plate.width <= side.x && Math.abs(plate.y - side.y) < 280);
+  for (const [name, id] of [["Great North Road", "chaco-great-north-road-survey"], ["South Road", "chaco-south-road-survey"]]) {
+    await survey.getByRole("link", { name: new RegExp("^" + name) }).click();
+    const sheet = page.locator("#map-" + id);
+    await sheet.locator("img").evaluate(img => img.decode());
+    await sheet.getByRole("button", { name: "Zoom into map" }).click();
+    assert.match(await sheet.locator("output").textContent(), /150%/);
+  }
+
+  await page.goto(url + "sites/world-laetoli.html");
+  await checkWideOpening();
+  await page.locator(".world-guide-visual #area-map svg a").first().waitFor();
+  await page.getByRole("navigation", { name: "Page sections" }).getByRole("link", { name: "Sources" }).click();
+  await page.waitForURL(/\/world-laetoli\.html#sources$/);
+
+  await page.goto(url + "sites/world-everyday-writing.html");
+  await checkWideOpening();
+  const feature = page.locator(".world-writing-feature");
+  await feature.getByRole("img").waitFor();
+  assert.match(await feature.locator("blockquote").textContent(), /fresh.*cacao/i);
+  await page.getByRole("link", { name: "Browse originals and translations" }).click();
+  assert.ok(await page.getByRole("searchbox", { name: "Find a word or object" }).isVisible());
+  assert.doesNotMatch(await page.locator("main").textContent(), /Limits of Sea-Lane Maps/);
+
+  await page.goto(url + "sites/world-roman-cities.html#reading-6");
+  await page.locator('[id="reading-6"] + section[id="reading-4"]').waitFor();
+  assert.equal(await page.locator(".world-guide-feature img").count(), 1);
+
+  await page.goto(url + "sites/world-human-family.html");
+  await checkWideOpening();
+  assert.equal(await page.locator(".family-overview li").count(), 4);
+  await page.getByRole("link", { name: "Branching family tree", exact: true }).click();
+  await page.locator("#family-tree svg").first().waitFor();
+} finally {
+  await fixture.close();
+}

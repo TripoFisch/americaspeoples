@@ -40,6 +40,26 @@ test('static guides expose dated findings and citations, with one tooltip mechan
  assert.match(worldGuideHTML(copy,[copy],{type:'FeatureCollection',features:[]}),/&lt;img/);
 });
 
+test('guides lead with their map and chapter menu, preserve old anchors, and escape emphasis',()=>{
+ const [g]=validateWorldGuides([{...guide,sectionAliases:{'reading-2':'reading-0'},sections:[{heading:'Evidence',paragraphs:[{text:'The **stone <tool>** was dated.',sources:[source]}]}]}]);
+ const html=worldGuideHTML(g,[g],{type:'FeatureCollection',features:[]});
+ const opening=html.slice(html.indexOf('class="world-guide-opening"'),html.indexOf('id="reading-2"'));
+ assert.match(opening,/id="area-map"/);
+ assert.match(opening,/aria-label="Page sections"/);
+ assert.match(opening,/href="#reading-0"/);
+ assert.match(html,/id="reading-2"[^>]*><\/span><section id="reading-0"/);
+ assert.match(html,/<strong>stone &lt;tool&gt;<\/strong>/);
+ assert.doesNotMatch(html,/Sources checked and linked above/);
+ assert.throws(()=>validateWorldGuides([{...guide,sectionAliases:{'reading-0':'area-map'}}]),/section alias/i);
+});
+
+test('editorial date bounds override map labels and unfiltered links explain their destination',()=>{
+ const [dated,undated]=[validateWorldGuides([{...guide,exploreBounds:{from:-428050,to:-35050}}])[0],validateWorldGuides([{...guide,map:{...guide.map,points:[{...guide.map.points[0],date:'Late Pleistocene'}]}}])[0]];
+ const land={type:'FeatureCollection' as const,features:[]};
+ assert.match(worldGuideHTML(dated,[dated],land),/#explore\?from=-428050&to=-35050/);
+ assert.match(worldGuideHTML(undated,[undated],land),/#explore\?wrecks=0">Open the global map/);
+});
+
 test('Pacific guide maps cross the date line without moving find coordinates',()=>{
  const g=structuredClone(guide);g.map.bounds=[58,-49,245,72];g.map.points[0].coordinates=[-149.4,-17.6];
  const [valid]=validateWorldGuides([g]);const m=worldMapLayout(valid);const [x,y]=m.project([-149.4,-17.6]);

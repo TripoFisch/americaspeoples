@@ -50,6 +50,11 @@ export async function readWritingExamples():Promise<WritingExample[]>{
  }
  return validateWritingExamples(rows);
 }
+export function writingFeatureHTML(example:WritingExample):string{
+ const {original,translation}=example;
+ if(original.kind!=='image')return '';
+ return `<figure class="world-writing-feature"><a href="#text-${esc(example.id)}"><img src="writing-media/${esc(original.file!)}" width="${original.width}" height="${original.height}" alt="${esc(example.title)} photographed for ${esc(original.creator)}" decoding="async"></a><figcaption><h2>${esc(example.title)}</h2><p>${esc(example.date)} · ${esc(example.place)}</p><blockquote>${esc(translation.text)}</blockquote><p><a href="#text-${esc(example.id)}">Read the object record</a> · <a href="${esc(translation.sourceUrl)}">${esc(translation.translator)}</a></p><small>Image: ${esc(original.creator)} · <a href="${esc(original.licenseUrl)}">${esc(original.license)}</a></small></figcaption></figure>`;
+}
 export function writingCollectionHTML(examples:WritingExample[],filters=true):string{
  if(!examples.length)return '';
  const languages=[...new Set(examples.map(e=>e.language))].sort(),genres=[...new Set(examples.map(e=>e.genre))].sort();

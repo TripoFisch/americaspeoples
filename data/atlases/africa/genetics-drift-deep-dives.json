@@ -12,10 +12,10 @@
         "asia-pacific"
       ],
       "category": "subjects",
-      "title": "Global Genetic Drift, Bottlenecks & Continental Divergence: Africa, Australia, Europe & Americas",
-      "description": "Why Out-of-Africa founder bottlenecks, ~45,000 years of Sahul isolation, Europe's 3-wave farm-steppe synthesis, and the Beringian Standstill made continents diverge sharply—and what remained shared.",
-      "intro": "Modern human populations hold remarkably uniform shared biology (~99.9%), yet successive serial bottlenecks, millennia of geographic isolation, and prehistoric mass migrations carved distinctive continental genomic signatures.",
-      "scope": "Serial founder effect, Khoe-San & rainforest African peak diversity, Sahul Australia internal desert drift, European WHG–Anatolian–Yamnaya mergers, Beringian Standstill, and Amazonian Population Y.",
+      "title": "How migration and isolation shaped human genetic variation",
+      "description": "Explore how migration, contact and chance changed the frequency of inherited variants across generations.",
+      "intro": "Genetic drift is the change in how common inherited variants are through chance. Its effects are easiest to see in small populations. Migration, contact and isolation also change patterns of ancestry over time. These histories overlap and vary within regions.",
+      "scope": "Examples come from studies in Africa, Sahul, Europe and the Americas. Sahul was the landmass that joined Australia and New Guinea at lower sea levels.",
       "map": {
         "bounds": [
           -168,
@@ -23,7 +23,7 @@
           172,
           72
         ],
-        "scope": "Global genetic sampling localities and founder-effect bottlenecks across five inhabited continents.",
+        "scope": "Pins show selected study regions and places discussed in research on population history.",
         "points": [
           {
             "id": "east-africa-origin",
@@ -150,10 +150,10 @@
       },
       "sections": [
         {
-          "heading": "Serial founder bottlenecks and global heterozygosity decay",
+          "heading": "What happens when a small group moves",
           "paragraphs": [
             {
-              "text": "Genetic drift operates strongest in small isolated groups: whenever a small band budded eastward out of Africa and later across continents, neutral genetic diversity dropped roughly 0.008–0.015 per thousand kilometers traveled—making sub-Saharan Africans Earth's most diverse humans and South Americans Earth's most bottlenecked.",
+              "text": "A small group that settles in a new place carries a sample of the inherited variation in a larger population. Chance can change which variants are common in its descendants. Studies of genetic diversity use this process to model some of the effects of early migrations out of Africa.",
               "sources": [
                 "https://doi.org/10.1073/pnas.0507611102",
                 "https://doi.org/10.1073/pnas.0903341106",
@@ -164,10 +164,10 @@
           ]
         },
         {
-          "heading": "Sahul isolation: why Australia diverged so sharply from Eurasia and the Americas",
+          "heading": "Population history within Sahul",
           "paragraphs": [
             {
-              "text": "Descendants of an early non-African wave crossed Wallacea into Sahul ~58–50 ka, separated from East Eurasians tens of millennia before Europe's Holocene migrations or Beringia's Last Glacial Maximum standstill. Across ~45,000 years of minimal outside contact, central deserts drove steep internal drift between Southwest, Northeast, and Tiwi Aboriginal communities.",
+              "text": "Early populations reached Sahul by crossing islands and straits in Wallacea. Genetic studies of present-day communities find long histories of regional population structure within Australia and New Guinea.",
               "sources": [
                 "https://doi.org/10.1038/nature18299",
                 "https://doi.org/10.1126/science.1211177",
@@ -177,7 +177,7 @@
               ]
             },
             {
-              "text": "Meanwhile, neighboring Papuan highland valleys accumulated extreme valley-to-valley genetic differentiation exceeding major continental regions, amplified by ~4–6% archaic Denisovan DNA largely absent from Europe.",
+              "text": "Papuan population studies also find differences among nearby communities and evidence of ancestry from Denisovans, an ancient group related to Neanderthals.",
               "sources": [
                 "https://doi.org/10.1038/s41586-021-03236-5",
                 "https://doi.org/10.1093/molbev/msab238",
@@ -188,7 +188,7 @@
           ]
         },
         {
-          "heading": "Europe's three-wave genomic assembly vs. America's Beringian bottleneck",
+          "heading": "Ancient migration in Europe and through Beringia",
           "paragraphs": [
             {
               "text": "Unlike Australia's deep uninterrupted regional continuity, ancient DNA from 1,600+ western Eurasians proves Europe was genetically remade twice: Anatolian farmers (~7000–4000 BCE) replaced most Mesolithic hunter-gatherers, followed by Pontic–Caspian Yamnaya steppe herders (~3000 BCE) introducing Ancient North Eurasian ancestry.",

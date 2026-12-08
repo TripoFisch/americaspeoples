@@ -47,6 +47,7 @@ const phases = [
   ["Atlas navigation, active Europe and remaining previews", node, ["scripts/browser-atlases.mjs"]],
   ["Northern Europe movie, boundaries, networks and population", node, ["tests/europe.browser.mjs"]],
   ["World deep dives, original texts and connected voyages", node, ["tests/world-guides.browser.mjs"]],
+  ["Desktop guide openings, feature links and preserved section anchors", node, ["tests/guide-layout.browser.mjs"]],
   ["Wreck density, fresh losses and accumulated background", node, ["tests/wreck-density.browser.mjs"]],
   ["Maritime guide maps and seasonal tables", node, ["tests/maritime-guides.browser.mjs"]],
   ["Packaged history documentation", node, ["--import", "tsx", "--test", "tests/history-release.artifact.ts"]],

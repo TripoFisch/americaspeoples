@@ -446,35 +446,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Great Zimbabwe, Mapungubwe Hill & K2, Mapela Hill distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1017/s0003598x00049516"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across africa.",
-              "sources": [
-                "https://doi.org/10.1017/s0003598x00097726"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/364/",
-                "https://doi.org/10.1017/s0003598x00049516"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -558,7 +529,11 @@
           "url": "https://whc.unesco.org/en/list/364/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Great Zimbabwe and the Zimbabwe Plateau."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-aksum",
@@ -753,35 +728,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Aksum (Bieta Giyorgis & Stelae Field), Yeha, Beta Samati distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1080/00934690.2024.2430088"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across africa.",
-              "sources": [
-                "https://doi.org/10.1080/0067270x.2014.943484"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/15/",
-                "https://doi.org/10.1080/00934690.2024.2430088"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -861,7 +807,11 @@
           "url": "https://whc.unesco.org/en/list/15/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Aksum, Yeha and the Northern Horn Highlands."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-kilwa-kisiwani",
@@ -1040,35 +990,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Kilwa Kisiwani & Songo Mnara, Unguja Ukuu (Zanzibar), Chwaka (Pemba Island) distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1080/00934690.2024.2439219"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across africa.",
-              "sources": [
-                "https://doi.org/10.1080/15564894.2021.1988007"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/144/",
-                "https://doi.org/10.1080/00934690.2024.2439219"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -1140,7 +1061,11 @@
           "url": "https://whc.unesco.org/en/list/144/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Kilwa Kisiwani and the Swahili Coral-Stone Towns."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-kerma-meroe",
@@ -1309,35 +1234,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Kerma (Deffufa & Eastern Cemetery), Letti Basin (Southern Kerma), Jebel Barkal (Napata) distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1080/00438243.2025.2567057"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across africa.",
-              "sources": [
-                "https://doi.org/10.5070/d68061375"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/1073/",
-                "https://doi.org/10.1080/00438243.2025.2567057"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -1419,7 +1315,11 @@
           "url": "https://whc.unesco.org/en/list/1073/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Kerma, Napata and Meroë: Cities of Kush."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-mecca",
@@ -3357,35 +3257,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Giza Plateau & Heit el-Ghurab, Saqqara, Abusir & Dahshur, Abydos (Umm el-Qaʿab) distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.3390/heritage5030136"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across africa.",
-              "sources": [
-                "https://doi.org/10.3390/heritage9010005"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/86/",
-                "https://doi.org/10.3390/heritage5030136"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -3458,7 +3329,11 @@
           "url": "https://whc.unesco.org/en/list/86/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Memphis, Giza & Ancient Thebes."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-timbuktu-gao-mali",
@@ -3633,35 +3508,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Timbuktu (Sankoré & Djinguereber), Gao & Tomb of Askia, Essouk-Tadmakka (Adrar des Ifoghas) distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1080/0067270x.2012.674256"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across africa.",
-              "sources": [
-                "https://doi.org/10.5194/isprs-archives-xliv-m-1-2020-913-2020"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/119/",
-                "https://doi.org/10.1080/0067270x.2012.674256"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -3730,7 +3576,11 @@
           "url": "https://whc.unesco.org/en/list/119/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Timbuktu, Gao & Inland Niger Delta."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-lalibela-harar-ethiopia",
@@ -3888,35 +3738,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Lalibela Rock-Hewn Churches (Lasta), Aksum (Early Highland Precedent), Gondar (Fasil Ghebbi) distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1080/0067270x.2011.647949"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across africa.",
-              "sources": [
-                "https://doi.org/10.5772/intechopen.88248"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/18/",
-                "https://doi.org/10.1080/0067270x.2011.647949"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -3985,7 +3806,11 @@
           "url": "https://whc.unesco.org/en/list/18/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Lalibela, Gondar & Harar Jugol."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-carthage-leptis-north-africa",
@@ -4165,35 +3990,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Carthage & Punic Kerkuane, Leptis Magna & Sabratha, Timgad (Thamugadi) & Tipasa distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1016/j.jas.2016.04.002"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across africa and europe.",
-              "sources": [
-                "https://doi.org/10.1007/s12520-024-01959-w"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/37/",
-                "https://doi.org/10.1016/j.jas.2016.04.002"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -4286,7 +4082,11 @@
           "url": "https://whc.unesco.org/en/list/37/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Carthage, Leptis Magna & North Africa."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-gobekli-catalhoyuk-anatolia",
@@ -4446,35 +4246,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Göbekli Tepe (Şanlıurfa), Karahan Tepe (Taş Tepeler), Çatalhöyük (Konya Plain) distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1002/evan.70017"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across asia-pacific.",
-              "sources": [
-                "https://doi.org/10.15184/aqy.2023.67"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/1572/",
-                "https://doi.org/10.1002/evan.70017"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -4543,7 +4314,11 @@
           "url": "https://whc.unesco.org/en/list/1572/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Göbekli Tepe, Çatalhöyük & Hattusha."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-uruk-babylon-nineveh",
@@ -4717,35 +4492,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Uruk (Warka), Ur & Eridu Canals, Babylon distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.15184/aqy.2025.19"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across asia-pacific.",
-              "sources": [
-                "https://doi.org/10.24908/iqurcp15482"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/1481/",
-                "https://doi.org/10.15184/aqy.2025.19"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -4814,7 +4560,11 @@
           "url": "https://whc.unesco.org/en/list/1481/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Uruk, Ur, Babylon & Nineveh."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-mohenjo-daro-harappa-indus",
@@ -4986,35 +4736,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Mohenjo-daro (Sindh), Harappa (Punjab), Dholavira (Kachchh, Gujarat) distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1017/cbo9781139020633"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across asia-pacific.",
-              "sources": [
-                "https://doi.org/10.55014/pij.v5i2.185"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/138/",
-                "https://doi.org/10.1017/cbo9781139020633"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -5063,7 +4784,11 @@
           "url": "https://whc.unesco.org/en/list/138/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Mohenjo-daro, Harappa & Dholavira."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-persepolis-pasargadae-iran",
@@ -5216,35 +4941,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Persepolis (Takht-e Jamshid), Pasargadae, Bisotun Cliff Inscription distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.4000/abstractairanica.56612"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across asia-pacific.",
-              "sources": [
-                "https://doi.org/10.66224/pjas.6.22.237"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/114/",
-                "https://doi.org/10.4000/abstractairanica.56612"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -5289,7 +4985,11 @@
           "url": "https://whc.unesco.org/en/list/114/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Persepolis, Pasargadae & Bisotun."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-petra-palmyra-levant",
@@ -5445,35 +5145,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Petra (Rose Canyon Capital), Hegra / Al-Hijr (Al-Ula), Palmyra (Tadmor) distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1007/s10814-024-09203-8"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across asia-pacific.",
-              "sources": [
-                "https://doi.org/10.1111/2041-5370.12048"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/326/",
-                "https://doi.org/10.1007/s10814-024-09203-8"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -5522,7 +5193,11 @@
           "url": "https://whc.unesco.org/en/list/326/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Petra, Hegra & Palmyra."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-knossos-mycenae-athens",
@@ -5713,35 +5388,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Knossos (Minoan Crete), Mycenae & Tiryns (Argolid), Palace of Nestor (Pylos) distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1017/9781009342889"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across europe.",
-              "sources": [
-                "https://doi.org/10.1016/j.cell.2021.03.039"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/1733/",
-                "https://doi.org/10.1017/9781009342889"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -5818,7 +5464,11 @@
           "url": "https://whc.unesco.org/en/list/1733/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Knossos, Mycenae & Classical Athens."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-pompeii-rome-ostia",
@@ -5978,35 +5628,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Imperial Rome (Fora & Testaccio), Ostia Antica & Imperial Portus, Pompeii & Herculaneum distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.1080/17458927.2025.2589007"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across europe.",
-              "sources": [
-                "https://doi.org/10.1017/9781316226438"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/91/",
-                "https://doi.org/10.1080/17458927.2025.2589007"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -6071,7 +5692,11 @@
           "url": "https://whc.unesco.org/en/list/91/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Pompeii, Imperial Rome & Ostia."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     },
     {
       "id": "world-borobudur-bagan-se-asia",
@@ -6241,35 +5866,6 @@
               ]
             }
           ]
-        },
-        {
-          "heading": "3. Stratigraphy, Chronological Controls & Inter-Regional Reach",
-          "paragraphs": [
-            {
-              "text": "Published excavations and remote-sensing surveys across Borobudur (Kedu Plain, Java), Prambanan (Central Java), Bagan (Irrawaddy Dry Zone, Myanmar) distinguish monumental construction events from long centuries of everyday craft, agricultural provisioning, and ritual reuse—relying on radiocarbon series, ceramic seriation, epigraphy, and geoarchaeological sediment cores rather than unverified royal annals alone.",
-              "sources": [
-                "https://doi.org/10.26593/risa.v2i03.2950.232-248"
-              ]
-            },
-            {
-              "text": "Exchange connections preserved across metallurgical ores, timber/stone sourcing, exotic prestige wares, and architectural styles demonstrate how each local horizon sat inside much broader continental corridors across asia-pacific.",
-              "sources": [
-                "https://doi.org/10.54631/vs.2023.71-321707"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Conservation Context, Public Heritage & Evidentiary Limits",
-          "paragraphs": [
-            {
-              "text": "Ongoing conservation balancing living community custodianship, climate/erosion stressors, and non-invasive geophysical mapping continues to refine older 19th- and 20th-century excavation hypotheses. Map coordinates pinpoint documented archaeological properties and research zones rather than rigid ancient territorial borders.",
-              "sources": [
-                "https://whc.unesco.org/en/list/592/",
-                "https://doi.org/10.26593/risa.v2i03.2950.232-248"
-              ]
-            }
-          ]
         }
       ],
       "sources": [
@@ -6322,7 +5918,11 @@
           "url": "https://whc.unesco.org/en/list/592/",
           "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Borobudur, Prambanan & Bagan."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-0",
+        "reading-3": "area-map"
+      }
     }
   ]
 }

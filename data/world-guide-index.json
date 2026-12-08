@@ -808,8 +808,8 @@
         "asia-pacific"
       ],
       "category": "subjects",
-      "title": "Global Genetic Drift, Bottlenecks & Continental Divergence: Africa, Australia, Europe & Americas",
-      "description": "Why Out-of-Africa founder bottlenecks, ~45,000 years of Sahul isolation, Europe's 3-wave farm-steppe synthesis, and the Beringian Standstill made continents diverge sharply—and what remained shared.",
+      "title": "How migration and isolation shaped human genetic variation",
+      "description": "Explore how migration, contact and chance changed the frequency of inherited variants across generations.",
       "href": "sites/world-global-genetic-drift-divergence.html",
       "relatedGuideIds": [
         "world-human-family",
@@ -844,8 +844,8 @@
         "africa"
       ],
       "category": "subjects",
-      "title": "Australopithecus: Every Published Fossil Locality Across Africa",
-      "description": "Complete species-by-species and basin-by-basin catalogue of 39 published Australopithecus fossil localities across East, Central (Chad), and Southern Africa (~5.0–1.98 Ma).",
+      "title": "Australopithecus fossils and footprints across Africa",
+      "description": "Explore fossils and footprints from Ethiopia, Kenya, Tanzania, Chad and South Africa.",
       "href": "sites/world-australopithecus-fossils.html",
       "relatedGuideIds": [
         "world-lucy",
@@ -862,8 +862,8 @@
         "asia-pacific"
       ],
       "category": "subjects",
-      "title": "Before 1 Million Years Ago: Every Global Hominin & Tool Site (7.0–1.0 Ma)",
-      "description": "Exhaustive planetary inventory of 164 hominin fossil and archaeological localities dated older than 1.0 Ma across Africa, the Levant, Caucasus, Europe, Asia, and oceanic Wallacea—plus species attributions and dispersal routes.",
+      "title": "Early human relatives and stone tools before one million years ago",
+      "description": "Compare fossils, stone tools and markings on bones across Africa, Eurasia and the islands of Wallacea.",
       "href": "sites/world-pre-1ma-world.html",
       "relatedGuideIds": [
         "world-human-family",
@@ -1611,8 +1611,8 @@
         "asia-pacific"
       ],
       "category": "subjects",
-      "title": "Homo neanderthalensis: Every Mapped Fossil & aDNA Locality Across Eurasia",
-      "description": "Comprehensive Eurasian atlas of 121 confirmed Neanderthal skeletal, dental, and ancient-DNA localities from Portugal, Gibraltar, Wales, and submerged Doggerland across Europe, Crimea, Caucasus, Levant, and Zagros to Uzbekistan and Altai Siberia (~430–37 ka).",
+      "title": "Neanderthal fossils and ancient DNA across Eurasia",
+      "description": "Explore fossil and ancient-DNA evidence from western Europe to the Altai Mountains.",
       "href": "sites/world-neanderthal-fossils.html",
       "relatedGuideIds": [
         "world-human-family",

@@ -2,6 +2,12 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.5 — December 7, 2026
+
+- Makes the Chacoan road surveys easy to reach and compare, with clearer keys and a separate schematic.
+- Adds illustrated openings and section navigation to Deep Dives and site guides.
+- Removes duplicated and misplaced prose, clarifies fossil catalogue coverage, and improves dated Explore links.
+
 ## 0.43.4 — December 7, 2026
 
 Revalidates the Spread of Peoples landing page data so returning visitors see updated evidence labels on a normal visit.

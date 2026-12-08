@@ -1,9 +1,9 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { marked } from 'marked';
 import { build as esbuild } from 'esbuild';
-import {copyReferenceMaps,referenceMapsHTML,type GuideReferenceMaps} from './guide-reference-maps';
+import {copyReferenceMaps,hasChacoRoadSheets,referenceMapsHTML,type GuideReferenceMaps} from './guide-reference-maps';
 import {guideMapViewerCSS} from '../src/guide-map-viewer';
-import {createSiteOverview,createGuideMaps,siteOverviewHTML} from '../src/site-overview-map';
+import {createGuideMaps,siteOverviewHTML} from '../src/site-overview-map';
 import type {SiteGuide} from '../src/site-guides';
 import {createHash} from 'node:crypto';
 import { roadMapHTML, type RoadNetwork } from '../src/road-map';
@@ -15,6 +15,7 @@ import { topics } from '../src/topic-dives';
 import { villagePlansHTML, villagePlanCSS, type VillagePlan } from './village-plan-build';
 import {buildWorldGuides} from './world-guide-build';
 import { copySite3DModels, site3DCSS, site3DHTML, validateSite3DManifest, type Site3DManifest } from './site-3d-build';
+import { guideSectionNavigation, siteGuideLayoutCSS } from './site-guide-layout';
 
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
 /** Safe rendering for independently authored Markdown. Raw third-party research
@@ -58,7 +59,7 @@ main{max-width:1160px;margin:auto;padding:1.75rem 2rem 5rem}h1{font-size:clamp(2
 /** CSS shared by every guide page, written once to sites/guide.css instead of
  *  being inlined into each of the ~220 generated pages. Page-specific CSS
  *  (pageCSS) stays inline. */
-export function guideStylesheet():string{return `${css}${guideMapViewerCSS}${guideReadingCSS}${attributionCSS}${guideConnectionsCSS}${site3DCSS}`;}
+export function guideStylesheet():string{return `${css}${guideMapViewerCSS}${guideReadingCSS}${attributionCSS}${guideConnectionsCSS}${site3DCSS}${siteGuideLayoutCSS}`;}
 /** Content hash, so browsers refetch the shared stylesheet whenever it changes. */
 const guideStylesheetVersion=():string=>createHash('sha256').update(guideStylesheet()).digest('hex').slice(0,12);
 export function shell(title:string, body:string, up='../', pageCSS='', activeNav='#dives'):string {
@@ -119,15 +120,15 @@ export async function buildSiteGuides():Promise<void> {
     const review = reports.get(guide.report);if(!review) throw Error('Missing research source status '+guide.report);
     const includedIds=new Set([...guide.recordIds,...guide.referenceRecordIds??[]]);
     const rows = records.filter(r => includedIds.has(r.id));
-    const overview=guide.kind!=='site'?null:createSiteOverview(guide,records,guides);
-    let overviewHTML='';
+    const overviews: {id:string;title:string;html:string}[]=[];
     for(const map of guide.kind==='culture'?[]:createGuideMaps(guide,records,guides)){
       const asset=terrain.maps.find(m=>m.id===map.id);
       if(!asset || asset.bounds.some((n,i)=>Math.abs(n-map.bounds[i])>1e-8))throw Error('Unregistered terrain '+map.id);
       const bytes=await readFile('data/guide-terrain/'+asset.file);
       if(createHash('sha256').update(bytes).digest('hex')!==asset.sha256)throw Error('Terrain hash mismatch '+map.id);
-      overviewHTML+=siteOverviewHTML(map).replace('</figcaption>',` Contours: ${asset.contourIntervalMeters} metres. <a href="../guide-terrain/${esc(asset.file)}" target="_blank" rel="noopener">Open ${asset.pixels[0].toLocaleString()} × ${asset.pixels[1].toLocaleString()} relief image</a> · <a href="../guide-terrain/sources.json">Map sources and resolution</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain credits</a>.</figcaption>`);
-      overviewHTML+=`<p class="map-quality">${esc(map.scopeNote??'Mapped study area; wider exchange connections remain in the shared atlas.')}${asset.sampleSpacingMeters?' Terrain sampling ~'+asset.sampleSpacingMeters+' m at centre.':''}</p>`;
+      const mapHTML=siteOverviewHTML(map).replace('</figcaption>',` Contours: ${asset.contourIntervalMeters} metres. <a href="../guide-terrain/${esc(asset.file)}" target="_blank" rel="noopener">Open ${asset.pixels[0].toLocaleString()} × ${asset.pixels[1].toLocaleString()} relief image</a> · <a href="../guide-terrain/sources.json">Map sources and resolution</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain credits</a>.</figcaption>`);
+      const mapQuality=`<p class="map-quality">${esc(map.scopeNote??'Mapped study area; wider exchange connections remain in the shared atlas.')}${asset.sampleSpacingMeters?' Terrain sampling ~'+asset.sampleSpacingMeters+' m at centre.':''}</p>`;
+      overviews.push({id:map.id,title:map.title,html:mapHTML+mapQuality});
     }
     const related = guideConnectionsHTML(guide.id,guides,topics)+(['maya-centers','maya-culture','monte-alban','inca-civilization'].includes(guide.id)?'<section><h2>Read original Indigenous American texts</h2><p><a href="world-everyday-writing.html?region=americas#everyday-texts">Explore original writing beside English translations</a>: vessel labels, deliveries, property and irrigation, with pre-contact and colonial witnesses dated separately.</p></section>':'');
     const parent=guides.find(g=>g.id===guide.parentGuideId);
@@ -147,7 +148,54 @@ export async function buildSiteGuides():Promise<void> {
     const regionalHref=isPacific?'../#atlas/pacific':'../#movie';
     const returnBar=guide.kind==='site'?`<p class="guide-return-bar"><a data-atlas-return href="${regionalHref}">← Return to atlas</a></p>`:'';
     const crossLinks=`<section class="atlas-crosslinks" aria-label="Explore in interactive views"><h2>Explore in the interactive atlas</h2><p><a href="${exploreHref}">Open this era on global Explore ↗</a> · <a href="${regionalHref}">Open ${isPacific?'Pacific':'Americas'} atlas ↗</a> · <a href="../#physical">Climate, sea level &amp; ice-sheet context ↗</a></p></section>`;
-    await writeFile(guide.href,shell(guide.title,`<div class="eyebrow">${esc(guide.region)} · ${guide.kind==='culture'?'CULTURE / CIVILIZATION':guide.kind==='route'?'SEA ROUTES / MARITIME HISTORY':'PLACE / COMPLEX'}</div><h1>${esc(guide.title)}</h1><p class="lead">${esc(content?.intro ?? guide.description)}</p>${returnBar}<p><a href="../#dives/${guide.topicId||guide.kind==='route'?'subjects':guide.kind==='culture'?'cultures':'places'}">Browse ${guide.topicId||guide.kind==='route'?'subject':guide.kind==='culture'?'culture':'place'} deep dives</a>${guide.topicId?` · <a href="../#topic/${esc(guide.topicId)}">Watch the independent movie</a>`:guide.storyId?` · <a href="../#story/${esc(guide.storyId)}">Watch the contextual movie</a>`:''}</p>${section3d}${overviewHTML}${referenceMapsHTML(guide.id,referenceMaps)}${villagePlans}${regionalNav}${narrative}<nav class="local-nav" aria-label="Page sections">${section3d?'<a href="#model-3d">3D survey</a>':''}${narrative?'<a href="#historical-narrative">A closer reading</a>':''}${overview?`<a href="#site-overview-${esc(guide.id)}-heading">Labeled terrain map</a>`:''}${referenceMaps.assets.some(m=>m.guideIds.includes(guide.id))||referenceMaps.linkedReferences.some(m=>m.guideIds.includes(guide.id))?'<a href="#area-reference-maps">Wider-area survey maps</a>':''}${villagePlans?'<a href="#village-plans">Village plans</a>':''}<a href="#architecture">${guide.kind==='culture'?'Culture overview':guide.kind==='route'?'Routes &amp; conditions':'Sites &amp; architecture'}</a>${content.roadNetwork?'<a href="#roads">Road-network map</a>':''}${content.sections.map((section,i)=>`<a href="#section-${i}">${esc(section.heading)}</a>`).join('')}<a href="#evidence">Atlas evidence</a>${related?'<a href="#related-dives">Related dives</a>':''}<a href="#further-reading">Further reading</a><a href="#research">Research source</a><a href="#sources">Sources</a></nav>${content?.roadNetwork?`<div id="roads">${roadMapHTML(content.roadNetwork)}</div>`:''}<div id="architecture">${sections}</div><section id="evidence"><h2>Places, finds and events on the map</h2>${evidence||'<p>The linked scholarly sources provide background. Site-level findings are mapped only with qualified dates and locations; this page does not invent settlement dots.</p>'}</section>${crossLinks}${related}${furtherReading}<section id="research"><h2>Research source</h2><p><a href="reports/${esc(review.id)}.html">Research source and access status ↗</a></p><p>${review.publication==='original-source-review'?'This guide uses original publications and institutional records; source-check notes remain private.':'Consensus helped us discover literature for this separately authored deep dive. Its full Deep Research reviews are retained privately and are not reproduced here. Follow the source-status link to explore the research on Consensus; access may require your own account.'}</p></section><section id="sources"><h2>Page sources</h2><ul>${content?.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')??''}</ul><p>The editorial summaries above use linked scholarly and institutional sources. Research leads do not replace the atlas’s individually reviewed evidence records.</p></section>`, '../', villagePlans ? villagePlanCSS : ''));
+    const chacoRoads=hasChacoRoadSheets(guide.id);
+    const surveys=referenceMapsHTML(guide.id,referenceMaps);
+    const leadMap=overviews.find(map=>map.id===guide.id)??overviews[0];
+    const otherMaps=overviews.filter(map=>map!==leadMap);
+    const terrainMaps=(leadMap?.html??'')+otherMaps.map(map=>`<details class="guide-more-maps"><summary>${esc(map.title)}</summary><div>${map.html}</div></details>`).join('');
+    const geographyLabel=guide.kind==='culture'?'Culture overview':guide.kind==='route'?'Routes & conditions':'Sites & architecture';
+    const priorityLinks=[
+      ...(chacoRoads?[{id:'roads',label:'Chacoan roads'}]:[]),
+      ...(leadMap?[{id:`site-overview-${leadMap.id}-heading`,label:chacoRoads?'Canyon terrain':'Terrain map'}]:[]),
+      ...(villagePlans?[{id:'village-plans',label:'Village plans'}]:[]),
+      {id:'architecture',label:geographyLabel},
+      ...(section3d?[{id:'model-3d',label:'3D views'}]:[]),
+      ...(narrative?[{id:'historical-narrative',label:'History & photographs'}]:[]),
+      {id:'evidence',label:'Atlas evidence'},
+      {id:'sources',label:'Sources'},
+      {id:'further-reading',label:'Further reading'},
+    ];
+    const chapterLinks=[
+      ...otherMaps.map(map=>({id:`site-overview-${map.id}-heading`,label:map.title})),
+      ...(surveys?[{id:'area-reference-maps',label:chacoRoads?'Road survey sheets':'Reference maps'}]:[]),
+      ...(content.roadNetwork&&!chacoRoads?[{id:'roads',label:'Road-network map'}]:[]),
+      ...content.sections.map((section,i)=>({id:`section-${i}`,label:section.heading})),
+      ...(related?[{id:'related-dives',label:'Related dives'}]:[]),
+      {id:'research',label:'Research source'},
+    ];
+    const roadSections=content.roadNetwork
+      ? chacoRoads
+        ? `<section id="roads" aria-labelledby="chaco-roads-heading"><h2 id="chaco-roads-heading">Chacoan roads</h2>
+          <p>These Bureau of Land Management surveys record individual road traces. Their continuity and use are still debated.</p>
+          ${surveys}<details class="road-schematic"><summary>Great North Road schematic and source notes</summary>${roadMapHTML(content.roadNetwork,{corridor:true})}</details></section>`
+        : `<div id="roads">${roadMapHTML(content.roadNetwork)}</div>`
+      : '';
+    const villageLeads=guide.id==='hovenweep-castle';
+    const category=guide.topicId||guide.kind==='route'?'subjects':guide.kind==='culture'?'cultures':'places';
+    const categoryLabel=guide.topicId||guide.kind==='route'?'subject':guide.kind==='culture'?'culture':'place';
+    const movie=guide.topicId
+      ? ` · <a href="../#topic/${esc(guide.topicId)}">Watch the independent movie</a>`
+      : guide.storyId ? ` · <a href="../#story/${esc(guide.storyId)}">Watch the contextual movie</a>` : '';
+    await writeFile(guide.href,shell(guide.title,`<div class="eyebrow">${esc(guide.region)} · ${guide.kind==='culture'?'CULTURE / CIVILIZATION':guide.kind==='route'?'SEA ROUTES / MARITIME HISTORY':'PLACE / COMPLEX'}</div>
+      <h1>${esc(guide.title)}</h1><p class="lead">${esc(content.intro ?? guide.description)}</p>${returnBar}
+      <p><a href="../#dives/${category}">Browse ${categoryLabel} deep dives</a>${movie}</p>
+      ${guideSectionNavigation(priorityLinks,chapterLinks)}
+      ${chacoRoads?roadSections:''}${villageLeads?villagePlans:''}${terrainMaps}${chacoRoads?'':surveys}${villageLeads?'':villagePlans}
+      ${regionalNav}${narrative}${section3d}${chacoRoads?'':roadSections}
+      <div id="architecture">${sections}</div><section id="evidence"><h2>Places, finds and events on the map</h2>${evidence||'<p>The linked scholarly sources provide background. Map entries use evidence with qualified dates and locations.</p>'}</section>
+      ${crossLinks}${related}${furtherReading}
+      <section id="research"><h2>Research source</h2><p><a href="reports/${esc(review.id)}.html">Research source and access status ↗</a></p><p>${review.publication==='original-source-review'?'This guide uses original publications and institutional records.':'Consensus helped locate literature for this guide. Access to its research may require an account.'}</p></section>
+      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', villagePlans ? villagePlanCSS : ''));
   }
   await buildSourceAttributions((title,body)=>shell(title,body,undefined,undefined,'#library'));
   const world=await buildWorldGuides(shell);

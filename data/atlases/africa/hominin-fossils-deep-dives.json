@@ -7,10 +7,10 @@
         "africa"
       ],
       "category": "subjects",
-      "title": "Australopithecus: Every Published Fossil Locality Across Africa",
-      "description": "Complete species-by-species and basin-by-basin catalogue of 39 published Australopithecus fossil localities across East, Central (Chad), and Southern Africa (~5.0–1.98 Ma).",
-      "intro": "Between roughly 4.3 million and 1.98 million years ago, hominins of the genus Australopithecus radiated across eastern, central, and southern Africa. Here every published fossil-bearing formation, footprint bed, and cave chamber is catalogued with specimen numbers, radiometric/cosmogenic dating methods, and active taxonomic and chronological debates.",
-      "scope": "All 39 mapped Australopithecus localities and stratigraphic horizons across Ethiopia, Kenya, Tanzania, Chad, and South Africa (~5.0–1.98 Ma).",
+      "title": "Australopithecus fossils and footprints across Africa",
+      "description": "Explore fossils and footprints from Ethiopia, Kenya, Tanzania, Chad and South Africa.",
+      "intro": "A jaw, a trail of footprints and a skeleton preserved in a cave give different clues to how early human relatives lived. This guide follows Australopithecus across eastern, central and southern Africa and explains how researchers date finds and identify species.",
+      "scope": "The map has 15 regional markers. The catalogue has 39 entries for fossil localities, footprint sites and individual layers.",
       "map": {
         "bounds": [
           14.0,
@@ -283,10 +283,10 @@
           ]
         },
         {
-          "heading": "Complete Catalogue of All 39 Mapped Australopithecus Localities",
+          "heading": "Catalogue of fossils and footprints",
           "paragraphs": [
             {
-              "text": "Every locality and horizon plotted in #study/australopithecus appears chronologically below with species attributions, dating basis, and open debates.",
+              "text": "Entries are ordered by age. Each lists the evidence used to estimate its age and identify the species, with uncertainties noted where relevant.",
               "sources": [
                 "https://doi.org/10.1007/978-94-007-5919-0_2",
                 "https://doi.org/10.1007/978-94-007-5919-0_3",
@@ -330,7 +330,7 @@
                 "Ileret Area 8 (East Turkana, Kenya)",
                 "Australopithecus Anamensis",
                 "~4.3 million years ago (Tephrostratigraphy beneath the 4.2 Ma Moiti / Lonyumun Member horizons at Ileret)",
-                "A 4.3-million-year-old Australopithecus anamensis mandible described by Lewis, Ward & colleagues (2024) from Ileret, extending the Turkana Basin record of A. anamensis slightly earlier than…"
+                "A 4.3-million-year-old lower jaw from Ileret is the oldest known specimen assigned to Australopithecus anamensis."
               ],
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2024.103579",
@@ -992,10 +992,10 @@
         "asia-pacific"
       ],
       "category": "subjects",
-      "title": "Before 1 Million Years Ago: Every Global Hominin & Tool Site (7.0–1.0 Ma)",
-      "description": "Exhaustive planetary inventory of 164 hominin fossil and archaeological localities dated older than 1.0 Ma across Africa, the Levant, Caucasus, Europe, Asia, and oceanic Wallacea—plus species attributions and dispersal routes.",
-      "intro": "Every securely dated—and every seriously debated—hominin fossil and Early Stone Age / Mode 1 / Early Acheulean locality on Earth older than 1.0 million years is concentrated exclusively across Africa and parts of Eurasia and Wallacea. None exist in the Americas, Australia/New Guinea, Polynesia, or high Arctic latitudes. This guide documents every known >1 Ma locality globally, the species tied to it, and how hominins reached each frontier.",
-      "scope": "All 164 published pre-1.0 Ma fossil and archaeological localities across Africa, SW Asia, Caucasus/Anatolia, Europe, India/Pakistan, China, Java, Flores, and Sulawesi (~7.0–1.0 Ma).",
+      "title": "Early human relatives and stone tools before one million years ago",
+      "description": "Compare fossils, stone tools and markings on bones across Africa, Eurasia and the islands of Wallacea.",
+      "intro": "Fossils document some early human relatives in Africa before the oldest known stone tools. Tools and fossils later appear across parts of Eurasia and on islands in Wallacea. At some sites, researchers still disagree about whether the finds show human activity. These discoveries constrain when dispersal could have happened and leave many routes open to debate.",
+      "scope": "The map has 18 regional markers. The catalogue has 164 entries, including well-supported finds and disputed claims.",
       "map": {
         "bounds": [
           -12.0,
@@ -1108,9 +1108,10 @@
               45.8
             ],
             "date": "1.95–1.4 Ma",
-            "description": "Earliest European cutmarks at Grăunceanu (~1.95 Ma), Kozarnika (1.6 Ma), and Korolevo I (1.42 Ma).",
+            "description": "Possible tool marks on bones at Grăunceanu are disputed. This regional marker also includes Korolevo, where stone tools date to about 1.42 million years ago.",
             "sources": [
               "https://doi.org/10.1038/s41467-025-56154-9",
+              "https://www.sciencedirect.com/science/article/abs/pii/S0047248425001393",
               "https://doi.org/10.1038/s41586-024-07151-3"
             ]
           },
@@ -1280,20 +1281,21 @@
           ]
         },
         {
-          "heading": "Out of Africa I & How Hominins Reached Eurasia & Wallacea (2.5–1.0 Ma)",
+          "heading": "Possible routes into Eurasia and Wallacea",
           "paragraphs": [
             {
-              "text": "Four primary physical pathways and mechanisms explain how >1 Ma hominins colonized Eurasia and Island Southeast Asia: (1) The Sinai–Jordan Rift corridor: savanna and lake chains during wet Pliocene/Early Pleistocene intervals led early Homo north through Zarqa Valley (~2.48–1.95 Ma), Erq el-Ahmar (~1.9 Ma), and later large-bodied H. erectus at ʿUbeidiya (~1.5 Ma). (2) A possible southern Red Sea (Bab el-Mandeb) or northern Green Arabia littoral pathway connecting Danakil (Buia/Engel Ela) to Nefud paleolakes and the Zarqa/Siwalik piedmont. (3) Across Anatolia, Caucasus, and Eastern European riverplains into Europe—demonstrated at Dmanisi (~1.77 Ma), Grăunceanu (~1.95 Ma cutmarks, Curran et al. 2025), Kocabaş (~1.6–1.2 Ma), Kozarnika (1.6–1.4 Ma), Korolevo I (1.42 Ma), Pirro Nord, Lézignan, Orce, Sima del Elefante ATE7-1 ('Pink', 1.4–1.1 Ma), Vallonnet (1.2 Ma), and Pont-de-Lavaud (1.1 Ma)—whereas no geological/fossil proof supports a Gibraltar Strait ocean crossing at 1.4 Ma.",
+              "text": "Sites in the Jordan Valley and the Caucasus document an early presence outside Africa. The Sinai–Jordan Rift and routes through Arabia are possible corridors. Dmanisi in Georgia preserves fossils and tools. At Grăunceanu in Romania, researchers disagree over whether marks on animal bones show tool use. The evidence establishes a series of places and dates, with gaps between them.",
               "sources": [
                 "https://doi.org/10.1016/j.quascirev.2019.06.007",
                 "https://doi.org/10.1038/s41598-022-05712-y",
                 "https://doi.org/10.1038/s41467-025-56154-9",
+                "https://www.sciencedirect.com/science/article/abs/pii/S0047248425001393",
                 "https://doi.org/10.1038/s41586-024-07151-3",
                 "https://doi.org/10.1038/s41586-025-08681-0"
               ]
             },
             {
-              "text": "(4) Across the Asian steppe–loess belt and Indian piedmont into China (Shangchen 2.12 Ma, Xihoudu 2.43/1.27 Ma, Gongwangling 1.63 Ma, Yunxian 1.77 Ma, Yuanmou 1.7 Ma, Nihewan 1.66–1.1 Ma), then south across the exposed Sunda Shelf landbridge into Java (~1.5–1.3 Ma Sangiran/Mojokerto) during glacial sea-level drops. Crucially, Calio on Sulawesi (>1.04 Ma, Hakim et al. 2025 Nature) and Wolo Sege on Flores (1.02 Ma) lie beyond deep ocean straits (Wallace's Line) that never dried out; small founding hominin groups likely crossed these straits via accidental storm-surge or tsunami vegetation rafting.",
+              "text": "Early tools at Shangchen in China, and later finds in Java, show that early human relatives reached East and Southeast Asia. Lower sea levels exposed the Sunda Shelf. Deep straits continued to separate some islands farther east. Finds at Calio on Sulawesi and Wolo Sege on Flores point to a crossing, but how it happened remains unknown.",
               "sources": [
                 "https://doi.org/10.1038/s41586-018-0299-4",
                 "https://doi.org/10.1126/sciadv.ady2270",
@@ -1313,10 +1315,10 @@
           ]
         },
         {
-          "heading": "Complete Planetary Ledger: All 164 Sites Older Than 1 Million Years Ago",
+          "heading": "Catalogue of early finds",
           "paragraphs": [
             {
-              "text": "Sorted chronologically from ~7.0 Ma to ~1.0 Ma across the entire Old World and Wallacea; every entry links directly into #study/pre-1ma-world.",
+              "text": "Entries run from about seven million to one million years ago. They record the evidence at each site and distinguish proposed finds from better-supported evidence.",
               "sources": [
                 "https://doi.org/10.1038/s41586-018-0299-4",
                 "https://doi.org/10.1016/j.earscirev.2024.104855",
@@ -2187,12 +2189,13 @@
             {
               "cells": [
                 "Grăunceanu (Olteț River Valley, Romania)",
-                "At least ~1.95 million years ago",
-                "Hominins Unassigned, Early Homo",
-                "Curran et al. (2025, Nature Communications) identified statistically diagnostic, high-confidence hominin stone-tool cut marks across multiple fossil mammal bones at Grăunceanu in southern… (Stone tools were not recovered during the 1960s paleontological dig; attribution relies on blind quantitative 3D confocal microscopy of cutmarks)"
+                "Older than about 1.95 million years",
+                "Maker unidentified",
+                "One team interpreted marks on animal bones as stone-tool cuts. A later study challenged that interpretation. The excavations recovered neither stone tools nor hominin fossils."
               ],
               "sources": [
-                "https://doi.org/10.1038/s41467-025-56154-9"
+                "https://doi.org/10.1038/s41467-025-56154-9",
+                "https://www.sciencedirect.com/science/article/abs/pii/S0047248425001393"
               ]
             },
             {
@@ -3845,6 +3848,10 @@
         {
           "title": "Curran, S. C., Drăgușin, V., Terhune, C. E. et al. (2025). Hominin presence in Eurasia by at least 1.95 million years ago (Grăunceanu, Romania). Nature Comm.",
           "url": "https://doi.org/10.1038/s41467-025-56154-9"
+        },
+        {
+          "title": "Context matters: Grăunceanu (Romania) is not an archaeological site. Journal of Human Evolution.",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047248425001393"
         },
         {
           "title": "Lebatard, A.-E. et al. (2014). Dating the Homo erectus bearing travertine from Kocabaş (Denizli, Turkey) at at least 1.1 Ma. EPSL 390: 8–18.",

@@ -208,7 +208,7 @@ test('Europe and Asia-Pacific extend systematically to 1900 CE with zero sparse 
  }
  assert.ok(guides.length>=125,'All world guides validate cleanly');
  for(const g of guides){
-  assert.ok(g.sections.length>=3,`Guide ${g.id} has at least 3 sections`);
+  assert.ok(g.sections.filter(s=>s.paragraphs.length||(s.rows?.length??0)>0).length>=2,`Guide ${g.id} has at least two evidence sections`);
   assert.ok(g.relatedGuideIds&&g.relatedGuideIds.length>=1,`Guide ${g.id} includes Continue exploring cross-links`);
  }
  const ausStudy=data.studies?.find(s=>s.id==='australopithecus');

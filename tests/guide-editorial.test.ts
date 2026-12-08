@@ -1,0 +1,74 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import test from 'node:test';
+
+interface Guide {
+ id: string;
+ title: string;
+ intro: string;
+ description: string;
+ scope: string;
+ map: {points: {id: string; description: string}[]};
+ sections: {
+  heading: string;
+  paragraphs: {text: string}[];
+  rows?: {cells: string[]; sources: string[]}[];
+ }[];
+ sectionAliases?: Record<string, string>;
+}
+
+function guides(file: string): Guide[] {
+ const json = new URL('../data/atlases/' + file + '.json', import.meta.url);
+ return JSON.parse(readFileSync(json, 'utf8')).guides;
+}
+
+test('Everyday Writing explains the written record without claiming voyage routes', () => {
+ const writing = guides('africa/writing-deep-dives').find(guide => guide.id === 'world-everyday-writing')!;
+ assert.equal(writing.sections.length, 2);
+ assert.doesNotMatch(JSON.stringify(writing.sections), /monsoon|sailing tracks/i);
+ assert.equal(writing.sectionAliases?.['reading-2'], 'reading-1');
+});
+
+test('Roman guides contain one copy of each reading and preserve the old links', () => {
+ const romanGuides = guides('europe/deep-dives');
+ for (const id of ['world-roman-cities', 'world-roman-transformations']) {
+  const guide = romanGuides.find(item => item.id === id)!;
+  assert.equal(guide.sections.length, 5, id);
+  assert.equal(new Set(guide.sections.map(section => section.heading)).size, 5, id);
+  assert.equal(guide.sectionAliases?.['reading-5'], 'reading-4');
+  assert.equal(guide.sectionAliases?.['reading-6'], 'reading-4');
+ }
+});
+
+test('fossil catalogue introductions distinguish map markers from catalogue entries', () => {
+ const guidesToCheck = [
+  ...guides('africa/hominin-fossils-deep-dives'),
+  ...guides('europe/neanderthal-fossils-deep-dives'),
+ ];
+ for (const guide of guidesToCheck) {
+  const catalogue = guide.sections.at(-1)!.rows!;
+  assert.doesNotMatch(guide.title, /\bevery\b/i);
+  assert.match(guide.scope, new RegExp(`\\b${guide.map.points.length}\\b.*\\b${catalogue.length}\\b`));
+ }
+});
+
+test('Grăunceanu describes the evidence and cites the published disagreement', () => {
+ const guide = guides('africa/hominin-fossils-deep-dives').find(item => item.id === 'world-pre-1ma-world')!;
+ const row = guide.sections.at(-1)!.rows!.find(item => item.cells[0].startsWith('Grăunceanu'))!;
+ assert.match(row.cells.join(' '), /challenged/);
+ assert.match(row.cells.join(' '), /unidentified/i);
+ assert.doesNotMatch(row.cells.join(' '), /Early Homo|…/);
+ assert.ok(row.sources.some(source => source.includes('S0047248425001393')));
+});
+
+test('repeated generic archaeology and early-site prose is gone and evidence tables remain', () => {
+ const archaeology = guides('africa/archaeology-sites-deep-dives');
+ const genericSection = /Stratigraphy, Chronological Controls|Conservation Context, Public Heritage/;
+ assert.ok(archaeology.every(guide => guide.sections.every(section => !genericSection.test(section.heading))));
+
+ const earlyGuides = guides('africa/origins-deep-dives');
+ const laetoli = earlyGuides.find(guide => guide.id === 'world-laetoli')!;
+ const evidence = laetoli.sections.at(-1)!;
+ assert.equal(evidence.paragraphs.length, 0);
+ assert.equal(evidence.rows?.length, 1);
+});

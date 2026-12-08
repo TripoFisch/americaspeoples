@@ -103,11 +103,13 @@ export async function copyWorldGuideMedia(rootDirectory = '.'): Promise<WorldGui
   return media;
 }
 
-export function worldGuideMediaHTML(guideId: string, media: readonly WorldGuideMedia[]): string {
-  const figures = media.filter(image => image.guideIds.includes(guideId)).map(image => {
-    const url = 'media/' + esc(image.file);
-    return `<figure><a href="${url}"><img src="${url}" width="${image.width}" height="${image.height}" alt="${esc(image.alt)}" loading="lazy" decoding="async"></a><figcaption><strong>${esc(image.title)}</strong><br>${esc(image.caption)}<span class="world-guide-media-credit">${esc(image.credit)} · <a href="${esc(image.sourceUrl)}">Image source</a> · <a href="${esc(image.licenseUrl)}">${esc(image.license)}</a> · <a href="${url}">Full-size image</a></span></figcaption></figure>`;
-  });
+export function worldGuideMediaFigure(image: WorldGuideMedia, featured = false): string {
+  const url = 'media/' + esc(image.file);
+  return `<figure><a href="${url}"><img src="${url}" width="${image.width}" height="${image.height}" alt="${esc(image.alt)}" loading="${featured ? 'eager' : 'lazy'}" decoding="async"></a><figcaption><strong>${esc(image.title)}</strong><br>${esc(image.caption)}<span class="world-guide-media-credit">${esc(image.credit)} · <a href="${esc(image.sourceUrl)}">Image source</a> · <a href="${esc(image.licenseUrl)}">${esc(image.license)}</a> · <a href="${url}">Full-size image</a></span></figcaption></figure>`;
+}
+
+export function worldGuideMediaHTML(guideId: string, media: readonly WorldGuideMedia[], exclude?: string): string {
+  const figures = media.filter(image => image.id !== exclude && image.guideIds.includes(guideId)).map(image => worldGuideMediaFigure(image));
   return figures.length ? `<section id="guide-media"><h2>Landscape and objects</h2><div class="world-guide-media">${figures.join('')}</div></section>` : '';
 }
 

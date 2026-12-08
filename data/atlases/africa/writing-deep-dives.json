@@ -11,8 +11,8 @@
       "category": "languages",
       "title": "Everyday writing: receipts, complaints and ordinary lives",
       "description": "Explore 87 paired originals and translations: food, animals, wages, deliveries, debts, quarrels and invitations across the ancient world and colonial Americas.",
-      "intro": "A missing tunic, a donkey sale, a demand for beer, a silk payroll. Written objects preserve practical concerns alongside monuments and royal histories. This collection places the original witness beside its English translation so that a small transaction can become a person’s story.",
-      "scope": "Ancient writing and separately dated colonial Indigenous American texts are brought together here. These are selected witnesses, not a ranking of the earliest languages or a claim that the same kinds of archives survive everywhere. The ordinary examples are searchable below; royal and ceremonial texts provide explicitly labeled comparisons.",
+      "intro": "A missing tunic, a donkey sale, a demand for beer, a silk payroll. Receipts, letters and accounts record what people bought, argued about and asked for. Read each surviving text alongside its English translation.",
+      "scope": "The collection pairs ancient writing with separately dated colonial Indigenous American texts. Search the everyday examples below. Royal and ceremonial texts are labeled.",
       "map": {
         "bounds": [
           -120,
@@ -20,7 +20,7 @@
           125,
           60
         ],
-        "scope": "Selected places represented in the collection, spanning Mediterranean papyri, Mesopotamian tablets, Chinese documents and Indigenous American writing. Points retain each example’s findspot or collection context. They do not draw a transmission route between scripts; unlocated witnesses remain unplotted.",
+        "scope": "Pins mark selected findspots and collection locations. Some texts have no known location.",
         "points": [
           {
             "id": "meso-girsu-workers-children",
@@ -330,23 +330,6 @@
               "text": "The collection preserves its dated local contexts. A colonial Nahuatl or Quechua document cannot serve as a direct window into an unchanged pre-contact society. A vessel label, an account, a letter and a legal narrative also record different kinds of action. Read the object description before treating a colorful line as evidence of a general custom.",
               "sources": [
                 "https://www.metmuseum.org/art/collection/search/761272"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "3. Archival Coverage, Monsoon / Seasonal Constraints & Limits of Sea-Lane Maps",
-          "paragraphs": [
-            {
-              "text": "Historical route lines connecting Girsu (Tello), Probably Umma (Tell Jokha), Probably Kaneš (Kültepe) aggregate recurring seasonal sailing tracks, diplomatic dispatches, and coastal provisioning harbors documented in Everyday writing: receipts, complaints and ordinary lives rather than claiming every vessel followed identical GPS coordinates in every year.",
-              "sources": [
-                "https://www.metmuseum.org/art/collection/search/761272"
-              ]
-            },
-            {
-              "text": "Unequal archival survival—where European admiralty logs or monumental stone harbors outnumber wooden dhow, outrigger, and domestic reed-papyrus records—makes comparative archaeological shipwrecks and bilingual inscriptions essential for reading ocean history evenly.",
-              "sources": [
-                "https://www.metmuseum.org/hubs/open-access"
               ]
             }
           ]
@@ -1144,7 +1127,10 @@
           "url": "https://www.bl.uk/",
           "description": "Reference port, maritime archive, or institutional corpus contextualizing Everyday writing: receipts, complaints and ordinary lives."
         }
-      ]
+      ],
+      "sectionAliases": {
+        "reading-2": "reading-1"
+      }
     }
   ]
 }

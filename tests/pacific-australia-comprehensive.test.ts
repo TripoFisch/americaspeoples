@@ -100,6 +100,6 @@ test("all 12 Australia & Pacific deep dive guides validate and render with >= 3 
     const layout = worldMapLayout(g);
     assert.ok(layout.height >= 599 && layout.height <= 1201, `${g.id} height=${layout.height}`);
     const html = worldGuideHTML(g, allGuides, land);
-    assert.match(html, /<h2>The whole area in view<\/h2>/);
+    assert.match(html, /<h2>Map and dated finds<\/h2>/);
   }
 });

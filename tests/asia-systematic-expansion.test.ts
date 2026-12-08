@@ -110,6 +110,6 @@ test("all 12 new Asia Deep Dive guides validate, have media, and have shaded ter
     const layout = worldMapLayout(g);
     assert.ok(layout.height >= 400 && layout.height <= 1400, `${g.id} height=${layout.height}`);
     const html = worldGuideHTML(g, allGuides, land);
-    assert.match(html, /<h2>The whole area in view<\/h2>/);
+    assert.match(html, /<h2>Map and dated finds<\/h2>/);
   }
 });

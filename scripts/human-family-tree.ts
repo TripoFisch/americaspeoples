@@ -612,6 +612,27 @@ function xOfMa(ma: number): number {
   return 965;
 }
 
+export function renderHumanFamilyOverview(): string {
+  const groups = [
+    { label: "Early hominin candidates", groups: ["miocene"], color: "#885818" },
+    { label: "Australopithecus", groups: ["australopith"], color: "#287a7e" },
+    { label: "Paranthropus", groups: ["paranthropus"], color: "#9d4c44" },
+    { label: "Homo", groups: ["early-homo", "late-homo"], color: "#356743" },
+  ];
+  const limit = 8;
+  const rows = groups.map(({ label, groups, color }) => {
+    const species = SPECIES_META.filter(entry => groups.includes(entry.group));
+    const start = Math.max(...species.map(entry => entry.startMa));
+    const end = Math.min(...species.map(entry => entry.endMa));
+    const endLabel = end === 0 ? "present" : end.toFixed(1);
+    const range = `${start.toFixed(1)}–${endLabel}`;
+    return `<li><strong>${label}</strong><span>${range}</span><div class="family-overview-track" aria-hidden="true"><i style="--offset:${(limit-start)/limit*100}%;--range:${(start-end)/limit*100}%;--tone:${color}"></i></div></li>`;
+  }).join("");
+  return `<figure class="family-overview"><figcaption><h2>When human relatives lived</h2><p>Approximate date ranges for the groups in this guide, in millions of years ago.</p></figcaption><ol>${rows}</ol><div class="family-overview-axis" aria-hidden="true"><span>8 million years ago</span><span>4 million</span><span>Today</span></div><p>Overlapping bars show groups that lived at the same time.</p><a href="#family-tree">Explore the branching tree ↓</a></figure>`;
+}
+
+export const humanFamilyOverviewCSS = `.family-overview{margin:0;padding:1.2rem 1.4rem;border:1px solid #aebeb5;border-radius:10px;background:#f2f6f3}.family-overview h2{margin:0}.family-overview p{margin:.5rem 0 .9rem}.family-overview ol{list-style:none;margin:0;padding:0}.family-overview li{display:grid;grid-template-columns:1fr auto;gap:.2rem .6rem;margin:.7rem 0}.family-overview-track{grid-column:1/-1;position:relative;height:.7rem;background:#dde5e1;border-radius:.35rem}.family-overview-track i{position:absolute;left:var(--offset);width:var(--range);height:100%;background:var(--tone);border-radius:.35rem}.family-overview-axis{display:flex;justify-content:space-between;font-size:.82rem;color:#344b42}`;
+
 export function renderHumanFamilyTreeSection(
   world: WorldData,
   speciesMedia: Map<string, SpeciesMediaAsset>,

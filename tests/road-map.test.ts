@@ -106,6 +106,16 @@ test("HTML equivalent includes every connection and site source with coordinate 
   }
 });
 
+test("a corridor diagram limits visible linework to schematic corridor links while retaining its evidence", () => {
+  const html = roadMapHTML(network(), { corridor: true });
+  const svg = html.match(/<svg[^>]*role="img"[\s\S]*?<\/svg>/)?.[0];
+  assert.ok(svg);
+  assert.match(svg, /data-status="documented-connection"/);
+  assert.doesNotMatch(svg, /data-status="(?:proposed-connection|schematic-link)"/);
+  assert.match(html, /<details[^>]*><summary>Connection and location evidence<\/summary>/);
+  assert.match(html, /Context connection/);
+});
+
 test("untrusted labels are escaped and every source must use HTTPS", () => {
   const data = network();
   data.title = "<img src=x onerror=bad()>";
