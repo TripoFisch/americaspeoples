@@ -485,6 +485,25 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://gct3.ca/our-nation/our-treaty/',label:'Read Treaty 3 ↗'},
     ],
   },
+  'castle-rock': {
+    title: 'Castle Rock and its Sand Canyon neighbors',
+    terrainAlt: 'Terrain map of Castle Rock at the mouth of Sand Canyon, Saddlehorn farther north, and Sand Canyon Pueblo above the head of the canyon',
+    caption: 'Castle Rock Pueblo stood around a sandstone butte near the mouth of Sand Canyon. Saddlehorn lies upstream, and Sand Canyon Pueblo is near the head of the canyon. Open the survey for the buildings and the BLM map for marked trails.',
+    groups: [
+      {heading:'Lower Sand Canyon',tone:'green',places:[
+        {id:'castle-rock',name:'Castle Rock Pueblo',record:'g20-canm-castle-rock-village',section:0,row:null,offset:[-21,10]},
+        {id:'saddlehorn',name:'Saddlehorn Pueblo',record:'g20-canm-saddlehorn-households',section:1,row:null,offset:[18,-10]},
+      ]},
+      {heading:'Upper Sand Canyon',tone:'rust',places:[
+        {id:'sand-canyon',name:'Sand Canyon Pueblo',record:'hovenweep-sand-canyon-pueblo',href:'sand-canyon.html'},
+      ]},
+    ],
+    links: [
+      {href:'https://crowcanyon.org/ResearchReports/ResearchDatabase/explore/explore-maps/5mt1825',label:'Crow Canyon excavation plans ↗'},
+      {href:'https://www.blm.gov/sites/blm.gov/files/blm_co_canm_SandCanyon_RockCreekNewspaper2020.pdf#page=3',label:'BLM trail map ↗'},
+      {href:'#section-2',label:'How the village’s ending is dated'},
+    ],
+  },
 };
 
 export function siteMapOpening(

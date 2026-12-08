@@ -324,6 +324,14 @@ try {
   await page.waitForURL(/#landivar$/);
   assert.match(await page.locator("#landivar").textContent(), /315 hectares/);
 
+  await page.goto(url + "sites/castle-rock.html");
+  const castleRockMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await castleRockMap.boundingBox()).y < 500);
+  assert.equal(await castleRockMap.getByRole("link").count(), 3);
+  await castleRockMap.getByRole("link", { name: "Saddlehorn Pueblo" }).click();
+  await page.waitForURL(/#section-1$/);
+  assert.match(await page.locator("#section-1").textContent(), /1228–1232.*1250.*1285/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

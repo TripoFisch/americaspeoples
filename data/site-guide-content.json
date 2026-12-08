@@ -8552,45 +8552,61 @@
     {
       "id": "castle-rock",
       "title": "Castle Rock Pueblo",
-      "intro": "A small village around a sandstone landmark, with a carefully qualified mid-1280s ending.",
+      "intro": "A sandstone butte anchors this thirteenth-century Pueblo village. The canyon map links Castle Rock’s house clusters and kivas to the neighboring communities at Saddlehorn and Sand Canyon.",
       "sections": [
         {
-          "heading": "Place and occupation",
+          "heading": "A village built around a butte",
+          "rows": [],
           "paragraphs": [
             {
-              "text": "People lived at Castle Rock from the 1260s to the middle 1280s, according to Crow Canyon’s project account. They built around the base and top of the sandstone butte, fitting the village to its distinctive landmark.",
+              "text": "Families built rooms against the rock face and kivas below them on the slopes. Other structures stood on a ledge and on the summit. Crow Canyon’s survey records at least 40 rooms and 16 kivas, plus one oversized kiva and several possible towers. Tree rings place the earliest known construction in 1256 CE. The project’s overview describes settlement beginning in the 1260s.",
               "sources": [
+                "https://crowcanyon.org/ResearchReports/dbw/dbw_overview/5MT1825",
+                "https://crowcanyon.org/ResearchReports/dbw/dbw_dating/5MT1825",
                 "https://crowcanyon.org/projects/castle-rock-pueblo/"
               ]
             }
-          ],
-          "rows": []
+          ]
         },
         {
-          "heading": "Setting and neighboring communities",
+          "heading": "Saddlehorn and the upper canyon",
+          "rows": [],
           "paragraphs": [
             {
-              "text": "The position is consistent with a defensive concern, but this remains an interpretation of settlement setting. Saddlehorn and Sand Canyon provide nearby comparisons with different sizes and chronologies. Proximity alone does not identify alliances or attackers.",
+              "text": "At Saddlehorn, many roof beams date to 1228–1232 CE. Pottery suggests people lived there around 1250 to 1285 CE, so BLM’s guide proposes that some beams came from older buildings. Farther up the same canyon, Sand Canyon Pueblo was much larger. Castle Rock’s butte offered a defensible position, one possible reason for building there.",
               "sources": [
-                "https://crowcanyon.org/projects/castle-rock-pueblo/",
-                "https://www.blm.gov/sites/blm.gov/files/blm_co_canm_SandCanyon_RockCreekNewspaper2020.pdf"
+                "https://www.blm.gov/sites/blm.gov/files/blm_co_canm_SandCanyon_RockCreekNewspaper2020.pdf",
+                "https://crowcanyon.org/ResearchReports/dbw/dbw_overview/5MT1825"
               ]
             }
-          ],
-          "rows": []
+          ]
         },
         {
-          "heading": "A local ending within a longer history",
+          "heading": "How the village’s ending is dated",
+          "rows": [],
           "paragraphs": [
             {
-              "text": "Castle Rock’s occupation ended violently around the mid-1280s. The evidence does not identify the perpetrators. Pueblo communities and their relationships with ancestral places continued within the region’s longer history after this village’s local ending.",
+              "text": "A timber from Kiva 304 has a latest surviving ring dated to 1274 CE. Archaeologists place the attack around 1285 after allowing time for the building to be used, replastered, closed and partly collapsed. Crow Canyon’s report identifies at least 41 people who died in the attack. Their attackers’ identity remains unknown. Pueblo peoples retain ties to this ancestral landscape.",
               "sources": [
-                "https://crowcanyon.org/projects/castle-rock-pueblo/",
+                "https://crowcanyon.org/ResearchReports/dbw/dbw_dating/5MT1825",
+                "https://crowcanyon.org/ResearchReports/CastleRock/Text/crpw_finaldays",
                 "https://www.nps.gov/subjects/swscience/ancestral-puebloan.htm"
               ]
             }
-          ],
-          "rows": []
+          ]
+        },
+        {
+          "heading": "Food and household work",
+          "rows": [],
+          "paragraphs": [
+            {
+              "text": "Seeds, cob fragments and other plant remains help recover daily life at Castle Rock. Maize was important, and the plant study also records bean, squash and wild plants. Different samples preserve different plant parts, so the excavated remains give a partial record of what people grew and gathered.",
+              "sources": [
+                "https://crowcanyon.org/ResearchReports/CastleRock/Text/crpw_subsistence",
+                "https://crowcanyon.org/ResearchReports/CastleRock/Text/crpw_plantevidence"
+              ]
+            }
+          ]
         }
       ],
       "sources": [
@@ -8613,6 +8629,22 @@
         {
           "url": "https://crowcanyon.org/ResearchReports/CastleRock/Text/crpw_plantevidence",
           "title": "Crow Canyon — Castle Rock Pueblo: Plant Evidence"
+        },
+        {
+          "url": "https://crowcanyon.org/ResearchReports/dbw/dbw_overview/5MT1825",
+          "title": "Crow Canyon — Castle Rock Pueblo layout and excavation summary"
+        },
+        {
+          "url": "https://crowcanyon.org/ResearchReports/dbw/dbw_dating/5MT1825",
+          "title": "Crow Canyon — Castle Rock Pueblo tree rings and site chronology"
+        },
+        {
+          "url": "https://crowcanyon.org/ResearchReports/CastleRock/Text/crpw_finaldays",
+          "title": "Crow Canyon — The final days of Castle Rock Pueblo"
+        },
+        {
+          "url": "https://crowcanyon.org/ResearchReports/ResearchDatabase/explore/explore-maps/5mt1825",
+          "title": "Crow Canyon — Castle Rock Pueblo excavation plans"
         }
       ]
     },
