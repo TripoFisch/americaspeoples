@@ -28,6 +28,7 @@ import { lowryOpening } from './lowry-opening';
 import { monteAlbanOpening } from './monte-alban-opening';
 import { paquimeOpening } from './paquime-opening';
 import { salmonOpening } from './salmon-opening';
+import { sanAgustinOpening } from './san-agustin-opening';
 import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
 import { incaRoadOpening, incaRoadOpeningCSS } from './inca-road-opening';
 
@@ -146,6 +147,7 @@ export async function buildSiteGuides():Promise<void> {
       guide.id==='monte-alban' ? monteAlbanOpening() :
       guide.id==='paquime' ? paquimeOpening() :
       guide.id==='salmon' ? salmonOpening() :
+      guide.id==='san-agustin' ? sanAgustinOpening() :
       sitePlanOpening(guide.id,media)??siteMapOpening(guide.id,maps,content.sections);
     const chronologyOpening=siteChronologyOpening(guide.id);
     const incaRoads=guide.id==='inca-civilization'&&content.roadNetwork;

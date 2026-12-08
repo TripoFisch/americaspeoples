@@ -6222,14 +6222,14 @@
     },
     {
       "id": "san-agustin",
-      "title": "San Agustín",
-      "intro": "Follow local settlements, burial architecture and sculpture through their separate histories in the upper Magdalena.",
+      "title": "San Agustín: mounds, households and the carved stream",
+      "intro": "In Colombia’s upper Magdalena, people built burial mounds beside homes and carved figures into the bed of the Lavapatas stream. Start at the Mesitas and follow the evidence west to the oldest dated hearth in the region.",
       "sections": [
         {
-          "heading": "Three mesitas, distinct histories",
+          "heading": "Three burial grounds at Las Mesitas",
           "paragraphs": [
             {
-              "text": "Mesita A, B and C are neighboring archaeological groups rather than interchangeable names for one monument. A has two principal funerary mounds; B combines three large mounds with a long residential and ceremonial history; C has a smaller funerary arrangement and a reported seventh-century context. Their relationships are best understood through buildings, deposits and household distributions together.",
+              "text": "Mesita A has two principal burial mounds with stone corridors, chambers and statues. Mesita B has three large mounds and evidence of earlier homes. At Mesita C, a now-lost mound was surrounded by simpler graves and shallowly carved figures. The park guide reports a seventh-century CE radiocarbon date for its monuments.",
               "sources": [
                 "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf"
               ]
@@ -6240,7 +6240,7 @@
               "name": "Mesita A",
               "dates": "Regional Classic, 1–900 CE",
               "architecture": "Principal mounds with corridors, chambers and statues; simpler surrounding tombs.",
-              "limits": "A broad cultural attribution does not date each burial.",
+              "limits": "The mounds were used for burials at different times.",
               "sources": [
                 "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf"
               ]
@@ -6249,7 +6249,7 @@
               "name": "Mesita B and Household 68",
               "dates": "Formative residential history; Regional Classic monuments",
               "architecture": "Mounds, statues and differentiated household/craft evidence.",
-              "limits": "Public Mesitas locator is not a household coordinate; social rank is interpreted.",
+              "limits": "The household stood beside the southern mound.",
               "sources": [
                 "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf",
                 "https://sites.pitt.edu/~ccapubs/pdfdownloads/PITTmem18-Gonzalez_2007.pdf"
@@ -6259,16 +6259,7 @@
               "name": "Mesita C",
               "dates": "Seventh-century CE funerary summary",
               "architecture": "Former mound, statues and numerous simpler tombs.",
-              "limits": "Assays and calibration probabilities absent from the checked guide; earlier disturbance matters.",
-              "sources": [
-                "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf"
-              ]
-            },
-            {
-              "name": "La Estación",
-              "dates": "Recent, 900–1350 CE in this guide",
-              "architecture": "Approximately 9 m structure, interpreted as ceremonial.",
-              "limits": "Function and exact building position remain less secure than the phase-associated structure itself.",
+              "limits": "Earlier disturbance made it harder to reconstruct the layout.",
               "sources": [
                 "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf"
               ]
@@ -6276,16 +6267,17 @@
           ]
         },
         {
-          "heading": "Households, craft and agricultural work",
+          "heading": "The households beside the mounds",
           "paragraphs": [
             {
-              "text": "The Mesitas research combines extensive shovel probing with artifact distributions to identify household clusters. Its ceramic phases provide broad comparisons through time, not year-by-year population totals. Household 68’s unusual pottery density is evidence of a distinctive activity area, but identifying feasts, collective storage or other specific activities requires more than a dense scatter alone.",
+              "text": "Víctor González’s team mapped households by sampling pottery and stone tools. Near Mesita B, ground-penetrating radar traced a ring of slabs around the roughly 6-metre floor of Household 68 and a stone-lined path toward the southern mound.",
               "sources": [
-                "https://sites.pitt.edu/~ccapubs/pdfdownloads/PITTmem18-Gonzalez_2007.pdf"
+                "https://sites.pitt.edu/~ccapubs/pdfdownloads/PITTmem18-Gonzalez_2007.pdf",
+                "https://sites.pitt.edu/~laad/gonzalez/house.html"
               ]
             },
             {
-              "text": "During the Regional Classic, different parts of the core show contrasting relationships with gold ornament production, pottery making, obsidian exchange and ritual. González interprets this as several sources of influence and possible competition among prominent groups. The material distinctions are firmer than a reconstruction of tribute obligations, kinship factions or named offices.",
+              "text": "Goldworking, pottery and obsidian occurred in different parts of the community. González proposed that several groups held different kinds of influence. The arrangements of houses, workshops and monuments are the evidence for that interpretation.",
               "sources": [
                 "https://sites.pitt.edu/~ccapubs/pdfdownloads/PITTmem18-Gonzalez_2007.pdf"
               ]
@@ -6294,42 +6286,71 @@
           "rows": []
         },
         {
-          "heading": "Stone figures and the treatment of the dead",
+          "heading": "The Lavapatas stream and hill",
           "paragraphs": [
             {
-              "text": "The best-known sculptures were parts of funerary architecture and inhabited landscapes. Monumental chambers and simpler surrounding tombs expressed differences in treatment after death. Rich sculpture does not necessarily imply abundant grave goods, and variation between neighboring groups should not be flattened into one standard ceremony.",
+              "text": "At Fuente de Lavapatas, channels, pools and figures were cut into the volcanic bedrock of a stream. The park guide proposes a ceremonial use and dates the carvings by style to the late Regional Classic or the Recent period.",
               "sources": [
                 "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf"
               ]
             },
             {
-              "text": "A and B preserve stronger archaeological context for reconstructing some arrangements than areas disturbed before systematic study. The carved streambed at Fuente de Lavapatas has a broad stylistic attribution, but the checked sources do not provide a sufficiently secure construction date for a separate timed movie chapter. Its channels and figures can be discussed without manufacturing an exact building year.",
+              "text": "Across the stream, excavators found a hearth at Alto de Lavapatas that the park guide dates to about 3300 BCE. The hill’s burial mound, statues and slab graves belong to the much later Regional Classic. The dated hearth records an early visit to the hill.",
               "sources": [
                 "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf"
               ]
             }
           ],
-          "rows": []
+          "rows": [
+            {
+              "name": "Fuente de Lavapatas",
+              "dates": "Late Regional Classic or Recent",
+              "architecture": "Channels, pools and carved figures in streambed rock.",
+              "limits": "The date is based on carving style.",
+              "sources": [
+                "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf"
+              ]
+            },
+            {
+              "name": "Alto de Lavapatas",
+              "dates": "Hearth about 3300 BCE; later Regional Classic burials",
+              "architecture": "Early hearth and, much later, a funerary mound with statues and graves.",
+              "limits": "The radiocarbon date is for the hearth.",
+              "sources": [
+                "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf"
+              ]
+            }
+          ]
         },
         {
-          "heading": "Changing traditions without invented continuity",
+          "heading": "How settlement and ceremony changed",
           "paragraphs": [
             {
-              "text": "The park guide uses Formative 1 at 1000–600 BCE, Formative 2 at 600–300 BCE, Formative 3 at 300 BCE–1 CE, Regional Classic at 1–900 CE, and Recent at 900–1350 CE. These are archaeological conventions, with other regional works extending Recent to 1530. They should not be stitched into exact occupation endpoints or a single uninterrupted political history.",
+              "text": "The park guide divides the Formative into three phases spanning 1000 BCE–1 CE, followed by the Regional Classic (1–900 CE) and the Recent period (900–1350 CE). Some regional studies use a later endpoint for the Recent period, around 1530.",
               "sources": [
                 "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf",
                 "https://sites.pitt.edu/~ccapubs/pdfdownloads/PITTmem18-Gonzalez_2007.pdf"
               ]
             },
             {
-              "text": "After the principal statuary-and-tomb tradition, ceramic change, agricultural intensification and the La Estación building suggest altered ways of organizing work and ceremony. The evidence does not securely assign all phases to one named language or a modern ethnic identity. Comparison with Tierradentro is useful for architecture and settlement, provided local chronologies and social histories remain distinct.",
+              "text": "At La Estación, excavators found a Recent-period structure about 9 metres across and proposed that it served a ceremonial purpose. Farming intensified in the region during this period, when the principal tradition of building statue-lined burial mounds had largely ended.",
               "sources": [
                 "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf",
                 "https://sites.pitt.edu/~ccapubs/pdfdownloads/PITTmem18-Gonzalez_2007.pdf"
               ]
             }
           ],
-          "rows": []
+          "rows": [
+            {
+              "name": "La Estación",
+              "dates": "Recent, 900–1350 CE in this guide",
+              "architecture": "Approximately 9 m structure, interpreted as ceremonial.",
+              "limits": "The ceremonial function is an archaeological interpretation.",
+              "sources": [
+                "https://www.icanh.gov.co/wp-content/uploads/2025/05/sanagustin_en.pdf"
+              ]
+            }
+          ]
         }
       ],
       "sources": [
@@ -6346,6 +6367,14 @@
         {
           "url": "https://whc.unesco.org/en/list/744/",
           "title": "UNESCO — San Agustín Archaeological Park"
+        },
+        {
+          "title": "ICANH — San Agustín Archaeological Park",
+          "url": "https://www.parquesicanh.gov.co/portfolio/san-agustin/"
+        },
+        {
+          "title": "University of Pittsburgh — Mesitas household survey data",
+          "url": "https://sites.pitt.edu/~laad/gonzalez/house.html"
         }
       ]
     },

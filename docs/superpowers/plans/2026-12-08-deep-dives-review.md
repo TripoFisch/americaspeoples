@@ -81,7 +81,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Patagonia and Tierra del Fuego](../../../sites/patagonia-tierra-del-fuego.html) · live in v0.43.54
 - [x] [Prairie Canada: farming, Métis towns and treaties](../../../sites/canada-prairies.html) · live in v0.43.55
 - [x] [Québec and the St. Lawrence](../../../sites/canada-st-lawrence.html) · live in v0.43.56
-- [ ] [Salmon: a great house through changing generations](../../../sites/salmon.html)
+- [x] [Salmon Pueblo: two kivas and a changing great house](../../../sites/salmon.html) · live in v0.43.57
 - [ ] [San Agustín](../../../sites/san-agustin.html)
 - [ ] [Sand Canyon Pueblo](../../../sites/sand-canyon.html)
 - [ ] [Tierradentro](../../../sites/tierradentro.html)

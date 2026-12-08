@@ -532,6 +532,14 @@ try {
   await page.waitForURL(/#great-kiva-roof$/);
   assert.match(await page.locator("#great-kiva-roof").textContent(), /1263/);
 
+  await page.goto(url + "sites/san-agustin.html");
+  const sanAgustinMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await sanAgustinMap.boundingBox()).y < 550);
+  assert.equal(await sanAgustinMap.getByRole("link").count(), 6);
+  await sanAgustinMap.getByRole("link", { name: "Alto de Lavapatas", exact: true }).click();
+  await page.waitForURL(/#alto-lavapatas$/);
+  assert.match(await page.locator("#alto-lavapatas").textContent(), /3300 BCE/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
