@@ -921,6 +921,21 @@
       ]
     },
     {
+      "id": "world-longgupo",
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "category": "places",
+      "title": "Longgupo: an ancient cave and three different questions",
+      "description": "Locate the Wushan cave, compare ages from the sediment and animal teeth, and read the dispute about the jaw and possible stone tools.",
+      "href": "sites/world-longgupo.html",
+      "relatedGuideIds": [
+        "world-earliest-activity",
+        "world-masol",
+        "world-nyayanga"
+      ]
+    },
+    {
       "id": "world-origin-stories-compendium",
       "atlasIds": [
         "africa",

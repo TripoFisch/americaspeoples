@@ -3419,6 +3419,24 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Resti_di_australopithecus_garhi%2C_da_bouri_in_afar%2C_2%2C5_milioni_di_anni_fa.jpg",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "media-longgupo-three-gorges",
+      "guideIds": [
+        "world-longgupo"
+      ],
+      "file": "longgupo-three-gorges.webp",
+      "width": 1301,
+      "height": 892,
+      "sha256": "2a5e86edea5c5286c200364b04d1cc352e5c399dbbe64cebd932744cd2bb5707",
+      "title": "Longgupo in the Three Gorges cave record",
+      "alt": "Published regional map showing Longgupo near Yumidong, with other Pleistocene sites along the Yangtze and its tributaries.",
+      "caption": "Longgupo and the other sites compared in the Three Gorges chronology study. The terrain map above zooms in on the Longgupo hillside and nearby Yumidong. Figure 2 from Han et al. (2022).",
+      "credit": "Fei Han and colleagues, Frontiers in Earth Science",
+      "sourceUrl": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.939766/full#F2",
+      "imageUrl": "https://www.frontiersin.org/files/Articles/939766/xml-images/feart-10-939766-g002.webp",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }

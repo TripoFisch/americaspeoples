@@ -582,6 +582,218 @@
         "world-bokol-dora",
         "world-human-family"
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-longgupo",
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "category": "places",
+      "title": "Longgupo: an ancient cave and three different questions",
+      "description": "Locate the Wushan cave, compare ages from the sediment and animal teeth, and read the dispute about the jaw and possible stone tools.",
+      "intro": "Longgupo’s collapsed cave south of the Yangtze holds animal fossils roughly 2.5–2.0 million years old. The excavations also yielded a disputed jaw and stones some researchers interpret as tools. Each kind of find has its own evidence and its own uncertainties.",
+      "scope": "Longgupo in Wushan County, Chongqing, and its place among the dated cave sites of the Three Gorges region.",
+      "map": {
+        "bounds": [
+          109.48,
+          30.75,
+          109.82,
+          31.08
+        ],
+        "scope": "Modern terrain locates Longgupo and nearby Yumidong. The two cave deposits have very different ages.",
+        "points": [
+          {
+            "id": "longgupo",
+            "label": "Longgupo",
+            "coordinates": [
+              109.6656,
+              30.8631
+            ],
+            "date": "Fauna about 2.5–2.0 million years",
+            "description": "Collapsed limestone cave with a rich animal assemblage, disputed possible tools and a disputed jaw.",
+            "sources": [
+              "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.939766/full",
+              "https://onlinelibrary.wiley.com/doi/10.1002/jqs.3483",
+              "https://www.sciencedirect.com/science/article/pii/S1040618214002110"
+            ]
+          },
+          {
+            "id": "yumidong",
+            "label": "Yumidong",
+            "coordinates": [
+              109.6359,
+              30.8457
+            ],
+            "date": "Later Pleistocene and Holocene",
+            "description": "Nearby limestone cave with its own assemblages and dating history. It is a separate site.",
+            "sources": [
+              "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.939766/full"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "How the dates fit together",
+          "paragraphs": [
+            {
+              "text": "The first report placed the relevant deposit near 1.9 million years ago. Later studies used coupled electron spin resonance and uranium-series dating on teeth from several animal species. Those results put sampled teeth at about 2.5–2.2 million years old.",
+              "sources": [
+                "https://www.nature.com/articles/378275a0",
+                "https://www.sciencedirect.com/science/article/abs/pii/S1040618215001160",
+                "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.939766/full"
+              ]
+            },
+            {
+              "text": "Sun and colleagues revisited the sediment magnetism with the tooth dates and the animal assemblage in hand. Their revised estimate places the Longgupo fauna at about 2.5–2.0 million years. Those figures date teeth and deposits. Assigning the same age to a candidate tool requires showing that it came from the relevant layer.",
+              "sources": [
+                "https://onlinelibrary.wiley.com/doi/10.1002/jqs.3483",
+                "https://www.sciencedirect.com/science/article/abs/pii/S1040618215001160"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The jaw and the proposed tools",
+          "paragraphs": [
+            {
+              "text": "The 1995 team compared the jaw fragment and teeth with early Homo. Russell Ciochon, a coauthor of that paper, later concluded that the jaw came from an extinct Asian ape. Other researchers have proposed different identifications. The jaw does not securely identify the maker of any artifacts.",
+              "sources": [
+                "https://www.nature.com/articles/378275a0",
+                "https://www.nature.com/articles/459910a",
+                "https://www.sciencedirect.com/science/article/pii/S1040618214002110"
+              ]
+            },
+            {
+              "text": "Later excavators reported cores, flakes and other shaped pieces across multiple layers. Critics have questioned whether some of the early reported pieces show features that distinguish deliberate flaking from natural fracture. A review for UNESCO found the later material more convincing and treated the age of the archaeological component as open.",
+              "sources": [
+                "https://www.sciencedirect.com/science/article/pii/S1040618214002110",
+                "https://whc.unesco.org/document/134443#page=97",
+                "https://www.sciencedirect.com/science/article/abs/pii/S0003552110001135"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Separate the three lines of evidence",
+          "paragraphs": [],
+          "columns": [
+            "Evidence",
+            "What the studies support",
+            "What remains disputed"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Animal teeth and cave sediment",
+                "Several dating methods support an Early Pleistocene fauna, with model and sample ranges that overlap.",
+                "How the ages apply to individual possible artifacts."
+              ],
+              "sources": [
+                "https://onlinelibrary.wiley.com/doi/10.1002/jqs.3483",
+                "https://www.sciencedirect.com/science/article/abs/pii/S1040618215001160"
+              ]
+            },
+            {
+              "cells": [
+                "Jaw fragment and teeth",
+                "A primate jaw and an isolated incisor were reported in the early excavations.",
+                "Whether the jaw belongs to early Homo or an extinct ape."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/378275a0",
+                "https://www.nature.com/articles/459910a",
+                "https://www.sciencedirect.com/science/article/pii/S1040618214002110"
+              ]
+            },
+            {
+              "cells": [
+                "Candidate cores and flakes",
+                "Excavators reported shaped pieces across multiple levels. Later work includes stronger examples.",
+                "Which pieces were deliberately worked and when the tool-bearing horizons formed."
+              ],
+              "sources": [
+                "https://www.sciencedirect.com/science/article/pii/S1040618214002110",
+                "https://whc.unesco.org/document/134443#page=97"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Why cave formation matters",
+          "paragraphs": [
+            {
+              "text": "The former cave filled with sediments and rock debris as the limestone slope changed. Field maps tie the excavated walls to the surrounding deposits. The recently photographed field area shows how excavators work against the remaining slope.",
+              "sources": [
+                "https://www.sciencedirect.com/science/article/abs/pii/S0003552110001135",
+                "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.939766/full",
+                "https://news.cqnews.net/1/detail/1142089067446116352/web/content_1142089067446116352.htm"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sun et al. · Revised magnetostratigraphic age model (Journal of Quaternary Science)",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jqs.3483"
+        },
+        {
+          "title": "Han et al. · Direct estimates from animal teeth",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1040618215001160"
+        },
+        {
+          "title": "Han et al. · Regional cave map and dating review (Frontiers, 2022)",
+          "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.939766/full"
+        },
+        {
+          "title": "Huang et al. · Original report of early Homo and associated artifacts",
+          "url": "https://www.nature.com/articles/378275a0"
+        },
+        {
+          "title": "Ciochon · Published reconsideration of the jaw",
+          "url": "https://www.nature.com/articles/459910a"
+        },
+        {
+          "title": "Wei et al. · The excavators’ artifact and fossil interpretations",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1040618214002110"
+        },
+        {
+          "title": "UNESCO comparative review · Longgupo assessment",
+          "url": "https://whc.unesco.org/document/134443#page=97"
+        },
+        {
+          "title": "Rasse et al. · Cave formation and hillside geology",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003552110001135"
+        },
+        {
+          "title": "CQ News · Aerial and excavation photographs from 2023",
+          "url": "https://news.cqnews.net/1/detail/1142089067446116352/web/content_1142089067446116352.htm"
+        }
+      ],
+      "referenceMaps": [
+        {
+          "title": "Aerial photograph and excavation photographs",
+          "url": "https://news.cqnews.net/1/detail/1142089067446116352/web/content_1142089067446116352.htm",
+          "description": "The 2023 report shows the excavation on the limestone slope and the renewed fieldwork."
+        },
+        {
+          "title": "Longgupo finds, field map and candidate artifacts",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1040618214002110",
+          "description": "See the original illustrations of the jaw, isolated tooth and pieces the excavators identify as worked stone."
+        },
+        {
+          "title": "Magnetic polarity and the revised age range",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jqs.3483",
+          "description": "Read the sediment, fauna and direct-tooth dating comparison."
+        }
+      ],
+      "relatedGuideIds": [
+        "world-earliest-activity",
+        "world-masol",
+        "world-nyayanga"
+      ]
     }
   ]
 }
