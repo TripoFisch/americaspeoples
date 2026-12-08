@@ -6,6 +6,10 @@ Review the published catalogue one guide at a time. Cahokia comes first and Mach
 
 - [x] Published the v0.43.8 self-host bundle. The live Downloads link resolves to the release, and the published ZIP matches its SHA-256.
 
+## Ten oldest archaeological sites
+
+Continue with the [ten oldest-site guides](2026-12-08-oldest-sites-queue.md) after the guides already in progress. Six existing guides move up in the review order. Four new guides join the catalogue. Resume the remaining review below after finishing those ten.
+
 ## For each guide
 
 1. Open the current desktop page. Check the first screen, excessive blank space, captions, navigation and the longest sections. Identify what readers most need to see or reach.
@@ -93,7 +97,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Northwest Passage: waterways, Inuit knowledge and the long search](../../../sites/northwest-passage.html) · live in v0.43.66
 - [x] [Rock art of North America](../../../sites/world-north-america-rock-art.html) · live in v0.43.67
 - [x] [Southern ocean routes: Magellan, Beagle Channel and Cape Horn](../../../sites/southern-ocean-routes.html) · live in v0.43.68
-- [ ] [The children of the high Andes](../../../sites/world-andean-summit-children.html)
+- [x] [The children of the high Andes](../../../sites/world-andean-summit-children.html) · live in v0.43.69
 - [ ] [Chaco culture and regional connections](../../../sites/chaco-culture.html)
 - [ ] [Maya cultures and histories](../../../sites/maya-culture.html)
 - [ ] [Moche: Huacas de Moche and a long-lived urban landscape](../../../sites/moche.html)

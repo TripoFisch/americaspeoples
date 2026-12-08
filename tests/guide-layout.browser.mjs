@@ -628,6 +628,14 @@ try {
   await page.waitForURL(/#reading-13$/);
   assert.match(await page.locator("#reading-2").textContent(), /1462–1507 CE/);
 
+  await page.goto(url + "sites/chaco-culture.html");
+  const regionalChacoMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await regionalChacoMap.boundingBox()).y < 550);
+  assert.equal(await regionalChacoMap.getByRole("link").count(), 5);
+  await regionalChacoMap.getByRole("link", { name: "Great North Road", exact: true }).click();
+  await page.waitForURL(/#section-0$/);
+  assert.match(await page.locator("#section-0").textContent(), /Great North Road.*Kutz Canyon/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

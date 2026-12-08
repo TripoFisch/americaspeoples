@@ -36,6 +36,7 @@ import { upanoOpening } from './upano-opening';
 import { northernCentralAmericaOpening } from './northern-central-america-opening';
 import { northwestPassageOpening } from './northwest-passage-opening';
 import { southernOceanOpening } from './southern-ocean-opening';
+import { chacoCultureOpening } from './chaco-culture-opening';
 import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
 import { incaRoadOpening, incaRoadOpeningCSS } from './inca-road-opening';
 
@@ -162,6 +163,7 @@ export async function buildSiteGuides():Promise<void> {
       guide.id==='northern-central-america' ? northernCentralAmericaOpening() :
       guide.id==='northwest-passage' ? northwestPassageOpening() :
       guide.id==='southern-ocean-routes' ? southernOceanOpening() :
+      guide.id==='chaco-culture' ? chacoCultureOpening() :
       sitePlanOpening(guide.id,media)??siteMapOpening(guide.id,maps,content.sections);
     const chronologyOpening=siteChronologyOpening(guide.id);
     const incaRoads=guide.id==='inca-civilization'&&content.roadNetwork;
