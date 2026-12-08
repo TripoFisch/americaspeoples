@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.35 — December 8, 2026
+
+Adds a Chavin plaza and gallery map and clarifies the competing architectural, ceramic and deposit dates.
+
 ## 0.43.34 — December 8, 2026
 
 Adds a plan linking ten Chan Chan compounds to their chapters and presents differing estimates of the early and middle phases.

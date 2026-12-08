@@ -3867,60 +3867,41 @@
     {
       "id": "chavin",
       "title": "Chavín de Huántar",
-      "intro": "Follow successive building projects and specific deposited objects at Chavín, with the disagreements between architectural and ceramic sequences kept visible.",
+      "intro": "At the meeting of the Mosna and Wacheqsa rivers, builders in the Peruvian highlands reshaped a ceremonial center in stone. Start with its plazas and underground galleries, then compare the dates from walls, pottery and excavated deposits.",
       "sections": [
         {
-          "heading": "Building a monument through successive projects",
+          "heading": "Building A and the ceremonial center",
           "paragraphs": [
             {
-              "text": "People assembled and repeatedly altered a stone ceremonial complex at the meeting of highland valleys. Construction joins, enclosed passages, stairways, drains and ventilation systems reveal successive decisions. Kembel and Haas place the principal growth of the monumental architecture between 1200 and 800 calibrated BCE. Their dates concern building materials and construction sequences, rather than a complete census of settlement. New masonry could enclose earlier spaces, change circulation and create restricted interiors. Buildings A–D, the Circular Plaza and the Black-and-White Portal belong to this changing architectural setting, but each component cannot simply inherit the starting date of the entire sequence.",
+              "text": "Building A, the Black-and-White Portal and the plaza platforms belong to a site enlarged many times. Kembel and Haas dated charcoal from architectural mortar and placed most monumental growth around 1200–800 calibrated BCE. Joints between walls and passages enclosed by later masonry show how builders absorbed older structures into new work.",
               "sources": [
                 "https://link.springer.com/article/10.1007/s10816-013-9180-9",
-                "https://escholarship.org/content/qt8741h6k1/qt8741h6k1_noSplash_63c7b2363fd5155d8bbae0fe1edc539c.pdf"
-              ]
-            },
-            {
-              "text": "Scene anchor at the earlier end of a construction-model interval, not a precise foundation year.",
-              "sources": [
-                "https://link.springer.com/article/10.1007/s10816-013-9180-9",
-                "https://escholarship.org/content/qt8741h6k1/qt8741h6k1_noSplash_63c7b2363fd5155d8bbae0fe1edc539c.pdf"
+                "https://escholarship.org/content/qt8741h6k1/qt8741h6k1_noSplash_63c7b2363fd5155d8bbae0fe1edc539c.pdf",
+                "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2020/11/resoluciones-ministeriales/rm292-2020-dm-mc-anexo.pdf#page=71"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "An intense period of architectural transformation",
+          "heading": "The Circular Plaza and intensive building",
           "paragraphs": [
             {
-              "text": "The architectural chronology places thirteen of fifteen construction phases across roughly 1200–800 calibrated BCE, with especially intensive building during 1000–800. That concentration points to repeated projects within the monument rather than an unchanged temple lasting for centuries. Passages, stairs and courts shaped access and movement, while construction seams preserve traces of transformations that are no longer obvious from the exterior. The relative architectural sequence is better resolved than an independent absolute date for every room. Rebuilding required labor, but the inspected chronology does not count workers or establish their political obligations. The material story is one of enlargement and reorganization, with older architecture repeatedly incorporated into new arrangements.",
+              "text": "Kembel and Haas place thirteen of fifteen known construction phases in 1200–800 calibrated BCE, with particularly intensive building around 1000–800 BCE. A separate study brackets construction of the Circular Plaza around 900–800 BCE using deposits around its floor. Stairs and passages changed how visitors moved between the plazas and galleries.",
               "sources": [
                 "https://link.springer.com/article/10.1007/s10816-013-9180-9",
-                "https://escholarship.org/content/qt8741h6k1/qt8741h6k1_noSplash_63c7b2363fd5155d8bbae0fe1edc539c.pdf"
-              ]
-            },
-            {
-              "text": "Contextual anchor for the modeled 1000–800 cal BCE pulse; phase medians are not available in inspected abstract.",
-              "sources": [
-                "https://link.springer.com/article/10.1007/s10816-013-9180-9",
-                "https://escholarship.org/content/qt8741h6k1/qt8741h6k1_noSplash_63c7b2363fd5155d8bbae0fe1edc539c.pdf"
+                "https://escholarship.org/content/qt8741h6k1/qt8741h6k1_noSplash_63c7b2363fd5155d8bbae0fe1edc539c.pdf",
+                "https://dcontreras.netlify.app/publication/rick-cronologia-chavin-huantar-2009/rick-cronologia-chavin-huantar-2009.pdf"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Urabarriu and a competing starting point",
+          "heading": "Urabarriu and the start of settlement",
           "paragraphs": [
             {
-              "text": "Urabarriu pottery belongs to the early history of Chavín as an inhabited ceremonial place. Burger dates the phase to 950–800 calibrated BCE, later than the beginning proposed by the architectural study. The disagreement concerns how pottery, charred remains, and building materials fit into the site's sequence. These materials can date different activities, so the competing chronologies remain distinct rather than yielding a single agreed foundation year.",
-              "sources": [
-                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/understanding-the-socioeconomic-trajectory-of-chavin-de-huantar-a-new-radiocarbon-sequence-and-its-wider-implications/5D63DAC926FCA75CAFE0F044632CC28B",
-                "https://link.springer.com/article/10.1007/s10816-013-9180-9"
-              ]
-            },
-            {
-              "text": "950 BCE anchors Burger’s Urabarriu model; competing construction model begins earlier.",
+              "text": "Richard Burger used radiocarbon dates from animal bone associated with pottery to put the Urabarriu phase in 950–800 calibrated BCE. He interprets about 950 BCE as the start of the settlement. The mortar dates put some monumental work earlier. The estimates remain in disagreement over the site’s beginning.",
               "sources": [
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/understanding-the-socioeconomic-trajectory-of-chavin-de-huantar-a-new-radiocarbon-sequence-and-its-wider-implications/5D63DAC926FCA75CAFE0F044632CC28B",
                 "https://link.springer.com/article/10.1007/s10816-013-9180-9"
@@ -3930,38 +3911,26 @@
           "rows": []
         },
         {
-          "heading": "Activity during architectural stasis",
+          "heading": "The Square Plaza and the water system",
           "paragraphs": [
             {
-              "text": "Around 800 BCE, the architectural model shifts from intensive growth to stasis, while Burger’s ceramic model begins Chakinani. Limited monumental enlargement does not establish that people stopped gathering, depositing objects or maintaining spaces. Gallery 3 provides a concrete setting for those practices: it is embedded in the South Atrium platform near the Circular Plaza, within the architectural group that contains the Ofrendas and Caracolas galleries. Its deposits contain carefully contextualized artifacts, although their broad modeled envelope cannot date every visit. Ceramic phases, building sequences and deposits reveal related histories, with the date of gallery construction remaining distinct from the dates of objects placed inside it.",
+              "text": "The Square Plaza occupies the eastern side of the monumental complex. Surveyors traced three main drainage networks toward the Mosna and smaller ones toward the Wacheqsa. Some runs carried rainwater, and researchers propose other uses for some branches. The age of a possible water intake on the Wacheqsa remains uncertain.",
               "sources": [
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/understanding-the-socioeconomic-trajectory-of-chavin-de-huantar-a-new-radiocarbon-sequence-and-its-wider-implications/5D63DAC926FCA75CAFE0F044632CC28B",
                 "https://link.springer.com/article/10.1007/s10816-013-9180-9",
-                "https://dcontreras.netlify.app/publication/rick-2025/rick-2025.pdf"
-              ]
-            },
-            {
-              "text": "800 BCE is a phase-boundary anchor in competing models, not a single dated transition.",
-              "sources": [
-                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/understanding-the-socioeconomic-trajectory-of-chavin-de-huantar-a-new-radiocarbon-sequence-and-its-wider-implications/5D63DAC926FCA75CAFE0F044632CC28B",
-                "https://link.springer.com/article/10.1007/s10816-013-9180-9",
-                "https://dcontreras.netlify.app/publication/rick-2025/rick-2025.pdf"
+                "https://dcontreras.netlify.app/publication/rick-2025/rick-2025.pdf",
+                "https://www.scielo.org.pe/scielo.php?pid=S2616-49492021000100075&script=sci_arttext",
+                "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2020/11/resoluciones-ministeriales/rm292-2020-dm-mc-anexo.pdf#page=71"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Inhalers, plants and restricted interiors",
+          "heading": "Gallery 3 and its deposits",
           "paragraphs": [
             {
-              "text": "Objects excavated from Gallery 3 reveal what participants handled in a restricted interior. Residue studies identified vilca and tobacco through complementary chemical and microbotanical methods on bone inhalers and related equipment. These findings support psychoactive-plant use in the small gallery, while the identities, experiences and motivations of individual participants remain unknown. Vilca does not demonstrate an Amazonian caravan: the authors identify suitable lower Mosna environments roughly a day’s walk away. The published contextual envelope is approximately 800–350 BCE. A date within that range provides orientation, but the tested artifacts need not have been used together or deposited during a single ceremony.",
-              "sources": [
-                "https://dcontreras.netlify.app/publication/rick-2025/rick-2025.pdf"
-              ]
-            },
-            {
-              "text": "700 BCE is an illustrative anchor inside the contextual envelope; no specific use event dated to that year.",
+              "text": "Beneath the Circular Plaza’s South Atrium, Gallery 3 held bone inhalers and other objects. Chemical traces and microscopic plant remains identify vilca and tobacco on some artifacts. Rick and colleagues give about 800–350 BCE for deposits on or above the floor and discuss closure around 500 BCE in the site history. The dates apply to layers and contexts.",
               "sources": [
                 "https://dcontreras.netlify.app/publication/rick-2025/rick-2025.pdf"
               ]
@@ -3970,36 +3939,29 @@
           "rows": []
         },
         {
-          "heading": "Different endings for buildings and ceramic phases",
+          "heading": "Later pottery and the end of monumental growth",
           "paragraphs": [
             {
-              "text": "The later history has several different chronological endings. The existing Rick-based record places janabarroid contexts around 800–500 calibrated BCE; Burger places Janabarriu at 700–400. Kembel and Haas describe architectural stasis followed by physical collapse. The 2025 Gallery 3 paper also pairs prose about closure around 500 BCE with a modeled contextual envelope extending toward 350 BCE. These observations concern different evidence and models. None alone establishes the disappearance of a people or language. Changing use, continued deposition and damaged architecture are better supported than a single day when an entire community supposedly abandoned its ceremonial landscape.",
+              "text": "Kembel and Haas see little monumental enlargement between about 800 and 500 calibrated BCE. Burger dates Chakinani to 800–700 BCE and Janabarriu to 700–400 BCE. A separate sequence of Janabarriu-like contexts studied by Rick and colleagues gives about 800–500 BCE. These ranges reflect different samples and assignments.",
               "sources": [
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/understanding-the-socioeconomic-trajectory-of-chavin-de-huantar-a-new-radiocarbon-sequence-and-its-wider-implications/5D63DAC926FCA75CAFE0F044632CC28B",
                 "https://link.springer.com/article/10.1007/s10816-013-9180-9",
-                "https://dcontreras.netlify.app/publication/rick-2025/rick-2025.pdf"
-              ]
-            },
-            {
-              "text": "500 BCE is a contextual comparison point; competing endpoints and gallery envelope remain explicit.",
-              "sources": [
-                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/understanding-the-socioeconomic-trajectory-of-chavin-de-huantar-a-new-radiocarbon-sequence-and-its-wider-implications/5D63DAC926FCA75CAFE0F044632CC28B",
-                "https://link.springer.com/article/10.1007/s10816-013-9180-9",
-                "https://dcontreras.netlify.app/publication/rick-2025/rick-2025.pdf"
+                "https://dcontreras.netlify.app/publication/rick-2025/rick-2025.pdf",
+                "https://dcontreras.netlify.app/publication/rick-cronologia-chavin-huantar-2009/rick-cronologia-chavin-huantar-2009.pdf"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Dated observations and named places",
+          "heading": "Dates by context and method",
           "paragraphs": [],
           "rows": [
             {
               "name": "Chavín: modeled monumental construction growth",
               "dates": "1200–800 cal BCE",
               "architecture": "Architectural-mortar dating places thirteen of fifteen construction phases across 1200–800 cal BCE. Within that span, 1000–800 is an especially intensive period; built-in ages and renovations require separate treatment.",
-              "limits": "Abstract supports dates; no sample-level claims. Abstract-reported calibrated construction model. Not the occupation interval of the whole settlement; intensive nested phase 1000–800. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Mortar charcoal dates construction and renovation in context. Building projects were especially intensive around 1000–800 BCE.",
               "sources": [
                 "https://link.springer.com/article/10.1007/s10816-013-9180-9",
                 "https://escholarship.org/content/qt8741h6k1/qt8741h6k1_noSplash_63c7b2363fd5155d8bbae0fe1edc539c.pdf"
@@ -4009,7 +3971,7 @@
               "name": "Chavín: Urabarriu contexts in Burger’s model",
               "dates": "950–800 cal BCE",
               "architecture": "Burger’s revised sequence places Urabarriu at 950–800 cal BCE. This alternative chronology must be shown alongside the earlier architectural construction model.",
-              "limits": "Published ceramic/radiocarbon phase model, not a universally accepted foundation boundary. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Burger puts the settlement’s beginning near 950 BCE using dated animal bone associated with pottery.",
               "sources": [
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/understanding-the-socioeconomic-trajectory-of-chavin-de-huantar-a-new-radiocarbon-sequence-and-its-wider-implications/5D63DAC926FCA75CAFE0F044632CC28B"
               ]
@@ -4018,7 +3980,7 @@
               "name": "Chavín: Chakinani phase in Burger’s model",
               "dates": "800–700 cal BCE",
               "architecture": "The revised ceramic sequence places Chakinani at 800–700 cal BCE while the architectural chronology describes 800–500 as a period of stasis. Activities and material sequences need not have identical boundaries.",
-              "limits": "Alternative phase estimate; not a direct date on a named plaza or gallery. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Estimates from the ceramic sequence and dated animal bone.",
               "sources": [
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/understanding-the-socioeconomic-trajectory-of-chavin-de-huantar-a-new-radiocarbon-sequence-and-its-wider-implications/5D63DAC926FCA75CAFE0F044632CC28B",
                 "https://link.springer.com/article/10.1007/s10816-013-9180-9"
@@ -4028,7 +3990,7 @@
               "name": "Chavín Gallery 3: psychoactive-plant residues on inhalers",
               "dates": "Approximately 800–350 BCE contextual envelope",
               "architecture": "Bone inhalers and related artifacts from Gallery 3 preserve microbotanical and chemical evidence of vilca and tobacco. The small internal gallery gives a specific setting for controlled ritual practice; residue evidence does not establish participants’ identities or an Amazonian trade route.",
-              "limits": "Public site proxy only; Gallery 3 has no invented individual coordinate. Published modeled floor/suprafloor context envelope; residue use is associated with these contexts. Not a direct date of each inhalation or a secure exact sealing date. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Dates from floor deposits and layers above them give a broad range for the context where objects were found.",
               "sources": [
                 "https://dcontreras.netlify.app/publication/rick-2025/rick-2025.pdf"
               ]
@@ -4037,34 +3999,13 @@
               "name": "Chavín: later Janabarriu range in an alternative model",
               "dates": "700–400 cal BCE",
               "architecture": "Burger’s Janabarriu range of 700–400 cal BCE differs from the existing Rick-based 800–500 chronology. Both are attributable scholarly models, not duplicate measurements of an uncontested boundary.",
-              "limits": "Explicit competing chronology; do not merge with existing 800–500 calibrated BCE observation. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "limits": "Burger’s proposed ceramic phase. The other grouping of Janabarriu-like contexts spans about 800–500 BCE.",
               "sources": [
-                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/understanding-the-socioeconomic-trajectory-of-chavin-de-huantar-a-new-radiocarbon-sequence-and-its-wider-implications/5D63DAC926FCA75CAFE0F044632CC28B"
+                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/understanding-the-socioeconomic-trajectory-of-chavin-de-huantar-a-new-radiocarbon-sequence-and-its-wider-implications/5D63DAC926FCA75CAFE0F044632CC28B",
+                "https://dcontreras.netlify.app/publication/rick-cronologia-chavin-huantar-2009/rick-cronologia-chavin-huantar-2009.pdf"
               ]
             }
           ]
-        },
-        {
-          "heading": "Interpretations and remaining questions",
-          "paragraphs": [
-            {
-              "text": "Do not harmonize Kembel/Haas 1200–800 construction, Burger 950–400 ceramic/settlement model and existing Rick-based 800–500 janabarroid contexts into an invented consensus.",
-              "sources": []
-            },
-            {
-              "text": "Gallery 3 prose around 500 BCE and contextual model through approximately 350 BCE require a caveat; supplementary chronological table was not checked.",
-              "sources": []
-            },
-            {
-              "text": "Psychoactive residue does not establish specific subjective experiences, participant identities, an Amazonian origin or a fixed exchange route.",
-              "sources": []
-            },
-            {
-              "text": "Language, ethnic identity, exact worker numbers and precise coordinates of restricted interiors are unsupported by these sources.",
-              "sources": []
-            }
-          ],
-          "rows": []
         }
       ],
       "sources": [
@@ -4087,6 +4028,18 @@
         {
           "url": "https://whc.unesco.org/en/list/330/",
           "title": "UNESCO World Heritage Centre — Chavin (Archaeological Site)"
+        },
+        {
+          "url": "https://dcontreras.netlify.app/publication/rick-cronologia-chavin-huantar-2009/rick-cronologia-chavin-huantar-2009.pdf",
+          "title": "Rick et al. — La cronología de Chavín de Huántar y sus implicancias para el Periodo Formativo"
+        },
+        {
+          "url": "https://www.scielo.org.pe/scielo.php?pid=S2616-49492021000100075&script=sci_arttext",
+          "title": "Bustamante et al. — Construction and uses of Chavín’s canal networks"
+        },
+        {
+          "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2020/11/resoluciones-ministeriales/rm292-2020-dm-mc-anexo.pdf#page=71",
+          "title": "Peruvian Ministry of Culture — Chavín de Huántar management plan and gallery survey"
         }
       ]
     },
