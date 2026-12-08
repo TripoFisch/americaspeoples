@@ -776,6 +776,35 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://stewartindianschool.com/podcasts/',label:'Hear from Stewart alumni ↗'},
     ],
   },
+  'northern-idaho': {
+    title: 'From the Clearwater to Cataldo and Camas Prairie',
+    terrainAlt: 'Shaded relief of northern Idaho with the Clearwater River and Camas Prairie south of the Coeur d’Alene River',
+    caption: 'Follow Clearwater fishing and gathering places, then compare the Spalding and Cataldo missions. The Ahsahka marker locates the public river confluence. The Spalding and Fort Lapwai pins are spaced for selection.',
+    horizontalCrop: [.12,.93],
+    verticalCrop: [.042,.95],
+    labels: [
+      {name:'Clearwater River',coordinates:[-116.18,46.71]},
+      {name:'Camas Prairie',coordinates:[-115.78,45.95]},
+      {name:'Coeur d’Alene River',coordinates:[-115.70,47.55]},
+    ],
+    groups: [
+      {heading:'River and prairie gathering places',tone:'green',places:[
+        {id:'ahsahka',name:'Ahsahka river confluence',coordinates:[-116.33,46.5],section:0,row:null},
+        {id:'weippe',name:'Weippe Prairie',record:'cov15-northern-idaho-weippe-1805',section:4,row:'Weippe Prairie'},
+        {id:'tepahlewam',name:'Tepahlewam (Tolo Lake)',record:'cov15-northern-idaho-tepalhewam-gathering',section:4,row:'Tepahlewam (Tolo Lake)'},
+      ]},
+      {heading:'Missions and Fort Lapwai',tone:'rust',places:[
+        {id:'spalding',name:'Spalding mission',record:'cov15-northern-idaho-spalding-relocation',section:4,row:'Spalding mission (Clearwater River)',offset:[-15,-10]},
+        {id:'cataldo',name:'Cataldo Sacred Heart Mission',record:'cov15-northern-idaho-cataldo-mission',section:4,row:'Cataldo Sacred Heart Mission'},
+        {id:'fort-lapwai',name:'Fort Lapwai',record:'cov15-northern-idaho-fort-lapwai-1862',section:4,row:'Fort Lapwai',offset:[14,12]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://nezperce.org/about/history/',label:'Nez Perce Tribe’s history ↗'},
+      {href:'https://www.cdatribe-nsn.gov/public-works/wp-content/uploads/sites/16/2020/03/Final_Approved_Version_of_the_CDA_Res_Tourism_Plan.pdf#page=15',label:'Coeur d’Alene Tribe’s Cataldo account ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

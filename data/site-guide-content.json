@@ -14528,15 +14528,26 @@
     {
       "id": "northern-idaho",
       "title": "Northern Idaho’s rivers and gathering places",
-      "intro": "Fishing and gathering on the Clearwater and neighboring rivers connect early archaeological evidence to Nimiipuu councils and two histories of mission building.",
+      "intro": "Along the Clearwater, fishing camps and root-gathering places record generations of Nimiipuu life. The map connects those places to two mission histories and the 1877 gathering at Tepahlewam.",
       "sections": [
         {
-          "heading": "River sites and food",
+          "heading": "A Clearwater fishing camp",
           "paragraphs": [
             {
-              "text": "Along northern Idaho’s rivers, the openings between canyon walls and streams offered places to fish, make tools and spend time together. The Clearwater Fish Hatchery archaeological site near Ahsahka preserves evidence of several uses. Excavation linked a pit house and food-processing features to a late precontact camp. Farther south, Nipéhe, already on the atlas, anchors a much earlier part of the story. The long interval between those observations contains many unanswered local questions.",
+              "text": "Near Ahsahka, excavators found a pit house, stone tools and a cooking area at the Clearwater Fish Hatchery site. Emily Thompson cites a date range of 1500–1200 years BP for those features and reports evidence of six periods of use. The published summary gives the dates in years before present rather than in calendar years.",
               "sources": [
-                "https://objects.lib.uidaho.edu/etd/pdf/Thompson_idaho_0089N_12317.pdf",
+                "https://objects.lib.uidaho.edu/etd/pdf/Thompson_idaho_0089N_12317.pdf"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Weippe Prairie and the river crossing",
+          "paragraphs": [
+            {
+              "text": "Weippe Prairie was a Nimiipuu root-gathering place when members of the Lewis and Clark expedition reached it on 20 September 1805. Nimiipuu knowledge helped the party continue down the Clearwater.",
+              "sources": [
                 "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-sites-idaho.htm"
               ]
             }
@@ -14544,41 +14555,28 @@
           "rows": []
         },
         {
-          "heading": "Nimiipuu gathering landscapes",
+          "heading": "Two mission sites",
           "paragraphs": [
             {
-              "text": "In 1805 the Corps of Discovery reached familiar Nimiipuu gathering country on Weippe Prairie. Nimiipuu knowledge of river travel helped the visitors proceed down the Clearwater. At Cataldo, a different community, the Coeur d’Alene Tribe, worked with Catholic missionaries on the Sacred Heart building. In later decades the United States built Fort Lapwai, and Nimiipuu bands assembled at Tepahlewam as their homelands were being taken. These places tell different stories of encounter, construction and dispossession within the same river system.",
-              "sources": [
-                "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-sites-idaho.htm",
-                "https://parksandrecreation.idaho.gov/parks/coeur-d-alenes-old-mission/",
-                "https://home.nps.gov/nepe/learn/historyculture/fort-lapwai-history.htm",
-                "https://www.nps.gov/nepe/learn/historyculture/tolo-lake.htm"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Mission buildings and land claims",
-          "paragraphs": [
-            {
-              "text": "On the Clearwater near its confluence with Lapwai Creek, the Spaldings moved their mission in 1838. The remains of buildings and additions give the institution a physical history, while the established Nimiipuu fishing and camping traditions of the area reach beyond that episode. Farther north, Cataldo preserves a different instance of mission architecture. Looking at the sites together gives a geography of relationships among Indigenous communities, missionaries and later government institutions.",
+              "text": "Henry and Eliza Spalding moved their mission to the Clearwater in summer 1838. Nimiipuu workers helped build the house, which later expanded to include a school and printing room. Farther north, the Coeur d’Alene Tribe describes how tribal members and Catholic missionaries built the standing Sacred Heart church at Cataldo in 1850–1853.",
               "sources": [
                 "https://www.nps.gov/nepe/learn/historyculture/the-spaldings-mission.htm",
-                "https://parksandrecreation.idaho.gov/parks/coeur-d-alenes-old-mission/"
+                "https://parksandrecreation.idaho.gov/parks/coeur-d-alenes-old-mission/",
+                "https://www.cdatribe-nsn.gov/public-works/wp-content/uploads/sites/16/2020/03/Final_Approved_Version_of_the_CDA_Res_Tourism_Plan.pdf#page=15"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Archaeological dates and public locations",
+          "heading": "Fort Lapwai and the gathering at Tepahlewam",
           "paragraphs": [
             {
-              "text": "The pin at Weippe Prairie represents an encounter across a broad gathering landscape. The dated meeting captures one visit to a place used repeatedly by Nimiipuu. Farther inland at Ahsahka, excavation provides useful evidence of food processing, but a shorthand BP range cannot establish a secure calendar date without confirming the samples and calibration. Those deposits remain part of the place’s research history.",
+              "text": "Volunteers established Fort Lapwai in autumn 1862. The 1863 treaty reduced the reservation, and in 1877 the US Army ordered bands that had rejected it to move. Several gathered at Tepahlewam on Camas Prairie under that deadline. Fort Lapwai became the army’s regional headquarters during the ensuing conflict.",
               "sources": [
-                "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-sites-idaho.htm",
-                "https://objects.lib.uidaho.edu/etd/pdf/Thompson_idaho_0089N_12317.pdf"
+                "https://home.nps.gov/nepe/learn/historyculture/fort-lapwai-history.htm",
+                "https://www.nps.gov/nepe/learn/historyculture/tolo-lake.htm",
+                "https://nezperce.org/about/history/"
               ]
             }
           ],
@@ -14590,45 +14588,45 @@
           "rows": [
             {
               "name": "Weippe Prairie",
-              "dates": "1,805 CE",
+              "dates": "20 September 1805",
               "architecture": "Lewis and Clark’s expedition met Nimiipuu at a place they used for gathering roots.",
-              "limits": "Documented day of encounter at an existing gathering place.",
+              "limits": "Date of the documented encounter at a longstanding gathering place.",
               "sources": [
                 "https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-sites-idaho.htm"
               ]
             },
             {
               "name": "Spalding mission (Clearwater River)",
-              "dates": "1,838 CE",
+              "dates": "Summer 1838",
               "architecture": "Henry and Eliza Spalding moved their mission and home from farther up the Lapwai Valley. Excavators later identified remains of the principal building and its additions.",
-              "limits": "Documented relocation year, with summer known.",
+              "limits": "Date of the move to the Clearwater. The buildings expanded afterward.",
               "sources": [
                 "https://www.nps.gov/nepe/learn/historyculture/the-spaldings-mission.htm"
               ]
             },
             {
               "name": "Cataldo Sacred Heart Mission",
-              "dates": "1,850–1,853 CE",
+              "dates": "1850–1853",
               "architecture": "Coeur d’Alene tribal members and Catholic missionaries built the Sacred Heart mission church between 1850 and 1853.",
-              "limits": "Institutional construction interval.",
+              "limits": "Dates for the standing church.",
               "sources": [
                 "https://parksandrecreation.idaho.gov/parks/coeur-d-alenes-old-mission/"
               ]
             },
             {
               "name": "Fort Lapwai",
-              "dates": "1,862 CE",
+              "dates": "Autumn 1862",
               "architecture": "Military volunteers established a post in the Lapwai Valley. In 1877 the fort served as a United States Army operations centre early in the conflict with the Nimiipuu.",
-              "limits": "Year of establishment, sourced season only.",
+              "limits": "Season when volunteers established the military post.",
               "sources": [
                 "https://home.nps.gov/nepe/learn/historyculture/fort-lapwai-history.htm"
               ]
             },
             {
               "name": "Tepahlewam (Tolo Lake)",
-              "dates": "1,877 CE",
+              "dates": "1877",
               "architecture": "Several Nimiipuu bands gathered at Tepahlewam as US authorities pressed them to leave their homelands for a much smaller reservation.",
-              "limits": "Documented by date, not the first day of gathering.",
+              "limits": "Year of the gathering ahead of forced relocation.",
               "sources": [
                 "https://www.nps.gov/nepe/learn/historyculture/tolo-lake.htm"
               ]
@@ -14660,6 +14658,14 @@
         {
           "url": "https://www.nps.gov/nepe/learn/historyculture/the-spaldings-mission.htm",
           "title": "National Park Service — The Spaldings Mission"
+        },
+        {
+          "title": "Nez Perce Tribe — Tribal history and the treaties of 1855 and 1863",
+          "url": "https://nezperce.org/about/history/"
+        },
+        {
+          "title": "Coeur d’Alene Tribe — Reservation tourism plan, Sacred Heart Mission",
+          "url": "https://www.cdatribe-nsn.gov/public-works/wp-content/uploads/sites/16/2020/03/Final_Approved_Version_of_the_CDA_Res_Tourism_Plan.pdf#page=15"
         }
       ]
     },
