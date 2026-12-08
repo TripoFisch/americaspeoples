@@ -270,10 +270,10 @@
       "scenes": [
         {
           "id": "southern-lesser-antilles-pearls-shell",
-          "year": 513,
+          "year": 508,
           "title": "Dated shell at Pearls",
-          "body": "An analyzed shell from the Pearls archaeological site dates to the first millennium CE.",
-          "note": "Calibrated bounds printed for a shell whose exact archaeological context is poorly documented. The viewing year falls within that range.",
+          "body": "Hanna’s phased model dates marine shell UGa [A1-B2] from Pearls to 370–645 CE.",
+          "note": "This is the modeled range for a shell recovered 75–80 cm below datum in Unit B. Calibration before the phase model gives 315–605 CE. The viewing year falls within that range.",
           "recordIds": [
             "cov15-southern-lesser-antilles-pearls-shell"
           ],

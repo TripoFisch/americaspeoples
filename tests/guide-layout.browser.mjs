@@ -580,6 +580,14 @@ try {
   await page.waitForURL(/#san-andres$/);
   assert.match(await page.locator("#san-andres").textContent(), /545–570 CE/);
 
+  await page.goto(url + "sites/southern-lesser-antilles.html");
+  const windwardMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await windwardMap.boundingBox()).y < 550);
+  assert.equal(await windwardMap.getByRole("link").count(), 6);
+  await windwardMap.getByRole("link", { name: "Pearls", exact: true }).click();
+  await page.waitForURL(/#place-pearls$/);
+  assert.match(await page.locator("#place-pearls").textContent(), /370–645 CE/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

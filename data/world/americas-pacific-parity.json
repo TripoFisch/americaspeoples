@@ -22558,16 +22558,16 @@
         "americas"
       ],
       "kind": "archaeology",
-      "start": 257,
-      "end": 770,
-      "dateLabel": "257–770 CE",
-      "dateBasis": "Uses the published archaeological date bounds without recalibration.",
+      "start": 370,
+      "end": 645,
+      "dateLabel": "370–645 CE",
+      "dateBasis": "Uses Hanna’s published phased marine-shell calibration.",
       "coordinates": [
         -61.63,
         12.15
       ],
-      "summary": "An analyzed shell from the Pearls archaeological site dates to the first millennium CE.",
-      "limits": "Pearls public community reference, several kilometres. Calibrated bounds printed for a shell whose exact archaeological context is poorly documented.",
+      "summary": "Hanna’s phased model dates marine shell UGa [A1-B2] from Pearls to 370–645 CE.",
+      "limits": "Pearls public community reference, several kilometres. This is the modeled range for a shell recovered 75–80 cm below datum in Unit B. Calibration before the phase model gives 315–605 CE.",
       "sourceIds": [
         "amp-src-table-3-1-all-known-radiocarbon-date"
       ]

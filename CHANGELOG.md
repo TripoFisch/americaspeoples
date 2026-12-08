@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.64 — December 8, 2026
+
+Adds a linked Windward Islands map and corrects the Pearls radiocarbon record to the published modeled range for the shell.
+
 ## 0.43.63 — December 8, 2026
 
 Adds linked opening maps for El Salvador and Nicaragua and presents the source disagreements over eruption dates alongside the excavated evidence.

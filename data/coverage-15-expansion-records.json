@@ -1084,7 +1084,7 @@
     },
     {
       "id": "cov15-southern-lesser-antilles-pearls-shell",
-      "revision": 1,
+      "revision": 2,
       "type": "occurrence",
       "title": "Dated shell at Pearls",
       "culture": {
@@ -1105,12 +1105,12 @@
       "routeKind": "schematic",
       "time": {
         "kind": "occurrence",
-        "start": 257,
-        "end": 770,
+        "start": 370,
+        "end": 645,
         "approximate": true,
-        "original": "257–770 CE",
-        "method": "Uses the published archaeological date bounds without recalibration.",
-        "interpretation": "Calibrated bounds printed for a shell whose exact archaeological context is poorly documented."
+        "original": "370–645 CE",
+        "method": "Uses Hanna’s published phased marine-shell calibration.",
+        "interpretation": "This is the modeled range for a shell recovered 75–80 cm below datum in Unit B. Calibration before the phase model gives 315–605 CE."
       },
       "history": {
         "kind": "attestation",
@@ -1120,15 +1120,15 @@
       "claims": [
         {
           "id": "local-evidence",
-          "text": "An analyzed shell from the Pearls archaeological site dates to the first millennium CE.",
+          "text": "Hanna’s phased model dates marine shell UGa [A1-B2] from Pearls to 370–645 CE.",
           "status": "under discussion",
-          "explanation": "Calibrated bounds printed for a shell whose exact archaeological context is poorly documented.",
+          "explanation": "This is the modeled range for a shell recovered 75–80 cm below datum in Unit B. Calibration before the phase model gives 315–605 CE.",
           "support": [
             {
               "sourceId": "cov15-src-southern-lesser-antilles-pearls",
               "locator": "Table 3.1, Pearls entry",
               "stance": "supports",
-              "note": "Calibrated bounds printed for a shell whose exact archaeological context is poorly documented."
+              "note": "This is the modeled range for a shell recovered 75–80 cm below datum in Unit B. Calibration before the phase model gives 315–605 CE."
             }
           ]
         }
@@ -1145,11 +1145,11 @@
         }
       ],
       "review": {
-        "summary": "An analyzed shell from the Pearls archaeological site dates to the first millennium CE.",
-        "limitations": "Pearls public community reference, several kilometres. Calibrated bounds printed for a shell whose exact archaeological context is poorly documented.",
-        "discussion": "The Pearls shell dates a poorly described context. The Carriacou spans are rounded phase envelopes; keep each observation separate because assignment across changes of style does not supply a yearly sequence.",
+        "summary": "Hanna’s phased model dates marine shell UGa [A1-B2] from Pearls to 370–645 CE.",
+        "limitations": "Pearls public community reference, several kilometres. This is the modeled range for a shell recovered 75–80 cm below datum in Unit B. Calibration before the phase model gives 315–605 CE.",
+        "discussion": "This is the modeled range for a shell recovered 75–80 cm below datum in Unit B. Calibration before the phase model gives 315–605 CE.",
         "provenance": "Regional source review. See Table 3.1, Pearls entry.",
-        "reviewedAt": "2026-11-18",
+        "reviewedAt": "2026-12-08",
         "history": [
           "Added in the fifteen-region coverage review on 2026-11-18."
         ],

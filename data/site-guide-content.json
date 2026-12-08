@@ -15001,96 +15001,77 @@
     {
       "id": "southern-lesser-antilles",
       "title": "Windward Islands and Barbados",
-      "intro": "Ceramic-age settlements and changes in fishing connect Grenada, Carriacou and Saint Lucia. Records from Barbados and Saint Lucia trace resistance and emancipation in the plantation era.",
+      "intro": "Coastal villages on Grenada, Carriacou and Saint Lucia preserve centuries of Indigenous settlement. Records from Barbados and Saint Lucia tell of resistance to plantation slavery and of communities founded by people who escaped it.",
       "sections": [
         {
-          "heading": "Coasts and ceramic-age communities",
+          "heading": "Grenada and Carriacou",
           "paragraphs": [
             {
-              "text": "On Grenada, a dated shell at Pearls places Indigenous activity centuries before the contact-era observations that dominate this portion of the atlas. Two coastal communities on Carriacou add a different kind of evidence. The deposits at Grand Bay and Sabazan contain pottery and remains of meals. Study of fish bones at Sabazan shows the breadth and changing composition of local catches. People worked these shores over many generations, with the archaeological contexts capturing some visits and activities more clearly than others.",
+              "text": "At Pearls on Grenada, recalibration changed the dates of shells once used to place the settlement near the start of the Common Era. Hanna places sample A1-B2 at 370–645 CE in his combined sequence. A separate charcoal sample is much less precise. On Carriacou, Grand Bay has dates as early as about 380–390 CE and Sabazan has dates from around 400 CE.",
               "sources": [
                 "https://www.grenadaarchaeology.com/Papers/Hanna_2018.pdf",
-                "https://www.academia.edu/1035501/New_Radiocarbon_Dates_for_the_Grenadine_Islands_West_Indies_",
+                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/611752D018E90A39C85CC4DD111597F6/S0033822200034585a.pdf/div-class-title-new-radiocarbon-dates-for-the-grenadine-islands-west-indies-div.pdf#page=5"
+              ]
+            },
+            {
+              "text": "At Sabazan, middens preserve parrotfish, tunas, jackfish and conch. From about 800 to 1400 CE, fish became less frequent in the excavated food remains and mollusks more frequent. Giovas discusses changing catches and whether the local availability of some species declined.",
+              "sources": [
                 "https://www.mdpi.com/2071-1050/13/16/9152"
               ]
             }
           ],
-          "rows": []
-        },
-        {
-          "heading": "Saint Lucian villages and plantations",
-          "paragraphs": [
-            {
-              "text": "Lavoutte in northern Saint Lucia preserves part of a Late Ceramic Age village and burial landscape. In a later era, Saint Lucian plantations drew on enslaved labor. A government heritage account for the Soufrière district gives the scale of the slave plantation economy at emancipation. Local records from each island clarify how people used different landscapes within a seafaring region.",
-              "sources": [
-                "https://doi.org/10.1179/0093469012Z.00000000020",
-                "https://www.pma.govt.lc/index.php/en/pma/history-archaeology/"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Barbados resistance",
-          "paragraphs": [
-            {
-              "text": "On Barbados, people enslaved on plantations organized the 1816 rebellion that took Bussa’s name. The account links Bayley’s Plantation to other places, including Golden Grove. The district-level pin introduces a history distributed across much more of the island than one plantation. It also gives the emancipation-era record from Saint Lucia a contemporary regional context of political action and resistance.",
-              "sources": [
-                "https://gisbarbados.gov.bb/blog/human-trafficking-a-dangerous-form-of-slavery/",
-                "https://www.pma.govt.lc/index.php/en/pma/history-archaeology/"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Dating the islands’ evidence",
-          "paragraphs": [
-            {
-              "text": "Shell and charcoal dates require different checks. The shell from Pearls has a wide calibrated interval and limited contextual detail. At Sabazan and Grand Bay, several excavations and analyses establish broad periods of use, within which separate layers can register change. Ranges for those middens are much less precise than the year recorded in colonial documents.",
-              "sources": [
-                "https://www.grenadaarchaeology.com/Papers/Hanna_2018.pdf",
-                "https://www.academia.edu/1035501/New_Radiocarbon_Dates_for_the_Grenadine_Islands_West_Indies_",
-                "https://www.mdpi.com/2071-1050/13/16/9152"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Dated places and evidence",
-          "paragraphs": [],
           "rows": [
             {
               "name": "Pearls (northeastern Grenada)",
-              "dates": "257–770 CE",
-              "architecture": "An analyzed shell from the Pearls archaeological site dates to the first millennium CE.",
-              "limits": "Calibrated bounds printed for a shell whose exact archaeological context is poorly documented.",
+              "dates": "370–645 CE",
+              "architecture": "Modeled calibration for marine shell UGa [A1-B2].",
+              "limits": "Hanna’s phased model gives a different range from calibration of the sample on its own.",
               "sources": [
                 "https://www.grenadaarchaeology.com/Papers/Hanna_2018.pdf"
               ]
             },
             {
               "name": "Grand Bay, Carriacou",
-              "dates": "400–1,400 CE",
+              "dates": "Early dated samples about 380–390 CE onward",
               "architecture": "Midden deposits and other occupation features contain evidence assigned to several ceramic phases.",
-              "limits": "Rounded archaeological horizon across dated contexts.",
+              "limits": "Several deposits have later dates.",
               "sources": [
-                "https://www.academia.edu/1035501/New_Radiocarbon_Dates_for_the_Grenadine_Islands_West_Indies_"
+                "https://www.academia.edu/1035501/New_Radiocarbon_Dates_for_the_Grenadine_Islands_West_Indies_",
+                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/611752D018E90A39C85CC4DD111597F6/S0033822200034585a.pdf/div-class-title-new-radiocarbon-dates-for-the-grenadine-islands-west-indies-div.pdf#page=5"
               ]
             },
             {
               "name": "Sabazan, Carriacou",
-              "dates": "400–1,400 CE",
+              "dates": "About 400–1400 CE",
               "architecture": "Fish bones show that people at Sabazan harvested a variety of marine species over the course of its use.",
-              "limits": "Approximate archaeological horizon; the record represents stratified evidence of fishing.",
+              "limits": "Changes in fish and shellfish are recorded in successive deposits.",
               "sources": [
                 "https://www.mdpi.com/2071-1050/13/16/9152"
               ]
+            }
+          ]
+        },
+        {
+          "heading": "A village and a refuge on Saint Lucia",
+          "paragraphs": [
+            {
+              "text": "At Lavoutte on the north coast, excavations recovered houses, pottery and burials from a Late Ceramic Age community. The main archaeological horizon is about 1000–1500 CE.",
+              "sources": [
+                "https://doi.org/10.1179/0093469012Z.00000000020"
+              ]
             },
             {
+              "text": "Around Soufrière, enslaved people worked plantation land. People who escaped built a refuge and grew food on Gros Piton’s slopes. The Pitons nomination records Fond Gens Libres as one of the early communities founded by formerly enslaved people in this district.",
+              "sources": [
+                "https://www.pma.govt.lc/index.php/en/pma/history-archaeology/",
+                "https://whc.unesco.org/uploads/nominations/1161.pdf#page=7"
+              ]
+            }
+          ],
+          "rows": [
+            {
               "name": "Lavoutte, Saint Lucia",
-              "dates": "1,000–1,500 CE",
+              "dates": "About 1000–1500 CE",
               "architecture": "Excavators identified remains of a village and burial areas on Saint Lucia’s northern coast.",
               "limits": "Approximate span assigned to the site’s main ceramic horizon.",
               "sources": [
@@ -15098,21 +15079,37 @@
               ]
             },
             {
-              "name": "Bayley’s Plantation (Saint Philip, Barbados)",
-              "dates": "1,816 CE",
-              "architecture": "Bussa and other enslaved Barbadians organized an uprising in 1816. The government identifies Bayley’s Plantation and Golden Grove as places affected.",
-              "limits": "Documented year. The plantation-scale record does not assign the full island-wide rebellion to a single point.",
-              "sources": [
-                "https://gisbarbados.gov.bb/blog/human-trafficking-a-dangerous-form-of-slavery/"
-              ]
-            },
-            {
               "name": "Soufrière, Saint Lucia",
-              "dates": "1,838 CE",
-              "architecture": "Saint Lucia’s Pitons Management Area identifies Soufrière as a major slave plantation district when slavery ended.",
-              "limits": "Emancipation-era observation for the district.",
+              "dates": "Late 1700s to emancipation",
+              "architecture": "Plantations, a refuge on Gros Piton and settlements of freed people.",
+              "limits": "The point locates Soufrière district.",
               "sources": [
-                "https://www.pma.govt.lc/index.php/en/pma/history-archaeology/"
+                "https://www.pma.govt.lc/index.php/en/pma/history-archaeology/",
+                "https://whc.unesco.org/uploads/nominations/1161.pdf#page=7"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The 1816 Barbados rebellion",
+          "paragraphs": [
+            {
+              "text": "On 14 April 1816, enslaved Barbadians began a planned uprising that spread beyond Bayley’s Plantation. Bussa was among its leaders. The British military suppressed the uprising, and the authorities recorded their response in documents now held at The National Archives.",
+              "sources": [
+                "https://gisbarbados.gov.bb/blog/human-trafficking-a-dangerous-form-of-slavery/",
+                "https://www.nationalarchives.gov.uk/education/resources/bussas-rebellion/"
+              ]
+            }
+          ],
+          "rows": [
+            {
+              "name": "Bayley’s Plantation (Saint Philip, Barbados)",
+              "dates": "14 April 1816",
+              "architecture": "Bussa and other enslaved Barbadians organized an uprising in 1816. The government identifies Bayley’s Plantation and Golden Grove as places affected.",
+              "limits": "The upheaval spread beyond this plantation.",
+              "sources": [
+                "https://gisbarbados.gov.bb/blog/human-trafficking-a-dangerous-form-of-slavery/",
+                "https://www.nationalarchives.gov.uk/education/resources/bussas-rebellion/"
               ]
             }
           ]
@@ -15142,6 +15139,22 @@
         {
           "url": "https://gisbarbados.gov.bb/blog/human-trafficking-a-dangerous-form-of-slavery/",
           "title": "Barbados Government Information Service — Human Trafficking — A Dangerous Form of Slavery"
+        },
+        {
+          "title": "UNESCO — San Agustín Archaeological Park",
+          "url": "https://whc.unesco.org/en/list/744/"
+        },
+        {
+          "title": "Fitzpatrick and colleagues — dated samples from Grand Bay and Sabazan",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/611752D018E90A39C85CC4DD111597F6/S0033822200034585a.pdf/div-class-title-new-radiocarbon-dates-for-the-grenadine-islands-west-indies-div.pdf#page=5"
+        },
+        {
+          "title": "The National Archives — documents on the 1816 Barbados rebellion",
+          "url": "https://www.nationalarchives.gov.uk/education/resources/bussas-rebellion/"
+        },
+        {
+          "title": "Saint Lucia’s Pitons nomination — Soufrière, Gros Piton and Fond Gens Libres",
+          "url": "https://whc.unesco.org/uploads/nominations/1161.pdf#page=7"
         }
       ]
     },

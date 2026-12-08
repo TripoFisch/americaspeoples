@@ -748,6 +748,32 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'southern-lesser-antilles.html',label:'Explore the southern Lesser Antilles ↗'},
     ],
   },
+  'southern-lesser-antilles': {
+    title: 'Coastal villages and plantation-era landmarks',
+    terrainAlt: 'Relief map of the Windward Islands from Saint Lucia south to Grenada, with Barbados to the east',
+    caption: 'The coastal settlements cluster on Grenada, Carriacou and Saint Lucia. Soufrière and Bayley’s Plantation connect the map to records of plantation slavery and resistance.',
+    labels: [
+      {name:'Caribbean Sea',coordinates:[-61.95,13.34]},
+      {name:'Atlantic Ocean',coordinates:[-59.95,14.11]},
+    ],
+    groups: [
+      {heading:'Indigenous coastal villages',tone:'green',places:[
+        {id:'pearls',name:'Pearls',record:'cov15-southern-lesser-antilles-pearls-shell',section:0,row:'Pearls (northeastern Grenada)'},
+        {id:'grand-bay',name:'Grand Bay',record:'cov15-southern-lesser-antilles-grand-bay',section:0,row:'Grand Bay, Carriacou',offset:[23,-14]},
+        {id:'sabazan',name:'Sabazan',record:'cov15-southern-lesser-antilles-sabazan',section:0,row:'Sabazan, Carriacou',offset:[-20,3]},
+        {id:'lavoutte',name:'Lavoutte',record:'cov15-southern-lesser-antilles-lavoutte',section:1,row:'Lavoutte, Saint Lucia'},
+      ]},
+      {heading:'Places of resistance and emancipation',tone:'rust',places:[
+        {id:'soufriere',name:'Soufrière',record:'cov15-southern-lesser-antilles-soufriere-emancipation',section:1,row:'Soufrière, Saint Lucia'},
+        {id:'bayleys',name:'Bayley’s Plantation',record:'cov15-southern-lesser-antilles-bayleys-revolt',section:2,row:'Bayley’s Plantation (Saint Philip, Barbados)'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://www.nationalarchives.gov.uk/education/resources/bussas-rebellion/',label:'Documents on the Barbados rebellion ↗'},
+      {href:'northern-lesser-antilles.html',label:'Explore the Leeward Islands'},
+    ],
+  },
   'northwestern-nevada': {
     title: 'Wetlands and Northern Paiute homelands',
     terrainAlt: 'Relief map of northwestern Nevada showing Pyramid Lake, the Humboldt Sink and the Carson River valley',
