@@ -3766,91 +3766,122 @@
         "africa"
       ],
       "category": "places",
-      "title": "Gona Oldowan localities",
-      "description": "Several Afar localities preserve some of the best studied Oldowan tools from around 2.6 million years ago.",
-      "intro": "East Gona first helped establish the deep age of the Oldowan. Excavations elsewhere in the Gona research area broadened the record, making it possible to compare choices of stone and ways of making flakes across nearby localities.",
-      "scope": "The map shows the Gona archaeological landscape, grouping several excavated localities.",
+      "title": "Gona: two early ways to flake stone",
+      "description": "Locate East Gona and Ounda Gona South and compare their tools, riverside deposits and dates around 2.6 million years ago.",
+      "intro": "At two clusters of excavations in Ethiopia’s Afar, people used different ways to make sharp stone flakes around 2.6 million years ago. The Gona sites preserve those choices in the cores they worked and the flakes they left by ancient waterways.",
+      "scope": "The early Oldowan sites of East Gona and Ounda Gona South in the lower Awash Valley.",
       "map": {
         "bounds": [
-          40.11,
-          10.75,
-          40.99,
-          11.55
+          40.466,
+          11.06,
+          40.59,
+          11.17
         ],
-        "scope": "Approximate public research locality on a modern terrain map.",
         "points": [
           {
-            "id": "gona",
-            "label": "Gona Oldowan localities",
+            "id": "east-gona",
+            "label": "East Gona · EG-10 and EG-12",
             "coordinates": [
-              40.49,
-              11.12
+              40.54,
+              11.133
             ],
-            "date": "About 2.6–2.5 Ma",
-            "description": "East Gona and Ounda Gona stone tool localities in the Afar.",
+            "date": "About 2.6–2.5 million years",
+            "description": "Approximate position of the sites near the Kada Gona. These floodplain deposits preserve cores commonly flaked from one face.",
             "sources": [
-              "https://pubmed.ncbi.nlm.nih.gov/14529651/",
-              "https://www.nature.com/articles/385333a0"
+              "https://www.nature.com/articles/385333a0",
+              "https://www.journals.uchicago.edu/doi/10.1086/703173"
+            ]
+          },
+          {
+            "id": "ounda-gona",
+            "label": "Ounda Gona South · OGS-6 and OGS-7",
+            "coordinates": [
+              40.5293,
+              11.107983
+            ],
+            "date": "About 2.6 million years",
+            "description": "Marker at OGS-7 along the Fialu stream. The excavated assemblage includes cores worked on several faces.",
+            "sources": [
+              "https://scholarblogs.emory.edu/stoutlab/files/2013/07/Semaw-et-al-2003.pdf",
+              "https://www.journals.uchicago.edu/doi/10.1086/703173",
+              "https://pubmed.ncbi.nlm.nih.gov/14529651/"
             ]
           }
-        ]
+        ],
+        "scope": "This modern relief map shows the East Gona cluster and Ounda Gona South about 3 km apart. The published survey maps the individual trenches."
       },
       "sections": [
         {
-          "heading": "A changing benchmark",
-          "paragraphs": [
-            {
-              "text": "The East Gona report established artifacts in deposits dated to approximately 2.6–2.5 million years ago. Excavations at Ounda Gona South, including OGS-6 and OGS-7, extended the sample of stone artifacts and associated fauna near the older end of that range.",
-              "sources": [
-                "https://www.nature.com/articles/385333a0",
-                "https://pubmed.ncbi.nlm.nih.gov/14529651/"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Choosing and flaking stone",
-          "paragraphs": [
-            {
-              "text": "Comparisons among early Gona assemblages identify differences in raw material selection and flake production. Hominins working stone chose from locally available cobbles, and toolmaking strategies varied even within this narrow time and geographic window.",
-              "sources": [
-                "https://www.journals.uchicago.edu/doi/10.1086/703173"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Dating the landscape",
-          "paragraphs": [
-            {
-              "text": "The Gona teams used volcanic layers and paleomagnetism to place the stone assemblages in time. Preserved bones and stone can occur together, but the degree of disturbance and the origin of bone marks condition what each excavation can reveal about food processing.",
-              "sources": [
-                "https://pubmed.ncbi.nlm.nih.gov/14529651/",
-                "https://www.journals.uchicago.edu/doi/10.1086/703173"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Site, age and evidence",
+          "heading": "Compare the excavation areas",
           "paragraphs": [],
           "columns": [
-            "Locality",
-            "Published age",
-            "Evidence",
-            "What the map shows"
+            "Excavation",
+            "Setting",
+            "How the stone was worked"
           ],
           "rows": [
             {
               "cells": [
-                "Gona Oldowan localities",
-                "About 2.6–2.5 Ma",
-                "East Gona and Ounda Gona stone tool localities in the Afar.",
-                "The map shows the Gona archaeological landscape, grouping several excavated localities."
+                "East Gona · EG-10 and EG-12",
+                "Ancient Awash floodplain. The two sites are around 300 m apart.",
+                "The excavated cores were commonly flaked on a single face. Many flakes retain the cobble’s outer surface on the platform that was struck."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/385333a0",
+                "https://www.journals.uchicago.edu/doi/10.1086/703173"
+              ]
+            },
+            {
+              "cells": [
+                "Ounda Gona South · OGS-6 and OGS-7",
+                "OGS-7 lay by a channel margin. Nearby OGS-6 had a floodplain setting and a smaller artifact sample.",
+                "At OGS-7, scars commonly cross multiple faces. Experiments reproduce key features by turning the cores as flakes are removed."
               ],
               "sources": [
                 "https://pubmed.ncbi.nlm.nih.gov/14529651/",
-                "https://www.nature.com/articles/385333a0"
+                "https://www.journals.uchicago.edu/doi/10.1086/703173"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Dating the tools",
+          "paragraphs": [
+            {
+              "text": "The East Gona report bracketed the tools at roughly 2.6–2.5 million years using volcanic ash and sediment polarity. At OGS-7 the Gauss–Matuyama magnetic reversal, about 2.58 million years ago, is recorded just below the tool horizon. The deposits and tools differ by locality, so a single date for every excavation would lose that context.",
+              "sources": [
+                "https://www.nature.com/articles/385333a0",
+                "https://scholarblogs.emory.edu/stoutlab/files/2013/07/Semaw-et-al-2003.pdf",
+                "https://www.journals.uchicago.edu/doi/10.1086/703173"
+              ]
+            },
+            {
+              "text": "Gona and Bokol Dora 1 both document early Oldowan. Published comparisons disagree over how precisely the magnetic evidence can establish which locality is older.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789553/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What the bones preserve",
+          "paragraphs": [
+            {
+              "text": "The Ounda Gona South excavations recovered fragmented animal bones alongside stone artifacts. The team identified surface modifications compatible with cutting on some specimens. The mixed history of the bones limits how much can be inferred about individual carcasses or how they were obtained.",
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/14529651/",
+                "https://scholarblogs.emory.edu/stoutlab/files/2013/07/Semaw-et-al-2003.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What the experiment tested",
+          "paragraphs": [
+            {
+              "text": "Researchers flaked local cobbles by two methods and compared the resulting flakes and cores with the excavated collections. Differences in the way stone was worked explain several of the excavation patterns. The finds leave open who the toolmakers were and how those practices were learned.",
+              "sources": [
+                "https://www.journals.uchicago.edu/doi/10.1086/703173"
               ]
             }
           ]
@@ -3868,6 +3899,18 @@
         {
           "title": "Stout et al. · Technology at Gona (Current Anthropology, 2019)",
           "url": "https://www.journals.uchicago.edu/doi/10.1086/703173"
+        },
+        {
+          "title": "Semaw et al. · Ounda Gona South excavation report with field map",
+          "url": "https://scholarblogs.emory.edu/stoutlab/files/2013/07/Semaw-et-al-2003.pdf"
+        },
+        {
+          "title": "Semaw · East Gona excavation photo and site map",
+          "url": "https://www.stoneageinstitute.org/pdfs/oldowan-ch2-semaw.pdf"
+        },
+        {
+          "title": "Sahle and Gossa · Comparison of Gona and Bokol Dora ages",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789553/"
         }
       ],
       "relatedGuideIds": [
@@ -3877,9 +3920,19 @@
       ],
       "referenceMaps": [
         {
-          "title": "Semaw et al. · East Gona’s early stone tools (Nature, 1997)",
-          "url": "https://www.nature.com/articles/385333a0",
-          "description": "The East Gona report documents the location, geological context and age of the early finds."
+          "title": "Gona geological map and Ounda Gona excavation sites",
+          "url": "https://scholarblogs.emory.edu/stoutlab/files/2013/07/Semaw-et-al-2003.pdf#page=2",
+          "description": "Find the East and West Gona sites and OGS-6 and OGS-7 around the Ounda Gona drainage."
+        },
+        {
+          "title": "Photograph of the EG-10 excavation",
+          "url": "https://www.stoneageinstitute.org/pdfs/oldowan-ch2-semaw.pdf#page=11",
+          "description": "The field photograph shows the East Gona excavation setting, with the mapped localities on the following pages."
+        },
+        {
+          "title": "Illustrations of East Gona and Ounda Gona stone tools",
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/703173#fg2",
+          "description": "Compare cores and flakes from the two excavation areas in the 2019 study."
         }
       ]
     },

@@ -685,6 +685,14 @@ try {
   await page.waitForURL(/#reading-2$/);
   assert.match(await page.locator("#reading-2").textContent(), /Sahle and Gossa/);
 
+  await page.goto(url + "sites/world-gona.html");
+  const gonaToolMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await gonaToolMap.boundingBox()).y < 550);
+  assert.equal(await gonaToolMap.locator("svg a").count(), 2);
+  await page.getByRole("link", { name: "Compare the excavations →", exact: true }).click();
+  await page.waitForURL(/#reading-0$/);
+  assert.equal(await page.locator("#reading-0 tbody tr").count(), 2);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
