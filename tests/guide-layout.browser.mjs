@@ -340,6 +340,14 @@ try {
   await page.waitForURL(/#section-2$/);
   assert.match(await page.locator("#section-2").textContent(), /1806.*1828.*1930/);
 
+  await page.goto(url + "sites/chan-chan.html");
+  const chanChanMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await chanChanMap.boundingBox()).y < 500);
+  assert.equal(await chanChanMap.getByRole("link").count(), 10);
+  await chanChanMap.getByRole("link", { name: "Nik An", exact: true }).click();
+  await page.waitForURL(/#section-4$/);
+  assert.match(await page.locator("#section-4").textContent(), /1400–1470.*1400–1450/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

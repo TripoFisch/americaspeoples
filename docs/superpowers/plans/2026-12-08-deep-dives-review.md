@@ -57,7 +57,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Canadian Shield — camps, waterways and inland communities](../../../sites/canada-shield.html) · live in v0.43.30
 - [x] [Casarabe urban landscapes](../../../sites/casarabe.html) · live in v0.43.31
 - [x] [Castle Rock Pueblo](../../../sites/castle-rock.html) · live in v0.43.32
-- [ ] [Chaluka and Nikolski](../../../sites/chaluka-nikolski.html)
+- [x] [Chaluka and Nikolski](../../../sites/chaluka-nikolski.html) · live in v0.43.33
 - [ ] [Chan Chan and Chimor](../../../sites/chan-chan.html)
 - [ ] [Chavín de Huántar](../../../sites/chavin.html)
 - [ ] [Communities around Cortez](../../../sites/cortez-area.html)
