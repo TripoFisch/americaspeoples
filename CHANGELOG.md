@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.2 — December 7, 2026
+
+Uses the same published Chiquihuite Cave locator in the world catalogue and the canonical evidence record.
+
 ## 0.43.1 — December 7, 2026
 
 - Updates the Chiquihuite Cave record and world map to use the published cave locality.
