@@ -3380,19 +3380,19 @@
     {
       "id": "caral-supe",
       "title": "Caral and the Supe Valley: buildings, food and changing centres",
-      "intro": "Caral was one settlement in an inhabited Supe Valley linked to the Pacific coast. Monumental platforms, gathering spaces, and residential architecture connected neighboring communities with farming and marine resources.",
+      "intro": "Caral rose above the Supe Valley on Peru’s Pacific coast. Compare its inland platforms and plazas with coastal Áspero, nearby Lurihuasi and Chupacigarro, and later settlement at Vichama in the next valley south.",
       "sections": [
         {
-          "heading": "A valley of places, not one enormous dot",
+          "heading": "Caral and its neighbors",
           "paragraphs": [
             {
-              "text": "Caral’s central zone includes monumental platforms, residential spaces and open gathering areas. Its published 2001 study describes six major platform mounds, with the Pirámide Mayor the largest. The settlement plan is evidence of organized construction; it is not a census of inhabitants or proof that every feature was contemporary.",
+              "text": "The 2001 excavation report describes six major platforms at Caral. Pirámide Mayor was the largest. Homes and gathering spaces stood alongside the monuments.",
               "sources": [
                 "https://doi.org/10.1126/science.1059519"
               ]
             },
             {
-              "text": "Lurihuasi and Chupacigarro are separately mapped here because they have named localities and explicit dated contexts. Áspero provides coastal context. Miraya, Alpacoto and other substantial neighbours appear in the research, but their individual building chronologies require further work before every structure can be animated.",
+              "text": "Lurihuasi and Chupacigarro have their own dated contexts, and Áspero preserves coastal evidence. Other nearby settlements include Miraya and Alpacoto. Their individual construction sequences are less clear.",
               "sources": [
                 "https://doi.org/10.1126/science.1059519"
               ]
@@ -3403,7 +3403,7 @@
               "name": "Caral: central zone",
               "dates": "Published construction and occupation references mainly 2627–2020 calibrated BCE",
               "architecture": "Major platform mounds, residential architecture and sunken circular plazas.",
-              "limits": "The 2001 abstract gives a different younger endpoint, 1977 BCE. The atlas preserves the main-text/Table 1 interpretation and notes the discrepancy.",
+              "limits": "The paper’s main text and Table 1 use 2020 BCE for the younger endpoint. Its abstract gives 1977 BCE.",
               "sources": [
                 "https://doi.org/10.1126/science.1059519"
               ]
@@ -3412,7 +3412,7 @@
               "name": "Caral: two platform/plaza contexts",
               "dates": "Reference dates around 2470 and 2290 calibrated BCE",
               "architecture": "Two construction-associated observations, not a date for the entire city.",
-              "limits": "Mapped at the public Caral site anchor. Exact sample positions and annual construction progress are not reconstructed.",
+              "limits": "The dates come from particular deposits. The marker locates the Caral site.",
               "sources": [
                 "https://doi.org/10.1126/science.1059519"
               ]
@@ -3421,7 +3421,7 @@
               "name": "Chupacigarro",
               "dates": "Construction-associated reference around 2415 calibrated BCE",
               "architecture": "Platform and sunken circular plaza complex.",
-              "limits": "A single reference date has uncertainty and does not establish a one-year construction campaign.",
+              "limits": "The sample gives an approximate date for one building context.",
               "sources": [
                 "https://doi.org/10.1126/science.1059519"
               ]
@@ -3430,7 +3430,7 @@
               "name": "Lurihuasi",
               "dates": "Reference around 2580 calibrated BCE",
               "architecture": "Large communal and residential complex near Caral.",
-              "limits": "The older radiocarbon determination has substantial error. One dated context does not establish the duration of the whole settlement.",
+              "limits": "The published measurement has a wide margin of error. It dates one context at Lurihuasi.",
               "sources": [
                 "https://doi.org/10.1126/science.1059519"
               ]
@@ -3439,7 +3439,7 @@
               "name": "Áspero",
               "dates": "Earlier excavation series summarized as 3000–2400 calibrated BCE",
               "architecture": "Coastal settlement and artificial platform mounds.",
-              "limits": "This sample window is narrower than the site’s full known history.",
+              "limits": "This range describes the published samples and covers only part of Áspero’s history.",
               "sources": [
                 "https://doi.org/10.1126/science.1059519"
               ]
@@ -3447,16 +3447,16 @@
           ]
         },
         {
-          "heading": "People, work and connections",
+          "heading": "Fishing, cultivation and exchange",
           "paragraphs": [
             {
-              "text": "Plant remains and marine foods at Caral connect inland cultivation with coastal resources. Cotton, foods from cultivated plots, shellfish and fish place daily work alongside monumental building. Moving food and material inland is evidence of connection; it does not by itself identify a trader, the frequency of exchange or an exact road.",
+              "text": "Cotton and cultivated foods occur at Caral alongside fish and shellfish brought inland. These finds connect Supe Valley farming with work on the coast.",
               "sources": [
                 "https://doi.org/10.1126/science.1059519"
               ]
             },
             {
-              "text": "Gathering plazas and residential sectors provided different settings for activity within Supe settlements. The contrast brings communal building and household life into the same landscape. Construction samples help date particular episodes within the longer histories of these places.",
+              "text": "Sunken plazas and homes preserve different activities. Dating samples from those settings lets researchers compare episodes of building and everyday occupation.",
               "sources": [
                 "https://doi.org/10.1126/science.1059519"
               ]
@@ -3465,16 +3465,16 @@
           "rows": []
         },
         {
-          "heading": "Transformation, uncertainty and later communities",
+          "heading": "Changing settlements on the coast",
           "paragraphs": [
             {
-              "text": "Sand deposits cover late Preceramic occupation at Caral; ceramic-bearing deposits above them record later activity. Sandweiss and colleagues proposed interactions among earthquakes, El Niño, coastal change and blown sand. They presented a testable explanation, not a precisely dated single disaster that automatically explains every local departure.",
+              "text": "At Caral, sand layers cover earlier occupation, with pottery-bearing deposits above them. Sandweiss and colleagues proposed that earthquakes, El Niño floods, coastal changes and blowing sand contributed to changes across early Supe settlements.",
               "sources": [
                 "https://doi.org/10.1073/pnas.0812645106"
               ]
             },
             {
-              "text": "At Vichama, the early monumental sequence is dated to 1800–1500 BCE and includes six architectural periods. Later contexts dated to 1000–1300 CE belong to a separate occupation. These observations extend the local story without claiming that all Caral residents moved to Vichama or that the intervening centuries were continuously occupied.",
+              "text": "Vichama lies in the neighboring Huaura Valley. Researchers date six periods of early monumental building to 1800–1500 BCE. A later fishing community used the site in 1000–1300 CE.",
               "sources": [
                 "https://doi.org/10.3389/fearc.2025.1611071"
               ]
@@ -3485,7 +3485,7 @@
               "name": "Vichama: early sequence",
               "dates": "1800–1500 BCE",
               "architecture": "Public and residential architecture through six building periods.",
-              "limits": "The broad sequence is not a foundation date for each building.",
+              "limits": "The date range covers several building phases.",
               "sources": [
                 "https://doi.org/10.3389/fearc.2025.1611071"
               ]
@@ -3494,7 +3494,7 @@
               "name": "Vichama: later contexts",
               "dates": "1000–1300 CE",
               "architecture": "Later occupation at an older place.",
-              "limits": "The long gap remains visible; late occupation does not establish continuous use since the early monumental phase.",
+              "limits": "These deposits represent a much later use of the site.",
               "sources": [
                 "https://doi.org/10.3389/fearc.2025.1611071"
               ]
@@ -3502,10 +3502,10 @@
           ]
         },
         {
-          "heading": "What the map can and cannot yet show",
+          "heading": "What the dated samples show",
           "paragraphs": [
             {
-              "text": "Caral’s dated construction deposits belong to a wider Supe landscape of neighboring centers and coastal connections. The sequence of every building and the timing of exchanges remain incompletely known. Individual samples provide reference points within those longer histories.",
+              "text": "The dates in the guide come from particular samples and layers. They help order building and occupation across the valley. The routes and timing of exchange between places remain uncertain.",
               "sources": [
                 "https://doi.org/10.1126/science.1059519"
               ]

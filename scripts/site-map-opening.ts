@@ -184,6 +184,30 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.nps.gov/hocu/planyourvisit/maps.htm',label:'National Historical Park map ↗'},
     ],
   },
+  'caral-supe': {
+    title: 'Settlements from the coast to the Supe Valley',
+    terrainAlt: 'Shaded relief of Peru’s Pacific coast, the Supe Valley and the lower Huaura Valley',
+    caption: 'Áspero lies near the mouth of the Supe. Lurihuasi, Chupacigarro and Caral stand close together inland. Vichama lies farther south in the neighboring Huaura Valley.',
+    groups: [
+      {heading:'Supe coast',tone:'blue',places:[
+        {id:'aspero',name:'Áspero',record:'early-aspero-dated'},
+      ]},
+      {heading:'Inland Supe Valley',tone:'rust',places:[
+        {id:'lurihuasi',name:'Lurihuasi',record:'early-lurihuasi-construction',offset:[-22,-14]},
+        {id:'chupacigarro',name:'Chupacigarro',record:'early-chupacigarro-plaza',offset:[-12,23]},
+        {id:'caral',name:'Caral',record:'south-caral-dated-contexts',row:'Caral: central zone',offset:[21,-9]},
+      ]},
+      {heading:'Huaura Valley',tone:'green',places:[
+        {id:'vichama',name:'Vichama',record:'early-vichama-early',section:2,row:'Vichama: early sequence'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain map'},
+      {href:'https://whc.unesco.org/en/list/1269/maps/',label:'UNESCO property map ↗'},
+      {href:'#section-1',label:'Food, farming and coastal exchange'},
+      {href:'#section-2',label:'Later occupation at Vichama'},
+    ],
+  },
 };
 
 export function siteMapOpening(

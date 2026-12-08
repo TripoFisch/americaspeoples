@@ -135,6 +135,23 @@ try {
   assert.equal(await incaKey.getByRole("link", { name: "UNESCO road-section maps" }).getAttribute("href"), "https://whc.unesco.org/en/list/1459/maps/");
   assert.equal(await incaRoads.locator("details").evaluate(el => el.open), false);
 
+  await page.goto(url + "sites/caral-supe.html");
+  const caral = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await caral.boundingBox()).y < 500);
+  const caralMarkers = caral.getByRole("link");
+  assert.equal(await caralMarkers.count(), 5);
+  const caralBounds = await caralMarkers.evaluateAll(links => links.map(link => link.getBoundingClientRect().toJSON()));
+  assert.ok(caralBounds.every((a,i) => caralBounds.slice(i+1).every(b =>
+    a.right <= b.left || a.left >= b.right || a.bottom <= b.top || a.top >= b.bottom
+  )));
+  await caral.getByRole("link", { name: "Caral", exact: true }).click();
+  await page.waitForURL(/#place-caral$/);
+  assert.match(await page.locator("#place-caral").textContent(), /2020.*1977/);
+  await caral.getByRole("link", { name: "Vichama", exact: true }).click();
+  await page.waitForURL(/#place-vichama$/);
+  assert.equal(await page.locator("#place-vichama th").textContent(), "Vichama: early sequence");
+  assert.equal(await page.getByRole("link", { name: "UNESCO property map" }).getAttribute("href"), "https://whc.unesco.org/en/list/1269/maps/");
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
