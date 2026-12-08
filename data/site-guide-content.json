@@ -13801,27 +13801,27 @@
     },
     {
       "id": "atlantic-brazil",
-      "title": "Atlantic Brazil: mounds, villages and exchange",
-      "intro": "Along Brazil’s Atlantic coast and eastern river valleys, people made strikingly different places to live, work and remember their dead. Shell mounds rose beside lagoons. Communities built houses on wooden piles in Maranhão’s wetlands, worked stone in Ceará’s coastal dunes and made large ceramic vessels in the inland valleys. Some pots cooked food before becoming burial urns. A green-stone pendant and graphite in pottery reveal connections beyond a single settlement. This history follows excavated places and dated episodes, from early coastal mounds to the villages of the centuries before European colonization.",
+      "title": "Atlantic Brazil",
+      "intro": "From coastal shell mounds to villages on timber posts, explore how people built places, gathered food, and exchanged materials across eastern Brazil.",
       "sections": [
         {
-          "heading": "Fishing grounds, forests and early mounds",
+          "heading": "Fishing grounds and early shell mounds",
           "paragraphs": [
             {
-              "text": "Rio Caipora preserves an early shell mound in southern Santa Catarina. Charcoal from its base dates to the sixth millennium BCE. The modern coast lies well away from this mound, but geologists place it beside an earlier lagoon landscape. The species and sediments brought into the mound are clues to a shoreline that later shifted as lagoons changed and filled.",
+              "text": "Charcoal from the base of the Rio Caipora shell mound dates to the sixth millennium BCE. The shells and sediments place it beside an ancient lagoon, inland of today’s shore.",
               "sources": [
                 "https://doi.org/10.1590/S1981-81222010000100008",
                 "https://doi.org/10.1177/0959683614534743"
               ]
             },
             {
-              "text": "At Piaçaguera, near an ancient bay in São Paulo, burial groups used the same mound during overlapping periods. Chemical evidence from teeth and bones suggests that people relied heavily on marine fish while eating foods from other environments as well. Slight differences between burial groups are a reminder that neighboring families can share burial grounds and draw on different foods.",
+              "text": "At Piaçaguera, groups used the same mound for burials over overlapping periods. Chemical traces in teeth and bones point to marine fish and foods from other environments, in proportions that vary among the groups.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0335680"
               ]
             },
             {
-              "text": "Farther south at Babitonga Bay, a directly dated object reveals another part of coastal life. A harpoon component recovered at Morro do Ouro was made from southern right whale bone. The find and a second dated piece from nearby Conquista support the case for people pursuing large marine animals. Later dated burials at Morro do Ouro provide a different perspective. Alongside fish, there is evidence of substantial plant consumption, with cultivation remaining an open question.",
+              "text": "Researchers directly dated harpoon parts from Morro do Ouro and nearby Conquista. A piece from Morro do Ouro was made of southern right whale bone. Later burials there point to a diet that included fish and substantial plant foods. Cultivation remains an open question.",
               "sources": [
                 "https://doi.org/10.1038/s41467-025-67530-w",
                 "https://doi.org/10.1098/rsos.180432",
@@ -13832,17 +13832,17 @@
           "rows": []
         },
         {
-          "heading": "A sand core, a dry platform and a growing cemetery",
+          "heading": "How people built shell mounds",
           "paragraphs": [
             {
-              "text": "The builders at Encantada III made a low mound with a sandy core and a thin shell-bearing cover. Burned material in the cover may have been brought in from elsewhere. The studied deposits contain few artifacts and no known graves. Its builders could have used the place for occasional processing or as a landmark. A much younger charcoal date near the surface may reflect a later visit.",
+              "text": "Encantada III has a sandy core and a thin cap containing shell. Some burned material may have been carried to the mound. Excavators found few artifacts and no graves in the deposits they studied. A much younger charcoal date may mark a return to the site.",
               "sources": [
                 "https://doi.org/10.11606/issn.2448-1750.revmae.2010.89910",
                 "https://doi.org/10.11606/issn.2448-1750.revmae.2021.162703"
               ]
             },
             {
-              "text": "Around the Saquarema lagoon in Rio de Janeiro, archaeologist Lina Maria Kneip found hearths and burials at Beirada and reported possible traces of temporary dwellings in this group of sites. In the Guapimirim wetlands at Amourins, people laid thick shells on mud to create a dry surface. The individual mounds they built were subsequently covered and joined. Excavated blocks from two graves preserve steps in the preparation of the places where people laid their dead.",
+              "text": "At Beirada near Saquarema, Lina Maria Kneip documented hearths and burials, with possible dwelling traces in the area. In Guapimirim’s wetlands, builders used shell to raise dry surfaces at Amourins. Layers later joined several small mounds.",
               "sources": [
                 "https://obrasraras.museunacional.ufrj.br/o/DTSA_5/DT5p17_34_pdf_23_40_KNEIP.pdf",
                 "https://doi.org/10.31048/1852.4826.v6.n1.5500",
@@ -13850,7 +13850,7 @@
               ]
             },
             {
-              "text": "Dates from shell mounds require attention to how the material arrived. At Tarioba farther northeast, researchers found evidence that shell layers contain material mixed over time and revised the chronology. At Cabeçuda on the Laguna shore, shell determinations date part of a mound that later rose to about twenty metres. Published calibrations differ, so the map retains the source and sample behind each range.",
+              "text": "At Tarioba, shell from separate episodes accumulated in the same layers. Researchers revised the chronology to account for the mixing. At Cabeçuda, dated shells came from parts of a mound that eventually rose about twenty metres.",
               "sources": [
                 "https://revista.sabnet.org/ojs/index.php/sab/article/view/1033",
                 "https://doi.org/10.3390/land10070757",
@@ -13859,13 +13859,13 @@
               ]
             },
             {
-              "text": "The water itself also matters to a radiocarbon date. A shell records carbon from the water where the mollusc lived, while charcoal records carbon from the atmosphere absorbed by a plant. Estuaries mix water from different sources, so two materials buried together can give different raw ages. At Cabeçuda, comparisons among shell, charcoal and bone help researchers judge how to convert those ages into a calendar range.",
+              "text": "Shells take up carbon from water, while wood takes it up from air. In an estuary that mixes different waters, a shell and a piece of charcoal buried together can give different raw ages. At Cabeçuda, researchers compared shell, bone and charcoal to estimate the local offset.",
               "sources": [
                 "https://doi.org/10.1017/RDC.2022.75"
               ]
             },
             {
-              "text": "At Jabuticabeira II, southern Santa Catarina, older shell deposits alternate with darker layers where excavators uncovered hearths and clusters of graves. The positions of those features support an interpretation of a cemetery built in many episodes. Shell was a bulk building material. Deposits rich in fish bones, including croaker and sea catfish, sit among the traces of funeral gatherings. The excavated sequence shows how people made a monumental place through repeated acts of burial and remembrance.",
+              "text": "At Jabuticabeira II, dark layers with hearths and clustered graves alternate with shell deposits. Repeated burials built a cemetery over generations. Fish bones in the darker layers include croaker and sea catfish.",
               "sources": [
                 "https://doi.org/10.1080/15564894.2011.586087",
                 "https://doi.org/10.1590/S1981-81222010000100008"
@@ -13875,10 +13875,10 @@
           "rows": []
         },
         {
-          "heading": "Later ways of using the lagoons",
+          "heading": "New deposits, pottery and food around the lagoons",
           "paragraphs": [
             {
-              "text": "Around the first centuries CE, later graves were added at Cabeçuda, while a dark deposit rich in fish bones accumulated over the older shell layers at Jabuticabeira II. Charcoal and partly burned material in the cap point to work that took place before the deposits were carried to the mound. The older burial layers already contain fish remains, so the contrast between shell and bone primarily shows a change in construction.",
+              "text": "In the first centuries CE, people added later graves at Cabeçuda. At Jabuticabeira II, a dark cap rich in fish bones accumulated over shell. Burned material suggests some deposits were prepared elsewhere. Fish remains also occur in older burial layers.",
               "sources": [
                 "https://doi.org/10.1590/2178-2547-BGOELDI-2021-0064",
                 "https://doi.org/10.3390/land10070757",
@@ -13886,7 +13886,7 @@
               ]
             },
             {
-              "text": "Several kinds of place were in use around the seventh century. People at Içara 01 buried their dead in the dunes, in some cases after cremation or other preparation. On the dune beside Lagoa dos Freitas, bones of estuary fish are abundant and excavators found no graves. Those bones record catching and gathering at a different sort of place. A separate upper layer dates to a much later period, with some ranges extending beyond 1500.",
+              "text": "Around the seventh century, Içara 01 was used for burials, some involving cremation or other preparation. Around Lagoa dos Freitas, fish bones accumulated on a dune without known graves. A higher layer there dates to a later period, in part after 1500.",
               "sources": [
                 "https://revistas.usp.br/revmae/pt_BR/article/download/109519/107997/196553",
                 "https://periodicos.ufpel.edu.br/index.php/lepaarq/article/download/14843/10221/",
@@ -13894,27 +13894,27 @@
               ]
             },
             {
-              "text": "Galheta IV preserves a built funerary mound, animal-processing deposits and Itararé-Taquara pottery. Isotopes in sampled teeth are consistent with coastal lives, and the pottery closely resembles other coastal assemblages. These findings bring burial practice, fishing and ceramics into the same local story while leaving room for contact with people elsewhere.",
+              "text": "Galheta IV preserves graves, animal-processing deposits and Itararé-Taquara pottery. Tooth isotopes are consistent with coastal lives, and the ceramics resemble other coastal finds. The evidence still leaves room for contact with inland communities.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0300684"
               ]
             },
             {
-              "text": "By the later centuries of the guide, broken vessels from Riacho dos Franciscos II beside the Jaguaruna lagoon preserve compounds consistent with maize use. The pots belong to the Guarani ceramic tradition, and a dated context places use of the locality in the thirteenth or fourteenth century. Vessel residues show which foods people sometimes prepared in pots. Fish bones, when they survive, tell a complementary story of what people caught and ate. The histories of both practices can be read along the same shore.",
+              "text": "At Riacho dos Franciscos II, compounds in Guarani pottery are consistent with maize use. A dated context places activity beside the Jaguaruna lagoon in the thirteenth or fourteenth century.",
               "sources": [
                 "https://doi.org/10.11606/T.71.2010.tde-23082010-161634",
                 "https://doi.org/10.1038/s41598-023-42662-5"
               ]
             },
             {
-              "text": "At Galheta IV, some pottery preserved residues from aquatic foods. The contrast with the maize evidence at Riacho gives concrete examples of how people used vessels around the lagoons. Some substances leave more detectable traces than others, and many meals never go into a pot. The shape and chemistry of a vessel each answer different questions about what people made and did.",
+              "text": "Some vessels at Galheta IV preserve traces of aquatic foods. The residues show particular uses of pottery, while discarded fish bones document a wider range of meals and work.",
               "sources": [
                 "https://doi.org/10.1038/s41598-023-42662-5",
                 "https://doi.org/10.1371/journal.pone.0300684"
               ]
             },
             {
-              "text": "Farther north, builders at Sernambetiba raised small shell mounds on a natural shell bed near Guanabara Bay. Some of the mounds were later joined by broader layers. Excavators uncovered human burials and dark bands containing charcoal and fish bones. Charcoal from two depths dates separate deposits around the turn of the era and into the first centuries CE.",
+              "text": "At Sernambetiba near Guanabara Bay, people raised several mounds on an existing shell bed. Later layers joined some of them. Burials and dark bands of charcoal and fish bones mark separate episodes around the turn of the era and in the first centuries CE.",
               "sources": [
                 "https://doi.org/10.24885/sab.v32i2.695",
                 "https://doi.org/10.1590/S1981-81222013000300003"
@@ -13924,17 +13924,17 @@
           "rows": []
         },
         {
-          "heading": "Fishing communities used the coast in different ways",
+          "heading": "Fishing and burial near Guanabara Bay",
           "paragraphs": [
             {
-              "text": "On the coast southwest of Guanabara Bay, people fished and collected food around Guaratiba’s mangroves and tidal channels. At Zé Espinho, they also buried their dead among shell deposits. A dated context associated with one burial falls between 600 and 1222 CE. The shell mounds contain traces of repeated activity over a much longer period.",
+              "text": "People fished the mangroves and tidal channels around Guaratiba. The shell deposits at Zé Espinho also contain burials. One context associated with a burial dates to 600–1222 CE, within a longer history of use.",
               "sources": [
                 "https://www.chungara.cl/Vols/2019/51-3/51-3-07-FILIPPINI_ET_AL.pdf",
                 "https://onlinelibrary.wiley.com/doi/10.1002/ajpa.23681"
               ]
             },
             {
-              "text": "A cremation on Ilha do Cabo Frio was found near Una pottery. Its calibrated range reaches into the sixth century. Pierced shark teeth and cut marine shells came from other deposits on the island. The archaeologists considered the new burial practice a possible sign of contact with Una potters.",
+              "text": "On Ilha do Cabo Frio, a cremation near Una pottery has a calibrated date range reaching into the sixth century. The excavators suggested a link between this burial practice and contact with Una potters. Pierced shark teeth and cut shells came from other deposits.",
               "sources": [
                 "https://revistas.usp.br/revmae/pt_BR/article/download/89918/92715/128895"
               ]
@@ -13943,17 +13943,17 @@
           "rows": []
         },
         {
-          "heading": "Potters lived on hills across the Zona da Mata",
+          "heading": "Pottery on the hills of the Zona da Mata",
           "paragraphs": [
             {
-              "text": "On hills near the Rio Novo and its tributaries, people made, finished and used clay vessels. The early pottery sample at Mata dos Bentes has a published age of 604–804 CE. Later dated pieces from Primavera and Poça show that similar skills were practiced at other hills. Flattened, textured, painted and polished surfaces preserve choices potters made for different vessels.",
+              "text": "People made and used pots on hills near the Rio Novo. A pottery sample from Mata dos Bentes dates to 604–804 CE. Later samples from Primavera and Poça show potters also worked at neighbouring sites.",
               "sources": [
                 "https://www.teses.usp.br/teses/disponiveis/71/71131/tde-30042009-135816/publico/08_CAPITULO_VI.pdf",
                 "https://revistas.usp.br/revmaesupl/article/download/113546/111501/205406"
               ]
             },
             {
-              "text": "Charcoal and pottery were found together in a hearth deposit at Córrego do Maranhão near Carangola. Several measurements overlap from the late thirteenth century onward. At Teixeira Lopes and Emílio Barão, pottery samples place activity before 1500. These date ranges apply to particular deposits and pots, and later ages at the same places show how the record can accumulate through separate visits and settlements.",
+              "text": "At Córrego do Maranhão near Carangola, charcoal and pottery lay together in a hearth. Several date ranges overlap from the late thirteenth century. At Teixeira Lopes and Emílio Barão, some pottery dates before 1500, with other samples from later visits or settlements.",
               "sources": [
                 "https://www.academia.edu/94551602/Cronologia_e_Variabilidade_Os_Ceramistas_Tupiguarani_da_Zona_da_Mata_mineira",
                 "https://www.teses.usp.br/teses/disponiveis/71/71131/tde-30042009-135816/publico/08_CAPITULO_VI.pdf"
@@ -13966,13 +13966,13 @@
           "heading": "A cemetery and a village in the Paraíba Valley",
           "paragraphs": [
             {
-              "text": "People placed dozens of clay urns in the ground at Caçapava 1. Some were buried alone and others in groups. A dated urn context falls between 1040 and 1260 CE, while several later urns and a pit oven have overlapping ranges from 1280 to 1430 CE. The shapes link the vessels to the Aratu-Sapucaí pottery tradition.",
+              "text": "Mourners buried dozens of urns at Caçapava 1, singly or in groups. One dated context falls in 1040–1260 CE. Other urns and a pit oven have overlapping ranges of 1280–1430 CE. The forms belong to the Aratu-Sapucaí pottery tradition.",
               "sources": [
                 "https://www.academia.edu/15061110/Problem%C3%A1ticasArqueol%C3%B3gicasIn%C3%A9ditasAdvindas_de_Projetos_de_Contrato_O_Caso_do_Alto_e_M%C3%A9dioValePara%C3%ADbaPaulista_2005"
               ]
             },
             {
-              "text": "Farther west at Santa Marina in Jacareí, archaeologists documented patches of dark earth with pieces of clay vessels and worked stone. Two charcoal samples date activity there to 1400–1475 CE. Some patches overlap, which suggests that work areas or houses changed as people used the site.",
+              "text": "At Santa Marina in Jacareí, pottery and worked stone lay in patches of dark earth. Some patches overlap, suggesting work areas or houses shifted over time. Two charcoal samples date activity to 1400–1475 CE.",
               "sources": [
                 "https://doi.org/10.11606/D.71.2014.tde-21032014-144952"
               ]
@@ -13981,16 +13981,16 @@
           "rows": []
         },
         {
-          "heading": "On a terrace above the Rio Preto",
+          "heading": "A village above the Rio Preto",
           "paragraphs": [
             {
-              "text": "At Rio Preto Oeste near São Mateus, the field team found ceramic fragments, combustion features and an older vessel reused as an urn. Soot and finger marks survive on the pottery. The assemblage has features associated with the Aratu tradition, together with surface treatments that led the excavators to propose contact with Tupiguarani potters.",
+              "text": "Above the Rio Preto near São Mateus, excavators found a vessel reused as a burial urn, along with hearth traces and pottery bearing soot and finger marks. They identified Aratu features and suggested contact with Tupiguarani potters.",
               "sources": [
                 "https://www.academia.edu/36033086/S%C3%ADtioArqueol%C3%B3gico_RPO1_ES_SalvamentoArqueol%C3%B3gico_Relat%C3%B3rioFinal_2005"
               ]
             },
             {
-              "text": "The report’s conclusion places the village tentatively in the fourteenth century. The authors flagged possible contamination in some charcoal samples, and a different part of their report prints conflicting ages. The mapped century follows their archaeological interpretation and remains provisional.",
+              "text": "The excavation report tentatively dates the village to the fourteenth century. Its authors flagged possible contamination in some charcoal and printed conflicting ages elsewhere in the report.",
               "sources": [
                 "https://www.academia.edu/36033086/S%C3%ADtioArqueol%C3%B3gico_RPO1_ES_SalvamentoArqueol%C3%B3gico_Relat%C3%B3rioFinal_2005",
                 "https://static.even3.com/anais/237861.pdf"
@@ -14003,14 +14003,14 @@
           "heading": "Burials along the Araruama lagoon",
           "paragraphs": [
             {
-              "text": "At Morro Grande, large clay pots and painted bowls were used in burial rites. Charcoal from an early urn reaches the sixth century, and charcoal from a hearth by a burial elsewhere on the site dates to a substantially later episode. The difference in ages and the position of the finds suggest that people returned to the locality after a long interval.",
+              "text": "At Morro Grande, large pots and painted bowls accompanied burials. Charcoal from an early urn dates as far back as the sixth century. A hearth near another burial dates to a later episode.",
               "sources": [
                 "https://doi.org/10.1017/S0033822200034019",
                 "https://doi.org/10.24885/sab.v33i2.726"
               ]
             },
             {
-              "text": "At Bananeiras, mourners placed a young woman in an urn with painted bowls and shell pendants. The latest published calibration of her bones gives 1500–1681 CE. An earlier calibration gave two possible ranges, 1420–1510 CE and 1600–1620 CE. Pottery residues from the site give independent evidence of sixteenth-century activity.",
+              "text": "At Bananeiras, mourners buried a young woman in a pot with painted bowls and shell pendants. A later calibration of her bones gives 1500–1681 CE. An earlier calibration gave 1420–1510 or 1600–1620 CE. Pottery residues offer independent evidence of sixteenth-century activity.",
               "sources": [
                 "https://www.revistas.usp.br/revmae/article/download/109464/107938/196395",
                 "https://doi.org/10.24885/sab.v33i2.726",
@@ -14022,10 +14022,10 @@
           "rows": []
         },
         {
-          "heading": "Fires in the dunes of western Ceará",
+          "heading": "Hearths in Ceará’s coastal dunes",
           "paragraphs": [
             {
-              "text": "At Jericoacoara, a dark soil layer held traces of hearths, charcoal and tiny shells. People chipped locally available stone into tools, changed their edges as they wore, and left fragments of bowls. Buried charcoal brings some of those visits into view as early as the fifth to sixth centuries CE. Other dates mark separate episodes later in the first millennium. Wind later exposed and shifted parts of the site.",
+              "text": "At Jericoacoara, archaeologists found hearth traces, charcoal, tools and broken bowls in dark soil. Some charcoal dates to the fifth or sixth century CE. Later dates mark separate episodes, and winds subsequently moved parts of the dune deposits.",
               "sources": [
                 "https://boletimch.museu-goeldi.br/wp-content/uploads/2025/03/Humanas_V17N3_baixa.pdf",
                 "https://ri.ufs.br/handle/riufs/10457"
@@ -14035,23 +14035,23 @@
           "rows": []
         },
         {
-          "heading": "Villages above the Maranhão wetlands",
+          "heading": "Villages on posts in the Maranhão wetlands",
           "paragraphs": [
             {
-              "text": "Hardwood posts preserve the outlines of communities along rivers and lakes that flooded seasonally. At Boca do Rio and Cabeludo, over a thousand surviving posts at each site form large central clusters with smaller groups nearby. Cooking vessels occurred most often around the likely houses. Figurines and more finely finished bowls concentrated near the centers. At Caboclo and Armíndio, the plans show clusters of much the same size.",
+              "text": "At Boca do Rio and Cabeludo, more than a thousand wooden posts survive at each site. They form large central clusters with smaller groups nearby. Cooking vessels cluster near probable houses, while finer bowls and figurines are more concentrated in the centres.",
               "sources": [
                 "https://www.fapema.br/wp-content/uploads/2019/04/Artigo-na-Antiquity.pdf"
               ]
             },
             {
-              "text": "The villages were spread across several river basins. Samples from Formoso include a timber dated within 441–637 CE and a distinct run of later dates on posts and soot. At Encantado, two wooden piles date broadly to the eighth through tenth centuries. A tree could grow for generations before its wood became part of a structure, so one piece of wood supplies one piece of the chronology.",
+              "text": "A timber at Formoso dates to 441–637 CE, with other posts and soot giving later dates. Two posts at Encantado date broadly from the eighth to tenth centuries. Timbers may record growth before they were cut and built into a house.",
               "sources": [
                 "https://doi.org/10.1016/j.jasrep.2023.104123",
                 "https://www.fapema.br/wp-content/uploads/2019/04/Artigo-na-Antiquity.pdf"
               ]
             },
             {
-              "text": "A small, twice-perforated greenstone pendant from Boca do Rio points beyond the wetlands. Tests identified its material as nephrite, with no known occurrence in Maranhão in the study. The stone or the finished object traveled to the river settlement. Its starting place and the people who carried it remain unknown.",
+              "text": "A pendant from Boca do Rio is made of nephrite, a stone the researchers could not match to any known deposit in Maranhão. Either the material or the finished pendant travelled to the village. Its source remains unknown.",
               "sources": [
                 "https://www.scielo.br/j/bgoeldi/a/F8n4zYkjbChqMFctJCzWrhC/?lang=pt",
                 "https://www.fapema.br/wp-content/uploads/2019/04/Artigo-na-Antiquity.pdf"
@@ -14061,10 +14061,10 @@
           "rows": []
         },
         {
-          "heading": "Potters and mourners in the interior",
+          "heading": "Pottery and burial inland",
           "paragraphs": [
             {
-              "text": "In western Bahia, groups of lidded clay urns at Praça de Piragiba preserve how people buried their dead along the Ribeirão Santana. In Alagoas, excavations on the Serra da Barriga found the living surface of an Indigenous village where potters made everyday vessels and forms used in burial. A date on pottery from that village belongs to the centuries before the ridge became central to Quilombo dos Palmares.",
+              "text": "At Praça de Piragiba in western Bahia, people buried their dead in groups of lidded urns. At Serra da Barriga in Alagoas, a settlement surface preserves everyday and funerary pottery from before the ridge became a centre of Quilombo dos Palmares.",
               "sources": [
                 "https://www.arkeogazte.org/wp-content/uploads/2019/05/Actas_JIA.pdf",
                 "https://bib44.fafich.ufmg.br/teoriaesociedade/index.php/rts/article/download/176/124",
@@ -14072,7 +14072,7 @@
               ]
             },
             {
-              "text": "At Serra do Evaristo I in Ceará, excavation exposed eighteen large vessels, six with remains of people. In the drier country near Brejo Santo, mourners placed an adult in an internally painted bowl and covered it with a second vessel. Two teeth from that burial give separate possible ranges in the late thirteenth and fourteenth centuries. Archaeologists describe the ceramics at Evaristo as Aratu and the painted vessel at Brejo Santo as Tupiguarani.",
+              "text": "Excavators at Serra do Evaristo I in Ceará found human remains in six of eighteen large vessels. At Brejo Santo, mourners covered an adult in an internally painted bowl with a second vessel. Teeth gave two possible ranges in the late thirteenth and fourteenth centuries. The two sites have different pottery traditions.",
               "sources": [
                 "https://periodicos.ufrn.br/mneme/article/download/5698/6127",
                 "https://periodicos.ufmg.br/index.php/mhnjb/article/view/56920",
@@ -14086,7 +14086,7 @@
           "heading": "Rock shelters in the Pernambuco Agreste",
           "paragraphs": [
             {
-              "text": "People returned to sandstone shelters in the Catimbau valley to bury their dead. At Alcobaça, woven plant fibres, potsherds and hearths are part of a long sequence of use. A directly dated burial from 992–1152 CE was distinct from earlier deposits of burned remains. At Pedra do Cachorro, excavators reconstructed how an adult's remains had been prepared for secondary burial. The cause of death is unknown.",
+              "text": "At Alcobaça in the Catimbau Valley, people left woven fibres, pottery and hearth traces. A burial dates directly to 992–1152 CE and follows earlier deposits of burned remains. At Pedra do Cachorro, marks on an adult’s bones show how people prepared a secondary burial.",
               "sources": [
                 "https://fumdham.org.br/wp-content/uploads/2020/03/fumdham-fumdhamentos-xvi-2019-n-1-_674529.pdf",
                 "https://www.sciencedirect.com/science/article/pii/S2352340922003274/pdf",
@@ -14100,7 +14100,7 @@
           "heading": "Graphite in pots from southern Bahia",
           "paragraphs": [
             {
-              "text": "At Canaã, near the Rio Colônia, potters mixed graphite into some vessels and coated others with it. Bones of hunted animals, stone tools and pottery collected together suggest a place where people prepared food. One graphite-coated sherd dates to approximately 1306–1496 CE. Chemical tests on four other sherds found the strongest resemblance to a graphite sample from the Jequié area, roughly 130 km away. Other deposits remain possible, and the route the graphite traveled is unknown.",
+              "text": "At Canaã, potters mixed graphite into some vessels and coated others with it. A coated sherd dates to about 1306–1496 CE. Four other sherds most closely matched a sample from the Jequié area, about 130 kilometres away. Other deposits could have supplied the material.",
               "sources": [
                 "https://www.univasf.edu.br/~tcc/00001f/00001f1f.pdf",
                 "https://revista.sabnet.org/ojs/index.php/sab/article/download/1005/855"
@@ -14110,16 +14110,16 @@
           "rows": []
         },
         {
-          "heading": "Conflict, injury and the treatment of the dead",
+          "heading": "Injury and the treatment of the dead",
           "paragraphs": [
             {
-              "text": "At Pedra do Cachorro in Pernambuco, archaeologists found an adult man’s bones that had been cut, broken while fresh and gathered into a secondary burial. The excavators read these marks as deliberate treatment of the dead. They tell us what people did with the body, but do not establish how the man died. The map therefore shows this as a burial, with the bone evidence explained in its record.",
+              "text": "At Pedra do Cachorro, the excavators interpreted cuts and fresh breaks as treatment of the body before secondary burial. The cause of death remains unknown.",
               "sources": [
                 "https://doi.org/10.20891/clio.v31i1p105-135"
               ]
             },
             {
-              "text": "At Zé Espinho, a ray spine near a woman’s ribs has been discussed as a possible injury. A later examination questioned its position, and the dated male burial shown here is a different individual. The case remains a research lead. Sixteenth-century accounts describe organized Tupinambá warfare, but those later accounts cannot locate an earlier battle at one of these villages. This pass has added the excavated settlements and burial evidence while leaving the dates and participants of unverified conflicts open.",
+              "text": "At Zé Espinho, the position of a ray spine near a woman’s ribs has been questioned, leaving the injury uncertain. A dated male burial is a separate case. Sixteenth-century accounts describe Tupinambá warfare in their own period.",
               "sources": [
                 "https://www.colibri.udelar.edu.uy/jspui/bitstream/20.500.12008/4520/1/FHCE-l%C3%B3pez_mazz_pdf.pdf",
                 "https://doi.org/10.18224/hab.v19i2.9092"

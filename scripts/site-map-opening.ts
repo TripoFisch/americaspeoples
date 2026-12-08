@@ -330,6 +330,36 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.qtcommission.ca/sites/default/files/community/community_histories_pond_inlet.pdf#page=17',label:'Mittimatalik community history ↗'},
     ],
   },
+  'atlantic-brazil': {
+    title: 'Shell mounds, river villages and pottery sites',
+    terrainAlt: 'Relief map of eastern Brazil from the Maranhão wetlands to the Santa Catarina lagoons',
+    verticalCrop: [.08,.93],
+    caption: 'Follow the coast from the dune sites of Ceará to the shell mounds of Santa Catarina, or head inland to the river terraces, pottery villages and rock shelters.',
+    groups: [
+      {heading:'Northeast and Bahia',tone:'blue',places:[
+        {id:'maranhao',name:'Maranhão stilt villages',record:'eb-ne-boca-do-rio',section:9,row:null},
+        {id:'jericoacoara',name:'Jericoacoara',record:'eb-ne-jericoacoara-1',section:8,row:null},
+        {id:'catimbau',name:'Catimbau rock shelters',record:'eb-ne-pedra-do-cachorro',section:11,row:null},
+        {id:'canaa',name:'Canaã and its graphite pottery',record:'eb-ne-canaa-pottery',section:12,row:null},
+      ]},
+      {heading:'Southeast',tone:'rust',places:[
+        {id:'rio-preto',name:'Rio Preto Oeste',record:'eb-se-rio-preto-oeste-village',section:6,row:null},
+        {id:'zona-da-mata',name:'Zona da Mata pottery sites',record:'eb-se-mata-dos-bentes',section:4,row:null,offset:[-13,-13]},
+        {id:'araruama',name:'Araruama lagoon',record:'eb-se-morro-grande-urn',section:7,row:null,offset:[23,10]},
+        {id:'paraiba',name:'Paraíba Valley',record:'eb-se-cacapava-1-cemetery',section:5,row:null},
+      ]},
+      {heading:'Southern lagoons',tone:'green',places:[
+        {id:'jabuticabeira',name:'Jabuticabeira II',record:'atl-br-jabuticabeira-shell',section:1,row:null,offset:[-17,-10]},
+        {id:'galheta',name:'Galheta IV',record:'gap-galheta-site',section:2,row:null,offset:[19,14]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed regional terrain'},
+      {href:'#section-0',label:'Fishing and the earliest mounds'},
+      {href:'#section-3',label:'Fishing on the Rio de Janeiro coast'},
+      {href:'#section-10',label:'Potters and burials inland'},
+    ],
+  },
 };
 
 export function siteMapOpening(

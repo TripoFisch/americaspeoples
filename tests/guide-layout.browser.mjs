@@ -252,6 +252,17 @@ try {
   await page.waitForURL(/#section-3$/);
   assert.match(await page.locator("#section-3").textContent(), /Nuqallaq.*ten-year/);
 
+  await page.goto(url + "sites/atlantic-brazil.html");
+  const brazilMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await brazilMap.boundingBox()).y < 500);
+  assert.equal(await brazilMap.getByRole("link").count(), 10);
+  await brazilMap.getByRole("link", { name: "Jabuticabeira II" }).click();
+  await page.waitForURL(/#section-1$/);
+  assert.match(await page.locator("#section-1").textContent(), /Jabuticabeira II/);
+  await brazilMap.getByRole("link", { name: "Rio Preto Oeste" }).click();
+  await page.waitForURL(/#section-6$/);
+  assert.match(await page.locator("#section-6").textContent(), /fourteenth century.*contamination/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

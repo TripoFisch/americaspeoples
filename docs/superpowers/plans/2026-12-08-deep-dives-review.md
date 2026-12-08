@@ -47,8 +47,8 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 
 - [x] [Aleutian and Pribilof Islands](../../../sites/aleutian-islands.html) · live in v0.43.21
 - [x] [Amaknak Bridge](../../../sites/amaknak-bridge.html) · live in v0.43.23
-- [ ] [Arctic Canada](../../../sites/canada-arctic.html)
-- [ ] [Atlantic Brazil: mounds, villages and exchange](../../../sites/atlantic-brazil.html)
+- [x] [Arctic Canada](../../../sites/canada-arctic.html) · live in v0.43.24
+- [ ] [Atlantic Brazil](../../../sites/atlantic-brazil.html)
 - [ ] [Atlantic Canada: coastal communities, fisheries and displacement](../../../sites/canada-atlantic.html)
 - [ ] [Baja California and the Sonoran desert](../../../sites/northern-mexico-baja.html)
 - [ ] [Caddo communities and inland Louisiana](../../../sites/northern-inland-louisiana.html)
