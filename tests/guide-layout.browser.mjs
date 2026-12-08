@@ -388,6 +388,14 @@ try {
   await page.waitForURL(/#place-council-grove$/);
   assert.match(await page.locator("#place-council-grove").textContent(), /16 July 1855/);
 
+  await page.goto(url + "sites/four-corners.html");
+  const fourCornersMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await fourCornersMap.boundingBox()).y < 550);
+  assert.equal(await fourCornersMap.getByRole("link").count(), 9);
+  await fourCornersMap.getByRole("link", { name: "Northern Rio Grande" }).click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2").textContent(), /turkeys.*Picuris Pueblo/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

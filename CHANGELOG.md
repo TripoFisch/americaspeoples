@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.40 — December 8, 2026
+
+Adds a Four Corners map of local guides and regional chapters with updated evidence for continuing homelands.
+
 ## 0.43.39 — December 8, 2026
 
 Maps western Montana’s passes and river valleys and distinguishes trade, treaty and rock-art evidence.

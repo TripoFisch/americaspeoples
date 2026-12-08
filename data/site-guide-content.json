@@ -7913,21 +7913,21 @@
     },
     {
       "id": "four-corners",
-      "title": "Four Corners: connected histories and continuing homelands",
-      "intro": "The Four Corners region contains many overlapping histories. Follow changes between communities, then open a local study to examine the buildings and evidence behind a chapter. The narrative begins with dated early farming settlements; it does not claim to date the region’s first inhabitants.",
+      "title": "Four Corners history and homelands",
+      "intro": "Follow early farming settlements, great houses, and later communities across the Four Corners. The map opens local guides and chapters on Pueblo migration, Diné return, and Ute homelands.",
       "sections": [
         {
-          "heading": "Settlement before and during the Chaco era",
+          "heading": "Early villages and the Chaco era",
           "paragraphs": [
             {
-              "text": "Early homes at Mesa Verde and Shabik’eshchee show settled communities before the great-house building peak. Later roomblocks grew within landscapes already occupied and remembered. Archaeological phases organize changes in settlement and material evidence; they are not fixed ethnic or linguistic boundaries.",
+              "text": "Pit houses at Mesa Verde and Shabik’eshchee show how farming communities lived before the largest Chaco buildings rose. Great houses and smaller residences later stood in a landscape of established villages.",
               "sources": [
                 "https://www.npshistory.com/publications/meve/brochures/mesa-top-loop-2022.pdf",
                 "https://www.chacoarchive.org/ChacoAdditionsSurvey/chapter_2"
               ]
             },
             {
-              "text": "Ceramic-network research finds changing directions of connection around Chaco. Great houses and small houses had separate local histories, while materials and architectural practices circulated widely. The Chaco and Pueblo Bonito studies examine roads, unequal status and the limits of inferring government from monuments.",
+              "text": "Pottery from Chaco and outlying communities records changing connections over time. Chaco’s road traces, imported materials and buildings offer different kinds of evidence of the relationships that held those communities together.",
               "sources": [
                 "https://www.cambridge.org/core/journals/antiquity/article/evaluating-chaco-migration-scenarios-using-dynamic-social-network-analysis/D2A99BAAD33772D25E318E81E8EFE9CD",
                 "https://www.nps.gov/chcu/learn/historyculture/chacoan-roads.htm",
@@ -7938,10 +7938,10 @@
           "rows": []
         },
         {
-          "heading": "Northern centers and local reorganization",
+          "heading": "Northern villages and great houses",
           "paragraphs": [
             {
-              "text": "Salmon and Aztec connect the canyon with the San Juan and Animas valleys, but each retained a different construction and use sequence. Later renovations and residence persisted after Chaco’s principal building period. At Escalante, intermittent reuse involved a limited part of an older pueblo; Lowry’s gathering spaces had another chronology.",
+              "text": "At Salmon and Aztec, people built or remodeled great houses well beyond Chaco Canyon. Lowry acquired a great kiva, and builders at Escalante reused portions of their earlier pueblo.",
               "sources": [
                 "https://salmonpueblo.org/about/background",
                 "https://www.nps.gov/azru/learn/historyculture/engineering-in-aztec-ruins.htm",
@@ -7950,7 +7950,7 @@
               ]
             },
             {
-              "text": "The northern thirteenth-century landscape included larger villages, cliff settlements and smaller households. Sand Canyon, Castle Rock, Hovenweep and Mesa Verde should be compared through dated local evidence, rather than compressed into one response to climate or conflict.",
+              "text": "In the thirteenth century, people lived in large villages at Sand Canyon, cliff settlements at Mesa Verde, and smaller groups of dwellings. Excavated dates and plans help explain how settlement changed in each place.",
               "sources": [
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
                 "https://crowcanyon.org/projects/castle-rock-pueblo/",
@@ -7961,35 +7961,35 @@
           "rows": []
         },
         {
-          "heading": "Migration: a connection that can be mapped without inventing an itinerary",
+          "heading": "From Mesa Verde to the Northern Rio Grande",
           "paragraphs": [
             {
-              "text": "The shared movement model connects the central Mesa Verde and Northern Rio Grande research regions during the thirteenth century. Its basis is a domestic-animal proxy: later Rio Grande turkey mitochondrial patterns are consistent with birds moving from the Mesa Verde population alongside people. It is explicitly a model, not individual human DNA evidence, a complete census or proof of language replacement.",
+              "text": "DNA from domesticated turkeys is consistent with people bringing birds from the Mesa Verde region into the Northern Rio Grande during the thirteenth century. The evidence gives a connection between broad areas. The routes and destinations of individual families remain uncertain.",
               "sources": [
                 "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178882"
               ]
             },
             {
-              "text": "The proposed connection links the central Mesa Verde and Northern Rio Grande research regions. It concerns movement between broad areas rather than a known road or a particular household’s itinerary. The evidence does not identify every village of origin or destination.",
+              "text": "In a separate study led by Picuris Pueblo, oral history and genomic evidence together support long ties to ancestral people including those sampled at Pueblo Bonito. This study concerns a specific Pueblo community and a different body of evidence.",
               "sources": [
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178882"
+                "https://www.nature.com/articles/s41586-025-08791-9"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Later Pueblo communities and distinct identities",
+          "heading": "Continuity and change in Pueblo communities",
           "paragraphs": [
             {
-              "text": "Pueblo communities have connections to multiple ancestral places and groups. Migration occurred into already inhabited landscapes, and later communities combined continuity with change. Hopi, Zuni, Acoma and Rio Grande histories cannot be compressed into one northern ancestry or one modern political identity. NPS affiliation summaries acknowledge that linking each archaeological branch to a single present community is difficult.",
+              "text": "Pueblo families moved into landscapes where other people already lived. Hopi, Zuni, Acoma and Rio Grande communities trace connections to several ancestral places.",
               "sources": [
                 "https://www.nps.gov/subjects/swscience/ancestral-puebloan.htm",
                 "https://www.nps.gov/chcu/learn/historyculture/proto-historic-period.htm"
               ]
             },
             {
-              "text": "At Wiyo’owingeh, comparison with a Chaco-era community suggests continuing landscape and cosmological relationships alongside different social and architectural arrangements. This bounded comparison helps explain transformation without making modern pueblos unchanged replicas of Chaco.",
+              "text": "At Wiyo’owingeh, comparison with a Chaco-era community suggests that relationships to the surrounding landscape endured as the arrangement of buildings and social life changed.",
               "sources": [
                 "https://www.cambridge.org/core/journals/american-antiquity/article/landscapes-religion-and-social-change-in-pueblo-history/464F15A9CF67B1100F28D35723A62CE0"
               ]
@@ -7998,10 +7998,10 @@
           "rows": []
         },
         {
-          "heading": "Diné and Ute histories are part of the region, with their own accounts",
+          "heading": "Diné and Ute homelands",
           "paragraphs": [
             {
-              "text": "Diné life in Canyon de Chelly continues a distinct history of homeland, farming, family and place. Diné emergence accounts and evidence about Athabaskan language relationships answer different questions. Ute tribal histories likewise place their people within mountain homelands and describe seasonal movement, trade, conflict and dispossession. Neither people is treated as an automatic successor produced by a Pueblo archaeological phase.",
+              "text": "Diné families have long farmed, herded and lived in Canyon de Chelly. The canyon’s sites are part of Diné histories and accounts of homeland.",
               "sources": [
                 "https://www.nps.gov/cach/learn/historyculture/index.htm",
                 "https://americanindian.si.edu/nk360/navajo/long-walk/long-walk.cshtml",
@@ -8009,20 +8009,21 @@
               ]
             },
             {
-              "text": "In 1895, most Weeminuche moved west under Ignacio in opposition to allotment. The tribal account distinguishes their response from Mouache and Caputa allotments. The broad regional marker preserves that difference without assigning an exact founding year to modern Towaoc.",
+              "text": "The Southern Ute Indian Tribe recounts that in 1895 most Weeminuche moved west under Ignacio in opposition to allotment. Mouache and Caputa communities faced allotment in the Southern Ute strip. The Ute Mountain Ute Tribe documents the longer history of Weeminuche homelands.",
               "sources": [
                 "https://www.southernute-nsn.gov/history/chronology/",
-                "https://www.southernute-nsn.gov/history/"
+                "https://www.southernute-nsn.gov/history/",
+                "https://utemountainutetribe.com/images/THPO%20information/UMTU%20CRMP.pdf#page=17"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Colonial coercion, resistance and return",
+          "heading": "Pueblo revolt, forced removal and return",
           "paragraphs": [
             {
-              "text": "Spanish establishment of Santa Fe brought forced labor and suppression of Pueblo religious practices into the region’s seventeenth-century history. The 1680 revolt challenged that rule. An edited colonial documentary record and the All Pueblo Council of Governors’ account describe the conflict from different perspectives.",
+              "text": "Spanish colonial rule brought forced labor and suppression of Pueblo religious practices. In 1680, Pueblo communities rose against that rule. The All Pueblo Council of Governors and surviving Spanish records tell this history from different perspectives.",
               "sources": [
                 "https://www.nps.gov/places/santa-fe-new-mexico.htm",
                 "https://escholarship.org/content/qt5xv0t5bq/qt5xv0t5bq.pdf",
@@ -8030,7 +8031,7 @@
               ]
             },
             {
-              "text": "The Diné Long Walk, Bosque Redondo confinement and the 1868 return are separate events. The return treaty restored access to a defined reservation within the homeland while imposing further federal obligations. Its provisions do not show that every promise was fulfilled or that all earlier territory was restored.",
+              "text": "In the 1860s, the United States forced Diné people to march to Bosque Redondo and confined them there. The 1868 treaty allowed them to return to a defined reservation in their homeland, with further federal demands.",
               "sources": [
                 "https://americanindian.si.edu/nk360/navajo/long-walk/long-walk.cshtml",
                 "https://courts.navajo-nsn.gov/Treaty1868.htm"
@@ -8040,10 +8041,10 @@
           "rows": []
         },
         {
-          "heading": "How to read this regional map",
+          "heading": "The Four Corners in 1934",
           "paragraphs": [
             {
-              "text": "Pueblo, Diné, and Ute histories continue through changing settlements, migration, colonial institutions, and resistance. Ancient buildings preserve parts of these histories, while living communities maintain distinct relationships with ancestral places and their own sovereignty.",
+              "text": "Congress created Canyon de Chelly National Monument in 1931. The atlas follows the region through 1934. Pueblo, Diné and Ute communities maintain distinct governments and relationships to ancestral places.",
               "sources": [
                 "https://www.npshistory.com/publications/meve/brochures/mesa-top-loop-2022.pdf",
                 "https://www.southernute-nsn.gov/history/chronology/",
@@ -8146,6 +8147,14 @@
         {
           "url": "https://courts.navajo-nsn.gov/Treaty1868.htm",
           "title": "Navajo Nation: Treaty of 1868"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-025-08791-9",
+          "title": "Picuris Pueblo and collaborators — Picuris Pueblo oral history and genomics reveal continuity in US Southwest"
+        },
+        {
+          "url": "https://utemountainutetribe.com/images/THPO%20information/UMTU%20CRMP.pdf#page=17",
+          "title": "Ute Mountain Ute Tribe — Cultural Resource Management Plan"
         }
       ]
     },

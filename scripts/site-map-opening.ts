@@ -598,6 +598,35 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg975.pdf',label:'Read the 1855 Hellgate Treaty ↗'},
     ],
   },
+  'four-corners': {
+    title: 'Ancestral places and continuing homelands',
+    terrainAlt: 'Relief map of the Four Corners from Canyon de Chelly across the San Juan Basin and Mesa Verde to the Northern Rio Grande',
+    caption: 'Choose a place to open a local guide or a regional chapter. The map connects the San Juan, Mesa Verde and Northern Rio Grande areas and identifies places in distinct Ute and Diné histories.',
+    horizontalCrop: [.08,.83],
+    verticalCrop: [.06,.91],
+    groups: [
+      {heading:'Mesa Verde and Montezuma Valley',tone:'green',places:[
+        {id:'hovenweep',name:'Hovenweep',record:'g20-hove-castle-architecture',href:'hovenweep.html',offset:[-12,-12]},
+        {id:'cortez',name:'Communities around Cortez',coordinates:[-108.5859265,37.3488827],href:'cortez-area.html',offset:[0,-15]},
+        {id:'mesa-verde',name:'Mesa Verde',record:'site-mesa-cliff-palace',href:'mesa-verde.html',offset:[21,9]},
+      ]},
+      {heading:'San Juan and Rio Grande',tone:'rust',places:[
+        {id:'aztec',name:'Aztec Ruins',record:'g20-aztec-north-east-build',href:'aztec.html',offset:[17,-11]},
+        {id:'salmon',name:'Salmon Pueblo',record:'g20-salmon-chacoan-occupation',href:'salmon.html',offset:[-14,10]},
+        {id:'chaco',name:'Chaco Canyon',record:'site-chaco-pueblo-bonito',href:'chaco.html'},
+        {id:'rio-grande',name:'Northern Rio Grande',coordinates:[-106.1,35.9],section:2,row:null},
+      ]},
+      {heading:'Diné and Ute places',tone:'blue',places:[
+        {id:'chelly',name:'Canyon de Chelly',record:'g20-chelly-antelope-dibe-yazhi',href:'canyon-de-chelly.html'},
+        {id:'ute-mountain',name:'Ute Mountain area',coordinates:[-108.7,37.1],section:4,row:null,offset:[-21,12]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'../#story/four-corners',label:'Watch the Four Corners movie ↗'},
+      {href:'https://courts.navajo-nsn.gov/Treaty1868.htm',label:'Navajo Nation text of the 1868 treaty ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(
