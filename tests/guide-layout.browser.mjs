@@ -572,6 +572,14 @@ try {
   await page.waitForURL(/#kilamope-kunguints$/);
   assert.match(await page.locator("#kilamope-kunguints").textContent(), /over 25 km/i);
 
+  await page.goto(url + "sites/northern-central-america.html");
+  const northernIsthmusMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await northernIsthmusMap.boundingBox()).y < 550);
+  assert.equal(await northernIsthmusMap.getByRole("link").count(), 6);
+  await northernIsthmusMap.getByRole("link", { name: "San Andrés", exact: true }).click();
+  await page.waitForURL(/#san-andres$/);
+  assert.match(await page.locator("#san-andres").textContent(), /545–570 CE/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

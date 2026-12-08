@@ -16376,107 +16376,102 @@
     },
     {
       "id": "northern-central-america",
-      "title": "Volcanic valleys and lakeshore communities in El Salvador and Nicaragua",
-      "intro": "Volcanic deposits preserve different chapters of the Zapotitán Valley, while sites around Lake Nicaragua show changing households and ceramic traditions.",
+      "title": "El Salvador and Nicaragua: volcanic valleys and lakeshore homes",
+      "intro": "In El Salvador, volcanic ash became building material at San Andrés and buried a farming village at Joya de Cerén. In Nicaragua, houses, ceramics and burials preserve different histories along the shore of Lake Cocibolca.",
       "sections": [
         {
-          "heading": "Two kinds of volcanic evidence",
+          "heading": "San Andrés and Joya de Cerén",
           "paragraphs": [
             {
-              "text": "People built and rebuilt settlements amid volcanic landscapes. In the Zapotitán Valley, excavations at San Andrés show builders incorporating fresh deposits from Ilopango’s eruption into a monumental platform. The evidence dates construction and gives clues about how people mobilized labor after a disaster. At nearby Joya de Cerén, later ash sealed a farming settlement and preserved houses, work areas and other details of ordinary life.",
+              "text": "At San Andrés, Akira Ichikawa dates an earth-and-ash phase of the Campana platform to 545–570 CE and a later stone-faced phase to 570–620 CE. Both used ash from Ilopango’s Tierra Blanca Joven eruption. One research team dates that eruption to 431 ± 2 CE using ice-core ash. Another proposes 539 or 540 CE from radiocarbon and geological records.",
               "sources": [
                 "https://doi.org/10.1017/laq.2021.28",
-                "https://whc.unesco.org/en/list/675/"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC7584997/",
+                "https://pubs.usgs.gov/publication/70204842"
               ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Houses and ceramics on Lake Nicaragua",
-          "paragraphs": [
+            },
             {
-              "text": "The lakeshores of Pacific Nicaragua permit comparison between communities with different material and architectural histories. At El Rayo, deposits span changes in ceramics that archaeologists use to recognize the Bagaces and Sapoá periods. At Santa Isabel, a set of radiocarbon dates revised an interpretation that had rested heavily on the appearance of pottery. The results help separate the dates of households from assumptions about which ethnic groups made particular vessels.",
-              "sources": [
-                "https://antharky.ucalgary.ca/caadb/chronology/pacific-nicaragua",
-                "https://antharky.ucalgary.ca/mccafferty/santa-isabel-nicaragua/results/chronology"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Where excavation could still take place",
-          "paragraphs": [
-            {
-              "text": "At Tepetate, excavations explored surviving mounds and urn burials after modern development had removed much of the site. These local studies extend the regional atlas beyond El Gigante and Copán in Honduras. Their dates support the story of repeated activity, damage and rebuilding in particular places without claiming a single shared sequence across the region.",
-              "sources": [
-                "https://antharky.ucalgary.ca/caadb/chronology/pacific-nicaragua"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Uneven survival around the region",
-          "paragraphs": [
-            {
-              "text": "The present landscape exposes some parts of the past much better than others. Ash at Cerén preserved detail that is ordinarily lost. At Tepetate, rescue excavation could study only the surviving areas. In both places, dating and excavation establish observations with specific contexts. The map leaves room for people using sites between those windows and for places still unstudied.",
+              "text": "A separate eruption from Loma Caldera buried nearby Joya de Cerén. UNESCO places it around 600 CE, while the plant-remains study uses around 660 CE. Ash preserved buildings, garden plants and cultivation ridges, showing how food was grown and prepared around the houses.",
               "sources": [
                 "https://whc.unesco.org/en/list/675/",
-                "https://antharky.ucalgary.ca/caadb/chronology/pacific-nicaragua"
+                "https://www.cambridge.org/core/journals/antiquity/article/identifying-plantscapes-at-the-classic-maya-village-of-joya-de-ceren-el-salvador/5D212CEF22A5F42ACF1A6C031D685147"
               ]
             }
           ],
-          "rows": []
-        },
-        {
-          "heading": "Dated places and evidence",
-          "paragraphs": [],
           "rows": [
             {
               "name": "San Andrés, Zapotitán Valley",
               "dates": "545–570 CE",
-              "architecture": "Excavation and modelling date the Campana structure’s tephra-and-earth construction phase several years after a major Ilopango eruption.",
-              "limits": "Modelled bracket for this construction phase; exact eruption year is a separate result.",
+              "architecture": "A platform built from ash and earth, later faced with stone.",
+              "limits": "The construction dates are later than either published eruption estimate.",
               "sources": [
                 "https://doi.org/10.1017/laq.2021.28"
               ]
             },
             {
+              "name": "Joya de Cerén",
+              "dates": "Around 600 CE (UNESCO) or around 660 CE (plant study)",
+              "architecture": "An eruption covered the farming village with ash and preserved evidence of buildings and household life.",
+              "limits": "The estimates date the ash that buried houses and gardens.",
+              "sources": [
+                "https://whc.unesco.org/en/list/675/",
+                "https://www.cambridge.org/core/journals/antiquity/article/identifying-plantscapes-at-the-classic-maya-village-of-joya-de-ceren-el-salvador/5D212CEF22A5F42ACF1A6C031D685147"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Lakeshore houses and pottery",
+          "paragraphs": [
+            {
+              "text": "At El Rayo on the Asese peninsula, one dated sample falls in 560–660 CE, and later deposits include Sapoá-period pottery. At Santa Isabel near San Jorge, radiocarbon dates put the main occupation around 900–1250 CE. The ages led excavators to revise their earlier reading of which period the decorated pottery belonged to.",
+              "sources": [
+                "https://antharky.ucalgary.ca/mccafferty/nicaragua/chronology",
+                "https://antharky.ucalgary.ca/mccafferty/santa-isabel-nicaragua/results/chronology",
+                "https://profiles.ucalgary.ca/geoffrey-mccafferty"
+              ]
+            }
+          ],
+          "rows": [
+            {
               "name": "El Rayo (Asese peninsula)",
               "dates": "560–660 CE",
               "architecture": "Early samples and material culture document occupation at a lakeshore site later used during the Sapoá period.",
-              "limits": "Published two-sigma calibrated date bracket for sample Beta-265454. Dates of nearby deposits differ.",
+              "limits": "Two-sigma calibrated range for sample Beta-265454.",
               "sources": [
-                "https://antharky.ucalgary.ca/caadb/chronology/pacific-nicaragua"
-              ]
-            },
-            {
-              "name": "Joya de Cerén",
-              "dates": "600 CE",
-              "architecture": "An eruption covered the farming village with ash and preserved evidence of buildings and household life.",
-              "limits": "Approximate archaeological date for the volcanic deposit, not a village foundation year.",
-              "sources": [
-                "https://whc.unesco.org/en/list/675/"
+                "https://antharky.ucalgary.ca/mccafferty/nicaragua/chronology"
               ]
             },
             {
               "name": "Santa Isabel (San Jorge lakeshore)",
-              "dates": "900–1,250 CE",
+              "dates": "About 900–1250 CE",
               "architecture": "Excavations and radiocarbon dating support repeated use of the San Jorge lakeshore settlement during the Sapoá period.",
-              "limits": "Rounded observation envelope covering early and later dated contexts.",
+              "limits": "A range for several dated household contexts.",
               "sources": [
                 "https://antharky.ucalgary.ca/mccafferty/santa-isabel-nicaragua/results/chronology"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "heading": "Rescue excavation at Tepetate",
+          "paragraphs": [
+            {
+              "text": "Much of Tepetate had already been altered by development in northern Granada. In 2008 researchers tested surviving deposits near earthen mounds and excavated two groups of urns. One published sample dates to 1160–1270 CE. The areas left for excavation give a partial view of the settlement.",
+              "sources": [
+                "https://antharky.ucalgary.ca/mccafferty/nicaragua/chronology",
+                "https://profiles.ucalgary.ca/geoffrey-mccafferty"
+              ]
+            }
+          ],
+          "rows": [
             {
               "name": "Tepetate (northern Granada)",
-              "dates": "1,160–1,270 CE",
+              "dates": "1160–1270 CE",
               "architecture": "Excavation examined one of the surviving mounds and two small urn burial groups at the archaeological locality on the north side of Granada.",
-              "limits": "Two-sigma calibrated date range for sample Beta-257985, one of two dates in the published table.",
+              "limits": "Two-sigma calibrated range for sample Beta-257985.",
               "sources": [
-                "https://antharky.ucalgary.ca/caadb/chronology/pacific-nicaragua"
+                "https://antharky.ucalgary.ca/mccafferty/nicaragua/chronology"
               ]
             }
           ]
@@ -16492,12 +16487,32 @@
           "title": "UNESCO World Heritage Centre — Joya de Cerén Archaeological Site"
         },
         {
-          "url": "https://antharky.ucalgary.ca/caadb/chronology/pacific-nicaragua",
+          "url": "https://antharky.ucalgary.ca/mccafferty/nicaragua/chronology",
           "title": "University of Calgary archaeological projects — Pacific Nicaragua: Radiocarbon dates"
         },
         {
           "url": "https://antharky.ucalgary.ca/mccafferty/santa-isabel-nicaragua/results/chronology",
           "title": "Geoffrey G. McCafferty and Larry Steinbrenner — Santa Isabel, Nicaragua: Chronology"
+        },
+        {
+          "title": "UNESCO — San Agustín Archaeological Park",
+          "url": "https://whc.unesco.org/en/list/744/"
+        },
+        {
+          "title": "Victoria Smith and colleagues — Ilopango ash dated by Greenland ice cores",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7584997/"
+        },
+        {
+          "title": "Robert Dull and colleagues — radiocarbon and geology of the Ilopango eruption",
+          "url": "https://pubs.usgs.gov/publication/70204842"
+        },
+        {
+          "title": "Farahani and colleagues — plant remains and households at Joya de Cerén",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/identifying-plantscapes-at-the-classic-maya-village-of-joya-de-ceren-el-salvador/5D212CEF22A5F42ACF1A6C031D685147"
+        },
+        {
+          "title": "University of Calgary — excavation projects at El Rayo, Santa Isabel and Tepetate",
+          "url": "https://profiles.ucalgary.ca/geoffrey-mccafferty"
         }
       ]
     },

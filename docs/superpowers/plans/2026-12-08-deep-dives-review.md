@@ -86,7 +86,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Sand Canyon Pueblo: village life at the canyon head](../../../sites/sand-canyon.html) · live in v0.43.59
 - [x] [Tierradentro: painted tombs and ridge settlements](../../../sites/tierradentro.html) · live in v0.43.60
 - [x] [Tiwanaku: stone monuments and the city around them](../../../sites/tiwanaku.html) · live in v0.43.61
-- [ ] [Upano](../../../sites/upano.html)
+- [x] [Upano Valley: settlements, roads and fields](../../../sites/upano.html) · live in v0.43.62
 - [ ] [Volcanic valleys and lakeshore communities in El Salvador and Nicaragua](../../../sites/northern-central-america.html)
 - [ ] [Windward Islands and Barbados](../../../sites/southern-lesser-antilles.html)
 - [ ] [Americas Trade Before 100 CE: Lithic Highways, Old Copper, Olmec Jade & Andean Spondylus](../../../sites/world-americas-trade-before-100ce.html)
