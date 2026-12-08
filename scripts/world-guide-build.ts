@@ -106,7 +106,8 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  const openingAction=g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':
   g.id==='world-north-america-rock-art'&&galleryHTML?'<a class="world-study-play" href="#rock-art-gallery">Open the specimen archive →</a>':
   g.id==='world-andean-summit-children'?'<a class="world-study-play" href="#reading-13">Compare six mountain sites →</a>':
-  g.id==='world-dikika-tools'?'<a class="world-study-play" href="#reading-2">Read the cut-mark debate →</a>':play;
+  g.id==='world-dikika-tools'?'<a class="world-study-play" href="#reading-2">Read the cut-mark debate →</a>':
+  g.id==='world-lomekwi'?'<a class="world-study-play" href="#reading-4">Read the excavation debate →</a>':play;
  const relatedHTML=related.length?`<section><h2>Continue exploring</h2><ul>${related.map(r=>`<li><a href="${r.id}.html">${esc(r.title)}</a> — ${esc(r.description)}</li>`).join('')}</ul></section>`:'';
  return `<p class="guide-crumb"><a href="../#dives">Deep Dives</a> / <span>${esc(g.atlasIds.map(a=>atlasNames[a]).join(' · '))}</span></p><h1>${esc(g.title)}</h1><p class="lead">${esc(g.intro)}</p>
  <div class="world-guide-opening">${chapterMenu(chapters,g.scope,openingAction)}<div class="world-guide-visual">${featureHTML||map}</div></div>

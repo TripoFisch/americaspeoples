@@ -645,6 +645,14 @@ try {
   assert.match(await page.locator("#reading-2").textContent(), /experimental trampling/);
   await page.locator("#guide-media img").evaluate(img=>img.decode());
 
+  await page.goto(url + "sites/world-lomekwi.html");
+  const lomekwiMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await lomekwiMap.boundingBox()).y < 550);
+  assert.equal(await lomekwiMap.locator("svg a").count(), 1);
+  await page.getByRole("link", { name: "Read the excavation debate →", exact: true }).click();
+  await page.waitForURL(/#reading-4$/);
+  assert.match(await page.locator("#reading-4").textContent(), /younger slope deposits/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

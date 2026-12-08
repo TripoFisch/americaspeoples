@@ -3052,10 +3052,10 @@
         "africa"
       ],
       "category": "places",
-      "title": "Lomekwi 3",
-      "description": "Large flaked and battered stones from western Lake Turkana date to about 3.3 million years ago.",
-      "intro": "On the western side of Kenya’s Turkana Basin, Lomekwi 3 preserves a stone assemblage substantially older than the earliest fossil currently assigned to Homo. The find widened the search for the earliest stoneworkers to other hominin lineages.",
-      "scope": "The map shows the Lomekwi 3 locality in the west Turkana landscape.",
+      "title": "Lomekwi 3: early stoneworking in West Turkana",
+      "description": "See the excavation, tools and disagreement over the context of Kenya’s roughly 3.3-million-year-old stone assemblage.",
+      "intro": "On the western side of Lake Turkana, researchers reported large battered stones, cores and flakes in deposits dated about 3.3 million years old. The site is central to the debate over when hominins first worked stone.",
+      "scope": "The Lomekwi 3 excavation in West Turkana, Kenya, and its role in the earliest toolmaking debate.",
       "map": {
         "bounds": [
           35.35,
@@ -3063,7 +3063,7 @@
           36.25,
           4.29
         ],
-        "scope": "Approximate public research locality on a modern terrain map.",
+        "scope": "The relief map shows the public research locality west of Lake Turkana. The original excavation map and geological section give the find positions and sampling context.",
         "points": [
           {
             "id": "lomekwi",
@@ -3082,57 +3082,107 @@
       },
       "sections": [
         {
-          "heading": "Blows recorded in stone",
+          "heading": "Cores, flakes and battered blocks",
           "paragraphs": [
             {
-              "text": "The assemblage includes cores and flakes alongside large stones with battering damage. The excavators reconstructed actions that involved striking a stone against a fixed surface or hitting a core supported on an anvil. They proposed Lomekwian as a name for the assemblage.",
+              "text": "The excavation team described large cores with scars where pieces detached, flakes that had been struck off, and heavily battered blocks. Some pieces combine battering damage and flake scars. The researchers proposed two ways of working the stone and named the assemblage Lomekwian.",
               "sources": [
                 "https://www.nature.com/articles/nature14464"
               ]
-            }
-          ]
-        },
-        {
-          "heading": "The age of the deposit",
-          "paragraphs": [
+            },
             {
-              "text": "The excavation team tied the artifact-bearing sediment to the Turkana Basin sequence using volcanic ash and magnetic polarity. Buried finds anchor the archaeological horizon. Loose finds nearby carry less direct evidence of their original position.",
-              "sources": [
-                "https://www.nature.com/articles/nature14464"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "A maker before the Homo fossil record",
-          "paragraphs": [
-            {
-              "text": "The Lomekwi tools are about half a million years older than the Ledi-Geraru jaw assigned to early Homo. One possible maker is a hominin outside the genus Homo. Kenyanthropus platyops fossils occur in the same broader research area and time period, and the evidence leaves the maker unresolved.",
+              "text": "A flake found at the surface fits a core that the excavators recorded in the sediment. The refit shows the pieces came from the same stone. The burial context of the core and the movement of the surface flake remain separate questions.",
               "sources": [
                 "https://www.nature.com/articles/nature14464",
-                "https://pubmed.ncbi.nlm.nih.gov/25739410/"
+                "https://www.sciencedirect.com/science/article/abs/pii/S0047248420300014"
               ]
             }
           ]
         },
         {
-          "heading": "Site, age and evidence",
+          "heading": "Why the excavators date it to about 3.3 million years",
+          "paragraphs": [
+            {
+              "text": "The date comes from matching the layers at Lomekwi to the wider Turkana sequence using volcanic ash and magnetic polarity. The team mapped buried finds, material eroding from the slope and pieces picked up at the surface. Those contexts carry different evidence about when the objects were buried.",
+              "sources": [
+                "https://www.nature.com/articles/nature14464",
+                "https://brill.com/previewpdf/journals/jaa/17/2/article-p173_5.xml"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Who might have made the tools?",
+          "paragraphs": [
+            {
+              "text": "The reported age precedes the Ledi-Geraru jaw assigned to early Homo by about half a million years. Kenyanthropus platyops fossils are known from the wider West Turkana region. No maker can be identified directly from the stone assemblage.",
+              "sources": [
+                "https://www.nature.com/articles/nature14464",
+                "https://pubmed.ncbi.nlm.nih.gov/25739410/",
+                "https://doi.org/10.1146/annurev-anthro-071923-112250"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Three recovery contexts",
           "paragraphs": [],
           "columns": [
-            "Locality",
-            "Published age",
-            "Evidence",
-            "What the map shows"
+            "Find context",
+            "What it contributes",
+            "Where uncertainty remains"
           ],
           "rows": [
             {
               "cells": [
-                "Lomekwi 3",
-                "About 3.3 Ma",
-                "In situ and surface stone artifacts from the Lomekwi research area.",
-                "The map shows the Lomekwi 3 locality in the west Turkana landscape."
+                "Buried pieces",
+                "The team records artifact positions and their surrounding sediment.",
+                "The assignment to intact deposits is the subject of a published dispute."
               ],
               "sources": [
+                "https://www.nature.com/articles/nature14464",
+                "https://www.sciencedirect.com/science/article/abs/pii/S0047248420300014",
+                "https://brill.com/previewpdf/journals/jaa/17/2/article-p173_5.xml"
+              ]
+            },
+            {
+              "cells": [
+                "Slope finds",
+                "Pieces help characterize the broader assemblage.",
+                "Erosion may have moved them downhill from their original positions."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/nature14464",
+                "https://www.sciencedirect.com/science/article/abs/pii/S0047248420300014"
+              ]
+            },
+            {
+              "cells": [
+                "Surface finds",
+                "Some retain clear worked or battered surfaces. A surface flake refits to a buried core.",
+                "Surface position alone does not establish the age."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/nature14464",
+                "https://www.sciencedirect.com/science/article/abs/pii/S0047248420300014"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The debate over the deposit",
+          "paragraphs": [
+            {
+              "text": "Critics questioned whether finds described as in place came from undisturbed Pliocene sediment or from the boundary with younger slope deposits. The excavation team defended the stratigraphic assignments and the field documentation.",
+              "sources": [
+                "https://www.sciencedirect.com/science/article/abs/pii/S0047248420300014",
+                "https://brill.com/previewpdf/journals/jaa/17/2/article-p173_5.xml"
+              ]
+            },
+            {
+              "text": "Later work extended the excavation after the 2015 report. A review by members of the research team reports additional artifacts and retains the roughly 3.3-million-year age. The different find categories remain important when comparing Lomekwi with early Oldowan sites such as Nyayanga and Gona.",
+              "sources": [
+                "https://doi.org/10.1146/annurev-anthro-071923-112250",
                 "https://www.nature.com/articles/nature14464"
               ]
             }
@@ -3147,18 +3197,41 @@
         {
           "title": "Villmoare et al. · Early Homo at Ledi-Geraru (Science, 2015)",
           "url": "https://pubmed.ncbi.nlm.nih.gov/25739410/"
+        },
+        {
+          "title": "Archer and colleagues — critique of the excavation context (2020)",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047248420300014"
+        },
+        {
+          "title": "Harmand and colleagues — reply on the site context (2019)",
+          "url": "https://brill.com/previewpdf/journals/jaa/17/2/article-p173_5.xml"
+        },
+        {
+          "title": "Plummer and colleagues — review of the Lomekwian and early Oldowan",
+          "url": "https://doi.org/10.1146/annurev-anthro-071923-112250"
         }
       ],
       "relatedGuideIds": [
         "world-earliest-activity",
         "world-nyayanga",
-        "world-human-family"
+        "world-human-family",
+        "world-dikika-tools"
       ],
       "referenceMaps": [
         {
-          "title": "Harmand et al. · Lomekwi 3 tools (Nature, 2015)",
-          "url": "https://www.nature.com/articles/nature14464",
-          "description": "The excavation paper maps the locality and illustrates the stratigraphy and tools."
+          "title": "Excavation locality and regional geology",
+          "url": "https://www.nature.com/articles/nature14464/figures/1",
+          "description": "Field map of Lomekwi 3 and the western Lake Turkana geological setting."
+        },
+        {
+          "title": "Published excavation and geological section",
+          "url": "https://www.nature.com/articles/nature14464/figures/2",
+          "description": "Illustration of the layers, the excavation and the dating context."
+        },
+        {
+          "title": "Photographs of the battered stones and cores",
+          "url": "https://www.nature.com/articles/nature14464/figures/5",
+          "description": "The original photographs include an anvil found in the excavation and artifacts from the surface."
         }
       ]
     },
