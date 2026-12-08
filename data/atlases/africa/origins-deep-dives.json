@@ -3414,10 +3414,10 @@
         "africa"
       ],
       "category": "places",
-      "title": "Namorotukunan",
-      "description": "Three Oldowan horizons in the northeastern Turkana Basin record toolmaking from about 2.75 to 2.44 million years ago.",
-      "intro": "Namorotukunan stretches the archaeological view of early toolmakers across multiple horizons. Groups working stone returned to the northeastern Turkana Basin through changes in water availability and vegetation.",
-      "scope": "The map shows the Namorotukunan research area in the Koobi Fora Formation.",
+      "title": "Namorotukunan: three layers of Oldowan tools",
+      "description": "Compare three dated excavation layers, their stone tools and the changing landscape on the northeastern side of the Turkana Basin.",
+      "intro": "Three layers at Namorotukunan preserve stone tools from about 2.75 to 2.44 million years ago. Toolmakers repeatedly chose fine-grained stone as local environments changed. The excavation walls show where those tools and the few preserved animal bones were found.",
+      "scope": "Namorotukunan (FwJj 52) and its place in the Koobi Fora Formation of northeastern Kenya.",
       "map": {
         "bounds": [
           35.83,
@@ -3425,7 +3425,7 @@
           36.73,
           4.57
         ],
-        "scope": "Approximate public research locality on a modern terrain map.",
+        "scope": "The map marks the site on modern terrain. The research survey shows the three horizons and nearby ancient river channels.",
         "points": [
           {
             "id": "namorotukunan",
@@ -3444,58 +3444,91 @@
       },
       "sections": [
         {
-          "heading": "Toolmaking across three horizons",
+          "heading": "Read the three excavation layers",
           "paragraphs": [
             {
-              "text": "The Koobi Fora Formation preserves three archaeological levels with flakes, cores and battered stone. The tools share features across the levels despite changes in the local environment. This gives the researchers three windows on a durable toolmaking practice.",
-              "sources": [
-                "https://www.nature.com/articles/s41467-025-64244-x"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Dating an environmental change",
-          "paragraphs": [
-            {
-              "text": "The investigators combined magnetic polarity, regional volcanic marker beds and sedimentary correlations to estimate the ages. An alternate model that includes a gap in deposition gives slightly older ages for the two younger levels. Soil chemistry and fossils help reconstruct the shift toward drier and more variable settings.",
-              "sources": [
-                "https://www.nature.com/articles/s41467-025-64244-x"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "What persisted",
-          "paragraphs": [
-            {
-              "text": "Some animal bones bear marks attributed to butchery. Together with the stone assemblages they show tool-assisted foraging at this increasingly dry basin margin. The time between layers leaves long gaps in what can be said about how often hominins used the locality.",
+              "text": "The excavation team tied the three layers to a composite geological section. In the drawing below, yellow circles mark stones larger than 2 centimeters, pale stars show animal remains and a red diamond marks a cut-marked bone from the middle horizon.",
               "sources": [
                 "https://www.nature.com/articles/s41467-025-64244-x",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800537/"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig4"
               ]
             }
-          ]
-        },
-        {
-          "heading": "Site, age and evidence",
-          "paragraphs": [],
+          ],
           "columns": [
-            "Locality",
-            "Published age",
-            "Evidence",
-            "What the map shows"
+            "Horizon",
+            "Estimated age",
+            "Position and finds"
           ],
           "rows": [
             {
               "cells": [
-                "Namorotukunan",
-                "About 2.75, 2.58 and 2.44 Ma",
-                "Three archaeological horizons in the northeastern Turkana Basin.",
-                "The map shows the Namorotukunan research area in the Koobi Fora Formation."
+                "NMT1",
+                "About 2.75 million years",
+                "Lower horizon in gravel and sand, about 2.3 m below the magnetic reversal. Stone tools survive more readily than animal remains."
               ],
               "sources": [
-                "https://www.nature.com/articles/s41467-025-64244-x"
+                "https://www.nature.com/articles/s41467-025-64244-x",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig4"
+              ]
+            },
+            {
+              "cells": [
+                "NMT2",
+                "About 2.58–2.60 million years",
+                "The middle horizon lies directly above the reversal. The paper illustrates an excavated cut-marked bone here."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/s41467-025-64244-x",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig3",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig4"
+              ]
+            },
+            {
+              "cells": [
+                "NMT3",
+                "About 2.44 million years",
+                "The upper excavation is about 2 m above the reversal. Stone artifacts are preserved and animal remains are sparse."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/s41467-025-64244-x",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig4"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How the layers are dated",
+          "paragraphs": [
+            {
+              "text": "The team matched magnetic reversals and volcanic ash markers to the wider Koobi Fora sequence. The age model that includes a break in deposition above the archaeological layers gives slightly older ages for NMT2 and NMT3. The middle layer appears at about 2.58 million years in the overview and about 2.60 million in the excavation section.",
+              "sources": [
+                "https://www.nature.com/articles/s41467-025-64244-x",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig3",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig4"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Why the toolmakers chose their rock",
+          "paragraphs": [
+            {
+              "text": "Chalcedony, a fine-grained form of silica, makes up a conspicuous share of artifacts in all three horizons. The researchers compared the tools with naturally available rocks and found repeated selection of fine-grained materials for flaking.",
+              "sources": [
+                "https://www.nature.com/articles/s41467-025-64244-x",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig4"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "A changing setting",
+          "paragraphs": [
+            {
+              "text": "Sediments, carbon isotopes and fossils describe shifts in water availability and vegetation as this part of the basin became drier and more variable. Similar stoneworking in three sampled layers shows that Oldowan practices recurred across those changes. Long gaps between the layers leave the frequency of visits open.",
+              "sources": [
+                "https://www.nature.com/articles/s41467-025-64244-x",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig6"
               ]
             }
           ]
@@ -3509,6 +3542,18 @@
         {
           "title": "Williams et al. · Chronological comparison of early Oldowan sites (Evolutionary Human Sciences, 2025)",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800537/"
+        },
+        {
+          "title": "Braun et al. · Published figure 4",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig4"
+        },
+        {
+          "title": "Braun et al. · Published figure 3",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig3"
+        },
+        {
+          "title": "Braun et al. · Published figure 6",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig6"
         }
       ],
       "relatedGuideIds": [
@@ -3518,9 +3563,19 @@
       ],
       "referenceMaps": [
         {
-          "title": "Braun et al. · Oldowan at Namorotukunan (Nature Communications, 2025)",
-          "url": "https://www.nature.com/articles/s41467-025-64244-x",
-          "description": "The study locates the archaeological levels and relates them to the basin’s geology."
+          "title": "Koobi Fora locator and dated horizons",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig1",
+          "description": "The regional map locates site FwJj 52 and compares its age with early evidence elsewhere in East Africa."
+        },
+        {
+          "title": "Survey of the ancient channels and excavation area",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig2",
+          "description": "An aerial survey ties excavation positions to ancient channels, tilted beds and geological sections."
+        },
+        {
+          "title": "Two geological age models",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586688/#Fig3",
+          "description": "Compare the continuous-deposition model with the model that allows a gap above the tool-bearing layers."
         }
       ]
     },

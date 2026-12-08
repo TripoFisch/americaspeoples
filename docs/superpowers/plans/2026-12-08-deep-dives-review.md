@@ -155,7 +155,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [ ] [Mecca, the Hijaz and the Hajj Pilgrimage](../../../sites/world-mecca.html)
 - [ ] [Memphis, Giza & Ancient Thebes](../../../sites/world-pyramids-memphis-thebes.html)
 - [ ] [Namorotukunan](../../../sites/world-namorotukunan.html)
-- [ ] [Nyayanga](../../../sites/world-nyayanga.html)
+- [x] [Nyayanga](../../../sites/world-nyayanga.html)
 - [ ] [Timbuktu, Gao & Inland Niger Delta](../../../sites/world-timbuktu-gao-mali.html)
 - [ ] [Africa and the Atlantic islands: linked voyages](../../../sites/world-voyages-africa.html)
 - [ ] [Australopithecus fossils and footprints across Africa](../../../sites/world-australopithecus-fossils.html)

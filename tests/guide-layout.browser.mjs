@@ -661,6 +661,14 @@ try {
   await page.waitForURL(/#reading-3$/);
   assert.match(await page.locator("#reading-3").textContent(), /Oboro/);
 
+  await page.goto(url + "sites/world-namorotukunan.html");
+  const namorotukunanMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await namorotukunanMap.boundingBox()).y < 550);
+  assert.equal(await namorotukunanMap.locator("svg a").count(), 1);
+  await page.getByRole("link", { name: "Compare the three excavation layers →", exact: true }).click();
+  await page.waitForURL(/#reading-0$/);
+  assert.equal(await page.locator("#reading-0 tbody tr").count(), 3);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
