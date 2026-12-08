@@ -29,7 +29,7 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 - [x] [Cahokia and the American Bottom](../../../sites/cahokia.html) · live in v0.43.9
 - [x] [Machu Picchu and the Inca heartland](../../../sites/machu-picchu.html) · live in v0.43.10
 - [x] [Mississippian cultures and networks](../../../sites/mississippian-cultures.html) · live in v0.43.11
-- [ ] [Poverty Point](../../../sites/poverty-point.html)
+- [x] [Poverty Point](../../../sites/poverty-point.html) · live in v0.43.12
 - [ ] [Hopewell earthworks](../../../sites/hopewell.html)
 - [ ] [Inca civilization and Qhapaq Ñan](../../../sites/inca-civilization.html)
 - [ ] [Caral and the Supe Valley](../../../sites/caral-supe.html)

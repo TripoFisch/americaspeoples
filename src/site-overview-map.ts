@@ -192,7 +192,7 @@ function wrap(text: string): string[] {
   if (line) lines.push(line);
   return lines.length <= 3 ? lines : [...lines.slice(0,2), lines[2].slice(0,25)+'…'];
 }
-export function projectGuideMapPoint(map: GuideMap, point: GuideMapPoint): [number,number] {
+export function projectGuideMapPoint(map: GuideMap, point: Pick<GuideMapPoint,'lon'|'lat'>): [number,number] {
   const [w,s,e,n] = map.bounds;
   let lon = point.lon;
   while (lon < w) lon += 360;

@@ -3,19 +3,19 @@ import {guideMapScale,projectGuideMapPoint,type GuideMap} from '../src/site-over
 import machuPicchuOutlines from '../data/guide-maps/machu-picchu-osm-outlines.json';
 import {povertyPointOpening} from './poverty-point-opening';
 
-interface Place {
+type Place = {
   id: string;
   name: string;
-  record: string;
-  section?: number;
-  row?: string|null;
   offset?: [number,number];
-}
+} & ({record:string; coordinates?:never}|{record?:never; coordinates:[number,number]})
+  & ({href:string; section?:never; row?:never}|{href?:never; section?:number; row?:string|null});
 
 interface Opening {
   title: string;
   caption: string;
   terrainAlt?: string;
+  mapId?: string;
+  verticalCrop?: [number,number];
   groups: {heading:string;tone:string;places:Place[]}[];
   links: {href:string;label:string}[];
 }
@@ -156,6 +156,34 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'#section-2',label:'How the settlement is dated'},
     ],
   },
+  hopewell: {
+    title: 'Ohio’s eight World Heritage earthworks',
+    terrainAlt: 'Shaded relief of southern and central Ohio, from Fort Ancient to the Newark earthworks',
+    mapId: 'hopewell-area',
+    verticalCrop: [.15,.89],
+    caption: 'Five sites lie around Chillicothe and Paint Creek. Fort Ancient is farther west on the Little Miami River, while the Octagon and Great Circle lie near Newark. The markers use the published World Heritage locations.',
+    groups: [
+      {heading:'Little Miami River',tone:'rust',places:[
+        {id:'fort-ancient',name:'Fort Ancient',coordinates:[-84.09255,39.4033611],href:'https://www.ohiohistory.org/visit/browse-historical-sites/fort-ancient-earthworks/'},
+      ]},
+      {heading:'Chillicothe and Paint Creek',tone:'green',places:[
+        {id:'seip',name:'Seip Earthworks',coordinates:[-83.219825,39.2374694],row:'Seip',offset:[-12,-7]},
+        {id:'hopewell-mound-group',name:'Hopewell Mound Group',coordinates:[-83.0933722,39.3609833],offset:[-12,2]},
+        {id:'mound-city',name:'Mound City',coordinates:[-83.0039889,39.3764889],offset:[-5,-24]},
+        {id:'hopeton',name:'Hopeton Earthworks',coordinates:[-82.9791556,39.3847917],href:'https://www.nps.gov/hocu/learn/historyculture/hopeton-earthworks.htm',offset:[28,-8]},
+        {id:'high-bank',name:'High Bank Works',coordinates:[-82.9184889,39.2985611],href:'https://www.nps.gov/hocu/learn/historyculture/high-bank-works.htm',offset:[15,13]},
+      ]},
+      {heading:'Newark and Heath',tone:'blue',places:[
+        {id:'octagon',name:'Octagon Earthworks',coordinates:[-82.4460611,40.0536583],href:'https://hopewellearthworks.org/site/octagon-earthworks/',offset:[-21,-10]},
+        {id:'great-circle',name:'Great Circle Earthworks',coordinates:[-82.4301194,40.0412333],href:'https://hopewellearthworks.org/site/great-circle-earthworks/',offset:[19,20]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'https://whc.unesco.org/en/list/1689/maps/',label:'UNESCO property maps ↗'},
+      {href:'https://www.nps.gov/hocu/planyourvisit/maps.htm',label:'National Historical Park map ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(
@@ -166,9 +194,11 @@ export function siteMapOpening(
   if(id==='poverty-point')return povertyPointOpening(sections[0]?.rows??[]);
   const config=openings[id];
   if(!config)return null;
-  const map=maps.find(candidate=>candidate.id===id);
+  const map=maps.find(candidate=>candidate.id===(config.mapId??id));
   if(!map)throw Error('Opening terrain missing for '+id);
   const height=map.pixels?.[1]??600;
+  const [cropTop,cropBottom]=config.verticalCrop??[0,1];
+  const cropDepth=cropBottom-cropTop;
   const rowIds=new Map<string,string>();
   const markers:string[]=[];
   const groups=config.groups.map(group=>{
@@ -176,16 +206,21 @@ export function siteMapOpening(
       const sectionIndex=place.section??0;
       const section=sections[sectionIndex];
       const rowIndex=section?.rows.findIndex(row=>row.name===(place.row??place.name))??-1;
-      const point=map.points.find(candidate=>candidate.recordIds.includes(place.record));
-      if(!point||!section||(place.row!==null&&rowIndex<0))throw Error(`Missing opening map anchor for ${id}: ${place.name}`);
+      const record=place.record;
+      const point=place.coordinates?{lon:place.coordinates[0],lat:place.coordinates[1]}:
+        map.points.find(candidate=>record && candidate.recordIds.includes(record));
+      if(!point||(!place.href&&(!section||(place.row!==null&&rowIndex<0))))throw Error(`Missing opening map anchor for ${id}: ${place.name}`);
       const number=markers.length+1;
       const destination=place.row===null?'section-'+sectionIndex:'place-'+place.id;
-      if(place.row!==null)rowIds.set(sectionIndex+'-'+rowIndex,destination);
+      const href=place.href??'#'+destination;
+      if(!place.href&&place.row!==null)rowIds.set(sectionIndex+'-'+rowIndex,destination);
       const [x,y]=projectGuideMapPoint(map,point);
+      const visibleY=(y/height-cropTop)/cropDepth;
+      if(x<0||x>1200||visibleY<0||visibleY>1)throw Error(`Opening map point outside its bounds for ${id}: ${place.name}`);
       const [dx,dy]=place.offset??[0,0];
       const leader=place.offset?`<i aria-hidden="true" style="width:${Math.hypot(dx,dy).toFixed(1)}px;transform:rotate(${Math.atan2(dy,dx)}rad)"></i>`:'';
-      markers.push(`<span class="guide-place-position ${group.tone}" style="left:${(x/12).toFixed(3)}%;top:${(y/height*100).toFixed(3)}%;--pin-x:${dx}px;--pin-y:${dy}px">${leader}<a class="guide-place-number" href="#${destination}" aria-label="${esc(place.name)}">${number}</a></span>`);
-      return `<li><a href="#${destination}"><span class="guide-place-number" aria-hidden="true">${number}</span>${esc(place.name)}</a></li>`;
+      markers.push(`<span class="guide-place-position ${group.tone}" style="left:${(x/12).toFixed(3)}%;top:${(visibleY*100).toFixed(3)}%;--pin-x:${dx}px;--pin-y:${dy}px">${leader}<a class="guide-place-number" href="${esc(href)}" aria-label="${esc(place.name)}">${number}</a></span>`);
+      return `<li><a href="${esc(href)}"><span class="guide-place-number" aria-hidden="true">${number}</span>${esc(place.name)}</a></li>`;
     }).join('');
     return `<div class="guide-place-group ${group.tone}"><h4>${esc(group.heading)}</h4><ul>${links}</ul></div>`;
   }).join('');
@@ -197,10 +232,12 @@ export function siteMapOpening(
   }
   const plan=outlines?`<svg class="guide-place-outlines" viewBox="${outlines.viewBox.join(' ')}" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"><path d="${esc(outlines.walls.join(' '))}" fill="none" stroke="#715d47" stroke-width="2.9" stroke-opacity=".72" stroke-linejoin="round"/><path d="${esc(outlines.buildings.join(' '))}" fill="#a78363" fill-opacity=".8" stroke="#604b3b" stroke-width="1.7" stroke-linejoin="round"/></svg>`:'';
   const planCredit=outlines?` Mapped ruins and walls: <a href="${esc(outlines.licenseUrl)}">${esc(outlines.credit)}</a> · <a href="https://github.com/TripoFisch/americaspeoples/blob/main/data/guide-maps/machu-picchu-osm-outlines.json">Outline data</a>.`:'';
+  const cropStyle=config.verticalCrop?` style="aspect-ratio:1200 / ${height*cropDepth};overflow:hidden"`:'';
+  const cropImageStyle=config.verticalCrop?` style="position:absolute;top:${-100*cropTop/cropDepth}%"`:'';
   const html=`<section id="place-map" class="guide-place-opening" aria-labelledby="place-map-heading">
     <h2 id="place-map-heading">${esc(config.title)}</h2>
     <div class="guide-place-layout">
-      <figure><div class="guide-place-terrain"><img src="../guide-terrain/${esc(map.id)}.webp" width="1200" height="${height}" alt="${esc(config.terrainAlt??(id==='mesa-verde'?'Modern shaded relief of Mesa Verde':'Modern shaded relief of the Hovenweep area'))}" fetchpriority="high">${plan}${markers.join('')}<span class="guide-place-north" aria-label="North">↑ N</span><span class="guide-place-scale" style="--scale-width:${(scale.pixels/12).toFixed(2)}%" aria-label="Approximate scale ${esc(scale.label)}">${esc(scale.label)}</span></div>
+      <figure><div class="guide-place-terrain"${cropStyle}><img src="../guide-terrain/${esc(map.id)}.webp" width="1200" height="${height}" alt="${esc(config.terrainAlt??(id==='mesa-verde'?'Modern shaded relief of Mesa Verde':'Modern shaded relief of the Hovenweep area'))}" fetchpriority="high"${cropImageStyle}>${plan}${markers.join('')}<span class="guide-place-north" aria-label="North">↑ N</span><span class="guide-place-scale" style="--scale-width:${(scale.pixels/12).toFixed(2)}%" aria-label="Approximate scale ${esc(scale.label)}">${esc(scale.label)}</span></div>
       <figcaption>${esc(config.caption)} <a href="../guide-terrain/sources.json">Terrain sources</a>.${planCredit}</figcaption></figure>
       <nav class="guide-place-key" aria-label="Places and maps"><h3>Places</h3>${groups}<h3>Maps and views</h3><ul class="guide-place-extra">${links}</ul></nav>
     </div>

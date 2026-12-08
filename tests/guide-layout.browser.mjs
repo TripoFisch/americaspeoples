@@ -107,6 +107,22 @@ try {
   assert.match(await page.locator("#section-2").textContent(), /3535–3430 cal BP/);
   assert.match(await earthworkKey.getByRole("link", { name: /Lidar site plan/ }).getAttribute("href"), /Poverty_Point\.pdf#page=40$/);
 
+  await page.goto(url + "sites/hopewell.html");
+  const hopewell = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await hopewell.boundingBox()).y < 500);
+  await hopewell.locator("img").evaluate(img => img.decode());
+  const hopewellMarkers = hopewell.getByRole("link");
+  assert.equal(await hopewellMarkers.count(), 8);
+  const hopewellBounds = await hopewellMarkers.evaluateAll(links => links.map(link => link.getBoundingClientRect().toJSON()));
+  assert.ok(hopewellBounds.every((a,i) => hopewellBounds.slice(i+1).every(b =>
+    a.right <= b.left || a.left >= b.right || a.bottom <= b.top || a.top >= b.bottom
+  )));
+  await hopewell.getByRole("link", { name: "Seip Earthworks", exact: true }).click();
+  await page.waitForURL(/#place-seip$/);
+  assert.equal(await page.locator("#place-seip th").textContent(), "Seip");
+  assert.match(await hopewell.getByRole("link", { name: "Great Circle Earthworks" }).getAttribute("href"), /\/great-circle-earthworks\/$/);
+  assert.equal(await page.getByRole("link", { name: "UNESCO property maps" }).getAttribute("href"), "https://whc.unesco.org/en/list/1689/maps/");
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

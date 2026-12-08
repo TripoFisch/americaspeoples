@@ -6444,13 +6444,13 @@
     {
       "id": "hopewell",
       "title": "Hopewell earthworks",
-      "intro": "Visit distinct earthwork complexes and compare their chronologies, ceremonial spaces and material connections without making them one city.",
+      "intro": "Ohio’s Hopewell earthworks include circles, squares, mounds and a hilltop enclosure. The eight World Heritage sites span several valleys. Explore where they stand, then compare what excavations and dating reveal about three sites near Chillicothe.",
       "sections": [
         {
-          "heading": "A landscape of named centers",
+          "heading": "Eight earthworks, three close studies",
           "paragraphs": [
             {
-              "text": "Mound City, Hopewell Mound Group and Seip occupy different places and preserve different combinations of buildings, earthworks and deposits. Mound City has a compact enclosure with numerous mounds; Hopewell Mound Group joins a D-shaped enclosure and square; Seip combines circles, a square and substantial submound architecture. The public locators identify each complex, not individual graves or households.",
+              "text": "The World Heritage group brings together eight places in southern and central Ohio. This guide looks closely at Mound City’s enclosure and mounds, Hopewell Mound Group’s D-shaped enclosure and square, and Seip’s circular enclosures, square and buried buildings.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.6",
                 "https://whc.unesco.org/en/list/1689/maps/"
@@ -6462,7 +6462,7 @@
               "name": "Mound City",
               "dates": "Existing broad phase 1–400 CE",
               "architecture": "Enclosure, mounds, buildings and prepared ceremonial facilities.",
-              "limits": "Reconstructed surfaces and broad phase dates do not date every structure.",
+              "limits": "Parts of the present enclosure and mounds are reconstructed.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.6"
               ]
@@ -6471,7 +6471,7 @@
               "name": "Hopewell Mound Group",
               "dates": "Modeled start 150–205; end 365–420 CE (68.3%)",
               "architecture": "D-shaped and square enclosures, submound buildings and activity areas.",
-              "limits": "Separate probability ranges, not one occupation interval.",
+              "limits": "The start and end ranges estimate two separate boundaries.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.6"
               ]
@@ -6480,7 +6480,7 @@
               "name": "Seip",
               "dates": "Modeled start 170–295; end 355–500 CE (68.3%)",
               "architecture": "Circular/square geometry, Seip-Pricer and additional buildings.",
-              "limits": "Seven selected dates; present central mound is reconstructed.",
+              "limits": "The model uses seven selected dates. The visible central mound is reconstructed.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.6",
                 "https://www.nps.gov/hocu/learn/historyculture/seip-earthworks.htm"
@@ -6489,16 +6489,16 @@
           ]
         },
         {
-          "heading": "Craft, offerings and ceremonial interiors",
+          "heading": "Making and gathering at Seip",
           "paragraphs": [
             {
-              "text": "Ohio Hopewell contexts include shaped copper, stone tools and ornaments, effigy pipes and other carefully worked materials. Their placement in buildings, basins or offerings matters as much as their appearance. A center could be a place of production and gathering without resembling a densely occupied urban neighborhood. The distribution of activities around monuments complicates simple images of empty ritual sites or ordinary residential towns.",
+              "text": "Copper, stone ornaments and effigy pipes show skilled work and long-distance connections. At Seip, connected buildings, fire features and deposits preserve where people made, used and offered objects.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.6"
               ]
             },
             {
-              "text": "At Seip, connected building remains, fire features and the burned offering provide specific settings for interpreting objects. Deliberate burning should first be understood in those settings; it cannot be treated as evidence of a shared regional calamity merely because other centers also contain burned materials.",
+              "text": "A reanalysis identified prepared ceremonial fire surfaces among the burned deposits. At Seip, researchers interpret the burned offering alongside the buildings and objects found with it.",
               "sources": [
                 "https://www.nps.gov/hocu/learn/historyculture/seip-earthworks.htm",
                 "https://www.nature.com/articles/s41598-023-39866-0"
@@ -6508,16 +6508,16 @@
           "rows": []
         },
         {
-          "heading": "What the chronology actually measures",
+          "heading": "When the ceremonies began",
           "paragraphs": [
             {
-              "text": "The 2023 study evaluated a large radiocarbon corpus and compared increasingly selective sets. Its main regional onset is not simply 90–120 CE: that interval holds only 36.2% of probability, with another 32.1% at 130–170 CE. The broader 95.4% onset range is 70–185 CE. Reporting just the first interval would conceal the second probability peak.",
+              "text": "The 2023 radiocarbon model gives two likely windows for the regional onset of Hopewell ceremonial activity. They fall in 90–120 CE (36.2%) and 130–170 CE (32.1%). The wider 95.4% range is 70–185 CE.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.6"
               ]
             },
             {
-              "text": "Individual-center models give different boundaries. Charcoal, annual plant material and artifacts can have different relationships to the activities being dated. Long-lived wood, residual deposits and mixed contexts are among the reasons that chronological selection matters. A model boundary is a statistical estimate for a chosen sequence, not an observed year when all ceremonies began or ended.",
+              "text": "The individual centers have their own timelines. Researchers give greater weight to short-lived samples associated with the activity they want to date. Old wood and material moved into later deposits can skew a model.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2023.6"
               ]
@@ -6526,16 +6526,16 @@
           "rows": []
         },
         {
-          "heading": "Indigenous interpretation and continuing relationships",
+          "heading": "Shawnee knowledge and the Seip spheres",
           "paragraphs": [
             {
-              "text": "Barnes and Lepper’s drum proposal is a concrete example of interpretation shaped by Indigenous knowledge. Comparison with Shawnee drum construction gives the Seip spheres a possible functional context that earlier labels missed. The proposal remains testable and uncertain; acknowledging that uncertainty does not diminish the contribution of the knowledge that generated it.",
+              "text": "Ben Barnes and Brad Lepper proposed that five carved stone spheres from Seip fastened the head of a water drum. In Shawnee practice, stones can secure the drumhead’s bindings. The comparison offers a possible use for the Seip objects.",
               "sources": [
                 "https://shawnee-nsn.gov/wp-content/uploads/2026/03/barnes-and-lepper-2018.pdf"
               ]
             },
             {
-              "text": "Hopewell is an archaeological term covering related practices, materials and ceremonial landscapes. It is not a demonstrated single language, tribe or centralized state. Archaeology can trace changes in those practices without claiming that Indigenous peoples vanished when a material style changed. The named complexes invite comparison with other earthwork traditions while retaining their separate local histories.",
+              "text": "Archaeologists use Hopewell for related ceremonial practices, objects and earthworks. Indigenous nations carry knowledge and relationships that help interpret places such as Seip today.",
               "sources": [
                 "https://shawnee-nsn.gov/wp-content/uploads/2026/03/barnes-and-lepper-2018.pdf",
                 "https://doi.org/10.1017/aaq.2023.6"
