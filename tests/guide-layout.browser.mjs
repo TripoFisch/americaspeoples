@@ -620,6 +620,14 @@ try {
   await page.waitForURL(/#section-1$/);
   assert.match(await page.locator("#section-1").textContent(), /Yagán.*canoe/);
 
+  await page.goto(url + "sites/world-andean-summit-children.html");
+  const andeanMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await andeanMap.boundingBox()).y < 550);
+  assert.equal(await andeanMap.locator("svg a").count(), 11);
+  await page.getByRole("link", { name: "Compare six mountain sites →", exact: true }).click();
+  await page.waitForURL(/#reading-13$/);
+  assert.match(await page.locator("#reading-2").textContent(), /1462–1507 CE/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

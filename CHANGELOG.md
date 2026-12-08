@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.69 — December 8, 2026
+
+Links the High Andes opening map to the mountain comparison and adds newer Llullaillaco and El Plomo evidence.
+
 ## 0.43.68 — December 8, 2026
 
 Adds a linked map of Magellan, Beagle Channel and Cape Horn, with clearer navigation to the historical charts and seasonal data.

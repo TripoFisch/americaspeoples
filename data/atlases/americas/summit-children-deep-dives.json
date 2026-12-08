@@ -9,8 +9,8 @@
       "category": "subjects",
       "title": "The children of the high Andes",
       "description": "Explore evidence for Inca capacocha, from Llullaillaco and Ampato to El Plomo, Aconcagua and Chuscha.",
-      "intro": "At high places in the Andes, archaeologists have found children buried with clothing, small figures and other offerings. Several bodies survived because the mountains were cold and dry. The children’s burials can tell us about the Inca Empire, journeys along its roads and rituals at sacred mountains. Differences from site to site also show how much remains unknown about each child’s experience.",
-      "scope": "Selected Inca-period highland burials in present-day Peru, Argentina and Chile. The guide gives ancient dates or broad periods separately from modern discovery, study and care. It includes museum and region anchors for context.",
+      "intro": "High in the Andes, Inca-period burials preserve the lives of children and the objects placed with them. The map connects the mountains to the roads, communities and museums that help tell their histories.",
+      "scope": "Selected Inca-period burials and collections in Peru, Argentina and Chile.",
       "relatedGuideIds": [
         "world-cold-preserved-people",
         "world-otzi"
@@ -22,7 +22,7 @@
           -63,
           -12
         ],
-        "scope": "The Central and southern Andes from Cusco and Arequipa to Mendoza and Santiago. Mountain pins give general summit or massif localities. The actual burials could be on a flank or below the mapped point.",
+        "scope": "Mountain markers locate a summit or massif. Several burials lay below the summit. City markers locate imperial or museum centers.",
         "points": [
           {
             "id": "cusco",
@@ -189,7 +189,7 @@
           "heading": "Capacocha and sacred mountains",
           "paragraphs": [
             {
-              "text": "The Quechua term commonly written capacocha refers to ceremonies documented by colonial-era writers and investigated through archaeological deposits. Scholars have connected some high-altitude burials to these ceremonies because of their architecture, objects and placement. Offerings could relate to imperial occasions and to sacred places whose significance was local as well as imperial. The burial record and written accounts ask different questions. Archaeologists compare them while allowing different communities and mountains to have taken part in different ways.",
+              "text": "Inca offerings at sacred mountains included textiles, figurines and, in some cases, children. Archaeologists connect these burials with ceremonies described as capacocha in colonial-era accounts. The placement and objects vary across mountains.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC4543117/",
                 "https://www.pnas.org/doi/10.1073/pnas.0704276104",
@@ -199,10 +199,10 @@
           ]
         },
         {
-          "heading": "Roads and the scale of travel",
+          "heading": "Roads through the Andes",
           "paragraphs": [
             {
-              "text": "The Qhapaq Ñan connected communities, administrative centres and regions across the Andes. Cusco sits within that wider infrastructure, and some written descriptions link it to the movement of offerings and children. High sanctuaries were reachable through routes that also depended on local knowledge and labour. Maps of the road system explain how movement was possible. Hair chemistry or a textile can supply evidence of differences in diet or manufacture without identifying a particular itinerary or proving a journey through Cusco.",
+              "text": "The Qhapaq Ñan connected Cusco to communities and administrative centers across the Andes. Some accounts describe children and offerings coming through Cusco. Textiles and isotope records can show links between regions without resolving the route each child took.",
               "sources": [
                 "https://whc.unesco.org/en/list/1459/maps/",
                 "https://www.pnas.org/doi/10.1073/pnas.0704276104",
@@ -212,24 +212,25 @@
           ]
         },
         {
-          "heading": "Three children at Llullaillaco",
+          "heading": "The three children at Llullaillaco",
           "paragraphs": [
             {
-              "text": "The 1999 excavation documented separate burial contexts near the volcano’s summit. Researchers often refer to the older girl as the Maiden, a younger girl as the Lightning Girl, and the third child as the Boy. These are modern labels. Age estimates depend on methods such as imaging and dental or skeletal development. The 2013 study gave about 13 for the older girl and four to five for each younger child. The museum presents different estimated ages. Treat them as published estimates for the same three people.",
+              "text": "The 1999 excavation recorded three separate chambers near the summit. Wilson and colleagues estimated ages of about 13 for the older girl and four to five for each younger child. The Salta museum gives about 15, six and seven. New analysis of associated plant remains places the ceremony most likely in 1462–1507 CE, centered near 1499.",
               "sources": [
                 "https://maam.gob.ar/colecciones_maam/llullaillaco/",
                 "https://maam.gob.ar/en/salas_maam/llullaillaco/",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC3746857/",
-                "https://doi.org/10.2214/AJR.181.6.1811473"
+                "https://doi.org/10.2214/AJR.181.6.1811473",
+                "https://en.uw.edu.pl/new-information-regarding-the-girl-from-llullaillaco/"
               ]
             }
           ]
         },
         {
-          "heading": "Clothes and objects as evidence",
+          "heading": "Clothing and offerings",
           "paragraphs": [
             {
-              "text": "Fine textiles and small figures made from materials such as metals and Spondylus shell were recovered from highland offerings. Colour, weave, fastening and design reveal choices that had meaning within Inca society and show how materials travelled. Their position within the chambers matters because it helps connect objects with specific ceremonies and interments. Scholars compare garments with accounts of specialists and social roles. Dress and grave goods leave uncertainty about an individual child’s exact circumstances at home and during preparation.",
+              "text": "At Llullaillaco, garments, fasteners and small figures record the choices made when people prepared each burial. Some objects were made of metal or Spondylus shell, linking the summit to materials from elsewhere.",
               "sources": [
                 "https://maam.gob.ar/colecciones_maam/llullaillaco/",
                 "https://maam.gob.ar/en/salas_maam/llullaillaco/",
@@ -239,10 +240,10 @@
           ]
         },
         {
-          "heading": "Reading hair over time",
+          "heading": "What hair records over time",
           "paragraphs": [
             {
-              "text": "Hair grows in sequence and can preserve chemical evidence relating to different weeks or months. Carbon and nitrogen isotope measurements help track food changes, including interpretations of more maize-rich diets. The conversion from hair distance to months depends on an estimated growth rate. Local plants, animal foods and water have overlapping signatures. Research at Quehuar and other sites tests some of those alternative sources of isotope variation. Different tissues and markers describe different periods and questions.",
+              "text": "Chemical changes along strands of hair can track changes in diet over months. Researchers at Llullaillaco found a marked dietary shift in the older girl in the year before her death, consistent with greater access to maize and animal protein.",
               "sources": [
                 "https://www.pnas.org/doi/10.1073/pnas.0704276104",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC3746857/",
@@ -252,10 +253,10 @@
           ]
         },
         {
-          "heading": "Coca, alcohol and the limits of the record",
+          "heading": "What the chemical evidence can establish",
           "paragraphs": [
             {
-              "text": "Chemical markers in some Llullaillaco hair samples indicate exposure to coca and alcohol before death, with patterns that differed between the children. The older girl’s later hair segments showed especially marked changes. Separate Ampato samples produced their own toxicological findings and are evidence for those individuals. Concentrations and preserved biomolecules do not give an exact time or dose, prove what each child understood, or independently establish a cause of death. Coca has a much broader history of sacred and daily use in the Andes.",
+              "text": "Tests from Llullaillaco found evidence of coca and alcohol consumption. The strength and timing of the signals varied between the children. The results record exposure and changing diet during part of their lives.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC3746857/",
                 "https://doi.org/10.1016/j.jasrep.2022.103415"
@@ -264,10 +265,10 @@
           ]
         },
         {
-          "heading": "Ampato and the person called Juanita",
+          "heading": "Ampato and Juanita",
           "paragraphs": [
             {
-              "text": "The girl known today as Juanita was recovered in 1995 after exposure of the Ampato find. She is one of several young people documented on Andean mountains near Arequipa. An anatomical study compared people buried at Ampato and Pichu Pichu and discusses injuries and childhood evidence. A facial reconstruction displayed in Arequipa in 2023 used imaging and anatomical modelling. It offers one researched interpretation of her appearance while her clothing, body and recovery context remain the archaeological sources.",
+              "text": "Juanita was recovered below Ampato’s summit in 1995. Other children were found in separate deposits on the mountain. The Arequipa collection preserves their clothing and offerings, and researchers have compared some with materials from Pichu Pichu.",
               "sources": [
                 "https://doi.org/10.1007/s12520-021-01332-1",
                 "https://en.uw.edu.pl/lady-from-ampato/",
@@ -277,14 +278,15 @@
           ]
         },
         {
-          "heading": "El Plomo and the archive of a 1954 find",
+          "heading": "El Plomo and the 1954 discovery",
           "paragraphs": [
             {
-              "text": "The child from Cerro El Plomo was recovered in 1954, before the more controlled recovery and laboratory documentation of some later discoveries. Museum staff recorded clothing and associated objects and continue to care for the assemblage in Chile. The mountain’s cold helped preserve the child’s remains, but time outside the burial environment brought different risks. The original discovery context and successive museum studies need to be read together when comparing El Plomo with the more recent Llullaillaco excavation.",
+              "text": "The El Plomo child was found around 5,400 metres in 1954. A 2026 study estimated that he was about eight and reported new radiocarbon dates. Its authors linked his death to a skull injury, revising the earlier interpretation that cold exposure caused his death.",
               "sources": [
                 "https://www.mnhn.gob.cl/colecciones/nino-del-cerro-el-plomo-un%20testigo%20del%20pasado%20inca?current=pdf",
                 "https://publicaciones.mnhn.gob.cl/668/w3-article-70600.html",
-                "https://www.chilepatrimonios.gob.cl/index.php/ficha/Pdf?doi=03BND-MP0004864"
+                "https://www.chilepatrimonios.gob.cl/index.php/ficha/Pdf?doi=03BND-MP0004864",
+                "https://www.science.org/doi/10.1126/sciadv.adz9055"
               ]
             }
           ]
@@ -293,7 +295,7 @@
           "heading": "Aconcagua, below the summit",
           "paragraphs": [
             {
-              "text": "Hikers found a roughly seven-year-old child in 1985 at about 5,300 metres on Aconcagua. The altitude is lower than the mountain’s summit, a distinction that matters when looking at a topographic map. Genetic studies traced separate maternal and paternal lineages and compared them with reference samples elsewhere in the Andes. Those comparisons provide evidence about ancestry links. Modern comparison groups, family ancestry and a child’s birthplace are different pieces of evidence.",
+              "text": "In 1985, hikers found a child of about seven at roughly 5,300 metres on Aconcagua. Genetic research compared maternal and paternal lineages with records from elsewhere in the Andes. Those links concern ancestry at different scales.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC4642457/",
                 "https://doi.org/10.3390/DNA3040012",
@@ -303,10 +305,10 @@
           ]
         },
         {
-          "heading": "Chuscha and the loss of context",
+          "heading": "Chuscha and the recovery record",
           "paragraphs": [
             {
-              "text": "The person found at Nevado de Chuscha was removed in the early 1920s and passed through several hands. Salta’s museum records both the modern movements and the return to the province in 2006. Early photographs and later study help identify parts of the associated clothing and material. Some details of placement and fine chronology are beyond recovery. Treat the Chuscha story as a record of collection and custody as well as of a high mountain burial.",
+              "text": "The child from Chuscha was removed in the 1920s and passed through several collections before returning to Salta in 2006. Early photographs preserve some details of the clothing and objects.",
               "sources": [
                 "https://maam.gob.ar/salas_maam/chuscha/",
                 "https://repositorio.pucp.edu.pe/items/72458236-f1a9-4daf-a72a-54ee87585b04"
@@ -315,10 +317,10 @@
           ]
         },
         {
-          "heading": "Why preservation varies between mountains",
+          "heading": "How cold preserves some burials",
           "paragraphs": [
             {
-              "text": "Llullaillaco’s cold dry conditions preserved soft tissues, textiles and other organic materials. Preservation depends on deposition, temperature, moisture and later disturbance at each site. Excavation on Misti recovered offerings and human remains under different conditions. Radiography and CT on well-preserved remains allow some observations while continuing physical conservation matters after recovery. A record dominated by tissues from the coldest sites mostly tells us which tissues survived there.",
+              "text": "At Llullaillaco, cold and dry conditions preserved textiles and soft tissue. Excavation at Misti recovered skeletal remains and offerings in different conditions. Museum conservation begins a new stage in each collection’s history.",
               "sources": [
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/inca-human-sacrifices-on-misti-volcano-peru/36534374D5C86642E2CA9F25FEFB96B0",
                 "https://doi.org/10.2214/AJR.181.6.1811473",
@@ -329,10 +331,10 @@
           ]
         },
         {
-          "heading": "Reading conquest-era accounts with care",
+          "heading": "What the written accounts describe",
           "paragraphs": [
             {
-              "text": "Written descriptions of capacocha were made after the Spanish conquest, in situations shaped by colonial governance, travel and translation. Authors drew on different informants and sometimes wrote for readers hostile to Indigenous religion. Some reported practices have archaeological parallels and others remain hard to connect to a particular structure or person. The word “sacrifice” names a scholarly interpretation of the context. It gives us little basis for filling in thoughts, dialogue or consent for any one child.",
+              "text": "Writers recorded capacocha after the Spanish conquest. Their descriptions can be compared with features such as shrines, textiles and offerings. An account of a ceremony and an excavated burial give evidence at different scales.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC4543117/",
                 "https://www.pnas.org/doi/10.1073/pnas.0704276104",
@@ -342,10 +344,10 @@
           ]
         },
         {
-          "heading": "Custody, visibility and community voices",
+          "heading": "Collections in Salta, Arequipa and Santiago",
           "paragraphs": [
             {
-              "text": "Museums in Salta, Arequipa and Santiago care for remains and associated collections under different circumstances. Institutional policies describe aspects of conservation and public access. Questions about display, research and return also depend on the people and communities who hold relationships to the dead and to these mountain places. Public sources document museum practices in more detail than they document the views of every community. This guide uses mountains, archaeological context and carefully bounded evidence to centre the children without displaying photographs of their bodies.",
+              "text": "Museums preserve clothing and offerings alongside the remains they care for. The museum links describe the collections and conservation work in Salta, Arequipa and Santiago.",
               "sources": [
                 "https://icom.museum/es/ressource/ethics-and-human-remains/",
                 "https://maam.gob.ar/el-museo/",
@@ -357,7 +359,7 @@
           ]
         },
         {
-          "heading": "High mountain cases and what the dates describe",
+          "heading": "Compare six mountain sites",
           "paragraphs": [],
           "columns": [
             "Case",
@@ -371,12 +373,13 @@
                 "Llullaillaco",
                 "Three children in individually documented chambers near the summit.",
                 "Excavated in 1999. Conserved by the high-altitude archaeology museum in Salta.",
-                "Published ages and recent dietary interpretations differ in precision."
+                "New plant dates place the ceremony most likely in 1462–1507 CE."
               ],
               "sources": [
                 "https://maam.gob.ar/colecciones_maam/llullaillaco/",
                 "https://maam.gob.ar/en/salas_maam/llullaillaco/",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC3746857/"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC3746857/",
+                "https://en.uw.edu.pl/new-information-regarding-the-girl-from-llullaillaco/"
               ]
             },
             {
@@ -384,7 +387,7 @@
                 "Ampato",
                 "Juanita and other Inca-period burials at separate locations on the mountain.",
                 "Juanita was recovered in 1995. The Arequipa collection supports continued study.",
-                "Data from different children are kept separate."
+                "Clothing and associated objects preserve distinct contexts for the children."
               ],
               "sources": [
                 "https://doi.org/10.1007/s12520-021-01332-1",
@@ -396,11 +399,12 @@
                 "El Plomo",
                 "High mountain burial of one child with clothing and offerings.",
                 "Found in 1954. Studied and conserved at Chile’s national natural history museum.",
-                "The recovery archive records only part of the placement and original context."
+                "A 2026 study added dates and revised the interpretation of his death."
               ],
               "sources": [
                 "https://www.mnhn.gob.cl/colecciones/nino-del-cerro-el-plomo-un%20testigo%20del%20pasado%20inca?current=pdf",
-                "https://publicaciones.mnhn.gob.cl/668/w3-article-70600.html"
+                "https://publicaciones.mnhn.gob.cl/668/w3-article-70600.html",
+                "https://www.science.org/doi/10.1126/sciadv.adz9055"
               ]
             },
             {
@@ -408,7 +412,7 @@
                 "Aconcagua",
                 "Inca-period burial at about 5,300 metres.",
                 "Recovered in 1985. Genomic analyses date to later research.",
-                "Genetic comparisons do not establish a birthplace or exact travel route."
+                "Researchers compared maternal and paternal ancestry with other Andean samples."
               ],
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC4642457/",
@@ -420,7 +424,7 @@
                 "Chuscha",
                 "High mountain burial generally placed in the Inca period.",
                 "Removed in the 1920s. Returned to Salta in 2006.",
-                "Disturbance and movement reduced the evidence available for interpreting it."
+                "Early photographs preserve parts of the clothing record."
               ],
               "sources": [
                 "https://maam.gob.ar/salas_maam/chuscha/",
@@ -432,7 +436,7 @@
                 "Misti",
                 "Inca summit deposits with more than one person and offerings.",
                 "Excavations took place in 1998.",
-                "Bodies and objects survived under different conditions from Llullaillaco."
+                "Skeletal remains, figurines, vessels and shell were recovered."
               ],
               "sources": [
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/inca-human-sacrifices-on-misti-volcano-peru/36534374D5C86642E2CA9F25FEFB96B0"
@@ -537,6 +541,14 @@
         {
           "title": "International Council of Museums, Ethics and human remains",
           "url": "https://icom.museum/es/ressource/ethics-and-human-remains/"
+        },
+        {
+          "title": "University of Warsaw — the new chronology of the Llullaillaco ceremony",
+          "url": "https://en.uw.edu.pl/new-information-regarding-the-girl-from-llullaillaco/"
+        },
+        {
+          "title": "Silva-Pinto and colleagues — chronology and bioarchaeology of El Plomo and Cerro Esmeralda (2026)",
+          "url": "https://www.science.org/doi/10.1126/sciadv.adz9055"
         }
       ],
       "referenceMaps": [

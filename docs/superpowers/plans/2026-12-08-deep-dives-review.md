@@ -92,7 +92,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Trade and exchange in the Americas before 100 CE](../../../sites/world-americas-trade-before-100ce.html) · live in v0.43.65
 - [x] [Northwest Passage: waterways, Inuit knowledge and the long search](../../../sites/northwest-passage.html) · live in v0.43.66
 - [x] [Rock art of North America](../../../sites/world-north-america-rock-art.html) · live in v0.43.67
-- [ ] [Southern ocean routes: Magellan, Beagle Channel and Cape Horn](../../../sites/southern-ocean-routes.html)
+- [x] [Southern ocean routes: Magellan, Beagle Channel and Cape Horn](../../../sites/southern-ocean-routes.html) · live in v0.43.68
 - [ ] [The children of the high Andes](../../../sites/world-andean-summit-children.html)
 - [ ] [Chaco culture and regional connections](../../../sites/chaco-culture.html)
 - [ ] [Maya cultures and histories](../../../sites/maya-culture.html)
