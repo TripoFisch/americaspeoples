@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.65 — December 8, 2026
+
+Shortens the early Americas exchange guide, connects its opening map to Explore, and revises the material sourcing claims.
+
 ## 0.43.64 — December 8, 2026
 
 Adds a linked Windward Islands map and corrects the Pearls radiocarbon record to the published modeled range for the shell.

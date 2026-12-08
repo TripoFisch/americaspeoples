@@ -103,9 +103,10 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  ];
  const play=studyId?`<a class="world-study-play" href="../#study/${studyId}">Play the dated map →</a>`:familyTreeHTML?'<a class="world-study-play" href="../#origins">Play the human-family map →</a>':'';
  const primaryWriting=g.id==='world-everyday-writing'?writingHTML:'';
+ const openingAction=g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':play;
  const relatedHTML=related.length?`<section><h2>Continue exploring</h2><ul>${related.map(r=>`<li><a href="${r.id}.html">${esc(r.title)}</a> — ${esc(r.description)}</li>`).join('')}</ul></section>`:'';
  return `<p class="guide-crumb"><a href="../#dives">Deep Dives</a> / <span>${esc(g.atlasIds.map(a=>atlasNames[a]).join(' · '))}</span></p><h1>${esc(g.title)}</h1><p class="lead">${esc(g.intro)}</p>
- <div class="world-guide-opening">${chapterMenu(chapters,g.scope,play)}<div class="world-guide-visual">${featureHTML||map}</div></div>
+ <div class="world-guide-opening">${chapterMenu(chapters,g.scope,openingAction)}<div class="world-guide-visual">${featureHTML||map}</div></div>
  ${primaryWriting}${familyTreeHTML}${featureHTML?map:''}${mediaHTML}${galleryHTML}
  <div class="world-guide-reading">${sections}</div>${references}${voyagesHTML}${primaryWriting?'':writingHTML}${interactiveLinks}${relatedHTML}
  <section id="sources"><h2>Sources</h2><ol>${g.sources.map((s,i)=>`<li id="source-${i+1}"><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ol></section>`;

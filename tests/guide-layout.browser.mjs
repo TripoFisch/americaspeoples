@@ -588,6 +588,14 @@ try {
   await page.waitForURL(/#place-pearls$/);
   assert.match(await page.locator("#place-pearls").textContent(), /370–645 CE/);
 
+  await page.goto(url + "sites/world-americas-trade-before-100ce.html");
+  const exchangeMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await exchangeMap.boundingBox()).y < 550);
+  assert.equal(await exchangeMap.locator("svg a").count(), 8);
+  await page.getByRole("link", { name: "Hopewell obsidian in Ohio and Illinois", exact: true }).click();
+  await page.waitForURL(/#reading-1$/);
+  assert.match(await page.locator("#reading-1").textContent(), /Obsidian Cliff.*Bear Gulch/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

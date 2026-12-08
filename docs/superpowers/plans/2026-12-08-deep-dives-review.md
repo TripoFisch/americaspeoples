@@ -88,7 +88,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Tiwanaku: stone monuments and the city around them](../../../sites/tiwanaku.html) · live in v0.43.61
 - [x] [Upano Valley: settlements, roads and fields](../../../sites/upano.html) · live in v0.43.62
 - [x] [El Salvador and Nicaragua: volcanic valleys and lakeshore homes](../../../sites/northern-central-america.html) · live in v0.43.63
-- [ ] [Windward Islands and Barbados](../../../sites/southern-lesser-antilles.html)
+- [x] [Windward Islands and Barbados](../../../sites/southern-lesser-antilles.html) · live in v0.43.64
 - [ ] [Americas Trade Before 100 CE: Lithic Highways, Old Copper, Olmec Jade & Andean Spondylus](../../../sites/world-americas-trade-before-100ce.html)
 - [ ] [Northwest Passage: waterways, Inuit knowledge and the long search](../../../sites/northwest-passage.html)
 - [ ] [Pictographs, Petroglyphs & Painted Caves of North America](../../../sites/world-north-america-rock-art.html)
