@@ -552,6 +552,28 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
     ],
   },
+  venezuela: {
+    title: 'From the Orinoco to the offshore cays',
+    terrainAlt: 'Relief of northern Venezuela from the Barinas foothills and middle Orinoco to the Los Roques archipelago and Cubagua',
+    caption: 'El Gaván and La Tigra lie in the Barinas llanos. Parmana sits farther east on the Orinoco. The offshore pins mark different maritime settings at Los Roques and Cubagua.',
+    verticalCrop: [.04,.94],
+    groups: [
+      {heading:'Orinoco and llanos',tone:'green',places:[
+        {id:'parmana',name:'Parmana',record:'cov15-venezuela-parmana-maize',section:4,row:'Parmana (middle Orinoco)'},
+        {id:'el-gavan',name:'El Gaván',record:'cov15-venezuela-el-gavan',section:4,row:'El Gaván (Barinas piedmont)',offset:[-16,-11]},
+        {id:'la-tigra',name:'La Tigra',record:'cov15-venezuela-la-tigra-fields',section:4,row:'La Tigra drained fields (Barinas llanos)',offset:[17,9]},
+      ]},
+      {heading:'Caribbean islands',tone:'blue',places:[
+        {id:'dos-mosquises',name:'Dos Mosquises',record:'cov15-venezuela-dos-mosquises',section:4,row:'Dos Mosquises, Los Roques'},
+        {id:'nueva-cadiz',name:'Nueva Cádiz',record:'cov15-venezuela-nueva-cadiz-charter',section:4,row:'Nueva Cádiz, Cubagua'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'https://link.springer.com/article/10.1007/s12520-016-0453-6#Fig1',label:'Los Roques research maps ↗'},
+      {href:'https://www.cambridge.org/core/journals/international-review-of-social-history/article/navigating-labour-shifts-early-modern-pearl-fishing-in-the-caribbean-15211563/0CD94BA698F1762C68C23D3ACCAC3161#fig02',label:'Cubagua and Caribbean pearl fisheries ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

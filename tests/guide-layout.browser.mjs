@@ -364,6 +364,14 @@ try {
   await page.waitForURL(/#place-dominguez$/);
   assert.match(await page.locator("#place-dominguez").textContent(), /1123/);
 
+  await page.goto(url + "sites/venezuela.html");
+  const venezuelaMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await venezuelaMap.boundingBox()).y < 500);
+  assert.equal(await venezuelaMap.getByRole("link").count(), 5);
+  await venezuelaMap.getByRole("link", { name: "La Tigra", exact: true }).click();
+  await page.waitForURL(/#place-la-tigra$/);
+  assert.match(await page.locator("#place-la-tigra").textContent(), /550–1000 CE/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

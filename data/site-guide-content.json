@@ -15521,14 +15521,14 @@
     },
     {
       "id": "venezuela",
-      "title": "Communities of Venezuela’s rivers, llanos and islands",
-      "intro": "Compare work on the Orinoco, drained fields in the Barinas llanos, and maritime activity on the cays off Venezuela’s coast.",
+      "title": "Venezuela’s rivers, llanos and islands",
+      "intro": "Follow five places from maize farming along the Orinoco and in the Barinas plains to Indigenous sea crossings and the colonial pearl fisheries of Cubagua.",
       "sections": [
         {
-          "heading": "Orinoco and llanos communities",
+          "heading": "Maize along the Orinoco and in Barinas",
           "paragraphs": [
             {
-              "text": "The Orinoco’s changing waterways connect several local histories. The evidence from Parmana links people to crops including maize, with diet inferred from scientific analysis of archaeological remains. In the llanos of Barinas, the Gaván project documented settlements and engineered fields. Fields at La Tigra show where people altered water drainage and the shape of usable ground. The settlement studies identify patterns of difference among neighboring places without dating every building.",
+              "text": "Carbon isotopes from Parmana indicate a shift toward a diet richer in plants such as maize between about 800 BCE and 400 CE. In the Barinas llanos, excavations at El Gaván and nearby sites trace how settlements grew. Pollen from the drained fields at La Tigra and a nearby village points to maize as the main crop, with other crops varying between the two sites.",
               "sources": [
                 "https://www.nature.com/articles/292536a0",
                 "https://dc.etsu.edu/etsu-works/15653/",
@@ -15539,10 +15539,10 @@
           "rows": []
         },
         {
-          "heading": "Water crossings to Los Roques",
+          "heading": "Crossings to Los Roques",
           "paragraphs": [
             {
-              "text": "Along the coast, communities from the mainland crossed open water to the Los Roques archipelago. Excavated material at Dos Mosquises includes mammals carried from the mainland together with evidence of marine resource work. These visits can be placed within a broad ceramic-age interval. The archaeology of a single cay provides stronger evidence for particular activities than for a regular sailing timetable.",
+              "text": "At Dos Mosquises, people made flutes from deer bones brought from the mainland. Isotope measurements from deer and cats support several possible source areas in northern Venezuela. The study favors origins within the region linked to Lake Valencia, while some specimens could have come from farther away.",
               "sources": [
                 "https://link.springer.com/article/10.1007/s12520-016-0453-6"
               ]
@@ -15551,22 +15551,23 @@
           "rows": []
         },
         {
-          "heading": "Cubagua and coerced maritime labor",
+          "heading": "Cubagua and the pearl fisheries",
           "paragraphs": [
             {
-              "text": "At Cubagua, pearl extraction added a new relationship between maritime resources and coercion. Nueva Cádiz had official city status by 1528, with trading and administrative functions in one place and the work of extracting and opening oysters occurring in other settlements. Archival scholarship identifies different kinds of forced labor. A town marker alone cannot represent that wider work landscape.",
+              "text": "Nueva Cádiz received city status in 1528. Merchants conducted trade and administration there, while enslaved Indigenous divers worked the oyster banks and women opened the oysters in workers’ settlements. The historian Fidel Rodríguez Velásquez traces different forms of coerced labor and their persistence as the industry shifted toward the Guajira Peninsula.",
               "sources": [
-                "https://doi.org/10.1017/S0020859024000567"
+                "https://doi.org/10.1017/S0020859024000567",
+                "https://www.cambridge.org/core/journals/international-review-of-social-history/article/navigating-labour-shifts-early-modern-pearl-fishing-in-the-caribbean-15211563/0CD94BA698F1762C68C23D3ACCAC3161"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Comparing local records",
+          "heading": "Why build drained fields?",
           "paragraphs": [
             {
-              "text": "Dating techniques allow comparison across very different uses of land and water. In Barinas the period assignments rely on excavation and comparison among field systems and neighboring settlement evidence. At Los Roques, analysis of nonlocal animal remains gives a more direct signal of transport, while the dates apply to its archaeological contexts. The records describe particular places without assigning one chronological sequence to all of Venezuela.",
+              "text": "Spencer, Redmond and Rinaldi estimate that the people of La Tigra could have fed themselves without bringing all the drained land into cultivation. They propose that local elites promoted construction to increase the surplus available to them. The fields document investment in drainage. How labor was organized remains an interpretation.",
               "sources": [
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/drained-fields-at-la-tigra-venezuelan-llanos-a-regional-perspective/030BC7589E928DD94AFE1E7CF9FED174",
                 "https://link.springer.com/article/10.1007/s12520-016-0453-6"
@@ -15583,14 +15584,14 @@
               "name": "Parmana (middle Orinoco)",
               "dates": "800 BCE to 400 CE",
               "architecture": "The Parmana team used isotopic and archaeological evidence to infer that maize became an important food at the site over a broad prehistoric period.",
-              "limits": "Broad author estimate for subsistence change.",
+              "limits": "Approximate date bracket for a dietary shift inferred from carbon isotopes.",
               "sources": [
                 "https://www.nature.com/articles/292536a0"
               ]
             },
             {
               "name": "El Gaván (Barinas piedmont)",
-              "dates": "550–1,000 CE",
+              "dates": "550–1000 CE",
               "architecture": "Regional excavation and survey in Barinas identified habitation sites and land-use features associated with the Late Gaván phase.",
               "limits": "Late Gaván phase bracket, associated with the settlement complex rather than every structure.",
               "sources": [
@@ -15599,27 +15600,27 @@
             },
             {
               "name": "La Tigra drained fields (Barinas llanos)",
-              "dates": "550–1,000 CE",
+              "dates": "550–1000 CE",
               "architecture": "Archaeologists documented an engineered field system in the Barinas llanos and assigned it to Late Gaván activity.",
-              "limits": "Archaeological phase bracket.",
+              "limits": "Assigned to the Late Gaván phase through regional archaeological comparison.",
               "sources": [
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/drained-fields-at-la-tigra-venezuelan-llanos-a-regional-perspective/030BC7589E928DD94AFE1E7CF9FED174"
               ]
             },
             {
               "name": "Dos Mosquises, Los Roques",
-              "dates": "1,200–1,500 CE",
+              "dates": "1200–1500 CE",
               "architecture": "Faunal remains and isotope evidence indicate that Indigenous visitors intentionally moved some animals from the mainland to Dos Mosquises during a period of seasonal resource use.",
-              "limits": "Approximate Late Ceramic Age bracket assigned to the excavated sites.",
+              "limits": "Approximate period of the deposits. The precise origins of some specimens remain uncertain.",
               "sources": [
                 "https://link.springer.com/article/10.1007/s12520-016-0453-6"
               ]
             },
             {
               "name": "Nueva Cádiz, Cubagua",
-              "dates": "1,528 CE",
+              "dates": "1528 CE",
               "architecture": "The settlement received formal city status in 1528 and became a trading and political center for pearl fishing. The people who performed the coerced labor lived and worked at separate fishery settlements.",
-              "limits": "Documented urban charter milestone, separate from earlier extraction and related work settlements.",
+              "limits": "The charter marks city status. Pearl fishing was already underway.",
               "sources": [
                 "https://doi.org/10.1017/S0020859024000567"
               ]
@@ -15630,7 +15631,7 @@
       "sources": [
         {
           "url": "https://www.nature.com/articles/292536a0",
-          "title": "Nikolaas J. van der Merwe, John A. Lee-Thorp and Anna C. Roosevelt — Isotopic evidence for prehistoric subsistence change at Parmana, Venezuela"
+          "title": "Nikolaas J. van der Merwe, Anna Curtenius Roosevelt and J. C. Vogel — Isotopic evidence for prehistoric subsistence change at Parmana, Venezuela"
         },
         {
           "url": "https://dc.etsu.edu/etsu-works/15653/",
@@ -15647,6 +15648,10 @@
         {
           "url": "https://doi.org/10.1017/S0020859024000567",
           "title": "Fidel Rodríguez Velásquez — Navigating Labour Shifts: Early Modern Pearl Fishing in the Caribbean (1521–1563)"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/navigating-labour-shifts-early-modern-pearl-fishing-in-the-caribbean-15211563/0CD94BA698F1762C68C23D3ACCAC3161",
+          "title": "Fidel Rodríguez Velásquez — Map and archival study of Caribbean pearl fisheries"
         }
       ]
     },

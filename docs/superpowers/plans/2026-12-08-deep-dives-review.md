@@ -60,7 +60,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Chaluka and Nikolski](../../../sites/chaluka-nikolski.html) · live in v0.43.33
 - [x] [Chan Chan and Chimor](../../../sites/chan-chan.html) · live in v0.43.34
 - [x] [Chavín de Huántar](../../../sites/chavin.html) · live in v0.43.35
-- [ ] [Communities around Cortez](../../../sites/cortez-area.html)
+- [x] [Communities around Cortez](../../../sites/cortez-area.html) · live in v0.43.36
 - [ ] [Communities of Venezuela’s rivers, llanos and islands](../../../sites/venezuela.html)
 - [ ] [Copán](../../../sites/copan.html)
 - [ ] [Crossing the mountains in western Montana](../../../sites/western-montana.html)
