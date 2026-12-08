@@ -18,6 +18,7 @@ try {
     ["hovenweep", "goodman-point", "Goodman Point", "hovenweep-nps-regional-relief", "Park Service map", 7],
     ["canyons-of-the-ancients", "castle-rock-pueblo", "Castle Rock Pueblo", "canyons-of-the-ancients-blm", "BLM monument map", 6],
     ["canyon-de-chelly", "mummy-cave", "Mummy Cave", "canyon-de-chelly-geologic-relief-nps", "Park Service relief map", 3],
+    ["machu-picchu", "sacred-plaza", "Sacred Plaza", "machu-picchu-1912-relief-survey", "1912 survey map", 6],
   ]) {
     await page.goto(url + "sites/" + slug + ".html");
     const opening = page.locator("#place-map");
@@ -53,6 +54,14 @@ try {
       await places.getByRole("link", { name: "Forced removal and return" }).click();
       await page.waitForURL(/#section-4$/);
       assert.equal(await page.locator("#section-4 h2").textContent(), "Violence, forced removal and return");
+    }
+    if (slug === "machu-picchu") {
+      assert.equal(await graphic.locator(".guide-place-outlines path").count(), 2);
+      assert.equal(await opening.getByRole("link", { name: "© OpenStreetMap contributors" }).getAttribute("href"), "https://www.openstreetmap.org/copyright");
+      await places.getByRole("link", { name: "Beneath Plaza Principal" }).click();
+      await page.waitForURL(/#section-7$/);
+      assert.match(await page.locator("#section-7 h2").textContent(), /Plaza Principal/);
+      assert.equal(await graphic.getByRole("link", { name: "Plaza Principal", exact: true }).count(), 0);
     }
   }
 

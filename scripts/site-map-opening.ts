@@ -1,5 +1,6 @@
 import {esc} from '../src/dom';
 import {guideMapScale,projectGuideMapPoint,type GuideMap} from '../src/site-overview-map';
+import machuPicchuOutlines from '../data/guide-maps/machu-picchu-osm-outlines.json';
 
 interface Place {
   id: string;
@@ -131,6 +132,29 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://doi.org/10.3390/land12020342',label:'Lidar and the American Bottom ↗'},
     ],
   },
+  'machu-picchu': {
+    title: 'Places along the ridge',
+    terrainAlt: 'Modern shaded relief and mapped ruins on the Machu Picchu ridge',
+    caption: 'The Main Gateway approaches the settlement from the south. The Sacred Plaza sits below Intiwatana. The larger Plaza Principal lies farther east between the urban sectors, with its own history of quarrying and drainage.',
+    groups: [
+      {heading:'Gateway and upper sector',tone:'green',places:[
+        {id:'main-gateway',name:'Main Gateway',record:'g20-mp-main-gate',section:7},
+        {id:'temple-of-the-sun',name:'Temple of the Sun',record:'g20-mp-sun',section:4,row:'Temple of the Sun / Torreón'},
+        {id:'sacred-plaza',name:'Sacred Plaza',record:'g20-mp-sacred-plaza',section:5,row:'Sacred Plaza / Plaza de los Templos'},
+        {id:'intiwatana',name:'Intiwatana',record:'g20-mp-intiwatana',section:6,row:'Intiwatana hill and carved rock'},
+      ]},
+      {heading:'Eastern buildings',tone:'rust',places:[
+        {id:'temple-of-the-condor',name:'Temple of the Condor',record:'g20-mp-condor',section:6,offset:[3,10]},
+        {id:'water-mirrors',name:'Water Mirrors',record:'g20-mp-water-mirrors',section:6,row:'Conjunto Espejos de Agua / Water Mirrors',offset:[3,-8]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'#map-machu-picchu-1912-relief-survey',label:'1912 survey map'},
+      {href:'#section-7',label:'Beneath Plaza Principal'},
+      {href:'#section-2',label:'How the settlement is dated'},
+    ],
+  },
 };
 
 export function siteMapOpening(
@@ -165,11 +189,17 @@ export function siteMapOpening(
   }).join('');
   const scale=guideMapScale(map);
   const links=config.links.map(link=>`<li><a href="${esc(link.href)}">${esc(link.label)}</a></li>`).join('');
+  const outlines=id==='machu-picchu'?machuPicchuOutlines:null;
+  if(outlines && map.bounds.some((value,index)=>Math.abs(value-outlines.bounds[index])>1e-8)){
+    throw Error('Machu Picchu plan bounds do not match the terrain');
+  }
+  const plan=outlines?`<svg class="guide-place-outlines" viewBox="${outlines.viewBox.join(' ')}" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"><path d="${esc(outlines.walls.join(' '))}" fill="none" stroke="#715d47" stroke-width="2.9" stroke-opacity=".72" stroke-linejoin="round"/><path d="${esc(outlines.buildings.join(' '))}" fill="#a78363" fill-opacity=".8" stroke="#604b3b" stroke-width="1.7" stroke-linejoin="round"/></svg>`:'';
+  const planCredit=outlines?` Mapped ruins and walls: <a href="${esc(outlines.licenseUrl)}">${esc(outlines.credit)}</a> · <a href="https://github.com/TripoFisch/americaspeoples/blob/main/data/guide-maps/machu-picchu-osm-outlines.json">Outline data</a>.`:'';
   const html=`<section id="place-map" class="guide-place-opening" aria-labelledby="place-map-heading">
     <h2 id="place-map-heading">${esc(config.title)}</h2>
     <div class="guide-place-layout">
-      <figure><div class="guide-place-terrain"><img src="../guide-terrain/${esc(map.id)}.webp" width="1200" height="${height}" alt="${esc(config.terrainAlt??(id==='mesa-verde'?'Modern shaded relief of Mesa Verde':'Modern shaded relief of the Hovenweep area'))}" fetchpriority="high">${markers.join('')}<span class="guide-place-north" aria-label="North">↑ N</span><span class="guide-place-scale" style="--scale-width:${(scale.pixels/12).toFixed(2)}%" aria-label="Approximate scale ${esc(scale.label)}">${esc(scale.label)}</span></div>
-      <figcaption>${esc(config.caption)} <a href="../guide-terrain/sources.json">Terrain sources</a>.</figcaption></figure>
+      <figure><div class="guide-place-terrain"><img src="../guide-terrain/${esc(map.id)}.webp" width="1200" height="${height}" alt="${esc(config.terrainAlt??(id==='mesa-verde'?'Modern shaded relief of Mesa Verde':'Modern shaded relief of the Hovenweep area'))}" fetchpriority="high">${plan}${markers.join('')}<span class="guide-place-north" aria-label="North">↑ N</span><span class="guide-place-scale" style="--scale-width:${(scale.pixels/12).toFixed(2)}%" aria-label="Approximate scale ${esc(scale.label)}">${esc(scale.label)}</span></div>
+      <figcaption>${esc(config.caption)} <a href="../guide-terrain/sources.json">Terrain sources</a>.${planCredit}</figcaption></figure>
       <nav class="guide-place-key" aria-label="Places and maps"><h3>Places</h3>${groups}<h3>Maps and views</h3><ul class="guide-place-extra">${links}</ul></nav>
     </div>
   </section>`;

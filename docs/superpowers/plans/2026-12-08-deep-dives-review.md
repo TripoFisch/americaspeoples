@@ -4,7 +4,7 @@ Review the published catalogue one guide at a time. Cahokia comes first and Mach
 
 ## Before the next guide release
 
-- [ ] Publish the self-host bundle for the deployed v0.43.8 commit. Follow the live Downloads link and verify that the ZIP is public and matches its SHA-256.
+- [x] Published the v0.43.8 self-host bundle. The live Downloads link resolves to the release, and the published ZIP matches its SHA-256.
 
 ## For each guide
 
@@ -26,7 +26,7 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 
 ## Next guides
 
-- [ ] [Cahokia and the American Bottom](../../../sites/cahokia.html)
+- [x] [Cahokia and the American Bottom](../../../sites/cahokia.html) · live in v0.43.9
 - [ ] [Machu Picchu and the Inca heartland](../../../sites/machu-picchu.html)
 - [ ] [Mississippian cultures and networks](../../../sites/mississippian-cultures.html)
 - [ ] [Poverty Point](../../../sites/poverty-point.html)

@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.10 — December 8, 2026
+
+Adds a clickable opening map and clearer chapters on architecture, water and dating at Machu Picchu.
+
 ## 0.43.9 — December 8, 2026
 
 Adds a clickable opening map, direct visitor and lidar map links, and shorter source-checked chapters to Cahokia.
