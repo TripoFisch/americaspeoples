@@ -8555,13 +8555,13 @@
     {
       "id": "cortez-area",
       "title": "Communities around Cortez",
-      "intro": "Use modern Cortez as an orientation to the Great Sage Plain and nearby Dolores communities. Every ancient observation stays attached to its own named place.",
+      "intro": "Use present-day Cortez to find six ancestral Pueblo places across the Great Sage Plain, Dolores and Sand Canyon. Compare a four-room household with a Chaco-style great house, a great kiva and later canyon villages.",
       "sections": [
         {
-          "heading": "A grouping for orientation",
+          "heading": "Across the Great Sage Plain",
           "paragraphs": [
             {
-              "text": "Lowry, Escalante, Dominguez, Sand Canyon, Castle Rock, and Saddlehorn reveal different forms of residence and gathering around the Great Sage Plain and Dolores area. Their histories range from small households to large villages and communal buildings.",
+              "text": "Lowry Pueblo stands on the open plateau north of McElmo Canyon. BLM dates its first construction to about 1060 CE and adds the Great Kiva and painted Kiva B during 1085–1170 CE. The village grew from a handful of rooms to about 40 by the time families moved away.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf",
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Escal-Dom-Pueblos-brochure.pdf",
@@ -8572,10 +8572,10 @@
           "rows": []
         },
         {
-          "heading": "Households and Chaco-related architecture",
+          "heading": "Two neighbors near Dolores",
           "paragraphs": [
             {
-              "text": "Lowry combines several construction episodes and a large gathering space. Escalante’s planned architecture has Chaco comparisons, while Dominguez provides a nearby household contrast. Local pottery at Escalante complicates a simple equation of architectural similarity with wholesale immigration or outside control.",
+              "text": "At Dominguez, four small rooms face a kiva. On the hill above, Escalante has larger rooms and a planned layout around a kiva, with masonry comparable to Chaco Canyon. Local pottery shows a connection to ceramic traditions in the area.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf",
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Escal-Dom-Pueblos-brochure.pdf"
@@ -8585,18 +8585,18 @@
           "rows": [
             {
               "name": "Dominguez",
-              "dates": "1123 construction",
+              "dates": "About 1123 CE",
               "architecture": "A small household with an earth kiva, now backfilled.",
-              "limits": "Construction date is not the complete occupation span.",
+              "limits": "Tree-ring evidence dates construction. The household’s full duration is uncertain.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Escal-Dom-Pueblos-brochure.pdf"
               ]
             },
             {
               "name": "Escalante",
-              "dates": "1129 initial construction; later use about 1150 and 1200",
+              "dates": "About 1129 CE, with later use around 1150 and 1200",
               "architecture": "Planned rooms and kiva, followed by limited reuse.",
-              "limits": "Museum-ground sites near Dolores, outside the main monument tracts.",
+              "limits": "The later dates mark episodes of reuse.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Escal-Dom-Pueblos-brochure.pdf"
               ]
@@ -8604,10 +8604,10 @@
           ]
         },
         {
-          "heading": "Thirteenth-century settlement choices",
+          "heading": "Three settlements along Sand Canyon",
           "paragraphs": [
             {
-              "text": "Large villages and smaller dwelling groups coexisted at Sand Canyon, Castle Rock, and Saddlehorn. Their differing plans and settings show varied settlement choices. Pottery and reused timbers help establish their histories, although they do not provide exact construction dates for every building.",
+              "text": "Crow Canyon dates the start of construction at Sand Canyon Pueblo to the late 1240s or early 1250s. It interprets earlier timbers in the village as wood reused from nearby farmsteads. Farther downstream, Castle Rock wrapped around a sandstone butte. At Saddlehorn, the older roof timbers and later pottery may likewise reflect reuse.",
               "sources": [
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
                 "https://crowcanyon.org/projects/castle-rock-pueblo/",
@@ -8618,10 +8618,10 @@
           "rows": []
         },
         {
-          "heading": "Continuing into the regional story",
+          "heading": "Movement and continuing homelands",
           "paragraphs": [
             {
-              "text": "The region’s history includes violence at particular settlements, wider population movement, and continuing Pueblo relationships with ancestral places. Later Diné and Ute histories add distinct experiences of community life, colonial coercion, and return.",
+              "text": "An attack ended life at Castle Rock around 1285. Pueblo peoples retain relationships with ancestral places across the region. Later histories include the forced removal and return of Diné people and the loss of Ute lands under nineteenth-century agreements and allotment. The Southern Ute Indian Tribe records how Weenuchiu families moved west to what is now Towaoc.",
               "sources": [
                 "https://www.nps.gov/subjects/swscience/ancestral-puebloan.htm",
                 "https://americanindian.si.edu/nk360/navajo/long-walk/long-walk.cshtml",
@@ -8664,6 +8664,10 @@
         {
           "url": "https://www.southernute-nsn.gov/history/",
           "title": "Southern Ute Indian Tribe: History"
+        },
+        {
+          "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/179044",
+          "title": "U.S. Geological Survey — Cortez geographic reference"
         }
       ]
     },

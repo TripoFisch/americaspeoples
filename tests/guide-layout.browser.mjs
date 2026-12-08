@@ -356,6 +356,14 @@ try {
   await page.waitForURL(/#section-4$/);
   assert.match(await page.locator("#section-4").textContent(), /800–350 BCE/);
 
+  await page.goto(url + "sites/cortez-area.html");
+  const cortezMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await cortezMap.boundingBox()).y < 500);
+  assert.equal(await cortezMap.getByRole("link").count(), 7);
+  await cortezMap.getByRole("link", { name: "Dominguez Pueblo" }).click();
+  await page.waitForURL(/#place-dominguez$/);
+  assert.match(await page.locator("#place-dominguez").textContent(), /1123/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

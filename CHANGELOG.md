@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.36 — December 8, 2026
+
+Maps the Great Sage Plain, Dolores and Sand Canyon pueblos near Cortez and clarifies the tree-ring and pottery evidence.
+
 ## 0.43.35 — December 8, 2026
 
 Adds a Chavin plaza and gallery map and clarifies the competing architectural, ceramic and deposit dates.

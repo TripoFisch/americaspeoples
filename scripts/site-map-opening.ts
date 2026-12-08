@@ -527,6 +527,31 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://www.apiai.org/tribes/niko-lski/',label:'Nikolski community history ↗'},
     ],
   },
+  'cortez-area': {
+    title: 'Pueblos across the Great Sage Plain and Dolores',
+    terrainAlt: 'Relief map from Lowry Pueblo on the Great Sage Plain north of McElmo Canyon to the pueblos near Dolores, with present-day Cortez marked',
+    caption: 'Lowry lies northwest of today’s Cortez. The Sand Canyon communities follow the canyon toward McElmo Creek, while Escalante and Dominguez sit close together near Dolores.',
+    groups: [
+      {heading:'Great Sage Plain and Dolores',tone:'green',places:[
+        {id:'lowry',name:'Lowry Pueblo',record:'g20-canm-lowry-first-build',href:'lowry.html'},
+        {id:'escalante',name:'Escalante Pueblo',record:'g20-canm-escalante-first',section:1,row:'Escalante',offset:[22,-12]},
+        {id:'dominguez',name:'Dominguez Pueblo',record:'g20-canm-dominguez-build',section:1,row:'Dominguez',offset:[-22,12]},
+      ]},
+      {heading:'Sand Canyon',tone:'rust',places:[
+        {id:'sand-canyon',name:'Sand Canyon Pueblo',record:'hovenweep-sand-canyon-pueblo',href:'sand-canyon.html'},
+        {id:'saddlehorn',name:'Saddlehorn Pueblo',record:'g20-canm-saddlehorn-households',section:2,row:null,offset:[20,-12]},
+        {id:'castle-rock',name:'Castle Rock Pueblo',record:'g20-canm-castle-rock-village',href:'castle-rock.html',offset:[-20,10]},
+      ]},
+      {heading:'Modern reference',tone:'blue',places:[
+        {id:'cortez',name:'Cortez',coordinates:[-108.5859265,37.3488827],section:0,row:null},
+      ]},
+    ],
+    links: [
+      {href:'https://www.blm.gov/sites/default/files/docs/2025-04/Escal-Dom-Pueblos-brochure.pdf#page=2',label:'BLM’s Escalante and Dominguez plans ↗'},
+      {href:'https://www.blm.gov/sites/blm.gov/files/blm_co_canm_SandCanyon_RockCreekNewspaper2020.pdf#page=3',label:'BLM’s Sand Canyon trail map ↗'},
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+    ],
+  },
 };
 
 export function siteMapOpening(
