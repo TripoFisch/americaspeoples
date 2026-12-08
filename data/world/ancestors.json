@@ -599,6 +599,7 @@
   "evidence": [
     {
       "id": "family-graecopithecus",
+      "claimStatus": "contested-hominin-candidate",
       "title": "Pyrgos Vassilissis & Azmaka: Graecopithecus",
       "taxonIds": [
         "graecopithecus-freybergi"

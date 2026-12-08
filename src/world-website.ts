@@ -1,3 +1,4 @@
+import { mobileRegionPicker } from "./region-picker";
 import {consensusResearch} from './research-provenance';
 import {worldRegions,type WorldSummary,type RegionSummary} from './world-model';
 
@@ -148,7 +149,7 @@ function renderLandingPage(summary:WorldSummary):string{
 
  const fallback=`<p>Spin the world globe or choose a regional atlas on either side to open its full timeline map.</p><div class="fallback-regions">${summary.regions.map(fallbackRegionCard).join('')}</div><p style="margin-top:10px;font-size:13px"><a href="${app}/#dives">Browse all ${count(summary.guides)}+ Deep Dives →</a> · <a href="${app}/#origins">Human Family Tree map →</a> · <a href="${app}/#dives/origin-stories">Origin Stories →</a> · <a href="${app}/#physical">Climate &amp; hazards →</a></p>`;
 
- return `<!doctype html><html lang="en"><head>${sharedHead}<meta name="description" content="The Spread of Peoples (Alaska Blackfish) is a literature-grounded, interactive historical atlas of the Americas, Australia &amp; Pacific, Africa, Europe, and Asia. Spin the globe and open a regional movie or deep dive. Ordinary maps end in 1900 CE."><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta property="og:type" content="website"><meta property="og:title" content="The Spread of Peoples — Alaska Blackfish | TripoFisch"><meta property="og:description" content="Spin the world globe and open any regional atlas: Americas, Australia &amp; Pacific, Africa, Europe, or Asia. ${count(summary.records)} canonical evidence records across ${count(summary.references)} unique references."><meta property="og:url" content="https://tripofisch.com${base}"><meta property="og:image" content="https://tripofisch.com/assets/americaspeoples-zoomed-out-overview.png"><title>The Spread of Peoples · Alaska Blackfish | TripoFisch</title><link rel="canonical" href="https://tripofisch.com${base}"><link rel="stylesheet" href="./world-site.css">${pageStyles}<script type="application/ld+json">${jsonLd}</script></head><body>${siteHeader}<main id="main"><a class="back" href="https://tripofisch.com/">← TripoFisch</a>
+ return `<!doctype html><html lang="en"><head>${sharedHead}<meta name="description" content="The Spread of Peoples (Alaska Blackfish) is a literature-grounded, interactive historical atlas of the Americas, Australia &amp; Pacific, Africa, Europe, and Asia. Spin the globe and open a regional movie or deep dive. Ordinary maps end in 1900 CE."><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta property="og:type" content="website"><meta property="og:title" content="The Spread of Peoples — Alaska Blackfish | TripoFisch"><meta property="og:description" content="Spin the world globe and open any regional atlas: Americas, Australia &amp; Pacific, Africa, Europe, or Asia. ${count(summary.records)} canonical evidence records across ${count(summary.references)} unique references."><meta property="og:url" content="https://tripofisch.com${base}"><meta property="og:image" content="https://tripofisch.com/assets/americaspeoples-zoomed-out-overview.png"><title>The Spread of Peoples · Alaska Blackfish | TripoFisch</title><link rel="canonical" href="https://tripofisch.com${base}"><link rel="stylesheet" href="./world-site.css?v=${esc(summary.version)}">${pageStyles}<script type="application/ld+json">${jsonLd}</script></head><body>${siteHeader}<main id="main"><a class="back" href="https://tripofisch.com/">← TripoFisch</a>
 
 <section class="ap-entry">
  <img class="ap-entry-logo" src="https://tripofisch.com/assets/alaska-blackfish-logo.jpg" alt="Alaska Blackfish logo — a fish carrying a pack across an icy landscape" width="84" height="84">
@@ -158,6 +159,7 @@ function renderLandingPage(summary:WorldSummary):string{
   <p class="ap-entry-sub">Interactive Archaeological &amp; Historical Atlas</p>
   <p class="ap-entry-lede">An open-access atlas of archaeological, genomic, linguistic, environmental, and archival evidence across the <strong>Americas</strong>, <strong>Australia &amp; Pacific</strong>, <strong>Africa</strong>, <strong>Europe</strong>, and <strong>Asia</strong>. Spin the globe below and pick a region to open its timeline movie and interactive map. Ordinary maps end in 1900 CE; the separate Hawaiʻi statehood story continues through 1959.</p>
   <a class="ap-btn-primary" href="${app}/#origins">Play the world movie</a>
+  ${mobileRegionPicker(summary.regions, id => app + "/" + (id === "americas" ? "#movie" : "#atlas/" + id))}
  </div>
 </section>
 
@@ -228,7 +230,7 @@ function renderLandingPage(summary:WorldSummary):string{
   <a href="https://tripofisch.com/fish/alaska-blackfish/">About the Alaska Blackfish →</a>
  </nav>
 </section>
-</main>${siteFooter}<script src="./world-site.js" defer></script></body></html>
+</main>${siteFooter}<script src="./world-site.js?v=${esc(summary.version)}" defer></script></body></html>
 `;
 }
 

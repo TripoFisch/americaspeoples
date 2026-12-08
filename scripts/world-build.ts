@@ -27,6 +27,7 @@ interface SummaryInput {
   guides: readonly Guide[];
 }
 interface Observation {
+  contestedHominin?: boolean;
   key: string;
   title: string;
   regions: WorldRegion[];
@@ -108,7 +109,7 @@ function formatEarliestLabel(obs: Observation & { start: number }): string {
     title = `${title} (contested)`;
   }
 
-  return `Earliest mapped evidence: ${date} · ${title}`;
+  return `Earliest mapped evidence: ${date} · ${title}${obs.contestedHominin ? " · Contested hominin candidate" : ""}`;
 }
 
 export function createWorldSummary(input: SummaryInput): WorldSummary {
@@ -174,6 +175,7 @@ export function createWorldSummary(input: SummaryInput): WorldSummary {
   for (const e of input.world.evidence)
     observations.push({
       key: e.canonicalRecordId ?? "foundation:" + e.id,
+      contestedHominin: e.claimStatus === "contested-hominin-candidate",
       title: e.title,
       regions: e.regionIds,
       start: e.start,

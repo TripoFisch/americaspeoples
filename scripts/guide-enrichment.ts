@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 export type GuideSource = { url: string; title: string };
 export type Reading = GuideSource & { kind: string; language?: string; note?: string; checkedAt?: string };
 export type Enrichment = { pages: { id: string; heading: string; narrative: { text: string; sources: string[] }[]; reading: Reading[]; citationTitles?: Record<string,string> }[] };
-export type GuideMedia = { images: { id: string; role?: 'site-plan'; file: string; title: string; creator: string; creatorUrl?: string; sourcePage: string; sourceUrl: string; license: string; licenseUrl: string; licenseEvidence: string; checkedAt: string; changes: string; guideIds: string[]; alt: string; caption: string; width: number; height: number; bytes: number; sha256: string; projectLicenseApplies: boolean }[] };
+export type GuideMedia = { images: { id: string; role?: 'site-plan' | 'model-preview'; file: string; title: string; creator: string; creatorUrl?: string; sourcePage: string; sourceUrl: string; license: string; licenseUrl: string; licenseEvidence: string; checkedAt: string; changes: string; guideIds: string[]; alt: string; caption: string; width: number; height: number; bytes: number; sha256: string; projectLicenseApplies: boolean }[] };
 export const htmlEscape = (value: unknown): string => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]!));
 export function safeSourceURL(value: string): string {
   const url = new URL(value);
@@ -33,7 +33,7 @@ export function guideImageCaptionHTML(image: GuideImage): string {
 
 export function guideNarrativeHTML(id: string, enrichment: Enrichment, media: GuideMedia): string {
   const page = enrichment.pages.find(page => page.id === id);
-  const images = media.images.filter(image => image.role !== 'site-plan' && image.guideIds.includes(id));
+  const images = media.images.filter(image => !image.role && image.guideIds.includes(id));
   if (!page && !images.length) return '';
   const prose = page ? `<div class="reading-prose">${page.narrative.map(p => `<p>${htmlEscape(p.text)}</p><p class="narrative-citations">Evidence: ${p.sources.map((url,index) => `<a href="${safeSourceURL(url)}" title="${htmlEscape(page.citationTitles?.[url] ?? url)}" aria-label="${htmlEscape(page.citationTitles?.[url] ?? url)}">${htmlEscape(sourceName(url))} [${index+1}] ↗</a>`).join(' · ')}</p>`).join('')}</div>` : '';
   const figures = images.map(image => `<figure class="guide-photo"><a href="${safeSourceURL(image.sourcePage)}">${guideImageHTML(image)}</a>${guideImageCaptionHTML(image)}</figure>`).join('');

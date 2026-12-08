@@ -1362,3 +1362,29 @@ button.primary:hover {
   color: var(--slate-600);
   margin-top: 1px;
 }
+
+.explore-start {
+  margin-block: .35rem .6rem;
+  border-bottom: 1px solid #627179;
+  padding: .25rem 0 .55rem;
+}
+.explore-start[hidden] { display: none; }
+.explore-quick-filters, .explore-start-points {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .65rem;
+}
+.explore-quick-filters label { display: inline-flex; align-items: center; gap: .35rem; max-width: 100%; }
+.explore-quick-filters input { min-width: 0; width: min(13rem, 60vw); }
+.explore-quick-filters :is(input, select, button) { min-height: 2.5rem; }
+.explore-start-points { margin-top: .45rem; }
+.explore-start-points a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: .25rem .55rem;
+  border: 1px solid #85958d;
+  border-radius: .35rem;
+}
+#explore-date-preview { font-size: .85rem; }

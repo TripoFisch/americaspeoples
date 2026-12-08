@@ -1051,6 +1051,58 @@
       "bytes": 144055,
       "sha256": "e54498b4002c2792a6006c6a0f6db8bf75a9aaa6662b99d5e0154c85219ef0cd",
       "projectLicenseApplies": false
+    },
+    {
+      "id": "tulum-coastal-ruins",
+      "title": "Beach and ruins at Tulum",
+      "creator": "FeldBum",
+      "creatorUrl": "https://commons.wikimedia.org/wiki/User:FeldBum",
+      "license": "CC BY-SA 4.0",
+      "height": 540,
+      "alt": "The present-day beach and coastal ruins at Tulum, looking north.",
+      "caption": "Present-day photograph of the beach and ruins at Tulum.",
+      "role": "model-preview",
+      "file": "tulum-coastal-ruins.jpg",
+      "width": 960,
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Beach_and_Ruins_at_Tulum.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Beach_and_Ruins_at_Tulum.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Beach_and_Ruins_at_Tulum.jpg/960px-Beach_and_Ruins_at_Tulum.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page names FeldBum and states CC BY-SA 4.0.",
+      "checkedAt": "2026-12-07",
+      "changes": "Wikimedia 960 px preview. No local edits.",
+      "guideIds": [
+        "maya-centers"
+      ],
+      "bytes": 160931,
+      "sha256": "bddf85f295559dd66c156a6ed0edf219e02c7e044c47d9c0813920153af8861f",
+      "projectLicenseApplies": false
+    },
+    {
+      "id": "tulum-aerial-ruins",
+      "title": "Aerial view of the ruins at Tulum",
+      "creator": "Dronepicr",
+      "creatorUrl": "https://commons.wikimedia.org/wiki/User:Dronepicr",
+      "license": "CC BY 3.0",
+      "height": 539,
+      "alt": "Aerial view of Tulum’s coastal archaeological site.",
+      "caption": "Aerial photograph of the present-day archaeological site at Tulum.",
+      "role": "model-preview",
+      "file": "tulum-aerial-ruins.jpg",
+      "width": 960,
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tulum_Maya-10.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Tulum_Maya-10.jpg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Tulum_Maya-10.jpg/960px-Tulum_Maya-10.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "licenseEvidence": "The Commons file page names Dronepicr and states CC BY 3.0.",
+      "checkedAt": "2026-12-07",
+      "changes": "Wikimedia 960 px preview. No local edits.",
+      "guideIds": [
+        "maya-centers"
+      ],
+      "bytes": 211061,
+      "sha256": "911d6a3e3b9046bac4e0bb6078bf0af515fc69df408041ecae8407ea09a30843",
+      "projectLicenseApplies": false
     }
   ]
 }

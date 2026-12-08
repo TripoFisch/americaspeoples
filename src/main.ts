@@ -32,6 +32,7 @@ import {voyageGuideLinksHTML} from './world-guides';
 import { stories } from "./stories";
 import { isAmericasRecord, isPacificRecord, pacificStoryIds, storiesForAtlasRegion } from "./region-partition";
 import { sampleStory, sceneStartMs, storyDurationMs, storyElapsedAtYear } from "./story-player";
+import { exploreRegions, readExploreRegion, readExploreFrame, recordInExploreRegion, type ExploreRegion } from "./explore-start";
 import { exploreRecords, exploreCategory, exploreCategories, type ExploreCategory } from "./explore";
 import { adaptWorldDataForExplore, adaptEuropeDataForExplore, exploreSourceMeta, filterByDateRange } from "./explore-world";
 import { version as appVersion } from "../package.json";
@@ -124,6 +125,7 @@ let storyId='free', storyElapsed=0, storySceneIndex=-1, storyRate=1;
 let pendingStoryYear:number|null=null;
 let movieClock=year;
 let openingPlayback=['#map','#movie','#atlas/pacific'].includes(location.hash);
+let exploreRegion: ExploreRegion = 'all';
 let placeQuery='', placeCategory:ExploreCategory='all', explorePeriod:'all'|'current'='all';
 let selectionCandidates:DisplayRecord[]=[];
 let pendingLocation:DisplayRecord|null=null;
@@ -257,6 +259,15 @@ function ensureExploreCatalogs() {
   );
   return exploreCatalogsPromise;
 }
+function focusExploreRegion() {
+  const region = exploreRegions.find(item => item.id === exploreRegion);
+  if (region) {
+    map.setGlobe(false, false);
+    map.focusRegion(region.center, region.zoom, "world");
+  } else {
+    map.overview("world");
+  }
+}
 function syncExploreWrecksUI() {
   const active = hideExploreWrecks && placeCategory !== "wrecks";
   const btn = document.querySelector<HTMLButtonElement>("#explore-hide-wrecks-btn");
@@ -288,6 +299,8 @@ function syncExploreTimelineUI(visibleCount?: number) {
   maxInput.setAttribute("aria-valuetext", hiText);
   if (minLabel) minLabel.textContent = loText;
   if (maxLabel) maxLabel.textContent = hiText;
+  const quickDate = document.querySelector("#explore-date-preview");
+  if (quickDate) quickDate.textContent = lo === hi ? loText : loText + " – " + hiText;
   if (fill) {
     fill.style.left = `${(pMin * 100).toFixed(2)}%`;
     fill.style.width = `${Math.max(0.5, (pMax - pMin) * 100).toFixed(2)}%`;
@@ -574,10 +587,23 @@ function mountAtlasControls(){
     const record=currentVisible.find(r=>r.id===id);if(record){map.setHighlighted([record.id]);selectEvidence([record]);}
   });
   $<HTMLInputElement>('#place-search').value=placeQuery;
+  const regionSelect = $<HTMLSelectElement>('#explore-region');
+  regionSelect.value = exploreRegion;
+  regionSelect.onchange = () => {
+    exploreRegion = readExploreRegion(regionSelect.value);
+    renderMapData();
+    focusExploreRegion();
+  };
+  $('#explore-edit-dates').addEventListener('click', () => $('#explore-range-min').focus());
+  main.querySelectorAll<HTMLAnchorElement>('.explore-start-points a').forEach(link => link.addEventListener('click', event => {
+    if (location.href !== link.href) return;
+    event.preventDefault();
+    void route();
+  }));
   $<HTMLSelectElement>('#explore-category').value=placeCategory;
   $<HTMLSelectElement>('#explore-period').value=explorePeriod;
   syncExploreWrecksUI();
-  $('#place-search').addEventListener('input',e=>{placeQuery=(e.target as HTMLInputElement).value;renderVisible();});
+  $('#place-search').addEventListener('input',e=>{placeQuery=(e.target as HTMLInputElement).value;if(atlasMode==='explore')mapNavigation?.showFacts();renderVisible();});
   $('#explore-category').addEventListener('change',e=>{placeCategory=(e.target as HTMLSelectElement).value as ExploreCategory;if(placeCategory==='wrecks')hideExploreWrecks=false;syncExploreWrecksUI();renderMapData();});
   $('#explore-hide-wrecks').addEventListener('change',e=>{hideExploreWrecks=(e.target as HTMLInputElement).checked;if(hideExploreWrecks&&placeCategory==='wrecks'){placeCategory='all';$<HTMLSelectElement>('#explore-category').value='all';}syncExploreWrecksUI();renderMapData();});
   $('#explore-period').addEventListener('change',e=>{explorePeriod=(e.target as HTMLSelectElement).value as 'all'|'current';$('.timeline').hidden=atlasMode==='explore';syncTransport();syncExploreTimelineUI();renderMapData();});
@@ -813,7 +839,7 @@ function mapPage() {
   $("#map-host").append(map.element);
   $('#layer-options .layer-disclosure').append(map.densityOptions);
   map.onResetView = () => {
-    if (atlasMode === 'explore') map.overview('world');
+    if (atlasMode === 'explore') focusExploreRegion();
     else if (atlasMode === 'movie' && activeAtlasRegion === 'pacific') focusActiveAtlasOverview();
     else map.overview('americas');
   };
@@ -968,6 +994,8 @@ function renderMapData() {
   map.context.options={boundaries:showBoundaries,rails:showRails,voyages:showVoyages,voyageId,voyageDate:voyageId?voyageClock:movieClock};
   requestIce(atlasMode === "movie" && showIce ? year : -1000000, iceScenario);
   let candidates=mapRows();
+  const region = exploreRegion;
+  if (atlasMode === "explore" && region !== "all") candidates = candidates.filter(record => recordInExploreRegion(record, region));
   if(atlasMode==='movie'||explorePeriod==='current')candidates=availableVoyageRecords(candidates,atlasAssets.voyages,voyageId?voyageClock:movieClock);
   if(atlasMode==='explore'&&hideExploreWrecks&&placeCategory!=='wrecks')candidates=candidates.filter(r=>exploreCategory(r)!=='wrecks');
   if(atlasMode==='explore'&&placeCategory!=='all')candidates=candidates.filter(r=>exploreCategory(r)===placeCategory);
@@ -1293,7 +1321,10 @@ async function route() {
       const targetRegion:'americas'|'pacific'=hash==='#atlas/pacific'?'pacific':'americas';
       const regionChanged=nextMode==='movie'&&targetRegion!==activeAtlasRegion;
       const targetKey:'americas'|'pacific'|'explore'=nextMode==='explore'?'explore':targetRegion;
-      const restored = consumeAtlasReturnContext(hash);
+      const requestedExploreFrame = nextMode === 'explore' ? readExploreFrame(hashParams) : null;
+      const explicitExploreRegion = nextMode === 'explore' && Boolean(hashParams?.has("region"));
+      const returnContext = consumeAtlasReturnContext(hash);
+      const restored = requestedExploreFrame || explicitExploreRegion ? undefined : returnContext;
       if (restored) {
         openingPlayback = false;
         activeAtlasRegion = targetRegion;
@@ -1301,6 +1332,9 @@ async function route() {
       }
       if(nextMode!==atlasMode||regionChanged){placeQuery='';placeCategory='all';}
       if(nextMode==='explore'){
+        if (hashParams?.has("region") || atlasMode !== "explore" || exploreRangeFromUrl) {
+          exploreRegion = readExploreRegion(hashParams?.get("region") ?? null);
+        }
         if(hashParams){
           const qParam=hashParams.get('q');
           const catParam=hashParams.get('category') as ExploreCategory|null;
@@ -1310,6 +1344,7 @@ async function route() {
           if(qParam!==null)placeQuery=qParam;
           if(catParam&&catParam in exploreCategories)placeCategory=catParam;
           if(fromParam!==null||toParam!==null){
+            explorePeriod="all";
             const rawFrom=fromParam!==null?Number(fromParam):EXPLORE_FULL_MIN;
             const rawTo=toParam!==null?Number(toParam):END_YEAR;
             const clamp=(n:number)=>Math.round(Math.max(EXPLORE_FULL_MIN,Math.min(END_YEAR,n)));
@@ -1354,7 +1389,7 @@ async function route() {
         selected=savedRegionSelection[targetKey]?.slice()??[];
         bounds(true);setYear(savedRegionYears[activeAtlasRegion].year,false);movieClock=savedRegionYears[activeAtlasRegion].clock;
       }else if(nextMode==='explore'){
-        selected=savedRegionSelection.explore?.slice()??[];
+        selected=requestedExploreFrame || explicitExploreRegion ? [] : (savedRegionSelection.explore?.slice() ?? []);
       }
       document.body.classList.toggle("exploring", atlasMode === "explore");
       $(".timeline").hidden = !mapRoute || atlasMode === "explore";
@@ -1380,10 +1415,20 @@ async function route() {
         renderMapData();
         if(selected.length){openDetails();renderSelectionChoices();renderVisible();}
       }
+      else if (requestedExploreFrame || explicitExploreRegion) {
+        topicOriginCamera = undefined;
+        if (requestedExploreFrame) {
+          map.setGlobe(false, false);
+          map.focusRegion(requestedExploreFrame.center, requestedExploreFrame.zoom, "world");
+        } else {
+          focusExploreRegion();
+        }
+      }
       else if(topicOriginCamera){map.restoreCamera(topicOriginCamera);topicOriginCamera=undefined;}
       else if(pendingLocation){const record=pendingLocation;pendingLocation=null;map.focus(record);if(mountedMap){openDetails();renderSelectionChoices();renderVisible();}}
       else if(atlasMode==='explore'){
-        if(savedRegionCameras.explore)map.restoreCamera(savedRegionCameras.explore);
+        if (exploreRegion !== "all") focusExploreRegion();
+        else if(savedRegionCameras.explore)map.restoreCamera(savedRegionCameras.explore);
         else map.overview('world');
       }
       else if(regionChanged&&savedRegionCameras[targetKey]){map.restoreCamera(savedRegionCameras[targetKey]!);framedRegion=activeAtlasRegion;}

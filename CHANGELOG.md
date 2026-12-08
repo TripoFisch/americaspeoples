@@ -2,6 +2,13 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.3 — December 7, 2026
+
+- Adds a compact region picker for phone screens.
+- Labels Graecopithecus as a contested hominin candidate on the European card and the opening world movie frame.
+- Adds regional and dated Explore starting points, with date and map position carried over from the world movie.
+- Replaces the Tulum model previews with credited coastal and aerial photographs of Tulum.
+
 ## 0.43.2 — December 7, 2026
 
 Uses the same published Chiquihuite Cave locator in the world catalogue and the canonical evidence record.

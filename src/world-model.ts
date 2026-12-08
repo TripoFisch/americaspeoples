@@ -32,7 +32,10 @@ interface DatedWorldItem {
   limits: string;
   sourceIds: string[];
 }
+export const CONTESTED_HOMININ_LABEL = "Contested hominin candidate";
+
 export interface WorldEvidence extends DatedWorldItem {
+  claimStatus?: "contested-hominin-candidate";
   canonicalRecordId?: string;
   kind: "fossil" | "archaeology" | "genetics" | "movement" | "historical";
   dateBasis: string;
@@ -256,6 +259,7 @@ export function validateWorldData(input: unknown): WorldData {
     if (
       !point(e.coordinates) ||
       !nonempty(e.dateBasis) ||
+      (e.claimStatus !== undefined && (e.claimStatus !== "contested-hominin-candidate" || e.kind !== "fossil")) ||
       !["fossil", "archaeology", "genetics", "movement", "historical"].includes(
         e.kind,
       ) ||

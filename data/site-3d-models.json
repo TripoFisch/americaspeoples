@@ -1067,9 +1067,9 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "tikal-temple-two",
-        "alt": "Maya limestone temple architecture reference photograph.",
-        "summary": "Static Maya architecture photograph shown initially so no 3D mesh bytes download until requested. Select Load interactive 3D model to explore Tulum (Zama)'s coastal cliffs and toggle live between As It Is (2026) and Reconstructed (~1450 CE).",
+        "mediaId": "tulum-coastal-ruins",
+        "alt": "Present-day reference photograph of the ruins at Tulum.",
+        "summary": "The present-day coastal view shows the location covered by both model layers. Select Load interactive 3D model to explore Tulum (Zama)'s coastal cliffs and toggle live between As It Is (2026) and Reconstructed (~1450 CE).",
         "spatialNotes": "Switch to Reconstructed (~1450 CE) to restore Postclassic cream-white lime stucco, cinnabar-red and Maya-blue cornice friezes, thatched colonnaded roofs, El Castillo's seaward navigation beacon, and coastal trading canoes."
       },
       "camera": {
@@ -1297,8 +1297,8 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "tikal-temple-two",
-        "alt": "Maya limestone temple architecture reference photograph.",
+        "mediaId": "tulum-coastal-ruins",
+        "alt": "Present-day reference photograph of the ruins at Tulum.",
         "summary": "Survey-derived ~1450 CE coastal precinct reconstruction aligned to Tulum's surveyed limestone ruins.",
         "spatialNotes": "Restores Postclassic East Coast Maya lime stucco, red & Maya-blue friezes, thatched roofs, beacon fires, and cove canoes."
       },
@@ -1354,9 +1354,9 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "tikal-temple-two",
-        "alt": "Maya limestone temple architecture reference photograph.",
-        "summary": "Static Maya reference photograph shown initially until the 2.76 MB textured aerial photogrammetry model of Tulum is requested.",
+        "mediaId": "tulum-aerial-ruins",
+        "alt": "Present-day reference photograph of the ruins at Tulum.",
+        "summary": "This aerial photograph shows the setting for the close-up photogrammetry model.",
         "spatialNotes": "Drag to orbit over El Castillo, the sandy cove and surf, Temple of the Frescoes, House of the Columns, and Casa de Chultún."
       },
       "camera": {

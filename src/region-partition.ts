@@ -35,7 +35,7 @@ export function coordinateRegions([lon, lat]: readonly [number, number]): Partit
   return regions;
 }
 
-function collectGeometryPoints(value: unknown, out: [number, number][]): void {
+export function collectGeometryPoints(value: unknown, out: [number, number][]): void {
   if (!Array.isArray(value)) return;
   if (typeof value[0] === 'number' && typeof value[1] === 'number') {
     out.push([value[0], value[1]]);
