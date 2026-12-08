@@ -653,6 +653,14 @@ try {
   await page.waitForURL(/#reading-4$/);
   assert.match(await page.locator("#reading-4").textContent(), /younger slope deposits/);
 
+  await page.goto(url + "sites/world-nyayanga.html");
+  const nyayangaMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await nyayangaMap.boundingBox()).y < 550);
+  assert.equal(await nyayangaMap.locator("svg a").count(), 1);
+  await page.getByRole("link", { name: "Follow the stone to its source →", exact: true }).click();
+  await page.waitForURL(/#reading-3$/);
+  assert.match(await page.locator("#reading-3").textContent(), /Oboro/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

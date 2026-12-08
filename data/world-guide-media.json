@@ -2566,17 +2566,17 @@
         "world-nyayanga"
       ],
       "file": "nyayanga.jpg",
-      "width": 1200,
-      "height": 900,
-      "sha256": "b5bdcb6a7c8730958060858c90839eda561051c9987541a5d8708d9aed67a4dc",
-      "title": "Nyayanga",
-      "alt": "This is an image with the theme \" Rites and Rituals \" from:",
-      "caption": "This is an image with the theme \" Rites and Rituals \" from:",
-      "credit": "Lebu Ayiga",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Victoria_shoreline_at_Chesbay_Beach_Resort_in_Port_Victoria_-_03.jpg",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Lake_Victoria_shoreline_at_Chesbay_Beach_Resort_in_Port_Victoria_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "width": 785,
+      "height": 510,
+      "sha256": "3d6dc8f79e7162f3765c96793df46136823745f278936d6cf39d65b7280a52b1",
+      "title": "The stone artifacts of Nyayanga",
+      "alt": "Photographs of cores, flakes and other worked stone arranged by the types of rock used. The inset shows geological units on and east of Homa Peninsula.",
+      "caption": "Cores, flakes and other artifacts arranged by the types of rock people used. The color groups link the artifacts to the geological units on the inset map. Figure 3 from Finestone et al. (2025).",
+      "credit": "Emma M. Finestone and colleagues, Science Advances",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/#F3",
+      "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e151/12356259/6ce970d19a52/sciadv.adu5838-f3.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "id": "media-namorotukunan",

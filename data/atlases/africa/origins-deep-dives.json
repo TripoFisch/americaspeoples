@@ -3241,10 +3241,10 @@
         "africa"
       ],
       "category": "places",
-      "title": "Nyayanga",
-      "description": "Early Oldowan artifacts, processed animal bones and Paranthropus teeth occur on Kenya’s Homa Peninsula.",
-      "intro": "Close to Lake Victoria, Nyayanga preserves evidence of Oldowan food processing well before 2.5 million years ago. The animal bones provide a way to ask how the implements were used, while two hominin teeth raise a separate question about who used them.",
-      "scope": "The map shows the Nyayanga research locality on Kenya’s Homa Peninsula.",
+      "title": "Nyayanga and the stone carried across Homa Peninsula",
+      "description": "Explore the early Oldowan, butchered hippopotamids and quartzite traced to a drainage about 13 km from Nyayanga, Kenya.",
+      "intro": "At Nyayanga, sharp stone flakes cut into hippopotamid carcasses and heavy tools pounded plant material. Some of the cobbles came from sources kilometers away. Two Paranthropus molars place another early hominin in the same landscape and leave the maker’s identity open.",
+      "scope": "Nyayanga on Kenya’s Homa Peninsula, with the excavation, geological age and regional sources of toolstone.",
       "map": {
         "bounds": [
           34.1,
@@ -3252,7 +3252,7 @@
           34.85,
           -0.12
         ],
-        "scope": "Approximate public research locality on a modern terrain map.",
+        "scope": "The marker locates the excavation on modern terrain. The published drainage map locates the rock samples used to trace transported stone.",
         "points": [
           {
             "id": "nyayanga",
@@ -3272,10 +3272,10 @@
       },
       "sections": [
         {
-          "heading": "Tools and food processing",
+          "heading": "What the tools did",
           "paragraphs": [
             {
-              "text": "Excavators recovered cutting flakes as well as heavy pieces used to strike or pound. Cut and percussion marks on animal remains, including hippopotamids, link sharp edges and pounding to carcass processing. Wear and experimental comparisons support additional use on plant materials.",
+              "text": "The excavation recovered flakes and the cores they were struck from, alongside heavy implements with pounding damage. Cut and impact marks on hippopotamid bones show tool-assisted carcass processing. Microscopic wear and experimental comparisons support work on both animal and plant tissue.",
               "sources": [
                 "https://pubmed.ncbi.nlm.nih.gov/36758076/"
               ]
@@ -3283,49 +3283,84 @@
           ]
         },
         {
-          "heading": "A bounded age",
+          "heading": "A geological age range",
           "paragraphs": [
             {
-              "text": "Magnetic polarity, fauna and radiometric analyses inform a range of about 3.03–2.58 million years in the published study. A best-fit age estimate of about 2.9 million years is widely used. The overlap with other early sites matters when comparing claims for the earliest Oldowan.",
+              "text": "The tool-bearing deposits date to roughly 3.04–2.58 million years ago. Magnetic polarity and fossil animals place the sequence in time alongside radiometric evidence. About 2.9 million years is a useful estimate, and the published range overlaps the ages of other early Oldowan sites.",
               "sources": [
                 "https://pubmed.ncbi.nlm.nih.gov/36758076/",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800537/",
-                "https://researchonline.ljmu.ac.uk/id/eprint/18616/1/Plummer%20et%20al.%20article%20Final%20combined.pdf"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800537/"
               ]
             }
           ]
         },
         {
-          "heading": "The teeth beside the implements",
+          "heading": "Two molars and an unknown toolmaker",
           "paragraphs": [
             {
-              "text": "Two molars are assigned to Paranthropus, representing that genus unusually early in the fossil record. They establish its presence in the area around the time of the tools. Exactly which hominin struck the flakes and processed the carcasses remains open.",
+              "text": "Two molars assigned to Paranthropus record its early presence in the Homa Peninsula. The association leaves early Homo, Paranthropus or multiple populations as possibilities for the toolmakers.",
               "sources": [
-                "https://pubmed.ncbi.nlm.nih.gov/36758076/"
+                "https://pubmed.ncbi.nlm.nih.gov/36758076/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/"
               ]
             }
           ]
         },
         {
-          "heading": "Site, age and evidence",
+          "heading": "Tracing stone about 13 km",
+          "paragraphs": [
+            {
+              "text": "Finestone and colleagues compared 401 artifacts, including 129 excavated in place, with cobbles from 11 regional deposits. Quartzite from the artifacts most closely matched samples from Oboro in the Awach Tende drainage, about 13 km away in a straight line. Suitable quartzite cobbles were absent from the local samples.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/"
+              ]
+            },
+            {
+              "text": "The researchers found cores and flakes made from imported material and inferred that people carried some cobbles to Nyayanga before working them. The chemical match identifies a likely source area. The path taken, number of trips and purpose of individual trips remain open.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Three questions the finds answer",
           "paragraphs": [],
           "columns": [
-            "Locality",
-            "Published age",
             "Evidence",
-            "What the map shows"
+            "What it shows",
+            "What remains open"
           ],
           "rows": [
             {
               "cells": [
-                "Nyayanga",
-                "About 2.9 Ma",
-                "Oldowan tools, marked animal bones, and fossils assigned to Paranthropus.",
-                "The map shows the Nyayanga research locality on Kenya’s Homa Peninsula."
+                "Marked hippopotamid bones",
+                "Sharp edges and heavy tools helped process carcasses.",
+                "How people obtained the animals."
               ],
               "sources": [
-                "https://pubmed.ncbi.nlm.nih.gov/36758076/",
-                "https://researchonline.ljmu.ac.uk/id/eprint/18616/1/Plummer%20et%20al.%20article%20Final%20combined.pdf"
+                "https://pubmed.ncbi.nlm.nih.gov/36758076/"
+              ]
+            },
+            {
+              "cells": [
+                "Quartzite cores and flakes",
+                "People brought in durable stone and worked some at the site.",
+                "The routes they used and why they made particular trips."
+              ],
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/"
+              ]
+            },
+            {
+              "cells": [
+                "Two Paranthropus molars",
+                "Paranthropus was present in the landscape.",
+                "Which hominins made or used the tools."
+              ],
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/36758076/"
               ]
             }
           ]
@@ -3343,6 +3378,10 @@
         {
           "title": "Plummer et al. · Full Nyayanga excavation study and site map (Science, 2023)",
           "url": "https://researchonline.ljmu.ac.uk/id/eprint/18616/1/Plummer%20et%20al.%20article%20Final%20combined.pdf"
+        },
+        {
+          "title": "Finestone et al. · Selective use of distant stone resources (Science Advances, 2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/"
         }
       ],
       "relatedGuideIds": [
@@ -3353,9 +3392,19 @@
       ],
       "referenceMaps": [
         {
-          "title": "Plummer et al. · Full Nyayanga excavation study and site map (Science, 2023)",
+          "title": "Homa Peninsula and the sampled drainages",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/figure/F2/",
+          "description": "Finestone and colleagues map Nyayanga, the Awach waterways and the deposits where they sampled natural cobbles."
+        },
+        {
+          "title": "Photographs of the Nyayanga artifacts",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/#F3",
+          "description": "Compare excavated and surface stone artifacts by the material from which they were made."
+        },
+        {
+          "title": "Excavation maps, marked bones and molar photographs",
           "url": "https://researchonline.ljmu.ac.uk/id/eprint/18616/1/Plummer%20et%20al.%20article%20Final%20combined.pdf",
-          "description": "The excavation report maps the Homa Peninsula setting and illustrates tools, bones and molars."
+          "description": "The original excavation paper plots the excavation and illustrates the anatomical and archaeological evidence."
         }
       ]
     },

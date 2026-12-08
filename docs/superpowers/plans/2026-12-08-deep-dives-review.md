@@ -150,7 +150,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [ ] [Kilwa Kisiwani and the Swahili Coral-Stone Towns](../../../sites/world-kilwa-kisiwani.html)
 - [ ] [Laetoli footprint trails](../../../sites/world-laetoli.html)
 - [ ] [Lalibela, Gondar & Harar Jugol](../../../sites/world-lalibela-harar-ethiopia.html)
-- [ ] [Lomekwi 3](../../../sites/world-lomekwi.html)
+- [x] [Lomekwi 3](../../../sites/world-lomekwi.html)
 - [ ] [Lower Omo, Shungura Formation](../../../sites/world-shungura.html)
 - [ ] [Mecca, the Hijaz and the Hajj Pilgrimage](../../../sites/world-mecca.html)
 - [ ] [Memphis, Giza & Ancient Thebes](../../../sites/world-pyramids-memphis-thebes.html)

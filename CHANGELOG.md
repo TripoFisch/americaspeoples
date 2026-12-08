@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.73 — December 8, 2026
+
+Expands Nyayanga with the stone-source study, published drainage map and evidence from tools, bones and molars.
+
 ## 0.43.72 — December 8, 2026
 
 Expands Lomekwi 3 with the published stratigraphic dispute, three find contexts and links to the excavation photographs.
