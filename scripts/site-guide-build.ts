@@ -204,12 +204,12 @@ export async function buildSiteGuides():Promise<void> {
     const leadMap=overviews.find(map=>map.id===guide.id)??overviews[0];
     const otherMaps=overviews.filter(map=>map!==leadMap);
     const detailedMaps=(leadMap?.html??'')+otherMaps.map(map=>`<details class="guide-more-maps"><summary>${esc(map.title)}</summary><div>${map.html}</div></details>`).join('');
-    const terrainMaps=opening?`<section id="terrain-maps"><h2>Detailed terrain maps</h2>${detailedMaps}</section>`:detailedMaps;
+    const terrainMaps=opening&&detailedMaps?`<section id="terrain-maps"><h2>Detailed terrain maps</h2>${detailedMaps}</section>`:detailedMaps;
     const geographyLabel=guide.kind==='culture'?'Culture overview':guide.kind==='route'?'Routes & conditions':'Sites & architecture';
     const priorityLinks=[
       ...(chacoRoads?[{id:'roads',label:'Chacoan roads'}]:[]),
       ...(incaRoads?[{id:'roads',label:'Qhapaq Ñan map'}]:[]),
-      ...(chronologyOpening?[{id:'mound-chronology',label:'Mound center timeline'}]:[]),
+      ...(chronologyOpening?[guide.id==='maya-culture'?{id:'maya-chronology',label:'Maya chronology'}:{id:'mound-chronology',label:'Mound center timeline'}]:[]),
       ...(opening?[{id:'place-map',label:'Place map'}]:leadMap?[{id:`site-overview-${leadMap.id}-heading`,label:chacoRoads?'Canyon terrain':'Terrain map'}]:[]),
       ...(villagePlans?[{id:'village-plans',label:'Village plans'}]:[]),
       {id:'architecture',label:geographyLabel},

@@ -2761,29 +2761,47 @@
     },
     {
       "id": "maya-culture",
-      "title": "Maya cultures: writing, ritual, and continuing communities",
-      "intro": "Maya history includes many languages, regional traditions, and political centres. Ancient monumental cities and contemporary Maya communities are connected histories, while particular practices and institutions changed over time.",
+      "title": "Maya histories through places, writing and living traditions",
+      "intro": "Maya histories span many communities and languages. Follow three archaeological examples from early public construction to the rise and breakup of later capitals, then read about writing and calendars in ancient and living Maya traditions.",
       "sections": [
         {
-          "heading": "Religion and ritual",
+          "heading": "Early public building",
           "paragraphs": [
             {
-              "text": "Ceremony linked calendars, farming, sacred places, and political authority, with substantial local variation. Smithsonian accounts describe living Yucatec offerings connected with rain and harvests and highland Guatemalan ceremonies marking sacred-calendar cycles. These contemporary practices illuminate continuing relationships with time and land; they should not be projected unchanged onto every ancient temple or dynasty. Archaeological images and inscriptions add different kinds of evidence.",
+              "text": "At Aguada Fénix in Tabasco, builders raised a roughly 1.4 km long platform with nine causeways. Radiocarbon dating places its principal construction around 1000–800 BCE. Ceibal, farther east in Guatemala, also preserves early public architecture from around 1000 BCE.",
               "sources": [
-                "https://maya.nmai.si.edu/calendar/calendar-system",
-                "https://whc.unesco.org/en/list/411/"
+                "https://www.nature.com/articles/s41586-020-2343-4",
+                "https://doi.org/10.1073/pnas.1618022114"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Languages and writing",
+          "heading": "How cities and dynasties changed",
           "paragraphs": [
             {
-              "text": "Maya is not the name of one uniform spoken language. Smithsonian describes more than thirty living Mayan languages. Ancient writing combined signs for whole words with syllabic signs; decipherment relates signs to the languages encoded in particular texts. A carved inscription can preserve royal names, events, and calendrical statements, but script affiliation does not establish the everyday speech of every resident of a city.",
+              "text": "Ceibal preserves evidence of settlement, early rulers and later political breaks. Radiocarbon dating helps follow those changes without forcing neighboring cities into the same timetable. Many southern lowland centers lost people or political power around 800–950 CE. Northern and highland communities followed different histories.",
               "sources": [
-                "https://maya.nmai.si.edu/maya",
+                "https://doi.org/10.1073/pnas.1618022114",
+                "https://maya.nmai.si.edu/maya"
+              ]
+            },
+            {
+              "text": "Mayapán flourished in northern Yucatán centuries later. A study of burials, climate and historical records found intensified conflict during drought around 1400–1450 CE. Rivalries and migration also shaped the breakup of the capital, whose former residents and political groups continued elsewhere.",
+              "sources": [
+                "https://www.nature.com/articles/s41467-022-31522-x"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Reading names, events and calendars",
+          "paragraphs": [
+            {
+              "text": "Ancient Maya writing combines signs for whole words with signs for syllables. Carved and painted texts record names, dates, events and parts of ritual life. The dates in an inscription can tie a building or object to the activities of a named ruler.",
+              "sources": [
                 "https://maya.nmai.si.edu/calendar/reading-calendar-glyphs"
               ]
             }
@@ -2791,13 +2809,13 @@
           "rows": []
         },
         {
-          "heading": "Growth, political transformation, and survival",
+          "heading": "Living Maya languages and traditions",
           "paragraphs": [
             {
-              "text": "Maya centres developed through long Preclassic and Classic histories. During the late first millennium, many southern lowland dynasties and cities lost population or political power, while other regions followed different trajectories. Archaeologist Jeremy Sabloff emphasizes political fragmentation and population movement rather than the disappearance of Maya people. Northern centres and highland communities continued, followed by profound colonial disruptions and continuing Maya histories into the present.",
+              "text": "More than thirty Mayan languages are spoken today. The Smithsonian’s Living Maya Time project records Maya voices on their own traditions. Examples include the K’iche’ Maya New Year ceremony in Guatemala and Yucatec rain petitions in Mexico.",
               "sources": [
-                "https://noma.org/qa-jeremy-sobloff-to-speak-about-the-evolution-of-the-maya-empire/",
-                "https://maya.nmai.si.edu/maya"
+                "https://maya.nmai.si.edu/maya",
+                "https://maya.nmai.si.edu/corn-and-maya-time/corn-and-calendar-traditions"
               ]
             }
           ],
@@ -2806,32 +2824,32 @@
       ],
       "sources": [
         {
-          "url": "https://maya.nmai.si.edu/calendar/calendar-system",
-          "title": "Smithsonian NMAI — The Calendar System; Maya expert testimony and living practices"
+          "title": "Inomata et al. · Excavated platform and causeways at Aguada Fénix",
+          "url": "https://www.nature.com/articles/s41586-020-2343-4"
         },
         {
-          "url": "https://whc.unesco.org/en/list/411/",
-          "title": "UNESCO — Palenque: mythological and dynastic sculpture"
+          "title": "Inomata et al. · Radiocarbon chronology of Ceibal",
+          "url": "https://doi.org/10.1073/pnas.1618022114"
         },
         {
-          "url": "https://maya.nmai.si.edu/maya",
-          "title": "Smithsonian NMAI — The Maya"
+          "title": "Kennett et al. · Climate, conflict and migration at Mayapán",
+          "url": "https://www.nature.com/articles/s41467-022-31522-x"
         },
         {
-          "url": "https://maya.nmai.si.edu/calendar/reading-calendar-glyphs",
-          "title": "Smithsonian NMAI — Reading the Calendar Glyphs"
+          "title": "Smithsonian NMAI · Living Maya places, communities and languages",
+          "url": "https://maya.nmai.si.edu/maya"
         },
         {
-          "url": "https://noma.org/qa-jeremy-sobloff-to-speak-about-the-evolution-of-the-maya-empire/",
-          "title": "New Orleans Museum of Art — Interview with archaeologist Jeremy A. Sabloff on Maya political transformation"
+          "title": "Smithsonian NMAI · Reading the calendar glyphs",
+          "url": "https://maya.nmai.si.edu/calendar/reading-calendar-glyphs"
         },
         {
-          "url": "https://www.metmuseum.org/exhibitions/listings/2006/maya-treasures",
-          "title": "Metropolitan Museum of Art — Treasures of Sacred Maya Kings"
+          "title": "Smithsonian NMAI · Corn and calendar traditions",
+          "url": "https://maya.nmai.si.edu/corn-and-maya-time/corn-and-calendar-traditions"
         },
         {
-          "url": "https://www.metmuseum.org/exhibitions/gods-divinity-maya-art/visiting-guide",
-          "title": "Metropolitan Museum of Art — Lives of the Gods: Divinity in Maya Art"
+          "title": "The Metropolitan Museum of Art · Lives of the Gods: Divinity in Maya Art",
+          "url": "https://www.metmuseum.org/exhibitions/gods-divinity-maya-art/visiting-guide"
         }
       ]
     },

@@ -711,6 +711,14 @@ try {
   assert.equal(await page.locator("#reading-2 tbody tr").count(), 3);
   await page.locator("#guide-media img").evaluate(img=>img.decode());
 
+  await page.goto(url + "sites/maya-culture.html");
+  const historyTimeline = page.locator("#maya-chronology");
+  assert.ok((await historyTimeline.boundingBox()).y < 650);
+  assert.equal(await historyTimeline.locator(".mound-chronology-row").count(),3);
+  await historyTimeline.getByRole("link", { name: /Mayapán/ }).click();
+  await page.waitForURL(/#section-1$/);
+  assert.match(await page.locator("#section-1").textContent(),/1400–1450/);
+  assert.equal(await historyTimeline.getByRole("link", { name: "Open the Maya cities map ↗" }).getAttribute("href"),"maya-centers.html#place-map");
   await page.goto(url + "sites/world-ain-boucherit.html");
   const ainBoucheritMap = page.locator(".world-guide-opening #area-map");
   assert.ok((await ainBoucheritMap.boundingBox()).y < 550);

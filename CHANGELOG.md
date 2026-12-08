@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.81 — December 8, 2026
+
+Opens the Maya cultures guide with a dated visual, a city map link and shorter chapters on archaeology, writing and living traditions.
+
 ## 0.43.80 — December 8, 2026
 
 Adds Aïn Boucherit’s two dated layers, bone photographs, field map and clear account of the evidence.

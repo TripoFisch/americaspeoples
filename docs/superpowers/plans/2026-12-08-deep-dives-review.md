@@ -138,7 +138,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 
 ### Africa & Middle East
 
-- [ ] [Aïn Boucherit](../../../sites/world-ain-boucherit.html)
+- [x] [Aïn Boucherit](../../../sites/world-ain-boucherit.html)
 - [ ] [Aksum, Yeha and the Northern Horn Highlands](../../../sites/world-aksum.html)
 - [x] [Bokol Dora 1, Ledi-Geraru](../../../sites/world-bokol-dora.html)
 - [ ] [Carthage, Leptis Magna & North Africa](../../../sites/world-carthage-leptis-north-africa.html)
