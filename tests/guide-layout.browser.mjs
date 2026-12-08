@@ -612,6 +612,14 @@ try {
   await page.waitForURL(/#rock-art-gallery$/);
   assert.match(await page.locator("#reading-0").textContent(), /14,800–13,200 or 11,300–10,500/);
 
+  await page.goto(url + "sites/southern-ocean-routes.html");
+  const southernOceanMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await southernOceanMap.boundingBox()).y < 550);
+  assert.equal(await southernOceanMap.getByRole("link").count(), 6);
+  await southernOceanMap.getByRole("link", { name: "Beagle Channel", exact: true }).click();
+  await page.waitForURL(/#section-1$/);
+  assert.match(await page.locator("#section-1").textContent(), /Yagán.*canoe/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

@@ -17735,13 +17735,13 @@
     {
       "id": "southern-ocean-routes",
       "title": "Southern ocean routes: Magellan, Beagle Channel and Cape Horn",
-      "intro": "Three ways through and around the southern end of South America: inhabited channels, ocean passages, historic voyages through 1934, and clearly dated modern evidence for winds and waves. Whole-sheet maps connect the straits to Tierra del Fuego, Drake Passage and the Southern Ocean.",
+      "intro": "A ship could take the Strait of Magellan, use the channels south of Tierra del Fuego, or round Cape Horn in open ocean. The map compares these passages and links to the surveys, voyages and seasonal conditions that explain their differences.",
       "sections": [
         {
-          "heading": "Three passages, three different problems",
+          "heading": "Three passages around Tierra del Fuego",
           "paragraphs": [
             {
-              "text": "At the tip of South America, distance alone never decided the route. A ship could enter the Strait of Magellan, work through the waterways around Beagle Channel, or stay outside the islands and round Cape Horn. The first two choices exchange some exposure to ocean swell for confined water, intricate shores and difficult anchoring. The open route leaves room to manoeuvre but exposes a vessel to the Southern Ocean. The historical charts below show the coastlines and names available to nineteenth-century surveyors; the whole-ocean map supplies the modern geographical setting.",
+              "text": "Magellan offers an east–west strait with narrow reaches. Beagle Channel runs south of Isla Grande between smaller islands. The route around Cape Horn stays in open water, exposed to Southern Ocean swell.",
               "sources": [
                 "https://darwin-online.org.uk/content/contentblock?itemID=F10.1&basepage=1&viewtype=text",
                 "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text",
@@ -17749,7 +17749,7 @@
               ]
             },
             {
-              "text": "This guide follows voyage history only through 1934. Its recent photographs, bathymetry and climate statistics are explicitly modern context. They help explain physical differences between routes; they do not reconstruct the weather on a sixteenth- or nineteenth-century voyage.",
+              "text": "Use the route diagram to choose a passage, then open the survey charts for the coastlines, soundings and anchorages recorded in the nineteenth century.",
               "sources": [
                 "https://doi.pangaea.de/10.1594/PANGAEA.937574",
                 "https://climatologia.meteochile.gob.cl/application/historico/datosNormales/520006",
@@ -17797,17 +17797,18 @@
           ]
         },
         {
-          "heading": "Waterways already inhabited and traveled",
+          "heading": "Indigenous waterways and the Beagle surveys",
           "paragraphs": [
             {
-              "text": "The European voyage accounts did not describe an empty coast. They record people traveling by canoe, visiting anchorages and negotiating encounters with crews. King’s survey and FitzRoy’s narrative are evidence of those encounters, but their judgments are those of outsiders operating within a colonial expedition. The channels were Indigenous homelands before they became lines on Admiralty charts.",
+              "text": "Yagán families traveled the Beagle Channel and the islands toward Cape Horn by canoe. The Museo Territorial Yagan Usi describes travel, fishing and hunting from canoes as central to life in the archipelago. King’s and FitzRoy’s survey accounts also record people traveling and trading along the channels.",
               "sources": [
                 "https://darwin-online.org.uk/content/contentblock?itemID=F10.1&basepage=1&viewtype=text",
-                "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text"
+                "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text",
+                "https://www.museoyaganusi.gob.cl/galeria/yaganes-habitantes-ancestrales-de-cabo-de-hornos"
               ]
             },
             {
-              "text": "FitzRoy’s 1839 narrative also records the taking of Fuegians to Britain during the first survey and the return of three survivors in 1833. This coercive history belongs beside the hydrographic achievements. European charting and naming should not be mistaken for the beginning of human geographical knowledge. The source’s labels and prejudices are not neutral descriptions of the people it encountered.",
+              "text": "During the first survey, FitzRoy took four people from Tierra del Fuego to Britain. Three returned in 1833. His account documents their removal and return alongside the surveys that charted their homelands.",
               "sources": [
                 "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text"
               ]
@@ -17816,14 +17817,15 @@
           "rows": []
         },
         {
-          "heading": "Voyages that changed the routes",
+          "heading": "Voyages through the straits and around the Horn",
           "paragraphs": [
             {
-              "text": "The atlas links individual documented visits, not continuous daily tracks. A dated entrance and exit establish two anchors; they do not reveal every tack, anchorage or delay between them. The voyage accounts make it possible to compare decisions without drawing a precision they do not support.",
+              "text": "In 1520 the Magellan–Elcano expedition found a western exit from the strait. Drake used the same strait in 1578. In 1616 Schouten and Le Maire sailed south of the archipelago into the Pacific. Later surveyors charted the channels, and Slocum’s 1896 voyage records the tide races and squalls a small vessel encountered.",
               "sources": [
                 "https://www.gutenberg.org/ebooks/74723",
                 "https://www.loc.gov/resource/rbcdrake.d042/?st=gallery",
-                "https://whalesite.org/RV/TIERRA/TEXTS/SCHOUTEN.htm"
+                "https://whalesite.org/RV/TIERRA/TEXTS/SCHOUTEN.htm",
+                "https://www.gutenberg.org/files/6317/6317-h/6317-h.htm"
               ]
             }
           ],
@@ -17902,16 +17904,16 @@
           ]
         },
         {
-          "heading": "Weather through the year: a shore station beside the strait",
+          "heading": "Punta Arenas weather, 1991–2020",
           "paragraphs": [
             {
-              "text": "These are modern 1991–2020 monthly normals at Carlos Ibáñez airport, Punta Arenas, station 520006, published by Chile’s meteorological service. Temperature is the monthly mean air temperature; precipitation is the mean monthly accumulated amount in millimetres. Punta Arenas is a particular station near the strait, not a representative rain gauge for every western fjord or for Cape Horn.",
+              "text": "The monthly figures come from Chile’s Carlos Ibáñez airport station beside the Strait of Magellan.",
               "sources": [
                 "https://climatologia.meteochile.gob.cl/application/historico/datosNormales/520006"
               ]
             },
             {
-              "text": "The annual cycle is clear without treating summer as warm: the station’s January mean is 10.7 °C and July mean 1.7 °C. Precipitation occurs in every month. These long-term means do not describe the extremes, the number of wet days, or whether precipitation falls as rain or snow.",
+              "text": "The January mean is 10.7 °C and the July mean is 1.7 °C. The station recorded precipitation in every month.",
               "sources": [
                 "https://climatologia.meteochile.gob.cl/application/historico/datosNormales/520006"
               ]
@@ -18035,22 +18037,22 @@
           ]
         },
         {
-          "heading": "Wind, shelter and tides do not share one seasonal pattern",
+          "heading": "Wind, shelter and tides",
           "paragraphs": [
             {
-              "text": "The regional wind map gives another scale of evidence: four three-month means from hourly ERA5 reanalysis, 1970–2024, on a 0.25° grid. Its panels are JFM, AMJ, JAS and OND. The study’s station observations show prevailing westerlies in each season and stronger winds at Punta Arenas and Porvenir during spring and summer. This is a reason to keep local wind seasonality separate from the broad ocean-wave cycle.",
+              "text": "Castillo and colleagues’ 1970–2024 wind maps show prevailing westerlies. The local records show stronger winds at Punta Arenas and Porvenir in spring and summer.",
               "sources": [
                 "https://os.copernicus.org/articles/22/2221/2026/"
               ]
             },
             {
-              "text": "Tides vary sharply within the region. The same study’s January–June 2024 gauges recorded an M2 tidal constituent amplitude of 132.7 cm at Gregorio and 48.1 cm at Punta Arenas; Puerto Williams and Ushuaia were about 55 cm. Those are amplitudes of one tidal constituent, not total tidal ranges and not current speeds. Their contrast helps explain why a regional average cannot substitute for the conditions at a particular narrows.",
+              "text": "The study’s 2024 gauges show how much tides vary by place. The main lunar tidal constituent had an amplitude of 132.7 cm at Gregorio and 48.1 cm at Punta Arenas. Puerto Williams and Ushuaia were near 55 cm.",
               "sources": [
                 "https://os.copernicus.org/articles/22/2221/2026/"
               ]
             },
             {
-              "text": "FitzRoy describes severe gusts reaching an anchorage even where the sea surface was comparatively sheltered. That nineteenth-century observation belongs to a different evidence class from a modern gridded wind map. Neither supplies a reliable local monthly wave height for the Beagle Channel.",
+              "text": "FitzRoy recorded strong gusts even in sheltered anchorages. That distinction still helps when reading the survey charts alongside a regional wind map.",
               "sources": [
                 "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text"
               ]
@@ -18059,17 +18061,17 @@
           "rows": []
         },
         {
-          "heading": "How high are the waves?",
+          "heading": "Waves in the Southern Ocean",
           "paragraphs": [
             {
-              "text": "Significant wave height (Hs) describes a sea state: approximately the average height of its highest third of waves, or its spectral equivalent. It is not the height of the largest individual wave. A monthly mean Hs is an average of sea states; a 90th-percentile Hs is a level exceeded by about one tenth of the sampled sea states. Keeping those statistics separate makes the numbers useful.",
+              "text": "Significant wave height describes the average height of the highest third of waves in a sea state. A 90th-percentile value is exceeded by about one tenth of the sampled sea states.",
               "sources": [
                 "https://essd.copernicus.org/articles/13/1189/2021/",
                 "https://doi.org/10.1175/JPO-D-20-0031.1"
               ]
             },
             {
-              "text": "Young and colleagues’ 2020 study combines 33 years of satellite altimetry with buoy and model evidence. Its January/July comparison describes the broad high-wave Southern Ocean belt, with mean Hs around 4 m in summer and 5 m in winter, and corresponding 90th percentiles around 5.5 and 7 m. These are approximate regional values, not measurements assigned to Cape Horn, Punta Arenas or a channel. The study also identifies lower wave energy east of South America.",
+              "text": "Young and colleagues’ regional study puts mean significant wave height around 4 m in January and 5 m in July across the Southern Ocean’s high-wave belt. The corresponding 90th percentiles are around 5.5 m and 7 m. These values summarize an ocean region.",
               "sources": [
                 "https://doi.org/10.1175/JPO-D-20-0031.1"
               ]
@@ -18121,10 +18123,10 @@
           ]
         },
         {
-          "heading": "Historical weather: observations, not a climate table",
+          "heading": "Weather in the voyage accounts",
           "paragraphs": [
             {
-              "text": "Logs tell us what a crew experienced and how it responded. They do not provide the evenly sampled observations needed for a monthly climatology. A frightening passage and an unusually easy one can both be accurate accounts. The following examples retain the event dates and the sailors’ decisions without converting descriptions into invented metre values.",
+              "text": "Logs record how a crew responded to the conditions on a particular day. The dated accounts below describe delays, course changes and anchorages.",
               "sources": [
                 "https://whalesite.org/RV/TIERRA/TEXTS/SCHOUTEN.htm",
                 "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text",
@@ -18169,23 +18171,23 @@
           ]
         },
         {
-          "heading": "Read the maps from ocean scale to anchorage scale",
+          "heading": "Historical surveys and ocean maps",
           "paragraphs": [
             {
-              "text": "Begin with IBCSO’s complete polar sheet: South America, Drake Passage, the Scotia Sea and Antarctica occupy part of one connected ocean. The chart extends from 50°S to the pole. Its modern 500 m grid and printed undersea names explain the setting; they do not show the seabed knowledge available to earlier mariners or a vessel’s track.",
+              "text": "The IBCSO chart covers the Southern Ocean from 50°S and shows the seabed around Drake Passage, the Scotia Sea and Antarctica.",
               "sources": [
                 "https://doi.pangaea.de/10.1594/PANGAEA.937574"
               ]
             },
             {
-              "text": "Then compare the Admiralty Strait of Magellan survey with the Beagle chart of Tierra del Fuego. The first follows the Atlantic–Pacific strait; the second resolves the southern channels, islands and headlands. Keep their dates, soundings and lettering attached to their original sheets. Blank areas and simplified shores are part of what the surveyors knew, not invitations to invent a precise route.",
+              "text": "The Admiralty survey follows Magellan’s east–west corridor. The Beagle chart gives a closer view of the channels and islands around Tierra del Fuego.",
               "sources": [
                 "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306175~90077866",
                 "https://wellcomecollection.org/works/cun78dra"
               ]
             },
             {
-              "text": "Finally use the seasonal wind plate and summer wave plate to compare spatial patterns. Their arrows, colour bars and percentile labels are essential. The NASA photograph and expedition sea-state photographs show modern geography and physical conditions only. They are not illustrations of the weather encountered by Magellan, Drake or Beagle.",
+              "text": "The seasonal wind and wave plates show modern regional patterns. The NASA image offers a view of the islands and waterways from above.",
               "sources": [
                 "https://os.copernicus.org/articles/22/2221/2026/",
                 "https://essd.copernicus.org/articles/13/1189/2021/",
@@ -18260,6 +18262,10 @@
         {
           "url": "https://www.nasa.gov/image-article/tierra-del-fuego-cape-horn/",
           "title": "NASA — ISS038-E-047389, Tierra del Fuego and Cape Horn, photographed 14 February 2014"
+        },
+        {
+          "title": "Museo Territorial Yagan Usi — Yagán canoe travel and Cape Horn",
+          "url": "https://www.museoyaganusi.gob.cl/galeria/yaganes-habitantes-ancestrales-de-cabo-de-hornos"
         }
       ]
     },
