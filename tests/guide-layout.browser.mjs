@@ -596,6 +596,14 @@ try {
   await page.waitForURL(/#reading-1$/);
   assert.match(await page.locator("#reading-1").textContent(), /Obsidian Cliff.*Bear Gulch/);
 
+  await page.goto(url + "sites/northwest-passage.html");
+  const northwestPassageMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await northwestPassageMap.boundingBox()).y < 550);
+  assert.equal(await northwestPassageMap.getByRole("link").count(), 7);
+  await northwestPassageMap.getByRole("link", { name: "Victory Point", exact: true }).click();
+  await page.waitForURL(/#section-3$/);
+  assert.match(await page.locator("#section-3").textContent(), /22 April 1848/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

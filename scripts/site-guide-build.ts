@@ -34,6 +34,7 @@ import { tierradentroOpening } from './tierradentro-opening';
 import { tiwanakuOpening } from './tiwanaku-opening';
 import { upanoOpening } from './upano-opening';
 import { northernCentralAmericaOpening } from './northern-central-america-opening';
+import { northwestPassageOpening } from './northwest-passage-opening';
 import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
 import { incaRoadOpening, incaRoadOpeningCSS } from './inca-road-opening';
 
@@ -158,6 +159,7 @@ export async function buildSiteGuides():Promise<void> {
       guide.id==='tiwanaku' ? tiwanakuOpening() :
       guide.id==='upano' ? upanoOpening() :
       guide.id==='northern-central-america' ? northernCentralAmericaOpening() :
+      guide.id==='northwest-passage' ? northwestPassageOpening() :
       sitePlanOpening(guide.id,media)??siteMapOpening(guide.id,maps,content.sections);
     const chronologyOpening=siteChronologyOpening(guide.id);
     const incaRoads=guide.id==='inca-civilization'&&content.roadNetwork;

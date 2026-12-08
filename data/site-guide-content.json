@@ -17003,20 +17003,20 @@
     {
       "id": "northwest-passage",
       "title": "Northwest Passage: waterways, Inuit knowledge and the long search",
-      "intro": "The Northwest Passage crosses a whole Arctic world: the Greenland approaches, Lancaster Sound, branching channels around great islands, the Beaufort coast and Bering Strait. Inuit knowledge, trading relationships, winter camps and separate sledge journeys explain the history as much as the ships do. Explore the full maps, then follow the evidence from the early Atlantic approaches to Franklin, the searches and Gjøa. Modern seasonal measurements appear in their own sections.",
+      "intro": "From Baffin Bay to Bering Strait, the Northwest Passage branches through islands and inlets. Inuit had long traveled these waters and ice. Follow their knowledge, the ships and the sledge journeys on the opening map.",
       "sections": [
         {
-          "heading": "Read the waterways across the whole area",
+          "heading": "The northern and southern waterways",
           "paragraphs": [
             {
-              "text": "Start with the Northern Canada sheet: Lancaster Sound opens westward from Baffin Bay into the island passages. Then use the full Arctic bathymetric sheet to place that maze between Greenland, the Beaufort Sea, Alaska and Bering Strait. Both maps preserve their original legends and publication dates. Their modern boundaries, settlements and ice annotations belong to the dates printed on the sheets; the geography helps orient the historical story.",
+              "text": "Lancaster Sound connects Baffin Bay to Barrow Strait. Parry Channel leads west toward Banks Island. Peel Sound opens a southern route into the waterways around King William Island.",
               "sources": [
                 "https://open.canada.ca/data/en/dataset/ed9208a8-54dd-516a-9e63-68bc0be258f7",
                 "https://www.gebco.net/data-products/printable-maps"
               ]
             },
             {
-              "text": "The route descriptions below are geographic corridors. They do not give a ship a position between surviving observations. A voyage could turn back, wait through several winters, or transfer its people from ship to sledge. The same named channel therefore has a different meaning in an expedition account, an Inuit travel history and a modern planning map.",
+              "text": "The Northern Canada sheet gives detailed place names. The Arctic bathymetric map extends the view west past the Beaufort coast to Bering Strait. Their legends explain the features shown at the time each was published.",
               "sources": [
                 "https://www.charts.gc.ca/arctic-arctique/map-cartes/index-eng.html",
                 "https://parks.canada.ca/pn-np/nt/aulavik/investigator/hms-investigator",
@@ -17029,7 +17029,7 @@
               "name": "Davis Strait and Baffin Bay",
               "dates": "Atlantic approaches",
               "architecture": "The sea between Greenland and Baffin Island leads north toward Lancaster Sound. Greenland ports, whalers and supplies recur in expedition accounts.",
-              "limits": "Davis and Baffin reached different parts of this approach; entering Baffin Bay was not a completed passage.",
+              "limits": "Davis and Baffin explored different parts of the approach.",
               "sources": [
                 "https://www.gutenberg.org/cache/epub/3482/pg3482-images.html",
                 "https://archive.org/details/narrativesofvoya00rund"
@@ -17039,7 +17039,7 @@
               "name": "Lancaster Sound, Beechey Island and Barrow Strait",
               "dates": "Eastern entrance and branching point",
               "architecture": "West from Baffin Bay, Lancaster Sound reaches Barrow Strait. Beechey Island lies near the approach to Wellington Channel.",
-              "limits": "Beechey was Franklin’s first winter base and later a search rendezvous; it is not evidence for every subsequent movement.",
+              "limits": "Beechey was Franklin’s first winter base and later a search rendezvous.",
               "sources": [
                 "https://open.canada.ca/data/en/dataset/ed9208a8-54dd-516a-9e63-68bc0be258f7",
                 "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/histoire-history/expedition",
@@ -17061,7 +17061,7 @@
               "name": "Prince of Wales Strait",
               "dates": "Western alternative",
               "architecture": "This channel between Banks and Victoria islands links the northern waterways with Amundsen Gulf.",
-              "limits": "Investigator wintered here in 1850–51 before trying around Banks Island. Do not confuse it with Prince of Wales Island farther east.",
+              "limits": "Investigator wintered here in 1850–51 before trying around Banks Island.",
               "sources": [
                 "https://open.canada.ca/data/en/dataset/ed9208a8-54dd-516a-9e63-68bc0be258f7",
                 "https://archive.org/details/cihm_37545"
@@ -17081,7 +17081,7 @@
               "name": "Prince Regent Inlet and Bellot Strait",
               "dates": "Connecting alternative",
               "architecture": "Prince Regent Inlet lies east of Somerset Island; narrow Bellot Strait cuts west between Somerset and Boothia Peninsula to the southern waterways.",
-              "limits": "A geographic connection is not an assertion that any selected voyage used it. See the official planning map for modern chart coverage.",
+              "limits": "Bellot Strait connects Prince Regent Inlet and the waterways west of Boothia.",
               "sources": [
                 "https://open.canada.ca/data/en/dataset/ed9208a8-54dd-516a-9e63-68bc0be258f7",
                 "https://www.charts.gc.ca/arctic-arctique/map-cartes/index-eng.html"
@@ -17126,28 +17126,28 @@
           ]
         },
         {
-          "heading": "An inhabited Arctic: knowledge, trade and translation",
+          "heading": "Inuit travel and knowledge",
           "paragraphs": [
             {
-              "text": "Inuit lived, hunted and traveled around King William Island long before the British expedition arrived. Sea ice could be a traveling surface and a hunting landscape, as well as an obstacle to a sailing ship. The label “Northwest Passage” describes an overseas quest through places that already had names, histories and skilled inhabitants.",
+              "text": "Inuit families around King William Island used sea ice for travel and hunting. Knowledge of channels, shorelines and winter conditions shaped what European visitors could learn and where they could go.",
               "sources": [
                 "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/inuit"
               ]
             },
             {
-              "text": "The Franklin searches depended on people who observed the crews, found objects, remembered places and conveyed accounts between languages. William Ouligbuck interpreted for Rae. Rae’s 1854 report describes two Inuit travelers guiding his party and Mistegan making a separate reconnaissance. Those observations belong to Rae’s survey, not to a reconstructed route for Franklin’s survivors.",
+              "text": "William Ouligbuck interpreted for John Rae. In his 1854 report, Rae describes Inuit travelers guiding his party and sharing accounts of Franklin’s crew. Mistegan went ahead separately to check part of the route.",
               "sources": [
                 "https://canadianmysteries.ca/sites/franklin/archive/text/RaeProceedings1854_en.htm"
               ]
             },
             {
-              "text": "Taqulittuq and Ipiivik were essential interpreters in Charles Francis Hall’s work. In 1869 Inukpujijuk described a wreck near the Adelaide Peninsula and marked its location for Hall, including in a map of his own. Ipiivik also assisted Schwatka’s 1878–80 search. Treating these people as named sources makes the search intelligible: information moved through families, journeys and conversations, not only through naval dispatches.",
+              "text": "Taqulittuq and Ipiivik interpreted for Charles Francis Hall. In 1869, Inukpujijuk described a wreck near the Adelaide Peninsula and drew its location for Hall. Ipiivik also assisted Frederick Schwatka’s search in 1878–80.",
               "sources": [
                 "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/inuit/qaujimajatuqangit"
               ]
             },
             {
-              "text": "The western Arctic has its own connected history. Inuvialuit traveled to the abandoned Investigator cache at Mercy Bay and reused materials for decades. Those objects later appeared at sites across the region. The vessel’s history therefore continued within Inuvialuit networks after the naval crew had left.",
+              "text": "In the western Arctic, Inuvialuit visited the abandoned Investigator cache at Mercy Bay and reused its materials for decades. Objects from the ship have since been found at sites across the region.",
               "sources": [
                 "https://parks.canada.ca/pn-np/nt/aulavik/investigator/hms-investigator"
               ]
@@ -17156,23 +17156,23 @@
           "rows": []
         },
         {
-          "heading": "From Atlantic approaches to wintering voyages, 1585–1825",
+          "heading": "Davis, Baffin and Parry, 1585–1825",
           "paragraphs": [
             {
-              "text": "Davis’s voyages of 1585–87 explored Greenland and the eastern Canadian approaches, with encounters and exchanges with Inuit. The 1616 voyage of Bylot and Baffin examined the northern end of Baffin Bay and the entrances of Smith, Jones and Lancaster sounds. The atlas preserves selected dated observations from those voyages; it does not turn an inlet sighting into a transcontinental route.",
+              "text": "John Davis explored the Greenland and eastern Canadian approaches in 1585–87 and traded with Inuit. In 1616, Robert Bylot and William Baffin reached northern Baffin Bay and examined the entrances to Smith, Jones and Lancaster sounds.",
               "sources": [
                 "https://www.gutenberg.org/cache/epub/3482/pg3482-images.html",
                 "https://archive.org/details/narrativesofvoya00rund"
               ]
             },
             {
-              "text": "In 1819 Parry’s Hecla and Griper sailed through Lancaster Sound and Barrow Strait to Melville Island. They wintered at Winter Harbour, where provisions, organized work, a newspaper and performances helped sustain the crews. When westward progress remained blocked the following summer, Parry returned. Reaching farther west was a major survey achievement, but the remaining connection was still unresolved.",
+              "text": "In 1819, William Edward Parry sailed through Lancaster Sound and Barrow Strait to Melville Island. The crews wintered at Winter Harbour and turned back after ice blocked progress the following summer.",
               "sources": [
                 "https://www.rmg.co.uk/stories/maritime-history/william-edward-parry-first-north-west-passage-expedition-1819-20"
               ]
             },
             {
-              "text": "Parry’s next expeditions show why a single line across a map is misleading. In 1821–23 he searched by Hudson Strait and Foxe Basin, learned from Inuit about a western connection, and encountered ice in Fury and Hecla Strait. In 1824–25 he tried Prince Regent Inlet. Fury was damaged and abandoned, and Hecla carried both crews home. Its stores at Fury Beach later supported other explorers.",
+              "text": "Parry returned through Hudson Strait and Foxe Basin in 1821–23. Inuit told him of a western connection, but ice stopped him in Fury and Hecla Strait. In 1824–25, he tried Prince Regent Inlet, where Fury was damaged and abandoned.",
               "sources": [
                 "https://www.rmg.co.uk/stories/maritime-history/william-edward-parry-final-north-west-passage-expeditions-1821-25"
               ]
@@ -17181,24 +17181,24 @@
           "rows": []
         },
         {
-          "heading": "Franklin: what the surviving dates actually establish",
+          "heading": "Franklin and the Victory Point record",
           "paragraphs": [
             {
-              "text": "Erebus and Terror left England in May 1845 and continued from Greenland with 129 men. They wintered at Beechey Island in 1845–46. The surviving Victory Point record then places the expedition’s crisis near King William Island: ice entrapment beginning 12 September 1846, Franklin’s death on 11 June 1847, and abandonment of the ships on 22 April 1848.",
+              "text": "Erebus and Terror continued from Greenland with 129 people in 1845. They wintered at Beechey Island in 1845–46. The Victory Point note records that the ships became trapped on 12 September 1846, Franklin died on 11 June 1847 and the crews left the ships on 22 April 1848.",
               "sources": [
                 "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/histoire-history/expedition",
                 "https://canadianmysteries.ca/sites/franklin/archive/text/FranklinVictoryPoint_en.htm"
               ]
             },
             {
-              "text": "The annotation dated 25 April 1848 reports 105 survivors under Crozier and an intention to depart for Back’s Fish River. It is a document at a particular place and time, not a daily log of the retreat. Its earlier text also gives the Beechey winter the wrong years. The atlas keeps the firm dates, the geographic uncertainty and the gaps visible instead of manufacturing a smooth final voyage.",
+              "text": "On 25 April 1848, Crozier and Fitzjames recorded 105 survivors and a plan to leave for Back’s Fish River the next day. The original note gives the wrong year for the earlier Beechey winter.",
               "sources": [
                 "https://canadianmysteries.ca/sites/franklin/archive/text/FranklinVictoryPoint_en.htm",
                 "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/histoire-history/expedition"
               ]
             },
             {
-              "text": "Rae’s 1854 report brought Inuit accounts and expedition relics into the British investigation. His informants distinguished what they had heard from what they had seen; the report itself says the people he questioned had received the account from others. Later searchers added testimony, objects and the note found by Hobson in 1859. These sources overlap without resolving every survivor’s movements.",
+              "text": "In 1854, Rae reported Inuit accounts and brought back expedition objects. His informants relayed some events they had learned from others. Hobson found the Victory Point note in 1859.",
               "sources": [
                 "https://canadianmysteries.ca/sites/franklin/archive/text/RaeProceedings1854_en.htm",
                 "https://canadianmysteries.ca/sites/franklin/archive/text/FranklinVictoryPoint_en.htm",
@@ -17243,16 +17243,16 @@
           ]
         },
         {
-          "heading": "McClure: a crossing by ships and sledges, 1850–54",
+          "heading": "McClure’s crew crosses by ship and sledge",
           "paragraphs": [
             {
-              "text": "Investigator approached from the Pacific in 1850, passed Point Barrow and Cape Bathurst, wintered in Prince of Wales Strait and later became trapped in Mercy Bay on Banks Island. McClure’s 1852 sledge party reached Winter Harbour on Melville Island and left a record that helped the searchers connect the two sides of the archipelago.",
+              "text": "Investigator approached from the Pacific in 1850, wintered in Prince of Wales Strait and later became trapped in Mercy Bay on Banks Island. A sledge party reached Winter Harbour in 1852.",
               "sources": [
                 "https://archive.org/details/cihm_37545"
               ]
             },
             {
-              "text": "Relief did not produce a continuous ship passage. The crew left Investigator in June 1853, joined Resolute and Intrepid, and the following spring sledged onward toward Beechey Island before returning in other ships. The atlas treats the ship, the sledge survey and the evacuation as distinct movements. McClure’s trans-Arctic crossing and Gjøa’s later passage in one vessel answer different historical questions.",
+              "text": "After rescuers made contact, the crew left Investigator in June 1853. They continued in other ships and by sledge, crossing the archipelago while Investigator stayed in Mercy Bay.",
               "sources": [
                 "https://archive.org/details/cihm_37545",
                 "https://parks.canada.ca/pn-np/nt/aulavik/investigator/hms-investigator"
@@ -17262,24 +17262,24 @@
           "rows": []
         },
         {
-          "heading": "Gjøa: a small ship, three winters, 1903–06",
+          "heading": "Gjøa sails the southern passage, 1903–06",
           "paragraphs": [
             {
-              "text": "Amundsen’s expedition took a small converted fishing vessel and six companions into the archipelago. Gjøa reached its harbor on King William Island in September 1903 and remained for two winters. Magnetic observations were a central purpose of the stay, alongside learning and practicing Arctic travel, clothing and hunting techniques with local Inuit.",
+              "text": "Gjøa reached Gjoa Haven on King William Island in September 1903. During two winters there, the crew made magnetic observations and learned travel, clothing and hunting techniques from local Inuit.",
               "sources": [
                 "https://frammuseum.no/en/polar-history/expeditions/the-gjoa-expedition-1903-1906/",
                 "https://www.loc.gov/resource/gdc.08035750v1/?st=gallery"
               ]
             },
             {
-              "text": "The harbor stay was not inactivity. Sledge parties worked away from the ship, and the expedition map distinguishes outward and return surveys from Gjøa’s track. The photographs bring the contrast into view: a sheltered vessel, a sledge party, and Nattilik hunters with equipment suited to traveling and hunting on ice. Amundsen’s publication records his perspective; it does not replace the knowledge and voices of the people who taught the visitors.",
+              "text": "Hansen’s map distinguishes the ship’s course from the outward and return legs of separate sledge surveys. The expedition’s photographs show the harbor as well as people and equipment used for travel on ice.",
               "sources": [
                 "https://www.loc.gov/resource/gdc.08035750v1/?st=gallery",
                 "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/northwest-passage/amundsen.htm"
               ]
             },
             {
-              "text": "Gjøa departed Gjoa Haven on 13 August 1905, continued west through the southern waterways, and spent another winter at King Point. The ship reached Nome in August 1906, completing the first Northwest Passage in one vessel and one expedition. Accounts differ on the 1906 resumption of sailing, and the Fram Museum’s pages give different Nome dates, 30 and 31 August. The atlas retains that disagreement rather than hiding it in an invented itinerary.",
+              "text": "Gjøa left Gjoa Haven on 13 August 1905 and wintered again at King Point. It reached Nome the following August. The Fram Museum’s ship history gives 30 August 1906, while its expedition account gives 31 August.",
               "sources": [
                 "https://www.loc.gov/resource/gdc.08035750v1/?st=gallery",
                 "https://frammuseum.no/en/polar-history/expeditions/the-gjoa-expedition-1903-1906/",
@@ -17287,21 +17287,20 @@
               ]
             },
             {
-              "text": "This historical account stays within the atlas’s endpoint of 1934. The reference maps and environmental tables below are later sources used to understand the geography and seasonal constraints. They do not describe the weather encountered by a particular historical crew.",
+              "text": "This was the first voyage through the Northwest Passage in a single vessel.",
               "sources": [
-                "https://open.canada.ca/data/en/dataset/ed9208a8-54dd-516a-9e63-68bc0be258f7",
-                "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2403498&dispBack=0&lstProvince=NU&searchType=stnProv&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0",
-                "https://tc.copernicus.org/articles/16/1609/2022/"
+                "https://frammuseum.no/en/polar-history/expeditions/the-gjoa-expedition-1903-1906/",
+                "https://frammuseum.no/en/polar-history/vessels/the-polar-ship-gjoa/"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Modern seasonal context: different waterways open at different times",
+          "heading": "Sea ice across the waterways",
           "paragraphs": [
             {
-              "text": "The Canadian Ice Service’s 1991–2020 normals give median shipping seasons, with substantial regional differences. Old ice can remain or drift into the archipelago even in summer. In particular, ice moving south from M’Clintock Channel can obstruct the southern route near Larsen Sound. These are modern climatological summaries, not a reconstruction of 1845 or 1903 and not a forecast.",
+              "text": "Canadian Ice Service normals for 1991–2020 show different seasonal openings across the archipelago. Older ice can drift south from M’Clintock Channel toward Larsen Sound even in summer.",
               "sources": [
                 "https://www.canada.ca/en/environment-climate-change/services/ice-forecasts-observations/latest-conditions/climatology/ice-climate-normals/northern-canadian-waters.html"
               ]
@@ -17353,10 +17352,10 @@
           ]
         },
         {
-          "heading": "Modern weather through the year: Resolute Bay, 1991–2020",
+          "heading": "Monthly weather at Resolute Bay",
           "paragraphs": [
             {
-              "text": "Resolute Bay is a land-station example beside the central eastern passage, near Barrow Strait. The official composite normals show the short, cool summer and prolonged winter: annual mean temperature −15.1°C and mean wind speed 19.5 km/h. Monthly mean temperatures and winds below are not daily extremes, offshore conditions, or values for the entire Northwest Passage. The official station page documents the contributing stations and missing observations.",
+              "text": "The Resolute Bay land station beside Barrow Strait has an annual mean temperature of −15.1°C and a mean wind speed of 19.5 km/h in the 1991–2020 record.",
               "sources": [
                 "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2403498&dispBack=0&lstProvince=NU&searchType=stnProv&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0"
               ]
@@ -17480,16 +17479,16 @@
           ]
         },
         {
-          "heading": "Modern waves through the year: central Beaufort coast, 1979–2019",
+          "heading": "A wave record from the Beaufort coast",
           "paragraphs": [
             {
-              "text": "This table covers Alaska’s central Beaufort coast and Foggy Island Bay in the intermediate model domain of Nederhoff and colleagues. It is a western-approach case study, not a wave climatology for all the Canadian channels. Values come from Table 4 of a SWAN hindcast for 1979–2019, with the published ± spreads retained.",
+              "text": "Nederhoff and colleagues modeled waves and sea ice along Alaska’s central Beaufort coast for 1979–2019. The table gives their central Beaufort estimates.",
               "sources": [
                 "https://tc.copernicus.org/articles/16/1609/2022/"
               ]
             },
             {
-              "text": "Hs90 is the 90th percentile of significant wave height, summarized across the modeled area; it is neither mean sea state nor the largest individual wave. The winter values occur with extensive ice cover. The largest monthly values here are in September and October, when open water permits greater wave development. Ice suppression of waves does not make winter navigation easy.",
+              "text": "Hs90 measures the 90th percentile of significant wave height. The largest monthly values in this record are in September and October, when more water is open.",
               "sources": [
                 "https://tc.copernicus.org/articles/16/1609/2022/"
               ]
@@ -17613,10 +17612,10 @@
           ]
         },
         {
-          "heading": "Use the maps and evidence together",
+          "heading": "Reference charts and voyage records",
           "paragraphs": [
             {
-              "text": "The Northern Canada map is the detailed place-name reference; the IBCAO sheet gives the wider ocean and seabed setting; the Hansen sheet records an expedition’s own surveyed world. Their different dates and purposes are part of what they show. The 2012 regional sheet’s sea-ice line and the 2015 bathymetric poster must not be read as present-day ice conditions.",
+              "text": "The 2012 Northern Canada sheet shows place names and its period’s ice annotations. The 2015 Arctic bathymetric poster shows the seabed. Hansen’s 1907 map shows the expedition’s ship and survey routes.",
               "sources": [
                 "https://open.canada.ca/data/en/dataset/ed9208a8-54dd-516a-9e63-68bc0be258f7",
                 "https://www.gebco.net/data-products/printable-maps",
@@ -17624,7 +17623,7 @@
               ]
             },
             {
-              "text": "For the historical movie, open the individual evidence cards to see the cited date, location precision and recorded uncertainty. A winter stay, a detached sledge journey and a ship’s movement remain separate. The modern Arctic Voyage Planning Guide links official charting and environmental information; GEBCO explicitly excludes navigational use of its gridded products.",
+              "text": "The Canadian Hydrographic Service links current charts and voyage planning information. The original map sheets are available above.",
               "sources": [
                 "https://www.charts.gc.ca/arctic-arctique/map-cartes/index-eng.html",
                 "https://www.gebco.net/data-products/gridded-bathymetry/terms-of-use"

@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.66 — December 8, 2026
+
+Adds a Northwest Passage voyage diagram and tightens the chapters on Inuit knowledge, Arctic expeditions and sea-ice records.
+
 ## 0.43.65 — December 8, 2026
 
 Shortens the early Americas exchange guide, connects its opening map to Explore, and revises the material sourcing claims.
