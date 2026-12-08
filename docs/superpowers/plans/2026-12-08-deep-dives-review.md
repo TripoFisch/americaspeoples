@@ -36,7 +36,7 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 - [x] [Aztec Ruins](../../../sites/aztec.html) · live in v0.43.16
 - [x] [Pueblo Bonito](../../../sites/pueblo-bonito.html) · live in v0.43.17
 - [x] [Hovenweep Castle](../../../sites/hovenweep-castle.html) · live in v0.43.19
-- [ ] [Maya centers and networks](../../../sites/maya-centers.html)
+- [x] [Maya centers and networks](../../../sites/maya-centers.html) · live in v0.43.20
 - [ ] [Teotihuacan](../../../sites/teotihuacan.html)
 
 ## Remaining guides by region

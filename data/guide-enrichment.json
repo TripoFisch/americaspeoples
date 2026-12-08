@@ -933,19 +933,18 @@
     },
     {
       "id": "teotihuacan",
-      "heading": "Monuments and neighborhood work",
+      "heading": "The Ciudadela and its counterpart at Tikal",
       "narrative": [
         {
-          "text": "The Sun Pyramid’s unified outline conceals a layered history of construction. The main pyramid, its adjoining platform and the artificial tunnel below it have distinct sequences. Researchers disagree about some of their dates. The surviving monument makes the scale of construction visible while excavation reveals the different projects inside and beneath it.",
+          "text": "At Tikal in Guatemala, lidar revealed a precinct with a square enclosure and a temple on the eastern side. Both echo the layout of Teotihuacan’s Ciudadela. Excavators also found incense burners made in a Teotihuacan style. The authors read the buildings and objects together with Maya inscriptions to trace a relationship that reached across Mesoamerica.",
           "sources": [
-            "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/inside-the-sun-pyramid-at-teotihuacan-mexico-20082011-excavations-and-preliminary-results/4232E8BB232F387DD12FF3516A9C4EA6",
-            "https://sites.pitt.edu/~ccapubs/pdfdownloads/PITTmem26-Sload_2020.pdf"
+            "https://www.cambridge.org/core/journals/antiquity/article/teotihuacan-complex-at-the-classic-maya-city-of-tikal-guatemala/1ABD72745DB20D55493B1A47CF267E77"
           ]
         },
         {
-          "text": "Neighborhood compounds bring the city closer to daily life. At La Ventilla, spaces associated with elite and administrative activities stood near compounds interpreted as workplaces of stone craftspeople. Such differences connect households, production and unequal access to space. They also show why the history of a monumental center needs to include the people working beyond its main ceremonial avenue.",
+          "text": "The precinct at Tikal was smaller than its counterpart in central Mexico. A reservoir took the place of the canal near the Ciudadela at Teotihuacan. The builders adapted the layout to their own city.",
           "sources": [
-            "https://www.cambridge.org/core/journals/radiocarbon/article/refining-ceramic-chronology-and-epiclassic-reoccupation-at-la-ventilla-teotihuacan-using-trapezoidal-bayesian-modeling/2DD984699F1C4531D949944A84371529"
+            "https://www.cambridge.org/core/journals/antiquity/article/teotihuacan-complex-at-the-classic-maya-city-of-tikal-guatemala/1ABD72745DB20D55493B1A47CF267E77"
           ]
         }
       ],
@@ -968,9 +967,7 @@
         }
       ],
       "citationTitles": {
-        "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/inside-the-sun-pyramid-at-teotihuacan-mexico-20082011-excavations-and-preliminary-results/4232E8BB232F387DD12FF3516A9C4EA6": "Nawa Sugiyama Saburo Sugiyama Alejandro Sarabia G. — Inside the Sun Pyramid at Teotihuacan, Mexico: 2008–2011 Excavations and Preliminary Results",
-        "https://sites.pitt.edu/~ccapubs/pdfdownloads/PITTmem26-Sload_2020.pdf": "Rebecca Sload — The Cave Beneath the Sun Pyramid, Teotihuacan: Narrative of a Reverentially Terminated Mountain-Cave",
-        "https://www.cambridge.org/core/journals/radiocarbon/article/refining-ceramic-chronology-and-epiclassic-reoccupation-at-la-ventilla-teotihuacan-using-trapezoidal-bayesian-modeling/2DD984699F1C4531D949944A84371529": "Gina M. Buckley Sarah C. Clayton Sergio Gómez Chávez Rubén Cabrera Castro Laurie Eccles Brendan J. Culleton Douglas J. Kennett — Refining Ceramic Chronology and Epiclassic Reoccupation at La Ventilla, Teotihuacan Using Trapezoidal Bayesian Modeling"
+        "https://www.cambridge.org/core/journals/antiquity/article/teotihuacan-complex-at-the-classic-maya-city-of-tikal-guatemala/1ABD72745DB20D55493B1A47CF267E77": "Houston et al. (2021): A Teotihuacan complex at Tikal"
       }
     },
     {

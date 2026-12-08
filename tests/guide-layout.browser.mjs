@@ -201,6 +201,18 @@ try {
   await page.waitForURL(/#place-chichen-itza$/);
   assert.match(await page.locator("#place-chichen-itza").textContent(), /800–1050.*950–1150/);
 
+  await page.goto(url + "sites/teotihuacan.html");
+  const teoMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await teoMap.boundingBox()).y < 500);
+  assert.equal(await teoMap.getByRole("link").count(), 5);
+  await teoMap.getByRole("link", { name: "Pyramid of the Moon", exact: true }).click();
+  await page.waitForURL(/#moon-pyramid$/);
+  assert.match(await page.locator("#moon-pyramid").textContent(), /Seven construction stages/);
+  await teoMap.getByRole("link", { name: "Pyramid of the Sun", exact: true }).click();
+  await page.waitForURL(/#section-0$/);
+  assert.match(await page.locator("#section-0").textContent(), /170–310.*140–240.*first-century/);
+  assert.equal(await page.getByRole("link", { name: "INAH site plan", exact: false }).count() >= 1,true);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

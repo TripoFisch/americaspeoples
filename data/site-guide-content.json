@@ -5074,39 +5074,47 @@
     {
       "id": "teotihuacan",
       "title": "Teotihuacan",
-      "intro": "Look inside the city’s building sequence, changing apartment compounds and later tunnel occupations. Different neighbourhoods did not share one simple ending.",
+      "intro": "Follow the Avenue of the Dead from the Ciudadela to the Moon Pyramid. Then explore how builders raised the Sun Pyramid and how people reused neighborhoods and quarry tunnels after the city’s political decline.",
       "sections": [
         {
-          "heading": "Creating a monumental mountain",
+          "heading": "Building the Sun Pyramid",
           "paragraphs": [
             {
-              "text": "The Sun Pyramid presents a long building history behind its apparently unified mass. Excavators distinguish the earlier landscape, construction of the main pyramid, and the adjoining adosada platform. An artificial tunnel adds another architectural layer below the monument. Sugiyama and colleagues proposed a main-building date of 170–310 CE and a tunnel date of 140–240 CE; Sload argues for an earlier chronology. The scene therefore introduces a growing monumental center while showing how excavated sequences can support competing construction histories.",
-              "sources": [
-                "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/inside-the-sun-pyramid-at-teotihuacan-mexico-20082011-excavations-and-preliminary-results/4232E8BB232F387DD12FF3516A9C4EA6",
-                "https://sites.pitt.edu/~ccapubs/pdfdownloads/PITTmem26-Sload_2020.pdf"
-              ]
-            },
-            {
-              "text": "Viewing year within disputed construction model, not completion year.",
+              "text": "The Sun Pyramid, its adjoining platform and the tunnel beneath it belong to separate building projects. Sugiyama and colleagues place the main pyramid at 170–310 CE and the tunnel at 140–240 CE. Sload reads the ceramics and radiocarbon evidence as favoring a first-century start for both.",
               "sources": [
                 "https://www.cambridge.org/core/journals/latin-american-antiquity/article/abs/inside-the-sun-pyramid-at-teotihuacan-mexico-20082011-excavations-and-preliminary-results/4232E8BB232F387DD12FF3516A9C4EA6",
                 "https://sites.pitt.edu/~ccapubs/pdfdownloads/PITTmem26-Sload_2020.pdf"
               ]
             }
           ],
-          "rows": []
-        },
-        {
-          "heading": "Neighbourhood households and work",
-          "paragraphs": [
+          "rows": [
             {
-              "text": "La Ventilla was a neighborhood of compounds within Teotihuacan. Archaeologists identify LV 2 with elite and administrative activity and LV 3 with lapidary workers, craftspeople who shaped stone. These neighboring spaces reveal households, specialized production, and unequal access to space within the city. Their later archaeological histories also preserve changes in how the compounds were used.",
+              "name": "Pyramid of the Moon",
+              "dates": "Seven construction stages",
+              "architecture": "Successive pyramids stand one inside another at the north end of the avenue.",
+              "limits": "The excavation distinguishes seven projects within the visible monument.",
               "sources": [
-                "https://www.cambridge.org/core/journals/radiocarbon/article/refining-ceramic-chronology-and-epiclassic-reoccupation-at-la-ventilla-teotihuacan-using-trapezoidal-bayesian-modeling/2DD984699F1C4531D949944A84371529"
+                "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/moon-pyramid-project-and-the-teotihuacan-state-polity/B9BCECCEC6B02B87AB40A4A778DEFD0C",
+                "https://lugares.inah.gob.mx/sites/default/files/zonasf/382_teotihuacan.pdf#page=1"
               ]
             },
             {
-              "text": "Contextual Classic-period view anchored by existing urban record.",
+              "name": "La Ciudadela",
+              "dates": "Early urban building phase",
+              "architecture": "A large court encloses the Feathered Serpent Temple at its eastern edge.",
+              "limits": "Excavators identify one main construction episode for the temple and its associated burials.",
+              "sources": [
+                "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/templo-de-quetzalcoatl-project-at-teotihuacan-a-preliminary-report/FA36BC5651BF83C91FBC6E8C973A8634",
+                "https://lugares.inah.gob.mx/sites/default/files/zonasf/382_teotihuacan.pdf#page=1"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Households and workshops at La Ventilla",
+          "paragraphs": [
+            {
+              "text": "At La Ventilla, archaeologists associate compound LV 2 with elite and administrative activity. Evidence from LV 3 points to stoneworking. The two compounds put different kinds of work and household life side by side.",
               "sources": [
                 "https://www.cambridge.org/core/journals/radiocarbon/article/refining-ceramic-chronology-and-epiclassic-reoccupation-at-la-ventilla-teotihuacan-using-trapezoidal-bayesian-modeling/2DD984699F1C4531D949944A84371529"
               ]
@@ -5115,34 +5123,22 @@
           "rows": []
         },
         {
-          "heading": "Burned surfaces, competing clocks",
+          "heading": "What burned floors can date",
           "paragraphs": [
             {
-              "text": "Burned architectural surfaces provide a different clock from pottery or inscriptions. At the Superimposed Buildings, archaeomagnetic measurements estimate the last strong heating experienced by sampled materials. Two models place it in the fifth century, while another yields an earlier range. Other sampled places produce still different or multiple possible dates. The city consequently should not change from flourishing to empty in one synchronized frame. This scene follows one measured burning context and keeps its chronological disagreement visible alongside the continuing urban landscape.",
+              "text": "Heating resets the magnetic signal in some materials. For the sampled floor at the Superimposed Buildings, two reference curves put the last strong heating in 414–484 or 421–483 CE. A third places it earlier, in 274–391 CE. Samples elsewhere along the avenue give different results.",
               "sources": [
                 "https://www.mdpi.com/2571-550X/8/4/63"
               ]
-            },
-            {
-              "text": "Last-heating estimates, not one proved city-wide destruction.",
-              "sources": [
-                "https://www.mdpi.com/2571-550X/8/4/63"
-              ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "A neighbourhood reused",
+          "heading": "Burials after the compounds fell into disrepair",
           "paragraphs": [
             {
-              "text": "At La Ventilla, later burials cut through earlier walls and floors after buildings had fallen into disrepair. Burial 27 in LV 2 supplies a calibrated probability component of 540–610 CE, placing activity within a compound whose earlier organization had changed. The deposits show people engaging with an existing built environment rather than occupying a newly cleared blank space. LV 3 has a separate, later burial window. These observations support a local reuse sequence without making one neighborhood's history the timetable for the entire city.",
-              "sources": [
-                "https://www.cambridge.org/core/journals/radiocarbon/article/refining-ceramic-chronology-and-epiclassic-reoccupation-at-la-ventilla-teotihuacan-using-trapezoidal-bayesian-modeling/2DD984699F1C4531D949944A84371529"
-              ]
-            },
-            {
-              "text": "Calibrated burial evidence; reoccupation inference.",
+              "text": "At La Ventilla, later burials cut through earlier walls and floors. In LV 2, most of Burial 27’s calibrated probability lies in 540–610 CE. Two burials in LV 3 date to 655–775 CE. Buckley and colleagues suggest the two compounds may have been reused at different times.",
               "sources": [
                 "https://www.cambridge.org/core/journals/radiocarbon/article/refining-ceramic-chronology-and-epiclassic-reoccupation-at-la-ventilla-teotihuacan-using-trapezoidal-bayesian-modeling/2DD984699F1C4531D949944A84371529"
               ]
@@ -5151,16 +5147,10 @@
           "rows": []
         },
         {
-          "heading": "Lives inside the old quarry landscape",
+          "heading": "New uses for quarry tunnels",
           "paragraphs": [
             {
-              "text": "The old quarry tunnels of Pirul and Varillas, behind the Sun Pyramid, became places of domestic, craft, burial and ritual activity. Their later occupants used spaces created by earlier extraction, adding another inhabited setting to the transformed city. The modeled Coyotlatelco phase spans approximately 640–820 CE. At this viewing year, the separately dated LV 3 burials also provide neighborhood evidence. Together the records reveal multiple places of activity after major political change, although they do not establish one unbroken citywide population or a single new community.",
-              "sources": [
-                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D4C66E5D714E86E5F305A543E64529B/S1045663525000033a.pdf/introduction_what_happened_after_the_fall_of_teotihuacan.pdf"
-              ]
-            },
-            {
-              "text": "Modeled local occupation phase.",
+              "text": "East of the Sun Pyramid, the Pirul and Varillas tunnels began as quarries. Later occupants used underground spaces for work, daily life, burials and ritual. The excavation team models the local Coyotlatelco phase at about 640–820 CE.",
               "sources": [
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D4C66E5D714E86E5F305A543E64529B/S1045663525000033a.pdf/introduction_what_happened_after_the_fall_of_teotihuacan.pdf"
               ]
@@ -5169,16 +5159,10 @@
           "rows": []
         },
         {
-          "heading": "Mazapa occupations",
+          "heading": "Mazapa pottery and a workshop",
           "paragraphs": [
             {
-              "text": "The tunnel sequence includes a Mazapa occupation phase modeled to 940–1230 CE. This takes the story well beyond the conventional endpoint of Teotihuacan's principal urban-development phase. The studied underground spaces preserve working and living activities, including evidence of bifacial tool production in Pirul. The workshop's precise position in every chronological phase is not independently established in this introductory report. The useful comparison is between a place's changing uses over centuries and the much shorter history of the government that built its great monuments.",
-              "sources": [
-                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D4C66E5D714E86E5F305A543E64529B/S1045663525000033a.pdf/introduction_what_happened_after_the_fall_of_teotihuacan.pdf"
-              ]
-            },
-            {
-              "text": "Modeled local phase 940–1230 CE.",
+              "text": "The Pirul workshop contains debris from shaping stone tools on both faces. The excavators place it in the transition from Coyotlatelco to Mazapa. In Varillas, they found Mazapa vessels with funerary bundles. The modeled Mazapa phase spans about 940–1230 CE.",
               "sources": [
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D4C66E5D714E86E5F305A543E64529B/S1045663525000033a.pdf/introduction_what_happened_after_the_fall_of_teotihuacan.pdf"
               ]
@@ -5187,16 +5171,10 @@
           "rows": []
         },
         {
-          "heading": "Aztec-period return and ritual",
+          "heading": "A later return to the tunnels",
           "paragraphs": [
             {
-              "text": "Aztec III occupation evidence returns the studied tunnel landscape to view in approximately 1390–1460 CE. The intervening local hiatus matters: later use is a new episode in an old place, not proof that every earlier neighborhood remained continuously occupied. Teotihuacan's monumental remains and excavated spaces continued to offer settings for activity long after the Classic city's political system had ended. This final scene closes with a layered landscape, allowing the later record to remain visible without extending the original urban government's lifetime.",
-              "sources": [
-                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D4C66E5D714E86E5F305A543E64529B/S1045663525000033a.pdf/introduction_what_happened_after_the_fall_of_teotihuacan.pdf"
-              ]
-            },
-            {
-              "text": "Modeled evidence window after a local hiatus.",
+              "text": "Aztec III material in the excavated tunnels dates to about 1390–1460 CE in the published model. It follows a gap in the local sequence.",
               "sources": [
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D4C66E5D714E86E5F305A543E64529B/S1045663525000033a.pdf/introduction_what_happened_after_the_fall_of_teotihuacan.pdf"
               ]
@@ -5205,94 +5183,64 @@
           "rows": []
         },
         {
-          "heading": "Dated observations and named places",
+          "heading": "Dates by excavation context",
           "paragraphs": [],
           "rows": [
             {
               "name": "Teotihuacan — Superimposed Buildings heating estimate",
-              "dates": "414 CE–484 CE. Archaeomagnetic last-heating model interval; selected SHAWQ 2 K result.",
-              "architecture": "The sampled Superimposed Buildings floor has a modeled heating interval 414–484 CE.",
-              "limits": "Other curves return 421–483 and 274–391; show alternatives prominently. No single Great Fire or urban abandonment claim. Archaeomagnetic last-heating model interval; selected SHAWQ 2 K result. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "dates": "414–484 CE using the SHAWQ2K curve",
+              "architecture": "The magnetic signal in the sampled floor dates its last strong heating.",
+              "limits": "Other curves give 421–483 or 274–391 CE.",
               "sources": [
                 "https://www.mdpi.com/2571-550X/8/4/63"
               ]
             },
             {
               "name": "La Ventilla LV 2 — Coyotlatelco burial and reuse",
-              "dates": "540 CE–610 CE. Unmodeled calibrated 2σ probability component for Burial 27;88.5% reported for this range.",
-              "architecture": "Burial 27 was placed through earlier structures and associates Coyotlatelco pottery with local reuse.",
-              "limits": "One burial's calibrated probability component; not an occupation duration or exact arrival date. Unmodeled calibrated 2σ probability component for Burial 27;88.5% reported for this range. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "dates": "540–610 CE for 88.5% of the calibrated probability",
+              "architecture": "Burial 27 was placed through earlier structures and was associated with Coyotlatelco pottery.",
+              "limits": "An estimate for a single burial.",
               "sources": [
                 "https://www.cambridge.org/core/journals/radiocarbon/article/refining-ceramic-chronology-and-epiclassic-reoccupation-at-la-ventilla-teotihuacan-using-trapezoidal-bayesian-modeling/2DD984699F1C4531D949944A84371529"
               ]
             },
             {
               "name": "La Ventilla LV 3 — later reuse evidence",
-              "dates": "655 CE–775 CE. Combined reported unmodeled 2σ ranges for two Coyotlatelco burials.",
-              "architecture": "Burials 38 and 44 document later activity in the former lapidary workers' compound.",
-              "limits": "Evidence window only; sample size small and staggered abandonment remains a hypothesis. Combined reported unmodeled 2σ ranges for two Coyotlatelco burials. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "dates": "655–775 CE, calibrated ranges for two burials",
+              "architecture": "Burials 38 and 44 document later activity in the former stoneworkers’ compound.",
+              "limits": "A small sample suggests later reuse than at LV 2.",
               "sources": [
                 "https://www.cambridge.org/core/journals/radiocarbon/article/refining-ceramic-chronology-and-epiclassic-reoccupation-at-la-ventilla-teotihuacan-using-trapezoidal-bayesian-modeling/2DD984699F1C4531D949944A84371529"
               ]
             },
             {
               "name": "Teotihuacan tunnels — Coyotlatelco occupation",
-              "dates": "640 CE–820 CE. Bayesian modeled local occupation phase, approximate.",
-              "architecture": "The excavated tunnel sequence contains a Coyotlatelco occupation.",
-              "limits": "Applies to studied tunnels, not all Teotihuacan; no individual activity area assigned this range without its report. Bayesian modeled local occupation phase, approximate. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "dates": "About 640–820 CE",
+              "architecture": "The model places Coyotlatelco activity in the excavated tunnels.",
+              "limits": "A date range for the sampled tunnels.",
               "sources": [
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D4C66E5D714E86E5F305A543E64529B/S1045663525000033a.pdf/introduction_what_happened_after_the_fall_of_teotihuacan.pdf"
               ]
             },
             {
               "name": "Teotihuacan tunnels — Mazapa occupation",
-              "dates": "940 CE–1,230 CE. Bayesian modeled local occupation phase, approximate.",
-              "architecture": "Mazapa occupation followed the reported Coyotlatelco/Mazapa transition.",
-              "limits": "Does not fill the earlier transition or later hiatus with continuous activity. Bayesian modeled local occupation phase, approximate. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "dates": "About 940–1230 CE",
+              "architecture": "Mazapa vessels accompany funerary bundles in Varillas.",
+              "limits": "The workshop in Pirul dates to the preceding transition.",
               "sources": [
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D4C66E5D714E86E5F305A543E64529B/S1045663525000033a.pdf/introduction_what_happened_after_the_fall_of_teotihuacan.pdf"
               ]
             },
             {
               "name": "Teotihuacan tunnels — Aztec III occupation",
-              "dates": "1,390 CE–1,460 CE. Bayesian modeled local occupation phase, approximate.",
-              "architecture": "The sampled tunnel sequence records Aztec III use after a hiatus.",
-              "limits": "Last sampled phase is not an end date for ritual use everywhere. Bayesian modeled local occupation phase, approximate. Public place reference only; the named structure or excavated sample is not separately geolocated.",
+              "dates": "About 1390–1460 CE",
+              "architecture": "The sampled tunnels preserve Aztec III activity after a gap.",
+              "limits": "This estimate covers the last modeled phase in these excavations.",
               "sources": [
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D4C66E5D714E86E5F305A543E64529B/S1045663525000033a.pdf/introduction_what_happened_after_the_fall_of_teotihuacan.pdf"
               ]
             }
           ]
-        },
-        {
-          "heading": "Interpretations and remaining questions",
-          "paragraphs": [
-            {
-              "text": "Sun Pyramid construction models disagree; keep 170–310 proposal in guide with opposition, rather than publish it as settled construction.",
-              "sources": []
-            },
-            {
-              "text": "Samples from six contexts give different dates for their last strong heating. They do not establish one citywide Great Fire lasting from 400 to 650.",
-              "sources": []
-            },
-            {
-              "text": "No language or ethnicity can be assigned to all La Ventilla residents solely from ceramic style.",
-              "sources": []
-            },
-            {
-              "text": "The crops grown and the operation of particular canals require further evidence from plant remains and water-management studies.",
-              "sources": []
-            },
-            {
-              "text": "The locations of individual internal structures remain approximate within the wider city.",
-              "sources": []
-            },
-            {
-              "text": "Community-authored accounts of continuity are a gap in the sources presented here.",
-              "sources": []
-            }
-          ],
-          "rows": []
         }
       ],
       "sources": [
@@ -5315,6 +5263,22 @@
         {
           "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D4C66E5D714E86E5F305A543E64529B/S1045663525000033a.pdf/introduction_what_happened_after_the_fall_of_teotihuacan.pdf",
           "title": "Linda R. Manzanilla — Introduction: What Happened after the Fall of Teotihuacan?"
+        },
+        {
+          "url": "https://lugares.inah.gob.mx/sites/default/files/zonasf/382_teotihuacan.pdf#page=1",
+          "title": "INAH site plan and routes"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/moon-pyramid-project-and-the-teotihuacan-state-polity/B9BCECCEC6B02B87AB40A4A778DEFD0C",
+          "title": "Sugiyama and Cabrera Castro: 1998–2004 Moon Pyramid excavations"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/ancient-mesoamerica/article/abs/templo-de-quetzalcoatl-project-at-teotihuacan-a-preliminary-report/FA36BC5651BF83C91FBC6E8C973A8634",
+          "title": "Cabrera Castro, Sugiyama and Cowgill: Feathered Serpent Temple excavations"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/teotihuacan-complex-at-the-classic-maya-city-of-tikal-guatemala/1ABD72745DB20D55493B1A47CF267E77",
+          "title": "Houston et al. (2021): A Teotihuacan complex at Tikal"
         }
       ]
     },

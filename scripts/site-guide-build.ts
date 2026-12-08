@@ -18,6 +18,7 @@ import { copySite3DModels, site3DCSS, site3DHTML, validateSite3DManifest, type S
 import { guideSectionNavigation, siteGuideLayoutCSS } from './site-guide-layout';
 import { siteMapOpening, siteMapOpeningCSS } from './site-map-opening';
 import { sitePlanOpening, sitePlanOpeningMediaId } from './site-plan-opening';
+import { teotihuacanOpening } from './teotihuacan-opening';
 import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
 import { incaRoadOpening, incaRoadOpeningCSS } from './inca-road-opening';
 
@@ -126,7 +127,8 @@ export async function buildSiteGuides():Promise<void> {
     const includedIds=new Set([...guide.recordIds,...guide.referenceRecordIds??[]]);
     const rows = records.filter(r => includedIds.has(r.id));
     const maps=guide.kind==='culture'?[]:createGuideMaps(guide,records,guides);
-    const opening=sitePlanOpening(guide.id,media)??siteMapOpening(guide.id,maps,content.sections);
+    const opening=guide.id==='teotihuacan' ? teotihuacanOpening() :
+      sitePlanOpening(guide.id,media)??siteMapOpening(guide.id,maps,content.sections);
     const chronologyOpening=siteChronologyOpening(guide.id);
     const incaRoads=guide.id==='inca-civilization'&&content.roadNetwork;
     const overviews: {id:string;title:string;html:string}[]=[];
