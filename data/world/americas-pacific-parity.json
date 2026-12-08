@@ -6828,6 +6828,12 @@
       "title": "National Park Service National Register & Blackwater Draw Locality No. 1 Clovis Type Site record (New Mexico).",
       "url": "https://www.nps.gov/subjects/nationalregister/index.htm",
       "access": "Public domain government record"
+    },
+    {
+      "id": "amp-src-waihemo-2026-radiocarbon",
+      "title": "Wiggles, Plateaus, and Precision: High-Resolution Radiocarbon Dating of the Transition from Early East Polynesian to Classic Māori Society",
+      "url": "https://pacificarchaeology.org/index.php/journal/article/view/412",
+      "access": "Original archaeological study, including the Waihemo chronology, checked 2026-12-08."
     }
   ],
   "taxa": [],
@@ -7194,7 +7200,7 @@
       "dateBasis": "Published BCE calendar bounds encoded using astronomical year numbering.",
       "coordinates": [
         -116.72,
-        32.0
+        32
       ],
       "summary": "INAH archaeologists report a group of burials placed beneath large grinding stones. They provide a calendar age bracket for one individual.",
       "limits": "Regional coastline reference, 15–25 km. Published age range for one individual, with confidence level unreported in the bulletin.",
@@ -7295,7 +7301,7 @@
       "dateBasis": "X-ray fluorescence source characterization; published calibrated site chronology converted with 1950 minus cal BP.",
       "coordinates": [
         -117.8,
-        36.0
+        36
       ],
       "summary": "Eight small obsidian pieces at a San Miguel Island shell-midden site match the West Sugarloaf source in the inland Coso volcanic field. Their site context places this material connection thousands of years before the large later shell-bead industries.",
       "limits": "The site's 6440–6270 cal BP chronology is contextual. Surface collection does not establish the date of each piece. Exchange through successive communities is an interpretation; no particular mainland trail or sea crossing is recovered.",
@@ -7891,7 +7897,7 @@
       "dateLabel": "500 cm conventional charcoal: 1920 ± 70 ¹⁴C BP, 1981–1613 cal BP at 2σ. 80 cm AMS charcoal: 1800 ± 40 ¹⁴C BP, 1809–1543 cal BP at 2σ. Gaspar et al. (2019), Tabl",
       "dateBasis": "Published SHCal04 calibrations for charcoal. Map year equals 1950 minus calibrated BP. The two sample intervals are −31 to 337 and 141 to 407 in astronomical year numbering.",
       "coordinates": [
-        -43.0,
+        -43,
         -22.67
       ],
       "summary": "People at Sernambetiba raised small mounds of shell near Guanabara Bay and covered some with more layers that joined them together. Excavators found fish bones, charcoal and human burials at the site.",
@@ -8177,7 +8183,7 @@
       "dateLabel": "The provincial site designation estimates first evidence at approximately 6,000 years ago.",
       "dateBasis": "Approximate heritage estimate (~6,000 years ago).",
       "coordinates": [
-        -96.0,
+        -96,
         51.1
       ],
       "summary": "The Wanipigow Lake site preserves a long sequence of activity along water and forest resources. Manitoba’s heritage description places its earliest habitation evidence around six thousand years ago.",
@@ -8407,8 +8413,8 @@
       "dateLabel": "6131–5995 cal yr BP",
       "dateBasis": "1950 minus published calibrated-BP endpoints. Raw laboratory ages are not recalibrated.",
       "coordinates": [
-        -135.0,
-        60.0
+        -135,
+        60
       ],
       "summary": "A preserved throwing dart combines birch shaft sections, sinew, a stone point and feather fletching. Chemical analysis identified beaver castoreum on the artifact, revealing an additional material in ancient hunting technology.",
       "limits": "The dated artifact is an occurrence, not a permanent settlement. Exact ice-patch coordinates are omitted. Castoreum’s presence does not prove one exclusive practical or ceremonial purpose.",
@@ -8434,7 +8440,7 @@
       "dateLabel": "About 1050–950 BC; order normalized from 950–1050 BC",
       "dateBasis": "Astronomical year=1−BCE; source calendar endpoints retained.",
       "coordinates": [
-        -71.0,
+        -71,
         81.8
       ],
       "summary": "Parks Canada describes Rivendell near Lake Hazen as an occupation around 1000 BCE associated with a transition between Independence I and Independence II archaeological assemblages.",
@@ -9432,7 +9438,7 @@
       "dateLabel": "13,317–12,633 cal BP, conservative associated-wood chronology",
       "dateBasis": "Associated pine wood; Calib 7.0.2 / IntCal13 reported by McLaren et al.",
       "coordinates": [
-        -128.0,
+        -128,
         51.6
       ],
       "summary": "McLaren and colleagues report 29 human footprints representing at least three people, including a juvenile, on Calvert Island. The conservative published envelope is 13,317–12,633 cal BP; narrower rounded wording elsewhere in the paper should not replace that full envelope.",
@@ -9534,7 +9540,7 @@
       "dateLabel": "10,210±60 radiocarbon BP;11,959±252 cal BP",
       "dateBasis": "Published calibrated range; astronomical year=1950 minus cal BP. No independent recalibration.",
       "coordinates": [
-        -71.0,
+        -71,
         42.5
       ],
       "summary": "The Neponset site in eastern Massachusetts has several concentrations of stone tools, including fluted projectile points. Charcoal from an excavated feature supplies the date shown here.",
@@ -9560,7 +9566,7 @@
       "dateLabel": "12,363±235 and 12,335±253 cal BP at 2σ; combined outer envelope",
       "dateBasis": "Published calibrated range; astronomical year=1950 minus cal BP. No independent recalibration.",
       "coordinates": [
-        -71.0,
+        -71,
         42.5
       ],
       "summary": "At Bull Brook in Ipswich, Massachusetts, archaeologists identified many separate concentrations of stone tools and recovered burned animal bones. Two dated bone samples provide the combined date range shown here.",
@@ -9952,7 +9958,7 @@
       "dateBasis": "2010 minus 12,100 to 10,500 years; IRSL, not calibrated radiocarbon BP",
       "coordinates": [
         -111.5,
-        57.0
+        57
       ],
       "summary": "At Quarry of the Ancestors (HhOv-319), artifacts in a periglacial sediment sequence support early human activity near the Pleistocene–Holocene transition. Associated upper aeolian sand yielded an IRSL age of 11.3 ± 0.8 ka.",
       "limits": "Sediment age and archaeological stratigraphy constrain activity indirectly. This is neither an exact human-arrival date nor the date of Lake Agassiz flooding; Table 1 uses 2010 CE as datum.",
@@ -9977,7 +9983,7 @@
       "dateBasis": "Uncorrected Early Woodland radiocarbon span (770–450 BCE).",
       "coordinates": [
         -84.7,
-        39.0
+        39
       ],
       "summary": "The West Runway site in Boone County includes Early Woodland pits, pottery and plant remains. The state report gives uncorrected radiocarbon dates spanning 770–450 BC.",
       "limits": "These are not calibrated calendar BCE dates. Repeated use and plant remains do not establish permanent residence, population or ethnic identity.",
@@ -10126,7 +10132,7 @@
       "dateLabel": "Early and Middle Holocene; individual phase dates not extracted",
       "dateBasis": "Editorial period guide; approximate context only",
       "coordinates": [
-        -65.0,
+        -65,
         -14.8
       ],
       "summary": "Investigation of three forest islands, including Isla del Tesoro, identifies shell middens indicating Early and Middle Holocene hunter-gatherer activity in western Amazonia.",
@@ -10328,7 +10334,7 @@
       "dateBasis": "Published calendar window retained where explicit; no recalibration of radiocarbon BP. Calendar BP referenced to 1950.",
       "coordinates": [
         -110.6,
-        46.0
+        46
       ],
       "summary": "Single-amino-acid dating places the human sample in agreement with associated antler tools.",
       "limits": "Sample-specific window; distinguish the paper’s separately averaged burial estimate and older 2014 date.",
@@ -10378,7 +10384,7 @@
       "dateBasis": "Published calendar window retained where explicit; no recalibration of radiocarbon BP. Calendar BP referenced to 1950.",
       "coordinates": [
         -107.9,
-        44.0
+        44
       ],
       "summary": "Mammoth bone associated with bone pile 2 and Clovis tools supplies this source-specific activity window.",
       "limits": "Not a whole-site founding date, a village population or continuous settlement.",
@@ -10480,7 +10486,7 @@
       "dateLabel": "600–200 B.C.",
       "dateBasis": "Source chronology retained. BCE uses astronomical year numbering; no new calibration.",
       "coordinates": [
-        -90.0,
+        -90,
         30.3
       ],
       "summary": "The official exhibit places Tchefuncte site use on Lake Pontchartrain’s north shore at 600–200 BCE; two middens preserve shell and domestic refuse.",
@@ -10859,7 +10865,7 @@
       "dateLabel": "4840–4160 cal BP; corresponding published conventional ages c.4190–3950 BP",
       "dateBasis": "Published calendar dates retained; calibrated BP converted arithmetically from 1950. Uncalibrated BP and TL ages not recalibrated.",
       "coordinates": [
-        -54.0,
+        -54,
         -33.7
       ],
       "summary": "Basal dates at mounds Gamma and Alfa support early construction of a household-and-plaza community.",
@@ -10884,7 +10890,7 @@
       "dateLabel": "By c.4000 BP, calibration not established in this statement",
       "dateBasis": "Approximate cultigen horizon (~4000 BP).",
       "coordinates": [
-        -54.0,
+        -54,
         -33.7
       ],
       "summary": "Archaeobotanical evidence at Los Ajos and neighboring sites indicates incorporation of crops into local food economies.",
@@ -11064,7 +11070,7 @@
       "dateLabel": "Component 1 modeled hearth ages 13,485–13,305 cal BP (2σ)",
       "dateBasis": "Published calibrated BP referenced to 1950; no recalibration or conversion of uncalibrated determinations.",
       "coordinates": [
-        -149.0,
+        -149,
         63.9
       ],
       "summary": "Dry Creek HEA-005 — Component 1 hearths supplies a locality-specific archaeological phase previously absent from the current atlas.",
@@ -11090,7 +11096,7 @@
       "dateLabel": "Feature 11.01 modeled 2σ age 11,060–10,590 cal BP; 9480 ± 35 and 9460 ± 40 14C BP assays combined",
       "dateBasis": "Published calibrated BP referenced to 1950; no recalibration or conversion of uncalibrated determinations.",
       "coordinates": [
-        -149.0,
+        -149,
         63.9
       ],
       "summary": "Dry Creek HEA-005 — Component 2 hearth supplies a locality-specific archaeological phase previously absent from the current atlas.",
@@ -11116,7 +11122,7 @@
       "dateLabel": "CZ4b published modeled summary 14177–13900 cal BP; boundary means",
       "dateBasis": "Published calibrated BP referenced to 1950; no recalibration or conversion of uncalibrated determinations.",
       "coordinates": [
-        -146.0,
+        -146,
         64.3
       ],
       "summary": "For Swan Point’s archaeological layer CZ4b, the published dating model gives average beginning and ending estimates around 14,177 and 13,900 calibrated years before 1950. These averages do not show continuous occupation or the full uncertainty around either boundary.",
@@ -11141,7 +11147,7 @@
       "dateLabel": "CZ4a published modeled summary 13387–13113 cal BP; boundary means",
       "dateBasis": "Published calibrated BP referenced to 1950; no recalibration or conversion of uncalibrated determinations.",
       "coordinates": [
-        -146.0,
+        -146,
         64.3
       ],
       "summary": "For Swan Point’s archaeological layer CZ4a, the published dating model gives average beginning and ending estimates around 13,387 and 13,113 calibrated years before 1950. They summarize modeled boundaries rather than a securely bounded period of continuous residence.",
@@ -11166,7 +11172,7 @@
       "dateLabel": "CZ3b published modeled summary 12802–12516 cal BP; boundary means",
       "dateBasis": "Published calibrated BP referenced to 1950; no recalibration or conversion of uncalibrated determinations.",
       "coordinates": [
-        -146.0,
+        -146,
         64.3
       ],
       "summary": "For Swan Point’s archaeological layer CZ3b, the published model gives average beginning and ending estimates around 12,802 and 12,516 calibrated years before 1950. Sparse and uneven sampling limits conclusions about how continuously people used the site.",
@@ -11191,7 +11197,7 @@
       "dateLabel": "CZ3a published modeled summary 11886–11428 cal BP; boundary means",
       "dateBasis": "Published calibrated BP referenced to 1950; no recalibration or conversion of uncalibrated determinations.",
       "coordinates": [
-        -146.0,
+        -146,
         64.3
       ],
       "summary": "For Swan Point’s archaeological layer CZ3a, average modeled beginning and ending estimates are around 11,886 and 11,428 calibrated years before 1950. These are statistical boundary summaries, not proof that occupation filled every intervening year.",
@@ -11216,7 +11222,7 @@
       "dateLabel": "CZ2b published modeled summary 10714–7935 cal BP; boundary means",
       "dateBasis": "Published calibrated BP referenced to 1950; no recalibration or conversion of uncalibrated determinations.",
       "coordinates": [
-        -146.0,
+        -146,
         64.3
       ],
       "summary": "For Swan Point’s archaeological layer CZ2b, average modeled beginning and ending estimates are around 10,714 and 7,935 calibrated years before 1950. The compressed deposits and uneven dating evidence do not establish continuous residence across this long span.",
@@ -11406,7 +11412,7 @@
       "dateBasis": "Published OxCal 4.4/IntCal20 calibrated 2σ ranges retained; calendar BP datum 1950. Astronomical year = 1950 minus cal BP. Uncalibrated AMS ages retained without conversion; no recalibration.",
       "coordinates": [
         -118.6,
-        40.0
+        40
       ],
       "summary": "A sandal fragment from Leonard Rockshelter was directly dated to 3000–2860 cal BP (2σ).",
       "limits": "Direct artifact chronology; deposition/use may differ from plant age. Uncertain provenience limits phase association. Gaps between artifact dates do not prove disuse. Matting range crosses BCE/CE. No residence inferred.",
@@ -11431,7 +11437,7 @@
       "dateBasis": "Published OxCal 4.4/IntCal20 calibrated 2σ ranges retained; calendar BP datum 1950. Astronomical year = 1950 minus cal BP. Uncalibrated AMS ages retained without conversion; no recalibration.",
       "coordinates": [
         -118.6,
-        40.0
+        40
       ],
       "summary": "A possible cradleboard fragment from Leonard Rockshelter was directly dated to 3000–2860 cal BP (2σ).",
       "limits": "Direct artifact chronology; deposition/use may differ from plant age. Uncertain provenience limits phase association. Gaps between artifact dates do not prove disuse. Matting range crosses BCE/CE. No residence inferred.",
@@ -11456,7 +11462,7 @@
       "dateBasis": "Published OxCal 4.4/IntCal20 calibrated 2σ ranges retained; calendar BP datum 1950. Astronomical year = 1950 minus cal BP. Uncalibrated AMS ages retained without conversion; no recalibration.",
       "coordinates": [
         -118.6,
-        40.0
+        40
       ],
       "summary": "A cradleboard fragment from Leonard Rockshelter was directly dated to 2145–1995 cal BP (2σ).",
       "limits": "Direct artifact chronology; deposition/use may differ from plant age. Uncertain provenience limits phase association. Gaps between artifact dates do not prove disuse. Matting range crosses BCE/CE. No residence inferred.",
@@ -11481,7 +11487,7 @@
       "dateBasis": "Published OxCal 4.4/IntCal20 calibrated 2σ ranges retained; calendar BP datum 1950. Astronomical year = 1950 minus cal BP. Uncalibrated AMS ages retained without conversion; no recalibration.",
       "coordinates": [
         -118.6,
-        40.0
+        40
       ],
       "summary": "A matting fragment from Leonard Rockshelter was directly dated to 1985–1795 cal BP (2σ).",
       "limits": "Direct artifact chronology; deposition/use may differ from plant age. Uncertain provenience limits phase association. Gaps between artifact dates do not prove disuse. Matting range crosses BCE/CE. No residence inferred.",
@@ -12702,7 +12708,7 @@
       "dateBasis": "Published calibrated BCE bounds converted to astronomical year (1 BCE = 0).",
       "coordinates": [
         -80.43,
-        8.0
+        8
       ],
       "summary": "The Monagrillo type site occupied the active shore of Parita Bay. Shell evidence suggests much use occurred in the dry season.",
       "limits": "The site range is 2800–1400 calibrated BCE, later than the earliest regional ware. Seasonal use is not an uninterrupted village census.",
@@ -12777,7 +12783,7 @@
       "dateBasis": "Published calibrated BCE bounds converted to astronomical year (1 BCE = 0).",
       "coordinates": [
         -80.43,
-        8.0
+        8
       ],
       "summary": "Analysis found layered-slab construction and relatively high firing temperatures in Monagrillo ware. The findings challenge descriptions of it as merely expedient pottery.",
       "limits": "3520–1300 calibrated BCE describes the regional ware, not the entire life of one site. Production methods do not identify a migration route.",
@@ -12801,8 +12807,8 @@
       "dateLabel": "Approximately 5500 cal BP",
       "dateBasis": "5500 cal BP converted using 1950 CE base; approximate modeled peak.",
       "coordinates": [
-        -89.0,
-        46.0
+        -89,
+        46
       ],
       "summary": "A model of 76 radiocarbon dates associated with copper use places a major peak around 5500 calibrated years BP.",
       "limits": "The model describes the sampled record, not ore tonnage or a mine opening. Its earliest prediction is not itself a directly dated copper specimen.",
@@ -13303,7 +13309,7 @@
       "dateBasis": "Dates belong to the specified source, specimen context or document; no dates inferred from present-day distribution.",
       "coordinates": [
         -76.5,
-        43.0
+        43
       ],
       "summary": "A reassessment of directly dated cooking residues supports maize use in northeastern North America by about 290 BCE. The timing precedes the much later agricultural intensification often associated with village life.",
       "limits": "Broad regional locator for the synthesis; it does not identify a single village or establish that maize was already a staple everywhere.",
@@ -16280,7 +16286,7 @@
       "dateBasis": "AMS charred *Zea mays* kernels & canal irrigation stratigraphy",
       "coordinates": [
         -106.5,
-        24.0
+        24
       ],
       "summary": "Earliest dated Mesoamerican-to-Southwest highland crop corridor on the US–Mexico borderlands.",
       "limits": "Propagule transfer along upland corridors leaves light archaeological trace compared to canal villages.",
@@ -19159,7 +19165,7 @@
       "dateLabel": "Early 1500s CE under Huayna Capac; approximate 1500–1525 window, not an exact transport schedule.",
       "dateBasis": "Historical source context and explicitly stated retrospective or reign-level chronology; approximate, not a dated shipment.",
       "coordinates": [
-        -67.0,
+        -67,
         -17.8
       ],
       "summary": "Paria served as a collecting and storage center before Cochabamba maize was carried onward to Cusco. The two legs describe one documented imperial redistribution chain.",
@@ -19453,7 +19459,7 @@
       "dateBasis": "Chronology of the upper Mound 13 building rests on associated radiocarbon dates and comparisons among artifacts.",
       "coordinates": [
         -84.4,
-        35.0
+        35
       ],
       "summary": "People at Mound City also used copper from the southern Appalachians. The southern source dominates the small set of specimens examined from Mound 13.",
       "limits": "The sample represents several specific contexts and does not estimate the proportion of southern copper used at the whole ceremonial center. The matched source could lie anywhere in the regional ore belt.",
@@ -19634,7 +19640,7 @@
       "dateBasis": "Stable-isotope comparison to ancient shell-source populations and a published direct radiocarbon date; calendar conversion 1950 minus cal BP.",
       "coordinates": [
         -119.7,
-        34.0
+        34
       ],
       "summary": "An Olivella saucer bead found at Santa Rita in the inland East Bay has an isotope signature consistent with southern California shell. Its direct date of about 333–476 CE provides an early anchor for northward coastal material movement.",
       "limits": "The authors describe regional isotope separation as tentative and leave some specimens unassigned. This bead cannot identify a particular island workshop or the path by which it reached Pleasanton. Its shell age may precede final deposition.",
@@ -20258,7 +20264,7 @@
       "dateBasis": "Direct dates on bone anchor scarlet macaws in the archaeological record. The inferred original stock region draws on a separate mitochondrial DNA comparison.",
       "coordinates": [
         -94.5,
-        17.0
+        17
       ],
       "summary": "Scarlet macaws reached Pueblo Bonito far from their tropical range. Direct dates on bones place birds at Chaco across more than two centuries.",
       "limits": "DNA points toward an ancestral stock region in the northern range of the scarlet macaw. An intermediate breeding colony is plausible, and the route taken by particular birds is unknown.",
@@ -21505,7 +21511,7 @@
       "dateLabel": "Late 1400s or early 1500s; approximate published wording",
       "dateBasis": "Documentary year or published archaeological calendar chronology retained.",
       "coordinates": [
-        -101.0,
+        -101,
         49.3
       ],
       "summary": "Bison scapula hoes recovered at the Olson site provide evidence for local cultivation south of Melita. The research team dates material associated with the farmers to the late 1400s or early 1500s.",
@@ -22539,7 +22545,7 @@
       "dateBasis": "Published calibrated range; astronomical year=1950 minus cal BP. No independent recalibration.",
       "coordinates": [
         -67.1,
-        45.0
+        45
       ],
       "summary": "At Sipp IB on Sipp Bay near Perry, Maine, excavators recovered stone artifacts and highly fragmented animal bones from a shell-bearing deposit. A mammal-bone sample provides the date shown here.",
       "limits": "The excavated deposit must be distinguished from loose finds on the eroding beach. The sample dates one part of the site, not every nearby artifact.",
@@ -22788,7 +22794,7 @@
       "dateLabel": "The primary study reports Middle and Late Woodland components. Earlier charcoal age estimates run from the fifth to the eighteenth centuries CE, with significan",
       "dateBasis": "Reported Woodland charcoal span (5th–18th centuries CE), with source cautions retained.",
       "coordinates": [
-        -90.0,
+        -90,
         48.22
       ],
       "summary": "At Martin-Bird, habitation deposits beside Whitefish Lake held many pottery styles. The largest group was Blackduck pottery. Investigators also used microscopic food residues to study how people used their pots.",
@@ -23014,7 +23020,7 @@
       "dateBasis": "Published calibrated range; astronomical year=1950 minus cal BP. No independent recalibration.",
       "coordinates": [
         -67.1,
-        45.0
+        45
       ],
       "summary": "At Sipp IA on Sipp Bay near Perry, Maine, excavators found pottery, fish and mammal remains, and a shell-bearing deposit beside a gravel surface interpreted as a dwelling floor or work area. Mammal bones supplied the dates.",
       "limits": "The dated deposits belong to the Woodland period. Older beach-collected objects cannot all be assigned to this excavated living surface.",
@@ -23463,7 +23469,7 @@
       "dateLabel": "550–1,000 CE",
       "dateBasis": "Uses the archaeological date or period estimated in the cited study.",
       "coordinates": [
-        -70.0,
+        -70,
         8.4
       ],
       "summary": "Archaeologists documented an engineered field system in the Barinas llanos and assigned it to Late Gaván activity.",
@@ -24312,18 +24318,19 @@
         "pacific"
       ],
       "kind": "archaeology",
-      "start": 1300,
-      "end": 1500,
-      "dateLabel": "1,300–1,500 CE",
-      "dateBasis": "Uses the published archaeological date bounds without recalibration.",
+      "start": 1320,
+      "end": 1440,
+      "dateLabel": "1320–1440 CE",
+      "dateBasis": "Published radiocarbon model based on selected short-lived samples and their archaeological contexts.",
       "coordinates": [
         170.82,
         -45.49
       ],
-      "summary": "Studies of preserved material from an early Māori village near the Shag River mouth show daily subsistence and health evidence, including traces of intestinal parasites.",
-      "limits": "Public Waihemo estuary vicinity, several kilometres. Radiocarbon dates from this part of the site fall within 1300–1500. The excavators infer that the occupation itself lasted about 20–50 years.",
+      "summary": "At the Waihemo estuary, hearths, shell and bone record coastal food gathering. Preserved material also contains traces of intestinal parasites.",
+      "limits": "Public Waihemo estuary vicinity. The newer radiocarbon model suggests repeated use from about 1320 to 1440 CE. Earlier excavators interpreted the village as a shorter occupation.",
       "sourceIds": [
-        "amp-src-new-discoveries-from-the-early-m-ori"
+        "amp-src-new-discoveries-from-the-early-m-ori",
+        "amp-src-waihemo-2026-radiocarbon"
       ]
     },
     {
@@ -26419,7 +26426,7 @@
       "dateBasis": "Explicit long-term settlement framing and a continuous regional historical account through the twentieth century.",
       "coordinates": [
         175.5,
-        -39.0
+        -39
       ],
       "summary": "Te Ara traces Māori settlement from Polynesian arrivals by 1300 through pre-European tribal society, colonial contact, nineteenth-century communities and twentieth-century Māori life. Its overview explicitly describes more than seven centuries of settlement.",
       "limits": "1300 is a conservative 'settled by' boundary, not an exact arrival year. Regional continuity permits relocation, land loss, migration and substantial cultural change; it does not imply fixed territorial boundaries or an unchanged population. The 1934 endpoint is only the app horizon.",
@@ -26593,7 +26600,7 @@
       "dateLabel": "Mungo ancestors approximately 40,000 years ago.",
       "dateBasis": "Rounded institutional age displayed approximately relative to 1950; no narrow confidence interval.",
       "coordinates": [
-        143.0,
+        143,
         -33.8
       ],
       "summary": "Willandra Lakes documentation places the Lake Mungo mortuary evidence at approximately forty thousand years ago.",
@@ -26795,8 +26802,8 @@
       "dateLabel": "3397-3115 cal BP, modeled 95% onset.",
       "dateBasis": "Published calendar estimate; cal BP converted as 1950 minus BP; BCE as astronomical year 1 minus BCE. No new calibration.",
       "coordinates": [
-        151.0,
-        -4.0
+        151,
+        -4
       ],
       "summary": "The model places Lapita expansion elsewhere in the Bismarcks after the earliest Mussau evidence.",
       "limits": "The regional anchor is neither an excavated settlement nor an exact route.",
@@ -26821,7 +26828,7 @@
       "dateBasis": "Published calendar estimate; cal BP converted as 1950 minus BP; BCE as astronomical year 1 minus BCE. No new calibration.",
       "coordinates": [
         145.5,
-        15.0
+        15
       ],
       "summary": "The Mariana settlement model yields an onset bracket of 3230-3085 cal BP.",
       "limits": "The regional chronology does not identify sailing paths or return voyages.",
@@ -26997,7 +27004,7 @@
       "dateBasis": "Published calendar estimate; cal BP converted as 1950 minus BP; BCE as astronomical year 1 minus BCE. No new calibration.",
       "coordinates": [
         167.94,
-        -29.0
+        -29
       ],
       "summary": "Four Mount Bates charcoal dates indicate activity beyond the previously known Emily Bay settlement area.",
       "limits": "Calibrated Table 1 values are used instead of converting headline 600-700 years directly. Unidentified charcoal may carry inbuilt age; this is not an exact founding date.",
@@ -27423,7 +27430,7 @@
       "dateBasis": "Calibrated years BP use 1950 CE as their base; astronomical map year = 1950 minus cal BP. Range bounds are possible dates, not continuous occupation.",
       "coordinates": [
         120.5,
-        -25.0
+        -25
       ],
       "summary": "The excavated sequence places initial occupation within a modeled 50,010–45,190 cal BP range. Stone artifacts document human activity in the desert interior.",
       "limits": "The estimate approaches radiocarbon’s practical limit and basal sediments resisted luminescence sampling. Episodic activity and later phases must not become one continuously occupied town.",
@@ -27448,7 +27455,7 @@
       "dateBasis": "Calibrated years BP use 1950 CE as their base; astronomical map year = 1950 minus cal BP. Range bounds are possible dates, not continuous occupation.",
       "coordinates": [
         120.5,
-        -25.0
+        -25
       ],
       "summary": "A separate artifact-bearing phase at Karnatukul falls within 25,370–17,930 cal BP, showing human activity during glacial conditions.",
       "limits": "This phase is separate from the earliest occupation model. The window is not a count of visitors or proof of continuous residence in every intervening year.",
@@ -27697,7 +27704,7 @@
       "dateLabel": "3348–3081 cal BP; BP referenced to 1950",
       "dateBasis": "Direct AMS radiocarbon age on dingo bone.",
       "coordinates": [
-        127.0,
+        127,
         -31.9
       ],
       "summary": "Dingo bones establish presence in southern Australia by the published 3348–3081 cal BP interval. Direct dating revises assumptions drawn from surrounding deposits.",
@@ -28809,7 +28816,7 @@
       "dateLabel": "c. 34,000–22,000 cal BP (OSL / Bayesian)",
       "dateBasis": "Calibrated radiocarbon, OSL luminescence, U-series dating, or archival historical records.",
       "coordinates": [
-        151.0,
+        151,
         -33.81
       ],
       "summary": "Stratified alluvial terrace excavations at Parramatta preserve First Nations pre-LGM stone tool assemblages and intensive pigment/ochre processing.",
@@ -28914,7 +28921,7 @@
       "dateLabel": "c. 49,000–12,000 cal BP",
       "dateBasis": "Calibrated radiocarbon, OSL luminescence, U-series dating, or archival historical records.",
       "coordinates": [
-        139.0,
+        139,
         -30.4
       ],
       "summary": "Stratified gypsum-ash hearth layers preserve Australia's earliest secure arid-interior occupation (~49 ka), bone needles, backed artifacts, red ochre, and megafauna associations.",
@@ -30846,7 +30853,7 @@
       "dateBasis": "Calibrated radiocarbon, OSL luminescence, U-series dating, or archival historical records.",
       "coordinates": [
         -149.56,
-        -17.0
+        -17
       ],
       "summary": "Because coral atolls lack volcanic stone, every basalt artifact excavated on Tetiʻaroa was imported—geochemistry links them across Tahiti, Raʻiatea, Eiao (Marquesas), and Rurutu (Australs).",
       "limits": "Cyclone overwash disturbs shallow atoll stratigraphy.",
@@ -31367,7 +31374,7 @@
       "dateBasis": "Geochemical XRF/LA-ICP-MS sourcing, radiocarbon chronology of exchange contexts, and ethnohistorical records.",
       "coordinates": [
         -140.7,
-        -8.0
+        -8
       ],
       "summary": "Geochemical sourcing identifies Eiao fine-grained phonolitic basalt adzes recovered across the Societies (Moʻorea/Tetiʻaroa), Tuamotus, Cooks, and Line Islands over 2,400 km southwest.",
       "limits": "Voyaging spheres contracted after ~1500 CE as inter-archipelago contact slowed.",
@@ -32270,8 +32277,8 @@
       "dateLabel": "Australian arrival, January 1788; British departure in 1787 is contextual",
       "dateBasis": "Dated historical observation or explicitly bounded alternatives in the cited source.",
       "coordinates": [
-        155.0,
-        -40.0
+        155,
+        -40
       ],
       "summary": "The First Fleet sailed from England in May 1787 carrying convicts alongside officials, marines and other people. Its ships reached Botany Bay in January 1788 and moved to Port Jackson on 26 January.",
       "limits": "Only the in-scope Australian arrival is plotted. The voyage began in Britain in 1787; the incoming edge is a directional symbol, not a ship position or reconstructed route.",
@@ -33060,7 +33067,7 @@
       "dateLabel": "1791-08; grounding and sinking sequence",
       "dateBasis": "Historical loss year from the cited institutional source.",
       "coordinates": [
-        144.0,
+        144,
         -11.4
       ],
       "summary": "Pandora was lost near the northern Great Barrier Reef in 1791 while returning from its search for the Bounty mutineers.",
@@ -33112,40 +33119,40 @@
       "dateLabel": "~17,000–12,500 BCE (~19–14.5 ka)",
       "coordinates": [
         [
-          168.0,
+          168,
           65.5
         ],
         [
-          -164.0,
-          62.0
+          -164,
+          62
         ],
         [
-          -148.0,
+          -148,
           59.5
         ],
         [
-          -131.0,
+          -131,
           53.5
         ],
         [
-          -124.0,
+          -124,
           44.5
         ],
         [
           -119.5,
-          34.0
+          34
         ],
         [
-          -104.0,
-          20.0
+          -104,
+          20
         ],
         [
-          -81.0,
-          8.0
+          -81,
+          8
         ],
         [
           -79.5,
-          -8.0
+          -8
         ],
         [
           -73.2,
@@ -33174,12 +33181,12 @@
       "dateLabel": "~11,500–10,750 BCE (~13.5–12.7 ka)",
       "coordinates": [
         [
-          -138.0,
-          64.0
+          -138,
+          64
         ],
         [
-          -118.0,
-          55.0
+          -118,
+          55
         ],
         [
           -110.6,
@@ -33232,12 +33239,12 @@
       "dateLabel": "~13,000–9,000 BCE (~15–11 ka)",
       "coordinates": [
         [
-          -80.0,
+          -80,
           8.5
         ],
         [
-          -74.0,
-          4.0
+          -74,
+          4
         ],
         [
           -79.2,
@@ -33249,15 +33256,15 @@
         ],
         [
           -54.7,
-          -2.0
+          -2
         ],
         [
-          -44.0,
+          -44,
           -19.6
         ],
         [
           -70.1,
-          -52.0
+          -52
         ]
       ],
       "summary": "Ancient DNA from Anzick-1, Lagoa Santa, and Patagonia alongside early sites (Monte Verde II, Huaca Prieta, Serranía de la Lindosa, Pedra Pintada, Fell’s Cave) reveals an astonishingly rapid dispersal across South American coasts, high Andes, Amazon rainforests, and Patagonian steppes.",
@@ -33282,28 +33289,28 @@
       "dateLabel": "~3000 BCE – 1400 CE",
       "coordinates": [
         [
-          178.0,
-          66.0
+          178,
+          66
         ],
         [
-          -165.0,
-          66.0
+          -165,
+          66
         ],
         [
-          -135.0,
+          -135,
           69.5
         ],
         [
-          -95.0,
-          71.0
+          -95,
+          71
         ],
         [
-          -70.0,
-          70.0
+          -70,
+          70
         ],
         [
-          -52.0,
-          69.0
+          -52,
+          69
         ]
       ],
       "summary": "Distinct later Siberian-derived dispersals peopled the High Arctic: Paleo-Eskimo (Saqqaq, Pre-Dorset, Dorset) starting ~5,000 years ago, followed ~1,000 years ago by Neo-Eskimo Thule Inuit whalers who expanded rapidly from Alaska to Greenland.",
@@ -33327,7 +33334,7 @@
       "dateLabel": "~4000 BCE – 1000 CE",
       "coordinates": [
         [
-          -62.0,
+          -62,
           9.5
         ],
         [
@@ -33339,7 +33346,7 @@
           18.4
         ],
         [
-          -70.0,
+          -70,
           18.6
         ],
         [

@@ -3927,7 +3927,7 @@
     },
     {
       "id": "cov15-aotearoa-shag-mouth",
-      "revision": 1,
+      "revision": 2,
       "type": "occurrence",
       "title": "Early community on the Waihemo coast",
       "culture": {
@@ -3948,12 +3948,12 @@
       "routeKind": "schematic",
       "time": {
         "kind": "occurrence",
-        "start": 1300,
-        "end": 1500,
+        "start": 1320,
+        "end": 1440,
         "approximate": true,
-        "original": "1,300–1,500 CE",
-        "method": "Uses the published archaeological date bounds without recalibration.",
-        "interpretation": "Radiocarbon dates from this part of the site fall within 1300–1500. The excavators infer that the occupation itself lasted about 20–50 years."
+        "original": "1320–1440 CE",
+        "method": "Published radiocarbon model based on selected short-lived samples and their archaeological contexts.",
+        "interpretation": "The newer radiocarbon model suggests repeated use from about 1320 to 1440 CE. Earlier excavators interpreted the village as a shorter occupation."
       },
       "history": {
         "kind": "attestation",
@@ -3963,15 +3963,21 @@
       "claims": [
         {
           "id": "local-evidence",
-          "text": "Studies of preserved material from an early Māori village near the Shag River mouth show daily subsistence and health evidence, including traces of intestinal parasites.",
+          "text": "At the Waihemo estuary, hearths, shell and bone record coastal food gathering. Preserved material also contains traces of intestinal parasites.",
           "status": "well-supported",
-          "explanation": "Radiocarbon dates from this part of the site fall within 1300–1500. The excavators infer that the occupation itself lasted about 20–50 years.",
+          "explanation": "The newer radiocarbon model suggests repeated use from about 1320 to 1440 CE. Earlier excavators interpreted the village as a shorter occupation.",
           "support": [
             {
               "sourceId": "cov15-src-aotearoa-waihemo",
               "locator": "Site introduction and High Dune analysis",
               "stance": "supports",
-              "note": "Radiocarbon dates from this part of the site fall within 1300–1500. The excavators infer that the occupation itself lasted about 20–50 years."
+              "note": "The preserved samples contain evidence of food and intestinal parasites."
+            },
+            {
+              "sourceId": "cov15-src-aotearoa-waihemo-redating",
+              "locator": "Waihemo radiocarbon model and results",
+              "stance": "supports",
+              "note": "The newer radiocarbon model suggests repeated use from about 1320 to 1440 CE. Earlier excavators interpreted the village as a shorter occupation."
             }
           ]
         }
@@ -3985,16 +3991,26 @@
           "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/arco.5315",
           "access": "Relevant passage, table or section of original text inspected 2026-11-18.",
           "id": "cov15-src-aotearoa-waihemo"
+        },
+        {
+          "authors": "Fiona Petchey and colleagues",
+          "title": "Wiggles, Plateaus, and Precision: High-Resolution Radiocarbon Dating of the Transition from Early East Polynesian to Classic Māori Society",
+          "year": 2026,
+          "venue": "Journal of Pacific Archaeology",
+          "url": "https://pacificarchaeology.org/index.php/journal/article/view/412",
+          "access": "Original archaeological study, including the Waihemo chronology, checked 2026-12-08.",
+          "id": "cov15-src-aotearoa-waihemo-redating"
         }
       ],
       "review": {
-        "summary": "Studies of preserved material from an early Māori village near the Shag River mouth show daily subsistence and health evidence, including traces of intestinal parasites.",
-        "limitations": "Public Waihemo estuary vicinity, several kilometres. Radiocarbon dates from this part of the site fall within 1300–1500. The excavators infer that the occupation itself lasted about 20–50 years.",
-        "discussion": "The Shag River date is an approximate village-era bracket. Akaroa dates a signing occasion on one copy. Ruapekapeka dates the occupation of the pā by allied forces and leaves disputed tactical interpretations open.",
-        "provenance": "Regional source review. See Site introduction and High Dune analysis.",
-        "reviewedAt": "2026-11-18",
+        "summary": "At the Waihemo estuary, hearths, shell and bone record coastal food gathering. Preserved material also contains traces of intestinal parasites.",
+        "limitations": "Public Waihemo estuary vicinity. The newer radiocarbon model suggests repeated use from about 1320 to 1440 CE. Earlier excavators interpreted the village as a shorter occupation.",
+        "discussion": "The Waihemo range models repeated village use. Akaroa dates one signing of Te Tiriti, and Ruapekapeka dates the occupation of the pā by allied forces.",
+        "provenance": "Waihemo radiocarbon model and High Dune sample analysis.",
+        "reviewedAt": "2026-12-08",
         "history": [
-          "Added in the fifteen-region coverage review on 2026-11-18."
+          "Added in the fifteen-region coverage review on 2026-11-18.",
+          "Revised the chronology to reflect the 2026 archaeological study."
         ],
         "relatedIds": [
           "cov15-aotearoa-akaroa-treaty"

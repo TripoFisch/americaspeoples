@@ -282,6 +282,25 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'../#story/solomons-vanuatu',label:'Play this region’s history ↗'},
     ],
   },
+  aotearoa: {
+    title: 'From the Waihemo estuary to the Waikato River',
+    terrainAlt: 'Map of Aotearoa with two mainland islands and four coastal or river locations: Waihemo, Akaroa, Ruapekapeka and Ngāruawāhia',
+    caption: 'The four stops link an early coastal village, a Te Tiriti signing, a Northland pā and the seat of the first Māori King.',
+    groups: [
+      {heading:'Te Waipounamu · South Island',tone:'blue',places:[
+        {id:'waihemo',name:'Waihemo · coastal village',record:'cov15-aotearoa-shag-mouth',section:0,row:null},
+        {id:'akaroa',name:'Ōnuku, Akaroa · Te Tiriti signing',record:'cov15-aotearoa-akaroa-treaty',section:1,row:null},
+      ]},
+      {heading:'Te Ika-a-Māui · North Island',tone:'green',places:[
+        {id:'ruapekapeka',name:'Ruapekapeka · Northland pā',record:'cov15-aotearoa-ruapekapeka',section:2,row:null,offset:[-15,-9]},
+        {id:'ngaruawahia',name:'Ngāruawāhia · the Kīngitanga',record:'cov15-aotearoa-ngaruawahia-king',section:3,row:null,offset:[15,10]},
+      ]},
+    ],
+    links: [
+      {label:'Ruapekapeka Trust’s site plan and reconstruction',href:'https://www.ruapekapeka.co.nz/te-ruapekapeka-site/te-ruapekapeka-reconstructed/'},
+      {label:'The Kīngitanga’s regional map',href:'https://nzhistory.govt.nz/media/interactive/king-movement-map'},
+    ],
+  },
   'maya-centers': {
     title: 'Four Maya cities from Yucatán to Copán',
     terrainAlt: 'Relief map from the Gulf of Mexico and northern Yucatán to the highlands and Copán Valley',

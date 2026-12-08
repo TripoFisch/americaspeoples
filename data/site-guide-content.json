@@ -16005,15 +16005,21 @@
     {
       "id": "aotearoa",
       "title": "Aotearoa’s coastal villages, pā and Māori political centers",
-      "intro": "Early Māori coastal life, journeys of the treaty sheets, a fortified pā and the emergence of the Kīngitanga occupy different parts of Aotearoa.",
+      "intro": "Four places trace very different moments in Māori history, from an early village on the Otago coast to the installation of the first Māori King on the Waikato River.",
       "sections": [
         {
           "heading": "An early settlement on the Otago coast",
           "paragraphs": [
             {
-              "text": "At Waihemo, the Shag River Mouth site preserves an early community near the sea and an estuary. Its archaeological deposits show some of the food and health conditions of early inhabitants in Te Waipounamu. Samples date episodes in that village. They provide local context for the beginning of Polynesian settlement in Aotearoa as a whole.",
+              "text": "At the Waihemo estuary, people cooked and ate fish, shellfish and birds. Preserved material from the village also contains traces of intestinal parasites, a rare glimpse of health on the early Otago coast.",
               "sources": [
                 "https://onlinelibrary.wiley.com/doi/full/10.1002/arco.5315"
+              ]
+            },
+            {
+              "text": "Early excavators read the site as one relatively brief occupation. A 2026 study dated carefully selected material from separate deposits and found evidence of repeated visits or stays from about 1320 to 1440 CE. The dated layers also suggest that hunting and food gathering changed as moa became scarce.",
+              "sources": [
+                "https://pacificarchaeology.org/index.php/journal/article/view/412"
               ]
             }
           ],
@@ -16023,36 +16029,33 @@
           "heading": "A treaty that traveled",
           "paragraphs": [
             {
-              "text": "Later, separate groups of rangatira considered Te Tiriti o Waitangi at gatherings around the country. The Herald copy reached Akaroa in May 1840, linking a South Island signing place to the existing Waitangi record. The circulation of different sheets helps explain why the treaty was a series of encounters rather than one discussion at a single location.",
+              "text": "Ngāi Tahu rangatira Iwikau and Hone Tīkao signed the Herald sheet of Te Tiriti o Waitangi at Ōnuku on 30 May 1840. Several rangatira from the western side of Akaroa Harbour stayed away. The surviving sheet records who signed at this meeting.",
               "sources": [
-                "https://nzhistory.govt.nz/page/nga-wahi-treaty-signing-occasions"
+                "https://nzhistory.govt.nz/politics/treaty/location/akaroa/30-may-1840"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Northland fortifications and the Kīngitanga",
+          "heading": "Ruapekapeka and the Northern War",
           "paragraphs": [
             {
-              "text": "In the north, Ngāpuhi leader Te Ruki Kawiti built a fortified pā at Ruapekapeka during the Northern War. Its design and history help explain the choices Māori communities made under pressure. A decade later, Pōtatau Te Wherowhero’s installation at Ngāruawāhia records a different kind of political action: the establishment of a Māori kingship. The surviving evidence situates these choices in particular places without reducing Māori political history to colonial milestones.",
+              "text": "Te Ruki Kawiti and his people built Ruapekapeka in Northland during the Northern War. British and allied Māori forces occupied the pā on 11 January 1846. The surviving earthworks and the site trust’s reconstruction show the scale of the pā and how it sat on the ridge.",
               "sources": [
                 "https://nzhistory.govt.nz/ruapekapeka-pa-occupied-by-british-forces",
-                "https://nzhistory.govt.nz/media/interactive/king-movement-map"
+                "https://www.ruapekapeka.co.nz/te-ruapekapeka-site/te-ruapekapeka-reconstructed/"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Short occupations and wide date ranges",
+          "heading": "The Kīngitanga at Ngāruawāhia",
           "paragraphs": [
             {
-              "text": "At Waihemo, the High Dune radiocarbon samples span a broad calendar bracket. The excavation team interpreted the deposits as a much shorter occupation within that period. Taken with evidence for fish, birds and other animals, this provides a geographically local example of hunting and gathering. The earliest sources and the later treaty, conflict and kingship archives describe different processes, each with its own kind of temporal precision.",
+              "text": "Pōtatau Te Wherowhero was installed as the first Māori King in 1858 at Ngāruawāhia, where the Waipā joins the Waikato. The Kīngitanga grew out of discussions among iwi seeking collective authority and a way to hold on to land. The linked historical map traces where those discussions took place.",
               "sources": [
-                "https://onlinelibrary.wiley.com/doi/full/10.1002/arco.5315",
-                "https://nzhistory.govt.nz/page/nga-wahi-treaty-signing-occasions",
-                "https://nzhistory.govt.nz/ruapekapeka-pa-occupied-by-british-forces",
                 "https://nzhistory.govt.nz/media/interactive/king-movement-map"
               ]
             }
@@ -16065,36 +16068,37 @@
           "rows": [
             {
               "name": "Waihemo (Shag River Mouth)",
-              "dates": "1,300–1,500 CE",
-              "architecture": "Studies of preserved material from an early Māori village near the Shag River mouth show daily subsistence and health evidence, including traces of intestinal parasites.",
-              "limits": "Radiocarbon dates from this part of the site fall within 1300–1500. The excavators infer that the occupation itself lasted about 20–50 years.",
+              "dates": "1320–1440 CE",
+              "architecture": "At the Waihemo estuary, hearths, shell and bone record coastal food gathering. Preserved material also contains traces of intestinal parasites.",
+              "limits": "The newer radiocarbon model suggests repeated use from about 1320 to 1440 CE. Earlier excavators interpreted the village as a shorter occupation.",
               "sources": [
-                "https://onlinelibrary.wiley.com/doi/full/10.1002/arco.5315"
+                "https://onlinelibrary.wiley.com/doi/full/10.1002/arco.5315",
+                "https://pacificarchaeology.org/index.php/journal/article/view/412"
               ]
             },
             {
               "name": "Akaroa",
-              "dates": "1,840 CE",
-              "architecture": "A Treaty of Waitangi signing occasion at Akaroa is recorded for the Herald sheet.",
-              "limits": "Documented date of local signing occasion.",
+              "dates": "30 May 1840",
+              "architecture": "Iwikau and Hone Tīkao sign the Herald sheet at Ōnuku.",
+              "limits": "The sheet records this meeting and its signatories.",
               "sources": [
-                "https://nzhistory.govt.nz/page/nga-wahi-treaty-signing-occasions"
+                "https://nzhistory.govt.nz/politics/treaty/location/akaroa/30-may-1840"
               ]
             },
             {
               "name": "Ruapekapeka pā",
-              "dates": "1,846 CE",
+              "dates": "11 January 1846",
               "architecture": "After a siege, British and allied Māori forces occupied the fortified pā that Kawiti and his people built. It was the final major action of the Northern War.",
-              "limits": "Published day of occupation, separate from the siege’s beginning.",
+              "limits": "Date British and allied Māori forces entered the pā.",
               "sources": [
                 "https://nzhistory.govt.nz/ruapekapeka-pa-occupied-by-british-forces"
               ]
             },
             {
               "name": "Ngāruawāhia",
-              "dates": "1,858 CE",
+              "dates": "1858",
               "architecture": "Pōtatau Te Wherowhero became the first Māori King at Ngāruawāhia in 1858, after discussions among supporters of the Kīngitanga.",
-              "limits": "Documented year with month available.",
+              "limits": "Year of the installation at Ngāruawāhia.",
               "sources": [
                 "https://nzhistory.govt.nz/media/interactive/king-movement-map"
               ]
@@ -16118,6 +16122,18 @@
         {
           "url": "https://nzhistory.govt.nz/media/interactive/king-movement-map",
           "title": "Manatū Taonga — Ministry for Culture and Heritage — The search for a king — Māori King movement map"
+        },
+        {
+          "url": "https://pacificarchaeology.org/index.php/journal/article/view/412",
+          "title": "Fiona Petchey and colleagues — Waihemo radiocarbon chronology"
+        },
+        {
+          "url": "https://nzhistory.govt.nz/politics/treaty/location/akaroa/30-may-1840",
+          "title": "Manatū Taonga — the Herald sheet signing at Ōnuku, Akaroa"
+        },
+        {
+          "url": "https://www.ruapekapeka.co.nz/te-ruapekapeka-site/te-ruapekapeka-reconstructed/",
+          "title": "Te Ruapekapeka Trust — site plan and reconstruction"
         }
       ]
     },

@@ -676,7 +676,7 @@
         "cov15-aotearoa-ngaruawahia-king"
       ],
       "decisions": [
-        "The Shag River date is an approximate village-era bracket. Akaroa dates a signing occasion on one copy. Ruapekapeka dates the occupation of the pā by allied forces and leaves disputed tactical interpretations open."
+        "The Waihemo range models repeated village use. Akaroa dates one signing of Te Tiriti, and Ruapekapeka dates the occupation of the pā by allied forces."
       ],
       "sources": [
         {
@@ -714,6 +714,15 @@
           "url": "https://nzhistory.govt.nz/media/interactive/king-movement-map",
           "access": "Custodial, government or research institution’s public summary inspected 2026-11-18.",
           "id": "cov15-src-aotearoa-king"
+        },
+        {
+          "authors": "Fiona Petchey and colleagues",
+          "title": "Wiggles, Plateaus, and Precision: High-Resolution Radiocarbon Dating of the Transition from Early East Polynesian to Classic Māori Society",
+          "year": 2026,
+          "venue": "Journal of Pacific Archaeology",
+          "url": "https://pacificarchaeology.org/index.php/journal/article/view/412",
+          "access": "Original archaeological study, including the Waihemo chronology, checked 2026-12-08.",
+          "id": "cov15-src-aotearoa-waihemo-redating"
         }
       ]
     },

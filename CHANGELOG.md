@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.88 — December 8, 2026
+
+Adds a four-place opening map for Aotearoa and updates the Waihemo chronology in the guide, atlas and movie.
+
 ## 0.43.87 — December 8, 2026
 
 Separates the Wairau and Waihemo excavations, adds the 2026 chronology and leads with Moriori sources and verified landscape photographs.

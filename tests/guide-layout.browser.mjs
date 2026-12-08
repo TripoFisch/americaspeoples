@@ -720,6 +720,14 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/aotearoa.html");
+  const waihemo = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await waihemo.boundingBox()).y<550);
+  await waihemo.locator("img").evaluate(img=>img.decode());
+  assert.equal(await waihemo.getByRole("link").count(),4);
+  await waihemo.getByRole("link",{name:"Waihemo · coastal village"}).click();
+  await page.waitForURL(/#section-0$/);
+  assert.match(await page.locator("#section-0").textContent(),/1320 to 1440 CE/);
   await page.goto(url + "sites/solomons-vanuatu.html");
   const svTerrain = page.locator("#place-map .guide-place-terrain");
   assert.ok((await svTerrain.boundingBox()).y<550);
