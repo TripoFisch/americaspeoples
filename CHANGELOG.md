@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.75 — December 8, 2026
+
+Adds a Masol guide with a terrain locator, links to the original specimen images and the published disagreement.
+
 ## 0.43.74 — December 8, 2026
 
 Adds Namorotukunan’s three excavation walls, age models and evidence for repeated selection of toolstone.

@@ -154,7 +154,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [ ] [Lower Omo, Shungura Formation](../../../sites/world-shungura.html)
 - [ ] [Mecca, the Hijaz and the Hajj Pilgrimage](../../../sites/world-mecca.html)
 - [ ] [Memphis, Giza & Ancient Thebes](../../../sites/world-pyramids-memphis-thebes.html)
-- [ ] [Namorotukunan](../../../sites/world-namorotukunan.html)
+- [x] [Namorotukunan](../../../sites/world-namorotukunan.html)
 - [x] [Nyayanga](../../../sites/world-nyayanga.html)
 - [ ] [Timbuktu, Gao & Inland Niger Delta](../../../sites/world-timbuktu-gao-mali.html)
 - [ ] [Africa and the Atlantic islands: linked voyages](../../../sites/world-voyages-africa.html)

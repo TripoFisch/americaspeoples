@@ -213,6 +213,196 @@
         "from": -3420000,
         "to": -3240000
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "world-masol",
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "category": "places",
+      "title": "Masol: disputed traces of early tool use in the Siwaliks",
+      "description": "Map the Quranwala fossil beds near Chandigarh and read why the age, origin and context of the proposed hominin finds are disputed.",
+      "intro": "In the Siwalik foothills, an Indo-French team identified what it interprets as tool marks on fossil animal bones and reported quartzite tools from nearby deposits. The rocks are Late Pliocene. The question is whether the bones and worked stones document hominin activity at that age.",
+      "scope": "The Quranwala fossil zone around Masol village in Punjab, India, and the stratigraphic debate over its proposed archaeology.",
+      "map": {
+        "bounds": [
+          76.71,
+          30.69,
+          76.955,
+          30.925
+        ],
+        "scope": "Modern relief with the village and nearby Chandigarh. See the field team’s published survey for numbered outcrops and find positions.",
+        "points": [
+          {
+            "id": "masol",
+            "label": "Masol and the Quranwala zone",
+            "coordinates": [
+              76.84444,
+              30.83
+            ],
+            "date": "Disputed traces, about 2.6 million years or older",
+            "description": "Village near the fossil zone, where the field team reported marked bones and quartzite artifacts from several localities.",
+            "sources": [
+              "https://www.sciencedirect.com/science/article/pii/S1367912023003450",
+              "https://www.sciencedirect.com/science/article/pii/S0003552121000145"
+            ]
+          },
+          {
+            "id": "chandigarh",
+            "label": "Chandigarh",
+            "coordinates": [
+              76.7794,
+              30.7333
+            ],
+            "date": "Modern reference",
+            "description": "City south of the Masol field area at the foot of the Siwalik hills.",
+            "sources": [
+              "https://www.researchgate.net/publication/292209224_Intentional_cut_marks_on_bovid_from_the_Quranwala_zone_26_Ma_Siwalik_Frontal_Range_northwestern_India"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "heading": "The marked bones and the quartzite",
+          "paragraphs": [
+            {
+              "text": "The team described grooves on a bovid shinbone recovered at Masol 1 and marks on a small number of other animal bones. It interpreted their shape and placement as evidence of cutting and percussion. The later synthesis reports four marked bones among about 1,600 fossils. The marked specimens and quartzite finds have different recovery histories.",
+              "sources": [
+                "https://www.researchgate.net/publication/292209224_Intentional_cut_marks_on_bovid_from_the_Quranwala_zone_26_Ma_Siwalik_Frontal_Range_northwestern_India",
+                "https://www.sciencedirect.com/science/article/pii/S0003552125000433",
+                "https://www.nature.com/articles/s41467-025-56154-9"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How the sediments are dated",
+          "paragraphs": [
+            {
+              "text": "Fossils and the direction of magnetization in the sediments place the Quranwala zone in the Late Pliocene. The relevant beds are older than the Gauss–Matuyama reversal, about 2.58 million years ago. The team’s later proposal of an age as early as 2.95 million years depends on which short-lived magnetic event it matches to the section. That is an estimate for sediment, conditional on the correlation.",
+              "sources": [
+                "https://www.sciencedirect.com/science/article/pii/S1367912023003450",
+                "https://www.sciencedirect.com/science/article/pii/S0003552125000433"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Why the tool claim remains disputed",
+          "paragraphs": [
+            {
+              "text": "A published critique pointed out that the Masol 2 trench was cut into a slope-bottom depression. Erosion and redeposition could have brought younger worked stones and older fossil pieces together there. The field team subsequently reported a chopper embedded in silt at Masol 1, a separate locality. That find addresses a different context from the Masol 2 trench.",
+              "sources": [
+                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C0AC770974844CF83105B5045ABF0E73/S0003598X17000436a.pdf/on_the_late_pliocene_stone_tools_of_the_quranwala_zone_northwest_subhimalayas_india.pdf",
+                "https://www.sciencedirect.com/science/article/pii/S0003552121000145",
+                "https://www.sciencedirect.com/science/article/pii/S1367912023003450"
+              ]
+            },
+            {
+              "text": "The finds would matter for the earliest record of hominins outside Africa if the marks are from tools and the artifacts belong to the old beds. The site leaves the maker’s identity open.",
+              "sources": [
+                "https://www.sciencedirect.com/science/article/pii/S0003552121000145",
+                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C0AC770974844CF83105B5045ABF0E73/S0003598X17000436a.pdf/on_the_late_pliocene_stone_tools_of_the_quranwala_zone_northwest_subhimalayas_india.pdf",
+                "https://www.nature.com/articles/s41467-025-56154-9"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Compare the find contexts",
+          "paragraphs": [],
+          "columns": [
+            "Evidence",
+            "Reported context",
+            "What the context can establish"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Marked bovid bone",
+                "Masol 1, collected from an exposed surface",
+                "The specimen preserves the grooves. The layer of origin was reconstructed from the nearby geology."
+              ],
+              "sources": [
+                "https://www.researchgate.net/publication/292209224_Intentional_cut_marks_on_bovid_from_the_Quranwala_zone_26_Ma_Siwalik_Frontal_Range_northwestern_India",
+                "https://www.sciencedirect.com/science/article/pii/S1367912023003450"
+              ]
+            },
+            {
+              "cells": [
+                "Quartzite in the trench",
+                "Masol 2, at the base of a slope",
+                "The trench yielded stones and fossils. Movement down the slope is a published alternative explanation for their association."
+              ],
+              "sources": [
+                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C0AC770974844CF83105B5045ABF0E73/S0003598X17000436a.pdf/on_the_late_pliocene_stone_tools_of_the_quranwala_zone_northwest_subhimalayas_india.pdf"
+              ]
+            },
+            {
+              "cells": [
+                "Reported embedded chopper",
+                "Masol 1, in silt c3",
+                "The field team identified a shaped quartzite cobble within older silt and recorded it separately from the Masol 2 material."
+              ],
+              "sources": [
+                "https://www.sciencedirect.com/science/article/pii/S0003552121000145",
+                "https://www.sciencedirect.com/science/article/pii/S1367912023003450"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chapon Sao et al. · Magnetostratigraphy of Masol (2024)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1367912023003450"
+        },
+        {
+          "title": "Dambricourt Malassé et al. · Masol field and excavation report",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0003552121000145"
+        },
+        {
+          "title": "On the Late Pliocene stone tools of the Quranwala Zone · Antiquity critique",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C0AC770974844CF83105B5045ABF0E73/S0003598X17000436a.pdf/on_the_late_pliocene_stone_tools_of_the_quranwala_zone_northwest_subhimalayas_india.pdf"
+        },
+        {
+          "title": "Dambricourt Malassé et al. · Original bone study and figures (2016)",
+          "url": "https://www.researchgate.net/publication/292209224_Intentional_cut_marks_on_bovid_from_the_Quranwala_zone_26_Ma_Siwalik_Frontal_Range_northwestern_India"
+        },
+        {
+          "title": "Dambricourt Malassé et al. · Later synthesis and proposed age (2025)",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0003552125000433"
+        },
+        {
+          "title": "Curran et al. · Eurasian early site comparison (2025)",
+          "url": "https://www.nature.com/articles/s41467-025-56154-9"
+        }
+      ],
+      "referenceMaps": [
+        {
+          "title": "Survey map of the Quranwala zone",
+          "url": "https://siwaliks-hominid.com/doc/horses%20%28Equus%29%20and%20hominins%20in%20the%20sub-Himalayan.pdf#page=8",
+          "description": "Locate the numbered sites, the mapped survey area and the separate positions of the marked tibia and reported embedded chopper."
+        },
+        {
+          "title": "Close-up photographs of the marked tibia",
+          "url": "https://siwaliks-hominid.com/doc/horses%20%28Equus%29%20and%20hominins%20in%20the%20sub-Himalayan.pdf#page=7",
+          "description": "The research team shows the grooves it interprets as cutting marks."
+        },
+        {
+          "title": "Quartzite and the section at Masol 1",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0003552121000145",
+          "description": "The excavation paper describes the c3 silt and illustrates the reported chopper."
+        }
+      ],
+      "relatedGuideIds": [
+        "world-earliest-activity",
+        "world-nyayanga",
+        "world-bokol-dora",
+        "world-dikika-tools"
+      ]
     }
   ]
 }

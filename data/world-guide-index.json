@@ -889,6 +889,22 @@
       ]
     },
     {
+      "id": "world-masol",
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "category": "places",
+      "title": "Masol: disputed traces of early tool use in the Siwaliks",
+      "description": "Map the Quranwala fossil beds near Chandigarh and read why the age, origin and context of the proposed hominin finds are disputed.",
+      "href": "sites/world-masol.html",
+      "relatedGuideIds": [
+        "world-earliest-activity",
+        "world-nyayanga",
+        "world-bokol-dora",
+        "world-dikika-tools"
+      ]
+    },
+    {
       "id": "world-origin-stories-compendium",
       "atlasIds": [
         "africa",
