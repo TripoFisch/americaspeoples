@@ -3585,10 +3585,10 @@
         "africa"
       ],
       "category": "places",
-      "title": "Bokol Dora 1, Ledi-Geraru",
-      "description": "Early Oldowan flaking in Ethiopia’s Afar dates to about 2.61–2.58 million years ago.",
-      "intro": "The excavated Bokol Dora 1 stone assemblage preserves early controlled flaking in the Afar. A much older jaw from another locality in the Ledi-Geraru research area provides an independent fossil benchmark for the emergence of Homo.",
-      "scope": "The map shows the Bokol Dora area of Ledi-Geraru in the lower Awash Valley.",
+      "title": "Bokol Dora 1: early Oldowan on an Afar lakeshore",
+      "description": "See the excavation setting, artifact photographs and the published dating debate at Bokol Dora 1, Ethiopia.",
+      "intro": "Excavators recovered 300 stone artifacts from a thin deposit at Bokol Dora 1. The tools were left on a clay surface at the margin of an ancient lake. Volcanic ash and magnetic polarity place the layer close to 2.6 million years ago in the excavation team’s model.",
+      "scope": "Bokol Dora 1 in the Ledi-Geraru research area, with separate sources for the stone tools and the older Homo jaw.",
       "map": {
         "bounds": [
           40.48,
@@ -3596,7 +3596,7 @@
           41.36,
           11.88
         ],
-        "scope": "Approximate public research locality on a modern terrain map.",
+        "scope": "Modern relief locates Bokol Dora 1 in the northeastern lower Awash. The excavation figures place the trenches, fault and nearby sampled ash beds.",
         "points": [
           {
             "id": "bokol-dora",
@@ -3615,65 +3615,84 @@
       },
       "sections": [
         {
-          "heading": "A buried concentration",
+          "heading": "The tools on the clay surface",
           "paragraphs": [
             {
-              "text": "The assemblage includes cores and sharp flakes concentrated in a single buried horizon. Scar patterns record how pieces were removed, and the researchers used quantitative comparisons with Lomekwi and other Oldowan sites to evaluate the way the stone was worked.",
+              "text": "Across 37 square meters, the team recovered 300 stone artifacts and 330 associated fossils in place. About three-quarters of the finds came from a layer just 4–12 cm thick. Concentrated small flakes, fragile fossils and little rounding suggest that burial disturbed the assemblage only modestly.",
               "sources": [
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Reading the age bracket",
-          "paragraphs": [
-            {
-              "text": "The artifact horizon falls above a dated volcanic tuff and below a change in recorded magnetic polarity. These constraints give an interval of about 2.61–2.58 million years. The bracket overlaps the oldest evidence at nearby Gona at the scale of geological uncertainty.",
-              "sources": [
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/",
-                "https://pubmed.ncbi.nlm.nih.gov/14529651/"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "The older jaw",
-          "paragraphs": [
-            {
-              "text": "The partial mandible LD 350-1 was found in the Ledi-Geraru area at a different locality and dates to about 2.80–2.75 million years ago. Its features support an early Homo assignment at genus level. The mandibular fossil and the younger tool horizon answer different questions about the same landscape.",
-              "sources": [
-                "https://pubmed.ncbi.nlm.nih.gov/25739410/",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/"
               ]
             },
             {
-              "text": "Later research found teeth representing both Homo and Australopithecus within the Ledi-Geraru sequence. An unnamed australopith from about 2.63 million years ago adds a further possible contemporary for the earliest Oldowan toolmakers of the Afar.",
+              "text": "The people who worked the stone repeatedly removed sharp-edged flakes. The cores offer a record of how they did it. Whether the differences between this assemblage and Lomekwi reflect distinct technological traditions is debated.",
               "sources": [
-                "https://www.nature.com/articles/s41586-025-09390-4"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789553/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789629/"
               ]
             }
           ]
         },
         {
-          "heading": "Site, age and evidence",
+          "heading": "What dates it to about 2.6 million years",
+          "paragraphs": [
+            {
+              "text": "The excavators traced deposits between Bokol Dora and the nearby Ali Toyta volcanic ash, dated to about 2.58 million years. Together with the polarity of the sediments, the correlation led them to bracket the artifact horizon at about 2.61–2.58 million years.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789629/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What the published dating debate changes",
+          "paragraphs": [
+            {
+              "text": "Sahle and Gossa argued that normal magnetic polarity alone cannot identify the Gauss interval, since younger normal intervals also exist. They questioned the precision of the ranking against nearby Gona and how the original paper compared the flakes from Lomekwi.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789553/"
+              ]
+            },
+            {
+              "text": "Braun and colleagues defended the chronology using the ash ages and regional correlations. They also responded to the comparison of stone artifacts. The exchange concerns how narrowly to date the finds and how they compare with other assemblages. Each side treats Bokol Dora 1 as a stone-tool locality.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789553/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789629/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Two discoveries in Ledi-Geraru",
           "paragraphs": [],
           "columns": [
             "Locality",
-            "Published age",
-            "Evidence",
-            "What the map shows"
+            "Age",
+            "Find"
           ],
           "rows": [
             {
               "cells": [
-                "Bokol Dora 1, Ledi-Geraru",
-                "About 2.61–2.58 Ma",
-                "Buried Oldowan artifact assemblage in the Ledi-Geraru research area.",
-                "The map shows the Bokol Dora area of Ledi-Geraru in the lower Awash Valley."
+                "Bokol Dora 1",
+                "About 2.61–2.58 million years in the excavation model",
+                "Excavated flakes, cores and associated animal fossils."
               ],
               "sources": [
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789629/"
+              ]
+            },
+            {
+              "cells": [
+                "Lee Adoyta, roughly 5 km south",
+                "About 2.80–2.75 million years",
+                "A partial jaw assigned to early Homo. The species that made the tools at Bokol Dora is unknown."
+              ],
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/",
+                "https://pubmed.ncbi.nlm.nih.gov/25739410/"
               ]
             }
           ]
@@ -3695,6 +3714,26 @@
         {
           "title": "Villmoare et al. · New Australopithecus and Homo fossils from Ledi-Geraru (Nature, 2026)",
           "url": "https://www.nature.com/articles/s41586-025-09390-4"
+        },
+        {
+          "title": "Sahle and Gossa · Published response on age and comparison with Lomekwi",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789553/"
+        },
+        {
+          "title": "Braun et al. · Reply on technology and geochronology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6789629/"
+        },
+        {
+          "title": "Yale News · Excavation and in-place artifacts photographed",
+          "url": "https://news.yale.edu/2019/06/03/discoveries-indicate-human-ancestors-repeatedly-invented-stone-tools"
+        },
+        {
+          "title": "Ledi-Geraru Research Project · Regional geology and research",
+          "url": "https://shesc.asu.edu/research/projects/ledi-geraru-research-project-0"
+        },
+        {
+          "title": "Villmoare et al. · The separate Lee Adoyta jaw (Science, 2015)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25739410/"
         }
       ],
       "relatedGuideIds": [
@@ -3705,9 +3744,19 @@
       ],
       "referenceMaps": [
         {
-          "title": "Braun et al. · Oldowan at Bokol Dora 1 (PNAS, 2019)",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/",
-          "description": "Figure maps locate Bokol Dora 1 and show the archaeological horizon within the dated sequence."
+          "title": "Aerial views of Bokol Dora 1 and the excavation",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/#fig02",
+          "description": "Find the excavation and the trenches used to follow the sediments in the original aerial views."
+        },
+        {
+          "title": "Excavation wall, clay surface and artifacts",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6575601/#fig03",
+          "description": "The section shows the tilted sediment units, plotted finds and the contact between the clay and overlying beds."
+        },
+        {
+          "title": "Photographs of artifacts still in the sediment",
+          "url": "https://news.yale.edu/2019/06/03/discoveries-indicate-human-ancestors-repeatedly-invented-stone-tools",
+          "description": "See a large sharp-edged artifact and the excavation team lifting a find."
         }
       ]
     },

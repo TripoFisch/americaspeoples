@@ -677,6 +677,14 @@ try {
   await page.waitForURL(/#reading-2$/);
   assert.match(await page.locator("#reading-2").textContent(), /redeposition/);
 
+  await page.goto(url + "sites/world-bokol-dora.html");
+  const bokolDoraMap = page.locator(".world-guide-opening #area-map");
+  assert.ok((await bokolDoraMap.boundingBox()).y < 550);
+  assert.equal(await bokolDoraMap.locator("svg a").count(), 1);
+  await page.getByRole("link", { name: "Read the published dating debate →", exact: true }).click();
+  await page.waitForURL(/#reading-2$/);
+  assert.match(await page.locator("#reading-2").textContent(), /Sahle and Gossa/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);
