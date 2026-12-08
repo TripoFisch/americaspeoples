@@ -1602,13 +1602,13 @@
     {
       "id": "canyons-of-the-ancients",
       "title": "Canyons of the Ancients: Lowry, Sand Canyon, and Castle Rock",
-      "intro": "These public sites represent different moments and forms of ancestral Pueblo settlement in southwestern Colorado. Lowry's longer growth contrasts with the concentrated thirteenth-century histories of Sand Canyon Pueblo and Castle Rock Pueblo.",
+      "intro": "Ancestral Pueblo communities built across the canyons and mesas of southwestern Colorado. Start with Lowry’s generations of construction, then compare the two large thirteenth-century villages at Sand Canyon and Castle Rock.",
       "sections": [
         {
-          "heading": "Three communities, three archaeological records",
+          "heading": "Three pueblos at a glance",
           "paragraphs": [
             {
-              "text": "Canyons of the Ancients protects a broad cultural landscape northwest of Mesa Verde and Cortez. Its thousands of recorded places belong to histories extending well beyond the three pueblos shown here. The visitor center and museum provides context before a visit; in the Sand Canyon/Rock Creek management area, travel is restricted to designated routes.",
+              "text": "The map covers part of a much larger ancestral landscape northwest of Mesa Verde. The three pueblos below range from Lowry’s long-lived community to the larger settlement at the head of Sand Canyon.",
               "sources": [
                 "https://www.blm.gov/visit/canyons-ancients-national-monument"
               ]
@@ -1619,7 +1619,7 @@
               "name": "Lowry Pueblo",
               "dates": "Built over an earlier community around 1060 CE and inhabited for about 165 years. Major additions occurred about 1085–1170.",
               "architecture": "Grew from a small settlement to about 40 rooms, eight kivas, and a great kiva. Additions included Kiva B, known for painted decoration.",
-              "limits": "The final architectural inventory accumulated over time. Forty rooms does not mean forty residents, and Chaco-related architecture alone does not establish direct political control from Chaco.",
+              "limits": "Room counts reflect several building phases. Lowry’s architecture has affinities with Chaco.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2024-04/2019%20CANM%20Brochure_0.pdf",
                 "https://www.blm.gov/visit/lowry-pueblo-national-historic-landmark"
@@ -1629,7 +1629,7 @@
               "name": "Sand Canyon Pueblo",
               "dates": "Construction began in the late 1240s or early 1250s and continued into the late 1270s.",
               "architecture": "An estimated 420 rooms, 90 kivas, fourteen towers, a plaza, a great kiva, and a D-shaped bi-wall building. A substantial masonry wall enclosed much of the village around a canyon-head setting.",
-              "limits": "Counts are estimates for a complex archaeological site. Excavated structures and archived study units are not the same as all structures in the pueblo. A wall had defensive potential, but its presence does not explain every aspect of community life.",
+              "limits": "Crow Canyon estimates the village totals from survey and excavation. The enclosure may have served a defensive purpose.",
               "sources": [
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary",
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions"
@@ -1639,7 +1639,7 @@
               "name": "Castle Rock Pueblo",
               "dates": "Occupied from the 1260s into the 1280s; occupation ended abruptly around the mid-1280s.",
               "architecture": "A village constructed at the base and on top of a prominent sandstone butte. Crow Canyon interprets the position as probably selected in part for defensibility.",
-              "limits": "Excavation evidence indicates a violent ending. That event should not be expanded into an unsupported identity for the attackers or a single explanation for all regional migration. Crow Canyon estimates 75–150 residents; this is an estimate, not a census.",
+              "limits": "Crow Canyon estimates 75–150 residents and attributes the village’s abrupt end to an attack. The attackers’ identity is unknown.",
               "sources": [
                 "https://crowcanyon.org/projects/castle-rock-pueblo/"
               ]
@@ -1647,16 +1647,16 @@
           ]
         },
         {
-          "heading": "What excavation can and cannot establish",
+          "heading": "How much of Sand Canyon was excavated?",
           "paragraphs": [
             {
-              "text": "Sand Canyon's excavated rooms, kivas, refuse, and tree-ring samples support a reconstruction of a lived-in village that grew through additions and collective building projects. Some reused or older timbers predate the main construction sequence; individual early wood dates should not automatically be treated as the date the village was founded.",
+              "text": "Crow Canyon’s team excavated all or part of 24 kivas, 82 rooms and four towers at Sand Canyon, covering about 5 percent of the site’s surface. The larger village totals come from estimates across the whole site.",
               "sources": [
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions"
               ]
             },
             {
-              "text": "Castle Rock's abrupt violent ending is a site-specific finding. Lowry's different chronology and Sand Canyon's much larger architectural footprint caution against treating all places in the monument as one synchronous settlement or one uniform community. Dates, room totals, and excavation coverage need to remain attached to the individual site.",
+              "text": "Some timbers are older than the buildings that contain them. Reused wood helps explain why the earliest tree-ring dates precede the main building period.",
               "sources": [
                 "https://crowcanyon.org/projects/castle-rock-pueblo/",
                 "https://www.blm.gov/sites/default/files/docs/2024-04/2019%20CANM%20Brochure_0.pdf",
@@ -1667,10 +1667,10 @@
           "rows": []
         },
         {
-          "heading": "Lowry grew through distinct building episodes",
+          "heading": "Lowry’s building phases",
           "paragraphs": [
             {
-              "text": "Lowry developed from its first rooms and kiva around 1060 into a larger room block with communal architecture. The Great Kiva had an initial building phase and later roof construction. These separate episodes reveal investment in the same settlement over generations.",
+              "text": "Lowry’s builders added rooms and kivas over several generations. The Great Kiva began around 1086, with later roof work dated to about 1160–1170.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf"
               ]
@@ -1681,7 +1681,7 @@
               "name": "Initial Lowry rooms and kiva",
               "dates": "Around 1060 CE.",
               "architecture": "A small pueblo was established above an earlier community.",
-              "limits": "The source does not date that underlying community precisely enough to create another numerical interval.",
+              "limits": "Earlier occupation is undated here.",
               "sources": [
                 "https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/nature"
               ]
@@ -1690,7 +1690,7 @@
               "name": "Room-block additions and Kiva B",
               "dates": "Broadly 1085–1170 CE.",
               "architecture": "Added rooms and a painted kiva transformed the earlier pueblo.",
-              "limits": "This broad envelope does not separately date every room; Kiva B uses the existing Lowry map place rather than a fabricated room coordinate.",
+              "limits": "The date range covers several additions.",
               "sources": [
                 "https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/nature"
               ]
@@ -1699,7 +1699,7 @@
               "name": "Lowry Great Kiva",
               "dates": "Initial work around 1086; later roof/construction evidence 1160–1170 CE.",
               "architecture": "A separate large gathering building, approximately 47 feet across.",
-              "limits": "Latest sampled construction is not the date of the final ceremony. Its function as a gathering place is an interpretation.",
+              "limits": "Roof timbers date construction. The building’s use as a gathering place is interpretive.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Lowry-Pueblo-brochure.pdf"
               ]
@@ -1707,10 +1707,10 @@
           ]
         },
         {
-          "heading": "Two museum-ground pueblos, different scales of home",
+          "heading": "Escalante and Dominguez",
           "paragraphs": [
             {
-              "text": "Dominguez and Escalante are publicly interpreted on the visitor-center and museum grounds near Dolores, outside the main monument tracts. Including them provides a local twelfth-century comparison without moving them inside the monument boundary. Their modern names honor later Spanish visitors; the construction evidence belongs to ancestral Pueblo histories centuries earlier.",
+              "text": "Both pueblos stand on the museum grounds near Dolores, outside the main monument tracts. Their Spanish names date from long after the twelfth-century settlements.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Escal-Dom-Pueblos-brochure.pdf",
                 "https://www.blm.gov/sites/default/files/docs/2021-01/blm_co_EscalantePuebloCurriculum_web_2021.pdf"
@@ -1722,7 +1722,7 @@
               "name": "Dominguez Pueblo",
               "dates": "Construction around 1123 CE.",
               "architecture": "Small rooms, originally with walls of poles, brush, and earth, faced an earth-walled kiva.",
-              "limits": "The buried kiva is protected by backfilling. Sources differ in room-count conventions; this guide does not derive a population from them.",
+              "limits": "Backfill protects the buried kiva. Published room counts vary.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Escal-Dom-Pueblos-brochure.pdf"
               ]
@@ -1731,7 +1731,7 @@
               "name": "Escalante: first residence",
               "dates": "1129 to about 1138 CE.",
               "architecture": "A planned building with a central kiva, substantial walls, and architectural affinities with Chaco.",
-              "limits": "The 1138 boundary is calculated from the published first occupation of about nine years, not an exact independently dated move.",
+              "limits": "The end date is approximate, based on a first occupation of about nine years.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Escal-Dom-Pueblos-brochure.pdf"
               ]
@@ -1740,7 +1740,7 @@
               "name": "Escalante: later returns",
               "dates": "Briefly around 1150; a few rooms reused around 1200 CE.",
               "architecture": "The same physical building hosted distinct later episodes.",
-              "limits": "The single approximate display years mark observations of reuse; their durations are unknown, and the gap between them is preserved.",
+              "limits": "The duration of the later stays is unknown.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2025-04/Escal-Dom-Pueblos-brochure.pdf"
               ]
@@ -1748,10 +1748,10 @@
           ]
         },
         {
-          "heading": "Small villages beside the larger centers",
+          "heading": "Painted Hand and Saddlehorn",
           "paragraphs": [
             {
-              "text": "Painted Hand and Saddlehorn make the inhabited landscape more varied than a sequence of large pueblos alone. Their public descriptions identify homes and shared spaces at different scales. The buildings should be compared in their actual settings rather than represented by one monument-wide point.",
+              "text": "Painted Hand’s tower is visible above a small cluster of rooms. At Saddlehorn, an alcove and a sandstone pinnacle offered two distinct building settings.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2024-04/2019%20CANM%20Brochure_0.pdf",
                 "https://www.blm.gov/sites/blm.gov/files/blm_co_canm_SandCanyon_RockCreekNewspaper2020.pdf"
@@ -1763,7 +1763,7 @@
               "name": "Painted Hand Pueblo",
               "dates": "Building in the 1200s CE.",
               "architecture": "A small village with a prominent tower and approximately twenty rooms.",
-              "limits": "This public pueblo is not the separately named Painted Hand/Strawman Petroglyph Panel; rock imagery elsewhere cannot supply its chronology.",
+              "limits": "The similarly named Painted Hand rock imagery is at a separate site.",
               "sources": [
                 "https://www.blm.gov/sites/default/files/docs/2024-04/2019%20CANM%20Brochure_0.pdf"
               ]
@@ -1772,7 +1772,7 @@
               "name": "Saddlehorn Pueblo",
               "dates": "Likely inhabited around 1250–1285 CE.",
               "architecture": "Rooms occupy an alcove and a higher pinnacle; an excavated kiva was subsequently reburied.",
-              "limits": "Older roof beams, mostly dated 1228–1232, may have been reused. They should not silently move the occupation onset back to the 1220s.",
+              "limits": "Roof beams dated mainly to 1228–1232 may have been reused.",
               "sources": [
                 "https://www.blm.gov/sites/blm.gov/files/blm_co_canm_SandCanyon_RockCreekNewspaper2020.pdf"
               ]
@@ -1780,10 +1780,10 @@
           ]
         },
         {
-          "heading": "Sand Canyon and Castle Rock have separate histories",
+          "heading": "When Sand Canyon and Castle Rock ended",
           "paragraphs": [
             {
-              "text": "Crow Canyon’s excavation synthesis dates Sand Canyon’s main construction from the late 1240s or early 1250s into the late 1270s. Castle Rock’s project summary places residence from the 1260s into the 1280s, although BLM uses a broader 1250s–1280s window. These differences belong in the evidence notes; one universal founding date would hide them.",
+              "text": "Crow Canyon places Castle Rock’s occupation from the 1260s into the 1280s. BLM gives a broader range beginning in the 1250s. The Sand Canyon report dates construction into the late 1270s, with occupation ending around 1280.",
               "sources": [
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
                 "https://crowcanyon.org/projects/castle-rock-pueblo/",
@@ -1796,7 +1796,7 @@
               "name": "Sand Canyon Pueblo",
               "dates": "Main construction: late 1240s/early 1250s to late 1270s CE.",
               "architecture": "Accreting household blocks accompanied planned community buildings and an enclosing masonry wall.",
-              "limits": "Early timber may have been salvaged. Only part of this large settlement was excavated; whole-village totals remain estimates.",
+              "limits": "Some early timber may have been reused.",
               "sources": [
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary"
@@ -1804,9 +1804,9 @@
             },
             {
               "name": "Castle Rock Pueblo",
-              "dates": "Primary-project residence:1260s to approximately mid-1280s CE.",
+              "dates": "1260s to roughly the mid-1280s CE in Crow Canyon’s chronology.",
               "architecture": "Buildings surround a sandstone butte and extend onto its summit.",
-              "limits": "Its setting was probably defensible, but the evidence does not name an enemy or establish all residents’ motives.",
+              "limits": "Crow Canyon interprets the butte as a defensible setting.",
               "sources": [
                 "https://crowcanyon.org/projects/castle-rock-pueblo/"
               ]
@@ -1815,7 +1815,7 @@
               "name": "Different local endings",
               "dates": "Sand Canyon approximately 1280; Castle Rock approximately mid-1280s in the project summary.",
               "architecture": "Excavation evidence supports violence at these two places.",
-              "limits": "Do not impose this ending on Lowry, Painted Hand, every small dwelling, or the entire region. No attacker identity is inferred.",
+              "limits": "The two dates describe these villages.",
               "sources": [
                 "https://crowcanyon.org/projects/castle-rock-pueblo/",
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions"
@@ -1824,17 +1824,17 @@
           ]
         },
         {
-          "heading": "Living relationships extend beyond residential windows",
+          "heading": "Ancestral places today",
           "paragraphs": [
             {
-              "text": "The BLM and CyArk interpretation at Painted Hand includes Tiana Cachini of Zuni Pueblo. It treats the village as an ancestral home and attributes a possible rain-priest relationship to the tower within Zuni interpretation. The monument’s broader public interpretation likewise describes enduring ties among descendant communities, ancestral places, plants, and water. Those relationships are not cut off at a map record’s final residential date.",
+              "text": "In the Painted Hand interpretation prepared by BLM and CyArk, Tiana Cachini of Zuni Pueblo describes the village as an ancestral home and discusses a possible connection between the tower and a rain priest.",
               "sources": [
                 "https://artsandculture.google.com/story/painted-hand-pueblo-cyark/ZwUhVjc56Y5zhQ?hl=en",
                 "https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/nature"
               ]
             },
             {
-              "text": "The Hovenweep guide is the home for Goodman Point’s existing record. Its nearby large village can be compared with Sand Canyon without duplicating its identity here. Chaco and Mesa Verde provide further architectural and migration context within the regional Four Corners story.",
+              "text": "Goodman Point, covered in the Hovenweep guide, offers a comparison with another large thirteenth-century village. Mesa Verde and Chaco show how builders used similar forms in other settings.",
               "sources": [
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary"
               ]
@@ -7791,20 +7791,20 @@
     {
       "id": "canyon-de-chelly",
       "title": "Canyon de Chelly / Tséyi’: a living homeland",
-      "intro": "Tséyi’, or Canyon de Chelly, holds Pueblo villages, Diné farms and art, and histories of military violence, forced removal, and return. Its 1931 designation as a national monument took place within Navajo land and a continuing Diné homeland.",
+      "intro": "Diné families still live and farm in Tséyi’, on canyon floors that hold ancestral Pueblo buildings. Follow the places, art and history of this Navajo homeland.",
       "sections": [
         {
-          "heading": "Tséyi’: a lived landscape",
+          "heading": "A living canyon landscape",
           "paragraphs": [
             {
-              "text": "Canyon de Chelly, or Tséyi’, brings together the main canyon, Canyon del Muerto, tributary canyons and surrounding uplands within the Navajo Nation. Water, cultivable ground, alcoves and pathways supported many forms of dwelling and farming. The surviving Pueblo buildings are one part of that history. Diné families continue to live and cultivate here, while Pueblo descendants maintain connections to ancestral places.",
+              "text": "Diné families live and farm in the canyons today. The streams and soils that sustain them also supported earlier Pueblo communities, whose descendants maintain ties to ancestral places.",
               "sources": [
                 "https://www.nps.gov/cach/learn/historyculture/index.htm",
                 "https://npshistory.com/publications/cach/brochures/2013.pdf"
               ]
             },
             {
-              "text": "Dates in this study describe particular buildings, rebuilding episodes and historical events. Antelope House, White House and Mummy Cave did not all begin or cease use together. The current NPS history places a broader Puebloan departure in the mid-1300s; an older institutional account uses about 1300. Those broad summaries remain distinct from the excavator’s proposed earlier end to Antelope House’s main village around 1270. Neither account dates the disappearance of a people.",
+              "text": "NPS dates the wider Pueblo departure to the mid-1300s. An older Park Service account places it around 1300. Both describe the canyon system as a whole. At Antelope House, the excavator places the end of the main masonry village around 1270.",
               "sources": [
                 "https://www.nps.gov/cach/learn/historyculture/index.htm",
                 "https://www.nps.gov/articles/dechelly.htm",
@@ -7815,16 +7815,16 @@
           "rows": []
         },
         {
-          "heading": "Antelope House: successive communities at one place",
+          "heading": "Antelope House building phases",
           "paragraphs": [
             {
-              "text": "Excavation revealed earlier buildings beneath the masonry visible today. Structure 67 has a cluster of structural cutting dates in 691–693. A much larger Pueblo I village, with wood-and-adobe walls, was built around 825–850. Evidence becomes sparse during much of approximately 950–1100, although structures remained in the south. The later village therefore should not be displayed as seven centuries of unchanged, continuous occupation.",
+              "text": "Beneath the masonry, excavators found an earlier structure with timber cutting dates of 691–693 CE. A larger village with wood-and-adobe walls followed around 825–850. Evidence thins between about 950 and 1100, although some buildings remained in the south.",
               "sources": [
                 "https://npshistory.com/series/archeology/19/report.pdf"
               ]
             },
             {
-              "text": "The later masonry settlement grew through rooms added around kivas, increased building heights, new floors and changes in storage space. The circular Central Plaza was a late addition above Kiva C, followed by further remodeling. Morris’s excavation report places this construction after 1200; the 2013 visitor brochure’s 1300s date is incompatible with that sequence. The report’s late dates are less secure than its early structural dates, but its reasoning can be examined directly.",
+              "text": "The later village grew around kivas. Morris’s excavation report dates the circular central plaza after 1200, within that village phase. A 2013 visitor brochure places it in the 1300s. Morris’s masonry chronology is less secure than the site's early timber dates.",
               "sources": [
                 "https://npshistory.com/series/archeology/19/report.pdf",
                 "https://npshistory.com/publications/cach/brochures/2013.pdf"
@@ -7836,7 +7836,7 @@
               "name": "Antelope House, Structure 67",
               "dates": "691–693 CE cutting-date cluster",
               "architecture": "Burned structural members below the later village provide a tightly bounded construction observation.",
-              "limits": "Later burning is separately dated; the complex point does not survey this buried structure.",
+              "limits": "The timbers date the building. Evidence for its burning is dated separately.",
               "sources": [
                 "https://npshistory.com/series/archeology/19/report.pdf",
                 "https://carto.nps.gov/user/parktiles/api/v2/sql"
@@ -7846,7 +7846,7 @@
               "name": "Antelope House, later masonry village",
               "dates": "Approximately 1050–1270 CE",
               "architecture": "South and north room blocks, kivas, storage rooms and successive floors record rebuilding.",
-              "limits": "The dates bracket one phase. Earlier use, possible later visits and Diné reuse are separate.",
+              "limits": "This range covers the later masonry phase. Earlier buildings and Diné reuse have separate dates.",
               "sources": [
                 "https://npshistory.com/series/archeology/19/report.pdf"
               ]
@@ -7855,7 +7855,7 @@
               "name": "Antelope House, circular Central Plaza",
               "dates": "After 1200, within the later village phase",
               "architecture": "An initially open plaza was changed through new floors and rooms partly replacing its wall.",
-              "limits": "No precise wall-construction year is known; a visitor brochure instead says 1300s.",
+              "limits": "Morris gives a relative building sequence. The visitor brochure gives a later date.",
               "sources": [
                 "https://npshistory.com/series/archeology/19/report.pdf",
                 "https://npshistory.com/publications/cach/brochures/2013.pdf"
@@ -7864,10 +7864,10 @@
           ]
         },
         {
-          "heading": "White House and Mummy Cave: reading different kinds of dates",
+          "heading": "White House and Mummy Cave",
           "paragraphs": [
             {
-              "text": "White House combines a lower multistory pueblo with an upper alcove dwelling, whose white plaster gave the complex its familiar name. NPS summarizes roof-timber evidence as building activity beginning around 1060 with additions as late as 1275. Breternitz’s analysis also records an earlier timber, a cluster in the 1070s and a late occupation associated with Mesa Verde pottery. A timber’s last ring, a building addition and a village’s final use are different observations.",
+              "text": "White House combines a lower pueblo with upper alcove rooms. NPS places building activity around 1060–1275. Breternitz identifies a cluster of dates in the 1070s, an older timber, and later occupation associated with Mesa Verde pottery.",
               "sources": [
                 "https://npshistory.com/publications/cach/brochures/south-rim-motoring-guide-1987.pdf",
                 "https://open.uapress.arizona.edu/system/actioncallout/6/6/c/66c90328-62cb-4bb2-8b97-1085a63a935f/attachment/2e929f5bcade83c3c8c93172ecf30354.pdf",
@@ -7875,7 +7875,7 @@
               ]
             },
             {
-              "text": "At Mummy Cave, a more specific claim is possible: Breternitz dates the tower’s second and third floors to 1284. This does not date every room in its east and west alcoves. NPS connects the central tower complex with movement from Mesa Verde in the 1280s, an interpretation that belongs beside the architecture and tree-ring evidence. It cannot establish the birthplace of every builder or a traced migration route.",
+              "text": "Breternitz dates the second and third floors of Mummy Cave’s tower to 1284. NPS interprets the tower complex in the context of movement from Mesa Verde in the 1280s.",
               "sources": [
                 "https://open.uapress.arizona.edu/system/actioncallout/6/6/c/66c90328-62cb-4bb2-8b97-1085a63a935f/attachment/2e929f5bcade83c3c8c93172ecf30354.pdf",
                 "https://npshistory.com/publications/cach/brochures/2013.pdf"
@@ -7887,7 +7887,7 @@
               "name": "White House",
               "dates": "Building observations approximately 1060–1275 CE",
               "architecture": "Lower pueblo and upper cliff rooms form one complex.",
-              "limits": "The early timber outlier is not automatically a founding date; 1275 is not a universal abandonment date.",
+              "limits": "Roof timbers date building episodes. The latest sampled addition is about 1275.",
               "sources": [
                 "https://npshistory.com/publications/cach/brochures/south-rim-motoring-guide-1987.pdf",
                 "https://open.uapress.arizona.edu/system/actioncallout/6/6/c/66c90328-62cb-4bb2-8b97-1085a63a935f/attachment/2e929f5bcade83c3c8c93172ecf30354.pdf",
@@ -7898,7 +7898,7 @@
               "name": "Mummy Cave tower",
               "dates": "1284 CE for second and third floors",
               "architecture": "Upper floors of the central tower have contextual tree-ring evidence.",
-              "limits": "The map point identifies the whole Mummy Cave complex, not a surveyed tower footprint.",
+              "limits": "The marker locates the entire Mummy Cave village.",
               "sources": [
                 "https://open.uapress.arizona.edu/system/actioncallout/6/6/c/66c90328-62cb-4bb2-8b97-1085a63a935f/attachment/2e929f5bcade83c3c8c93172ecf30354.pdf",
                 "https://carto.nps.gov/user/parktiles/api/v2/sql"
@@ -7910,14 +7910,14 @@
           "heading": "Diné art, farming and memory",
           "paragraphs": [
             {
-              "text": "Antelope House’s familiar name also points to a later history. The NPS North Rim guide records local Navajo attribution of antelope paintings beside the village to Dibe Yazhi, or Little Sheep, who lived here in the 1830s. The later brochure uses the broader early 1800s. The map preserves this attribution without turning it into a scientifically measured pigment date or assigning all nearby images to one artist.",
+              "text": "Local Navajo accounts attribute the antelope paintings beside the village to Dibe Yazhi, or Little Sheep. The NPS North Rim guide places his residence there in the 1830s. A later brochure gives the broader early nineteenth century.",
               "sources": [
                 "https://npshistory.com/publications/cach/brochures/north-rim-motoring-guide-1987.pdf",
                 "https://npshistory.com/publications/cach/brochures/2013.pdf"
               ]
             },
             {
-              "text": "In her contribution to the NPS brochure, Diné writer Ailema Benally explains relationships among landscape, language, families and responsibility passed between generations. This perspective helps readers understand why Tséyi’ is more than a collection of old buildings. Morris’s excavation report also records Dan Anagal’s account of family use of remodeled Antelope House rooms before the Second World War. These are attributed statements, rather than a claim to speak for all Diné people.",
+              "text": "Diné writer Ailema Benally describes ties among the land, language and family responsibilities in the NPS brochure. In Morris’s excavation report, Dan Anagal recalls his family using remodeled rooms at Antelope House before the Second World War.",
               "sources": [
                 "https://npshistory.com/publications/cach/brochures/2013.pdf",
                 "https://npshistory.com/series/archeology/19/report.pdf"
@@ -7929,7 +7929,7 @@
               "name": "Paintings beside Antelope House",
               "dates": "Early nineteenth century; associated 1830s residence",
               "architecture": "Antelope images attributed locally to Dibe Yazhi.",
-              "limits": "The 1800–1850 display range is an editorial broad bracket, not an exact art date.",
+              "limits": "The date comes from local attribution and the account of Dibe Yazhi’s residence.",
               "sources": [
                 "https://npshistory.com/publications/cach/brochures/north-rim-motoring-guide-1987.pdf",
                 "https://npshistory.com/publications/cach/brochures/2013.pdf"
@@ -7938,24 +7938,24 @@
           ]
         },
         {
-          "heading": "Military violence, captivity and return",
+          "heading": "Violence, forced removal and return",
           "paragraphs": [
             {
-              "text": "In January 1805, a Spanish force commanded by Antonio Narbona attacked a Navajo refuge at the place now called Massacre Cave. Bradley’s handbook reproduces part of the commander’s letter and separately describes a Navajo account centered on people taking shelter. Narbona reported 115 killed and 33 captives; those figures and his classification of the dead remain attributed to him. They are not treated as an independent count, and the story of the refuge is not reduced to the commander’s categories.",
+              "text": "In January 1805, a Spanish force attacked people sheltering at what is now called Massacre Cave. Commander Antonio Narbona reported 115 killed and 33 taken captive. Bradley’s handbook prints part of his letter alongside a separate Navajo account of the refuge.",
               "sources": [
                 "https://npshistory.com/handbooks/historical/cach/handbook-1973.pdf",
                 "https://www.nps.gov/articles/dechelly.htm"
               ]
             },
             {
-              "text": "U.S. troops entered Canyon de Chelly in 1864 and destroyed homes, orchards, and livestock to force Diné surrender. The campaign formed part of the Long Walk and confinement at Bosque Redondo. Families experienced different departures and routes, while some people remained in the homeland. Return followed in 1868.",
+              "text": "In 1864, U.S. troops destroyed homes, orchards and livestock to force surrender. Families followed different routes to Bosque Redondo during the Long Walk, and some remained in the homeland.",
               "sources": [
                 "https://npshistory.com/publications/cach/brochures/2013.pdf",
                 "https://americanindian.si.edu/nk360/navajo/long-walk/long-walk.cshtml"
               ]
             },
             {
-              "text": "The 1868 treaty enabled Diné people to return to a limited reservation within their homeland. Rebuilding followed severe losses, and return did not restore every earlier land right. Living communities continued the history of residence, work, and responsibility in the canyon.",
+              "text": "The 1868 treaty enabled Diné people to return and rebuild within a reservation smaller than their earlier homeland.",
               "sources": [
                 "https://courts.navajo-nsn.gov/Treaty1868.htm",
                 "https://www.crowcanyon.org/EducationProducts/peoples_mesa_verde/historic_long_walk.php",
@@ -7969,7 +7969,7 @@
               "name": "Massacre Cave vicinity, Canyon del Muerto",
               "dates": "January 1805",
               "architecture": "A refuge became the site of a Spanish military attack, killing and capture.",
-              "limits": "Broad vicinity anchor only; the overlook is not the event site and no firing positions are mapped.",
+              "limits": "The map marks the general vicinity in Canyon del Muerto.",
               "sources": [
                 "https://npshistory.com/handbooks/historical/cach/handbook-1973.pdf",
                 "https://npshistory.com/publications/cach/brochures/2013.pdf"
@@ -7979,17 +7979,17 @@
               "name": "Canyon system: U.S. destruction campaign",
               "dates": "1864",
               "architecture": "Homes, orchards and livestock were targeted to drive surrender.",
-              "limits": "Landscape-scale observation, separate from the existing Long Walk and internment records.",
+              "limits": "The mapped point represents the canyon system.",
               "sources": [
                 "https://npshistory.com/publications/cach/brochures/2013.pdf",
                 "https://americanindian.si.edu/nk360/navajo/long-walk/long-walk.cshtml"
               ]
             },
             {
-              "name": "Long Walk, Bosque Redondo, and return — existing atlas evidence",
-              "dates": "Principal removal phase 1864; confinement 1864–1868; return 1868",
+              "name": "Long Walk, Bosque Redondo and return",
+              "dates": "Forced removal in 1864, confinement in 1864–1868, and return in 1868.",
               "architecture": "Reused records connect local destruction to forced marches, captivity and negotiated return.",
-              "limits": "No duplicate route or invented common assembly point is added.",
+              "limits": "Families followed different routes, and some remained in the homeland.",
               "sources": [
                 "https://americanindian.si.edu/nk360/navajo/long-walk/long-walk.cshtml",
                 "https://courts.navajo-nsn.gov/Treaty1868.htm",
@@ -7999,16 +7999,16 @@
           ]
         },
         {
-          "heading": "1931: protecting archaeology on Navajo land",
+          "heading": "The 1931 monument and Navajo land",
           "paragraphs": [
             {
-              "text": "The national monument’s creation involved negotiations and local concern about land use. Navajo council approval did not eliminate questions from canyon residents: a 1930 petition objected to boundaries that might restrict grazing and collecting wood. A later petition accepted assurances that existing rights would remain. These discussions show residents as participants with specific concerns, rather than an empty landscape being set aside for visitors.",
+              "text": "Canyon residents petitioned in 1930 over possible restrictions on grazing and collecting wood. A later petition accepted assurances that those uses would continue.",
               "sources": [
                 "https://npshistory.com/publications/cach/adhi/chap2.htm"
               ]
             },
             {
-              "text": "Congress authorized the monument on 14 February 1931, and President Hoover proclaimed it on 1 April. The enabling act reserved Navajo land interests and agricultural and grazing uses while assigning preservation and related infrastructure responsibilities to NPS. The monument’s creation did not begin Diné residence or transfer away all Navajo interests. Contemporary NPS history continues to describe a living community and a partnership with the Navajo Nation.",
+              "text": "Congress authorized the monument in February 1931, and President Hoover proclaimed it in April. The act reserved Navajo land interests and agricultural and grazing uses while giving NPS preservation responsibilities.",
               "sources": [
                 "https://npshistory.com/publications/foundation-documents/cach-fd-2016.pdf",
                 "https://npshistory.com/publications/cach/adhi/chap2.htm",
@@ -8021,7 +8021,7 @@
               "name": "Canyon de Chelly National Monument",
               "dates": "Authorization and designation in 1931",
               "architecture": "Legal protection for archaeological resources with Navajo land interests and uses expressly reserved.",
-              "limits": "The broad map anchor is not a boundary polygon or the location where officials signed the documents.",
+              "limits": "The marker represents the canyon system. The Park Service map shows the monument boundary.",
               "sources": [
                 "https://npshistory.com/publications/foundation-documents/cach-fd-2016.pdf",
                 "https://npshistory.com/publications/cach/adhi/chap2.htm"
@@ -8030,17 +8030,17 @@
           ]
         },
         {
-          "heading": "How to read this local map",
+          "heading": "What the map locates",
           "paragraphs": [
             {
-              "text": "White House, Antelope House and Mummy Cave use the public NPS archaeological feature points, checked against the official visitor map. Overlooks have different coordinates. Buried Structure 67, the Central Plaza and the Mummy Cave tower are described at their parent complex because this study has not surveyed their individual footprints. The 1805 episode uses a broad northern Canyon del Muerto anchor, and the 1864 and 1931 observations use a broad canyon-system anchor.",
+              "text": "The place markers use public Park Service points for the village complexes. The 1805 point is approximate. The 1864 and 1931 points refer to the canyon system as a whole.",
               "sources": [
                 "https://carto.nps.gov/user/parktiles/api/v2/sql",
                 "https://npshistory.com/publications/cach/brochures/2013.pdf"
               ]
             },
             {
-              "text": "Read this study with the Four Corners regional guide for wider settlement change, and with Mesa Verde and Chaco for comparisons in architecture and movement. A stylistic resemblance, a dated beam and a claim about migration are related kinds of evidence, but they do not have identical precision. In particular, Tséyi’ does not supply one uniform departure date for all Pueblo communities or one fixed arrival date for all Diné histories.",
+              "text": "Compare individual buildings and their dates with Mesa Verde and Chaco, or use the Four Corners guide for changes across the wider region.",
               "sources": [
                 "https://open.uapress.arizona.edu/system/actioncallout/6/6/c/66c90328-62cb-4bb2-8b97-1085a63a935f/attachment/2e929f5bcade83c3c8c93172ecf30354.pdf",
                 "https://npshistory.com/series/archeology/19/report.pdf",

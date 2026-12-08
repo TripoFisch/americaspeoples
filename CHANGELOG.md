@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.8 — December 8, 2026
+
+Adds clickable opening maps and shorter, source-checked chapters to Canyons of the Ancients and Canyon de Chelly.
+
 ## 0.43.7 — December 7, 2026
 
 Adds clickable opening maps and clearer links to detailed terrain and National Park Service maps at Mesa Verde and Hovenweep.

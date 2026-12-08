@@ -13,9 +13,11 @@ const checkWideOpening = async () => {
 };
 
 try {
-  for (const [slug, marker, place, officialMap, total] of [
-    ["mesa-verde", "cliff-palace", "Cliff Palace", "mesa-verde-nps-park", 6],
-    ["hovenweep", "goodman-point", "Goodman Point", "hovenweep-nps-regional-relief", 7],
+  for (const [slug, marker, place, officialMap, mapLabel, total] of [
+    ["mesa-verde", "cliff-palace", "Cliff Palace", "mesa-verde-nps-park", "Park Service map", 6],
+    ["hovenweep", "goodman-point", "Goodman Point", "hovenweep-nps-regional-relief", "Park Service map", 7],
+    ["canyons-of-the-ancients", "castle-rock-pueblo", "Castle Rock Pueblo", "canyons-of-the-ancients-blm", "BLM monument map", 6],
+    ["canyon-de-chelly", "mummy-cave", "Mummy Cave", "canyon-de-chelly-geologic-relief-nps", "Park Service relief map", 3],
   ]) {
     await page.goto(url + "sites/" + slug + ".html");
     const opening = page.locator("#place-map");
@@ -33,15 +35,25 @@ try {
     await graphic.locator("img").evaluate(img => img.decode());
     await graphic.getByRole("link", { name: place, exact: true }).click();
     await page.waitForURL(new RegExp("#place-" + marker + "$"));
-    assert.equal(await page.locator("#place-" + marker + " th").textContent(), place);
-    await places.getByRole("link", { name: "Park Service map" }).click();
+    assert.ok((await page.locator("#place-" + marker + " th").textContent()).startsWith(place));
+    await places.getByRole("link", { name: mapLabel }).click();
     await page.waitForURL(new RegExp("#map-" + officialMap + "$"));
     await page.locator("#map-" + officialMap + " img").evaluate(img => img.decode());
-    await places.getByRole("link", { name: "Detailed terrain maps" }).click();
+    await places.getByRole("link", { name: "Detailed terrain map" }).click();
     await page.waitForURL(/#terrain-maps$/);
     const map = page.locator("#terrain-maps [data-map-viewer]").first();
     await map.getByRole("button", { name: "Zoom into map" }).click();
     assert.match(await map.locator("output").textContent(), /150%/);
+    if (slug === "canyons-of-the-ancients") {
+      await graphic.getByRole("link", { name: "Escalante and Dominguez" }).click();
+      await page.waitForURL(/#section-3$/);
+      assert.equal(await page.locator("#section-3 h2").textContent(), "Escalante and Dominguez");
+    }
+    if (slug === "canyon-de-chelly") {
+      await places.getByRole("link", { name: "Forced removal and return" }).click();
+      await page.waitForURL(/#section-4$/);
+      assert.equal(await page.locator("#section-4 h2").textContent(), "Violence, forced removal and return");
+    }
   }
 
   await page.goto(url + "sites/chaco.html");

@@ -6,12 +6,14 @@ interface Place {
   name: string;
   record: string;
   section?: number;
+  row?: string|null;
   offset?: [number,number];
 }
 
 interface Opening {
   title: string;
   caption: string;
+  terrainAlt?: string;
   groups: {heading:string;tone:string;places:Place[]}[];
   links: {href:string;label:string}[];
 }
@@ -63,6 +65,50 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'hovenweep-castle.html#village-plans',label:'Square Tower Group plans ↗'},
     ],
   },
+  'canyons-of-the-ancients': {
+    title: 'Pueblos across the canyons and mesas',
+    terrainAlt: 'Modern shaded relief of Canyons of the Ancients and the Dolores area',
+    caption: 'Lowry lies to the north. Sand Canyon Pueblo sits near the head of its canyon, and Castle Rock and Saddlehorn lie farther south. Escalante and Dominguez share the museum grounds near Dolores.',
+    groups: [
+      {heading:'Northern and western pueblos',tone:'green',places:[
+        {id:'lowry-pueblo',name:'Lowry Pueblo',record:'hovenweep-lowry-pueblo'},
+        {id:'painted-hand-pueblo',name:'Painted Hand Pueblo',record:'g20-canm-painted-hand-build',section:4},
+      ]},
+      {heading:'Sand Canyon settlements',tone:'rust',places:[
+        {id:'sand-canyon-pueblo',name:'Sand Canyon Pueblo',record:'g20-canm-sand-canyon-building'},
+        {id:'castle-rock-pueblo',name:'Castle Rock Pueblo',record:'g20-canm-castle-rock-village',offset:[-24,13]},
+        {id:'saddlehorn-pueblo',name:'Saddlehorn Pueblo',record:'g20-canm-saddlehorn-households',section:4,offset:[24,-14]},
+      ]},
+      {heading:'Museum grounds near Dolores',tone:'blue',places:[
+        {id:'escalante-dominguez',name:'Escalante and Dominguez',record:'g20-canm-escalante-first',section:3,row:null},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain map'},
+      {href:'#map-canyons-of-the-ancients-blm',label:'BLM monument map'},
+    ],
+  },
+  'canyon-de-chelly': {
+    title: 'Where the two canyons meet',
+    terrainAlt: 'Modern shaded relief of Canyon de Chelly and Canyon del Muerto',
+    caption: 'Canyon del Muerto and Canyon de Chelly meet east of Chinle. Antelope House and Mummy Cave are in Canyon del Muerto. White House is in Canyon de Chelly. The markers locate the villages in the canyon, below the rim overlooks.',
+    groups: [
+      {heading:'Canyon de Chelly',tone:'rust',places:[
+        {id:'white-house',name:'White House',record:'g20-chelly-white-house-construction',section:2},
+      ]},
+      {heading:'Canyon del Muerto',tone:'green',places:[
+        {id:'antelope-house',name:'Antelope House',record:'g20-chelly-antelope-masonry-village',section:1,row:'Antelope House, later masonry village'},
+        {id:'mummy-cave',name:'Mummy Cave',record:'g20-chelly-mummy-tower-1284',section:2,row:'Mummy Cave tower'},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'#map-canyon-de-chelly-geologic-relief-nps',label:'Park Service relief map'},
+      {href:'https://www.nps.gov/cach/planyourvisit/maps.htm',label:'Park Service visitor map ↗'},
+      {href:'#section-3',label:'Diné art and family life'},
+      {href:'#section-4',label:'Forced removal and return'},
+    ],
+  },
 };
 
 export function siteMapOpening(
@@ -80,12 +126,13 @@ export function siteMapOpening(
   const groups=config.groups.map(group=>{
     const links=group.places.map(place=>{
       const sectionIndex=place.section??0;
-      const rowIndex=sections[sectionIndex]?.rows.findIndex(row=>row.name===place.name)??-1;
+      const section=sections[sectionIndex];
+      const rowIndex=section?.rows.findIndex(row=>row.name===(place.row??place.name))??-1;
       const point=map.points.find(candidate=>candidate.recordIds.includes(place.record));
-      if(!point||rowIndex<0)throw Error(`Missing opening map anchor for ${id}: ${place.name}`);
+      if(!point||!section||(place.row!==null&&rowIndex<0))throw Error(`Missing opening map anchor for ${id}: ${place.name}`);
       const number=markers.length+1;
-      const destination='place-'+place.id;
-      rowIds.set(sectionIndex+'-'+rowIndex,destination);
+      const destination=place.row===null?'section-'+sectionIndex:'place-'+place.id;
+      if(place.row!==null)rowIds.set(sectionIndex+'-'+rowIndex,destination);
       const [x,y]=projectGuideMapPoint(map,point);
       const [dx,dy]=place.offset??[0,0];
       const leader=place.offset?`<i aria-hidden="true" style="width:${Math.hypot(dx,dy).toFixed(1)}px;transform:rotate(${Math.atan2(dy,dx)}rad)"></i>`:'';
@@ -99,7 +146,7 @@ export function siteMapOpening(
   const html=`<section id="place-map" class="guide-place-opening" aria-labelledby="place-map-heading">
     <h2 id="place-map-heading">${esc(config.title)}</h2>
     <div class="guide-place-layout">
-      <figure><div class="guide-place-terrain"><img src="../guide-terrain/${esc(map.id)}.webp" width="1200" height="${height}" alt="Modern shaded relief of ${esc(id==='mesa-verde'?'Mesa Verde':'the Hovenweep area')}" fetchpriority="high">${markers.join('')}<span class="guide-place-north" aria-label="North">↑ N</span><span class="guide-place-scale" style="--scale-width:${(scale.pixels/12).toFixed(2)}%" aria-label="Approximate scale ${esc(scale.label)}">${esc(scale.label)}</span></div>
+      <figure><div class="guide-place-terrain"><img src="../guide-terrain/${esc(map.id)}.webp" width="1200" height="${height}" alt="${esc(config.terrainAlt??(id==='mesa-verde'?'Modern shaded relief of Mesa Verde':'Modern shaded relief of the Hovenweep area'))}" fetchpriority="high">${markers.join('')}<span class="guide-place-north" aria-label="North">↑ N</span><span class="guide-place-scale" style="--scale-width:${(scale.pixels/12).toFixed(2)}%" aria-label="Approximate scale ${esc(scale.label)}">${esc(scale.label)}</span></div>
       <figcaption>${esc(config.caption)} <a href="../guide-terrain/sources.json">Terrain sources</a>.</figcaption></figure>
       <nav class="guide-place-key" aria-label="Places and maps"><h3>Places</h3>${groups}<h3>Maps and views</h3><ul class="guide-place-extra">${links}</ul></nav>
     </div>
