@@ -308,6 +308,14 @@ try {
   await canadaMap.getByRole("link", { name: "Great Lakes · Mnjikaning" }).click();
   await page.waitForURL(/canada-great-lakes\.html$/);
 
+  await page.goto(url + "sites/canada-shield.html");
+  const shieldMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await shieldMap.boundingBox()).y < 560);
+  assert.equal(await shieldMap.getByRole("link").count(), 12);
+  await shieldMap.getByRole("link", { name: "Lac Seul" }).click();
+  await page.waitForURL(/#section-5$/);
+  assert.match(await page.locator("#section-5").textContent(), /flooding in 1930/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

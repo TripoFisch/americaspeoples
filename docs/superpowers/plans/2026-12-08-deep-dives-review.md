@@ -53,7 +53,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Baja California and the Sonoran desert](../../../sites/northern-mexico-baja.html) · live in v0.43.26
 - [x] [Caddo communities and inland Louisiana](../../../sites/northern-inland-louisiana.html) · live in v0.43.27
 - [x] [Calakmul](../../../sites/calakmul.html) · live in v0.43.28
-- [ ] [Canada: many histories, one shared map](../../../sites/canada.html)
+- [x] [Canada: many histories, one shared map](../../../sites/canada.html) · live in v0.43.29
 - [ ] [Canadian Shield — camps, waterways and inland communities](../../../sites/canada-shield.html)
 - [ ] [Casarabe urban landscapes](../../../sites/casarabe.html)
 - [ ] [Castle Rock Pueblo](../../../sites/castle-rock.html)

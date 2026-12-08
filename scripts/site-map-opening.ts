@@ -456,6 +456,35 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'../#story/canada',label:'Watch the Canada movie ↗'},
     ],
   },
+  'canada-shield': {
+    title: 'Camps, lakes and routes across the Shield',
+    terrainAlt: 'Relief map across Hudson Bay and the Canadian Shield from Great Slave Lake to Labrador and the Gulf of St. Lawrence',
+    caption: 'These places mark ways that people used the lakes and rivers, from working stone and gathering at rapids to trading and negotiating treaties. Historic and archaeological markers indicate the surrounding area.',
+    verticalCrop: [.07,.92],
+    groups: [
+      {heading:'Camps, workshops and gathering places',tone:'green',places:[
+        {id:'black-lake',name:'Black Lake',record:'canada-shield-black-lake-early',section:0,row:null},
+        {id:'kamestastin',name:'Kamestastin Lake',record:'canada-shield-shak-selma',section:0,row:null},
+        {id:'renshaw',name:'Renshaw copper tools',record:'canada-shield-renshaw-copper',section:1,row:null,offset:[32,11]},
+        {id:'wanipigow',name:'Wanipigow Lake',record:'canada-shield-wanipigow-pottery',section:2,row:null,offset:[-44,-15]},
+        {id:'long-rapids',name:'Kay-Nah-Chi-Wah-Nung',record:'canada-shield-long-rapids-laurel',section:2,row:null,offset:[-24,18]},
+        {id:'caniapiscau',name:'Caniapiscau',record:'canada-shield-caniapiscau-longhouses',section:3,row:null},
+        {id:'waapushukamikw',name:'Waapushukamikw',record:'canada-shield-waapushukamikw',section:3,row:null},
+      ]},
+      {heading:'Posts, treaties and displacement',tone:'rust',places:[
+        {id:'fort-resolution',name:'Fort Resolution',record:'canada-shield-fort-resolution',section:4,row:null},
+        {id:'norway-house',name:'Norway House',record:'canada-shield-norway-house',section:4,row:null},
+        {id:'northwest-angle',name:'Northwest Angle',record:'canada-shield-northwest-angle-treaty',section:5,row:null,offset:[-17,-18]},
+        {id:'fort-mckenzie',name:'Fort McKenzie',record:'canada-shield-fort-mckenzie-move',section:5,row:null},
+        {id:'lac-seul',name:'Lac Seul',record:'canada-shield-lac-seul-flood',section:5,row:null,offset:[19,-12]},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://manitoumounds.com/history-culture/',label:'Rainy River First Nations history ↗'},
+      {href:'https://gct3.ca/our-nation/our-treaty/',label:'Read Treaty 3 ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

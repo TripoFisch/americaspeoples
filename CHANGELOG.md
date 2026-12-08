@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.30 — December 8, 2026
+
+Maps twelve Canadian Shield places and tightens its accounts of camps, trade, treaties and displacement.
+
 ## 0.43.29 — December 8, 2026
 
 Adds an opening map linking the Canada overview to all eight regional guides and tightens the summaries.

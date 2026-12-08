@@ -13255,13 +13255,13 @@
     {
       "id": "canada-shield",
       "title": "Canadian Shield — camps, waterways and inland communities",
-      "intro": "Lakes and rivers through the Canadian Shield brought people to places where they could find stone, intercept caribou, fish, gather and trade. Follow individual places from early hearths to the families whose homes and livelihoods were changed by the flooding of Lac Seul.",
+      "intro": "Across the Canadian Shield, people made camps beside caribou crossings, gathered at rapids, and followed waterways between settlements. The map connects those places with later trading posts, treaty meetings, and communities displaced by the flooding of Lac Seul.",
       "sections": [
         {
           "heading": "Early camps and stone working",
           "paragraphs": [
             {
-              "text": "At Cummins, a former shore of Lake Minong runs well inland from present Lake Superior. People worked jasper-rich taconite near an outcrop and left stone flakes, pits and hearths. The quarry was close to places where people camped and got food. Farther northwest, a piece of a quartzite projectile point from a terrace above Black Lake resembles Agate Basin points recovered elsewhere. Its find context had been disturbed, so its age comes from comparisons. Together the sites show how stone, shorelines and water helped shape where people stopped and what they did there.",
+              "text": "Near Thunder Bay, people worked jasper-rich taconite along a former shoreline of Lake Minong. Excavation at Cummins found flakes, pits and hearths near the quarry. A quartzite point from a disturbed terrace at Black Lake is harder to date. Its tentative age comes from comparison with Agate Basin points elsewhere.",
               "sources": [
                 "https://ontarioarchaeology.org/wp-content/uploads/oa039-01_dawson.pdf",
                 "https://www.canada.ca/en/parks-canada/news/2016/02/cummins-pre-contact-site-thunder-bay-ontario.html",
@@ -13269,7 +13269,7 @@
               ]
             },
             {
-              "text": "On the other side of the Shield, people used the outlet of Kamestastin Lake where caribou crossed. At Shak Selma they left worked white quartz and charcoal beside a small fire. At Napeu Atik a bowl-shaped pit held a quartz tool and the debris of stone working. At Mistanuk across the narrows, the selected deposit contains much more Ramah chert. Burning bone and wood made it possible to date these contexts. The materials vary from one site to the next, even at the same lake. The deposits show choices about tools and work that would disappear if all three places were combined into one camp.",
+              "text": "At Kamestastin Lake in Labrador, people worked stone and intercepted caribou near the outlet. Shak Selma preserves worked white quartz and charcoal from a hearth. Napeu Atik has a pit with quartz tools and flakes. A deposit at Mistanuk across the narrows contains more Ramah chert. Radiocarbon dates on charcoal or burned bone place the three deposits in different periods.",
               "sources": [
                 "https://www.gov.nl.ca/tcar/files/Vol-18-2019.pdf#page=140",
                 "https://www.gov.nl.ca/tcar/files/PAO-Review-Vol-21-2022.pdf#page=180"
@@ -13279,10 +13279,10 @@
           "rows": []
         },
         {
-          "heading": "Working with copper, wood and fiber",
+          "heading": "Copper tools and their bindings",
           "paragraphs": [
             {
-              "text": "At Renshaw near Thunder Bay, copper tools preserved traces of the materials once fitted to them. A barbed point still held part of its bark binding. Other finds retained grass cordage and wood. Copper corrosion helped preserve these organic materials, which often disappear from archaeological deposits in the Shield. A date measured on the bark places that object’s use in the fourth millennium BCE. Its maker needed both the metalworking skill to shape the point and knowledge of fibers that could hold it onto a shaft.",
+              "text": "At Renshaw near Thunder Bay, corrosion on copper objects preserved scraps of bark, cordage and wood. Radiocarbon dating of bark on one barbed copper point places the binding in the fourth millennium BCE. It shows how the maker used plant fibre to attach a metal point to a shaft.",
               "sources": [
                 "https://doi.org/10.1017/S0033822200064213"
               ]
@@ -13291,10 +13291,10 @@
           "rows": []
         },
         {
-          "heading": "Where families fished, cooked and gathered",
+          "heading": "Fishing, gatherings and pottery",
           "paragraphs": [
             {
-              "text": "At Kay-Nah-Chi-Wah-Nung, the Place of the Long Rapids, spring sturgeon runs brought people together. People lived beside the rapids, and generations of mound builders made this a place of ceremony. Rainy River First Nations relates these earthworks to a living sacred landscape. The river also linked people to communities far beyond the rapids. Farther northwest at Wanipigow Lake, remains of wild rice and goosefoot survive with evidence of pottery-making traditions. The shore became a productive place to return to over many generations.",
+              "text": "At Kay-Nah-Chi-Wah-Nung, spring sturgeon runs brought people to the Rainy River. Rainy River First Nations preserves the history of the communities that lived beside the rapids and the generations that built mounds along the terraces. Farther northwest, pottery and remains of wild rice and goosefoot survive at Wanipigow Lake.",
               "sources": [
                 "https://manitoumounds.com/history-culture/",
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=373",
@@ -13302,7 +13302,7 @@
               ]
             },
             {
-              "text": "Pottery adds details about work that can be difficult to recover from camps in the forest. At Whitefish Lake, most of the pottery at Martin-Bird belongs to the Blackduck tradition. A re-excavation investigated food residues in the deposits and recorded other kinds of pottery as well. At Sipiwesk Lake, researchers compared potsherds with samples of sediment and fired experimental tiles. Some clay mixtures had a local character, while others occurred farther away. Households could carry a pot, collect clay from a distant place or make a vessel as they travelled.",
+              "text": "Most of the pottery recovered at Martin-Bird on Whitefish Lake is Blackduck. At Sipiwesk Lake, archaeologists compared sherds with local sediments and experimentally fired clay. Some mixtures matched local sources, while others occurred farther away. A pot or its clay could have travelled.",
               "sources": [
                 "https://ontarioarchaeology.org/wp-content/uploads/OA98.pdf",
                 "https://doi.org/10.1177/0197693118825401"
@@ -13312,10 +13312,10 @@
           "rows": []
         },
         {
-          "heading": "Shared dwellings and routes through the interior",
+          "heading": "Hearths, dwellings and quarries",
           "paragraphs": [
             {
-              "text": "Excavations before the Caniapiscau Reservoir filled found small sites with rounded hearths. Other dwellings were six to twelve metres long with extended fires or a row of hearths. The excavators compare the longer homes to the Innu and Naskapi saaputuwaan, an arrangement in which more than one family could share space. The details help explain how people might organize hunting and divide food. At Ferguson Bay on Ashuanipi Lake, archaeologists found precontact hearths at separate levels. The older deposits and historical Innu traces show that families returned to the shoreline through very different periods.",
+              "text": "Before the Caniapiscau Reservoir filled, excavators recorded small hearths and longer dwellings with a row of fires. They compare the latter to the Innu and Naskapi saaputuwaan, a dwelling shared by several families. At Ferguson Bay on Ashuanipi Lake, hearths at separate levels mark repeated visits to the shoreline.",
               "sources": [
                 "https://naskapi.ca/wp-content/uploads/2025/11/NAP_Archaeological-Potential_Study_22Nov2021.pdf",
                 "https://www.gov.nl.ca/tcar/files/Vol6-2008.pdf#page=62",
@@ -13323,7 +13323,7 @@
               ]
             },
             {
-              "text": "At Mashteuiatsh on Lac Saint-Jean, Ilnu community members took part in discovering and excavating a site with fires and concentrated fragments of chalcedony. The stone was worked at the site. Two distinct features preserve activity separated by many centuries. At Waapushukamikw, on the Témiscamie River, traces of quarrying show how people obtained and prepared Mistassini quartzite. For the Cree of Mistissini the white hill and its cave also carry spiritual meaning. Camps, material sources and places of gathering belonged to the same travelled country.",
+              "text": "At Mashteuiatsh, Ilnu community members took part in excavating hearths and concentrations of worked chalcedony. At Waapushukamikw, quarry traces record the use of Mistassini quartzite. The white hill and its cave also carry spiritual meaning for the Cree of Mistissini.",
               "sources": [
                 "https://www.prehistoire.org/offres/doc_inline_src/515/SPF%2B22%2BDE9marches%2Bparticipatives%2B05%2BLangevin%2BBAT%2BBD.pdf",
                 "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=92716&methode=consulter&type=bien",
@@ -13334,10 +13334,10 @@
           "rows": []
         },
         {
-          "heading": "Trade posts enter a country of established routes",
+          "heading": "Trading posts on established waterways",
           "paragraphs": [
             {
-              "text": "Real buildings entered this waterway network in stages. A mission and trading post began at Métabetchouane in 1676, where a river route meets Lac Saint-Jean. Montréal traders set up at Obadjiwan in 1720, beside the narrows of Lake Timiskaming. At Norway House, a later depot was rebuilt near the Nelson River in 1826. Houses, warehouses, chimneys and mission buildings tell the stories of those institutions. Their locations also show a practical reliance on canoe routes, crossings and labour sustained by Indigenous people.",
+              "text": "A mission and trading post began at Métabetchouane in 1676. Traders set up at Obadjiwan by the Lake Timiskaming narrows in 1720. The later Norway House depot opened at its present site in 1825–26. Each relied on waterways Indigenous people already travelled.",
               "sources": [
                 "https://www.patrimoine-culturel.gouv.qc.ca/detail.do?id=93572&methode=consulter&type=bien",
                 "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=729",
@@ -13346,7 +13346,7 @@
               ]
             },
             {
-              "text": "At Fort Resolution, a North West Company post stood offshore before the Hudson’s Bay Company built on the mainland in 1819. Violet Mandeville’s history records Indigenous guides hired there, including Akaitcho. Farther along the lake, remains of stone fireplaces at Old Fort Reliance reveal a kind of building later adapted by Dene craftspeople. Across the Shield, trade also had its own seasonal rhythm. When families gathered at Fort McKenzie, they brought meat and furs and acquired supplies before leaving again for their own winter camps.",
+              "text": "At Fort Resolution, the Hudson’s Bay Company built on the mainland in 1819 after earlier trading offshore. Violet Mandeville’s history names Indigenous guides hired there, including Akaitcho. At Old Fort Reliance, surviving stone fireplaces document construction methods later adapted by Dene craftspeople.",
               "sources": [
                 "https://nwtmetisnation.ca/communities/fort-resolution/",
                 "https://doi.org/10.7202/1113754ar",
@@ -13357,10 +13357,10 @@
           "rows": []
         },
         {
-          "heading": "Treaty-making, schooling and forced moves",
+          "heading": "Treaties, schools and displacement",
           "paragraphs": [
             {
-              "text": "Land and livelihoods came under new pressures. The Grand Council Treaty #3 preserves the Paypom account of the negotiations that led to the 1873 treaty. At Norway House two years later, the Treaty 5 text set out terms for land, annuities and a reserve for families who wanted to farm near Fisher River. At Tataskweyak in 1908, a later adhesion followed requests from northern Cree representatives for negotiation. These separate meetings make it possible to see that a treaty number can cover several stages of a relationship. At Sakitawak in 1906, officials heard English River and Clear Lake leaders’ requests for help in hard times, in a town also deeply shaped by Métis families and commerce.",
+              "text": "Grand Council Treaty #3 preserves the Paypom account of the 1873 negotiations. Treaty 5 was signed at Norway House in 1875. Northern Cree representatives later pressed for negotiations, and the 1908 adhesion at Tataskweyak added new signatories. At Sakitawak, English River and Clear Lake leaders brought their requests to officials in 1906.",
               "sources": [
                 "https://gct3.ca/our-nation/our-treaty/",
                 "https://gct3.ca/our-nation/our-history/",
@@ -13371,7 +13371,7 @@
               ]
             },
             {
-              "text": "The Naskapi Nation remembers a series of moves driven by the Hudson’s Bay Company. One took trade inland from Fort Chimo to Fort McKenzie in 1915. In northwestern Ontario, the residential school at Pelican Lake was operating by the late 1920s. The named children on the school memorial give a human scale to that institutional record. When reserve land at Lac Seul began flooding in 1930, families lost homes, gardens, wild rice beds and graves. Some moved to higher ground as what had been a connected shore became an island. The atlas ends in 1934, within a history that remained active for the people who lived it.",
+              "text": "The Naskapi Nation recounts how the Hudson’s Bay Company moved trade inland to Fort McKenzie in 1915. In northwestern Ontario, Pelican Lake Residential School opened by 1927. Lac Seul First Nation records flooding in 1930 that submerged homes, gardens and graves. Some families moved to higher ground.",
               "sources": [
                 "https://naskapi.ca/people/past/",
                 "https://nctr.ca/residential-schools/ontario/pelican-lake-pelican-falls/",
