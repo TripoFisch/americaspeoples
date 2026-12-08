@@ -524,6 +524,14 @@ try {
   await page.waitForURL(/#section-2$/);
   assert.match(await page.locator("#section-2").textContent(), /4 August 1701.*Kondiaronk/s);
 
+  await page.goto(url + "sites/salmon.html");
+  const salmonMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await salmonMap.boundingBox()).y < 550);
+  assert.equal(await salmonMap.getByRole("link").count(), 4);
+  await salmonMap.getByRole("link", { name: "Great Kiva", exact: true }).click();
+  await page.waitForURL(/#great-kiva-roof$/);
+  assert.match(await page.locator("#great-kiva-roof").textContent(), /1263/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

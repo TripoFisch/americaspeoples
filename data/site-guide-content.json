@@ -7244,21 +7244,21 @@
     },
     {
       "id": "salmon",
-      "title": "Salmon: a great house through changing generations",
-      "intro": "A local chronology distinguishing Salmon Pueblo’s first construction, continued occupation, later rebuilding, and final-use evidence.",
+      "title": "Salmon Pueblo: two kivas and a changing great house",
+      "intro": "Salmon Pueblo began as a Chacoan great house on the north bank of the San Juan River around 1090. Its roomblocks, two prominent kivas and dated roof timbers show how people kept adapting the building through the late 1200s.",
       "sections": [
         {
-          "heading": "A great house beside the San Juan River",
+          "heading": "A great house on the San Juan River",
           "paragraphs": [
             {
-              "text": "Salmon Pueblo occupies a river-valley setting north of Chaco Canyon. Around 1090, builders created an E-shaped great house with multistory rooms and two prominent communal structures: the elevated Tower Kiva in the central block and the Great Kiva in the plaza. The present name comes from a later landholding family; descendant communities know the place through other names and histories.",
+              "text": "Builders laid out an E-shaped great house with multistory roomblocks around a plaza. The Salmon Pueblo archive estimates that the building held more than 275 rooms and reached three stories in places.",
               "sources": [
                 "https://salmonpueblo.org/about/background",
                 "https://salmonpueblo.org/native-descendants"
               ]
             },
             {
-              "text": "Its two broad archaeological phases organize the evidence: Chacoan, about 1090–1125, and San Juan, about 1125–1280. These labels help compare deposits and alterations. They should not be read as a vacant interval or as proof that all residents changed at one moment.",
+              "text": "The archive puts the Chacoan phase at about 1090–1125 and the San Juan phase at about 1125–1280. Changes to rooms and kivas record how people used the same great house across those phases.",
               "sources": [
                 "https://salmonpueblo.org/about/background"
               ]
@@ -7296,17 +7296,17 @@
           ]
         },
         {
-          "heading": "Two kivas with different histories",
+          "heading": "The Tower Kiva and the plaza Great Kiva",
           "paragraphs": [
             {
-              "text": "The Tower Kiva and Great Kiva are not interchangeable names. Unit 64W stood on a raised central platform; Unit 130W occupied the open plaza to its south. Their different forms, deposits, and rebuilding histories let the guide connect the visible plan with specific archaeological observations.",
+              "text": "The Tower Kiva (64W) stands in the middle of the main roomblock. Its floor was about 3 metres above ground level, and tree rings support construction around 1090. Excavators traced its use into the 1280s.",
               "sources": [
                 "https://salmonpueblo.org/explore/unit/064W",
                 "https://salmonpueblo.org/explore/unit/130W"
               ]
             },
             {
-              "text": "A date is only as direct as its evidence. The archive reports tree-ring support for the Tower Kiva’s first building episode. For the Great Kiva, the early date is inferred from context because no tree-ring date marks its initial construction. Both appear around 1090 on the clock, but their confidence explanations differ.",
+              "text": "The wider Great Kiva (130W) stands directly south in the plaza. Its interior measures about 14.5 metres across. Its original construction is placed around 1090 from the archaeological context.",
               "sources": [
                 "https://salmonpueblo.org/explore/unit/064W",
                 "https://salmonpueblo.org/explore/unit/130W"
@@ -7318,7 +7318,7 @@
               "name": "Tower Kiva, 64W",
               "dates": "Around 1090; used into the 1280s",
               "architecture": "Raised central kiva within the main room block.",
-              "limits": "Mapped to the central-core polygon with about 35 m uncertainty.",
+              "limits": "Its earliest dated beams come from the raised central kiva.",
               "sources": [
                 "https://salmonpueblo.org/explore/unit/064W"
               ]
@@ -7335,16 +7335,16 @@
           ]
         },
         {
-          "heading": "Room 96W shows change within an existing place",
+          "heading": "How Room 96W became a kiva",
           "paragraphs": [
             {
-              "text": "Room 96W began as a square Chacoan chamber and was converted into a round kiva toward the end of that phase. Later additions included more of the features associated with San Juan kivas. The circular insertion created small spaces between its walls and those of the original square room.",
+              "text": "Room 96W started as a square chamber in the northeastern roomblock. Builders inserted a round kiva late in the Chacoan phase, then later added a recess and pilasters that could support a roof.",
               "sources": [
                 "https://salmonpueblo.org/explore/unit/096W"
               ]
             },
             {
-              "text": "This is a useful local example because it makes change tangible without inventing a migration event. A published synthesis places the conversion in the 1120s, while the archive explicitly reports that no tree-ring dates came from the room. Its mapped location therefore remains the great-house complex anchor, and the chronology retains its interpretive status.",
+              "text": "Archaeologist Paul Reed places the conversion in the 1120s based on the building sequence. He uses this and other remodelled rooms to argue for local continuity across the transition. Room 96W yielded no tree-ring dates.",
               "sources": [
                 "https://www.archaeologysouthwest.org/pdf/arch-sw-v20-no3.pdf",
                 "https://salmonpueblo.org/explore/unit/096W"
@@ -7356,7 +7356,7 @@
               "name": "Room 96W conversion",
               "dates": "1120s, interpreted",
               "architecture": "Square chamber adapted into a kiva.",
-              "limits": "No tree-ring dates from the room; the map does not claim a room-center coordinate.",
+              "limits": "The sequence of walls and features gives the relative date.",
               "sources": [
                 "https://www.archaeologysouthwest.org/pdf/arch-sw-v20-no3.pdf",
                 "https://salmonpueblo.org/explore/unit/096W"
@@ -7378,15 +7378,16 @@
           "heading": "A new Great Kiva roof in 1263",
           "paragraphs": [
             {
-              "text": "The Great Kiva supplies a particularly clear late construction observation: its roof was replaced in spring or summer 1263. The archive describes hundreds of beams cut over nearly twenty years. Timber age therefore records procurement as well as the moment those materials entered the rebuilt roof.",
+              "text": "Hundreds of timbers show that people reroofed the Great Kiva in spring or summer 1263. The beams had been cut over nearly 20 years.",
               "sources": [
                 "https://salmonpueblo.org/explore/unit/130W"
               ]
             },
             {
-              "text": "Later work also included refacing interior masonry and constructing a surrounding cobble berm. A broader research synthesis discusses flooding in the river-side settlement and interprets the berm as flood protection; the unit summary emphasizes structural support. These functions can be discussed together, but the precise date of every part of the berm is not established by the roof date.",
+              "text": "A berm enclosed the chamber. The Salmon Pueblo archive suggests it helped support the structure. Reed also proposes flood control, citing flood deposits in the kiva and at corners of the great house.",
               "sources": [
                 "https://salmonpueblo.org/explore/unit/130W",
+                "https://www.archaeologysouthwest.org/pdf/arch-sw-v20-no3.pdf",
                 "https://www.archaeologysouthwest.org/pdf/arch-sw-v20-no3.pdf"
               ]
             }
@@ -7404,25 +7405,24 @@
           ]
         },
         {
-          "heading": "Fire, migration, and a living ancestral place",
+          "heading": "The last fire and Salmon’s descendants",
           "paragraphs": [
             {
-              "text": "An intentional fire ended the Tower Kiva’s final use in the late thirteenth century, according to SPARC. The burning belongs to the end of the San Juan occupation, but it does not establish warfare.",
+              "text": "Excavators identified an intentional fire in the Tower Kiva late in the 1200s. Harvest remains suggest it happened in autumn.",
               "sources": [
                 "https://salmonpueblo.org/explore/unit/064W"
               ]
             },
             {
-              "text": "Many Tribes and Nations maintain ancestral connections to Salmon Pueblo. SPARC itself acknowledges that its present archaeological archive does not supply those communities’ interpretations and histories. It is a valuable record of excavation and research, not a substitute for descendant voices or a basis for assigning one uniform migration route to every household.",
+              "text": "Cremated human remains were also found in the Tower Kiva. The excavation publications discuss how the burning of the building and the cremation may have been related.",
               "sources": [
-                "https://salmonpueblo.org/native-descendants"
+                "https://salmonpueblo.org/explore/unit/064W"
               ]
             },
             {
-              "text": "Use the Four Corners guide for the regional story, and compare Salmon with Aztec and Chaco as separate local studies. Their connections matter, but their different building tempos and patterns of reuse remain visible when each place keeps its own chronology.",
+              "text": "Tribes and Nations across the Southwest trace ancestral connections to Salmon Pueblo. The Salmon Pueblo archive brings together excavated evidence and identifies those connections.",
               "sources": [
-                "https://salmonpueblo.org/about/background",
-                "https://www.archaeologysouthwest.org/wp-content/uploads/arch-sw-v28-no1.pdf"
+                "https://salmonpueblo.org/native-descendants"
               ]
             }
           ],
@@ -7457,6 +7457,10 @@
         {
           "url": "https://www.archaeologysouthwest.org/pdf/arch-sw-v20-no3.pdf",
           "title": "Salmon Pueblo: Chacoan Outlier and Thirteenth-Century Middle San Juan Community Center, Archaeology Southwest 20(3)"
+        },
+        {
+          "title": "Salmon Pueblo Archaeological Research Collection — interactive excavation map",
+          "url": "https://salmonpueblo.org/explore/map"
         }
       ]
     },
