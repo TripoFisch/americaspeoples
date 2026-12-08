@@ -82,7 +82,7 @@ function ticks(min: number, max: number) {
   return values;
 }
 
-export function roadMapHTML(network: RoadNetwork, { corridor = false } = {}): string {
+export function roadMapHTML(network: RoadNetwork, { corridor = false, compact = false, placeAnchors = {} as Record<string,string>, land = [] as number[][][] } = {}): string {
   if (!network.nodes.length)
     throw new Error("Road map requires at least one node");
   const nodes = new Map<string, RoadNetwork["nodes"][number]>();
@@ -119,7 +119,7 @@ export function roadMapHTML(network: RoadNetwork, { corridor = false } = {}): st
   const plottedNodes = corridor && plottedIds.size
     ? network.nodes.filter(node => plottedIds.has(node.id))
     : network.nodes;
-  const width = corridor ? 520 : 960;
+  const width = corridor || compact ? 520 : 960;
   const height = 640;
   const gridHalfWidth = width / 2 - 60;
   const lons = plottedNodes.map((n) => n.lon),
@@ -137,6 +137,8 @@ export function roadMapHTML(network: RoadNetwork, { corridor = false } = {}): st
     height / 2 - (lat - centerLat) * scale,
   ];
   const num = (value: number) => value.toFixed(2);
+  const coastline = land.map(ring => `M${ring.map(([lon,lat]) => point(lon,lat).map(num).join(",")).join(" ")}Z`).join(" ");
+  const landLayer = coastline ? `<clipPath id="road-land-clip"><rect x="60" y="60" width="${width-120}" height="520"/></clipPath><rect x="60" y="60" width="${width-120}" height="520" fill="#e3edee"/><path d="${coastline}" clip-path="url(#road-land-clip)" fill="#e0e4cd" stroke="#8b9d88" stroke-width="1"/>` : "";
   const degreeLabel = (value: number, axis: "lon" | "lat") =>
     `${Math.abs(value)}°${value === 0 ? "" : axis === "lon" ? (value < 0 ? "W" : "E") : value < 0 ? "S" : "N"}`;
   const grid = [
@@ -162,7 +164,7 @@ export function roadMapHTML(network: RoadNetwork, { corridor = false } = {}): st
       const [x1, y1] = point(from.lon, from.lat),
         [x2, y2] = point(to.lon, to.lat);
       const style = styles[edge.status];
-      return `<line data-status="${edge.status}" x1="${num(x1)}" y1="${num(y1)}" x2="${num(x2)}" y2="${num(y2)}" stroke="${style.color}" stroke-width="3" stroke-dasharray="${style.dash}"><title>${escapeHTML(edge.label)} — ${style.label}; schematic straight link</title></line>`;
+      return `<line data-status="${edge.status}" x1="${num(x1)}" y1="${num(y1)}" x2="${num(x2)}" y2="${num(y2)}" stroke="${style.color}" stroke-width="3" stroke-dasharray="${compact && style.dash==="none" ? "7 5" : style.dash}"><title>${escapeHTML(edge.label)} — ${style.label}; schematic straight link</title></line>`;
     })
     .join("");
   const places = plottedNodes
@@ -171,14 +173,22 @@ export function roadMapHTML(network: RoadNetwork, { corridor = false } = {}): st
         left = x > width / 2;
       const label =
         node.name.length > 30 ? node.name.slice(0, 27) + "…" : node.name;
-      return `<g><circle data-node="${escapeHTML(node.id)}" cx="${num(x)}" cy="${num(y)}" r="6" fill="#10171A" stroke="#F2F6F8" stroke-width="2"><title>${escapeHTML(node.name)} — ${escapeHTML(node.precision)}</title></circle><text x="${num(x + (left ? -11 : 11))}" y="${num(y - 10)}" text-anchor="${left ? "end" : "start"}" font-size="14" font-weight="600" fill="#10171A" stroke="#F2F6F8" stroke-width="4" paint-order="stroke">${escapeHTML(label)}</text></g>`;
+      const labelAndPoint=`<circle data-node="${escapeHTML(node.id)}" cx="${num(x)}" cy="${num(y)}" r="${compact ? 8 : 6}" fill="#10171A" stroke="#F2F6F8" stroke-width="2"><title>${escapeHTML(node.name)} — ${escapeHTML(node.precision)}</title></circle><text x="${num(x + (left ? -11 : 11))}" y="${num(y - 10)}" text-anchor="${left ? "end" : "start"}" font-size="14" font-weight="600" fill="#10171A" stroke="#F2F6F8" stroke-width="4" paint-order="stroke">${escapeHTML(label)}</text>`;
+      const anchor=placeAnchors[node.id];
+      if(anchor){
+        if(!/^[a-zA-Z][a-zA-Z0-9_-]*$/.test(anchor))throw Error(`Invalid anchor for road map node ${node.id}`);
+        const hitWidth=Math.max(38,label.length*8+28);
+        const hitLeft=left?x+19-hitWidth:x-19;
+        return `<a href="#${anchor}" aria-label="${escapeHTML(node.name)}"><rect x="${num(hitLeft)}" y="${num(y-27)}" width="${hitWidth}" height="45" fill="transparent"/>${labelAndPoint}</a>`;
+      }
+      return `<g>${labelAndPoint}</g>`;
     })
     .join("");
   const visibleStatuses = [...new Set(plottedEdges.map(edge => edge.status))];
   const legend = visibleStatuses.map(status => styles[status])
     .map(
       (style) =>
-        `<span style="display:inline-flex;align-items:center;gap:.35em;margin-right:1em"><svg aria-hidden="true" width="44" height="14"><line x1="1" y1="7" x2="43" y2="7" stroke="${style.color}" stroke-width="3" stroke-dasharray="${style.dash}"/></svg>${corridor ? "Documented corridor, drawn schematically" : style.label}</span>`,
+        `<span style="display:inline-flex;align-items:center;gap:.35em;margin-right:1em"><svg aria-hidden="true" width="44" height="14"><line x1="1" y1="7" x2="43" y2="7" stroke="${style.color}" stroke-width="3" stroke-dasharray="${compact && style.dash==="none" ? "7 5" : style.dash}"/></svg>${corridor || (compact && style.dash==="none") ? "Documented corridor, drawn schematically" : style.label}</span>`,
     )
     .join("");
 
@@ -186,10 +196,11 @@ export function roadMapHTML(network: RoadNetwork, { corridor = false } = {}): st
   const description = corridor
     ? "Follow the corridor north from Pueblo Alto to Kutz Canyon. Straight lines connect approximate locations. Open the survey sheet above to see the recorded traces."
     : network.description;
-  const drawing = `<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeHTML(title + ". " + description + " " + caution)}" style="width:100%;height:auto;background:#F2F6F8;border:1px solid #B4BEC4;font-family:system-ui,sans-serif;font-size:12px"><title>${escapeHTML(title)}</title><desc>${escapeHTML(description + " North is up. Locations use a local equirectangular projection with longitude scaled at the mean latitude. " + caution + " Full places, coordinates, connection statuses and source links follow in HTML tables.")}</desc><g fill="#525D64">${grid}<text x="${width / 2}" y="628" text-anchor="middle">Longitude</text><text x="16" y="320" transform="rotate(-90 16 320)" text-anchor="middle">Latitude</text><text x="${width - 85}" y="35" font-size="17" font-weight="bold">N ↑</text></g>${links}${places}</svg>`;
-  const caption = `<figcaption><strong>${escapeHTML(title)}</strong><p>${escapeHTML(description)}</p><div class="road-map-legend">${legend}</div>${corridor ? "" : `<p>${caution} Node locations retain the source precision stated below.</p>`}</figcaption>`;
+  const mapNotes=compact?"Straight lines connect selected places on the documented corridor.":caution;
+  const drawing = `<svg viewBox="0 0 ${width} ${height}" role="${compact?"group":"img"}" aria-label="${escapeHTML(title + ". " + description + " " + mapNotes)}" style="width:100%;height:auto;background:#F2F6F8;border:1px solid #B4BEC4;font-family:system-ui,sans-serif;font-size:12px"><title>${escapeHTML(title)}</title><desc>${escapeHTML(description + " North is up. Locations use a local equirectangular projection with longitude scaled at the mean latitude. " + mapNotes + " Full places, coordinates, connection statuses and source links follow in HTML tables.")}</desc>${landLayer}<g fill="#525D64">${grid}<text x="${width / 2}" y="628" text-anchor="middle">Longitude</text><text x="16" y="320" transform="rotate(-90 16 320)" text-anchor="middle">Latitude</text><text x="${width - 85}" y="35" font-size="17" font-weight="bold">N ↑</text></g>${links}${places}</svg>`;
+  const caption = `<figcaption>${compact?"":`<strong>${escapeHTML(title)}</strong>`}<p>${escapeHTML(description)}</p><div class="road-map-legend">${legend}</div>${corridor || compact ? "" : `<p>${caution} Node locations retain the source precision stated below.</p>`}</figcaption>`;
   const table = `<div class="table-scroll"><table class="road-map-links"><caption>All connections and their sources</caption><thead><tr><th scope="col">From</th><th scope="col">To</th><th scope="col">Relationship</th><th scope="col">Status</th><th scope="col">Evidence</th></tr></thead><tbody>${network.edges.map((edge) => `<tr><td>${escapeHTML(nodes.get(edge.from)!.name)}</td><td>${escapeHTML(nodes.get(edge.to)!.name)}</td><td>${escapeHTML(edge.label)}</td><td>${styles[edge.status].label}</td><td>${sourceLink(edge.source)}</td></tr>`).join("")}</tbody></table><table class="road-map-nodes"><caption>Place locations and source precision</caption><thead><tr><th scope="col">Place</th><th scope="col">Longitude</th><th scope="col">Latitude</th><th scope="col">Location precision</th><th scope="col">Evidence</th></tr></thead><tbody>${network.nodes.map((node) => `<tr><th scope="row">${escapeHTML(node.name)}</th><td>${node.lon}°</td><td>${node.lat}°</td><td>${escapeHTML(node.precision)}</td><td>${sourceLink(node.source)}</td></tr>`).join("")}</tbody></table></div>`;
-  const evidence = corridor
+  const evidence = corridor || compact
     ? `<details><summary>Connection and location evidence</summary><p>${escapeHTML(network.description)}</p>${table}</details>`
     : table;
   return corridor

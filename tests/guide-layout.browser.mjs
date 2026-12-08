@@ -123,6 +123,18 @@ try {
   assert.match(await hopewell.getByRole("link", { name: "Great Circle Earthworks" }).getAttribute("href"), /\/great-circle-earthworks\/$/);
   assert.equal(await page.getByRole("link", { name: "UNESCO property maps" }).getAttribute("href"), "https://whc.unesco.org/en/list/1689/maps/");
 
+  await page.goto(url + "sites/inca-civilization.html");
+  const incaRoads = page.locator("#roads.inca-road-opening");
+  assert.ok((await incaRoads.boundingBox()).y < 500);
+  const incaKey = incaRoads.getByRole("navigation", { name: "Andean road places and chapters" });
+  const incaMap = incaRoads.locator(".road-map > svg");
+  assert.equal(await incaMap.locator("a").count(), 4);
+  await incaMap.locator('a[href="#huanuco-pampa"]').click();
+  await page.waitForURL(/#huanuco-pampa$/);
+  assert.match(await page.locator("#huanuco-pampa th").textContent(), /administration and storage/);
+  assert.equal(await incaKey.getByRole("link", { name: "UNESCO road-section maps" }).getAttribute("href"), "https://whc.unesco.org/en/list/1459/maps/");
+  assert.equal(await incaRoads.locator("details").evaluate(el => el.open), false);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

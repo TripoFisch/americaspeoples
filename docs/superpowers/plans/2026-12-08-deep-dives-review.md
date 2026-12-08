@@ -30,7 +30,7 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 - [x] [Machu Picchu and the Inca heartland](../../../sites/machu-picchu.html) · live in v0.43.10
 - [x] [Mississippian cultures and networks](../../../sites/mississippian-cultures.html) · live in v0.43.11
 - [x] [Poverty Point](../../../sites/poverty-point.html) · live in v0.43.12
-- [ ] [Hopewell earthworks](../../../sites/hopewell.html)
+- [x] [Hopewell earthworks](../../../sites/hopewell.html) · live in v0.43.13
 - [ ] [Inca civilization and Qhapaq Ñan](../../../sites/inca-civilization.html)
 - [ ] [Caral and the Supe Valley](../../../sites/caral-supe.html)
 - [ ] [Aztec: building and remaking an Animas community](../../../sites/aztec.html)

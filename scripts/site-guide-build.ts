@@ -18,6 +18,7 @@ import { copySite3DModels, site3DCSS, site3DHTML, validateSite3DManifest, type S
 import { guideSectionNavigation, siteGuideLayoutCSS } from './site-guide-layout';
 import { siteMapOpening, siteMapOpeningCSS } from './site-map-opening';
 import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
+import { incaRoadOpening, incaRoadOpeningCSS } from './inca-road-opening';
 
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
 /** Safe rendering for independently authored Markdown. Raw third-party research
@@ -125,6 +126,7 @@ export async function buildSiteGuides():Promise<void> {
     const maps=guide.kind==='culture'?[]:createGuideMaps(guide,records,guides);
     const opening=siteMapOpening(guide.id,maps,content.sections);
     const chronologyOpening=siteChronologyOpening(guide.id);
+    const incaRoads=guide.id==='inca-civilization'&&content.roadNetwork;
     const overviews: {id:string;title:string;html:string}[]=[];
     for(const map of maps){
       const asset=terrain.maps.find(m=>m.id===map.id);
@@ -144,7 +146,7 @@ export async function buildSiteGuides():Promise<void> {
     const narrative = guideNarrativeHTML(guide.id,enrichment,media);
     const furtherReading = guideReadingHTML(guide.id,content.sources,enrichment);
     const sections=content.sections.map((s,i) => `<section id="section-${i}"><h2>${esc(s.heading)}</h2>${s.paragraphs.map(p => `<p>${esc(p.text)} ${links(p.sources)}</p>`).join('')}${s.rows.length?`<div class="table-scroll"><table><thead><tr>${(s.columns??(guide.kind==='route'?['Place / passage','Dates / season','History / conditions','Sources and interpretation']:['Site / structure','Dates and methods','Organization / architecture','Limits and sources'])).map(label=>`<th>${esc(label)}</th>`).join('')}</tr></thead><tbody>${s.rows.map((r,j)=>{
-      const id=opening?.rowIds.get(i+'-'+j);
+      const id=opening?.rowIds.get(i+'-'+j)??(incaRoads&&i===1&&r.name.startsWith('Huánuco Pampa:')?'huanuco-pampa':null);
       return `<tr${id?` id="${esc(id)}" class="guide-place-target" tabindex="-1"`:''}><th>${esc(r.name)}</th><td>${esc(r.dates)}</td><td>${esc(r.architecture)}</td><td>${esc(r.limits)}<p>${links(r.sources)}</p></td></tr>`;
     }).join('')}</tbody></table></div>`:''}</section>`).join('');
     const evidence=rows.map(r=>`<article class="site-card"><h3>${esc(r.title)}</h3><p>${esc(r.review.summary)}</p><details><summary>Dates and evidence notes</summary><p><strong>Source dates:</strong> ${esc(r.time.original)}<br><strong>Dating method:</strong> ${esc(r.time.method)}</p><p>${esc(r.review.limitations)}</p></details><p><a href="../#review/${encodeURIComponent(r.id)}">Read the history &amp; sources ↗</a></p></article>`).join('');
@@ -165,6 +167,7 @@ export async function buildSiteGuides():Promise<void> {
     const geographyLabel=guide.kind==='culture'?'Culture overview':guide.kind==='route'?'Routes & conditions':'Sites & architecture';
     const priorityLinks=[
       ...(chacoRoads?[{id:'roads',label:'Chacoan roads'}]:[]),
+      ...(incaRoads?[{id:'roads',label:'Qhapaq Ñan map'}]:[]),
       ...(chronologyOpening?[{id:'mound-chronology',label:'Mound center timeline'}]:[]),
       ...(opening?[{id:'place-map',label:'Place map'}]:leadMap?[{id:`site-overview-${leadMap.id}-heading`,label:chacoRoads?'Canyon terrain':'Terrain map'}]:[]),
       ...(villagePlans?[{id:'village-plans',label:'Village plans'}]:[]),
@@ -178,7 +181,7 @@ export async function buildSiteGuides():Promise<void> {
     const chapterLinks=[
       ...otherMaps.map(map=>({id:`site-overview-${map.id}-heading`,label:map.title})),
       ...(surveys?[{id:'area-reference-maps',label:chacoRoads?'Road survey sheets':'Reference maps'}]:[]),
-      ...(content.roadNetwork&&!chacoRoads?[{id:'roads',label:'Road-network map'}]:[]),
+      ...(content.roadNetwork&&!chacoRoads&&!incaRoads?[{id:'roads',label:'Road-network map'}]:[]),
       ...content.sections.map((section,i)=>({id:`section-${i}`,label:section.heading})),
       ...(related?[{id:'related-dives',label:'Related dives'}]:[]),
       {id:'research',label:'Research source'},
@@ -188,7 +191,7 @@ export async function buildSiteGuides():Promise<void> {
         ? `<section id="roads" aria-labelledby="chaco-roads-heading"><h2 id="chaco-roads-heading">Chacoan roads</h2>
           <p>These Bureau of Land Management surveys record individual road traces. Their continuity and use are still debated.</p>
           ${surveys}<details class="road-schematic"><summary>Great North Road schematic and source notes</summary>${roadMapHTML(content.roadNetwork,{corridor:true})}</details></section>`
-        : `<div id="roads">${roadMapHTML(content.roadNetwork)}</div>`
+        : incaRoads?incaRoadOpening(content.roadNetwork):`<div id="roads">${roadMapHTML(content.roadNetwork)}</div>`
       : '';
     const villageLeads=guide.id==='hovenweep-castle';
     const category=guide.topicId||guide.kind==='route'?'subjects':guide.kind==='culture'?'cultures':'places';
@@ -199,13 +202,13 @@ export async function buildSiteGuides():Promise<void> {
     await writeFile(guide.href,shell(guide.title,`<div class="eyebrow">${esc(guide.region)} · ${guide.kind==='culture'?'CULTURE / CIVILIZATION':guide.kind==='route'?'SEA ROUTES / MARITIME HISTORY':'PLACE / COMPLEX'}</div>
       <h1>${esc(guide.title)}</h1><p class="lead">${esc(content.intro ?? guide.description)}</p>${returnBar}
       <p><a href="../#dives/${category}">Browse ${categoryLabel} deep dives</a>${movie}</p>
-      ${opening?opening.html+'\n      ':''}${chronologyOpening?chronologyOpening+'\n      ':''}${guideSectionNavigation(priorityLinks,chapterLinks)}
+      ${opening?opening.html+'\n      ':''}${chronologyOpening?chronologyOpening+'\n      ':''}${incaRoads?roadSections+'\n      ':''}${guideSectionNavigation(priorityLinks,chapterLinks)}
       ${chacoRoads?roadSections:''}${villageLeads?villagePlans:''}${terrainMaps}${chacoRoads?'':surveys}${villageLeads?'':villagePlans}
-      ${regionalNav}${narrative}${section3d}${chacoRoads?'':roadSections}
+      ${regionalNav}${narrative}${section3d}${chacoRoads||incaRoads?'':roadSections}
       <div id="architecture">${sections}</div><section id="evidence"><h2>Places, finds and events on the map</h2>${evidence||'<p>The linked scholarly sources provide background. Map entries use evidence with qualified dates and locations.</p>'}</section>
       ${crossLinks}${related}${furtherReading}
       <section id="research"><h2>Research source</h2><p><a href="reports/${esc(review.id)}.html">Research source and access status ↗</a></p><p>${review.publication==='original-source-review'?'This guide uses original publications and institutional records.':'Consensus helped locate literature for this guide. Access to its research may require an account.'}</p></section>
-      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', (villagePlans?villagePlanCSS:'')+(opening?siteMapOpeningCSS:'')+(chronologyOpening?siteChronologyOpeningCSS:'')));
+      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', (villagePlans?villagePlanCSS:'')+(opening?siteMapOpeningCSS:'')+(chronologyOpening?siteChronologyOpeningCSS:'')+(incaRoads?incaRoadOpeningCSS:'')));
   }
   await buildSourceAttributions((title,body)=>shell(title,body,undefined,undefined,'#library'));
   const world=await buildWorldGuides(shell);

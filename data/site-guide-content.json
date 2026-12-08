@@ -1897,25 +1897,25 @@
     {
       "id": "inca-civilization",
       "title": "Inca civilization: the Tawantinsuyu and its connected landscapes",
-      "intro": "The Inca state linked communities, production zones, sacred places, and administrative centres across the Andes. Its roads and monumental architecture drew on earlier Andean histories and the work of many communities. Machu Picchu is one estate within this wider history.",
+      "intro": "The Inca state linked Andean communities through roads, storehouses and administrative centers. Follow the highland route from Quito through Cusco toward Mendoza, then explore how the empire grew and how Andean communities carried their histories forward.",
       "sections": [
         {
-          "heading": "Capital, state, and varied communities",
+          "heading": "Cusco and the people of the empire",
           "paragraphs": [
             {
-              "text": "Cusco was the imperial capital, with religious, governmental, and royal spaces forming a planned urban ensemble. The fifteenth-century Inca remodeling continued a much longer local settlement history. Surviving streets and walls now form part of a living city shaped again during colonial and later periods.",
+              "text": "Inca rulers made Cusco the capital of their empire in the fifteenth century. They reshaped a much older settlement with royal, governing and sacred spaces. Inca stonework remains part of the city built through the colonial period and after.",
               "sources": [
                 "https://whc.unesco.org/en/list/273/"
               ]
             },
             {
-              "text": "Imperial chronology remains a research question rather than a reliable date stamp for every site. Ogburn's 2012 analysis questions how colonial writers converted accounts of conquest into a linear sequence and argues for independent radiocarbon frameworks. Regional expansion, a ruler's life, construction, and a sample's age are different events.",
+              "text": "Ogburn used radiocarbon evidence from Ecuador to question the conquest sequence in colonial accounts. The date of an expansion can differ from the dates of a ruler’s reign, a building or a sample.",
               "sources": [
                 "https://www.cambridge.org/core/journals/radiocarbon/article/reconceiving-the-chronology-of-inca-imperial-expansion/BE21E3B64D3897E953DCF457D8FC56E4"
               ]
             },
             {
-              "text": "Diversity within the state is visible at a small scale in Machu Picchu's burial sample. The 2023 genomic study supports a varied attendant community rather than a population drawn solely from the immediate Cusco region. Its authors combine ancestry results with archaeology and history; their sampled individuals should not stand for every imperial population.",
+              "text": "A study of burials at Machu Picchu found that the people sampled had diverse ancestries. The results help explain who lived at one estate within the empire.",
               "sources": [
                 "https://pubmed.ncbi.nlm.nih.gov/37494435/"
               ]
@@ -1924,16 +1924,16 @@
           "rows": []
         },
         {
-          "heading": "Roads and the institutions along them",
+          "heading": "Roads, bridges and storehouses",
           "paragraphs": [
             {
-              "text": "UNESCO describes four main routes originating at Cusco and linking with smaller roads. The wider network incorporated pre-Inca infrastructure and supported communication, movement, supplies, and state administration. Bridges, steps, paving, and drainage adapted to different terrains. The World Heritage property selects representative sections and associated places; it is not the full surviving network.",
+              "text": "UNESCO describes four principal routes from Cusco, with smaller roads joining them. Builders adapted older routes and added bridges, paving, stairs and drains for different terrain. The World Heritage maps show selected surviving sections.",
               "sources": [
                 "https://whc.unesco.org/en/list/1459"
               ]
             },
             {
-              "text": "Peru's road-registration guide identifies a major highland longitudinal axis between Quito and Mendoza through Cusco. Huánuco Pampa's official inventory places that administrative centre on the Cusco–Quito corridor. The diagram below reduces this long system to four named reference places and three corridor connections; many intermediate settlements and branches are omitted.",
+              "text": "Peru’s road register identifies a highland route between Quito and Mendoza through Cusco. Huánuco Pampa was an administrative center on the northern stretch, with large groups of storehouses.",
               "sources": [
                 "https://repositorio.cultura.gob.pe/bitstream/handle/20.500.14427/8458/GuiaIdentificacionRegistrosCaminos2023.pdf?sequence=1",
                 "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=688"
@@ -1945,7 +1945,7 @@
               "name": "Road engineering",
               "dates": "Built and adapted over centuries; major imperial expansion in the fifteenth century.",
               "architecture": "Variable surfaces, retaining walls, stairs, bridges, and drains negotiated sharply different environments.",
-              "limits": "Do not assign one construction date or identical design to the whole network.",
+              "limits": "Individual roads had different building histories.",
               "sources": [
                 "https://whc.unesco.org/en/list/1459"
               ]
@@ -1954,7 +1954,7 @@
               "name": "Longitudinal and connecting roads",
               "dates": "Inca-period organization incorporates earlier routes.",
               "architecture": "The highland spine was complemented by coastal routes, transverse connections, and links between drainage basins.",
-              "limits": "The small diagram shows a selected corridor, not all four imperial quarters or a complete road inventory.",
+              "limits": "The diagram follows one highland corridor. Coastal and cross-Andean roads are part of the wider network.",
               "sources": [
                 "https://repositorio.cultura.gob.pe/bitstream/handle/20.500.14427/8458/GuiaIdentificacionRegistrosCaminos2023.pdf?sequence=1"
               ]
@@ -1963,7 +1963,7 @@
               "name": "Huánuco Pampa: administration and storage",
               "dates": "Inca administrative centre; no precise foundation year established here.",
               "architecture": "A planned highland centre on the Cusco–Quito road, with large storage facilities. Colcas included circular and rectangular buildings.",
-              "limits": "Storehouse totals are archaeological inventories, not counts of resident households.",
+              "limits": "Storehouse remains show the scale of storage. The founding year is uncertain.",
               "sources": [
                 "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=688",
                 "https://cdn.www.gob.pe/uploads/document/file/1373540/Hua%CC%81nuco%20Pampa.pdf.pdf"
@@ -1973,7 +1973,7 @@
               "name": "A living cultural network",
               "dates": "Ancient routes with continuing community relationships.",
               "architecture": "Selected road sections remain associated with local knowledge, maintenance practices, exchange, and cultural traditions.",
-              "limits": "The end of the Inca state did not end Andean peoples or all uses of its roads.",
+              "limits": "Communities continue to use and care for some routes.",
               "sources": [
                 "https://whc.unesco.org/en/list/1459"
               ]
@@ -1981,10 +1981,10 @@
           ]
         },
         {
-          "heading": "Religion and ritual",
+          "heading": "Sacred places and ceremony",
           "paragraphs": [
             {
-              "text": "State ceremony linked the ruler and Inti, the Sun, with offerings and sacred places. Smithsonian interpretation also emphasizes Pachamama and roads as connections with a spiritual universe. Imperial worship and local sacred relationships should not be flattened into one identical practice everywhere. Inca-period religion is reconstructed through material remains, historical testimony, and living Andean traditions, each with a different relationship to the past.",
+              "text": "State ceremonies connected the ruler and Inti, the Sun, with offerings and sacred places. The Smithsonian’s account also describes roads as part of relationships with Pachamama and the wider sacred landscape. Local practices varied across the Andes.",
               "sources": [
                 "https://americanindian.si.edu/inkaroad/engineering/activity/great-inka-road.html",
                 "https://americanindian.si.edu/inkaroad/ancestors/creationstories/sacred-roads.html"
@@ -1994,10 +1994,10 @@
           "rows": []
         },
         {
-          "heading": "Languages: Quechua and a debated court language",
+          "heading": "Quechua and the court language debate",
           "paragraphs": [
             {
-              "text": "Quechua was important in the Inca world, but the empire incorporated speakers of many languages. Aymara and Puquina also belong to debates over its linguistic history. Cerrón-Palomino proposes Puquina connections for sparse names and reports of a special court language; this is a historical-linguistic hypothesis, not a demonstrated language for every ruler or resident. Language affiliation, political allegiance, and biological ancestry are separate questions.",
+              "text": "Quechua was widely used, and the empire included speakers of Aymara and many other languages. Cerrón-Palomino links some names and accounts of a special court language to Puquina. The evidence leaves the court’s language debated.",
               "sources": [
                 "https://americanindian.si.edu/inkaroad/ancestors/creationstories/sacred-roads.html",
                 "https://doi.org/10.5871/bacad/9780197265031.003.0011",
@@ -2008,10 +2008,10 @@
           "rows": []
         },
         {
-          "heading": "Rise, conquest, and continuing peoples",
+          "heading": "Expansion, conquest and continuity",
           "paragraphs": [
             {
-              "text": "A kingdom centred on Cusco expanded into Tawantinsuyu through military campaigns and state integration, especially during the fifteenth century. Conventional royal dates are being revised against radiocarbon evidence. Spanish invasion, Indigenous alliances, and the capture of Atahualpa in 1532 disrupted imperial rule; conquest and colonial transformation were processes rather than the disappearance of Andean peoples. Languages, communities, and traditions continued beyond the empire.",
+              "text": "Tawantinsuyu expanded from Cusco especially in the fifteenth century. Spanish invasion, Indigenous alliances and the capture of Atahualpa in 1532 reshaped imperial power. Andean peoples, languages and traditions continued through the colonial period.",
               "sources": [
                 "https://americanindian.si.edu/inkaroad/engineering/activity/great-inka-road.html",
                 "https://americanindian.si.edu/nk360/inka-water/timeline/timeline",
@@ -2024,6 +2024,7 @@
       ],
       "roadNetwork": {
         "title": "Selected highland corridor of the Qhapaq Ñan",
+        "description": "Four reference places along the highland axis from Quito to the Mendoza region via Cusco.",
         "mode": "geographic-anchors-schematic-connections",
         "caption": "Documented corridor relationships, drawn schematically. These are not direct adjacent road segments, surveyed alignments, or travel directions. Intermediate sites are omitted.",
         "coordinatePolicy": "Coordinates are rounded public cartographic reference points only. Quito and Cusco use heritage references; Huánuco Pampa uses a published point within the public complex; Mendoza uses a modern public square. No coordinate identifies a road junction, route geometry, or exact ancient terminus.",
