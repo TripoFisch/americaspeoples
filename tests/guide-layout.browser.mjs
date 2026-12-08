@@ -164,6 +164,19 @@ try {
   assert.equal(await page.locator("#place-aztec-east th").textContent(), "Aztec East");
   assert.match(await page.getByRole("link", { name: "Park Service site plan" }).getAttribute("href"), /^https:\/\/www\.nps\.gov\/npgallery\//);
 
+  await page.goto(url + "sites/pueblo-bonito.html");
+  const bonitoPlan = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await bonitoPlan.boundingBox()).y < 500);
+  const bonitoImage = bonitoPlan.getByRole("img", { name: /Measured plan of the D-shaped Pueblo Bonito/ });
+  assert.equal(await bonitoImage.evaluate(async image => { await image.decode(); return image.naturalWidth; }), 1620);
+  assert.equal(await bonitoPlan.getByRole("link").count(), 4);
+  await bonitoPlan.getByRole("link", { name: "Room 33" }).click();
+  await page.waitForURL(/#section-1$/);
+  assert.match(await page.locator("#section-1").textContent(), /691–877.*690–873/);
+  await bonitoPlan.getByRole("link", { name: "East Court" }).click();
+  await page.waitForURL(/#section-0$/);
+  assert.equal(await page.locator("#place-map").getByRole("link", { name: "Chaco road surveys" }).getAttribute("href"), "chaco.html#roads");
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

@@ -8375,17 +8375,17 @@
     },
     {
       "id": "pueblo-bonito",
-      "title": "Pueblo Bonito: one house, several histories",
-      "intro": "Follow the construction and use of Pueblo Bonito without turning its final plan into a single event or its exceptional burials into a complete model of Chaco society.",
+      "title": "Pueblo Bonito",
+      "intro": "Pueblo Bonito grew from an arc of rooms into a great house with two courts. Follow the building’s changes, then look closely at the evidence from Room 33 and the people who made ornaments here.",
       "sections": [
         {
-          "heading": "Reading the building through time",
+          "heading": "From Old Bonito to two courts",
           "paragraphs": [
             {
-              "text": "Earlier structures probably belong to the early ninth century; later masonry includes work around 850–925. A gap in available construction dates around 975–1040 allows several interpretations, including reduced occupation or residence without newly dated building work. Renewed construction and later reuse make this a changing place.",
+              "text": "Pueblo Bonito probably grew over an earlier settlement. Builders added masonry rooms in the northern arc around 850–925. The later complex wrapped around the East and West Courts, which a central wing divided. Tree-ring dates show a pause in building around 975–1040. Some rooms fell into disrepair, while people may have continued to use others.",
               "sources": [
                 "https://doi.org/10.15184/aqy.2018.138",
-                "https://www.chacoarchive.org/cra/chaco-sites/pueblo-bonito/"
+                "https://www.chacoarchive.org/media/pdf/002135.pdf#page=133"
               ]
             }
           ],
@@ -8394,7 +8394,7 @@
               "name": "Principal habitation",
               "dates": "About 850–1125",
               "architecture": "Broad residence context for several building episodes.",
-              "limits": "The interval is not proof that every room was inhabited continuously.",
+              "limits": "Use varied by room and period.",
               "sources": [
                 "https://www.chacoarchive.org/cra/chaco-sites/pueblo-bonito/"
               ]
@@ -8411,16 +8411,16 @@
           ]
         },
         {
-          "heading": "Room 33: what the dates and differences can show",
+          "heading": "Room 33 and early social inequality",
           "paragraphs": [
             {
-              "text": "Plog and Heitman argue that exceptional burials support early inequality connected with ancestors and authority. The checked table reports combined calibrated two-sigma ranges of 691–877 for Burial 13 and 690–873 for Burial 14. These ranges and their medians are probability summaries, not exact burial years, and they do not date construction of the room.",
+              "text": "Two people were buried beneath a wooden floor in Room 33. Plog and Heitman report calibrated ranges of 691–877 CE for Burial 13 and 690–873 CE for Burial 14. The probability ranges date the sampled remains. The room’s construction has a separate chronology.",
               "sources": [
                 "https://pubmed.ncbi.nlm.nih.gov/21059921/"
               ]
             },
             {
-              "text": "Exceptional treatment in Room 33’s burials supports Plog and Heitman’s argument that ancestors and authority contributed to early inequality. These particular individuals illuminate differences within the community without establishing the status of every household or identifying a named ruler.",
+              "text": "Archaeologists once placed the rich burials around 1020–1100, when building surged across the canyon. These older dates led Plog and Heitman to argue that some families distinguished themselves through ties to ancestors earlier in Pueblo Bonito’s history.",
               "sources": [
                 "https://pubmed.ncbi.nlm.nih.gov/21059921/"
               ]
@@ -8429,16 +8429,16 @@
           "rows": []
         },
         {
-          "heading": "Production, wealth and competing explanations",
+          "heading": "Who made the ornaments?",
           "paragraphs": [
             {
-              "text": "Evidence of ornament making at Bonito complicates a strict division between small-house producers and great-house consumers. Mattson’s analysis still supports social differences while comparing arrangements involving household contributions, pilgrimage and production within great houses. Bonito’s distinctive assemblage cannot automatically represent every great house.",
+              "text": "Mattson found stone-working tools in both small houses and great houses. Tools and imported raw materials cluster in some of Pueblo Bonito’s higher-status rooms, suggesting that members of those households made ornaments themselves.",
               "sources": [
                 "https://doi.org/10.1017/aaq.2024.59"
               ]
             },
             {
-              "text": "The Chaco guide adds the road map and comparisons with small houses and other great houses. Roads can establish material connections without settling whether every connection served transport, ceremony or political control.",
+              "text": "Road traces link Pueblo Bonito to the larger canyon landscape. Their surviving alignments help locate connections. Transport, ceremony and political ties remain possible explanations for how people used them.",
               "sources": [
                 "https://www.nps.gov/chcu/learn/historyculture/chacoan-roads.htm"
               ]
@@ -8447,10 +8447,10 @@
           "rows": []
         },
         {
-          "heading": "After the building peak",
+          "heading": "Life after the building peak",
           "paragraphs": [
             {
-              "text": "Later use changes a simple abandonment story. The thirteenth-century evidence and possible connections to northern arrivals remain local interpretations, while modern Pueblo relationships to Chaco draw on multiple ancestral histories. The regional guide follows those changes without treating a modern community as a static copy of this house.",
+              "text": "Pottery, remodeled rooms and new dwellings at the edges of the courts point to use into the 1200s. Crown and Wills suggest that some occupants may have come from the Mesa Verde area. Pueblo peoples today maintain ancestral ties to Chaco.",
               "sources": [
                 "https://doi.org/10.15184/aqy.2018.138",
                 "https://www.nps.gov/subjects/swscience/ancestral-puebloan.htm",
@@ -8465,6 +8465,10 @@
         {
           "url": "https://doi.org/10.15184/aqy.2018.138",
           "title": "Crown and Wills (2018): Pueblo Bonito"
+        },
+        {
+          "url": "https://www.chacoarchive.org/media/pdf/002135.pdf#page=133",
+          "title": "National Park Service measured plan of Pueblo Bonito"
         },
         {
           "url": "https://www.chacoarchive.org/cra/chaco-sites/pueblo-bonito/",
