@@ -906,6 +906,40 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://imcabodehornos.cl/jsmallfib_top/pladetur2017b.pdf#page=97',label:'Bahía Mejillones Yaghan declaration ↗'},
     ],
   },
+  'canada-prairies': {
+    title: 'River places from Alberta to the Red River',
+    terrainAlt: 'Relief map of the Canadian Prairies from the Rocky Mountain foothills to the Red River and Lake Winnipeg',
+    caption: 'Follow hunting and farming sites, Métis communities, and the treaty places at Blackfoot Crossing and Lower Fort Garry. Nearby sites in southern Manitoba have spaced markers.',
+    horizontalCrop: [.13,.91],
+    verticalCrop: [.06,.96],
+    labels: [
+      {name:'South Saskatchewan River',coordinates:[-109.2,52.00]},
+      {name:'Lake Winnipeg',coordinates:[-97.5,52.7]},
+      {name:'Alberta foothills',coordinates:[-115.1,51.14]},
+    ],
+    groups: [
+      {heading:'Hunting and cultivation',tone:'green',places:[
+        {id:'wally',name:'Wally’s Beach',record:'canada-wally-horse-camel',section:0,row:null},
+        {id:'atkinson',name:'Atkinson site',record:'canada-atkinson-processing',section:0,row:null,offset:[19,1]},
+        {id:'olson',name:'Olson site near Melita',record:'canada-olson-horticulture',section:1,row:null,offset:[-18,4]},
+        {id:'lockport',name:'Lockport',record:'canada-lockport-horticulture',section:1,row:null,offset:[-24,-18]},
+      ]},
+      {heading:'Métis trade and settlements',tone:'rust',places:[
+        {id:'frog-plain',name:'Frog Plain (Seven Oaks)',record:'canada-seven-oaks-1816',section:2,row:null,offset:[-4,20]},
+        {id:'batoche',name:'Batoche',record:'canada-batoche-ferry-1872',section:2,row:null},
+      ]},
+      {heading:'Treaties and colonial institutions',tone:'blue',places:[
+        {id:'fort-garry',name:'Lower Fort Garry',record:'canada-treaty1-1871',section:3,row:null,offset:[24,-16]},
+        {id:'blackfoot-crossing',name:'Blackfoot Crossing',record:'canada-blackfoot-treaty7-1877',section:3,row:null},
+        {id:'lebret',name:'Lebret residential school',record:'canada-lebret-school-1884',section:3,row:null},
+      ]},
+    ],
+    links: [
+      {href:'#terrain-maps',label:'Detailed terrain and evidence map'},
+      {href:'https://treaty1.ca/our-future-is-about-forgiveness-reconciliation/',label:'Treaty One Nations’ account ↗'},
+      {href:'https://www.rcaanc-cirnac.gc.ca/eng/1100100028793/1581292336658',label:'Read Treaty 7 ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

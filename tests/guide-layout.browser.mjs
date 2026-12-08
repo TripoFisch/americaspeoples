@@ -508,6 +508,14 @@ try {
   await page.waitForURL(/#place-dawson$/);
   assert.match(await page.locator("#place-dawson").textContent(), /11 June 1890/);
 
+  await page.goto(url + "sites/canada-prairies.html");
+  const prairiesMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await prairiesMap.boundingBox()).y < 550);
+  assert.equal(await prairiesMap.getByRole("link").count(), 9);
+  await prairiesMap.getByRole("link", { name: "Lower Fort Garry" }).click();
+  await page.waitForURL(/#section-3$/);
+  assert.match(await page.locator("#section-3").textContent(), /3 August 1871.*outside the written treaty.*22 September 1877/s);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

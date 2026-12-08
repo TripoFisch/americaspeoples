@@ -78,7 +78,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Northwest Canada: Yukon and Mackenzie River places](../../../sites/canada-northwest.html) · live in v0.43.51
 - [x] [Pacific Canada: coast and Fraser River](../../../sites/canada-pacific.html) · live in v0.43.52
 - [x] [Paquimé](../../../sites/paquime.html) · live in v0.43.53
-- [ ] [Patagonia and Tierra del Fuego from the Atlantic to the Beagle Channel](../../../sites/patagonia-tierra-del-fuego.html)
+- [x] [Patagonia and Tierra del Fuego](../../../sites/patagonia-tierra-del-fuego.html) · live in v0.43.54
 - [ ] [Prairie Canada: foodways, Métis settlements and treaty encounters](../../../sites/canada-prairies.html)
 - [ ] [Québec and the St. Lawrence: villages, alliances and living homelands](../../../sites/canada-st-lawrence.html)
 - [ ] [Salmon: a great house through changing generations](../../../sites/salmon.html)
