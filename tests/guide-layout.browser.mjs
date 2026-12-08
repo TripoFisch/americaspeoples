@@ -177,6 +177,19 @@ try {
   await page.waitForURL(/#section-0$/);
   assert.equal(await page.locator("#place-map").getByRole("link", { name: "Chaco road surveys" }).getAttribute("href"), "chaco.html#roads");
 
+  await page.goto(url + "sites/hovenweep-castle.html");
+  const castleMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await castleMap.boundingBox()).y < 500);
+  assert.equal(await castleMap.getByRole("link").count(), 6);
+  await castleMap.getByRole("link", { name: "Square Tower", exact: true }).click();
+  await page.waitForURL(/#place-square-tower$/);
+  assert.match(await page.locator("#place-square-tower").textContent(), /two standing stories.*three when/);
+  await page.locator("#place-map").getByRole("link", { name: "Measured Castle plan and elevation" }).click();
+  await page.waitForURL(/#village-plans$/);
+  assert.ok(await page.locator("#village-plans img").evaluate(async image => { await image.decode(); return image.naturalWidth > 1000; }));
+  const castlePopulation = await page.locator("#section-1").textContent();
+  assert.match(castlePopulation, /400–500.*100–150/);
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

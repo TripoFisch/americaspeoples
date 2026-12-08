@@ -18894,21 +18894,21 @@
     },
     {
       "id": "hovenweep-castle",
-      "title": "Hovenweep Castle & Square Tower Group",
-      "intro": "Hovenweep Castle is a multi-room sandstone masonry complex overlooking the head of Little Ruin Canyon. Measured HABS architectural sheets, a 1277 CE roof-beam cutting date, and 1 m airborne LiDAR topography document the building within the wider Square Tower Group settlement.",
+      "title": "Hovenweep Castle",
+      "intro": "Two D-shaped towers stand on the rim above Little Ruin Canyon. Follow the neighboring buildings around the canyon, then open the Castle’s measured plan and 3D views.",
       "sections": [
         {
-          "heading": "Occupation phases and the 1277 CE timber date",
+          "heading": "The Castle and its 1277 roof beam",
           "paragraphs": [
             {
-              "text": "Standing masonry across the Square Tower Group is broadly attributed to 1200–1300 CE. Inside Hovenweep Castle, an intact wooden roof beam preserves a tree-ring cutting date of 1277 CE; that date anchors when the timber was felled rather than proving that every wall at the complex was built in a single season.",
+              "text": "Most surviving buildings in the Square Tower Group date to the 1200s. Tree rings show that builders cut a roof timber in one Castle tower in 1277. The beam dates a piece of the roof. The other rooms may have been built or repaired at different times.",
               "sources": [
                 "https://www.nps.gov/places/hovenweep-castle.htm",
                 "https://www.nps.gov/hove/planyourvisit/squaretower.htm"
               ]
             },
             {
-              "text": "Earlier ancestral Pueblo activity in the wider Hovenweep landscape extends back to Pueblo I (and spring use at Horseshoe/Hackberry around 450 CE). Shift away from permanent masonry residence around 1300 CE did not end Pueblo, Zuni, and Hopi relationships with this landscape.",
+              "text": "Generations of Pueblo people built new homes farther south as permanent settlement at Hovenweep declined. Pueblo, Zuni and Hopi people continue to visit Hovenweep and maintain ties to this ancestral place.",
               "sources": [
                 "https://www.nps.gov/hove/planyourvisit/squaretower.htm",
                 "https://www.nps.gov/articles/hovenweep.htm"
@@ -18919,8 +18919,8 @@
             {
               "name": "Hovenweep Castle — masonry architecture",
               "dates": "Broadly 1200–1300 CE (Pueblo III masonry horizon)",
-              "architecture": "Curved D-shaped tower and adjoining masonry rooms perched on the north canyon-rim sandstone above Little Ruin Canyon.",
-              "limits": "Broad architectural horizon; standing walls also reflect twentieth-century stabilization recorded in HABS documentation.",
+              "architecture": "Two D-shaped towers and adjoining rooms built on the rim above Little Ruin Canyon.",
+              "limits": "The measured drawings record the standing masonry after stabilization.",
               "sources": [
                 "https://www.nps.gov/places/hovenweep-castle.htm",
                 "https://www.loc.gov/pictures/item/ut0549/"
@@ -18930,7 +18930,7 @@
               "name": "Hovenweep Castle — 1277 CE roof beam",
               "dates": "1277 CE (dendrochronological cutting date)",
               "architecture": "Intact wooden roof timber within Hovenweep Castle.",
-              "limits": "Dates beam harvesting or repair/construction use; cannot be generalized to every room or tower across Square Tower Group.",
+              "limits": "Tree rings date the cutting of this timber.",
               "sources": [
                 "https://www.nps.gov/places/hovenweep-castle.htm"
               ]
@@ -18938,12 +18938,12 @@
           ]
         },
         {
-          "heading": "Settlement population context and evidence limits",
+          "heading": "How many people lived in the canyon?",
           "paragraphs": [
             {
-              "text": "Interpretive NPS sources estimate roughly 400–500 residents across the Square Tower Group village cluster around Little Ruin Canyon during Pueblo III. This figure applies to the settlement cluster as a whole—not to Hovenweep Castle alone—and does not support an annual population growth curve.",
+              "text": "The Park Service’s orientation film estimates 400–500 people across the settlement, concentrated near the canyon head and farther down the canyon. Its trail guide gives a lower estimate of 100–150 in its account of the farming community. The trail guide leaves the boundaries of that smaller estimate open.",
               "sources": [
-                "https://www.nps.gov/hove/planyourvisit/squaretower.htm",
+                "https://home.nps.gov/hove/learn/photosmultimedia/orientation-film.htm",
                 "https://www.nps.gov/hove/planyourvisit/upload/HOVELittleRuinTrailGuide-web.pdf"
               ]
             }
@@ -18951,10 +18951,10 @@
           "rows": []
         },
         {
-          "heading": "Neighboring structures in Little Ruin Canyon",
+          "heading": "From the canyon head to Twin Towers",
           "paragraphs": [
             {
-              "text": "Hovenweep Castle stands within walking distance of Square Tower at the canyon head spring, Hovenweep House on the western rim, Tower Point, Unit Type House, Rim Rock House, and Twin Towers. Comparing their elevations and placements on the 3D terrain shows how builders fitted towers, room blocks, and nearly thirty kivas onto canyon rims, ledges, and boulders.",
+              "text": "Square Tower rises from a boulder beside the seep, below the Castle and Hovenweep House. Farther down Little Ruin Canyon, buildings follow the rims and ledges. The Park Service records nearly thirty kivas across the group.",
               "sources": [
                 "https://www.nps.gov/hove/planyourvisit/upload/HOVELittleRuinTrailGuide-web.pdf",
                 "https://home.nps.gov/places/square-tower.htm",
@@ -18966,10 +18966,12 @@
             {
               "name": "Square Tower",
               "dates": "1200–1300 CE (broad attribution)",
-              "architecture": "Two-story square-cornered masonry tower built on a boulder at the head of Little Ruin Canyon near the spring seep.",
-              "limits": "Public locator represents the named landmark; continuing sacred significance to descendant communities.",
+              "architecture": "Square-cornered masonry tower on a boulder at the canyon-head seep.",
+              "limits": "The trail guide describes two standing stories. The orientation film describes three when the tower was complete.",
               "sources": [
-                "https://home.nps.gov/places/square-tower.htm"
+                "https://home.nps.gov/places/square-tower.htm",
+                "https://www.nps.gov/hove/planyourvisit/upload/HOVELittleRuinTrailGuide-web.pdf",
+                "https://home.nps.gov/hove/learn/photosmultimedia/orientation-film.htm"
               ]
             },
             {
@@ -18985,8 +18987,8 @@
             {
               "name": "Twin Towers",
               "dates": "1200–1300 CE (broad attribution)",
-              "architecture": "Pair of adjacent towers—one oval and one horseshoe-shaped—built atop a large sandstone boulder.",
-              "limits": "Architectural role (observatory, ceremonial, storage, or defensive) remains interpreted rather than singly proven.",
+              "architecture": "Two adjacent towers, one oval and one horseshoe-shaped, with sixteen rooms between them.",
+              "limits": "The Park Service suggests that they may have hosted ceremonies.",
               "sources": [
                 "https://www.nps.gov/places/twintowers.htm"
               ]
@@ -19045,6 +19047,10 @@
         {
           "url": "https://www.nps.gov/hove/planyourvisit/upload/HOVELittleRuinTrailGuide-web.pdf",
           "title": "NPS — Little Ruin Trail Guide"
+        },
+        {
+          "url": "https://home.nps.gov/hove/learn/photosmultimedia/orientation-film.htm",
+          "title": "NPS — Hovenweep orientation film and transcript"
         },
         {
           "url": "https://www.nps.gov/articles/hovenweep.htm",

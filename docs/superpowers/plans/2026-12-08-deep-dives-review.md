@@ -34,8 +34,8 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 - [x] [Inca civilization and Qhapaq Ñan](../../../sites/inca-civilization.html) · live in v0.43.14
 - [x] [Caral and the Supe Valley](../../../sites/caral-supe.html) · live in v0.43.15
 - [x] [Aztec Ruins](../../../sites/aztec.html) · live in v0.43.16
-- [ ] [Pueblo Bonito](../../../sites/pueblo-bonito.html)
-- [ ] [Hovenweep Castle & Square Tower Group](../../../sites/hovenweep-castle.html)
+- [x] [Pueblo Bonito](../../../sites/pueblo-bonito.html) · live in v0.43.17
+- [ ] [Hovenweep Castle](../../../sites/hovenweep-castle.html)
 - [ ] [Maya centers and networks](../../../sites/maya-centers.html)
 - [ ] [Teotihuacan](../../../sites/teotihuacan.html)
 

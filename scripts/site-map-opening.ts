@@ -229,6 +229,30 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'#section-4',label:'Pueblo migrations and connections'},
     ],
   },
+  'hovenweep-castle': {
+    title: 'Buildings around Little Ruin Canyon',
+    terrainAlt: 'Shaded relief of Little Ruin Canyon with the canyon-head and downstream buildings marked',
+    caption: 'Hovenweep Castle and Hovenweep House stand on the rim near the canyon head. Square Tower sits below them by the seep. Twin Towers and Rim Rock House are farther down the canyon.',
+    groups: [
+      {heading:'Canyon head',tone:'green',places:[
+        {id:'hovenweep-castle',name:'Hovenweep Castle',record:'g20-hove-castle-architecture',row:'Hovenweep Castle — masonry architecture',offset:[24,-9]},
+        {id:'square-tower',name:'Square Tower',record:'g20-hove-square-tower-architecture',section:2,offset:[2,24]},
+        {id:'hovenweep-house',name:'Hovenweep House',record:'g20-hove-house-architecture',section:2,offset:[-20,-10]},
+      ]},
+      {heading:'Down the canyon',tone:'rust',places:[
+        {id:'tower-point',name:'Tower Point',record:'g20-hove-tower-point-architecture',section:2},
+        {id:'unit-type-house',name:'Unit Type House',record:'g20-hove-unit-type-house-architecture',section:2,row:'Unit Type House & Rim Rock House'},
+        {id:'twin-towers',name:'Twin Towers',record:'g20-hove-twin-towers-architecture',section:2},
+      ]},
+    ],
+    links: [
+      {href:'#village-plans',label:'Measured Castle plan and elevation'},
+      {href:'#model-3d',label:'3D views of Castle and canyon'},
+      {href:'#terrain-maps',label:'Detailed terrain map'},
+      {href:'https://www.nps.gov/hove/planyourvisit/upload/HOVELittleRuinTrailGuide-web.pdf#page=1',label:'Park Service trail illustration ↗'},
+      {href:'hovenweep.html#place-map',label:'Map of the wider monument ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(
