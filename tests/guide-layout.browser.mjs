@@ -13,6 +13,37 @@ const checkWideOpening = async () => {
 };
 
 try {
+  for (const [slug, marker, place, officialMap, total] of [
+    ["mesa-verde", "cliff-palace", "Cliff Palace", "mesa-verde-nps-park", 6],
+    ["hovenweep", "goodman-point", "Goodman Point", "hovenweep-nps-regional-relief", 7],
+  ]) {
+    await page.goto(url + "sites/" + slug + ".html");
+    const opening = page.locator("#place-map");
+    const graphic = opening.locator(".guide-place-terrain");
+    const places = opening.getByRole("navigation", { name: "Places and maps" });
+    const mapBox = await graphic.boundingBox();
+    const keyBox = await places.boundingBox();
+    assert.ok(mapBox && keyBox && mapBox.y < 500 && keyBox.x >= mapBox.x + mapBox.width);
+    const markers = graphic.getByRole("link");
+    assert.equal(await markers.count(), total);
+    const bounds = await markers.evaluateAll(links => links.map(link => link.getBoundingClientRect().toJSON()));
+    assert.ok(bounds.every((a,i) => bounds.slice(i+1).every(b =>
+      a.right <= b.left || a.left >= b.right || a.bottom <= b.top || a.top >= b.bottom
+    )), slug + " desktop markers have separate hit targets");
+    await graphic.locator("img").evaluate(img => img.decode());
+    await graphic.getByRole("link", { name: place, exact: true }).click();
+    await page.waitForURL(new RegExp("#place-" + marker + "$"));
+    assert.equal(await page.locator("#place-" + marker + " th").textContent(), place);
+    await places.getByRole("link", { name: "Park Service map" }).click();
+    await page.waitForURL(new RegExp("#map-" + officialMap + "$"));
+    await page.locator("#map-" + officialMap + " img").evaluate(img => img.decode());
+    await places.getByRole("link", { name: "Detailed terrain maps" }).click();
+    await page.waitForURL(/#terrain-maps$/);
+    const map = page.locator("#terrain-maps [data-map-viewer]").first();
+    await map.getByRole("button", { name: "Zoom into map" }).click();
+    assert.match(await map.locator("output").textContent(), /150%/);
+  }
+
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
   assert.ok((await chacoRoads.boundingBox()).y < 650);

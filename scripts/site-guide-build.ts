@@ -16,6 +16,7 @@ import { villagePlansHTML, villagePlanCSS, type VillagePlan } from './village-pl
 import {buildWorldGuides} from './world-guide-build';
 import { copySite3DModels, site3DCSS, site3DHTML, validateSite3DManifest, type Site3DManifest } from './site-3d-build';
 import { guideSectionNavigation, siteGuideLayoutCSS } from './site-guide-layout';
+import { siteMapOpening, siteMapOpeningCSS } from './site-map-opening';
 
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
 /** Safe rendering for independently authored Markdown. Raw third-party research
@@ -120,8 +121,10 @@ export async function buildSiteGuides():Promise<void> {
     const review = reports.get(guide.report);if(!review) throw Error('Missing research source status '+guide.report);
     const includedIds=new Set([...guide.recordIds,...guide.referenceRecordIds??[]]);
     const rows = records.filter(r => includedIds.has(r.id));
+    const maps=guide.kind==='culture'?[]:createGuideMaps(guide,records,guides);
+    const opening=siteMapOpening(guide.id,maps,content.sections);
     const overviews: {id:string;title:string;html:string}[]=[];
-    for(const map of guide.kind==='culture'?[]:createGuideMaps(guide,records,guides)){
+    for(const map of maps){
       const asset=terrain.maps.find(m=>m.id===map.id);
       if(!asset || asset.bounds.some((n,i)=>Math.abs(n-map.bounds[i])>1e-8))throw Error('Unregistered terrain '+map.id);
       const bytes=await readFile('data/guide-terrain/'+asset.file);
@@ -138,7 +141,10 @@ export async function buildSiteGuides():Promise<void> {
     const section3d = site3DHTML(guide.id, site3d, media);
     const narrative = guideNarrativeHTML(guide.id,enrichment,media);
     const furtherReading = guideReadingHTML(guide.id,content.sources,enrichment);
-    const sections=content?.sections.map((s,i) => `<section id="section-${i}"><h2>${esc(s.heading)}</h2>${s.paragraphs.map(p => `<p>${esc(p.text)} ${links(p.sources)}</p>`).join('')}${s.rows.length?`<div class="table-scroll"><table><thead><tr>${(s.columns??(guide.kind==='route'?['Place / passage','Dates / season','History / conditions','Sources and interpretation']:['Site / structure','Dates and methods','Organization / architecture','Limits and sources'])).map(label=>`<th>${esc(label)}</th>`).join('')}</tr></thead><tbody>${s.rows.map(r=>`<tr><th>${esc(r.name)}</th><td>${esc(r.dates)}</td><td>${esc(r.architecture)}</td><td>${esc(r.limits)}<p>${links(r.sources)}</p></td></tr>`).join('')}</tbody></table></div>`:''}</section>`).join('') ?? '';
+    const sections=content.sections.map((s,i) => `<section id="section-${i}"><h2>${esc(s.heading)}</h2>${s.paragraphs.map(p => `<p>${esc(p.text)} ${links(p.sources)}</p>`).join('')}${s.rows.length?`<div class="table-scroll"><table><thead><tr>${(s.columns??(guide.kind==='route'?['Place / passage','Dates / season','History / conditions','Sources and interpretation']:['Site / structure','Dates and methods','Organization / architecture','Limits and sources'])).map(label=>`<th>${esc(label)}</th>`).join('')}</tr></thead><tbody>${s.rows.map((r,j)=>{
+      const id=opening?.rowIds.get(i+'-'+j);
+      return `<tr${id?` id="${esc(id)}" class="guide-place-target" tabindex="-1"`:''}><th>${esc(r.name)}</th><td>${esc(r.dates)}</td><td>${esc(r.architecture)}</td><td>${esc(r.limits)}<p>${links(r.sources)}</p></td></tr>`;
+    }).join('')}</tbody></table></div>`:''}</section>`).join('');
     const evidence=rows.map(r=>`<article class="site-card"><h3>${esc(r.title)}</h3><p>${esc(r.review.summary)}</p><details><summary>Dates and evidence notes</summary><p><strong>Source dates:</strong> ${esc(r.time.original)}<br><strong>Dating method:</strong> ${esc(r.time.method)}</p><p>${esc(r.review.limitations)}</p></details><p><a href="../#review/${encodeURIComponent(r.id)}">Read the history &amp; sources ↗</a></p></article>`).join('');
     const datedRows=rows.filter(r=>r.time.kind!=='unplaced'&&r.time.start!==null);
     const minY=datedRows.length?Math.max(-7238050,Math.min(...datedRows.map(r=>r.time.start!))):null;
@@ -152,11 +158,12 @@ export async function buildSiteGuides():Promise<void> {
     const surveys=referenceMapsHTML(guide.id,referenceMaps);
     const leadMap=overviews.find(map=>map.id===guide.id)??overviews[0];
     const otherMaps=overviews.filter(map=>map!==leadMap);
-    const terrainMaps=(leadMap?.html??'')+otherMaps.map(map=>`<details class="guide-more-maps"><summary>${esc(map.title)}</summary><div>${map.html}</div></details>`).join('');
+    const detailedMaps=(leadMap?.html??'')+otherMaps.map(map=>`<details class="guide-more-maps"><summary>${esc(map.title)}</summary><div>${map.html}</div></details>`).join('');
+    const terrainMaps=opening?`<section id="terrain-maps"><h2>Detailed terrain maps</h2>${detailedMaps}</section>`:detailedMaps;
     const geographyLabel=guide.kind==='culture'?'Culture overview':guide.kind==='route'?'Routes & conditions':'Sites & architecture';
     const priorityLinks=[
       ...(chacoRoads?[{id:'roads',label:'Chacoan roads'}]:[]),
-      ...(leadMap?[{id:`site-overview-${leadMap.id}-heading`,label:chacoRoads?'Canyon terrain':'Terrain map'}]:[]),
+      ...(opening?[{id:'place-map',label:'Place map'}]:leadMap?[{id:`site-overview-${leadMap.id}-heading`,label:chacoRoads?'Canyon terrain':'Terrain map'}]:[]),
       ...(villagePlans?[{id:'village-plans',label:'Village plans'}]:[]),
       {id:'architecture',label:geographyLabel},
       ...(section3d?[{id:'model-3d',label:'3D views'}]:[]),
@@ -189,13 +196,13 @@ export async function buildSiteGuides():Promise<void> {
     await writeFile(guide.href,shell(guide.title,`<div class="eyebrow">${esc(guide.region)} · ${guide.kind==='culture'?'CULTURE / CIVILIZATION':guide.kind==='route'?'SEA ROUTES / MARITIME HISTORY':'PLACE / COMPLEX'}</div>
       <h1>${esc(guide.title)}</h1><p class="lead">${esc(content.intro ?? guide.description)}</p>${returnBar}
       <p><a href="../#dives/${category}">Browse ${categoryLabel} deep dives</a>${movie}</p>
-      ${guideSectionNavigation(priorityLinks,chapterLinks)}
+      ${opening?opening.html+'\n      ':''}${guideSectionNavigation(priorityLinks,chapterLinks)}
       ${chacoRoads?roadSections:''}${villageLeads?villagePlans:''}${terrainMaps}${chacoRoads?'':surveys}${villageLeads?'':villagePlans}
       ${regionalNav}${narrative}${section3d}${chacoRoads?'':roadSections}
       <div id="architecture">${sections}</div><section id="evidence"><h2>Places, finds and events on the map</h2>${evidence||'<p>The linked scholarly sources provide background. Map entries use evidence with qualified dates and locations.</p>'}</section>
       ${crossLinks}${related}${furtherReading}
       <section id="research"><h2>Research source</h2><p><a href="reports/${esc(review.id)}.html">Research source and access status ↗</a></p><p>${review.publication==='original-source-review'?'This guide uses original publications and institutional records.':'Consensus helped locate literature for this guide. Access to its research may require an account.'}</p></section>
-      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', villagePlans ? villagePlanCSS : ''));
+      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', (villagePlans?villagePlanCSS:'')+(opening?siteMapOpeningCSS:'')));
   }
   await buildSourceAttributions((title,body)=>shell(title,body,undefined,undefined,'#library'));
   const world=await buildWorldGuides(shell);

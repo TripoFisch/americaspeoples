@@ -192,21 +192,28 @@ function wrap(text: string): string[] {
   if (line) lines.push(line);
   return lines.length <= 3 ? lines : [...lines.slice(0,2), lines[2].slice(0,25)+'…'];
 }
-function project(map: GuideMap, point: GuideMapPoint): [number,number] {
+export function projectGuideMapPoint(map: GuideMap, point: GuideMapPoint): [number,number] {
   const [w,s,e,n] = map.bounds;
   let lon = point.lon;
   while (lon < w) lon += 360;
   while (lon > e && lon-360 >= w) lon -= 360;
   return [(lon-w)/(e-w)*1200, (mercator(n)-mercator(point.lat))/(mercator(n)-mercator(s))*(map.pixels?.[1]??600)];
 }
+export function guideMapScale(map: GuideMap): {pixels:number; label:string} {
+  const [w,s,e,n]=map.bounds;
+  const metersPerPixel = (e-w)*RAD*R*Math.cos(latitude((mercator(s)+mercator(n))/2)*RAD)/1200;
+  const target = metersPerPixel*160, magnitude=10**Math.floor(Math.log10(target));
+  const scale = [5,2,1].map(k=>k*magnitude).find(k=>k<=target) ?? magnitude/2;
+  return {pixels:scale/metersPerPixel,label:scale>=1000?`${Number((scale/1000).toPrecision(2))} km`:`${Math.round(scale)} m`};
+}
 function labelsFor(map: GuideMap): Label[] {
   const height=map.pixels?.[1]??600;
   const used: Box[] = [{x:1110,y:12,w:76,h:75},{x:12,y:height-62,w:260,h:50}];
-  const markers = map.points.map(point => {const [x,y]=project(map,point);return {x:x-5,y:y-5,w:10,h:10};});
+  const markers = map.points.map(point => {const [x,y]=projectGuideMapPoint(map,point);return {x:x-5,y:y-5,w:10,h:10};});
   const labels: Label[] = [];
   const ordered = map.points.map((point,index)=>({point,index})).sort((a,b)=>b.point.lat-a.point.lat || a.point.lon-b.point.lon || a.index-b.index);
   for (const {point,index} of ordered) {
-    const [px,py] = project(map,point);
+    const [px,py] = projectGuideMapPoint(map,point);
     let placed: Label | undefined;
     const named = map.points.length <= 30;
     for (const lines of named ? [wrap(`${index+1}. ${point.name}`),[String(index+1)]] : [[String(index+1)]]) {
@@ -242,17 +249,12 @@ export function siteOverviewHTML(map: GuideMap): string {
     return `<path d="M${l.px.toFixed(2)},${l.py.toFixed(2)} L${x.toFixed(2)},${y.toFixed(2)}" fill="none" stroke="#354047" stroke-width="1.2" opacity=".8"/>`;
   }).join('');
   const markers = map.points.map((p,i)=>{
-    const [x,y]=project(map,p);
+    const [x,y]=projectGuideMapPoint(map,p);
     const fallback = !labeled.has(i);
     return `<a href="${escape(review(p.recordIds[0]))}" tabindex="0" aria-label="${escape(`${i+1}. ${p.name}: review evidence`)}"><title>${escape(p.name+' — '+p.precision)}</title><circle cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${fallback?13:6}" fill="#244D26" stroke="#F2F6F8" stroke-width="2"/>${fallback?`<text class="site-overview-point-number" x="${x.toFixed(2)}" y="${(y+4).toFixed(2)}" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#F2F6F8">${i+1}</text>`:''}</a>`;
   }).join('');
   const text = labels.map(l=>`<a href="${escape(review(l.point.recordIds[0]))}" tabindex="0" aria-label="${escape(`${l.index+1}. ${l.point.name}: review evidence`)}"><title>${escape(l.point.name+' — '+l.point.precision)}</title><g class="site-overview-label" data-label-box="${[l.x,l.y,l.w,l.h].map(n=>n.toFixed(2)).join(',')}"><rect x="${l.x.toFixed(2)}" y="${l.y.toFixed(2)}" width="${l.w.toFixed(2)}" height="${l.h.toFixed(2)}" rx="4" fill="#F2F6F8" fill-opacity=".96" stroke="#8E99A0"/><text x="${(l.x+8).toFixed(2)}" y="${(l.y+20).toFixed(2)}" font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#10171A">${l.lines.map((line,i)=>`<tspan x="${(l.x+8).toFixed(2)}" dy="${i?20:0}">${escape(line)}</tspan>`).join('')}</text></g></a>`).join('');
-  const [w,s,e,n]=map.bounds;
-  const metersPerPixel = (e-w)*RAD*R*Math.cos(latitude((mercator(s)+mercator(n))/2)*RAD)/1200;
-  const target = metersPerPixel*160, magnitude=10**Math.floor(Math.log10(target));
-  const scale = [5,2,1].map(k=>k*magnitude).find(k=>k<=target) ?? magnitude/2;
-  const scalePixels=scale/metersPerPixel;
-  const scaleText=scale>=1000?`${Number((scale/1000).toPrecision(2))} km`:`${Math.round(scale)} m`;
+  const {pixels:scalePixels,label:scaleText}=guideMapScale(map);
   const key=map.points.map((p,i)=>`<li style="break-inside:avoid"><a href="${escape(review(p.recordIds[0]))}">${i+1}. ${escape(p.name)}</a><details><summary>Location notes and evidence</summary><p>${escape(p.precision)}</p><ul>${p.recordIds.map((rid,j)=>`<li><a href="${escape(review(rid))}">Evidence ${j+1}</a></li>`).join('')}</ul></details></li>`).join('');
   const omitted=map.omittedPoints?` ${map.omittedPoints} distant or exchange-context ${map.omittedPoints===1?'place is':'places are'} outside this local view; use the linked studies and master map for wider connections.`:'';
   return `<figure class="site-overview" aria-labelledby="${id}-heading"><h2 id="${id}-heading">${escape(map.title)}: places and terrain</h2><div style="overflow-x:auto"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 ${height}" width="1200" height="${height}" style="display:block;width:100%;height:auto;min-width:600px" role="group" aria-labelledby="${id}-title ${id}-description"><title id="${id}-title">${escape(map.title)} — labeled site map</title><desc id="${id}-description">Modern terrain with numbered public feature anchors. Features from different periods; use the movie for changes through time. Links open evidence reviews; the numbered key repeats every feature below the map.</desc><rect width="1200" height="${height}" fill="#E3E8EB"/><image href="../guide-terrain/${escape(encodeURIComponent(map.id))}.webp" x="0" y="0" width="1200" height="${height}" preserveAspectRatio="none"/>${leaders}${markers}${text}<g aria-label="North"><rect x="1110" y="12" width="76" height="75" rx="5" fill="#F2F6F8" fill-opacity=".93"/><path d="M1148 63 L1148 34 M1139 45 L1148 29 L1157 45" fill="none" stroke="#10171A" stroke-width="2"/><text x="1148" y="79" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#10171A">North</text></g><g aria-label="Approximate scale ${scaleText}"><rect x="12" y="${height-62}" width="260" height="50" rx="5" fill="#F2F6F8" fill-opacity=".93"/><path d="M28 ${height-42} H${(28+scalePixels).toFixed(2)} M28 ${height-48} V${height-36} M${(28+scalePixels).toFixed(2)} ${height-48} V${height-36}" fill="none" stroke="#10171A" stroke-width="2"/><text x="28" y="${height-20}" font-family="system-ui,sans-serif" font-size="13" fill="#10171A">Approximate scale: ${scaleText}</text></g></svg></div><figcaption>Modern relief. Features span different periods; select a label for history and dates. Markers locate places, not building outlines.</figcaption>${omitted?`<details><summary>Wider connections</summary><p>${escape(omitted.trim())}</p></details>`:''}<details class="site-overview-key-panel"><summary>Places on this map · ${map.points.length}</summary><ol class="site-overview-key" style="list-style:none;padding:0;columns:2 20rem">${key}</ol></details></figure>`.replace('<div style="overflow-x:auto">',mapViewerStart(map.title)).replace('</svg></div>','</svg></div></div>');
