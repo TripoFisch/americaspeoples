@@ -276,6 +276,33 @@ const openings: Partial<Record<string,Opening>> = {
       {href:'https://whc.unesco.org/en/list/64/maps/',label:'Tikal park maps ↗'},
     ],
   },
+  'aleutian-islands': {
+    title: 'From Attu to Sanak, with the Pribilofs to the north',
+    terrainAlt: 'Relief of the Aleutian chain from Attu in the west to the Alaska Peninsula in the east, with the Pribilof Islands in the Bering Sea',
+    verticalCrop: [.13,.9],
+    caption: 'The Aleutian chain crosses the 180° meridian west of Atka. The Pribilofs lie to the north in the Bering Sea, where Russian companies compelled Unangan hunters to work.',
+    groups: [
+      {heading:'Western and central islands',tone:'blue',places:[
+        {id:'attu',name:'Attu',record:'al-attu-winter-village',section:4,row:null},
+        {id:'atka',name:'Atka and Korovinski',record:'al-korovinski-colonial',section:3,row:null},
+      ]},
+      {heading:'Eastern islands',tone:'green',places:[
+        {id:'anangula',name:'Anangula and Umnak',record:'al-anangula-blades',section:0,row:null},
+        {id:'unalaska',name:'Unalaska and Amaknak',record:'r10v-amaknak-bridge-architecture',section:1,row:null},
+        {id:'sanak',name:'Sanak and Pauloff Harbor',record:'al-pauloff-cod-station',section:5,row:null},
+      ]},
+      {heading:'Pribilof Islands',tone:'rust',places:[
+        {id:'st-paul',name:'St. Paul',record:'al-marunich-1787',section:2,row:null,offset:[-15,-8]},
+        {id:'st-george',name:'St. George',record:'al-garden-cove-1786',section:2,row:null,offset:[15,11]},
+      ]},
+    ],
+    links: [
+      {href:'amaknak-bridge.html',label:'Amaknak Bridge houses ↗'},
+      {href:'unalaska-village.html',label:'Unalaska village and harbor ↗'},
+      {href:'#terrain-maps',label:'Detailed island terrain'},
+      {href:'https://www.apiai.org/departments/cultural-heritage-department/culture-history/history/',label:'Unangax̂ history from APIA ↗'},
+    ],
+  },
 };
 
 export function siteMapOpening(

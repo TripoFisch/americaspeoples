@@ -37,7 +37,7 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 - [x] [Pueblo Bonito](../../../sites/pueblo-bonito.html) · live in v0.43.17
 - [x] [Hovenweep Castle](../../../sites/hovenweep-castle.html) · live in v0.43.19
 - [x] [Maya centers and networks](../../../sites/maya-centers.html) · live in v0.43.20
-- [ ] [Teotihuacan](../../../sites/teotihuacan.html)
+- [x] [Teotihuacan](../../../sites/teotihuacan.html) · live in v0.43.21
 
 ## Remaining guides by region
 
@@ -45,7 +45,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 
 ### Americas
 
-- [ ] [Aleutian Islands: maritime communities, colonial pressures and continuity](../../../sites/aleutian-islands.html)
+- [ ] [Aleutian and Pribilof Islands](../../../sites/aleutian-islands.html)
 - [ ] [Amaknak Bridge](../../../sites/amaknak-bridge.html)
 - [ ] [Arctic Canada: houses, hunting and encounters with the state](../../../sites/canada-arctic.html)
 - [ ] [Atlantic Brazil: mounds, villages and exchange](../../../sites/atlantic-brazil.html)

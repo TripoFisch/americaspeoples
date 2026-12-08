@@ -11848,20 +11848,20 @@
     },
     {
       "id": "aleutian-islands",
-      "title": "Aleutian Islands: maritime communities, colonial pressures and continuity",
-      "intro": "The Aleutian and Pribilof islands hold histories of skilled maritime life, enduring villages and profound colonial disruption. Tools, houses, gardens, churches and working harbours reveal how Unangan communities lived and changed across the centuries before 1934.",
+      "title": "Aleutian and Pribilof Islands",
+      "intro": "Follow Unangan communities from Attu to Sanak and north to the Pribilofs. Stone tools, houses, churches, and harbors trace coastal life and the changes brought by colonial trade through 1934.",
       "sections": [
         {
-          "heading": "Stone-working places at the eastern end of the chain",
+          "heading": "Early stoneworking at Anangula and Amaknak",
           "paragraphs": [
             {
-              "text": "On Anangula, near Umnak Island, early craftworkers struck long blades from prepared stone cores and shaped their edges into cutting, scraping and gouging tools. Flakes preserve the labour of making tools around 9,000 years ago, far more clearly than the wood and bone that rarely survived there. The raw stone came from elsewhere, making the workshop part of a landscape of movement and material knowledge. This early blade site is separate from the younger village remains also visible on Anangula; the two should not become one settlement lasting unchanged for millennia.",
+              "text": "On Anangula, near Umnak Island, people struck long blades from stone cores around 9,000 years ago. The working debris preserves toolmaking in detail. Younger village remains on the island belong to a separate occupation.",
               "sources": [
                 "https://www.nps.gov/places/anangula-site.htm"
               ]
             },
             {
-              "text": "The Quarry Site on Amaknak adds two distinct episodes to the eastern islands’ chronology. Charcoal associated with charred stones and a possible hearth dates to 7730–7580 calibrated years before 1950. Charcoal near the upper cultural limit gives a later range of 6950–6740 calibrated years before 1950. Blades and microblades connect these observations to stone-working traditions. The samples demonstrate activity at different times, not continuous residence through the centuries between them. They also fill part of what once looked like a poorly documented stretch of regional history.",
+              "text": "At Amaknak’s Quarry site, charcoal beside a possible hearth dates to 7730–7580 calibrated years before 1950. Charcoal near the top of the deposits dates to 6950–6740. An older result, 8040–7920, came from a sample the excavators considered unreliable because it may have been soil organics.",
               "sources": [
                 "https://www.alaskaanthropology.org/wp-content/uploads/2015/11/AJA-v71-optimized.pdf"
               ]
@@ -11873,7 +11873,7 @@
           "heading": "Houses, boats and coastal food",
           "paragraphs": [
             {
-              "text": "At Chaluka beside present-day Nikolski, successive houses, discarded tools and food remains accumulated into a substantial village mound. Its roughly four-millennia history belongs to a living community landscape. On Amaknak, excavations at the Bridge site exposed portions of 30–40 partly sunken, stone-lined structures. Some had several rooms. Fireplaces, vents and channels beneath floors show builders organizing warmth and work indoors, while repair and rebuilding altered the houses. The dated charcoal samples come from different contexts, so the broad site chronology cannot be assigned wholesale to every room or wall.",
+              "text": "At Chaluka, beside present-day Nikolski, generations of houses and discarded food remains formed a village mound at least 4,000 years old. At Amaknak Bridge, excavators found partly sunken houses with stone walls, hearths, and channels beneath the floors.",
               "sources": [
                 "https://www.nps.gov/places/chaluka-site.htm",
                 "https://doi.org/10.1353/arc.2012.0004",
@@ -11881,13 +11881,13 @@
               ]
             },
             {
-              "text": "Maritime skills joined these homes to their resources. Unangan hunters used covered skin boats, often called bidarkas, while larger open boats carried people and cargo. Sea-lion skins supplied boat covers, and other parts of the same animals became food, tools and clothing. Fishing could require cooperation: two paddlers could stabilize their boats while hauling a large halibut. Salmon, birds and marine mammals offered different seasonal opportunities. Sharing catches distributed food and the work of processing it, helping households manage the uncertainty of any individual hunting trip.",
+              "text": "Unangan hunters traveled in covered skin boats and used larger open boats to carry people and cargo. Two paddlers could steady their boats to haul a halibut. Sharing catches spread the work of processing food and helped households through lean periods.",
               "sources": [
                 "https://www.apiai.org/departments/cultural-heritage-department/culture-history/history/"
               ]
             },
             {
-              "text": "At the western end of the chain, the Near Islands synthesis places early settlements on Agattu and Shemya by roughly 3,000 years ago. At Aga Cove and Krugloi Point, coastal resources sustained households far from the eastern islands. Fishhooks, cutting tools, harpoon points and woodworking implements changed through the archaeological sequence. These were communities with their own histories, not simply the last stops on one known voyage. Much later, Attu residents still moved between a winter village and summer fishing places, showing how permanent homes and seasonal travel could coexist.",
+              "text": "Across the chain, evidence from Agattu and Shemya places people in the Near Islands by roughly 3,000 years ago. Fishhooks, harpoon points and woodworking tools register changes in how people worked along the western shores.",
               "sources": [
                 "https://home.nps.gov/aleu/learn/historyculture/upload/12-Background-Attu-Prehistory-and-History.pdf"
               ]
@@ -11896,36 +11896,37 @@
           "rows": []
         },
         {
-          "heading": "The fur trade enters through violence and coercion",
+          "heading": "The fur trade and forced labor",
           "paragraphs": [
             {
-              "text": "Russian fur hunters encountered armed resistance at Agattu in 1745 and moved on to Attu. The historical account describes captive-taking and an attack that killed fifteen Unangan men in an effort to seize women. This was an intrusion into inhabited islands with established communities and political relationships. Farther east, Ivan Solov’ev’s expedition reached Sanak in 1771; the island’s history records renewed violence before the Russians departed in 1772. Sea-otter commerce expanded through these encounters, imposing demands on local skills and labour as well as taking animals from coastal waters.",
+              "text": "Unangan people resisted Russian fur hunters at Agattu in 1745. Historical accounts describe captives and killings at Attu. Farther east, Ivan Solov’ev’s expedition reached Sanak in 1771, and violence returned before the expedition left in 1772.",
               "sources": [
                 "https://home.nps.gov/aleu/learn/historyculture/upload/12-Background-Attu-Prehistory-and-History.pdf",
                 "https://www.mdpi.com/2071-1050/5/10/4406"
               ]
             },
             {
-              "text": "The Pribilofs became a different kind of fur-trade workplace. Russian-associated settlements appeared at Garden Cove on St. George in 1786 and near Marunich on St. Paul in 1787. Hunting companies forced Unangan men from Aleutian and Alaska Peninsula communities to travel north for commercial sealing. These voyages served merchants’ demands rather than a freely chosen search for a new home. Sod houses, camps and later settlement consolidation gave the extraction economy a material geography. The forced movements also separated hunters from the households and subsistence work of their home communities.",
+              "text": "Russian fur companies established seasonal camps on St. George in 1786 and St. Paul in 1787. They compelled Unangan hunters from the Aleutians and Alaska Peninsula to travel north to take fur seals. Both islands had year-round Unangan villages by the early 1800s.",
               "sources": [
                 "https://library.oarcloud.noaa.gov/noaa_documents.lib/NOS/ORR/TM_NOS_ORR/TM_NOS-ORR_17/HTML/Pribilof_html/Pages/history_Russian_period.htm",
-                "https://doi.org/10.1007/BF03374356"
+                "https://doi.org/10.1007/BF03374356",
+                "https://www.apiai.org/departments/cultural-heritage-department/culture-history/history/"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Gardens and company-directed settlement changes",
+          "heading": "Gardens and resettlement",
           "paragraphs": [
             {
-              "text": "Korovinski on Atka Island preserves two different village histories. An ancestral settlement ended following a major volcanic disruption, centuries before Russians and Unangan reoccupied the locality around 1820. The later settlement included houses, warehouses and a church serving the Russian-American Company’s western administration. Extensive garden plots survive behind sod walls, with furrows still marking cultivation. Potatoes brought a new food-producing practice into this maritime economy. The excavator suggests the walls helped protect crops from domestic animals; their exact purpose and the productivity of the gardens remain interpretations rather than measured annual totals.",
+              "text": "A volcanic disruption preceded the end of the ancestral settlement at Korovinski on Atka. When Russians and Unangan resettled the site around 1820, they built houses, warehouses, a church and gardens. Furrows survive inside sod walls that may have kept animals away from crops.",
               "sources": [
                 "https://aleutianislandsworkinggroup.wordpress.com/2016/02/15/gardening-in-the-aleutian-islands-during-the-russian-period/"
               ]
             },
             {
-              "text": "Companies also reorganized where people lived. In 1823, the Russian-American Company moved Sanak’s population and hunting group to Belkofski as sea-otter grounds declined; hunters continued returning to Sanak. On St. Paul in 1825, the company shifted the Polovina settlement toward Village Cove, where loading ships was easier. At Attu, a company settlement established at Chichagof Harbor in 1805 developed into the island’s sole permanent winter village by 1830. Later, families leaving Korovinski established present-day Atka around 1870. A move in permanent homes could transform daily life without ending travel or knowledge of older places.",
+              "text": "In 1823 the Russian-American Company moved people from Sanak to Belkofski, though hunters kept returning. The company moved the St. Paul settlement from Polovina toward Village Cove in 1825. Atka families established the present village around 1870 after leaving Korovinski.",
               "sources": [
                 "https://www.mdpi.com/2071-1050/5/10/4406",
                 "https://library.oarcloud.noaa.gov/noaa_documents.lib/NOS/ORR/TM_NOS_ORR/TM_NOS-ORR_17/HTML/Pribilof_html/Pages/history_Russian_period.htm",
@@ -11937,16 +11938,16 @@
           "rows": []
         },
         {
-          "heading": "Church craft, seasonal movement and industrial shores",
+          "heading": "A church, a fishing season and a whaling station",
           "paragraphs": [
             {
-              "text": "At Unalaska, local builders working with Ioann Veniaminov erected the first Church of the Holy Ascension in 1826, after his arrival in 1824. A replacement followed in 1858. The church constructed in 1894–1896 incorporated timbers from both predecessors, connecting generations of labour in one building. Its nave, sanctuary, side chapels and bell tower form a cruciform plan; interior work, especially the Chapel of St. Innocent’s icon screen, preserves Unangan craftsmanship. Missionary teaching and translation belonged within an existing community whose people participated in making the institution’s material world.",
+              "text": "Unalaska’s Church of the Holy Ascension opened in 1826 and was replaced in 1858. Builders reused timbers from both churches in the building completed in the 1890s. Its icon screen in the Chapel of St. Innocent preserves Unangan craftsmanship.",
               "sources": [
                 "https://www.nps.gov/places/church-of-the-holy-ascension.htm"
               ]
             },
             {
-              "text": "Changing commerce continued after Russian rule. A trading post opened on Sanak in 1873, and Akutan’s 1878 post linked settlement growth with trade and cod processing. At Attu in 1909, Jochelson’s expedition accompanied residents from Chichagof Harbor to Sarana Bay for the summer, recording seasonal movement rather than abandonment. Akutan’s industrial whaling station opened in 1912, processing whales for a commercial industry quite different from household food gathering. It remained active at the atlas’s 1934 endpoint. Villages, coastal work and community knowledge continued alongside these new demands, rather than ending when imperial ownership changed.",
+              "text": "At Attu, families moved between their winter village at Chichagof Harbor and fishing places such as Sarana Bay, where Jochelson’s expedition accompanied them in 1909. In Akutan, the commercial whaling station opened in 1912 alongside an economy already shaped by trading and cod fishing.",
               "sources": [
                 "https://www.mdpi.com/2071-1050/5/10/4406",
                 "https://apps-afsc.fisheries.noaa.gov/REFM/Socioeconomics/Projects/communityprofiles/Regional_Aleutian_and_Pribilof_Islands.pdf",
@@ -11958,10 +11959,10 @@
           "rows": []
         },
         {
-          "heading": "Village life at Sandy Dunes and Pauloff Harbor",
+          "heading": "Sanak houses and Pauloff Harbor’s cod fishery",
           "paragraphs": [
             {
-              "text": "Sanak’s Sandy Dunes preserves repeated settlement beside an old pond. Small round or oval houses had hearths along one side. Shell middens protected food remains, and tools made from distant stone connect household life to travel across the island chain. Far later, the shore at Pauloff Harbor held buildings for a commercial cod fishery. Bunkhouses, sheds and stores supported the work of catching, salting and shipping fish. Cobb’s May 1912 photograph records the schooner Sequoia loading salted cod.",
+              "text": "At Sandy Dunes on Sanak, small houses and shell middens trace repeated settlement beside an old pond. Later, bunkhouses, sheds and stores supported the Pauloff Harbor cod fishery. John Cobb’s 1912 photograph shows workers loading salted cod onto the schooner Sequoia.",
               "sources": [
                 "https://www.academia.edu/23813523/Sanak_Island_Alaska_A_Natural_and_Cultural_History",
                 "https://digitalcollections.lib.washington.edu/digital/collection/cobb/id/167/"

@@ -39,7 +39,7 @@ export function teotihuacanOpening():{html:string;rowIds:Map<string,string>} {
             <text x="292" y="227">Avenue of the Dead</text>
             <text x="97" y="373">Ciudadela and Feathered Serpent Temple</text>
             <text x="447" y="381">Sun Pyramid</text>
-            <text x="591" y="176">Moon Plaza and Pyramid</text>
+            <text x="646" y="176" text-anchor="middle">Moon Plaza and Pyramid</text>
             <text x="700" y="70">N ↗</text>
           </g>
         </svg>${markers}

@@ -205,6 +205,10 @@ try {
   const teoMap = page.locator("#place-map .guide-place-terrain");
   assert.ok((await teoMap.boundingBox()).y < 500);
   assert.equal(await teoMap.getByRole("link").count(), 5);
+  assert.ok(await teoMap.locator("svg").evaluate(svg => [...svg.querySelectorAll("text")].every(label => {
+    const box = label.getBBox();
+    return box.x >= 0 && box.x + box.width <= svg.viewBox.baseVal.width;
+  })));
   await teoMap.getByRole("link", { name: "Pyramid of the Moon", exact: true }).click();
   await page.waitForURL(/#moon-pyramid$/);
   assert.match(await page.locator("#moon-pyramid").textContent(), /Seven construction stages/);
@@ -212,6 +216,18 @@ try {
   await page.waitForURL(/#section-0$/);
   assert.match(await page.locator("#section-0").textContent(), /170–310.*140–240.*first-century/);
   assert.equal(await page.getByRole("link", { name: "INAH site plan", exact: false }).count() >= 1,true);
+
+  await page.goto(url + "sites/aleutian-islands.html");
+  const aleutianMap = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await aleutianMap.boundingBox()).y < 500);
+  assert.equal(await aleutianMap.getByRole("link").count(), 7);
+  const west = await aleutianMap.getByRole("link", { name: "Attu", exact: true }).boundingBox();
+  const east = await aleutianMap.getByRole("link", { name: "Sanak and Pauloff Harbor" }).boundingBox();
+  assert.ok(west.x < east.x);
+  await aleutianMap.getByRole("link", { name: "St. George" }).click();
+  await page.waitForURL(/#section-2$/);
+  assert.match(await page.locator("#section-2").textContent(), /1786.*1787/);
+  assert.equal(await page.locator("#place-map").getByRole("link", { name: "Amaknak Bridge houses" }).getAttribute("href"), "amaknak-bridge.html");
 
   await page.goto(url + "sites/chaco.html");
   const chacoRoads = page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Chacoan roads" });
