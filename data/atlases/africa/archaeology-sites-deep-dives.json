@@ -3645,9 +3645,9 @@
       ],
       "category": "places",
       "title": "Lalibela, Gondar & Harar Jugol",
-      "description": "Explore Ethiopia’s medieval highland Christian rock-hewn churches at Lalibela, royal basalt castles at Gondar and the walled Islamic caravan city of Harar Jugol.",
-      "intro": "Following classical Aksum, Ethiopia’s high plateau and eastern escarpment forged distinctive stone-cut sanctuaries, fortified mountain compounds and Red Sea trading Sultanates where Christian Zagwe–Solomonic kingdoms and Muslim Harlaa–Ifat–Harar towns shared terraced agriculture and Indian Ocean luxury links.",
-      "scope": "UNESCO properties 18 (Rock-Hewn Churches of Lalibela), 15 (Aksum) and 1189 (Harar Jugol) combined with Zamani 3D scanning, eastern Ethiopian excavations at Harlaa and Gondar heritage conservation.",
+      "description": "Compare Lalibela’s rock-cut churches, Gondar’s royal enclosure and the distinct histories of Harar and Harlaa.",
+      "intro": "Follow four places across Ethiopia. At Lalibela, look for the cuts that reveal the order of building. At Gondar, distinguish the royal enclosure from the other monuments. In eastern Ethiopia, compare walled Harar with the earlier excavated settlement at Harlaa.",
+      "scope": "Churches, royal buildings and towns from the Aksumite period through the nineteenth century. The regional map locates the sites and the detailed surveys show individual buildings.",
       "map": {
         "bounds": [
           36,
@@ -3655,142 +3655,149 @@
           44.5,
           15.2
         ],
-        "scope": "Connects northern Tigrai plateau centers at Aksum with Lasta highland Lalibela, Lake Tana Gondar and eastern Rift-escarpment Harar and Harlaa.",
+        "scope": "Choose a number to open site evidence. The church, royal enclosure and walled town plans below show the buildings at a closer scale.",
         "points": [
           {
-            "id": "et-lalibela",
-            "label": "Lalibela Rock-Hewn Churches (Lasta)",
-            "coordinates": [
-              39.04,
-              12.03
-            ],
-            "date": "c. 1100–1400 CE",
-            "description": "Eleven monolithic and semi-monolithic churches sculpted downward from volcanic scoria tuff and linked by drainage trenches.",
-            "sources": [
-              "https://whc.unesco.org/en/list/18/",
-              "https://doi.org/10.1080/0067270x.2011.647949",
-              "https://www.zamaniproject.org/site-ethiopia-lalibela-rock-hewn-churches.html"
-            ]
-          },
-          {
             "id": "et-aksum",
-            "label": "Aksum (Early Highland Precedent)",
+            "label": "Aksum",
             "coordinates": [
               38.72,
               14.13
             ],
-            "date": "c. 50–750 CE",
-            "description": "Granite stelae, Aksumite Geʿez inscriptions and early church architecture that shaped Zagwe rock-cut Aksumite-style window motifs.",
+            "date": "First millennium CE",
+            "description": "The stelae and archaeological remains provide earlier highland context.",
             "sources": [
-              "https://whc.unesco.org/en/list/15/",
-              "https://www.metmuseum.org/essays/foundations-of-aksumite-civilization-and-its-christian-legacy-1st-7th-century"
+              "https://whc.unesco.org/en/list/15/"
             ]
           },
           {
             "id": "et-gondar",
-            "label": "Gondar (Fasil Ghebbi)",
+            "label": "Fasil Ghebbi, Gondar",
             "coordinates": [
-              37.47,
-              12.61
+              37.466,
+              12.607
             ],
-            "date": "1636–1855 CE",
-            "description": "Fortified Solomonic imperial citadel combining basalt-lime towers, illuminated church murals and royal bathing pavilions near Lake Tana.",
+            "date": "From the 17th century CE",
+            "description": "The royal compound contains stone palaces, towers and courtyards. The wider heritage property includes monuments beyond its walls.",
             "sources": [
-              "https://doi.org/10.5772/intechopen.88248",
-              "https://doi.org/10.5334/bha-737"
+              "https://whc.unesco.org/en/list/19/",
+              "https://whc.unesco.org/en/list/19/maps/"
+            ]
+          },
+          {
+            "id": "et-lalibela",
+            "label": "Lalibela church precinct",
+            "coordinates": [
+              39.04333,
+              12.0325
+            ],
+            "date": "Medieval, carved in multiple phases",
+            "description": "Eleven churches sit in groups on either side of the Yordanos, with Bete Giyorgis apart. The church plan shows all three groups.",
+            "sources": [
+              "https://whc.unesco.org/en/list/18/",
+              "https://whc.unesco.org/document/192759#page=142",
+              "https://doi.org/10.1017/S0003598X00067132"
+            ]
+          },
+          {
+            "id": "et-harlaa",
+            "label": "Harlaa",
+            "coordinates": [
+              41.91027,
+              9.48617
+            ],
+            "date": "Dated deposits from the 6th to 15th centuries CE",
+            "description": "Excavations traced workshops, houses, cemeteries and a mosque about 40 kilometres northwest of Harar.",
+            "sources": [
+              "https://doi.org/10.15184/aqy.2020.169",
+              "https://doi.org/10.1007/s10437-021-09435-9"
             ]
           },
           {
             "id": "et-harar",
-            "label": "Harar Jugol & Harlaa Entrepôt",
+            "label": "Harar Jugol",
             "coordinates": [
-              42.13,
-              9.31
+              42.138,
+              9.309
             ],
-            "date": "c. 1100–1887 CE",
-            "description": "Walled eastern escarpment Islamic capital housing 82 historic mosques and 102 shrines beside preceding Harlaa glass-bead and agate workshops.",
+            "date": "Walled capital from the 16th century CE",
+            "description": "Historic streets, houses and religious places survive within the Jugol walls. The dates of the earliest mosques remain disputed.",
             "sources": [
               "https://whc.unesco.org/en/list/1189/",
               "https://doi.org/10.1558/jia.39522",
-              "https://doi.org/10.15184/aqy.2020.169",
-              "https://doi.org/10.1007/s10437-021-09435-9"
+              "https://doi.org/10.3406/ethio.2022.1710"
             ]
           }
-        ]
+        ],
+        "heading": "Churches, royal compounds and towns across Ethiopia"
       },
       "sections": [
         {
-          "heading": "Downward basalt-tuff sculpting at Lalibela and castle courts at Gondar",
+          "heading": "Lalibela · how to read a rock-cut church",
           "paragraphs": [
             {
-              "text": "Across the volcanic scoria ridges of Lasta, Zagwe masons carved Biete Ghiorgis, Biete Medhane Alem and interconnected courtyards directly top-down into living red basaltic tuff. Archaeological landscape survey shows these sunken sanctuaries mimicked Aksumite horizontal monkey-head timber framing in solid stone while symbolizing a highland sacred topography fed by engineered rock-cut cisterns.",
+              "text": "Lalibela’s eleven churches are grouped on either side of the Yordanos, with cross-shaped Bete Giyorgis standing apart. The detailed plan shows how the courtyards, passages and drainage link the groups. The churches remain places of Ethiopian Orthodox worship and pilgrimage.",
               "sources": [
                 "https://whc.unesco.org/en/list/18/",
-                "https://doi.org/10.1080/0067270x.2011.647949",
+                "https://whc.unesco.org/document/192759#page=142",
                 "https://www.zamaniproject.org/site-ethiopia-lalibela-rock-hewn-churches.html"
               ]
             },
             {
-              "text": "Centuries later in 1636, Emperor Fasiladas fixed the mobile Solomonic royal camp at Gondar north of Lake Tana. Fasil Ghebbi’s crenellated lime-mortared basalt palaces, Debre Berhan Selassie’s winged-angel ceiling paintings and lakeside stone pools anchored Ethiopian Orthodox scriptoria and highland trade before late-nineteenth-century Addis Ababa rose further south.",
-              "sources": [
-                "https://doi.org/10.5772/intechopen.88248",
-                "https://doi.org/10.5334/bha-737",
-                "https://doi.org/10.1007/s44282-026-00441-3"
-              ]
-            }
-          ],
-          "columns": [
-            "Highland–Escarpment Center",
-            "Era",
-            "Architectural & Exchange Evidence"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Lalibela & Lasta Sanctuaries",
-                "c. 1100–1400 CE",
-                "Subterranean monolithic scoria churches, Jordan trench & Aksumite-style relief windows"
-              ],
+              "text": "Tradition associates the churches with King Lalibela around the turn of the thirteenth century. Archaeologists traced earlier and later cuts through doorways, trenches and rock faces. The cuts show a sequence of alterations, although they are harder to date precisely. UNESCO notes that Bete Gabriel-Rufael and Bete Mercoreos may have had earlier uses.",
               "sources": [
                 "https://whc.unesco.org/en/list/18/",
-                "https://doi.org/10.1080/0067270x.2011.647949"
-              ]
-            },
-            {
-              "cells": [
-                "Harlaa, Ifat & Harar Jugol",
-                "c. 1100–1887 CE",
-                "Bead–jewelry workshops, Egyptian–Yemeni–Chinese imports, five Jugol gates & 82 mosques"
-              ],
-              "sources": [
-                "https://whc.unesco.org/en/list/1189/",
-                "https://doi.org/10.15184/aqy.2020.169",
-                "https://doi.org/10.1558/jia.39522"
-              ]
-            },
-            {
-              "cells": [
-                "Gondar (Fasil Ghebbi)",
-                "1636–1855 CE",
-                "Walled basalt-and-lime imperial towers, churches & Lake Tana Solomonic highland patronage"
-              ],
-              "sources": [
-                "https://doi.org/10.5772/intechopen.88248",
-                "https://doi.org/10.1007/s44282-026-00441-3"
+                "https://doi.org/10.1017/S0003598X00067132"
               ]
             }
           ]
         },
         {
-          "heading": "Harar Jugol, Harlaa and Horn of Africa caravan syntheses",
+          "heading": "Gondar · the royal enclosure and its neighbors",
           "paragraphs": [
             {
-              "text": "To the east, overlooking the Rift escarpment toward Berbera and Zeila, excavations at twelfth–fourteenth-century Harlaa reveal Red Sea cowries, Cairene glass, Chinese celadon and carnelian-working workshops preceding nearby Harar Jugol. Surrounded by sixteenth-century jugol defense walls pierced by five named gates, Harar’s distinctive terraced ge-gar townhouses, mosques and Arabic–Adari manuscripts sustained a vibrant eastern Horn Islamic scholarly center interacting continuously with Oromo, Somali, Argobba and highland Solomonic neighbors.",
+              "text": "Fasilides established his royal seat at Gondar in the seventeenth century. Successive rulers added palaces and other buildings to the walled compound. The Bath of Fasilides and Debre Berhan Selassie church lie outside the enclosure and have their own places in the heritage property.",
+              "sources": [
+                "https://whc.unesco.org/en/list/19/",
+                "https://whc.unesco.org/en/list/19/maps/"
+              ]
+            },
+            {
+              "text": "The palace walls have a history of repair. A conservation study examined the original lime mortar and damage associated with later work, helping explain differences in the surfaces visible today.",
+              "sources": [
+                "https://doi.org/10.5772/intechopen.88248"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Harar Jugol · the walls and the mosques",
+          "paragraphs": [
+            {
+              "text": "The sixteenth-century Jugol walls enclose narrow streets, courtyards, mosques and shrines. The houses are a prominent part of the historic town, including traditional Harari houses and later building types.",
+              "sources": [
+                "https://whc.unesco.org/en/list/1189/",
+                "https://whc.unesco.org/en/list/1189/maps/"
+              ]
+            },
+            {
+              "text": "UNESCO’s property description assigns some mosques to the tenth century. Insoll and Zekaria found that the mosques they examined dated after the late fifteenth century. Documentary research places Harar’s rise as a capital in the early sixteenth century. The excavated sample settles the dates of some buildings while leaving earlier settlement open.",
               "sources": [
                 "https://whc.unesco.org/en/list/1189/",
                 "https://doi.org/10.1558/jia.39522",
+                "https://doi.org/10.3406/ethio.2022.1710"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Harlaa · a separate trading settlement",
+          "paragraphs": [
+            {
+              "text": "Dated deposits at Harlaa span the sixth to the fifteenth century. A mosque, burials and inscriptions attest to a Muslim community by the mid-twelfth century. Workshops contain evidence of bead and shell working, and imported objects show ties beyond Ethiopia. The excavation plan locates the workshops and places of worship separately.",
+              "sources": [
                 "https://doi.org/10.15184/aqy.2020.169",
-                "https://doi.org/10.1163/15685209-12341593"
+                "https://doi.org/10.1007/s10437-021-09435-9"
               ]
             }
           ]
@@ -3798,56 +3805,60 @@
       ],
       "sources": [
         {
-          "title": "Finneran (2012) · Lalibela in its landscape: archaeological survey at Lalibela, Lasta, Ethiopia, April to May 2009 (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2011.647949"
-        },
-        {
-          "title": "Shumuye et al. (2019) · Durability Issue for the Emperor Fasiladas Royal Palace in Gondar (Ethiopia) (IntechOpen eBooks)",
-          "url": "https://doi.org/10.5772/intechopen.88248"
-        },
-        {
-          "title": "Birru (2025) · Archaeology in the Central Highlands of Ethiopia: Research Trends and Prospects (Bulletin of the History of Archaeology)",
-          "url": "https://doi.org/10.5334/bha-737"
-        },
-        {
-          "title": "Insoll et al. (2019) · The Mosques of Harar: An Archaeological and Historical Study (Journal of Islamic Archaeology)",
-          "url": "https://doi.org/10.1558/jia.39522"
-        },
-        {
-          "title": "Insoll et al. (2021) · Material cosmopolitanism: the entrepot of Harlaa as an Islamic gateway to eastern Ethiopia (Antiquity)",
-          "url": "https://doi.org/10.15184/aqy.2020.169"
-        },
-        {
-          "title": "Tait et al. (2021) · Local Ceramics from the Islamic Trade Center of Harlaa, Eastern Ethiopia: Markers of Chronology and Contacts (African Archaeological Review)",
-          "url": "https://doi.org/10.1007/s10437-021-09435-9"
-        },
-        {
-          "title": "Addawe et al. (2026) · Conflict between the Ifat Sultanate and the Solomonic state over trade and power in the medieval Horn of Africa (Discover Global Society)",
-          "url": "https://doi.org/10.1007/s44282-026-00441-3"
-        },
-        {
-          "title": "Insoll (2023) · Archaeological Perspectives on Contacts between Cairo and Eastern Ethiopia in the 12th to 15th Centuries (Journal of the Economic and Social History of the Orient)",
-          "url": "https://doi.org/10.1163/15685209-12341593"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Rock-Hewn Churches, Lalibela (18)",
+          "title": "UNESCO dossier, the eleven churches of Lalibela",
           "url": "https://whc.unesco.org/en/list/18/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Harar Jugol, the Fortified Historic Town (1189)",
-          "url": "https://whc.unesco.org/en/list/1189/"
+          "title": "Ethiopian heritage authorities, Lalibela topographic church plan",
+          "url": "https://whc.unesco.org/document/192759#page=142"
         },
         {
-          "title": "UNESCO World Heritage Centre — Aksum (15)",
-          "url": "https://whc.unesco.org/en/list/15/"
+          "title": "Fauvelle-Aymar, Derat and colleagues, rock-cut stratigraphy of Lalibela",
+          "url": "https://doi.org/10.1017/S0003598X00067132"
         },
         {
-          "title": "Zamani Project (UCT) — Lalibela Rock-Hewn Churches 3D/GIS survey",
+          "title": "Zamani Project, Lalibela’s churches in 3D",
           "url": "https://www.zamaniproject.org/site-ethiopia-lalibela-rock-hewn-churches.html"
         },
         {
-          "title": "Metropolitan Museum of Art — Foundations of Aksumite Civilization",
-          "url": "https://www.metmuseum.org/essays/foundations-of-aksumite-civilization-and-its-christian-legacy-1st-7th-century"
+          "title": "UNESCO dossier, Fasil Ghebbi and the Gondar monuments",
+          "url": "https://whc.unesco.org/en/list/19/"
+        },
+        {
+          "title": "UNESCO maps of the Gondar property",
+          "url": "https://whc.unesco.org/en/list/19/maps/"
+        },
+        {
+          "title": "Shumuye and colleagues, materials and conservation of Fasilides’ palace",
+          "url": "https://doi.org/10.5772/intechopen.88248"
+        },
+        {
+          "title": "UNESCO dossier, Harar Jugol’s walls and houses",
+          "url": "https://whc.unesco.org/en/list/1189/"
+        },
+        {
+          "title": "UNESCO maps of Harar Jugol",
+          "url": "https://whc.unesco.org/en/list/1189/maps/"
+        },
+        {
+          "title": "Insoll and Zekaria, archaeological study of Harar’s mosques",
+          "url": "https://doi.org/10.1558/jia.39522"
+        },
+        {
+          "title": "Harar’s emergence and fortification in the documentary record",
+          "url": "https://doi.org/10.3406/ethio.2022.1710"
+        },
+        {
+          "title": "Insoll and colleagues, Harlaa’s excavations and trade",
+          "url": "https://doi.org/10.15184/aqy.2020.169"
+        },
+        {
+          "title": "Tait and colleagues, Harlaa chronology, location and ceramics",
+          "url": "https://doi.org/10.1007/s10437-021-09435-9"
+        },
+        {
+          "title": "UNESCO dossier, Aksum’s stelae and archaeological sites",
+          "url": "https://whc.unesco.org/en/list/15/"
         }
       ],
       "relatedGuideIds": [
@@ -3858,15 +3869,26 @@
       ],
       "referenceMaps": [
         {
-          "title": "Official Site Dossier & Maps · Lalibela, Gondar & Harar Jugol",
-          "url": "https://whc.unesco.org/en/list/18/",
-          "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Lalibela, Gondar & Harar Jugol."
+          "title": "Lalibela’s eleven churches",
+          "url": "https://whc.unesco.org/document/192759#page=142",
+          "description": "Find the individual churches, lanes and contours on the Ethiopian heritage plan."
+        },
+        {
+          "title": "Gondar’s royal and religious monuments",
+          "url": "https://whc.unesco.org/en/list/19/maps/",
+          "description": "Locate the enclosure and the associated monuments outside it."
+        },
+        {
+          "title": "Harar Jugol’s walled town",
+          "url": "https://whc.unesco.org/en/list/1189/maps/",
+          "description": "Open the site map for the historic boundary and its surroundings."
+        },
+        {
+          "title": "Harlaa’s excavated areas",
+          "url": "https://doi.org/10.15184/aqy.2020.169",
+          "description": "Figure 2 locates the mosque, workshops, cemeteries and other excavation areas."
         }
-      ],
-      "sectionAliases": {
-        "reading-2": "reading-0",
-        "reading-3": "area-map"
-      }
+      ]
     },
     {
       "id": "world-carthage-leptis-north-africa",

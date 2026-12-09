@@ -3957,6 +3957,42 @@
       "imageUrl": "https://cdn.elifesciences.org/articles/19568/elife-19568-fig7-v1.jpg",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gondar-fasil-ghebbi",
+      "guideIds": [
+        "world-lalibela-harar-ethiopia"
+      ],
+      "file": "gondar-fasil-ghebbi.jpg",
+      "width": 1511,
+      "height": 662,
+      "sha256": "a3c7a2c12ed817574085ba2be7b35a0b0e8166491712799b60ac08fe80857e7a",
+      "title": "Palace at Fasil Ghebbi, Gondar",
+      "alt": "Stone palace with rounded towers and a crenellated roof in the royal enclosure at Gondar.",
+      "caption": "The palace of Fasilides within the walled royal enclosure. Other monuments in the Gondar heritage property stand beyond the walls.",
+      "credit": "Hgetnet / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FasilGibi.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/FasilGibi.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "harar-dukes-gate",
+      "guideIds": [
+        "world-lalibela-harar-ethiopia"
+      ],
+      "file": "harar-dukes-gate.jpg",
+      "width": 1600,
+      "height": 758,
+      "sha256": "31b91d65095d9187804cf44760f1cf111dc685c83df963e29ba4f0b9d931a3dd",
+      "title": "Duke’s Gate, Harar Jugol",
+      "alt": "Night photograph of the illuminated Duke’s Gate in Harar.",
+      "caption": "One of the entrances to the walled town. The name commemorates Ras Makonen. Photograph resized.",
+      "credit": "Elias Tesfaye (Shagiz Adonay) / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harar_Gate.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Harar_Gate.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ]
 }
