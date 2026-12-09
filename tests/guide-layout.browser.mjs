@@ -720,6 +720,13 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-indian-ocean-monsoon.html");
+  const winds=page.locator(".world-guide-opening .world-media-plan").getByRole("link");
+  assert.equal(await winds.count(),2);
+  await winds.nth(1).click();
+  await page.waitForURL(/#reading-1$/);
+  assert.match(await page.locator("#reading-1").textContent(),/southwesterly winds/);
+  assert.equal(await page.locator("#area-map svg a").count(),11);
   await page.goto(url + "sites/world-ibn-battuta.html");
   const rihlaPlaces=page.locator("#area-map svg a");
   assert.equal(await rihlaPlaces.count(),14);

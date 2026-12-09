@@ -190,6 +190,7 @@ const featureMediaIds:Partial<Record<string,string>>={
  'world-hadar-oldowan':'hadar-makaamitalu-geology',
  'world-laetoli':'laetoli-field-map',
  'world-shungura':'omo-79-stratigraphy',
+ 'world-indian-ocean-monsoon':'maury-monsoon-chart',
  'world-roman-cities':'pont-du-gard-aqueduct',
  'world-roman-transformations':'theodosian-walls-constantinople',
 };
@@ -224,6 +225,9 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
     {href:'#reading-0',label:'Hill Complex',x:42,y:46},
     {href:'#reading-1',label:'Great Enclosure',x:46,y:64},
     {href:'#reading-2',label:'Valley Enclosures',x:55,y:55},
+  ]:guide.id==='world-indian-ocean-monsoon'?[
+    {href:'#reading-0',label:'February winds',x:24,y:59},
+    {href:'#reading-1',label:'August winds',x:72,y:59},
   ]:guide.id==='world-shungura'?[
     {href:'#reading-0',label:'Dating the ash layers',x:14,y:43},
     {href:'#reading-1',label:'The A43 artifact layer',x:79,y:84},

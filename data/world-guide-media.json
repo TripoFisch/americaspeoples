@@ -4155,6 +4155,42 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_%28cropped%29.jpg",
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "maury-monsoon-chart",
+      "guideIds": [
+        "world-indian-ocean-monsoon"
+      ],
+      "file": "maury-monsoon-chart-1859.jpg",
+      "width": 2000,
+      "height": 955,
+      "sha256": "ebaf378586212f5ffffc4cba45099272a16f166c796d16e7d88433c758d99b30",
+      "title": "February and August monsoon winds",
+      "alt": "An 1859 chart of the Indian Ocean, with February arrows on the left, August on the right and a table of winds above.",
+      "caption": "Matthew Fontaine Maury’s 1859 chart compares February with August. Choose a number to read how the winds relate to sailing in the northern Indian Ocean.",
+      "credit": "Matthew Fontaine Maury / Library of Congress Geography and Map Division",
+      "sourceUrl": "https://www.loc.gov/resource/g9181c.ct009510/",
+      "imageUrl": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd9:g9181:g9181c:ct009510/full/2000,/0/default.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "belitung-changsha-bowls",
+      "guideIds": [
+        "world-indian-ocean-monsoon"
+      ],
+      "file": "belitung-changsha-bowls.jpg",
+      "width": 1600,
+      "height": 1071,
+      "sha256": "336582edb7db20b3c319e34062d6f8f0b05e26fdbd3dd54fdcdf295f589da130",
+      "title": "Changsha bowls from the Belitung cargo",
+      "alt": "Glazed ceramic bowls recovered from the Belitung wreck, in a museum display.",
+      "caption": "Changsha ceramics recovered from the Belitung wreck. One bowl in the cargo bears a date equivalent to 826 CE. Photograph resized.",
+      "credit": "Jacklee / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Changsha_bowls_from_the_Belitung_shipwreck,_ArtScience_Museum,_Singapore_-_20110618-02.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Changsha_bowls_from_the_Belitung_shipwreck%2C_ArtScience_Museum%2C_Singapore_-_20110618-02.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     }
   ]
 }

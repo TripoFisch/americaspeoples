@@ -371,9 +371,9 @@
       ],
       "category": "subjects",
       "title": "Indian Ocean Monsoon Trade Before European Sails",
-      "description": "How predictable seasonal wind reversals bound Red Sea Roman harbors, Swahili stone towns, Malabar pepper ports, Srivijaya, and Fujian shipyards for 1,600 years.",
-      "intro": "Unlike Atlantic navigation across steady trade winds, the Indian Ocean reverses direction twice every year: Northeast winds drive dhows southward from Arabia toward East Africa and western India in winter, while fierce Southwest monsoons sweep cargoes homeward each summer.",
-      "scope": "Covers maritime archaeology, plant translocations, port custom laws, and shipwreck assemblages from c. 100 BCE to 1500 CE.",
+      "description": "Compare the seasonal winds and follow pepper, ceramics and crops through Indian Ocean ports and shipwrecks.",
+      "intro": "Across the northern Indian Ocean, travellers timed crossings to seasonal changes in the wind. The opening chart compares February and August. The site map below follows archaeological evidence across multiple centuries, from a jar of pepper at Berenike to cargo aboard the Belitung wreck.",
+      "scope": "Selected ports, islands and a shipwreck from the late first millennium BCE through about 1500 CE. The nineteenth-century wind chart illustrates seasonal wind patterns.",
       "map": {
         "bounds": [
           28,
@@ -381,121 +381,225 @@
           128,
           38
         ],
-        "scope": "Major Red Sea, Gulf, Swahili, South Indian, Strait of Malacca, and South China Sea monsoon holding ports.",
+        "scope": "Choose a port or wreck to read what was found there. The places belonged to different centuries and networks.",
         "points": [
           {
             "id": "g-iom-berenike",
             "label": "Berenike, Red Sea Egypt",
             "coordinates": [
-              35.47,
+              35.48,
               23.91
             ],
-            "date": "100 BCE–500 CE",
-            "description": "Desert Roman port yielding 7.55 kg Indian pepper, Tamil-Brahmi inscriptions, and teak wood.",
+            "date": "Hellenistic and Roman port",
+            "description": "An Indian-made jar held more than seven kilograms of black pepper.",
             "sources": [
-              "https://doi.org/10.1007/s10814-014-9075-7",
-              "https://doi.org/10.1146/annurev-anthro-101819-110124"
+              "https://escholarship.org/content/qt6jp428dr/qt6jp428dr.pdf#page=96",
+              "https://doi.org/10.1007/s10814-014-9075-7"
             ]
           },
           {
-            "id": "g-iom-pattanam",
-            "label": "Muziris / Pattanam, Kerala",
+            "id": "g-iom-adulis",
+            "label": "Adulis, Eritrea",
             "coordinates": [
-              76.21,
-              10.16
+              39.66,
+              15.26
             ],
-            "date": "100 BCE–400 CE",
-            "description": "Malabar estuarine pepper hub yielding Mediterranean glass, amphorae, and wooden canoes.",
+            "date": "First to early seventh centuries CE in the excavated sequence",
+            "description": "Red Sea port linked with Aksum and tracked through ceramics and buildings.",
             "sources": [
-              "https://doi.org/10.1007/s10814-014-9075-7",
-              "https://doi.org/10.1017/s1740022823000153"
+              "https://doi.org/10.3213/2191-5784-10253"
+            ]
+          },
+          {
+            "id": "g-iom-qana",
+            "label": "Qana, Yemen",
+            "coordinates": [
+              48.35,
+              14
+            ],
+            "date": "First millennium CE",
+            "description": "Port in southern Arabia with imports linking it to regions across the Arabian Sea.",
+            "sources": [
+              "https://academic.oup.com/edited-volume/43506/chapter/364132532",
+              "https://doi.org/10.1007/s10814-014-9075-7"
+            ]
+          },
+          {
+            "id": "g-iom-socotra",
+            "label": "Socotra, Hoq cave research area",
+            "coordinates": [
+              54.15,
+              12.57
+            ],
+            "date": "First millennium CE",
+            "description": "Inscriptions in the cave record visits by travellers from several regions.",
+            "sources": [
+              "https://doi.org/10.1007/s10814-014-9075-7"
+            ]
+          },
+          {
+            "id": "g-iom-shanga",
+            "label": "Shanga, Pate Island",
+            "coordinates": [
+              41.0675,
+              -2.1332
+            ],
+            "date": "Late first millennium CE onward",
+            "description": "An early Swahili town with locally made and imported ceramics.",
+            "sources": [
+              "https://doi.org/10.1007/s10814-025-09218-9"
             ]
           },
           {
             "id": "g-iom-kilwa",
-            "label": "Kilwa & Lamu, Swahili Coast",
+            "label": "Kilwa Kisiwani",
             "coordinates": [
-              39.51,
-              -8.96
+              39.5228,
+              -8.958
             ],
-            "date": "750–1500 CE",
-            "description": "Coral-rag stone towns exchanging Zimbabwe gold and ivory for Persian Gulf and Chinese wares.",
+            "date": "Medieval expansion",
+            "description": "Kilwa’s buildings and port supported trade along the coast and across the Indian Ocean.",
             "sources": [
-              "https://doi.org/10.1080/03057070.2017.1345266",
-              "https://whc.unesco.org/en/list/144"
+              "https://whc.unesco.org/en/list/144/"
+            ]
+          },
+          {
+            "id": "g-iom-comoros",
+            "label": "Comoros archaeological survey area",
+            "coordinates": [
+              43.32,
+              -11.78
+            ],
+            "date": "First millennium CE crop evidence",
+            "description": "Charred grains from island settlements include Asian crops. The marker is regional.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.1522714113"
+            ]
+          },
+          {
+            "id": "g-iom-pattanam",
+            "label": "Pattanam, Kerala",
+            "coordinates": [
+              76.2,
+              10.16
+            ],
+            "date": "From the late centuries BCE",
+            "description": "The finds include imported pottery and waterfront remains. Identification with the ancient port of Muziris remains a proposal.",
+            "sources": [
+              "https://www.keralatourism.org/muziris/historical-sites/pattanam",
+              "https://doi.org/10.1017/s1740022823000153"
             ]
           },
           {
             "id": "g-iom-melaka",
-            "label": "Palembang & Melaka Straits",
+            "label": "Melaka",
             "coordinates": [
               102.25,
               2.19
             ],
-            "date": "670–1511 CE",
-            "description": "Monsoon hinge where opposing wind regimes obliged cargo transshipment.",
+            "date": "Major trading port by the fifteenth century",
+            "description": "The city stands by a narrow maritime passage between the Indian Ocean and the South China Sea.",
             "sources": [
-              "https://doi.org/10.5334/aa.118",
-              "https://whc.unesco.org/en/list/1223"
+              "https://whc.unesco.org/en/list/1223/"
+            ]
+          },
+          {
+            "id": "g-iom-belitung",
+            "label": "Belitung wreck, off the island",
+            "coordinates": [
+              107.52,
+              -2.68
+            ],
+            "date": "Early ninth century, after a bowl dated 826 CE",
+            "description": "Sewn hull and cargo including many Chinese ceramics. The point locates the island area.",
+            "sources": [
+              "https://asia-archive.si.edu/wp-content/uploads/2017/10/03WilsonFlecker.pdf",
+              "https://asia.si.edu/wp-content/uploads/2023/06/shipwrecked-02-guy.pdf"
             ]
           },
           {
             "id": "g-iom-quanzhou",
-            "label": "Quanzhou (Zaytun), Fujian",
+            "label": "Quanzhou, Fujian",
             "coordinates": [
-              118.59,
+              118.58,
               24.91
             ],
-            "date": "960–1450 CE",
-            "description": "Excavated multi-bulkhead spice freighters and multi-lingual port inscriptions.",
+            "date": "Song and Yuan periods",
+            "description": "Port sites, bridges, kilns and other remains document links between the harbor and its producers.",
             "sources": [
-              "https://doi.org/10.5334/aa.118"
+              "https://whc.unesco.org/en/list/1561/"
             ]
           }
-        ]
+        ],
+        "heading": "Ports, islands and cargo finds in the Indian Ocean"
       },
       "sections": [
         {
-          "heading": "Sewn planks, teak hulls, and botanical travelers",
+          "heading": "February · winds from the northeast",
           "paragraphs": [
             {
-              "text": "Excavations at Berenike in Egypt and Qana in southern Arabia uncover coconut coir cordage, Indian cotton sailcloth fragments, and peppercorns traveling westward alongside African frankincense, Ethiopian ivory, and Mediterranean coinage.",
+              "text": "During the northern winter, northeasterly winds in parts of the Arabian Sea favored sailing from South Asia towards Arabia and along some routes to East Africa. The left side of Maury’s chart illustrates February. Coastal winds and currents changed the picture close to shore.",
               "sources": [
-                "https://doi.org/10.1007/s10814-014-9075-7",
-                "https://doi.org/10.1146/annurev-anthro-101819-110124"
+                "https://www.loc.gov/resource/g9181c.ct009510/",
+                "https://guides.loc.gov/africa-in-the-indian-ocean-world",
+                "https://academic.oup.com/edited-volume/43506/chapter/364132532"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "August · winds from the southwest",
+          "paragraphs": [
+            {
+              "text": "During the northern summer, southwesterly winds favored some crossings toward India. The right side of the chart illustrates August. The seasonal change could keep merchants waiting in a port for weeks or months. Local directions elsewhere in the ocean varied with the coastline and season.",
+              "sources": [
+                "https://www.loc.gov/resource/g9181c.ct009510/",
+                "https://guides.loc.gov/africa-in-the-indian-ocean-world",
+                "https://academic.oup.com/edited-volume/43506/chapter/364132532"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pepper, pottery and crops in the west",
+          "paragraphs": [
+            {
+              "text": "An excavated jar at Berenike held just over seven kilograms of black pepper. At Pattanam, excavators found imported pots and waterfront remains. They proposed that it could be Muziris, the port named in ancient accounts. A jar or fragment can show an exchange without identifying every stop along its route.",
+              "sources": [
+                "https://escholarship.org/content/qt6jp428dr/qt6jp428dr.pdf#page=96",
+                "https://www.keralatourism.org/muziris/historical-sites/pattanam",
+                "https://doi.org/10.1017/s1740022823000153"
               ]
             },
             {
-              "text": "Across centuries, sailors also carried living crops—bananas, taro, Asian rice, sorghum, pearl millet, mung bean—reshaping East African, Comorian, and Malagasy farming landscapes.",
+              "text": "At sites in the Comoros and Madagascar, excavated grains include rice and other Asian crops. The crop pattern differs from that on the East African mainland. The study uses those differences to distinguish histories of introduction and settlement.",
               "sources": [
-                "https://doi.org/10.1080/03057070.2017.1345266",
-                "https://doi.org/10.1146/annurev-anthro-101819-110124"
+                "https://doi.org/10.1073/pnas.1522714113"
               ]
             }
           ]
         },
         {
-          "heading": "Segmented voyages across three monsoon seas",
+          "heading": "A sewn ship and Tang ceramics",
           "paragraphs": [
             {
-              "text": "Rather than single vessels sailing door-to-door from Suez to Canton, most exchange operated across linked arenas meeting at Gujarat, Malabar, Srivijaya/Palembang, and Melaka—ports governed by written admiralty codes balancing polyglot guilds.",
+              "text": "The Belitung wreck carried thousands of ceramics from China. An inscription on one Changsha bowl gives a date equivalent to 826 CE. The hull used sewn planks. Both the cargo and construction provide evidence for long-distance exchange, while the entire itinerary remains unknown.",
               "sources": [
-                "https://doi.org/10.5334/aa.118",
-                "https://doi.org/10.1017/s1740022823000153",
-                "https://whc.unesco.org/en/list/1223"
+                "https://asia-archive.si.edu/wp-content/uploads/2017/10/03WilsonFlecker.pdf",
+                "https://asia.si.edu/wp-content/uploads/2023/06/shipwrecked-02-guy.pdf"
               ]
             }
           ]
         },
         {
-          "heading": "Coastal cities between interior kingdoms and ocean winds",
+          "heading": "From ports into their hinterlands",
           "paragraphs": [
             {
-              "text": "Harbors like Adulis, Kilwa, Kozhikode, and Quanzhou functioned as specialized ecological hinges rather than isolated islands: highland Aksumite ivory, Great Zimbabwe gold, Cardamom Hill pepper, and Jingdezhen porcelain converged at coastal wharves timed to biannual sailings.",
+              "text": "Adulis was tied to Aksum in the Red Sea. Kilwa grew within a network of Swahili towns. Farther east, structures at Quanzhou link its waterfront to bridges and inland producers. These sites illustrate how the ocean routes met very different local economies.",
               "sources": [
-                "https://doi.org/10.1007/s10814-014-9075-7",
-                "https://doi.org/10.1017/s1740022823000153",
-                "https://whc.unesco.org/en/list/144"
+                "https://doi.org/10.3213/2191-5784-10253",
+                "https://whc.unesco.org/en/list/144/",
+                "https://whc.unesco.org/en/list/1561/"
               ]
             }
           ]
@@ -503,37 +607,86 @@
       ],
       "sources": [
         {
-          "title": "Boivin et al. (2014) · Archaeology of Trade in the Western Indian Ocean (J. Arch. Res.)",
+          "title": "Library of Congress, Maury’s Monsoon and Trade Wind Chart (1859)",
+          "url": "https://www.loc.gov/resource/g9181c.ct009510/"
+        },
+        {
+          "title": "Library of Congress, Africa in the Indian Ocean world",
+          "url": "https://guides.loc.gov/africa-in-the-indian-ocean-world"
+        },
+        {
+          "title": "Seland, archaeological evidence for Indian Ocean engagement in the Red Sea",
+          "url": "https://academic.oup.com/edited-volume/43506/chapter/364132532"
+        },
+        {
+          "title": "Sidebotham and Wendrich, original Berenike report on the pepper jar",
+          "url": "https://escholarship.org/content/qt6jp428dr/qt6jp428dr.pdf#page=96"
+        },
+        {
+          "title": "Zazzaro and colleagues, the chronology of Adulis",
+          "url": "https://doi.org/10.3213/2191-5784-10253"
+        },
+        {
+          "title": "Boivin and colleagues, archaeology of western Indian Ocean trade",
           "url": "https://doi.org/10.1007/s10814-014-9075-7"
         },
         {
-          "title": "Recent Developments in Ancient Indian Ocean Archaeology (Annu. Rev. Anthropol., 2023)",
-          "url": "https://doi.org/10.1146/annurev-anthro-101819-110124"
+          "title": "Kerala Council of Historical Research, Pattanam excavation",
+          "url": "https://www.keralatourism.org/muziris/historical-sites/pattanam"
         },
         {
-          "title": "Tripati (2017) · Seafaring Archaeology of East India and SE Asia",
-          "url": "https://doi.org/10.5334/aa.118"
+          "title": "UNESCO, Kilwa and Songo Mnara",
+          "url": "https://whc.unesco.org/en/list/144/"
         },
         {
-          "title": "Indian merchants abroad in the early 1st millennium CE (J. Global History, 2023)",
+          "title": "Alders, Swahili townlands and trade",
+          "url": "https://doi.org/10.1007/s10814-025-09218-9"
+        },
+        {
+          "title": "Crowther and colleagues, excavated crops in eastern Africa and the islands",
+          "url": "https://doi.org/10.1073/pnas.1522714113"
+        },
+        {
+          "title": "Smithsonian, dating the Belitung wreck",
+          "url": "https://asia-archive.si.edu/wp-content/uploads/2017/10/03WilsonFlecker.pdf"
+        },
+        {
+          "title": "John Guy, ceramics and their origins aboard the Belitung wreck",
+          "url": "https://asia.si.edu/wp-content/uploads/2023/06/shipwrecked-02-guy.pdf"
+        },
+        {
+          "title": "UNESCO, Melaka and the Straits of Malacca",
+          "url": "https://whc.unesco.org/en/list/1223/"
+        },
+        {
+          "title": "UNESCO, Song–Yuan Quanzhou and its archaeological sites",
+          "url": "https://whc.unesco.org/en/list/1561/"
+        },
+        {
+          "title": "Trade and merchants in the early first millennium CE",
           "url": "https://doi.org/10.1017/s1740022823000153"
-        },
-        {
-          "title": "UNESCO · Melaka and George Town (List 1223)",
-          "url": "https://whc.unesco.org/en/list/1223"
-        },
-        {
-          "title": "doi.org/10.1080/03057070.2017.1345266",
-          "url": "https://doi.org/10.1080/03057070.2017.1345266"
-        },
-        {
-          "title": "whc.unesco.org/en/list/144",
-          "url": "https://whc.unesco.org/en/list/144"
         }
       ],
       "relatedGuideIds": [
         "world-swahili-coast-world",
         "world-austronesian-languages"
+      ],
+      "referenceMaps": [
+        {
+          "title": "February and August wind chart",
+          "url": "https://www.loc.gov/resource/g9181c.ct009510/",
+          "description": "Open the Library of Congress scan to zoom into individual wind arrows and the marginal text."
+        },
+        {
+          "title": "Archaeological maps of Song–Yuan Quanzhou",
+          "url": "https://whc.unesco.org/en/list/1561/maps/",
+          "description": "Locate harbor infrastructure and manufacturing districts in the heritage dossier."
+        },
+        {
+          "title": "Berenike excavation drawings and photographs",
+          "url": "https://escholarship.org/content/qt6jp428dr/qt6jp428dr.pdf#page=96",
+          "description": "The field report shows the storage jars and explains their context."
+        }
       ]
     },
     {

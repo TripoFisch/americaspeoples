@@ -162,7 +162,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Early Art & First Settlements of Africa and the Middle East (to 100 BCE)](../../../sites/world-africa-middle-east-art-habitations.html)
 - [x] [Egyptian writing, from hieroglyphs to household letters](../../../sites/world-egyptian-writing.html)
 - [x] [Ibn Battuta’s Twenty-Nine Years Across the Afro-Eurasian World](../../../sites/world-ibn-battuta.html)
-- [ ] [Indian Ocean Monsoon Trade Before European Sails](../../../sites/world-indian-ocean-monsoon.html)
+- [x] [Indian Ocean Monsoon Trade Before European Sails](../../../sites/world-indian-ocean-monsoon.html)
 - [ ] [Lucy and her world](../../../sites/world-lucy.html)
 - [x] [Ten early traces of hominin activity](../../../sites/world-earliest-activity.html)
 - [ ] [The Bantu Expansion Across Sub-Saharan Africa](../../../sites/world-bantu-dispersal.html)

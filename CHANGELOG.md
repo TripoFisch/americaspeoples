@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.133 — December 8, 2026
+
+Adds an interactive February and August wind chart, a map of separate ports and the Belitung wreck, and cargo photographs.
+
 ## 0.43.132 — December 8, 2026
 
 Maps fourteen places in the Rihla, explains the disputed China and Mali identifications and clarifies the published Downloads link.
