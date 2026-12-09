@@ -512,7 +512,7 @@
       "sha256": "0ca2ff213abe0a5f9735f0ba8b1dc635ffe92da530a0760f00e087a4dc4a37e4",
       "title": "Earthen adobe buttresses and toron timbers of Djinguereber Mosque, Timbuktu",
       "alt": "Sun-baked clay walls studded with protruding wooden scaffolding timbers in Mali.",
-      "caption": "Built in the 14th century and replastered communally before annual rains by Timbuktu's masons.",
+      "caption": "Djingareyber’s courtyard shows the earthen walls and timbers projecting from them. The mosque was enlarged in the late sixteenth century.",
       "credit": "KaTeznik",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Djingareiber_cour.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Djingareiber_cour.jpg",
@@ -4040,8 +4040,8 @@
       "height": 580,
       "sha256": "88b09f55c0514482ffc340ead0f1f4e8e582e02735c680c2b09c8efedbce37b6",
       "title": "Mecca photographed in the 1880s",
-      "alt": "Historic black-and-white photograph of Mecca, showing the Grand Mosque within the city.",
-      "caption": "The Grand Mosque and the city in the late nineteenth century, photographed by al-Sayyid ʿAbd al-Ghaffār.",
+      "alt": "Historic black-and-white photograph of densely built neighborhoods in Mecca.",
+      "caption": "Mecca photographed between 1886 and 1889 by al-Sayyid ʿAbd al-Ghaffār. The image is cropped from the original archived by Qatar Digital Library.",
       "credit": "al-Sayyid ʿAbd al-Ghaffār",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mecca1880s.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mecca1880s.jpg",
@@ -4065,6 +4065,24 @@
       "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43247-024-01379-7/MediaObjects/43247_2024_1379_Fig7_HTML.png",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "gao-tomb-of-askia",
+      "guideIds": [
+        "world-timbuktu-gao-mali"
+      ],
+      "file": "gao-tomb-of-askia.jpg",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "c48099bf9f2132c13cd3ce74fdd3f8cd9403cdba93ad514024d59848637ab682",
+      "title": "The Tomb of Askia complex at Gao",
+      "alt": "Stepped earthen tower behind a low enclosure, with cattle and people in the foreground.",
+      "caption": "The stepped earthen monument and enclosure at Gao. Photograph resized.",
+      "credit": "David Sessoms / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tombeau_dAskia_in_Gao_by_David_Sessoms.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Tombeau_dAskia_in_Gao_by_David_Sessoms.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
     }
   ]
 }

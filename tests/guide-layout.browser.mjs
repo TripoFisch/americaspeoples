@@ -720,6 +720,12 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-timbuktu-gao-mali.html");
+  const nigerSites=page.locator("#area-map svg a");
+  assert.equal(await nigerSites.count(),9);
+  await nigerSites.nth(7).click();
+  await page.waitForURL(/#find-tm-gao-saney$/);
+  assert.match(await page.locator(".guide-map-popup:not([hidden])").textContent(),/different contexts/);
   await page.goto(url + "sites/world-pyramids-memphis-thebes.html");
   const nileSites=page.locator("#area-map svg a");
   assert.equal(await nileSites.count(),14);

@@ -3506,9 +3506,9 @@
       ],
       "category": "places",
       "title": "Timbuktu, Gao & Inland Niger Delta",
-      "description": "Follow the Niger Bend caravan capitals linking Gold-Coast and Akan forest kola and alluvial gold with Saharan salt caravans and Timbuktu manuscript libraries.",
-      "intro": "Along the dramatic arid northward bend of the Niger River, seasonal floodplain cities transformed trans-Saharan trade into West African earthen monumentality, urban guilds and Arabic–Ajami book culture from late first-millennium Gao and Essouk-Tadmakka through Songhai Timbuktu and Djenné.",
-      "scope": "UNESCO properties 119 (Timbuktu), 1139 (Tomb of Askia) and 116 (Old Towns of Djenné) paired with stratified excavations at Gao Saney, Essouk-Tadmakka and Dia.",
+      "description": "Follow nine places from the Inland Niger Delta through Timbuktu and Gao to the excavated caravan town of Essouk-Tadmakka.",
+      "intro": "The Niger linked floodplain settlements and trading towns where goods, manuscripts and people moved between the Sahel and Sahara. The opening map separates the three mosques of Timbuktu and the distinct archaeological and later sites at Gao.",
+      "scope": "Selected floodplain towns, monuments, excavations and caravan settlements in Mali, with detailed source maps of Timbuktu and Gao.",
       "map": {
         "bounds": [
           -7.5,
@@ -3516,159 +3516,201 @@
           4.5,
           20.5
         ],
-        "scope": "Covers Mali’s Inland Niger Delta floodplains from Dia and Djenné downstream across the Niger Bend through Timbuktu, Gao and Saharan gateway Essouk-Tadmakka.",
+        "scope": "Choose a numbered place. The original plans below distinguish individual mosques and excavation areas at a closer scale.",
         "points": [
-          {
-            "id": "tm-timbuktu",
-            "label": "Timbuktu (Sankoré & Djinguereber)",
-            "coordinates": [
-              -3.01,
-              16.77
-            ],
-            "date": "c. 1100–1900 CE",
-            "description": "Niger Bend scholarship and salt-for-gold hub anchored by earthen mosques, book copying workshops and Sankoré teaching courtyards.",
-            "sources": [
-              "https://whc.unesco.org/en/list/119/",
-              "https://doi.org/10.1080/0067270x.2012.674256",
-              "https://doi.org/10.5194/isprs-archives-xliv-m-1-2020-913-2020"
-            ]
-          },
-          {
-            "id": "tm-gao",
-            "label": "Gao & Tomb of Askia",
-            "coordinates": [
-              -0.04,
-              16.29
-            ],
-            "date": "c. 800–1600 CE",
-            "description": "Early royal palace compounds, carved marble Almería funerary stelae at Gao Saney and the stepped adobe Tomb of Askia Muhammad.",
-            "sources": [
-              "https://whc.unesco.org/en/list/1139/",
-              "https://doi.org/10.4000/etudesafricaines.17167",
-              "https://doi.org/10.1080/0067270x.2012.756752"
-            ]
-          },
-          {
-            "id": "tm-tadmakka",
-            "label": "Essouk-Tadmakka (Adrar des Ifoghas)",
-            "coordinates": [
-              1.18,
-              18.77
-            ],
-            "date": "c. 750–1400 CE",
-            "description": "Saharan gateway town preserving sandstone gold-coinblank crucibles, Islamic Kufic rock epitaphs and North African glazed wares.",
-            "sources": [
-              "https://doi.org/10.1080/00671990903047595",
-              "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
-            ]
-          },
           {
             "id": "tm-djenne",
             "label": "Old Towns of Djenné",
             "coordinates": [
               -4.55,
-              13.9
+              13.906
             ],
-            "date": "c. 1100–1900 CE",
-            "description": "Bani–Niger floodplain emporium succeeding Jenné-jeno with cylindrical/Sudanese-style mudbrick architecture and annual community replastering.",
+            "date": "Multiple settlements and periods",
+            "description": "Jenné-jeno and the present town preserve separate archaeological sequences with some overlap.",
             "sources": [
               "https://whc.unesco.org/en/list/116/",
-              "https://doi.org/10.1080/0067270x.2025.2479376",
-              "https://doi.org/10.1007/s10437-021-09445-7"
+              "https://doi.org/10.1080/0067270x.2025.2479376"
             ]
           },
           {
             "id": "tm-dia",
-            "label": "Dia Settlement Complex",
+            "label": "Dia settlement complex",
             "coordinates": [
               -4.27,
               14.37
             ],
-            "date": "c. 800 BCE–1600 CE",
-            "description": "Stratified Inland Niger Delta mound cluster preserving over two millennia of African rice farming, pastoral herding and urban craft specialization.",
+            "date": "From the first millennium BCE",
+            "description": "A complex of low mounds recording early floodplain settlement and food production.",
             "sources": [
               "https://doi.org/10.1080/0067270x.2023.2265228",
               "https://www.metmuseum.org/essays/inland-niger-delta"
             ]
+          },
+          {
+            "id": "tm-timbuktu",
+            "label": "Djingareyber, Timbuktu",
+            "coordinates": [
+              -3.01,
+              16.7714
+            ],
+            "date": "Founded in the fourteenth century",
+            "description": "Later rebuilding and expansion altered the mosque. The photograph shows the courtyard and projecting timber.",
+            "sources": [
+              "https://whc.unesco.org/en/list/119/",
+              "https://whc.unesco.org/en/list/119/maps/"
+            ]
+          },
+          {
+            "id": "tm-sankore",
+            "label": "Sankoré, Timbuktu",
+            "coordinates": [
+              -3.00564,
+              16.77589
+            ],
+            "date": "Medieval and later phases",
+            "description": "A mosque and place of Islamic study associated with the city’s scholarly networks.",
+            "sources": [
+              "https://whc.unesco.org/en/list/119/",
+              "https://www.loc.gov/collections/islamic-manuscripts-from-mali/about-this-collection/"
+            ]
+          },
+          {
+            "id": "tm-sidi-yahia",
+            "label": "Sidi Yahia, Timbuktu",
+            "coordinates": [
+              -3.007,
+              16.7723
+            ],
+            "date": "From the fifteenth century",
+            "description": "One of Timbuktu’s three main historic mosques.",
+            "sources": [
+              "https://whc.unesco.org/en/list/119/",
+              "https://whc.unesco.org/en/list/119/maps/"
+            ]
+          },
+          {
+            "id": "tm-gao",
+            "label": "Tomb of Askia, Gao",
+            "coordinates": [
+              -0.04489,
+              16.28937
+            ],
+            "date": "Traditionally dated to 1495 CE",
+            "description": "Stepped earthen monument in a compound with mosques, a cemetery and an assembly space.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1139/",
+              "https://whc.unesco.org/uploads/nominations/1139.pdf#page=80"
+            ]
+          },
+          {
+            "id": "tm-gao-ancien",
+            "label": "Gao-Ancien",
+            "coordinates": [
+              -0.036,
+              16.2925
+            ],
+            "date": "Late first millennium CE and later",
+            "description": "The excavators interpret large early stone buildings as a possible royal complex.",
+            "sources": [
+              "https://doi.org/10.4000/etudesafricaines.17167",
+              "https://journals.openedition.org/etudesafricaines/pdf/17167#page=7"
+            ]
+          },
+          {
+            "id": "tm-gao-saney",
+            "label": "Gao Saney",
+            "coordinates": [
+              0.0573,
+              16.3038
+            ],
+            "date": "Late first millennium CE and later",
+            "description": "An excavated settlement mound and a nearby cemetery east of Gao. Their finds come from different contexts and periods.",
+            "sources": [
+              "https://doi.org/10.3213/2191-5784-10233",
+              "https://whc.unesco.org/uploads/nominations/1139.pdf#page=80"
+            ]
+          },
+          {
+            "id": "tm-tadmakka",
+            "label": "Essouk-Tadmakka",
+            "coordinates": [
+              1.188,
+              18.793
+            ],
+            "date": "Medieval caravan town",
+            "description": "Excavations found imported objects and ceramic moulds used in goldworking.",
+            "sources": [
+              "https://doi.org/10.1080/00671990903047595",
+              "https://doi.org/10.1017/S0003598X00062104"
+            ]
           }
-        ]
+        ],
+        "heading": "From the Inland Niger Delta to the Sahara"
       },
       "sections": [
         {
-          "heading": "From Saharan gold crucibles at Tadmakka and Gao to Timbuktu libraries",
+          "heading": "Floodplain towns before the later empires",
           "paragraphs": [
             {
-              "text": "Trans-Saharan urbanization grew directly out of deep Indigenous floodplain foundations at Dia and Jenné-jeno, where rice farmers, Bozo fishermen and blacksmiths built clustered urban mounds centuries before camel caravan integration. By the ninth to eleventh centuries, Saharan crossroads like Essouk-Tadmakka and Niger river port Gao-Saney yielded carved Andalusian stone tombstones, gold-refining crucibles used to stamp unmarked dinar blanks, Chinese–Egyptian glass beads and southern forest kola nut remains.",
-              "sources": [
-                "https://doi.org/10.1080/00671990903047595",
-                "https://doi.org/10.1080/0067270x.2012.756752",
-                "https://doi.org/10.1007/s10437-021-09445-7",
-                "https://doi.org/10.1080/0067270x.2023.2265228"
-              ]
-            },
-            {
-              "text": "Under Mali and the Songhai Empire, Timbuktu and Djenné grew into twin intellectual and architectural beacons along the flood-and-dune seam. Radiocarbon cores show Timbuktu expanding into an Iron-Age–to-medieval urban core receiving Taoudenni salt slabs exchanged against Akan gold dust while hereditary guilds preserved Djinguereber, Sankoré and Askia’s stepped mudbrick pyramid—supported by hundreds of thousands of legal, astronomical and medical manuscripts.",
-              "sources": [
-                "https://whc.unesco.org/en/list/119/",
-                "https://whc.unesco.org/en/list/1139/",
-                "https://whc.unesco.org/en/list/116/",
-                "https://doi.org/10.1080/0067270x.2012.674256",
-                "https://doi.org/10.1080/0067270x.2025.2479376"
-              ]
-            }
-          ],
-          "columns": [
-            "Niger Bend Node",
-            "Peak Era",
-            "Archaeological & Documentary Signature"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Dia & Early Gao Saney",
-                "c. 800 BCE–1200 CE",
-                "Clustered rice–fishery mounds, earliest Songhai royal stone foundations & marble Kufic epitaphs"
-              ],
+              "text": "Dia and Jenné-jeno preserve settlement and food production on the Inland Niger Delta. Their mounds represent local histories that extend back before the rise of Songhai. Recent work in the living town of Djenné found early layers from a period when Jenné-jeno was still occupied.",
               "sources": [
                 "https://doi.org/10.1080/0067270x.2023.2265228",
-                "https://doi.org/10.4000/etudesafricaines.17167",
-                "https://doi.org/10.1080/0067270x.2012.756752"
-              ]
-            },
-            {
-              "cells": [
-                "Essouk-Tadmakka & Cola Routes",
-                "c. 750–1400 CE",
-                "Saharan goldsmith moulds, cola nitida forest trade & imported Mediterranean ceramics"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/00671990903047595",
-                "https://doi.org/10.1007/s10437-021-09445-7"
-              ]
-            },
-            {
-              "cells": [
-                "Songhai Timbuktu, Askia & Djenné",
-                "c. 1325–1900 CE",
-                "Step-pyramid banco Tomb of Askia, Sankoré scholarship, earthen guild masons & manuscript revival"
-              ],
-              "sources": [
-                "https://whc.unesco.org/en/list/119/",
-                "https://whc.unesco.org/en/list/1139/",
-                "https://doi.org/10.5194/isprs-archives-xliv-m-1-2020-913-2020"
+                "https://www.metmuseum.org/essays/inland-niger-delta",
+                "https://whc.unesco.org/en/list/116/",
+                "https://doi.org/10.1080/0067270x.2025.2479376"
               ]
             }
           ]
         },
         {
-          "heading": "Living earthen conservation and community masonry",
+          "heading": "Timbuktu · mosques and manuscripts",
           "paragraphs": [
             {
-              "text": "Unlike quarried stone cities, Niger Bend monuments live through recurring seasonal plastering led by barey-ton mason guilds combining rice-husk earth and acacia timber bracing (toron). After 2012 conflict damaged Timbuktu’s shrines, local masons and 3D heritage photogrammetry rebuilt the mausoleums strictly from pre-existing masonry plans.",
+              "text": "Djingareyber, Sankoré and Sidi Yahia sit in different parts of town. Djingareyber was enlarged in the late sixteenth century. The mosques belong to the history of Islamic learning, alongside family collections whose manuscripts cover law, astronomy and other subjects.",
               "sources": [
-                "https://doi.org/10.5194/isprs-archives-xliv-m-1-2020-913-2020",
-                "https://whc.unesco.org/en/list/116/",
-                "https://whc.unesco.org/en/list/119/"
+                "https://whc.unesco.org/en/list/119/",
+                "https://whc.unesco.org/en/list/119/maps/",
+                "https://www.loc.gov/collections/islamic-manuscripts-from-mali/about-this-collection/"
+              ]
+            },
+            {
+              "text": "After the destruction of mausoleums in 2012, Timbuktu’s masons and heritage staff led reconstruction. Their work drew on local building practice and surviving documentation.",
+              "sources": [
+                "https://whc.unesco.org/en/canopy/timbuktu/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Gao · two archaeological sites and a later monument",
+          "paragraphs": [
+            {
+              "text": "At Gao-Ancien, Takezawa and Cissé found substantial stone buildings and proposed that one was an early royal palace. At Gao Saney, excavation found settlement debris, including glass beads and other imports, from before the later inscribed grave markers. The two sites stand kilometres apart.",
+              "sources": [
+                "https://doi.org/10.4000/etudesafricaines.17167",
+                "https://doi.org/10.3213/2191-5784-10233",
+                "https://caravans.library.northwestern.edu/tour/saharan-frontiers/gao/"
+              ]
+            },
+            {
+              "text": "The earthen complex known as the Tomb of Askia is traditionally dated to 1495. ICOMOS records debate about whether Askia Muhammad was buried there. The Gao Cultural Mission and local partners oversee the building’s conservation, with a plan for 2026–2030.",
+              "sources": [
+                "https://whc.unesco.org/en/list/1139/",
+                "https://whc.unesco.org/archive/advisory_body_evaluation/1139.pdf#page=2",
+                "https://whc.unesco.org/en/decisions/9028"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Essouk-Tadmakka · goods across the Sahara",
+          "paragraphs": [
+            {
+              "text": "At the desert town of Essouk-Tadmakka, excavated ceramics and the remains of goldworking show long-distance exchange and activity within the town. Residues in ceramic moulds support their use for producing small pieces of gold. The excavators interpreted them as blank coins for trade. Other researchers use the term gold blanks because no official mark survives.",
+              "sources": [
+                "https://doi.org/10.1080/00671990903047595",
+                "https://doi.org/10.1017/S0003598X00062104",
+                "https://doi.org/10.1017/S0003581517000336"
               ]
             }
           ]
@@ -3676,56 +3718,80 @@
       ],
       "sources": [
         {
-          "title": "Park (2012) · Climate change, human response and the origins of urbanism at Timbuktu: archaeological investigations into the prehistoric urbanism of the Timbuktu region on the Niger Bend, Mali, West Africa (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2012.674256"
-        },
-        {
-          "title": "Joffroy et al. (2020) · LESSONS LEARNT FROM THE RECONSTRUCTION OF THE DESTROYED MAUSOLEUMS OF TIMBUKTU, MALI (The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences)",
-          "url": "https://doi.org/10.5194/isprs-archives-xliv-m-1-2020-913-2020"
-        },
-        {
-          "title": "Takezawa et al. (2012) · Discovery of the earliest royal palace in Gao and its implications for the history of West Africa (Cahiers d études africaines)",
-          "url": "https://doi.org/10.4000/etudesafricaines.17167"
-        },
-        {
-          "title": "Cissé (2013) · Archaeological Investigations of Early Trade and Urbanism at Gao Saney (Mali) (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2012.756752"
-        },
-        {
-          "title": "Nixon (2009) · Excavating Essouk-Tadmakka (Mali): new archaeological investigations of early Islamic trans-Saharan trade (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/00671990903047595"
-        },
-        {
-          "title": "McIntosh et al. (2025) · ‘This blessed city’: excavations at the second-millennium AD trade town of Jenné (Inland Niger Delta, Mali) (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2025.2479376"
-        },
-        {
-          "title": "McIntosh et al. (2023) · Revisiting site history and regional interaction at the Dia settlement mound complex, Mali (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2023.2265228"
-        },
-        {
-          "title": "Gestrich et al. (2021) · Evidence of an Eleventh-Century AD Cola Nitida Trade into the Middle Niger Region (African Archaeological Review)",
-          "url": "https://doi.org/10.1007/s10437-021-09445-7"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Timbuktu (119)",
+          "title": "UNESCO, Timbuktu’s mosques and mausoleums",
           "url": "https://whc.unesco.org/en/list/119/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Tomb of Askia (1139)",
+          "title": "Malian heritage documentation, Timbuktu maps",
+          "url": "https://whc.unesco.org/en/list/119/maps/"
+        },
+        {
+          "title": "Library of Congress, Islamic Manuscripts from Mali",
+          "url": "https://www.loc.gov/collections/islamic-manuscripts-from-mali/about-this-collection/"
+        },
+        {
+          "title": "UNESCO, Malian masons and the reconstruction of Timbuktu’s mausoleums",
+          "url": "https://whc.unesco.org/en/canopy/timbuktu/"
+        },
+        {
+          "title": "UNESCO, Tomb of Askia property and history",
           "url": "https://whc.unesco.org/en/list/1139/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Old Towns of Djenné (116)",
+          "title": "ICOMOS, Tomb of Askia evaluation and burial history",
+          "url": "https://whc.unesco.org/archive/advisory_body_evaluation/1139.pdf#page=2"
+        },
+        {
+          "title": "World Heritage Committee, Gao restoration and 2026–2030 conservation plan",
+          "url": "https://whc.unesco.org/en/decisions/9028"
+        },
+        {
+          "title": "Mali’s nomination, plan of the three sites around Gao",
+          "url": "https://whc.unesco.org/uploads/nominations/1139.pdf#page=80"
+        },
+        {
+          "title": "Takezawa and Cissé, excavations at Gao-Ancien",
+          "url": "https://doi.org/10.4000/etudesafricaines.17167"
+        },
+        {
+          "title": "Takezawa and Cissé, field plan of Gao-Ancien",
+          "url": "https://journals.openedition.org/etudesafricaines/pdf/17167#page=7"
+        },
+        {
+          "title": "Cissé and colleagues, excavations at Gao Saney",
+          "url": "https://doi.org/10.3213/2191-5784-10233"
+        },
+        {
+          "title": "Block Museum, excavated objects and locality map of Gao",
+          "url": "https://caravans.library.northwestern.edu/tour/saharan-frontiers/gao/"
+        },
+        {
+          "title": "Nixon, excavations at Essouk-Tadmakka",
+          "url": "https://doi.org/10.1080/00671990903047595"
+        },
+        {
+          "title": "Nixon, Rehren and Guerra, excavated Tadmakka gold-working moulds",
+          "url": "https://doi.org/10.1017/S0003598X00062104"
+        },
+        {
+          "title": "Excavation research from Dia, Inland Niger Delta",
+          "url": "https://doi.org/10.1080/0067270x.2023.2265228"
+        },
+        {
+          "title": "Metropolitan Museum of Art, archaeology of the Inland Niger Delta",
+          "url": "https://www.metmuseum.org/essays/inland-niger-delta"
+        },
+        {
+          "title": "UNESCO, Old Towns of Djenné",
           "url": "https://whc.unesco.org/en/list/116/"
         },
         {
-          "title": "Metropolitan Museum of Art — The Trans-Saharan Gold Trade",
-          "url": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
+          "title": "New archaeological work at Djenné’s museum",
+          "url": "https://doi.org/10.1080/0067270x.2025.2479376"
         },
         {
-          "title": "Metropolitan Museum of Art — Inland Niger Delta",
-          "url": "https://www.metmuseum.org/essays/inland-niger-delta"
+          "title": "Oddy and colleagues, debate over whether Tadmakka’s gold blanks were coins",
+          "url": "https://doi.org/10.1017/S0003581517000336"
         }
       ],
       "relatedGuideIds": [
@@ -3736,15 +3802,21 @@
       ],
       "referenceMaps": [
         {
-          "title": "Official Site Dossier & Maps · Timbuktu, Gao & Inland Niger Delta",
-          "url": "https://whc.unesco.org/en/list/119/",
-          "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Timbuktu, Gao & Inland Niger Delta."
+          "title": "Timbuktu’s protected mosques and mausoleums",
+          "url": "https://whc.unesco.org/en/list/119/maps/",
+          "description": "Open the heritage maps for individual sites in the town."
+        },
+        {
+          "title": "Tomb of Askia, Gao-Ancien and Gao Saney",
+          "url": "https://whc.unesco.org/uploads/nominations/1139.pdf#page=80",
+          "description": "The Malian nomination includes a plan showing where the three properties sit in relation to one another."
+        },
+        {
+          "title": "Excavation plan at Gao-Ancien",
+          "url": "https://journals.openedition.org/etudesafricaines/pdf/17167#page=7",
+          "description": "The excavation publication maps the walls and structures recorded in 2005."
         }
-      ],
-      "sectionAliases": {
-        "reading-2": "reading-0",
-        "reading-3": "area-map"
-      }
+      ]
     },
     {
       "id": "world-lalibela-harar-ethiopia",
