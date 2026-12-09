@@ -129,12 +129,12 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Wallacea to Sahul: Early Hominins, Sea Crossings & Deep-Time Pioneers](../../../sites/world-sahul-wallacea-hominins.html)
 - [x] [Central & Eastern Polynesia: Taputapuātea, Eiao Adze Trade, Rapa Iti Forts & Rapa Nui](../../../sites/world-polynesian-voyaging-east.html)
 - [x] [Conflict & Resistance in Australia: From Pre-Colonial Evidence to the Frontier Wars](../../../sites/world-australian-frontier-conflicts.html)
-- [x] [Continental Trade Routes of Aboriginal Australia: Ochre, Pituri, Greenstone & Pearl Shell](../../../sites/world-australian-trade-routes.html)
-- [x] [Island Melanesia & Lapita: Obsidian Corridors, Villages & Chiefdoms](../../../sites/world-lapita-melanesia-obsidian.html)
-- [x] [Yap rai: stone, sea crossings and social value](../../../sites/yap-rai.html)
-- [ ] [Gunditjmara histories: Country, work and persistence](../../../sites/gunditjmara.html)
-- [ ] [Lapita communities and successors](../../../sites/lapita.html)
-- [ ] [Indigenous Australian Origin Stories: The Dreaming (Tjukurpa, Wangarr, Bugarrigarra, Nyitting & Lutruwita)](../../../sites/world-origin-stories-australia.html)
+- [ ] [Continental Trade Routes of Aboriginal Australia: Ochre, Pituri, Greenstone & Pearl Shell](../../../sites/world-australian-trade-routes.html)
+- [ ] [Island Melanesia & Lapita: Obsidian Corridors, Villages & Chiefdoms](../../../sites/world-lapita-melanesia-obsidian.html)
+- [ ] [Yap rai: stone, sea crossings and social value](../../../sites/yap-rai.html)
+- [x] [Gunditjmara histories: Country, work and persistence](../../../sites/gunditjmara.html)
+- [x] [Lapita communities and successors](../../../sites/lapita.html)
+- [x] [Indigenous Australian Origin Stories: The Dreaming (Tjukurpa, Wangarr, Bugarrigarra, Nyitting & Lutruwita)](../../../sites/world-origin-stories-australia.html)
 
 ### Africa & Middle East
 

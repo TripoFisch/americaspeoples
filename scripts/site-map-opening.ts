@@ -301,6 +301,25 @@ const openings: Partial<Record<string,Opening>> = {
       {label:'The Kīngitanga’s regional map',href:'https://nzhistory.govt.nz/media/interactive/king-movement-map'},
     ],
   },
+  'gunditjmara': {
+    title:'Tae Rak, Kurtonitj and Lake Condah Mission',
+    terrainAlt:'Shaded relief of the Lake Condah district showing Tae Rak, the mission locality west of the lake and Kurtonitj to the south',
+    caption:'The markers identify public reference areas for the wetland, the stone house study and the mission. Follow a marker into the history or use the linked heritage maps for the larger landscape.',
+    groups:[
+      {heading:'Wetland and household evidence',tone:'green',places:[
+        {id:'tae-rak',name:'Tae Rak · channels and managed water',record:'d19-budj-f10-minimum',section:0,row:null},
+        {id:'kurtonitj',name:'Kurtonitj · an excavated stone house',record:'regional-kurtonitj-1840s',section:1,row:null},
+      ]},
+      {heading:'Mission history and land return',tone:'blue',places:[
+        {id:'lake-condah-mission',name:'Lake Condah Mission · family history and land return',record:'d19-gunditjmara-mission-1867',section:2,row:null},
+      ]},
+    ],
+    links:[
+      {label:'Budj Bim engineering map',href:'budj-bim.html#place-map'},
+      {label:'The national heritage nomination and archival views',href:'https://whc.unesco.org/document/166283#page=68'},
+      {label:'Gunditj Mirring’s Lake Condah Mission guide',href:'https://www.budjbim.com.au/visit/cultural-sites/lake-condah-mission/'},
+    ],
+  },
   'budj-bim': {
     title: 'From the volcano to the eel wetlands',
     terrainAlt: 'Terrain map of the Budj Bim volcano and wetland landscape north of Portland Bay, in southwest Victoria',
@@ -386,6 +405,26 @@ const openings: Partial<Record<string,Opening>> = {
       {label:'Read the 1888 proclamation',href:'https://www.memoriachilena.gob.cl/602/w3-article-70701.html'},
       {label:'See the Ōroŋo field study',href:'https://pacificarchaeology.org/index.php/journal/article/view/198'},
       {label:'Maʻu Henua and Rapa Nui National Park',href:'https://www.rapanuinationalpark.com/en/'},
+    ],
+  },
+  'lapita': {
+    title:'Four settlements, from the Bismarcks to Tonga',
+    terrainAlt:'Relief map of the western Pacific from the Bismarck Archipelago through Vanuatu and Fiji to Tonga',
+    caption:'Choose a settlement to see the excavated evidence and its dates. The markers link four case studies across the region.',
+    groups:[
+      {heading:'Bismarcks and Vanuatu',tone:'green',places:[
+        {id:'kamgot',name:'Kamgot · lagoon-side houses and taro residues',record:'d19-lapita-kamgot-early',section:0,row:null},
+        {id:'uripiv',name:'Uripiv · diet and childhood mobility',record:'early-uripiv-lapita',section:1,row:null},
+      ]},
+      {heading:'Fiji and Tonga',tone:'blue',places:[
+        {id:'bourewa',name:'Bourewa · competing settlement estimates',record:'px-bourewa-model',section:2,row:null,offset:[-8,-12]},
+        {id:'nukuleka',name:'Nukuleka · a dated coral file',record:'r6-nukuleka-onset',section:3,row:null,offset:[12,7]},
+      ]},
+    ],
+    links:[
+      {label:'Obsidian sources and additional settlements',href:'world-lapita-melanesia-obsidian.html#area-map'},
+      {label:'See the dated Nukuleka coral file',href:'https://doi.org/10.1371/journal.pone.0048769.g003'},
+      {label:'Read the Bourewa dating study',href:'https://pacificarchaeology.org/index.php/journal/article/view/NunnPetchey'},
     ],
   },
   'yap-rai': {

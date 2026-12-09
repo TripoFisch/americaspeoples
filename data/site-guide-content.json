@@ -6783,56 +6783,64 @@
     {
       "id": "gunditjmara",
       "title": "Gunditjmara histories: Country, work and persistence",
-      "intro": "Connect engineered Country with Gunditjmara community histories, colonial intrusion, coercive institutions and continuing agency.",
+      "intro": "In southwestern Victoria, follow the Gunditjmara history of Tae Rak, Kurtonitj and Lake Condah Mission, from working wetlands and stone houses to resistance and the return of Country.",
       "sections": [
         {
-          "heading": "A living people, not an extinct archaeological category",
+          "heading": "Tae Rak and the work of managing water",
           "paragraphs": [
             {
-              "text": "Gunditjmara institutions describe continuing responsibilities to Country. Dated channels, barriers, houses, and objects record particular activities within that living history, whose duration extends beyond the archaeological sequence.",
-              "sources": [
-                "https://www.gunditjmirring.com/",
-                "https://whc.unesco.org/en/list/1577/"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Work, knowledge and material evidence",
-          "paragraphs": [
-            {
-              "text": "The Muldoons sequence documents local engineering changes, while Kurtonitj documents a household context centuries later. Neither assemblage stands for every Gunditjmara person. Their different dates and methods are preserved so that community history is not compressed into one material style.",
+              "text": "Tae Rak, also called Lake Condah, is a wetland on the Budj Bim lava flow. At the Muldoons Trap Complex, dated deposits indicate that one channel was in use by about 6,600 years ago. Later wall construction and a barrier expanded the ponded area. Gunditjmara knowledge of water and kooyang, or short-finned eels, still guides management of the wetland.",
               "sources": [
                 "https://www.academia.edu/43065369/Phased_redevelopment_of_an_ancient_Gunditjmara_fish_trap_over_the_past_800_years_Muldoons_Trap_Complex_Lake_Condah_southwestern_Victoria",
-                "https://www.academia.edu/43294070/Kurtonitj_stone_house_Excavation_of_a_mid_nineteenth_century_Aboriginal_frontier_site_from_Gunditjmara_country_south_west_Victoria"
+                "https://www.budjbim.com.au/about-us/world-heritage/"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Mission life, coercion and choices",
+          "heading": "Kurtonitj: what one house shows",
           "paragraphs": [
             {
-              "text": "Lake Condah Mission followed resistance to removal from Country. Colonial supervision and the 1886 exclusionary policy then constrained residence. Describing those constraints also requires retaining community choices, family connections and the continuing importance of the site.",
+              "text": "At Kurtonitj, archaeologists working with Gunditj Mirring excavated a stone house used around the mid-nineteenth century. They found flaked bottle glass and flint and a cache of 34 iron nails. The glass shows that people worked newly available materials with familiar techniques. The finds date this household context and help explain how people lived during the frontier period.",
               "sources": [
-                "https://www.budjbim.com.au/visit/cultural-sites/lake-condah-mission/",
-                "https://digital-classroom.nma.gov.au/defining-moments/budj-bim-cultural-landscape-given-world-heritage-status"
+                "https://doi.org/10.1002/arco.5136"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "How this study connects to Budj Bim",
+          "heading": "Resistance, loss and Lake Condah Mission",
           "paragraphs": [
             {
-              "text": "The Budj Bim study follows aquaculture engineering and the changing water landscape. This Gunditjmara study follows household life, resistance and mission history. Links between them connect these perspectives on Country and community life.",
+              "text": "At the Convincing Ground whaling site near Allestree on Portland Bay, whalers killed members of the Kilcarer Gunditj clan. The Gunditjmara Country plan places the event in 1832–33. The World Heritage nomination gives 1833–34. In the Eumeralla conflict, Gunditjmara used the rough lava country to defend themselves against expanding settlement.",
+              "sources": [
+                "https://www.gunditjmirring.com/_files/ugd/b5965f_d96b4f9d1df44da9ae128eb9689ae028.pdf#page=22",
+                "https://whc.unesco.org/document/166283",
+                "https://vhdstaging.heritagecouncil.vic.gov.au/places/13797/download-report"
+              ]
+            },
+            {
+              "text": "Lake Condah Mission opened in 1867 after Gunditjmara resisted removal from their Country. The 1886 law restricted who could stay on missions and separated families. The institution closed in 1918, and some residents and their families continued to live in the area. The mission and cemetery remain places of family and community history.",
               "sources": [
                 "https://www.budjbim.com.au/visit/cultural-sites/lake-condah-mission/",
-                "https://www.academia.edu/43294070/Kurtonitj_stone_house_Excavation_of_a_mid_nineteenth_century_Aboriginal_frontier_site_from_Gunditjmara_country_south_west_Victoria",
-                "https://www.academia.edu/43065369/Phased_redevelopment_of_an_ancient_Gunditjmara_fish_trap_over_the_past_800_years_Muldoons_Trap_Complex_Lake_Condah_southwestern_Victoria"
+                "https://www.nma.gov.au/defining-moments/resources/budj-bim-cultural-landscape",
+                "https://whc.unesco.org/document/166283"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "The return of Country and water",
+          "paragraphs": [
+            {
+              "text": "The 1987 land Act provided for the return of Lake Condah Mission land, marked by a handover ceremony in 1988. Native title was recognised in 2007, with a further determination in 2011. A cultural weir installed in 2010 restored flows to Tae Rak after extensive drainage. The enlarged protected landscape was inscribed on the World Heritage List in 2019.",
+              "sources": [
+                "https://whc.unesco.org/document/166283",
+                "https://admin.oric.gov.au/spotlight/recognising-budj-bim",
+                "https://www.budjbim.com.au/about-us/world-heritage/"
               ]
             }
           ],
@@ -6841,89 +6849,72 @@
       ],
       "sources": [
         {
-          "url": "https://www.academia.edu/43065369/Phased_redevelopment_of_an_ancient_Gunditjmara_fish_trap_over_the_past_800_years_Muldoons_Trap_Complex_Lake_Condah_southwestern_Victoria",
-          "title": "Phased redevelopment of an ancient Gunditjmara fish trap over the past 800 years: Muldoons Trap Complex, Lake Condah, southwestern Victoria"
+          "title": "McNiven and colleagues with Gunditj Mirring, excavations at Muldoons Trap Complex",
+          "url": "https://www.academia.edu/43065369/Phased_redevelopment_of_an_ancient_Gunditjmara_fish_trap_over_the_past_800_years_Muldoons_Trap_Complex_Lake_Condah_southwestern_Victoria"
         },
         {
-          "url": "https://www.academia.edu/43294070/Kurtonitj_stone_house_Excavation_of_a_mid_nineteenth_century_Aboriginal_frontier_site_from_Gunditjmara_country_south_west_Victoria",
-          "title": "Kurtonitj stone house: Excavation of a mid-nineteenth century Aboriginal frontier site from Gunditjmara country, south-west Victoria"
+          "title": "McNiven and colleagues with Gunditj Mirring, Kurtonitj stone house excavation",
+          "url": "https://doi.org/10.1002/arco.5136"
         },
         {
-          "url": "https://whc.unesco.org/en/list/1577/maps/",
-          "title": "Budj Bim Cultural Landscape — component maps and coordinates"
+          "title": "Gunditjmara Nyamat Mirring Plan 2023–2033",
+          "url": "https://www.gunditjmirring.com/_files/ugd/b5965f_d96b4f9d1df44da9ae128eb9689ae028.pdf#page=22"
         },
         {
-          "url": "https://www.budjbim.com.au/visit/cultural-sites/lake-condah-mission/",
-          "title": "Lake Condah Mission"
+          "title": "World Heritage nomination with Gunditjmara accounts, archival photographs and component maps",
+          "url": "https://whc.unesco.org/document/166283"
         },
         {
-          "url": "https://digital-classroom.nma.gov.au/defining-moments/budj-bim-cultural-landscape-given-world-heritage-status",
-          "title": "Budj Bim Cultural Landscape given World Heritage status"
+          "title": "Victorian Heritage Register, Convincing Ground at Allestree",
+          "url": "https://vhdstaging.heritagecouncil.vic.gov.au/places/13797/download-report"
         },
         {
-          "url": "https://www.geonames.org/2170848/condah-mission-station.html",
-          "title": "Condah Mission Station, GeoNames 2170848"
+          "title": "Lake Condah Aboriginal Mission, Gunditj Mirring visitor information",
+          "url": "https://www.budjbim.com.au/visit/cultural-sites/lake-condah-mission/"
         },
         {
-          "url": "https://www.gunditjmirring.com/",
-          "title": "Gunditj Mirring Traditional Owners Aboriginal Corporation"
+          "title": "National Museum of Australia, Budj Bim and Lake Condah Mission",
+          "url": "https://www.nma.gov.au/defining-moments/resources/budj-bim-cultural-landscape"
         },
         {
-          "url": "https://whc.unesco.org/en/list/1577/",
-          "title": "Budj Bim Cultural Landscape"
+          "title": "Office of the Registrar of Indigenous Corporations, Recognising Budj Bim",
+          "url": "https://admin.oric.gov.au/spotlight/recognising-budj-bim"
+        },
+        {
+          "title": "Gunditj Mirring, World Heritage and the Tae Rak cultural weir",
+          "url": "https://www.budjbim.com.au/about-us/world-heritage/"
         }
       ]
     },
     {
       "id": "lapita",
       "title": "Lapita communities and successors",
-      "intro": "Follow particular settlements and connections across islands, then ask what changed after the archaeological label Lapita ceased to describe pottery.",
+      "intro": "Compare four settlements across the western Pacific. Beach layers, pottery residues, tooth enamel and a coral tool give different views of how Lapita communities established themselves and changed over time.",
       "sections": [
         {
-          "heading": "What the name Lapita can and cannot do",
+          "heading": "Kamgot: houses at the lagoon’s edge",
           "paragraphs": [
             {
-              "text": "Lapita is an archaeological category built around material patterns, especially decorated pottery. It is useful for comparing sites, but it is not a single ethnic identity, a biological ancestry or a language automatically readable from a potsherd.",
-              "sources": [
-                "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch01.pdf"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Settlement and everyday food",
-          "paragraphs": [
-            {
-              "text": "Kamgot’s shoreline reconstruction and plant and marine remains bring local work into a history often dominated by voyaging. Uripiv’s isotope study adds evidence about diet and childhood residence. These methods answer different questions and must retain their own limits.",
+              "text": "Excavators on the Anir Islands used the buried reef surface to reconstruct the old shoreline. Finds were concentrated over the shallow platform and thinned where the lagoon became deeper. The team interpreted the settlement as houses on posts over the beach and reef. Starch in pottery residues indicates people probably processed taro. Shellfish, fish and turtle remains show how they also used the shore and lagoon.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch04.pdf",
-                "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch18.pdf",
+                "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch18.pdf"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Uripiv: food and movement after settlement",
+          "paragraphs": [
+            {
+              "text": "The field team separated deposits from initial occupation on Uripiv about 2800–2600 years ago, later Lapita layers about 2600–2500 years ago, and post-Lapita levels. In the sampled burials, three individuals in the post-Lapita group had enamel strontium outside the local range. The researchers suggest they grew up on larger nearby islands. The enamel indicates childhood environment, and several islands can have similar values.",
+              "sources": [
                 "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0104071"
               ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Seafaring without invented routes",
-          "paragraphs": [
+            },
             {
-              "text": "Fishing assemblages, exchanged materials and related material practices demonstrate maritime connections at different scales. They do not authorize drawing a particular family’s voyage between every sampled site. Chronological models can compare island sequences while leaving uncertain routes uncertain.",
-              "sources": [
-                "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch20.pdf",
-                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120795",
-                "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch01.pdf"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "After decorated pottery, and among living communities",
-          "paragraphs": [
-            {
-              "text": "Later occupation at Uripiv shows why the end of a pottery category is not an automatic departure. Vanuatu Cultural Centre authors also describe the contemporary significance of Lapita research. That living engagement is acknowledged here without adding post-1934 events to the historical map.",
+              "text": "Changing pottery and diet show how communities adapted over time. The Vanuatu Cultural Centre chapter gives the perspective of the people who help undertake this work and explain the finds in Vanuatu today.",
               "sources": [
                 "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0104071",
                 "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch22.pdf"
@@ -6931,64 +6922,75 @@
             }
           ],
           "rows": []
+        },
+        {
+          "heading": "Bourewa: why estimates moved",
+          "paragraphs": [
+            {
+              "text": "Early fieldwork placed settlement at Bourewa around 3050 years ago or possibly earlier. Nunn and Petchey’s later model estimated a beginning around 2986 ± 28 calibrated years ago when all samples were used. A restricted model gave 2816 ± 25. The study highlights how shells, charcoal and their contexts affect the dating result. Bourewa is among Fiji’s early sites, and its exact place in the sequence remains open.",
+              "sources": [
+                "https://research.usc.edu.au/esploro/outputs/journalArticle/Early-Lapita-settlement-site-at-Bourewa/99450434502621",
+                "https://pacificarchaeology.org/index.php/journal/article/view/NunnPetchey"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Nukuleka: dating a coral tool",
+          "paragraphs": [
+            {
+              "text": "At Nukuleka on Tongatapu, a coral file from the beach layer produced a uranium–thorium age of 2838 ± 8 years before 1950. The team associated the tool with early activity because it lay below the midden in the beach sand. The analytical age measures coral growth. The tool’s worked surface and archaeological setting tie it to human use. The later study compares this early date with radiocarbon and coral dates farther north.",
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0048769",
+                "https://doi.org/10.1371/journal.pone.0048769.g003",
+                "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120795"
+              ]
+            }
+          ],
+          "rows": []
         }
       ],
       "sources": [
         {
-          "url": "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch04.pdf",
-          "title": "Kamgot at the lagoon’s edge: Site position and resource use of an Early Lapita site in Near Oceania"
+          "title": "Summerhayes, Kamgot shoreline fieldwork",
+          "url": "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch04.pdf"
         },
         {
-          "url": "https://lapita.ihp.sinica.edu.tw/info.php?id=5",
-          "title": "Kamgot (ERA), Lapita archaeological site database"
+          "title": "Summerhayes and colleagues, Kamgot subsistence study",
+          "url": "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch18.pdf"
         },
         {
-          "url": "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch18.pdf",
-          "title": "Early Lapita subsistence: The evidence from Kamgot, Anir Islands, New Ireland Province, Papua New Guinea"
+          "title": "Nunn and Petchey, 80 radiocarbon dates for Bourewa and the Rove Peninsula",
+          "url": "https://pacificarchaeology.org/index.php/journal/article/view/NunnPetchey"
         },
         {
-          "url": "https://doi.org/10.1371/journal.pone.0048769",
-          "title": "High Precision U/Th Dating of First Polynesian Settlement"
+          "title": "Nunn, early interpretation of the Bourewa settlement",
+          "url": "https://research.usc.edu.au/esploro/outputs/journalArticle/Early-Lapita-settlement-site-at-Bourewa/99450434502621"
         },
         {
-          "url": "https://doi.org/10.1371/journal.pone.0120795",
-          "title": "Bayesian Modeling and Chronological Precision for Polynesian Settlement of Tonga"
+          "title": "Burley, Weisler and Zhao, original coral-tool dates",
+          "url": "https://doi.org/10.1371/journal.pone.0048769"
         },
         {
-          "url": "https://www.geonames.org/4032395/nukuleka.html",
-          "title": "Nukuleka, GeoNames 4032395"
+          "title": "Original photographs of a dated Nukuleka coral file",
+          "url": "https://doi.org/10.1371/journal.pone.0048769.g003"
         },
         {
-          "url": "https://pacificarchaeology.org/index.php/journal/article/view/NunnPetchey",
-          "title": "Bayesian re-evaluation of Lapita settlement in Fiji: radiocarbon analysis of the Bourewa site"
+          "title": "Burley and colleagues, model of settlement in Tonga",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120795"
         },
         {
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8511799/",
-          "title": "Isotopic data for bioarchaeological samples from Polynesia (pre-Contact and modern periods)"
+          "title": "Kinaston and colleagues, Uripiv diet and mobility study",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0104071"
         },
         {
-          "url": "https://doi.org/10.1371/journal.pone.0104071",
-          "title": "Diet and Human Mobility from the Lapita to the Early Historic Period on Uripiv Island, Northeast Malakula, Vanuatu"
+          "title": "Vanuatu Cultural Centre perspectives on Lapita research",
+          "url": "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch22.pdf"
         },
         {
-          "url": "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch01.pdf",
-          "title": "Debating Lapita: Distribution, chronology, society and subsistence"
-        },
-        {
-          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0104071",
-          "title": "Diet and Human Mobility from the Lapita to the Early Historic Period on Uripiv Island, Northeast Malakula, Vanuatu"
-        },
-        {
-          "url": "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch20.pdf",
-          "title": "Lapita maritime adaptations and the development of fishing technology: A view from Vanuatu"
-        },
-        {
-          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120795",
-          "title": "Bayesian Modeling and Chronological Precision for Polynesian Settlement of Tonga"
-        },
-        {
-          "url": "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch22.pdf",
-          "title": "Connecting with Lapita in Vanuatu: Festivals, sporting events and contemporary themes"
+          "title": "Bedford and Spriggs, synthesis of Lapita research",
+          "url": "https://press.anu.edu.au/publications/series/terra-australis/debating-lapita"
         }
       ]
     },

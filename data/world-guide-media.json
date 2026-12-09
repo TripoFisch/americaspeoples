@@ -3705,6 +3705,24 @@
       "imageUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0090376.g002",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "origin-stories-budj-bim-landscape",
+      "guideIds": [
+        "world-origin-stories-australia"
+      ],
+      "file": "budj-bim-lake-surprise.jpg",
+      "width": 1440,
+      "height": 1080,
+      "sha256": "3ff0b043e785315df0b17e63d4cb0cac0227cfa87fa27a90a1bf2df61c6a3b67",
+      "title": "Lake Surprise in the crater of Budj Bim",
+      "alt": "Lake Surprise, surrounded by trees and the walls of the crater of Budj Bim",
+      "caption": "Lake Surprise in the crater of Budj Bim. Gunditj Mirring describes the ancestral significance of the surrounding lava landscape and how the wetlands are cared for today.",
+      "credit": "Dhx1",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budj_Bim_%E2%80%90_Mt_Eccles_National_Park,_Victoria,_Australia_28.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Budj_Bim_%E2%80%90_Mt_Eccles_National_Park%2C_Victoria%2C_Australia_28.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ]
 }

@@ -806,7 +806,7 @@
       "title": "Gunditjmara histories: Country, work and persistence",
       "href": "sites/gunditjmara.html",
       "region": "Australia · southwestern Victoria",
-      "description": "Connect engineered Country with Gunditjmara community histories, colonial intrusion, coercive institutions and continuing agency.",
+      "description": "In southwestern Victoria, follow the Gunditjmara history of Tae Rak, Kurtonitj and Lake Condah Mission, from working wetlands and stone houses to resistance and the return of Country.",
       "recordIds": [
         "regional-kurtonitj-1840s",
         "d19-gunditjmara-mission-1867",
@@ -818,14 +818,22 @@
       "relatedGuideIds": [
         "budj-bim"
       ],
-      "storyId": "gunditjmara"
+      "storyId": "gunditjmara",
+      "referenceRecordIds": [
+        "d19-budj-f10-minimum"
+      ],
+      "mapRecordIds": [
+        "d19-budj-f10-minimum",
+        "regional-kurtonitj-1840s",
+        "d19-gunditjmara-mission-1867"
+      ]
     },
     {
       "id": "lapita",
       "title": "Lapita communities and successors",
       "href": "sites/lapita.html",
       "region": "Pacific · Island Melanesia and western Polynesia",
-      "description": "Follow particular settlements and connections across islands, then ask what changed after the archaeological label Lapita ceased to describe pottery.",
+      "description": "Compare four settlements across the western Pacific. Beach layers, pottery residues, tooth enamel and a coral tool give different views of how Lapita communities established themselves and changed over time.",
       "recordIds": [
         "d19-lapita-kamgot-early",
         "d19-lapita-kamgot-later",
@@ -841,7 +849,13 @@
         "nan-madol",
         "pacific-complexes"
       ],
-      "storyId": "lapita"
+      "storyId": "lapita",
+      "mapRecordIds": [
+        "d19-lapita-kamgot-early",
+        "early-uripiv-lapita",
+        "px-bourewa-model",
+        "r6-nukuleka-onset"
+      ]
     },
     {
       "id": "aztec",

@@ -65,7 +65,8 @@
       "width": 1440,
       "height": 1080,
       "guideIds": [
-        "budj-bim"
+        "budj-bim",
+        "gunditjmara"
       ],
       "alt": "Lake Surprise, surrounded by trees and the walls of the crater of Budj Bim",
       "caption": "Lake Surprise occupies the volcanic crater. Tae Rak, where the dated channel at Muldoons lies, is a separate wetland farther southwest along the lava flow.",
@@ -1517,6 +1518,30 @@
         "central-east-polynesia"
       ],
       "checkedAt": "2026-12-08",
+      "projectLicenseApplies": false
+    },
+    {
+      "id": "lapita-tonga-research-map",
+      "file": "lapita-tonga-sites.png",
+      "title": "Tongan sites used in the 2015 dating study",
+      "creator": "David V. Burley and colleagues",
+      "sourcePage": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120795#pone.0120795.g001",
+      "sourceUrl": "https://doi.org/10.1371/journal.pone.0120795.g001",
+      "downloadUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0120795.g001",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "PLOS ONE and the NCBI archive identify the article as Creative Commons Attribution 4.0.",
+      "width": 1697,
+      "height": 1920,
+      "guideIds": [
+        "lapita"
+      ],
+      "alt": "Research map showing the Tongan islands and numbered archaeological sites, including Nukuleka on Tongatapu.",
+      "caption": "Figure 1 in Burley and colleagues. The study compares dated sites on Tongatapu, Haʻapai and Vavaʻu. Nukuleka is the early site at the southern end of the island chain.",
+      "bytes": 246046,
+      "sha256": "709d0d56cf03319bd8305d28e8dc8723219374470f3bcc3c3428d5c369be447d",
+      "checkedAt": "2026-12-08",
+      "changes": "Unmodified publisher PNG.",
       "projectLicenseApplies": false
     }
   ]
