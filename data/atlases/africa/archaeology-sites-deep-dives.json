@@ -1385,9 +1385,9 @@
       ],
       "category": "places",
       "title": "Mecca, the Hijaz and the Hajj Pilgrimage",
-      "description": "The sanctuary of the Kaaba in Mecca, Medina’s Hijrah landscape, Red Sea crossing ports in Egypt and Sudan, and inland pilgrimage roads across fifteen centuries.",
-      "intro": "Set in a dry granite valley roughly seventy kilometers inland from the Red Sea coast, Mecca became the sacred center of Islam and the annual destination of the Hajj pilgrimage. Archaeological survey along Red Sea ports, caravan waystations, and early inscriptions shows how African, Mediterranean, and Asian travelers shaped Hijazi infrastructure.",
-      "scope": "Hijaz sanctuary urbanism, Medina (Yathrib), Historic Jeddah, Darb Zubaydah, and African–Red Sea crossing corridors c. 570–1900 CE.",
+      "description": "Follow the Hajj between Mecca, Mina, Arafat and Muzdalifah, then trace the historic sea and caravan journeys to the Hijaz.",
+      "intro": "The Hajj takes pilgrims from Mecca’s Grand Mosque to nearby holy sites and back. The opening diagram follows those movements. The regional map below locates examples of the much longer sea and overland journeys that brought pilgrims to the Hijaz.",
+      "scope": "Sites of the Hajj in and around Mecca. Historical examples include the Red Sea crossing, the medieval Darb Zubaydah from Iraq and the northern route through Medina.",
       "map": {
         "bounds": [
           34.5,
@@ -1395,36 +1395,34 @@
           45,
           27.5
         ],
-        "scope": "Hijaz and central Red Sea pilgrim crossing zone. Points mark historic sanctuary towns, Red Sea embarkation ports, and surveyed caravan waystations.",
+        "scope": "Choose a number for evidence from a port, town or waystation. Routes changed across centuries, and the regional map marks selected places.",
         "points": [
           {
             "id": "mecca",
-            "label": "Mecca (al-Masjid al-Ḥarām & Kaaba)",
+            "label": "Grand Mosque, Mecca",
             "coordinates": [
               39.83,
               21.42
             ],
-            "date": "Late Antiquity–Present (Islam 7th c. CE+)",
-            "description": "Focal sanctuary enclosing the Kaaba and Zamzam well; goal of the annual Hajj and daily qibla orientation worldwide.",
+            "date": "Early Islamic period to the present",
+            "description": "The Grand Mosque encloses the Kaaba. Abbasid inscriptions record a phase of patronage and building at the sanctuary.",
             "sources": [
-              "https://doi.org/10.1111/aae.70018",
-              "https://doi.org/10.55179/dusbed.1191387",
-              "https://doi.org/10.1515/mill-2023-0004",
-              "https://www.metmuseum.org/essays/the-birth-of-islam"
+              "https://atlas.balady.gov.sa/en/mapping-hajj/",
+              "https://doi.org/10.1111/aae.70018"
             ]
           },
           {
             "id": "jeddah",
-            "label": "Historic Jeddah (Port of Mecca)",
+            "label": "Historic Jeddah",
             "coordinates": [
               39.18,
               21.49
             ],
-            "date": "7th–19th c. CE+",
-            "description": "Coral-rag Red Sea port designated as maritime gateway for sea-borne Hajj pilgrims arriving from Suez, ʿAydhāb, Suakin, and East Africa.",
+            "date": "An Islamic-era port and living city",
+            "description": "Pilgrims crossed the Red Sea to Jeddah. Its historic markets, lodging and houses show how the city received them.",
             "sources": [
               "https://whc.unesco.org/en/list/1361/",
-              "https://doi.org/10.22452/jat.vol19no1.3"
+              "https://whc.unesco.org/en/list/1361/maps/"
             ]
           },
           {
@@ -1434,169 +1432,131 @@
               39.61,
               24.47
             ],
-            "date": "622 CE–Present",
-            "description": "Northern Hijaz oasis city where the 622 CE Hijrah established the Prophet’s Mosque, early community charter, and major Hadith scholarship.",
+            "date": "Hijrah in 622 CE",
+            "description": "In Islamic history, Muhammad and his followers migrated here in 622. Centuries later Medina was the southern terminus of the Ottoman Hijaz Railway.",
             "sources": [
-              "https://doi.org/10.1111/aae.70018",
-              "https://pleiades.stoa.org/places/814688",
-              "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/hajj"
+              "https://www.metmuseum.org/essays/the-birth-of-islam",
+              "https://whc.unesco.org/document/168945#page=30",
+              "https://www.qdl.qa/en/archive/81055/vdc_100063527354.0x00003d"
             ]
           },
           {
             "id": "aydhab",
-            "label": "ʿAydhāb (African Red Sea Hajj port)",
+            "label": "ʿAydhāb",
             "coordinates": [
               36.49,
               22.33
             ],
-            "date": "c. 10th–15th c. CE",
-            "description": "Medieval Nile-to-Red Sea port where Upper Egyptian, North African, and West African pilgrims crossed to Jeddah for two centuries.",
+            "date": "Medieval crossing",
+            "description": "A Red Sea embarkation port used by pilgrims travelling via the Nile Valley. The port’s importance changed over time.",
             "sources": [
-              "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/hajj",
-              "https://doi.org/10.1080/00934690.2024.2374148"
+              "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/hajj"
             ]
           },
           {
             "id": "al-rabadhah",
-            "label": "Al-Rabadhah (Darb Zubaydah)",
+            "label": "Al-Rabadhah, Darb Zubaydah",
             "coordinates": [
-              41.29,
-              24.64
+              41.28983,
+              24.63103
             ],
-            "date": "8th–10th c. CE",
-            "description": "Excavated Abbasid caravanserai, cisterns, and mosque station along Empress Zubaydah bint Jaʿfar’s Kufa-to-Mecca pilgrimage highway.",
+            "date": "Abbasid period",
+            "description": "Excavated settlement and waystation with cisterns on the medieval road from Kufa.",
             "sources": [
-              "https://doi.org/10.3390/su16167055",
-              "https://doi.org/10.24014/an-nida.v49i1.35237"
+              "https://whc.unesco.org/en/tentativelists/6577/"
             ]
           },
           {
             "id": "hegra-al-ula",
-            "label": "Al-Ḥijr / Hegra (Syro-Egyptian Hajj station)",
+            "label": "Hegra (al-Ḥijr)",
             "coordinates": [
               37.95,
               26.79
             ],
-            "date": "Antiquity–Ottoman Hijaz route",
-            "description": "Watered oasis fort and caravan halt along the Syrian and Egyptian overland Hajj corridors descending into the Hijaz.",
+            "date": "Pilgrimage stop and later railway station",
+            "description": "Northern Hijaz site with a later pilgrimage fort and an Ottoman railway station as well as much older Nabataean remains.",
             "sources": [
               "https://doi.org/10.1080/00310328.2023.2251266",
-              "https://whc.unesco.org/en/list/1293/"
+              "https://whc.unesco.org/document/168945#page=30"
             ]
           }
-        ]
+        ],
+        "heading": "Sea crossings and overland routes to the Hijaz"
       },
       "sections": [
         {
-          "heading": "Sanctuary, revelation and the Kaaba in the Hijaz",
+          "heading": "Mecca · the Grand Mosque and Kaaba",
           "paragraphs": [
             {
-              "text": "Before the seventh century CE, seasonal sacred fairs and pilgrimage circuits linked Arabian tribes across Mecca and neighboring shrines. Within Islamic scripture and early community memory, Muhammad’s mission (beginning c. 610 CE in Mecca) and the 622 CE migration (Hijrah) to Medina reoriented the Kaaba exclusively toward monotheistic worship, preserving it as the qibla (prayer direction) and liturgical center for Muslims worldwide.",
+              "text": "Pilgrims begin and return at the Grand Mosque. Circling the Kaaba is called tawaf, and the passage between Safa and Marwah is called saʿi. The Kaaba also marks the direction of daily Muslim prayer.",
+              "sources": [
+                "https://atlas.balady.gov.sa/en/mapping-hajj/",
+                "https://hajj.nusuk.sa/Journey"
+              ]
+            },
+            {
+              "text": "The earliest itinerary is reconstructed from textual evidence, including poetry and Hadith. Later Abbasid inscriptions offer a different record, documenting patrons and changes to the sanctuary. Both sources have limits when used to reconstruct earlier buildings.",
               "sources": [
                 "https://doi.org/10.1515/mill-2023-0004",
-                "https://doi.org/10.22452/jat.vol19no1.3",
-                "https://www.metmuseum.org/essays/the-birth-of-islam"
-              ]
-            },
-            {
-              "text": "Archaeological analysis of early Abbasid marble, basalt, and mosaic inscriptions from the Sacred Mosque alongside architectural reconstructions of early Kaaba courtyards demonstrates massive state patronage—caliphs widened the circumambulation colonnades, gilded waterspouts, and institutionalized water supply from the Zamzam well and Ayn Zubaydah aqueducts.",
-              "sources": [
-                "https://doi.org/10.1111/aae.70018",
-                "https://doi.org/10.55179/dusbed.1191387",
-                "https://doi.org/10.24014/an-nida.v49i1.35237"
-              ]
-            }
-          ],
-          "columns": [
-            "Corridor / Sanctuary",
-            "Chronology",
-            "Archaeological & Historical Role"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Mecca & Medina precincts",
-                "7th–19th c. CE+",
-                "Kaaba sanctuary, Zamzam hydraulics, Abbasid monumental inscriptions, Prophet’s Mosque"
-              ],
-              "sources": [
-                "https://doi.org/10.1111/aae.70018",
-                "https://doi.org/10.55179/dusbed.1191387"
-              ]
-            },
-            {
-              "cells": [
-                "Historic Jeddah & ʿAydhāb crossing",
-                "7th–15th+ c. CE",
-                "Coral-stone maritime gateway linking African Nile & Swahili fleets to Mecca"
-              ],
-              "sources": [
-                "https://whc.unesco.org/en/list/1361/",
-                "https://doi.org/10.1080/00934690.2024.2374148"
-              ]
-            },
-            {
-              "cells": [
-                "Darb Zubaydah (Kufa–Mecca)",
-                "c. 780–10th c. CE",
-                "Stepped water reservoirs, milestone inscriptions, and fort stations endowed by Zubaydah bint Jaʿfar"
-              ],
-              "sources": [
-                "https://doi.org/10.3390/su16167055",
-                "https://doi.org/10.24014/an-nida.v49i1.35237"
-              ]
-            },
-            {
-              "cells": [
-                "Syro-Jordanian & Egyptian overland roads",
-                "Umayyad–Ottoman eras",
-                "Surveyed pilgrim forts, wells, and oasis halts past Maʿān and al-Ḥijr"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/00310328.2023.2251266",
-                "https://whc.unesco.org/en/list/1293/"
+                "https://doi.org/10.1111/aae.70018"
               ]
             }
           ]
         },
         {
-          "heading": "African, Asian and Red Sea pilgrimage highways",
+          "heading": "Mina · outward stop and return",
           "paragraphs": [
             {
-              "text": "Making the Hajj transformed cities across Africa into intellectual and logistical nodes. Caravans from Walata, Timbuktu, Kano, and Bornu marched north via Cairo or Lake Chad–Darfur toward Egypt and Sudan, sailing across the Red Sea from ʿAydhāb or Suakin into Historic Jeddah before ascending the coastal escarpment toward Mecca.",
+              "text": "Pilgrims travel to the Mina valley before Arafat. On the return from Muzdalifah they perform the stoning rite at the Jamarat in Mina. The diagram shows the sequence of places. The Saudi atlas maps the modern site boundaries and transport network.",
+              "sources": [
+                "https://atlas.balady.gov.sa/en/mapping-hajj/",
+                "https://hajj.nusuk.sa/Journey"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Arafat · the ninth day",
+          "paragraphs": [
+            {
+              "text": "Pilgrims gather on the plain on the ninth day of Dhu al-Hijjah. They spend the afternoon in prayer and reflection, then leave after sunset for Muzdalifah. The Mount of Mercy is a landmark on the plain.",
+              "sources": [
+                "https://atlas.balady.gov.sa/en/mapping-hajj/",
+                "https://hajj.nusuk.sa/Journey"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Muzdalifah · the overnight stop",
+          "paragraphs": [
+            {
+              "text": "Between Arafat and Mina, pilgrims stop at Muzdalifah after sunset. They pray and rest and many collect pebbles for the stoning rite before the journey back to Mina.",
+              "sources": [
+                "https://atlas.balady.gov.sa/en/mapping-hajj/",
+                "https://hajj.nusuk.sa/Journey"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Travel to the Hijaz",
+          "paragraphs": [
+            {
+              "text": "The medieval Darb Zubaydah linked Kufa to Mecca. Its reservoirs, cisterns and waystations show how Abbasid patronage supported travel where water was scarce. To the north, caravan roads passed through the Hijaz, and the 1908 railway linked Damascus and Medina.",
+              "sources": [
+                "https://whc.unesco.org/en/tentativelists/6577/",
+                "https://doi.org/10.1080/00310328.2023.2251266",
+                "https://whc.unesco.org/document/168945#page=30",
+                "https://www.qdl.qa/en/archive/81055/vdc_100063527354.0x00003d"
+              ]
+            },
+            {
+              "text": "Pilgrims also crossed the Red Sea. The use of ports such as ʿAydhāb changed over time. At Jeddah, markets ran from the harbor toward the Makkah Gate. Rooms in the tower houses and other lodgings accommodated pilgrims.",
               "sources": [
                 "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/hajj",
                 "https://whc.unesco.org/en/list/1361/",
-                "https://doi.org/10.1080/00934690.2024.2374148"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "3. Hijazi Oasis Engineering, Sanctuary Rebuild Phases & Epigraphic Setting",
-          "paragraphs": [
-            {
-              "text": "Surrounding rugged volcanic–granitic valleys channel episodic desert flash floods toward the central Zamzam groundwater lens, demanding stone torrent dams (*sadd*), covered subterranean aquifers, and terraced cisterns rebuilt repeatedly across Late Antique Quraysh, Umayyad, Abbasid, Mamluk, and Ottoman periods.",
-              "sources": [
-                "https://doi.org/10.1111/aae.70018"
-              ]
-            },
-            {
-              "text": "Palaeo-Arabic and early Kufic rock graffiti incised by merchants, shepherds, and early believers along Hijazi mountain passes around Mecca, Taif, and Medina corroborate rapid orthographical stabilization of classical Arabic script across the seventh century CE.",
-              "sources": [
-                "https://doi.org/10.55179/dusbed.1191387"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Hajj Logistics, Global Scholarship & Modern Heritage Limits",
-          "paragraphs": [
-            {
-              "text": "Centuries of charitable *awqāf* funded hospitals, libraries, coral-stone Jeddah warehouses, and the Darb Zubaydah water network. Because active sanctuary expansion transformed modern Masjid al-Haram plazas, pre-modern urban layers are reconstructed heavily from surviving chronicles, inscriptions, and historic Hijazi-Red Sea architecture at Jeddah al-Balad.",
-              "sources": [
-                "https://whc.unesco.org/en/list/1361/",
-                "https://doi.org/10.1111/aae.70018"
+                "https://whc.unesco.org/en/list/1361/maps/"
               ]
             }
           ]
@@ -1604,56 +1564,52 @@
       ],
       "sources": [
         {
-          "title": "Shaddel (2026) · Power, Memory, and the Sacred: Early Abbasid Monumental Inscriptions and Patronage of the Meccan Sanctuary (Arabian archaeology and epigraphy)",
+          "title": "Saudi Balady Atlas, map of the holy sites",
+          "url": "https://atlas.balady.gov.sa/en/mapping-hajj/"
+        },
+        {
+          "title": "Saudi Ministry of Hajj and Umrah, Nusuk guide to the ritual sequence",
+          "url": "https://hajj.nusuk.sa/Journey"
+        },
+        {
+          "title": "Shaddel, Abbasid inscriptions and patronage at Mecca",
           "url": "https://doi.org/10.1111/aae.70018"
         },
         {
-          "title": "Çevik et al. (2022) · CONTEMPLATION ABOUT THE KAABA’S HISTORY, ARCHITECTURE, AND DECORATIONS IN THE FIRST THREE CENTURIES OF ISLAM (Düzce Üniversitesi Sosyal Bilimler Dergisi)",
-          "url": "https://doi.org/10.55179/dusbed.1191387"
-        },
-        {
-          "title": "Webb (2023) · The Hajj Before Muhammad: The Early Evidence in Poetry and Hadith (Millennium)",
+          "title": "Webb, poetry and Hadith as evidence for early pilgrimage",
           "url": "https://doi.org/10.1515/mill-2023-0004"
         },
         {
-          "title": "Ayyad (2024) · What Made a Place Holy in Early Islam? An Inquiry into Meaning and Doctrinal Modalities (Journal of Al-Tamaddun)",
-          "url": "https://doi.org/10.22452/jat.vol19no1.3"
-        },
-        {
-          "title": "Moscatelli (2024) · Heritage as a Driver of Sustainable Tourism Development: The Case Study of the Darb Zubaydah Hajj Pilgrimage Route (Sustainability)",
-          "url": "https://doi.org/10.3390/su16167055"
-        },
-        {
-          "title": "Ulfah et al. (2025) · Recognizing Women’s Agency: Historical Depictions of Zubaidah bint Ja’far’s Philanthropic Activities and Patronage within the Abbasid Public Sphere (An-Nida)",
-          "url": "https://doi.org/10.24014/an-nida.v49i1.35237"
-        },
-        {
-          "title": "Dauphin (2023) · ‘Sacred Landscapes’: The Umayyad Syro-Jordanian Hajj Roads to Mecca and their Pilgrim Camps (PEF 2020 Grant) and towards final publication of the Umayyad Syro-Jordanian Hajj Roads to Mecca and their Pilgrim Camps: Mapping ‘Sacred Landscapes’ (PEF 2021 Grant) (Palestine Exploration Quarterly)",
-          "url": "https://doi.org/10.1080/00310328.2023.2251266"
-        },
-        {
-          "title": "Gascoigne et al. (2024) · Sherds and the City: Pottery Production, Society, and the Changing Urban Fabric of Fustat, Egypt (Journal of Field Archaeology)",
-          "url": "https://doi.org/10.1080/00934690.2024.2374148"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Historic Jeddah, the Gate to Makkah (1361)",
-          "url": "https://whc.unesco.org/en/list/1361/"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Al-Hijr Archaeological Site (1293)",
-          "url": "https://whc.unesco.org/en/list/1293/"
-        },
-        {
-          "title": "The Metropolitan Museum of Art — The Birth of Islam",
+          "title": "Metropolitan Museum of Art, early Islam and the Hijrah",
           "url": "https://www.metmuseum.org/essays/the-birth-of-islam"
         },
         {
-          "title": "The Metropolitan Museum of Art — Hajj: A Journey to Meet God",
+          "title": "Metropolitan Museum of Art, historical routes and objects of the Hajj",
           "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/hajj"
         },
         {
-          "title": "Pleiades Gazetteer — Iathrippa / Yathrib / Medina (814688)",
-          "url": "https://pleiades.stoa.org/places/814688"
+          "title": "UNESCO dossier, Historic Jeddah",
+          "url": "https://whc.unesco.org/en/list/1361/"
+        },
+        {
+          "title": "UNESCO maps of Historic Jeddah",
+          "url": "https://whc.unesco.org/en/list/1361/maps/"
+        },
+        {
+          "title": "Saudi heritage dossier, Darb Zubaydah route and stations",
+          "url": "https://whc.unesco.org/en/tentativelists/6577/"
+        },
+        {
+          "title": "Dauphin, archaeological survey of the Syro-Jordanian roads and camps",
+          "url": "https://doi.org/10.1080/00310328.2023.2251266"
+        },
+        {
+          "title": "Saudi documentation of Hegra and its railway station",
+          "url": "https://whc.unesco.org/document/168945#page=30"
+        },
+        {
+          "title": "Qatar Digital Library, contemporary 1908 report on the railway and Hajj",
+          "url": "https://www.qdl.qa/en/archive/81055/vdc_100063527354.0x00003d"
         }
       ],
       "relatedGuideIds": [
@@ -1665,9 +1621,19 @@
       ],
       "referenceMaps": [
         {
-          "title": "UNESCO WHC · Historic Jeddah, the Gate to Makkah",
-          "url": "https://whc.unesco.org/en/list/1361/",
-          "description": "Red Sea maritime entry point connecting ocean pilgrimage ships with Mecca from 647 CE onward."
+          "title": "Mecca, Mina, Arafat and Muzdalifah in 3D",
+          "url": "https://atlas.balady.gov.sa/en/mapping-hajj/",
+          "description": "Open the Saudi municipal atlas to see the local terrain, holy-site boundaries and landmarks."
+        },
+        {
+          "title": "Darb Zubaydah stations",
+          "url": "https://whc.unesco.org/en/tentativelists/6577/",
+          "description": "The documentation locates the medieval caravan stations, cisterns, reservoirs and surviving stretches of road."
+        },
+        {
+          "title": "The harbor, markets and Makkah Gate in historic Jeddah",
+          "url": "https://whc.unesco.org/en/list/1361/maps/",
+          "description": "See the protected historic town and its relationship to the old waterfront."
         }
       ]
     },

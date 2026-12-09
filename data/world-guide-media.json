@@ -4029,6 +4029,24 @@
       "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-023-40793-3/MediaObjects/41598_2023_40793_Fig3_HTML.png",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mecca-abd-al-ghaffar-1880s",
+      "guideIds": [
+        "world-mecca"
+      ],
+      "file": "mecca-abd-al-ghaffar-1880s.jpg",
+      "width": 897,
+      "height": 580,
+      "sha256": "88b09f55c0514482ffc340ead0f1f4e8e582e02735c680c2b09c8efedbce37b6",
+      "title": "Mecca photographed in the 1880s",
+      "alt": "Historic black-and-white photograph of Mecca, showing the Grand Mosque within the city.",
+      "caption": "The Grand Mosque and the city in the late nineteenth century, photographed by al-Sayyid ʿAbd al-Ghaffār.",
+      "credit": "al-Sayyid ʿAbd al-Ghaffār",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mecca1880s.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mecca1880s.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing"
     }
   ]
 }
