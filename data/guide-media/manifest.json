@@ -1470,6 +1470,54 @@
       "projectLicenseApplies": false,
       "bytes": 470899,
       "sha256": "1ae1e3a83ae74e3d1e02fa5ce309568c837b368791e8bd8bf6c29fa65bd27f56"
+    },
+    {
+      "id": "faahia-excavation-plan",
+      "file": "faahia-excavation-plan.jpg",
+      "title": "Published excavation plan of Faʻahia and Vaitoʻotia",
+      "creator": "Atholl Anderson, Eric Conte, Ian Smith and Katherine Szabó",
+      "creatorUrl": "https://pacificarchaeology.org/index.php/journal/article/view/279",
+      "sourcePage": "https://pacificarchaeology.org/index.php/journal/article/view/279",
+      "sourceUrl": "https://pacificarchaeology.org/index.php/journal/article/download/279/342/1923#page=2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "The Journal of Pacific Archaeology article is CC BY 4.0. Figure 1 combines the authors’ excavation areas with earlier project plans and has no separate rights notice.",
+      "width": 1410,
+      "height": 765,
+      "alt": "Excavation areas from three projects, marked in black, purple, blue and green around a pond and lagoon on Huahine.",
+      "caption": "Anderson and colleagues, Figure 1. Black marks the four areas excavated in 2007. The key identifies the work of earlier teams.",
+      "changes": "Rendered the complete map panel, including the key, north arrow and scale, from Figure 1.",
+      "bytes": 129038,
+      "sha256": "fb17c3a775dedc5d3201890146eede433b5c99b7c01129abc8dd4eefacd59b0c",
+      "guideIds": [
+        "central-east-polynesia"
+      ],
+      "checkedAt": "2026-12-08",
+      "projectLicenseApplies": false
+    },
+    {
+      "id": "taputapuatea-marae",
+      "file": "taputapuatea-marae.jpg",
+      "title": "Taputapuātea on Raiātea",
+      "creator": "Sur la route",
+      "creatorUrl": "https://www.flickr.com/people/sebetlo/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Taputapuatea_marae_Raiatea.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Taputapuatea_marae_Raiatea.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "licenseEvidence": "Wikimedia Commons records the Flickr original as CC BY 2.0 after a license check.",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Stone architecture of the Taputapuātea marae on Raiātea.",
+      "caption": "Part of the coastal Taputapuātea complex at Ōpoa, near the lagoon and its reef pass.",
+      "changes": "Photograph reproduced as supplied.",
+      "bytes": 448170,
+      "sha256": "79e884298610bdbc818e422852d47056e6f1c3eb182db9a3e9473719037b40de",
+      "guideIds": [
+        "central-east-polynesia"
+      ],
+      "checkedAt": "2026-12-08",
+      "projectLicenseApplies": false
     }
   ]
 }

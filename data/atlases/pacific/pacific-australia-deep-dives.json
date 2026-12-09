@@ -9,10 +9,10 @@
         "asia-pacific"
       ],
       "category": "places",
-      "title": "Wallacea to Sahul: Early Hominins, Sea Crossings & Deep-Time Pioneers",
-      "description": "A million years of strait crossings across Flores, Sulawesi, Timor, Alor, and Raja Ampat leading into Pleistocene Sahul.",
-      "intro": "Even at glacial low sea stands, deep oceanic trenches separated Southeast Asia (Sunda) from Australia and New Guinea (Sahul). Yet hominins reached Flores over one million years ago and Homo sapiens sailed east to Raja Ampat and Arnhem Land before 50,000 years ago.",
-      "scope": "Archaic Wallacean hominins (Wolo Sege, Mata Menge, Liang Bua), Sulawesi karst art, pelagic fisheries in Timor and Alor, Denisovan genomic admixture, and the Northern Route gateway at Mololo Cave.",
+      "title": "Wallacea to Sahul across deep-water islands",
+      "description": "Where researchers found million-year-old stone tools, small-bodied hominin fossils, early rock art, marine food and evidence for crossings toward Sahul.",
+      "intro": "Even at Ice Age low sea levels, deep channels separated the islands between mainland Southeast Asia and Sahul. Stone tools show hominins reached Flores and Sulawesi more than a million years ago. Much later, rock art, worked resin, fish bones and transported animals give different views of life across the islands.",
+      "scope": "Flores, Sulawesi, Timor, Alor, the Tanimbar Islands and Raja Ampat, from the earliest stone tools to Late Pleistocene crossings.",
       "map": {
         "bounds": [
           117,
@@ -20,187 +20,210 @@
           136,
           2
         ],
-        "scope": "Basin and karst cave localities bridging Wallacea and northern Sahul; coastlines show modern sea levels rather than exposed Pleistocene continental shelves.",
+        "scope": "Modern relief shows the deep-water chain between the Sunda and Sahul shelves. Earlier shores were farther seaward. Site markers identify archaeological evidence, with some caves shown at island scale.",
         "points": [
           {
             "id": "wolo-sege-mata-menge",
-            "label": "Wolo Sege & Mata Menge (Flores)",
+            "label": "Wolo Sege and Mata Menge, Soʻa Basin",
             "coordinates": [
               121.1,
               -8.69
             ],
-            "date": "c. 1.02 Ma–700 ka",
-            "description": "Stone tools at Wolo Sege and miniature early Middle Pleistocene mandibles/humerus at Mata Menge reveal diminutive hominins settled Flores well before Homo sapiens.",
+            "date": "Tools by 1.02 million years ago. Fossils about 700,000 years ago.",
+            "description": "A volcanic layer seals older tools at Wolo Sege. A different deposit at Mata Menge held very small jaws, teeth and an adult upper arm fragment.",
             "sources": [
-              "https://doi.org/10.1038/nature17663",
-              "https://doi.org/10.1038/nature17999",
-              "https://doi.org/10.64628/aa.6pvhpfwuw",
-              "https://doi.org/10.3390/quat4040031"
+              "https://doi.org/10.1038/nature08844",
+              "https://www.nature.com/articles/s41467-024-50649-7"
             ]
           },
           {
             "id": "liang-bua",
-            "label": "Liang Bua Cave (Flores)",
+            "label": "Liang Bua, western Flores",
             "coordinates": [
               120.44,
               -8.53
             ],
-            "date": "c. 190–50 ka",
-            "description": "Limestone cavern yielding Homo floresiensis skeletons (~100–60 ka) and stone industries ending around a 61 ka regional drying pulse.",
+            "date": "Fossils about 100,000–60,000 years ago",
+            "description": "The revised cave sequence dates Homo floresiensis fossils separately from the stone-artifact assemblage, which extends to about 50,000 years ago.",
             "sources": [
-              "https://doi.org/10.1038/nature02956",
-              "https://doi.org/10.1038/nature02999",
-              "https://doi.org/10.1038/nature17179",
-              "https://doi.org/10.1038/s43247-025-02961-3",
-              "https://doi.org/10.1126/sciadv.aeb7219"
+              "https://doi.org/10.1038/nature17179"
             ]
           },
           {
             "id": "maros-walanae",
-            "label": "Walanae Basin & Maros Karst (Sulawesi)",
+            "label": "Calio, Walanae valley",
             "coordinates": [
-              119.65,
-              -4.95
+              120.01,
+              -4.34
             ],
-            "date": ">1.04 Ma tools; ≥67.8 ka art",
-            "description": "Early Pleistocene river-terrace artifacts (>1 Ma) plus the world's oldest dated cave hand stencils and figurative scenes in Maros–Pangkep karsts.",
+            "date": "Tools at least 1.04 million years old",
+            "description": "Dating of sediment and fossil teeth brackets tool-bearing layers, potentially as early as 1.48 million years ago. The toolmakers’ species is unknown.",
             "sources": [
-              "https://doi.org/10.1038/nature16448",
-              "https://doi.org/10.1038/s41586-025-09968-y",
-              "https://doi.org/10.1080/00438243.2023.2172074",
-              "https://doi.org/10.1371/journal.pone.0257273"
+              "https://www.nature.com/articles/s41586-025-09348-6"
+            ]
+          },
+          {
+            "id": "maros-karst",
+            "label": "Maros–Pangkep karst, southwestern Sulawesi",
+            "coordinates": [
+              119.62,
+              -4.98
+            ],
+            "date": "Painted scene at least 51,200 years old",
+            "description": "Dated mineral growth over the pigment at Leang Karampuang gives a minimum age for the composition.",
+            "sources": [
+              "https://www.nature.com/articles/s41586-024-07541-7"
+            ]
+          },
+          {
+            "id": "muna",
+            "label": "Liang Metanduno, Muna Island",
+            "coordinates": [
+              122.66,
+              -4.9
+            ],
+            "date": "Hand stencil at least 67,800 years old",
+            "description": "A calcite layer over pigment was dated. The stencil itself was already present when the calcite grew.",
+            "sources": [
+              "https://doi.org/10.1038/s41586-025-09968-y"
             ]
           },
           {
             "id": "timor-alor",
-            "label": "Asitau Kuru (Timor) & Tron Bon Lei (Alor)",
+            "label": "Asitau Kuru, eastern Timor",
             "coordinates": [
-              125,
+              127.28,
+              -8.42
+            ],
+            "date": "Pelagic fish remains by around 42,000 years ago",
+            "description": "The shelter is also known as Jerimalai. Shell hooks come from much younger deposits than the earliest offshore fish remains.",
+            "sources": [
+              "https://doi.org/10.1126/science.1207703",
+              "https://doi.org/10.1080/00438243.2023.2172072"
+            ]
+          },
+          {
+            "id": "alor",
+            "label": "Tron Bon Lei, Alor",
+            "coordinates": [
+              124.55,
               -8.35
             ],
-            "date": "c. 44–7 ka",
-            "description": "Deep maritime caves documenting ~44 ka pelagic tuna capture, rotating shell fishhooks, and Pleistocene obsidian transfers among Lesser Sunda islands.",
+            "date": "Shell hooks about 12,000 years ago",
+            "description": "Five hooks accompanied a burial. Their context is separate from the earlier fish remains at Timor.",
             "sources": [
-              "https://doi.org/10.1016/j.quascirev.2020.106599",
-              "https://doi.org/10.1080/00438243.2023.2172072",
-              "https://doi.org/10.1080/15564894.2017.1285834",
-              "https://doi.org/10.1038/s41467-020-15969-4"
+              "https://doi.org/10.15184/aqy.2017.186"
+            ]
+          },
+          {
+            "id": "elivavan",
+            "label": "Elivavan, Fordata Island",
+            "coordinates": [
+              131.96,
+              -7.04
+            ],
+            "date": "Wallaby bones in deposits about 42,000 years old",
+            "description": "A 2026 excavation report proposes that people carried two marsupials over open water. The find comes from one excavated test pit.",
+            "sources": [
+              "https://doi.org/10.1126/science.aeh5214",
+              "https://www.anu.edu.au/news/all-news/wallabies-the-first-animals-humans-carried-across-the-sea-42000-years-ago"
             ]
           },
           {
             "id": "mololo-waigeo",
-            "label": "Mololo Cave (Waigeo, Raja Ampat)",
+            "label": "Mololo Cave, Waigeo",
             "coordinates": [
-              130.73,
-              -0.3
+              130.917,
+              -0.306
             ],
-            "date": "c. 55–50 ka",
-            "description": "Equatorial karst shelter recording the earliest radiocarbon-dated human plant-resin processing and foraging along the Northern Route into Sahul.",
+            "date": "Worked resin from about 49,600 to beyond 55,000 cal BP",
+            "description": "The small piece of resin has flat surfaces and scrape marks. Near the limit of radiocarbon dating, its age is approximate; the object’s purpose is unknown.",
             "sources": [
-              "https://doi.org/10.15184/aqy.2024.83",
-              "https://doi.org/10.1016/j.jhevol.2018.10.003",
-              "https://doi.org/10.70460/jpa.v15i1.375"
+              "https://doi.org/10.15184/aqy.2024.83"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Archaic island hominins across Wallace's Line",
+          "heading": "Flores and Sulawesi before Homo sapiens",
           "paragraphs": [
             {
-              "text": "Archaeological horizons in the So'a Basin of Flores (Wolo Sege, 1.02 Ma) and Sulawesi's Walanae Valley prove that early hominins repeatedly crossed open deep-water channels without terrestrial bridges. By 700,000 years ago at Mata Menge, isolated selective pressures had already produced tiny hominins ancestral to Homo floresiensis.",
+              "text": "At Wolo Sege on Flores, a volcanic deposit that erupted 1.02 ± 0.02 million years ago overlies stone tools. At Calio on Sulawesi, tools occur in layers dated to at least 1.04 million years ago, and possibly as early as 1.48 million. The finds place hominins on islands across deep water. The tools alone do not establish how the crossings happened or identify who made them.",
               "sources": [
-                "https://doi.org/10.1038/nature17663",
-                "https://doi.org/10.1038/nature17999",
-                "https://doi.org/10.1038/nature16448",
-                "https://doi.org/10.1016/j.anthro.2022.102997"
+                "https://doi.org/10.1038/nature08844",
+                "https://www.nature.com/articles/s41586-025-09348-6"
               ]
             },
             {
-              "text": "Revised stratigraphy at Liang Bua shows that Homo floresiensis disappeared shortly after 60–50 ka amid monsoon aridification—right around the window when modern human voyagers and ancient Denisovan-introgressed lineages crossed Wallacea toward Sahul.",
+              "text": "Mata Menge’s fossils show that very small-bodied hominins lived on Flores about 700,000 years ago. Kaifu and colleagues identified a fragment of a tiny adult upper arm bone, alongside very small teeth. They interpret the Mata Menge population as an early part of the lineage later represented by Homo floresiensis at Liang Bua.",
               "sources": [
-                "https://doi.org/10.1038/nature17179",
-                "https://doi.org/10.1038/s43247-025-02961-3",
-                "https://doi.org/10.1101/2020.07.24.219048",
-                "https://doi.org/10.3390/genes13122373"
+                "https://www.nature.com/articles/s41467-024-50649-7",
+                "https://doi.org/10.1038/nature17179"
               ]
             }
           ]
         },
         {
-          "heading": "Oceanographic corridors into Sahul",
+          "heading": "Liang Bua and the limits of its chronology",
           "paragraphs": [
             {
-              "text": "Agent-based drift and least-cost voyaging models show both a Northern Route (Kalimantan → Sulawesi → Moluccas → Bird's Head New Guinea) and a Southern Route (Bali → Flores → Timor → NW Australia Shelf), substantiated directly by 55–50 ka tree-resin finds at Mololo Cave and 67.8–44 ka sites in Sulawesi, Timor, and Alor.",
+              "text": "The revised sequence places Homo floresiensis fossils between about 100,000 and 60,000 years ago. Stone artifacts attributed in the study to that population range from around 190,000 to 50,000 years ago. Those brackets are the ages of finds in the cave. The last surviving population and the cause of its disappearance remain unknown.",
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2018.10.003",
-                "https://doi.org/10.15184/aqy.2024.83",
+                "https://doi.org/10.1038/nature17179"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Rock art in distinct parts of Sulawesi",
+          "paragraphs": [
+            {
+              "text": "At Liang Metanduno on Muna, uranium-series dating of calcite over a hand stencil gives a minimum age of 67,800 years. The authors attribute the stencil to Homo sapiens on stylistic and regional grounds. At Leang Karampuang in southwestern Sulawesi, a nearby but separate research programme used calcium carbonate above a painted composition to establish a minimum of 51,200 years.",
+              "sources": [
                 "https://doi.org/10.1038/s41586-025-09968-y",
-                "https://doi.org/10.1016/j.quascirev.2020.106599"
-              ]
-            }
-          ],
-          "columns": [
-            "Site / Basin",
-            "Age Range",
-            "Key Evidence"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Wolo Sege & Mata Menge (Flores)",
-                "~1.02 Ma–700 ka",
-                "Stone flakes & early small-bodied hominin fossils"
-              ],
-              "sources": [
-                "https://doi.org/10.1038/nature17663",
-                "https://doi.org/10.1038/nature17999"
-              ]
-            },
-            {
-              "cells": [
-                "Walanae & Maros–Pangkep (Sulawesi)",
-                ">1.04 Ma; ≥67.8 ka art",
-                "Oldest Sulawesi tools & deep parietal stencils"
-              ],
-              "sources": [
-                "https://doi.org/10.1038/nature16448",
-                "https://doi.org/10.1038/s41586-025-09968-y"
-              ]
-            },
-            {
-              "cells": [
-                "Liang Bua (Flores)",
-                "~190–50 ka",
-                "Homo floresiensis skeletons & decline after ~61 ka"
-              ],
-              "sources": [
-                "https://doi.org/10.1038/nature17179",
-                "https://doi.org/10.1038/s43247-025-02961-3"
-              ]
-            },
-            {
-              "cells": [
-                "Mololo Cave (Waigeo, Raja Ampat)",
-                "c. 55–50 ka",
-                "Northern Route Sahul gateway & tree resin processing"
-              ],
-              "sources": [
-                "https://doi.org/10.15184/aqy.2024.83"
+                "https://www.nature.com/articles/s41586-024-07541-7"
               ]
             }
           ]
         },
         {
-          "heading": "Denisovan admixture & island paleogenomics",
+          "heading": "Fishing and animal movement on the southern islands",
           "paragraphs": [
             {
-              "text": "Whole-genome studies across Wallacea, Papua New Guinea, and Australia show that Sahul ancestors received multiple pulses of archaic Denisovan DNA along island bottlenecks, alongside middle-Holocene hunter-gatherer genetic links excavated in Sulawesi.",
+              "text": "Timor’s Asitau Kuru has fish remains, including pelagic species, by about 42,000 years ago. A shell hook there comes from deposits dated to around 23,000–16,000 years ago. At Tron Bon Lei on Alor, five shell hooks accompanied a later Pleistocene burial. Stone sourcing provides a separate record of contact across the islands.",
               "sources": [
-                "https://doi.org/10.3390/genes13122373",
-                "https://doi.org/10.1101/2020.07.24.219048",
-                "https://doi.org/10.1038/s41586-021-03823-6"
+                "https://doi.org/10.1126/science.1207703",
+                "https://doi.org/10.15184/aqy.2017.186",
+                "https://doi.org/10.1080/00438243.2023.2172072"
+              ]
+            },
+            {
+              "text": "At Elivavan on Fordata, a study published in December 2026 reports bones of an agile wallaby and a pademelon in early deposits about 42,000 years old. The authors argue that people brought the animals from Sahul because the island lay across deep channels and both animals were absent from its known native fauna. The study leaves open why people carried the animals and where they embarked.",
+              "sources": [
+                "https://doi.org/10.1126/science.aeh5214",
+                "https://www.anu.edu.au/news/all-news/wallabies-the-first-animals-humans-carried-across-the-sea-42000-years-ago"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Waigeo and the possible routes into Sahul",
+          "paragraphs": [
+            {
+              "text": "Radiocarbon measurements place a piece of worked tree resin from Mololo Cave near 50,000 years ago. Even with lower seas, access to Waigeo required water crossings. Geographical models identify possible northern and southern routes into Sahul. The dated sites show that people reached different islands. The order and itinerary of the earliest successful crossings remain open.",
+              "sources": [
+                "https://doi.org/10.15184/aqy.2024.83",
+                "https://doi.org/10.1016/j.jhevol.2018.10.003"
+              ]
+            },
+            {
+              "text": "A 2025 mitochondrial DNA study found evidence consistent with early settlement of Sahul and dispersal along more than one route. Ancient DNA from a much later burial at Leang Panninge records a different chapter of Sulawesi’s population history. Neither study identifies the toolmakers at Calio or the inhabitants of Flores a million years ago.",
+              "sources": [
+                "https://doi.org/10.1126/sciadv.ady9493",
+                "https://doi.org/10.1038/s41586-021-03823-6",
+                "https://www.nature.com/articles/s41586-025-09348-6",
+                "https://doi.org/10.1038/nature08844"
               ]
             }
           ]
@@ -208,123 +231,63 @@
       ],
       "sources": [
         {
-          "title": "Adam Brumm (2016) · Age and context of the oldest known hominin fossils from Flores",
-          "url": "https://doi.org/10.1038/nature17663"
+          "title": "Brumm and colleagues, the Wolo Sege stone tools and dated volcanic layer",
+          "url": "https://doi.org/10.1038/nature08844"
         },
         {
-          "title": "Gerrit D. van den Bergh (2016) · Homo floresiensis-like fossils from the early Middle Pleistocene of Flores",
-          "url": "https://doi.org/10.1038/nature17999"
+          "title": "Kaifu and colleagues, early small-bodied hominins at Mata Menge",
+          "url": "https://www.nature.com/articles/s41467-024-50649-7"
         },
         {
-          "title": "Gerrit D. van den Bergh (2016) · A 700,000-year-old fossil find shows the Hobbits’ ancestors were even smaller",
-          "url": "https://doi.org/10.64628/aa.6pvhpfwuw"
-        },
-        {
-          "title": "Meagan Powley (2021) · The Stegodon Bonebed of the Middle Pleistocene Archaeological Site Mata Menge (Flores, Indonesia): Taphonomic Agents in Site Formation",
-          "url": "https://doi.org/10.3390/quat4040031"
-        },
-        {
-          "title": "Michael J. Morwood (2004) · Archaeology and age of a new hominin from Flores in eastern Indonesia",
-          "url": "https://doi.org/10.1038/nature02956"
-        },
-        {
-          "title": "P. Brown (2004) · A new small-bodied hominin from the Late Pleistocene of Flores, Indonesia",
-          "url": "https://doi.org/10.1038/nature02999"
-        },
-        {
-          "title": "Thomas Sutikna (2016) · Revised stratigraphy and chronology for Homo floresiensis at Liang Bua in Indonesia",
+          "title": "Sutikna and colleagues, revised Liang Bua stratigraphy and chronology",
           "url": "https://doi.org/10.1038/nature17179"
         },
         {
-          "title": "Michael K. Gagan (2025) · Onset of summer aridification and the decline of Homo floresiensis at Liang Bua 61,000 years ago",
-          "url": "https://doi.org/10.1038/s43247-025-02961-3"
+          "title": "Calio excavations and dating of early Pleistocene tools",
+          "url": "https://www.nature.com/articles/s41586-025-09348-6"
         },
         {
-          "title": "E. Grace Veatch (2026) · Taphonomic analysis at Liang Bua reveals the behavioral and technological capabilities of Homo floresiensis",
-          "url": "https://doi.org/10.1126/sciadv.aeb7219"
-        },
-        {
-          "title": "Gerrit D. van den Bergh (2016) · Earliest hominin occupation of Sulawesi, Indonesia",
-          "url": "https://doi.org/10.1038/nature16448"
-        },
-        {
-          "title": "Adhi Agus Oktaviana (2026) · Rock art from at least 67,800 years ago in Sulawesi",
+          "title": "Oktaviana and colleagues, dated hand stencils on Muna",
           "url": "https://doi.org/10.1038/s41586-025-09968-y"
         },
         {
-          "title": "Rintaro Ono (2022) · Early modern human migration into Sulawesi and Island adaptation in Wallacea",
-          "url": "https://doi.org/10.1080/00438243.2023.2172074"
+          "title": "Oktaviana and colleagues, dating a painted scene at Leang Karampuang",
+          "url": "https://www.nature.com/articles/s41586-024-07541-7"
         },
         {
-          "title": "Adam Brumm (2021) · Skeletal remains of a Pleistocene modern human (Homo sapiens) from Sulawesi",
-          "url": "https://doi.org/10.1371/journal.pone.0257273"
+          "title": "O’Connor, Ono and Clarkson, fish remains and later shell hooks on Timor",
+          "url": "https://doi.org/10.1126/science.1207703"
         },
         {
-          "title": "Shimona Kealy (2020) · Forty-thousand years of maritime subsistence near a changing shoreline on Alor Island (Indonesia)",
-          "url": "https://doi.org/10.1016/j.quascirev.2020.106599"
+          "title": "O’Connor and colleagues, fishhooks found in a burial on Alor",
+          "url": "https://doi.org/10.15184/aqy.2017.186"
         },
         {
-          "title": "Sue O’Connor (2022) · Terminal Pleistocene emergence of maritime interaction networks across Wallacea",
+          "title": "O’Connor and colleagues, terminal Pleistocene exchange in Wallacea",
           "url": "https://doi.org/10.1080/00438243.2023.2172072"
         },
         {
-          "title": "Stuart Hawkins (2017) · Human Palaeoecological Interactions and Owl Roosting at Tron Bon Lei, Alor Island, Eastern Indonesia",
-          "url": "https://doi.org/10.1080/15564894.2017.1285834"
+          "title": "Kaharudin and colleagues, evidence for transport of two marsupials to Fordata",
+          "url": "https://doi.org/10.1126/science.aeh5214"
         },
         {
-          "title": "Patrick Roberts (2020) · Isotopic evidence for initial coastal colonization and subsequent diversification in the human occupation of Wallacea",
-          "url": "https://doi.org/10.1038/s41467-020-15969-4"
+          "title": "Australian National University, the Fordata excavation and study account",
+          "url": "https://www.anu.edu.au/news/all-news/wallabies-the-first-animals-humans-carried-across-the-sea-42000-years-ago"
         },
         {
-          "title": "Dylan Gaffney (2024) · Human dispersal and plant processing in the Pacific 55 000–50 000 years ago",
+          "title": "Gaffney and colleagues, early occupation and plant processing on Waigeo",
           "url": "https://doi.org/10.15184/aqy.2024.83"
         },
         {
-          "title": "Shimona Kealy (2018) · Least-cost pathway models indicate northern human dispersal from Sunda to Sahul",
+          "title": "Kealy and colleagues, modelling possible sea crossings to Sahul",
           "url": "https://doi.org/10.1016/j.jhevol.2018.10.003"
         },
         {
-          "title": "Daud Aris Tanudirjo (2025) · Rock Painting Traditions around Waigeo Island, Raja Ampat, West New Guinea",
-          "url": "https://doi.org/10.70460/jpa.v15i1.375"
+          "title": "2025 mitochondrial DNA analysis of the settlement of Sahul",
+          "url": "https://doi.org/10.1126/sciadv.ady9493"
         },
         {
-          "title": "Thomas Ingicco (2022) · The early lithic productions of Island Southeast Asia: Traditions or convergences?",
-          "url": "https://doi.org/10.1016/j.anthro.2022.102997"
-        },
-        {
-          "title": "et al. (2020) · Introgression, hominin dispersal and megafaunal survival in Late Pleistocene Island Southeast Asia",
-          "url": "https://doi.org/10.1101/2020.07.24.219048"
-        },
-        {
-          "title": "Leonard Taufik (2022) · Human Genetic Research in Wallacea and Sahul: Recent Findings and Future Prospects",
-          "url": "https://doi.org/10.3390/genes13122373"
-        },
-        {
-          "title": "Adam Brumm (2006) · Early stone technology on Flores and its implications for Homo floresiensis",
-          "url": "https://doi.org/10.1038/nature04618"
-        },
-        {
-          "title": "Gerrit D. van den Bergh (2008) · The Liang Bua faunal remains: a 95k.yr. sequence from Flores, East Indonesia",
-          "url": "https://doi.org/10.1016/j.jhevol.2008.08.015"
-        },
-        {
-          "title": "Robin Dennell (2013) · The origins and persistence of Homo floresiensis on Flores: biogeographical and ecological perspectives",
-          "url": "https://doi.org/10.1016/j.quascirev.2013.06.031"
-        },
-        {
-          "title": "Patrick Roberts (2022) · Fossils, fish and tropical forests: prehistoric human adaptations on the island frontiers of Oceania",
-          "url": "https://doi.org/10.1098/rstb.2020.0495"
-        },
-        {
-          "title": "Ceri Shipton (2019) · Shell Adzes, Exotic Obsidian, and Inter-Island Voyaging in the Early and Middle Holocene of Wallacea",
-          "url": "https://doi.org/10.1080/15564894.2019.1581306"
-        },
-        {
-          "title": "Peter S. Bellwood (2019) · The Indonesian–Australian Archaeological Research Project in the Northern Moluccas",
-          "url": "https://doi.org/10.22459/ta50.2019.01"
-        },
-        {
-          "title": "Selina Carlhoff (2021) · Genome of a middle Holocene hunter-gatherer from Wallacea",
+          "title": "Carlhoff and colleagues, ancient DNA from Leang Panninge, Sulawesi",
           "url": "https://doi.org/10.1038/s41586-021-03823-6"
         }
       ],

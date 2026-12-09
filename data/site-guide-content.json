@@ -16079,13 +16079,19 @@
     {
       "id": "central-east-polynesia",
       "title": "Society, Cook and Marquesas island histories",
-      "intro": "Waterlogged coastal deposits, Marquesan valleys, Society Islands marae and teachers crossing to Aitutaki connect distinct archipelagos over several centuries.",
+      "intro": "Waterlogged ground on Huahine preserved objects of wood and fibre. Stone tools at Hatiheu point to exchange between Marquesan islands, and the reef pass at Taputapuātea helps explain how crews reached the marae. A later record follows two Polynesian teachers to Aitutaki.",
       "sections": [
         {
-          "heading": "Preservation on Huahine",
+          "heading": "Huahine · the wood and fibre of Faʻahia",
           "paragraphs": [
             {
-              "text": "At Fa‘ahia, waterlogged deposits on Huahine preserved wood and fiber alongside harder artifacts. That unusual preservation opens questions that stone tools alone cannot answer. It also gives a reason to check what each radiocarbon sample actually dates. The deposit records changes in a coastal place used by people with skills in making, sailing and fishing.",
+              "text": "Excavations near the reef pass uncovered wood and fibre objects seldom preserved on tropical coasts. Twelve radiocarbon samples of short-lived material place the lowest cultural layer around 1050–1160 CE. The map of the excavations shows how the 2007 trenches relate to earlier work beside the pond and lagoon.",
+              "sources": [
+                "https://pacificarchaeology.org/index.php/journal/article/download/279/342/1923"
+              ]
+            },
+            {
+              "text": "Earlier excavators proposed that a tsunami or storm ended the settlement. Anderson and colleagues found signs of moving water and suggested stream overflow for some deposits. Water could move tools and pieces of timber after use. The dates from the lowest layer give firmer evidence for early activity.",
               "sources": [
                 "https://pacificarchaeology.org/index.php/journal/article/download/279/342/1923"
               ]
@@ -16094,10 +16100,10 @@
           "rows": []
         },
         {
-          "heading": "Marquesan valleys",
+          "heading": "Nuku Hiva · Hatiheu Valley and its stone sources",
           "paragraphs": [
             {
-              "text": "On Nuku Hiva, Hatiheu Valley shows the local use of fertile ground by the late thirteenth to late fourteenth century. This evidence extends the existing Nuku Hiva entries into a separate valley. Regionally comparable evidence is available for a small number of intensively excavated sites. It gives starting points for comparing household life without implying a uniform settlement date across the archipelago.",
+              "text": "At Pahumanoo-te-tai, radiocarbon dates place early use in the late 1200s to late 1300s. The excavated remains include evidence of a structure, cooking and adze manufacture. Analysis links stone to the East Hatiheu quarry, other Nuku Hiva sources and Eiao Island. One sample may come from the southern Marquesas.",
               "sources": [
                 "https://pacificarchaeology.org/index.php/journal/article/view/Allen_AcAlister"
               ]
@@ -16106,13 +16112,26 @@
           "rows": []
         },
         {
-          "heading": "Ceremonial and missionary connections",
+          "heading": "Raiātea · the shore and valleys of Taputapuātea",
           "paragraphs": [
             {
-              "text": "On Raiātea, the shore and valleys at Taputapuātea include different forms of marae, places with ceremonial and political roles. Relations among sacred places, upland cultivation and maritime access fit into a long local sequence. Later, two Polynesian teachers linked the Society and Cook Islands through missionary travel. Their arrival on Aitutaki in 1821 belongs in a history of ocean crossings and local decisions, as much as in an account of an overseas church.",
+              "text": "The coastal marae looks across the lagoon toward the sacred reef pass of Te Ava Moʻa. People welcomed visiting crews there before they continued to the ceremonial complex. Inland, the Ōpoa and Hotopuʻu valleys hold older marae, agricultural terraces and traces of houses. UNESCO associates the rise of the coastal marae with the Tamatoa chiefs and a wider political and ceremonial alliance.",
               "sources": [
-                "https://whc.unesco.org/en/list/1529/",
+                "https://whc.unesco.org/en/list/1529/"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Aitutaki · Papeiha and Vahapata arrive in 1821",
+          "paragraphs": [
+            {
+              "text": "The Cook Islands Christian Church dates the arrival of Papeiha and Vahapata with John Williams to 26 October 1821. Williams’s account describes how members of the church chose the two Polynesian teachers. The Cook Islands proclamation also names Aitutaki leaders Tamatoa Uma-tetiki and Tepaki, who helped shape the reception of the mission.",
+              "sources": [
                 "https://cicc.net.ck/index.php/bicentennial/113-welcome",
+                "https://preview.wellcomecollection.org/works/ecjb2pbu/items?canvas=68",
+                "https://www.cicc.net.ck/images/Bicentennial2023/Proclamation.pdf#page=2",
                 "https://blogs.soas.ac.uk/archives/2020/10/02/cook-islander-missionaries-recovering-hidden-histories-from-missionary-archives/"
               ]
             }
@@ -16120,55 +16139,41 @@
           "rows": []
         },
         {
-          "heading": "How the chronology fits",
-          "paragraphs": [
-            {
-              "text": "Samples from the lower cultural layer at Fa‘ahia place early local activity between 1050 and 1160. At Pahumanoo-te-tai the authors instead describe an estimated window for the first dated use of a valley locale. Taputapuātea’s heritage chronology spans different monuments and parts of the site. Comparing their dates shows how maritime connections could persist while local communities changed at their own pace.",
-              "sources": [
-                "https://pacificarchaeology.org/index.php/journal/article/download/279/342/1923",
-                "https://pacificarchaeology.org/index.php/journal/article/view/Allen_AcAlister",
-                "https://whc.unesco.org/en/list/1529/"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Dated places and evidence",
+          "heading": "What the dates refer to",
           "paragraphs": [],
           "rows": [
             {
               "name": "Fa‘ahia, Huahine",
-              "dates": "1,050–1,160 CE",
+              "dates": "1050–1160 CE",
               "architecture": "Waterlogged deposits preserve perishable material from early Society Island activity, including wood and fiber objects.",
-              "limits": "New short-lived samples date the lowest cultural layer; later artifacts and older inbuilt-age samples are separate evidence.",
+              "limits": "Twelve samples from short-lived material date the lowest cultural layer. Flooding may have moved objects in younger deposits.",
               "sources": [
                 "https://pacificarchaeology.org/index.php/journal/article/download/279/342/1923"
               ]
             },
             {
               "name": "Pahumanoo-te-tai (Hatiheu Valley, Nuku Hiva)",
-              "dates": "1,275–1,400 CE",
+              "dates": "About 1275–1400 CE",
               "architecture": "Excavation and AMS dating place early human use at Pahumanoo-te-tai in the late thirteenth to late fourteenth century.",
-              "limits": "Rounded historical range for the evidence of early local use.",
+              "limits": "The excavated locality gives a bracket for early activity in this part of Hatiheu Valley.",
               "sources": [
                 "https://pacificarchaeology.org/index.php/journal/article/view/Allen_AcAlister"
               ]
             },
             {
               "name": "Taputapuātea (Ōpoa, Raiātea)",
-              "dates": "1,300–1,799 CE",
+              "dates": "About 1300–1800 CE",
               "architecture": "The historical complex includes ceremonial marae near the coast and in the valleys, with the prominence of Taputapuātea linked to the Tamatoa chiefs.",
-              "limits": "Broad heritage chronology for examples in the complex, separate from any single building’s foundation.",
+              "limits": "A broad heritage chronology for several components in the complex.",
               "sources": [
                 "https://whc.unesco.org/en/list/1529/"
               ]
             },
             {
               "name": "Aitutaki",
-              "dates": "1,821 CE",
+              "dates": "26 October 1821",
               "architecture": "The Cook Islands Christian Church identifies Papeiha and Vahapata as teachers who arrived from the Society Islands with John Williams.",
-              "limits": "Documented date in the church’s historical account.",
+              "limits": "Date recorded by the Cook Islands Christian Church for this landing.",
               "sources": [
                 "https://cicc.net.ck/index.php/bicentennial/113-welcome"
               ]
@@ -16196,6 +16201,14 @@
         {
           "url": "https://blogs.soas.ac.uk/archives/2020/10/02/cook-islander-missionaries-recovering-hidden-histories-from-missionary-archives/",
           "title": "SOAS Library Special Collections — Cook Islander missionaries: recovering hidden histories from missionary archives"
+        },
+        {
+          "url": "https://preview.wellcomecollection.org/works/ecjb2pbu/items?canvas=68",
+          "title": "John Williams, published account of selecting the Aitutaki teachers, Wellcome Collection"
+        },
+        {
+          "url": "https://www.cicc.net.ck/images/Bicentennial2023/Proclamation.pdf#page=2",
+          "title": "Cook Islands Christian Church, bicentennial proclamation naming the early teachers and Aitutaki leaders"
         }
       ]
     },

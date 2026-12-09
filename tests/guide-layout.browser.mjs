@@ -720,6 +720,29 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-sahul-wallacea-hominins.html");
+  const wallacea = page.locator("#area-map svg a");
+  assert.equal(await wallacea.count(),9);
+  await wallacea.nth(7).click();
+  await page.waitForURL(/#find-elivavan$/);
+  const wallaceaPopup = page.locator(".guide-map-popup:not([hidden])");
+  await wallaceaPopup.waitFor({state:"visible"});
+  assert.match(await wallaceaPopup.textContent(),/42,000 years old/);
+  const fossils = page.locator('img[src$="mata-menge-fossils.jpg"]');
+  await fossils.scrollIntoViewIfNeeded();
+  await fossils.evaluate(img=>img.decode());
+  await page.goto(url + "sites/central-east-polynesia.html");
+  const centralPolynesia = page.locator("#place-map .guide-place-terrain");
+  assert.ok((await centralPolynesia.boundingBox()).y<550);
+  assert.equal(await centralPolynesia.getByRole("link").count(),4);
+  await centralPolynesia.getByRole("link",{name:/Huahine · early deposits/}).click();
+  await page.waitForURL(/#section-0$/);
+  assert.match(await page.locator("#section-0").textContent(),/1050–1160 CE/);
+  for (const file of ["faahia-excavation-plan.jpg","taputapuatea-marae.jpg"]) {
+    const image = page.locator("img[src$=\""+file+"\"]");
+    await image.scrollIntoViewIfNeeded();
+    await image.evaluate(img=>img.decode());
+  }
   await page.goto(url + "sites/rapa-nui.html");
   const rapanui = page.locator("#place-map .guide-place-terrain");
   assert.ok((await rapanui.boundingBox()).y<550);

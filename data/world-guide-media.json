@@ -4,7 +4,8 @@
     {
       "id": "mololo-resin-figure",
       "guideIds": [
-        "world-new-guinea-highlands-exchange"
+        "world-new-guinea-highlands-exchange",
+        "world-sahul-wallacea-hominins"
       ],
       "file": "mololo-resin-figure.jpg",
       "width": 1583,
@@ -3611,6 +3612,24 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/MungoNationalParkWallsOfChina.jpg",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "wallacea-mata-menge-fossils",
+      "guideIds": [
+        "world-sahul-wallacea-hominins"
+      ],
+      "file": "mata-menge-fossils.jpg",
+      "width": 2000,
+      "height": 1882,
+      "sha256": "d2d331b5614cceab4de8f50d59d029903df8eeb727b7f211d29af35fea735553",
+      "title": "Mata Menge fossils compared with a later Flores specimen",
+      "alt": "Separate photographs of a small upper arm bone fragment and teeth from Mata Menge alongside larger comparison views and millimetre scales.",
+      "caption": "Kaifu and colleagues, Figure 1. The four central views show the small adult humeral fragment from Mata Menge. The outer photographs show the later Liang Bua comparison specimen. The lower panels show two Mata Menge teeth. Re-encoded as JPEG.",
+      "credit": "Yousuke Kaifu and colleagues",
+      "sourceUrl": "https://www.nature.com/articles/s41467-024-50649-7/figures/1",
+      "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-024-50649-7/MediaObjects/41467_2024_50649_Fig1_HTML.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }

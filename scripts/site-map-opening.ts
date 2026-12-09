@@ -345,6 +345,27 @@ const openings: Partial<Record<string,Opening>> = {
       {label:'Earlier Lapita settlements',href:'world-west-polynesia-tonga-fiji-samoa.html#area-map'},
     ],
   },
+  'central-east-polynesia': {
+    title:'Across the Cook, Society and Marquesas islands',
+    terrainAlt:'Regional relief map with Aitutaki to the southwest, Huahine and Raiātea near the middle, and Nuku Hiva in the northeast',
+    caption:'Use the numbered places to open an excavation, a ceremonial landscape or the account of the voyage to Aitutaki. The map shows their locations across the ocean.',
+    labels:[{name:'COOK ISLANDS',coordinates:[-158.5,-20.3]},{name:'SOCIETY ISLANDS',coordinates:[-149.4,-17.5]},{name:'MARQUESAS',coordinates:[-138.9,-7.6]}],
+    groups:[
+      {heading:'Society Islands',tone:'green',places:[
+        {id:'faahia',name:'Huahine · early deposits at Faʻahia',coordinates:[-151.03,-16.72],section:0,row:null,offset:[13,-12]},
+        {id:'taputapuatea',name:'Raiātea · Taputapuātea marae and reef pass',coordinates:[-151.37,-16.84],section:2,row:null,offset:[-13,12]},
+      ]},
+      {heading:'Cook Islands and Marquesas',tone:'blue',places:[
+        {id:'hatiheu',name:'Nuku Hiva · Hatiheu Valley and adzes',coordinates:[-140.08,-8.83],section:1,row:null},
+        {id:'aitutaki',name:'Aitutaki · the teachers’ arrival in 1821',coordinates:[-159.75,-18.87],section:3,row:null},
+      ]},
+    ],
+    links:[
+      {label:'Faʻahia excavation plan',href:'../guide-media/faahia-excavation-plan.jpg'},
+      {label:'Taputapuātea heritage maps',href:'https://whc.unesco.org/en/list/1529/maps/'},
+      {label:'Read the Cook Islands church proclamation',href:'https://www.cicc.net.ck/images/Bicentennial2023/Proclamation.pdf#page=2'},
+    ],
+  },
   'rapa-nui': {
     title:'From Anakena beach to Rano Kau and Haŋa Roa',
     terrainAlt:'Island relief map of Rapa Nui showing Anakena on the north coast, Rano Raraku and Ahu Tongariki in the east, and Haŋa Roa and Rano Kau in the southwest',

@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.105 — December 8, 2026
+
+Adds the published Faʻahia excavation plan and linked map for the Society, Cook and Marquesas guide. Distinguishes early Wallacean tools, fossils, art and crossings, and adds the December 2026 research at Elivavan.
+
 ## 0.43.103 — December 8, 2026
 
 Reviews Palau, Pleistocene Australia and Rapa Nui. Adds clear place maps, distinguishes competing dates at Madjedbebe and Cuddie Springs, and publishes the 1888 Rapa Nui proclamation beside the history of the agreement.
