@@ -155,6 +155,7 @@ const worldGuideOpeningCSS=`
 `;
 const featureMediaIds:Partial<Record<string,string>>={
  'world-great-zimbabwe':'great-zimbabwe-core-survey',
+ 'world-hadar-oldowan':'hadar-makaamitalu-geology',
  'world-roman-cities':'pont-du-gard-aqueduct',
  'world-roman-transformations':'theodosian-walls-constantinople',
 };
@@ -189,6 +190,10 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
     {href:'#reading-0',label:'Hill Complex',x:42,y:46},
     {href:'#reading-1',label:'Great Enclosure',x:46,y:64},
     {href:'#reading-2',label:'Valley Enclosures',x:55,y:55},
+  ]:guide.id==='world-hadar-oldowan'?[
+    {href:'#reading-0',label:'BKT-3 volcanic ash',x:86,y:42},
+    {href:'#reading-1',label:'A.L. 666, the jaw and tools',x:86,y:49},
+    {href:'#reading-2',label:'A.L. 894, the tool assemblage',x:86,y:57},
   ]:[])}</div>`:'';
   const excludedMediaId=familyTreeHTML?'media-human-family':featuredImage?.id;
   const flatMedia=galleryHTML?'':worldGuideMediaHTML(guide.id,media,excludedMediaId);

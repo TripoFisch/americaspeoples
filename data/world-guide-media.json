@@ -548,7 +548,7 @@
       "sha256": "3725c9dc415ebfbcfe614bf394b7cf2fccd37e2dc2b6cbcd44eea40ea5465b0c",
       "title": "Steep-sided sandstone pyramids of Meroë, Sudan",
       "alt": "Cluster of Kushite sandstone pyramid superstructures rising across desert dunes along the Nile.",
-      "caption": "Meroitic Kushite rulers raised steep sandstone mortuary pyramids paired with Indigenous Meroitic inscriptions and iron-slag mounds.",
+      "caption": "Pyramid superstructures in the cemeteries east of the Royal City of Meroë. The ironworking study maps separate deposits near the riverfront and at Hamadab.",
       "credit": "Fabrizio Demartis",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sudan_Meroe_Pyramids_30sep2005.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Sudan_Meroe_Pyramids_30sep2005.jpg",
@@ -925,7 +925,7 @@
       "sha256": "5df6f15a0cfc05498e1cd0e9f6682b97489a9a4a132a1df0de8d065e1eeb2774",
       "title": "Sudano-Sahelian earthen architecture of Historic Djenné, Mali",
       "alt": "Monumental adobe facade with toron scaffolding poles in the Inland Niger Delta.",
-      "caption": "Living mud-brick masonry tradition situated three kilometres from ancient archaeological mounds at Jenné-jeno.",
+      "caption": "The present Great Mosque, reconstructed in 1906–07, is in Djenné. The archaeological mound of Jenné-jeno lies southeast of the town.",
       "credit": "BluesyPete",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:MaliDjenn%C3%A9Mosqu%C3%A9e.JPG",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/MaliDjenn%C3%A9Mosqu%C3%A9e.JPG/1280px-MaliDjenn%C3%A9Mosqu%C3%A9e.JPG",
@@ -2758,24 +2758,6 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-      "id": "media-hadar-oldowan",
-      "guideIds": [
-        "world-hadar-oldowan"
-      ],
-      "file": "hadar-oldowan.jpg",
-      "width": 780,
-      "height": 600,
-      "sha256": "2f256d0a21865c9d9f9e81e90b28db350afa3314b8471bb343e2810fce6ab2db",
-      "title": "Hadar’s Makaamitalu localities",
-      "alt": "Ethiopia zones map with Afar Zone 5 enlighted.",
-      "caption": "Ethiopia zones map with Afar Zone 5 enlighted.",
-      "credit": "Doctor Dodge",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ethiopia_Afar_Zone_5.PNG",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ethiopia_Afar_Zone_5.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
       "id": "media-shungura",
       "guideIds": [
         "world-shungura"
@@ -3811,6 +3793,96 @@
       "credit": "Innocent Pikirayi and colleagues / Anthropocene",
       "sourceUrl": "https://repository.up.ac.za/server/api/core/bitstreams/48eaba75-f672-4c6b-9692-a89ba46d471d/content#page=6",
       "imageUrl": "https://ars.els-cdn.com/content/image/1-s2.0-S2213305422000388-gr6_lrg.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hadar-makaamitalu-geology",
+      "guideIds": [
+        "world-hadar-oldowan"
+      ],
+      "file": "hadar-makaamitalu-geology.png",
+      "width": 1119,
+      "height": 559,
+      "sha256": "ad5776fefaf76de10d339180c0b06a524d45321922e9ba9c221647294573b9a9",
+      "title": "Hadar geological map and Makaamitalu section",
+      "alt": "Three panels showing the Hadar localities, their geological formations, and a measured section with A.L. 666 and A.L. 894 below the BKT-3 ash.",
+      "caption": "Figure 2 from Rowan and colleagues, converted from the original PDF. In the right panel, both tool localities lie below BKT-3. The numbered links open the chapters on the ash and the two excavations.",
+      "credit": "John Rowan and colleagues / PeerJ",
+      "sourceUrl": "https://doi.org/10.7717/peerj.13210/fig-2",
+      "imageUrl": "https://www.diva-portal.org/smash/get/diva2%3A1713682/FULLTEXT01.pdf#page=5",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "hadar-bonnefille-1973",
+      "guideIds": [
+        "world-hadar-oldowan"
+      ],
+      "file": "hadar-bonnefille-1973.jpg",
+      "width": 1440,
+      "height": 957,
+      "sha256": "161d9cc5fb031e9c48a8f67990c4f416469edac4c4b5899cd3b53375eeb8dcf3",
+      "title": "Hadar during the 1973 expedition",
+      "alt": "Open, dry terrain with low hills in the Hadar field area in Ethiopia.",
+      "caption": "Raymonde Bonnefille’s field photograph records the landscape in 1973, before the excavation of the two younger tool localities. Resized to 1,440 pixels across.",
+      "credit": "Raymonde Bonnefille / IRD–CNRS–INSU",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fonds_Raymonde_Bonnefille_-_Ethiopie,_Hadar_-_Mission_1973_-_Vue_g%C3%A9n%C3%A9rale_de_Hadar_II_(M%C3%A9diHAL_5354618).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Fonds_Raymonde_Bonnefille_-_Ethiopie%2C_Hadar_-_Mission_1973_-_Vue_g%C3%A9n%C3%A9rale_de_Hadar_II_%28M%C3%A9diHAL_5354618%29.jpg",
+      "license": "Etalab Open Licence 2.0",
+      "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"
+    },
+    {
+      "id": "jenne-delta-seated-figure",
+      "guideIds": [
+        "world-jenne-jeno"
+      ],
+      "file": "jenne-inland-niger-seated-figure.jpg",
+      "width": 600,
+      "height": 480,
+      "sha256": "7beb6260cc9bbe4d5a1800d61ee9ccacc621c94ba6929e3b9b734f4764c70834",
+      "title": "Seated terracotta figure from the Inland Niger Delta",
+      "alt": "Terracotta figure seated with arms drawn close and head tilted to rest on the knees.",
+      "caption": "A thirteenth-century terracotta figure attributed to a Middle Niger artist. The Met records a regional attribution. The object lacks a documented excavation context at Jenné-jeno.",
+      "credit": "The Metropolitan Museum of Art, 1981.218",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/314362",
+      "imageUrl": "https://images.metmuseum.org/CRDImages/ao/web-large/DT1213.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "western-deffufa-kerma",
+      "guideIds": [
+        "world-kerma-meroe"
+      ],
+      "file": "western-deffufa-kerma.jpg",
+      "width": 1440,
+      "height": 960,
+      "sha256": "e51f76608ce4cba1ecee848b98220cb493e9868741bf92c11a3ecbf448011e4c",
+      "title": "Western Deffufa, Kerma",
+      "alt": "The surviving massive mud-brick temple rising above surrounding low archaeological walls at Kerma.",
+      "caption": "The Western Deffufa was part of Kerma’s town. The Eastern Deffufa stands near the cemetery. Photograph resized to 1,440 pixels wide.",
+      "credit": "Walter Callens / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_Deffufa_-_Kerma.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Western_Deffufa_-_Kerma.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "meroe-slag-map",
+      "guideIds": [
+        "world-kerma-meroe"
+      ],
+      "file": "meroe-slag-map.png",
+      "width": 359,
+      "height": 703,
+      "sha256": "665f1411bc3f7c4d750089ed3906c7883aabcc12f470ae901d78be64043874da",
+      "title": "Ironworking remains at Meroë and Hamadab",
+      "alt": "Research site map locating the Royal City of Meroë, Hamadab, and the slag mounds sampled for dating.",
+      "caption": "Figure 1 in Humphris and Scheibner. The labels identify the sampled slag mounds referred to in the chronology. Converted to PNG.",
+      "credit": "Jane Humphris and Thomas Scheibner",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s10437-017-9267-x#Fig1",
+      "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs10437-017-9267-x/MediaObjects/10437_2017_9267_Fig1_HTML.gif",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }

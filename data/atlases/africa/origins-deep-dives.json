@@ -4094,9 +4094,9 @@
       ],
       "category": "places",
       "title": "Hadar’s Makaamitalu localities",
-      "description": "A younger part of the Hadar sequence preserves Oldowan tools and a maxilla of early Homo.",
-      "intro": "At Hadar in Ethiopia, Lucy’s fossil horizon and a later archaeological landscape are separated by hundreds of thousands of years. The nearby Makaamitalu finds offer a close association between stone artifacts and fossils of early Homo.",
-      "scope": "The map shows the Makaamitalu Basin within the Hadar research area.",
+      "description": "Compare the two excavated Oldowan localities in Hadar’s Makaamitalu Basin, the early Homo jaw and the ash that dates the deposits.",
+      "intro": "Two excavated tool scatters at Hadar lie just below the same ash. One also yielded an early Homo upper jaw. Start with the geological figure to see where A.L. 666 and A.L. 894 sit in the basin and how the ash constrains their age.",
+      "scope": "The Makaamitalu Basin within the Hadar research area, Ethiopia.",
       "map": {
         "bounds": [
           40.15,
@@ -4104,7 +4104,7 @@
           41.13,
           11.48
         ],
-        "scope": "Approximate public research locality on a modern terrain map.",
+        "scope": "The relief shows the modern research district. One marker locates the small basin. The opening research figure distinguishes the two excavations in a measured section.",
         "points": [
           {
             "id": "hadar-oldowan",
@@ -4113,72 +4113,62 @@
               40.62,
               11.17
             ],
-            "date": "About 2.4–2.3 Ma",
-            "description": "Nearby Oldowan localities A.L. 666 and A.L. 894 in the Makaamitalu Basin.",
+            "date": "Tool-bearing levels just below ash dated 2.35 ± 0.07 Ma",
+            "description": "Localities A.L. 666 and A.L. 894 preserve cores and flakes below a distinctive volcanic ash. A.L. 666 also preserves an early Homo upper jaw.",
             "sources": [
-              "https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291096-8644%28199706%29103%3A2%3C235%3A%3AAID-AJPA8%3E3.0.CO%3B2-S",
-              "https://www.sciencedirect.com/science/article/abs/pii/S0047248411001369"
+              "https://doi.org/10.1006/jhev.1996.0079",
+              "https://doi.org/10.1016/j.jhevol.2011.05.006",
+              "https://doi.org/10.7717/peerj.13210"
             ]
           }
-        ]
+        ],
+        "heading": "Makaamitalu in the lower Awash Valley"
       },
       "sections": [
         {
-          "heading": "A jaw and its context",
+          "heading": "Volcanic ash above both tool horizons",
           "paragraphs": [
             {
-              "text": "The A.L. 666-1 upper jaw is assigned to early Homo and has similarities to Homo habilis. Excavation documented an artifact-bearing horizon in the deposit associated with it. Another Oldowan locality, A.L. 894, lies nearby.",
+              "text": "The Bouroukie Tuff 3 ash, labelled BKT-3 in the figure, lies above the two tool-bearing levels. Kimbel and colleagues dated feldspar in the ash to 2.33 ± 0.07 million years. Recalibration revised that result to 2.35 ± 0.07 million years. The dated ash gives a minimum age for the underlying finds. A.L. 894 sits about two metres below A.L. 666 in the local section.",
               "sources": [
-                "https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291096-8644%28199706%29103%3A2%3C235%3A%3AAID-AJPA8%3E3.0.CO%3B2-S",
-                "https://www.sciencedirect.com/science/article/abs/pii/S0047248411001369"
+                "https://doi.org/10.7717/peerj.13210",
+                "https://doi.org/10.1006/jhev.1996.0079"
               ]
             }
           ]
         },
         {
-          "heading": "Ash above the finds",
+          "heading": "A.L. 666: the upper jaw and an excavated refit",
           "paragraphs": [
             {
-              "text": "The BKT-3 volcanic ash lies above both artifact occurrences. Published radiometric estimates of approximately 2.33–2.36 million years for that ash, each with uncertainty, anchor the ages of the underlying sediments.",
+              "text": "A.L. 666-1 preserves part of an upper jaw and its teeth. Kimbel and colleagues assign it to early Homo and discuss similarities with Homo habilis. Excavation documented a small group of flakes, including a flake and a core that fit back together. The artefacts and jaw occur in the same locality and geological context. The maker of any individual tool remains unknown.",
               "sources": [
+                "https://doi.org/10.1006/jhev.1996.0079",
                 "https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291096-8644%28199706%29103%3A2%3C235%3A%3AAID-AJPA8%3E3.0.CO%3B2-S",
-                "https://www.sciencedirect.com/science/article/abs/pii/S0047248411001369"
+                "https://whc.unesco.org/document/121108#page=49"
               ]
             }
           ]
         },
         {
-          "heading": "Movement of materials",
+          "heading": "A.L. 894: comparing the stones people worked",
           "paragraphs": [
             {
-              "text": "Comparison with geological samples indicates selective use of local stone. An early Homo fossil in the artifact-bearing sequence strengthens the association between this genus and stone tools in the region. The individual responsible for making a particular flake remains unknown.",
+              "text": "A.L. 894 yielded another excavated assemblage in the basin. Goldman-Neuman and Hovers compared both assemblages with geologic samples and found that hominins chose among the local stones. The two sites differ in the materials selected and in the balance of cores and flakes. The authors consider how properties such as predictable fracture and edge durability could have influenced those choices.",
               "sources": [
-                "https://www.sciencedirect.com/science/article/abs/pii/S0047248411001369",
-                "https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291096-8644%28199706%29103%3A2%3C235%3A%3AAID-AJPA8%3E3.0.CO%3B2-S"
+                "https://doi.org/10.1016/j.jhevol.2011.05.006"
               ]
             }
           ]
         },
         {
-          "heading": "Site, age and evidence",
-          "paragraphs": [],
-          "columns": [
-            "Locality",
-            "Published age",
-            "Evidence",
-            "What the map shows"
-          ],
-          "rows": [
+          "heading": "A different part of Hadar from Lucy’s deposits",
+          "paragraphs": [
             {
-              "cells": [
-                "Hadar’s Makaamitalu localities",
-                "About 2.4–2.3 Ma",
-                "Nearby Oldowan localities A.L. 666 and A.L. 894 in the Makaamitalu Basin.",
-                "The map shows the Makaamitalu Basin within the Hadar research area."
-              ],
+              "text": "The tool horizons lie in the Busidima Formation. Lucy’s Australopithecus afarensis skeleton comes from the older Hadar Formation. Rowan and colleagues document at least 20 large mammal taxa across the Makaamitalu exposures. Many of those animal specimens were collected from the surface, so the estimated age range for the whole faunal collection is wider than the dates associated with the excavated tools.",
               "sources": [
-                "https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291096-8644%28199706%29103%3A2%3C235%3A%3AAID-AJPA8%3E3.0.CO%3B2-S",
-                "https://www.sciencedirect.com/science/article/abs/pii/S0047248411001369"
+                "https://doi.org/10.7717/peerj.13210",
+                "https://www.cambridge.org/core/books/abs/african-paleoecology-and-human-evolution/hadar-formation-afar-regional-state-ethiopia-geology-fauna-and-paleoenvironmental-reconstructions/941588584869FDEA5240D1062159A8E3"
               ]
             }
           ]
@@ -4186,12 +4176,32 @@
       ],
       "sources": [
         {
-          "title": "Kimbel et al. · A.L. 666-1 and its archaeological horizon (American Journal of Physical Anthropology, 1997)",
+          "title": "Kimbel and colleagues, first report of the A.L. 666 jaw and tools",
+          "url": "https://doi.org/10.1006/jhev.1996.0079"
+        },
+        {
+          "title": "Kimbel and colleagues, systematic assessment of the upper jaw",
           "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/%28SICI%291096-8644%28199706%29103%3A2%3C235%3A%3AAID-AJPA8%3E3.0.CO%3B2-S"
         },
         {
-          "title": "Goldman-Neuman and Hovers · Stone selection at Hadar (Journal of Human Evolution, 2012)",
-          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047248411001369"
+          "title": "Goldman-Neuman and Hovers, stone selection at both Hadar localities",
+          "url": "https://doi.org/10.1016/j.jhevol.2011.05.006"
+        },
+        {
+          "title": "Rowan and colleagues, geological sections and Makaamitalu fauna",
+          "url": "https://doi.org/10.7717/peerj.13210"
+        },
+        {
+          "title": "Rowan and colleagues, original geological map and sections",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8994497/#fig-2"
+        },
+        {
+          "title": "UNESCO, human origins site study with photograph of A.L. 666-1",
+          "url": "https://whc.unesco.org/document/121108#page=49"
+        },
+        {
+          "title": "Campisano, Hadar Formation fossil and sediment record",
+          "url": "https://www.cambridge.org/core/books/abs/african-paleoecology-and-human-evolution/hadar-formation-afar-regional-state-ethiopia-geology-fauna-and-paleoenvironmental-reconstructions/941588584869FDEA5240D1062159A8E3"
         }
       ],
       "relatedGuideIds": [
@@ -4202,9 +4212,14 @@
       ],
       "referenceMaps": [
         {
-          "title": "Goldman-Neuman and Hovers · Stone selection at Hadar (Journal of Human Evolution, 2012)",
-          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047248411001369",
-          "description": "The study shows nearby archaeological localities and compares the geology of the toolstone sources."
+          "title": "Hadar Research Project map and stratigraphic sections",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8994497/#fig-2",
+          "description": "Figure 2 shows the locations across Hadar, the larger geological sequence and the position of both Oldowan localities below BKT-3."
+        },
+        {
+          "title": "Stone sources and archaeology of Makaamitalu",
+          "url": "https://doi.org/10.1016/j.jhevol.2011.05.006",
+          "description": "The original toolstone study documents A.L. 666 and A.L. 894 and the local cobbles sampled for comparison."
         }
       ]
     },

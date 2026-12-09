@@ -399,12 +399,12 @@
       ],
       "category": "places",
       "title": "Jenné-jeno and the Inland Niger Delta",
-      "description": "Excavated flood-plain mounds revealing sub-Saharan Africa’s earliest indigenous clustered urbanism from 250 BCE through historic Jenné.",
+      "description": "Compare the excavated mounds around Jenné-jeno with the living town of Djenné, where a deep excavation revealed that the two sites overlapped in time.",
       "href": "sites/world-jenne-jeno.html",
       "relatedGuideIds": [
-        "world-kerma-meroe",
+        "world-timbuktu-gao-mali",
         "world-congo-river",
-        "world-human-family"
+        "world-kerma-meroe"
       ]
     },
     {
@@ -460,7 +460,7 @@
       ],
       "category": "places",
       "title": "Kerma, Napata and Meroë: Cities of Kush",
-      "description": "Nearly three millennia of Nubian statehood along the Middle Nile—from Kerma’s mud-brick Deffufa and cattle-tumulus kingdom to Napatan pyramids and Meroitic ironworks.",
+      "description": "Follow the Middle Nile from Kerma’s mud-brick temples and cemeteries through Napata’s royal sites to Meroë, its pyramid fields and its ironworking towns.",
       "href": "sites/world-kerma-meroe.html",
       "relatedGuideIds": [
         "world-aksum",
@@ -1161,7 +1161,7 @@
       ],
       "category": "places",
       "title": "Hadar’s Makaamitalu localities",
-      "description": "A younger part of the Hadar sequence preserves Oldowan tools and a maxilla of early Homo.",
+      "description": "Compare the two excavated Oldowan localities in Hadar’s Makaamitalu Basin, the early Homo jaw and the ash that dates the deposits.",
       "href": "sites/world-hadar-oldowan.html",
       "relatedGuideIds": [
         "world-earliest-activity",

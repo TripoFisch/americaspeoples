@@ -720,6 +720,37 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-kerma-meroe.html");
+  const kushPlaces = page.locator("#area-map svg a");
+  assert.equal(await kushPlaces.count(),12);
+  await kushPlaces.nth(9).click();
+  await page.waitForURL(/#find-hamadab$/);
+  const kushPopup=page.locator(".guide-map-popup:not([hidden])");
+  await kushPopup.waitFor({state:"visible"});
+  assert.match(await kushPopup.textContent(),/mid-sixth centuries/);
+  for(const file of ["meroe-slag-map.png","western-deffufa-kerma.jpg"]){
+    const picture=page.locator("img[src$="+JSON.stringify(file)+"]");
+    await picture.scrollIntoViewIfNeeded();
+    await picture.evaluate(img=>img.decode());
+  }
+  await page.goto(url + "sites/world-jenne-jeno.html");
+  const jenneMoundPins = page.locator("#area-map svg a");
+  assert.equal(await jenneMoundPins.count(),5);
+  await jenneMoundPins.nth(2).click();
+  await page.waitForURL(/#find-old-jenne$/);
+  const jenneMoundPopup = page.locator(".guide-map-popup:not([hidden])");
+  await jenneMoundPopup.waitFor({state:"visible"});
+  assert.match(await jenneMoundPopup.textContent(),/thirteenth or fourteenth century/);
+  const jenneFigure = page.locator('img[src$="jenne-inland-niger-seated-figure.jpg"]');
+  await jenneFigure.scrollIntoViewIfNeeded();
+  await jenneFigure.evaluate(img=>img.decode());
+  await page.goto(url + "sites/world-hadar-oldowan.html");
+  const hadarPlan = page.locator(".world-guide-opening .world-media-plan");
+  await hadarPlan.locator("img").evaluate(img=>img.decode());
+  assert.equal(await hadarPlan.getByRole("link").count(),3);
+  await hadarPlan.getByRole("link",{name:"BKT-3 volcanic ash",exact:true}).click();
+  await page.waitForURL(/#reading-0$/);
+  assert.match(await page.locator("#reading-0").textContent(),/2.35 ± 0.07/);
   await page.goto(url + "sites/world-great-zimbabwe.html");
   const zimbabwePlan = page.locator(".world-guide-opening .world-media-plan");
   await zimbabwePlan.locator("img").evaluate(img=>img.decode());

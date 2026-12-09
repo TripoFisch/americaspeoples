@@ -8,172 +8,140 @@
       ],
       "category": "places",
       "title": "Jenné-jeno and the Inland Niger Delta",
-      "description": "Excavated flood-plain mounds revealing sub-Saharan Africa’s earliest indigenous clustered urbanism from 250 BCE through historic Jenné.",
-      "intro": "For generations historians assumed that cities south of the Sahara emerged only after Arab merchants reached the Niger Bend. Excavations beginning at Jenné-jeno in 1977 overturned that picture, uncovering an entire urban civilization thriving on the Inland Niger Delta floodplain a thousand years earlier.",
-      "scope": "Archaeological sequences across Jenné-jeno, Dia Shoma, Sadia, Bandiagara/Ounjougou, and historical Jenné from Early Holocene wetlands through c. 1900 CE.",
+      "description": "Compare the excavated mounds around Jenné-jeno with the living town of Djenné, where a deep excavation revealed that the two sites overlapped in time.",
+      "intro": "Five places a few kilometres apart preserve the story of Djenné’s changing urban landscape. Use the map to distinguish ancient Jenné-jeno and its neighbouring mounds from the living town, where a museum excavation reached deposits over eight metres deep.",
+      "scope": "Jenné-jeno, its neighbouring archaeological mounds and the present town of Djenné on the Bani floodplain in Mali.",
       "map": {
         "bounds": [
-          -7,
-          12.2,
-          -2,
-          16
+          -4.598,
+          13.853,
+          -4.505,
+          13.945
         ],
-        "scope": "Modern Inland Niger Delta and Bandiagara plateau locality anchors. River channels shift seasonally; points mark archaeological research areas, not ancient city limits.",
+        "scope": "The five points come from the UNESCO listing for the Old Towns of Djenné. The excavation report also maps the surrounding mounds and the relationship of the town to the Bani floodplain.",
         "points": [
           {
             "id": "jenne-jeno",
-            "label": "Jenné-jeno",
+            "label": "Jenné-jeno (Djenné-Djeno)",
             "coordinates": [
-              -4.54,
-              13.89
+              -4.540444,
+              13.890256
             ],
-            "date": "c. 250 BCE–1400 CE",
-            "description": "Main 33-hectare flood-plain mound and surrounding craft satellites built by iron-using African rice farmers, herders, and fishers.",
+            "date": "Early occupation by about 250 BCE",
+            "description": "The main mound grew to roughly 33 hectares. Survey and excavation documented houses, food remains, metalworking and later walls.",
             "sources": [
               "https://doi.org/10.1017/s0021853700018983",
-              "https://doi.org/10.2307/530462",
-              "https://doi.org/10.1016/j.quaint.2017.09.006",
-              "https://whc.unesco.org/en/list/116/",
-              "https://www.metmuseum.org/essays/inland-niger-delta"
+              "https://www.si.edu/object/excavations-jenne-jeno-hambarketolo-and-kaniana-inland-niger-delta-mali-1981-season-edited-susan%3Asiris_sil_507648",
+              "https://whc.unesco.org/en/list/0116/maps/"
+            ]
+          },
+          {
+            "id": "hambarketolo",
+            "label": "Hambarkétolo",
+            "coordinates": [
+              -4.541689,
+              13.895769
+            ],
+            "date": "Part of the Jenné-jeno cluster",
+            "description": "In 1981, archaeologists tested this mound, which the field report describes as joined to Jenné-jeno by an earthen causeway.",
+            "sources": [
+              "https://static1.squarespace.com/static/5bd0e66f8d97400eb0099556/t/5bd8b49c21c67c4b9f1f7436/1540928685827/Nyame%2BAkuma%2BIssue%2B020.pdf#page=28",
+              "https://www.si.edu/object/excavations-jenne-jeno-hambarketolo-and-kaniana-inland-niger-delta-mali-1981-season-edited-susan%3Asiris_sil_507648",
+              "https://whc.unesco.org/en/list/0116/maps/"
             ]
           },
           {
             "id": "old-jenne",
-            "label": "Jenné (Museum Trench)",
+            "label": "Djenné, the living city",
             "coordinates": [
-              -4.55,
-              13.91
+              -4.555372,
+              13.905267
             ],
-            "date": "c. 1250–1900 CE",
-            "description": "Eight metres of stratified mud-brick town walls showing demographic overlap and shift from Jenné-jeno into Islamic Jenné.",
+            "date": "Museum trench begins in the late thirteenth or fourteenth century CE",
+            "description": "The excavation dates early occupation at the museum site while Jenné-jeno was still inhabited.",
             "sources": [
-              "https://doi.org/10.1080/0067270x.2025.2479376"
+              "https://doi.org/10.1080/0067270x.2025.2479376",
+              "https://whc.unesco.org/en/list/0116/maps/"
             ]
           },
           {
-            "id": "dia-shoma",
-            "label": "Dia (Shoma & Mara mounds)",
+            "id": "tonomba",
+            "label": "Tonomba",
             "coordinates": [
-              -5.32,
-              14.12
+              -4.547717,
+              13.906617
             ],
-            "date": "First millennium BCE–medieval era",
-            "description": "Western delta mound complex uniting early Tichitt-heritage rice farming with medieval burial and trade phases.",
+            "date": "One of the four protected archaeological sites",
+            "description": "The mound is part of the serial World Heritage property, separately listed from the present town.",
             "sources": [
-              "https://doi.org/10.1080/0067270x.2023.2265228",
-              "https://doi.org/10.1080/0067270x.2011.553485"
+              "https://whc.unesco.org/en/list/116/",
+              "https://whc.unesco.org/en/list/0116/maps/"
             ]
           },
           {
-            "id": "ounjougou",
-            "label": "Ounjougou (Bandiagara Plateau)",
+            "id": "kaniana",
+            "label": "Kaniana",
             "coordinates": [
-              -3.53,
-              14.43
+              -4.569211,
+              13.912469
             ],
-            "date": "Before 9400 cal BCE–Holocene",
-            "description": "Upland eastern margin preserving some of Africa’s oldest ceramics and long environmental sequences.",
+            "date": "Excavated in 1981",
+            "description": "The preliminary report describes a broad but relatively shallow mound northwest of Djenné, where the team excavated a test pit.",
             "sources": [
-              "https://doi.org/10.1017/s0003598x00099245"
-            ]
-          },
-          {
-            "id": "sadia",
-            "label": "Sadia (Dogon Plain)",
-            "coordinates": [
-              -3.25,
-              14.37
-            ],
-            "date": "First–mid-second millennium CE",
-            "description": "Mound complex documenting sorghum, pearl millet, and fonio diversification in the delta’s southeastern hinterland.",
-            "sources": [
-              "https://doi.org/10.1007/s12520-021-01293-5"
+              "https://static1.squarespace.com/static/5bd0e66f8d97400eb0099556/t/5bd8b49c21c67c4b9f1f7436/1540928685827/Nyame%2BAkuma%2BIssue%2B020.pdf#page=28",
+              "https://www.si.edu/object/excavations-jenne-jeno-hambarketolo-and-kaniana-inland-niger-delta-mali-1981-season-edited-susan%3Asiris_sil_507648",
+              "https://whc.unesco.org/en/list/0116/maps/"
             ]
           }
-        ]
+        ],
+        "heading": "Djenné and the four archaeological mounds"
       },
       "sections": [
         {
-          "heading": "An urban landscape without a citadel",
+          "heading": "Jenné-jeno: a large city grew on the floodplain",
           "paragraphs": [
             {
-              "text": "Beginning in the third century BCE atop dry levees above annual Niger floods, early settlers at Jenné-jeno fished, herded cattle, smelted iron, and cultivated domesticated African rice (Oryza glaberrima). Rather than condensing into one walled palace city, habitation expanded outward into over sixty clustered mounds within a 4-kilometre radius.",
+              "text": "Excavations beginning in 1977 found early occupation by about 250 BCE. The settlement grew during the first millennium CE and reached about 33 hectares. Archaeologists documented earthen buildings, pottery, iron-working and food remains. By the time long-distance trade in the medieval delta appears in detailed historical accounts, towns had already been growing here for centuries.",
               "sources": [
                 "https://doi.org/10.1017/s0021853700018983",
-                "https://doi.org/10.1093/acrefore/9780190854584.013.260"
-              ]
-            },
-            {
-              "text": "Archaeologists Susan and Roderick McIntosh interpreted this clustered morphology—lacking monumental royal palaces, temple pyramids, or elite tombs despite surrounding mud-brick city walls built around 850 CE—as a \"heterarchical\" city organized among cooperative guilds of smiths, potters, herders, fishers, and farmers.",
-              "sources": [
-                "https://doi.org/10.1093/acrefore/9780190854584.013.260",
-                "https://doi.org/10.1016/j.quaint.2017.09.006"
-              ]
-            }
-          ],
-          "columns": [
-            "Phase / Locality",
-            "Chronology",
-            "Key Archaeological Evidence"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Ounjougou Ravin de la Mouche",
-                "Before 9400 cal BCE",
-                "Early Holocene grass-savanna ceramics and microliths"
-              ],
-              "sources": [
-                "https://doi.org/10.1017/s0003598x00099245"
-              ]
-            },
-            {
-              "cells": [
-                "Dia (Horizons I–V)",
-                "c. 800 BCE–1600 CE",
-                "Tichitt-related ceramics, domesticated African rice, medieval burials"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/0067270x.2023.2265228",
-                "https://doi.org/10.1080/0067270x.2011.553485"
-              ]
-            },
-            {
-              "cells": [
-                "Jenné-jeno Phases I–III",
-                "c. 250 BCE–900 CE",
-                "Iron smelting, tauf mud architecture, copper imports, 3.3 m town wall"
-              ],
-              "sources": [
-                "https://doi.org/10.2307/530462",
-                "https://doi.org/10.1017/s0021853700018983"
-              ]
-            },
-            {
-              "cells": [
-                "Jenné-jeno Phase IV & Old Jenné",
-                "c. 900–1400 CE -> modern Jenné",
-                "Cluster peak, terracotta art, transition to Islamic market city"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/0067270x.2025.2479376",
-                "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
+                "https://www.si.edu/object/excavations-jenne-jeno-hambarketolo-and-kaniana-inland-niger-delta-mali-1981-season-edited-susan%3Asiris_sil_507648"
               ]
             }
           ]
         },
         {
-          "heading": "Regional subsistence and the transition to historic Jenné",
+          "heading": "The neighbouring mounds",
           "paragraphs": [
             {
-              "text": "Zooarchaeological and archaeobotanical analyses across Jenné-jeno, Dia, and Sadia reveal deliberate risk-buffering across distinct flooding zones: floodwater African rice was balanced with upland pearl millet, fonio, dry-season grazing, and migratory fish catches.",
+              "text": "Jenné-jeno was one part of a landscape of many settlements. The 1981 team excavated several units on the main mound and tested Hambarkétolo and Kaniana. It described an earthen causeway from Jenné-jeno to Hambarkétolo. Tonomba, closer to the present town, is another component of the protected group. Similar dates and nearby locations help researchers compare what people did at each mound.",
               "sources": [
-                "https://doi.org/10.1016/j.quaint.2017.09.006",
-                "https://doi.org/10.1007/s12520-021-01293-5"
+                "https://www.si.edu/object/excavations-jenne-jeno-hambarketolo-and-kaniana-inland-niger-delta-mali-1981-season-edited-susan%3Asiris_sil_507648",
+                "https://static1.squarespace.com/static/5bd0e66f8d97400eb0099556/t/5bd8b49c21c67c4b9f1f7436/1540928685827/Nyame%2BAkuma%2BIssue%2B020.pdf#page=28",
+                "https://whc.unesco.org/en/list/116/"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "heading": "Food and work in the Inland Niger Delta",
+          "paragraphs": [
             {
-              "text": "Recent publication of the 1999 Museum excavations inside modern Jenné demonstrates that urban occupation on the new mound began by the late thirteenth or fourteenth century CE—overlapping directly with Jenné-jeno’s final Phase IV rather than following a sudden abandonment.",
+              "text": "Fish remains, livestock bones and charred plants record overlapping ways of making a living. In the wider region, studies at Dia and Sadia show why no single set of crops or dates should stand for every community. Pottery and stratigraphy give the Dia mounds distinct histories, while the Sadia assemblages document a varied crop economy on the Dogon Plain. The terracotta figure shown here comes from the wider Inland Niger Delta.",
+              "sources": [
+                "https://www.si.edu/object/excavations-jenne-jeno-hambarketolo-and-kaniana-inland-niger-delta-mali-1981-season-edited-susan%3Asiris_sil_507648",
+                "https://doi.org/10.1016/j.quaint.2017.09.006",
+                "https://doi.org/10.1080/0067270x.2023.2265228",
+                "https://doi.org/10.1007/s12520-021-01293-5",
+                "https://www.metmuseum.org/art/collection/search/314362"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The Museum trench and the two towns’ overlap",
+          "paragraphs": [
+            {
+              "text": "The 1999 Museum excavation cut through more than eight metres of occupation in the living town. Its publication dates the first deposits in that trench to the late thirteenth or fourteenth century, overlapping with the final century of occupation at Jenné-jeno. The dated sequence comes from one part of the present town. Other neighbourhoods may have developed on different schedules.",
               "sources": [
                 "https://doi.org/10.1080/0067270x.2025.2479376"
               ]
@@ -181,30 +149,13 @@
           ]
         },
         {
-          "heading": "3. Heterarchical Urbanism: Craft Quarter Networks Without Citadels",
+          "heading": "Earthen buildings in today’s Djenné",
           "paragraphs": [
             {
-              "text": "Excavations across 40+ satellite tells clustered within four kilometres of the central 33-hectare Jenné-jeno mound show specialized blacksmithing, potting, pastoral, and wet-rice communities collaborating through shared ritual belts rather than coercive royal palaces or defensive bastions.",
+              "text": "Djenné’s Great Mosque visible today was reconstructed in 1906–07. The Museum excavation records older phases of construction in the district. The World Heritage listing brings the town and the four archaeological sites together, preserving evidence ranging from a buried building floor to earthen buildings and streets still in use.",
               "sources": [
-                "https://doi.org/10.1017/s0021853700018983"
-              ]
-            },
-            {
-              "text": "Archaeobotanical chaff, flood-recession fauna, and sub-Saharan copper–glass beads confirm that mid-first-millennium BCE–1st-millennium CE subsistence resilience and Niger Bend river transport predated trans-Saharan camel caravans by centuries.",
-              "sources": [
-                "https://doi.org/10.2307/530462"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "4. Shifting Channels, Earthen Conservation & Research Boundaries",
-          "paragraphs": [
-            {
-              "text": "Seasonal Bani–Niger inundation shaped ancient mud-brick foundations and now drives collaborative Mud-Brick Plastering Festivals (*Crépissage*) linking historic Jenné’s artisan mason guild with UNESCO heritage protection across the Inland Niger Delta.",
-              "sources": [
-                "https://whc.unesco.org/en/list/116/",
-                "https://doi.org/10.1017/s0021853700018983"
+                "https://doi.org/10.1080/0067270x.2025.2479376",
+                "https://whc.unesco.org/en/list/116/"
               ]
             }
           ]
@@ -212,64 +163,70 @@
       ],
       "sources": [
         {
-          "title": "McIntosh et al. (1981) · The Inland Niger Delta before the Empire of Mali: Evidence from Jenne-Jeno (The Journal of African History)",
+          "title": "Susan and Roderick McIntosh, original Jenné-jeno excavation report",
           "url": "https://doi.org/10.1017/s0021853700018983"
         },
         {
-          "title": "Diblasi et al. (1998) · Excavations at Jenne-Jeno, Hambarketolo, and Kaniana (Inland Niger Delta, Mali), the 1981 Season (Journal of Field Archaeology)",
-          "url": "https://doi.org/10.2307/530462"
+          "title": "Susan Keech McIntosh, 1981 excavation volume at the Smithsonian",
+          "url": "https://www.si.edu/object/excavations-jenne-jeno-hambarketolo-and-kaniana-inland-niger-delta-mali-1981-season-edited-susan%3Asiris_sil_507648"
         },
         {
-          "title": "Stone (2017) · Finding the ephemeral: Herding strategies and socio-economic organization in an urban West African context (Quaternary International)",
-          "url": "https://doi.org/10.1016/j.quaint.2017.09.006"
+          "title": "Susan and Roderick McIntosh, 1981 fieldwork and map",
+          "url": "https://static1.squarespace.com/static/5bd0e66f8d97400eb0099556/t/5bd8b49c21c67c4b9f1f7436/1540928685827/Nyame%2BAkuma%2BIssue%2B020.pdf#page=28"
         },
         {
-          "title": "McIntosh (2021) · Urbanization in the Middle Niger of Mali (Oxford University Press eBooks)",
-          "url": "https://doi.org/10.1093/acrefore/9780190854584.013.260"
-        },
-        {
-          "title": "McIntosh et al. (2025) · ‘This blessed city’: excavations at the second-millennium AD trade town of Jenné (Inland Niger Delta, Mali) (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2025.2479376"
-        },
-        {
-          "title": "McIntosh et al. (2023) · Revisiting site history and regional interaction at the Dia settlement mound complex, Mali (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2023.2265228"
-        },
-        {
-          "title": "MacDonald (2011) · Betwixt Tichitt and the IND: the pottery of the Faïta Facies, Tichitt Tradition (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2011.553485"
-        },
-        {
-          "title": "Huysecom et al. (2009) · The emergence of pottery in Africa during the tenth millennium cal BC: new evidence from Ounjougou (Mali) (Antiquity)",
-          "url": "https://doi.org/10.1017/s0003598x00099245"
-        },
-        {
-          "title": "Champion et al. (2021) · Agricultural diversification in West Africa: an archaeobotanical study of the site of Sadia (Dogon Country, Mali) (Archaeological and Anthropological Sciences)",
-          "url": "https://doi.org/10.1007/s12520-021-01293-5"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Old Towns of Djenné (116)",
+          "title": "UNESCO World Heritage Centre, Old Towns of Djenné",
           "url": "https://whc.unesco.org/en/list/116/"
         },
         {
-          "title": "The Metropolitan Museum of Art — Inland Niger Delta",
-          "url": "https://www.metmuseum.org/essays/inland-niger-delta"
+          "title": "UNESCO coordinates for the five protected components",
+          "url": "https://whc.unesco.org/en/list/0116/maps/"
         },
         {
-          "title": "The Metropolitan Museum of Art — The Trans-Saharan Gold Trade (7th–14th Century)",
-          "url": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
+          "title": "McIntosh and colleagues, the 1999 Museum excavation published in 2025",
+          "url": "https://doi.org/10.1080/0067270x.2025.2479376"
+        },
+        {
+          "title": "Stone, earlier herding strategies in the Inland Niger Delta",
+          "url": "https://doi.org/10.1016/j.quaint.2017.09.006"
+        },
+        {
+          "title": "Susan and Roderick McIntosh, excavation comparisons at the Dia mounds",
+          "url": "https://doi.org/10.1080/0067270x.2023.2265228"
+        },
+        {
+          "title": "Champion and colleagues, crop evidence at Sadia",
+          "url": "https://doi.org/10.1007/s12520-021-01293-5"
+        },
+        {
+          "title": "Metropolitan Museum of Art, Inland Niger Delta seated figure",
+          "url": "https://www.metmuseum.org/art/collection/search/314362"
+        },
+        {
+          "title": "HMML and Google Arts & Culture, Djenné-Djenno archaeological landscape",
+          "url": "https://artsandculture.google.com/story/tAWxJWiLeWmnKA?hl=en"
         }
       ],
       "relatedGuideIds": [
-        "world-kerma-meroe",
+        "world-timbuktu-gao-mali",
         "world-congo-river",
-        "world-human-family"
+        "world-kerma-meroe"
       ],
       "referenceMaps": [
         {
-          "title": "UNESCO WHC · Old Towns of Djenné & Jenné-jeno",
-          "url": "https://whc.unesco.org/en/list/116/",
-          "description": "Property boundaries uniting Old Towns of Djenné with the surrounding tells including Jenné-jeno."
+          "title": "Five protected archaeological and urban locations",
+          "url": "https://whc.unesco.org/en/list/0116/maps/",
+          "description": "UNESCO lists a coordinate for each of the five components."
+        },
+        {
+          "title": "Jenné-jeno and the neighbouring mounds in the 1981 field report",
+          "url": "https://static1.squarespace.com/static/5bd0e66f8d97400eb0099556/t/5bd8b49c21c67c4b9f1f7436/1540928685827/Nyame%2BAkuma%2BIssue%2B020.pdf#page=28",
+          "description": "The original field report maps local excavation units and explains which surrounding mounds the team tested."
+        },
+        {
+          "title": "Djenné-Djenno in a 3D survey",
+          "url": "https://artsandculture.google.com/story/tAWxJWiLeWmnKA?hl=en",
+          "description": "See the archaeological mound and how seasonal erosion exposes structures and finds."
         }
       ]
     },
@@ -1015,9 +972,9 @@
       ],
       "category": "places",
       "title": "Kerma, Napata and Meroë: Cities of Kush",
-      "description": "Nearly three millennia of Nubian statehood along the Middle Nile—from Kerma’s mud-brick Deffufa and cattle-tumulus kingdom to Napatan pyramids and Meroitic ironworks.",
-      "intro": "Upstream of Egypt’s First Cataract, the Middle Nile Valley hosted a succession of powerful indigenous African kingdoms grouped historically as Kush. Archaeology across Kerma, the Dongola Reach, Napata, Dangeil, and the Royal City of Meroë reveals monumental mud-brick shrines, royal pyramids, alphabetic Meroitic writing, and massive iron-smelting industries.",
-      "scope": "Archaeological sequences in northern Sudan from Classic Kerma (2500–1500 BCE) through Napatan (9th–4th c. BCE) and Meroitic Kush (c. 300 BCE–350 CE).",
+      "description": "Follow the Middle Nile from Kerma’s mud-brick temples and cemeteries through Napata’s royal sites to Meroë, its pyramid fields and its ironworking towns.",
+      "intro": "The places of Kush extend over hundreds of kilometres of the Middle Nile. The map separates the old town and temple at Kerma, royal cemeteries around Napata, the city and pyramid fields of Meroë, and later ironworking at Hamadab.",
+      "scope": "Selected Middle Nile towns, temples, cemeteries and industrial sites in present-day Sudan.",
       "map": {
         "bounds": [
           29,
@@ -1025,61 +982,102 @@
           35,
           20.8
         ],
-        "scope": "Middle Nile cataracts and Shendi/Dongola Reach research centers in northern Sudan.",
+        "scope": "Choose a number to compare sites that belonged to different places and periods. The Meroë field map below shows individual slag mounds and the short distance to Hamadab.",
         "points": [
           {
             "id": "kerma",
-            "label": "Kerma (Deffufa & Eastern Cemetery)",
+            "label": "Kerma, Western Deffufa",
             "coordinates": [
-              30.41,
-              19.6
+              30.4097,
+              19.6008
             ],
-            "date": "c. 2500–1500 BCE",
-            "description": "Early Kushite capital combining the towering mud-brick Western Deffufa temple with royal tumuli ringed by hundreds of cattle bucrania.",
+            "date": "Kingdom of Kerma about 2500–1500 BCE",
+            "description": "The mud-brick Western Deffufa stood in the town. The Eastern Deffufa and large cemetery were separate places across the plain.",
             "sources": [
-              "https://doi.org/10.1080/00438243.2025.2567057",
-              "https://doi.org/10.5070/d68061375",
-              "https://doi.org/10.1515/janeh-2021-0014",
-              "https://kerma.ch/en/"
+              "https://whc.unesco.org/en/tentativelists/6594/",
+              "https://archeologie.culture.gouv.fr/fr/kerma-doukki-gel"
+            ]
+          },
+          {
+            "id": "doukki-gel",
+            "label": "Doukki Gel",
+            "coordinates": [
+              30.4125,
+              19.6088
+            ],
+            "date": "Late Kerma, Egyptian and later Kushite building",
+            "description": "Archaeologists found circular buildings and later Egyptian temples, as well as fragments of statues of Kushite kings.",
+            "sources": [
+              "https://whc.unesco.org/en/tentativelists/6594/",
+              "https://archeologie.culture.gouv.fr/fr/kerma-doukki-gel",
+              "https://mapcarta.com/W184538220"
             ]
           },
           {
             "id": "letti",
-            "label": "Letti Basin (Southern Kerma)",
+            "label": "Letti Basin",
             "coordinates": [
               30.72,
               18.42
             ],
-            "date": "Middle Kerma period",
-            "description": "Newly discovered provincial Kerman settlement illuminating administrative and pastoral networks south of the Third Cataract.",
+            "date": "Dated deposits about 2205–1497 BCE",
+            "description": "Storage pits and abundant pottery helped identify a settlement well south of the best-known Kerma urban centre.",
             "sources": [
               "https://doi.org/10.15184/aqy.2023.148"
             ]
           },
           {
             "id": "napata-barkal",
-            "label": "Jebel Barkal (Napata)",
+            "label": "Jebel Barkal, Napata region",
             "coordinates": [
-              31.83,
-              18.54
+              31.828,
+              18.537
             ],
-            "date": "c. 850–300 BCE",
-            "description": "Sacred sandstone mesa and Napatan capital behind the 25th Dynasty Kushite kings who ruled both Nubia and Egypt.",
+            "date": "Napatan religious and political centre",
+            "description": "Temples stand at the foot of the sandstone hill, where the Amun sanctuary remained important across several periods.",
             "sources": [
-              "https://doi.org/10.1163/9789004433755_010",
-              "https://doi.org/10.3390/humans5040026",
-              "https://whc.unesco.org/en/list/1073/"
+              "https://whc.unesco.org/en/list/1073/",
+              "https://whc.unesco.org/en/list/01073/maps",
+              "https://kerma.ch/en/history/"
+            ]
+          },
+          {
+            "id": "el-kurru",
+            "label": "El-Kurru royal cemetery",
+            "coordinates": [
+              31.771,
+              18.41
+            ],
+            "date": "Early Kushite and Twenty-fifth Dynasty burials",
+            "description": "Tombs at El-Kurru record changing forms of royal burial in the Napatan region.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1073/",
+              "https://whc.unesco.org/en/list/01073/maps"
+            ]
+          },
+          {
+            "id": "nuri",
+            "label": "Nuri royal cemetery",
+            "coordinates": [
+              31.917,
+              18.564
+            ],
+            "date": "Royal pyramids from the seventh century BCE",
+            "description": "Taharqa was buried at Nuri. Other rulers and members of royal families were buried near his pyramid.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1073/",
+              "https://whc.unesco.org/en/list/01073/maps"
             ]
           },
           {
             "id": "dangeil",
-            "label": "Dangeil (Fifth Cataract Amun City)",
+            "label": "Dangeil",
             "coordinates": [
               33.97,
               18.14
             ],
-            "date": "3rd c. BCE–3rd c. CE",
-            "description": "Kushite city featuring a monumental Amun temple and stratified crucible workshops for tin-bronze casting.",
+            "date": "Meroitic period, third century BCE to third century CE",
+            "description": "Excavators found crucibles, casting moulds and other debris in a construction phase of the Amun temple.",
             "sources": [
               "https://doi.org/10.1007/s12520-026-02424-6"
             ]
@@ -1088,90 +1086,137 @@
             "id": "meroe",
             "label": "Royal City of Meroë",
             "coordinates": [
-              33.74,
-              16.94
+              33.717,
+              16.933
             ],
-            "date": "c. 300 BCE–350 CE",
-            "description": "Southern capital of Kush renowned for royal pyramids, stone temples, Meroitic inscriptions, and extensive iron-smelting slag mounds.",
+            "date": "Major royal centre in the first millennium BCE and early centuries CE",
+            "description": "The royal city beside the Nile contains temples, palaces and slag mounds. The pyramid fields are farther east.",
             "sources": [
-              "https://doi.org/10.15184/aqy.2018.182",
-              "https://doi.org/10.1080/00934690.2018.1479085",
+              "https://whc.unesco.org/en/list/1336/",
+              "https://whc.unesco.org/en/list/1336/maps/",
+              "https://doi.org/10.1007/s10437-017-9267-x"
+            ]
+          },
+          {
+            "id": "meroe-pyramids",
+            "label": "Meroë pyramid fields",
+            "coordinates": [
+              33.75,
+              16.933
+            ],
+            "date": "Most royal burials from the third century BCE onward",
+            "description": "Steep-sided monuments and their chapels mark tombs in cemeteries away from the riverfront city.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1336/",
+              "https://whc.unesco.org/en/list/1336/maps/"
+            ]
+          },
+          {
+            "id": "hamadab",
+            "label": "Hamadab",
+            "coordinates": [
+              33.6919,
+              16.9117
+            ],
+            "date": "Dated iron waste from the mid-third to mid-sixth centuries CE",
+            "description": "Radiocarbon samples from slag mounds show metallurgical activity into the post-Meroitic period.",
+            "sources": [
               "https://doi.org/10.1007/s10437-017-9267-x",
-              "https://whc.unesco.org/en/list/1336/"
+              "https://journals.ub.uni-heidelberg.de/index.php/mittsag/article/download/93166/87880"
+            ]
+          },
+          {
+            "id": "musawwarat",
+            "label": "Musawwarat es-Sufra",
+            "coordinates": [
+              33.3333,
+              16.4167
+            ],
+            "date": "Kushite ritual and monumental complex",
+            "description": "Temples and the Great Enclosure occupy an inland landscape separate from the Nile towns.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1336/",
+              "https://whc.unesco.org/en/list/1336/maps/"
+            ]
+          },
+          {
+            "id": "naqa",
+            "label": "Naqa",
+            "coordinates": [
+              33.2792,
+              16.2708
+            ],
+            "date": "Meroitic temple complex",
+            "description": "The Lion Temple and nearby monuments preserve carvings of Kushite gods and rulers.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1336/",
+              "https://whc.unesco.org/en/list/1336/maps/"
             ]
           }
-        ]
+        ],
+        "heading": "Towns, temples and cemeteries along the Middle Nile"
       },
       "sections": [
         {
-          "heading": "Kerma: Africa’s earliest south-of-the-First-Cataract kingdom",
+          "heading": "Kerma and Doukki Gel: two neighbouring sites",
           "paragraphs": [
             {
-              "text": "Emerging around 2500 BCE independently of Old Kingdom Egypt, Kerma controlled floodplains and desert gold routes around the Third Cataract. At the heart of its urban core stood the solid mud-brick Western Deffufa, flanked by specialized copper/bronze foundries and granaries while provincial towns such as Letti anchored the southern Dongola Reach.",
+              "text": "Kerma’s Western Deffufa was a massive mud-brick building in the ancient town. The Eastern Deffufa belonged to the cemetery landscape. At nearby Doukki Gel, excavators found circular buildings and later Egyptian temples, tracing major changes in the area around the end of the Kerma kingdom. Letti extends the settlement evidence south, where dates from storage pits fall between the late third and mid-second millennia BCE.",
               "sources": [
-                "https://doi.org/10.1080/00438243.2025.2567057",
-                "https://doi.org/10.15184/aqy.2023.148",
-                "https://doi.org/10.1016/j.aia.2022.01.001"
-              ]
-            },
-            {
-              "text": "Kerma’s Eastern Cemetery traces the rise of warrior-archer elites and sacred kingship crowned with colossal earthen tumuli accompanied by hundreds of sacrificed cattle skulls—reflecting pastoral ideologies shared across northeastern Africa.",
-              "sources": [
-                "https://doi.org/10.5070/d68061375",
-                "https://doi.org/10.1515/janeh-2021-0014"
-              ]
-            }
-          ],
-          "columns": [
-            "Phase / Capital",
-            "Chronology",
-            "Key Archaeology"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Kerma & Letti Basin",
-                "c. 2500–1500 BCE",
-                "Western Deffufa mud-brick temple, cattle-bucrania tumuli, tin-bronze"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/00438243.2025.2567057",
+                "https://whc.unesco.org/en/tentativelists/6594/",
+                "https://archeologie.culture.gouv.fr/fr/kerma-doukki-gel",
                 "https://doi.org/10.15184/aqy.2023.148"
-              ]
-            },
-            {
-              "cells": [
-                "Napata (Jebel Barkal, Kurru, Nuri)",
-                "c. 850–300 BCE",
-                "25th Dynasty Kushite revival, royal pyramids, Amun precinct"
-              ],
-              "sources": [
-                "https://doi.org/10.1163/9789004433755_010",
-                "https://doi.org/10.3390/humans5040026"
-              ]
-            },
-            {
-              "cells": [
-                "Meroë & Dangeil",
-                "c. 300 BCE–350 CE",
-                "Meroitic script, Dangeil bronze crucibles, 97-date iron slag chronology"
-              ],
-              "sources": [
-                "https://doi.org/10.15184/aqy.2018.182",
-                "https://doi.org/10.1007/s12520-026-02424-6"
               ]
             }
           ]
         },
         {
-          "heading": "From Napata to Meroitic ironworking and Red Sea connections",
+          "heading": "Napata, El-Kurru and Nuri",
           "paragraphs": [
             {
-              "text": "Following Egypt’s New Kingdom withdrawal, local Nubian communities preserved resilient settlements before Napatan rulers united Kush and Egypt in the eighth century BCE. When the royal center later shifted southward to Meroë, Kushite cities developed an indigenous alphabet, cast tin-bronze at Dangeil, and operated long-lived bloomery iron-smelting workshops fueled sustainably by managed Nile Acacia timber.",
+              "text": "Jebel Barkal’s temples lay beneath a sandstone hill important to the worship of Amun. Some of the Kushite rulers who also ruled Egypt’s Twenty-fifth Dynasty were buried at El-Kurru. Taharqa was buried at Nuri, where other royal pyramids followed. These cemeteries and the Barkal sanctuary help explain why the Napatan region remained significant as royal burial shifted south.",
               "sources": [
-                "https://doi.org/10.3390/humans5040026",
-                "https://doi.org/10.1007/s10437-014-9169-0",
-                "https://doi.org/10.1080/0067270x.2019.1578567"
+                "https://whc.unesco.org/en/list/1073/",
+                "https://whc.unesco.org/en/list/01073/maps",
+                "https://kerma.ch/en/history/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Meroë: the royal city and its cemeteries",
+          "paragraphs": [
+            {
+              "text": "The ancient city stands close to the Nile. Royal cemetery groups lie farther east in the desert, while Naqa and Musawwarat es-Sufra preserve large religious and ceremonial complexes in the hinterland. From about the third century BCE, most Kushite royal burials were at Meroë. The monuments record different activities across the landscape.",
+              "sources": [
+                "https://whc.unesco.org/en/list/1336/",
+                "https://whc.unesco.org/en/list/1336/maps/",
+                "https://kerma.ch/en/history/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Ironworking at Meroë and Hamadab",
+          "paragraphs": [
+            {
+              "text": "Dated charcoal in slag mounds places important ironworking at Meroë before the city’s main period as royal capital and again late in and after the Meroitic period. Carey and colleagues found relatively little evidence in the sampled city mounds from about 300 BCE to 300 CE. They proposed that production may have been reorganised. At Hamadab, dated waste shows work continued into the sixth century. The field map identifies the mounds each team examined.",
+              "sources": [
+                "https://doi.org/10.1007/s10437-017-9267-x",
+                "https://doi.org/10.15184/aqy.2018.182",
+                "https://journals.ub.uni-heidelberg.de/index.php/mittsag/article/download/93166/87880"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What the crucibles at Dangeil reveal",
+          "paragraphs": [
+            {
+              "text": "A 2026 study identified crucibles, moulds and other ceramic waste in an Amun temple construction context. The evidence at Dangeil concerns copper alloy work. Its deposits complement the iron slag and furnaces excavated around Meroë and Hamadab.",
+              "sources": [
+                "https://doi.org/10.1007/s12520-026-02424-6",
+                "https://doi.org/10.1007/s10437-017-9267-x"
               ]
             }
           ]
@@ -1179,68 +1224,56 @@
       ],
       "sources": [
         {
-          "title": "Ward et al. (2024) · Establishing a dialogue – settlement and funerary archaeology in northern Sudan (World Archaeology)",
-          "url": "https://doi.org/10.1080/00438243.2025.2567057"
+          "title": "Sudan’s heritage dossier, Kerma and Dokki Geil",
+          "url": "https://whc.unesco.org/en/tentativelists/6594/"
         },
         {
-          "title": "Honegger (2023) · The Archers of Kerma: Warrior Image and Birth of a State (Dotawo A Journal of Nubian Studies)",
-          "url": "https://doi.org/10.5070/d68061375"
+          "title": "Kerma–Doukki Gel excavation team, architecture and excavations",
+          "url": "https://archeologie.culture.gouv.fr/fr/kerma-doukki-gel"
         },
         {
-          "title": "Walsh (2022) · Marginal Communities and Cooperative Strategies in the Kerma Pastoral State (Journal of Ancient Near Eastern History)",
-          "url": "https://doi.org/10.1515/janeh-2021-0014"
+          "title": "Public location of Doukki Gel",
+          "url": "https://mapcarta.com/W184538220"
         },
         {
-          "title": "Osypiński et al. (2023) · Southern province of the first African state: discovery of the Kerman settlement in Letti, Sudan (Antiquity)",
+          "title": "Osypiński and colleagues, dated excavations at Letti",
           "url": "https://doi.org/10.15184/aqy.2023.148"
         },
         {
-          "title": "Rademakers et al. (2022) · Copper at ancient Kerma: A diachronic investigation of alloys and raw materials (Advances in Archaeomaterials)",
-          "url": "https://doi.org/10.1016/j.aia.2022.01.001"
-        },
-        {
-          "title": "Juchniewicz (2021) · The Conception of the Archaeological Park in El-Zuma (BRILL eBooks)",
-          "url": "https://doi.org/10.1163/9789004433755_010"
-        },
-        {
-          "title": "Budka (2025) · The End of the Egyptian New Kingdom in Colonial Nubia: New Perspectives on Sociocultural Transformations in the Middle Nile (Humans)",
-          "url": "https://doi.org/10.3390/humans5040026"
-        },
-        {
-          "title": "Rademakers et al. (2026) · Crucible technology at Dangeil. New insights into Kushite copper alloy metallurgy (Archaeological and Anthropological Sciences)",
-          "url": "https://doi.org/10.1007/s12520-026-02424-6"
-        },
-        {
-          "title": "Carey et al. (2019) · The ironworking remains in the royal city of Meroe: new insights on the Nile Corridor and the Kingdom of Kush (Antiquity)",
-          "url": "https://doi.org/10.15184/aqy.2018.182"
-        },
-        {
-          "title": "Humphris et al. (2018) · Iron Smelting in Sudan: Experimental Archaeology at The Royal City of Meroe (Journal of Field Archaeology)",
-          "url": "https://doi.org/10.1080/00934690.2018.1479085"
-        },
-        {
-          "title": "Humphris et al. (2017) · A New Radiocarbon Chronology for Ancient Iron Production in the Meroe Region of Sudan (African Archaeological Review)",
-          "url": "https://doi.org/10.1007/s10437-017-9267-x"
-        },
-        {
-          "title": "Humphris et al. (2019) · Fuel selection during long-term ancient iron production in Sudan (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2019.1578567"
-        },
-        {
-          "title": "Haaland (2014) · The Meroitic Empire: Trade and Cultural Influences in an Indian Ocean Context (African Archaeological Review)",
-          "url": "https://doi.org/10.1007/s10437-014-9169-0"
-        },
-        {
-          "title": "Mission archéologique suisse à Kerma (Soudan)",
-          "url": "https://kerma.ch/en/"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Gebel Barkal and the Sites of the Napatan Region (1073)",
+          "title": "UNESCO dossier, Gebel Barkal and the Napatan sites",
           "url": "https://whc.unesco.org/en/list/1073/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Archaeological Sites of the Island of Meroe (1336)",
+          "title": "Maps of Gebel Barkal, El-Kurru and Nuri",
+          "url": "https://whc.unesco.org/en/list/01073/maps"
+        },
+        {
+          "title": "Kerma excavation project, relationships between Napata and Meroë",
+          "url": "https://kerma.ch/en/history/"
+        },
+        {
+          "title": "UNESCO dossier, Meroë, Naqa and Musawwarat es-Sufra",
           "url": "https://whc.unesco.org/en/list/1336/"
+        },
+        {
+          "title": "Coordinates and maps of the Meroë components",
+          "url": "https://whc.unesco.org/en/list/1336/maps/"
+        },
+        {
+          "title": "Humphris and Scheibner, radiocarbon dating of Meroë and Hamadab iron production",
+          "url": "https://doi.org/10.1007/s10437-017-9267-x"
+        },
+        {
+          "title": "Carey, Stremke and Humphris, slag survey and chronology",
+          "url": "https://doi.org/10.15184/aqy.2018.182"
+        },
+        {
+          "title": "Wolf, original Hamadab field report and site position",
+          "url": "https://journals.ub.uni-heidelberg.de/index.php/mittsag/article/download/93166/87880"
+        },
+        {
+          "title": "Rademakers, Mongiatti and Anderson, crucibles and casting debris at Dangeil",
+          "url": "https://doi.org/10.1007/s12520-026-02424-6"
         }
       ],
       "relatedGuideIds": [
@@ -1252,15 +1285,21 @@
       ],
       "referenceMaps": [
         {
-          "title": "Official Site Dossier & Maps · Kerma, Napata and Meroë: Cities of Kush",
-          "url": "https://whc.unesco.org/en/list/1073/",
-          "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Kerma, Napata and Meroë: Cities of Kush."
+          "title": "Gebel Barkal, El-Kurru and Nuri",
+          "url": "https://whc.unesco.org/en/list/01073/maps",
+          "description": "UNESCO site plans and positions for individual members of the Napatan property."
+        },
+        {
+          "title": "Meroë royal city, cemeteries, Naqa and Musawwarat",
+          "url": "https://whc.unesco.org/en/list/1336/maps/",
+          "description": "Official boundaries and coordinates distinguish the riverfront royal city from the desert cemeteries and temple complexes."
+        },
+        {
+          "title": "Kerma and Doukki Gel excavation archive",
+          "url": "https://archeologie.culture.gouv.fr/fr/kerma-doukki-gel",
+          "description": "Plans, site photographs and field accounts cover both ancient settlements."
         }
-      ],
-      "sectionAliases": {
-        "reading-2": "reading-0",
-        "reading-3": "area-map"
-      }
+      ]
     },
     {
       "id": "world-mecca",

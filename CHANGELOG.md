@@ -4,6 +4,10 @@ Release notes, newest first. These paragraphs were moved here from the README, w
 
 ## 0.43.116 — December 8, 2026
 
+Reviews Hadar, Djenné and the cities of Kush. Adds clear site maps, photographs and the original Great Zimbabwe survey figures, and revises the evidence for chronology and exchange.
+
+## 0.43.113 — December 8, 2026
+
 Reviews Aksum, Carthage and Great Zimbabwe. Adds clear site maps, photographs and the original Great Zimbabwe survey figures, and revises the evidence for chronology and exchange.
 
 ## 0.43.113 — December 8, 2026
