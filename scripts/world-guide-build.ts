@@ -110,6 +110,7 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  const atlasHref=`../${atlasHashes[primaryAtlas]}`;
  const interactiveLinks=`<section class="atlas-crosslinks" aria-label="Explore in interactive views"><h2>Explore in the interactive atlas</h2><p><a class="crosslink-btn" href="${exploreHref}">${bounds?'Open this period in Explore':'Open the global map'} ↗</a> <a class="crosslink-btn" href="${atlasHref}">Open ${esc(atlasNames[primaryAtlas])} atlas ↗</a> <a class="crosslink-btn" href="../#physical">Climate, sea level &amp; ice-sheet context ↗</a></p></section>`;
  const related=g.relatedGuideIds?.map(id=>guides.find(item=>item.id===id)!).filter(Boolean)??[];
+ const egyptianWriting=g.id==="world-egyptian-writing"&&Boolean(writingHTML);
  const galleryAfterReading=g.id==="world-africa-middle-east-art-habitations";
  const voyageDirectory=g.id==="world-voyages-africa"&&Boolean(voyagesHTML);
  const voyageChapter={href:"connected-voyages",label:"Browse the 15 voyages"};
@@ -120,17 +121,18 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
   {href:'area-map',label:mapHeading},
   ...(voyageDirectory?[voyageChapter]:[]),
   ...(earlySiteIndex?[{href:"oldest-tool-sites",label:"Ten oldest tool and tool-mark sites"}]:[]),
+  ...(egyptianWriting?[{href:"everyday-texts",label:"Originals and translations"}]:[]),
   ...(galleryHTML?[{href:'rock-art-gallery',label:'Specimen archive'}]:[]),
   ...g.sections.map((section,i)=>({href:'reading-'+i,label:section.heading})),
   ...(mediaHTML?[{href:'guide-media',label:'Landscape and objects'}]:[]),
-  ...(writingHTML&&g.id!=='world-everyday-writing'?[{href:'everyday-texts',label:'Originals and translations'}]:[]),
+  ...(writingHTML&&!egyptianWriting&&g.id!=='world-everyday-writing'?[{href:'everyday-texts',label:'Originals and translations'}]:[]),
   ...(references?[{href:'reference-maps',label:'Reference maps'}]:[]),
   ...(voyagesHTML&&!voyageDirectory?[{href:'connected-voyages',label:'Connected voyages'}]:[]),
   {href:'sources',label:'Sources'},
  ];
  const play=studyId?`<a class="world-study-play" href="../#study/${studyId}">Play the dated map →</a>`:familyTreeHTML?'<a class="world-study-play" href="../#origins">Play the human-family map →</a>':'';
  const primaryWriting=g.id==='world-everyday-writing'?writingHTML:'';
- const openingAction=earlySiteIndex?'<a class="world-study-play" href="#oldest-tool-sites">Compare the ten oldest sites →</a>':voyageDirectory?'<a class="world-study-play" href="#connected-voyages">Browse dated voyages →</a>':g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':
+ const openingAction=egyptianWriting?'<a class="world-study-play" href="#everyday-texts">Read the original texts →</a>':earlySiteIndex?'<a class="world-study-play" href="#oldest-tool-sites">Compare the ten oldest sites →</a>':voyageDirectory?'<a class="world-study-play" href="#connected-voyages">Browse dated voyages →</a>':g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':
   g.id==='world-north-america-rock-art'&&galleryHTML?'<a class="world-study-play" href="#rock-art-gallery">Open the specimen archive →</a>':
   g.id==='world-andean-summit-children'?'<a class="world-study-play" href="#reading-13">Compare six mountain sites →</a>':
   g.id==='world-dikika-tools'?'<a class="world-study-play" href="#reading-2">Read the cut-mark debate →</a>':
@@ -217,7 +219,7 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
   const galleryHTML=rockArtGalleryHTML(guide.id,rockArt,media,guide.id==='world-rock-art-in-toto');
   const familyTreeHTML=guide.id==='world-human-family'?renderHumanFamilyTreeSection(world,speciesMedia):'';
   const featuredImage=media.find(image=>image.id===featureMediaIds[guide.id]&&image.guideIds.includes(guide.id));
-  const writingFeature=allTexts?writing.find(example=>example.id==='maya-fresh-cacao-cup'):undefined;
+  const writingFeature=allTexts?writing.find(example=>example.id==='maya-fresh-cacao-cup'):guide.id==='world-egyptian-writing'?pairs.find(example=>example.id==='egypt-heqanakht-rations'):undefined;
   const feature=guide.id==="world-mecca"?hajjRouteFigure():familyTreeHTML?renderHumanFamilyOverview():writingFeature?writingFeatureHTML(writingFeature):featuredImage?`<div class="world-guide-feature">${worldGuideMediaFigure(featuredImage,true,guide.id==='world-great-zimbabwe'?[
     {href:'#reading-0',label:'Hill Complex',x:42,y:46},
     {href:'#reading-1',label:'Great Enclosure',x:46,y:64},

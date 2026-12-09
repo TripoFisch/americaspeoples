@@ -8,8 +8,8 @@
       ],
       "category": "subjects",
       "title": "Egyptian writing, from hieroglyphs to household letters",
-      "description": "Follow Egyptian writing down the Nile through carved signs, inked letters, school texts and workers’ accounts.",
-      "intro": "A father lobbies for his son to become a scribe by making a coppersmith’s job sound terrible. A tomb worker’s absence goes into a register in red ink. A tax collector writes a receipt for a pigeon house. Follow such records and the writing systems that carried them along the Nile, then read surviving originals alongside their English translations.",
+      "description": "Read an Egyptian household letter in the original, compare four scripts and find the archives along the Nile that preserved them.",
+      "intro": "After a poor Nile flood, Heqanakht wrote home to explain why he was cutting grain rations. Read his letter in the original, then compare the scripts used for contracts, tax receipts, temple inscriptions and stories.",
       "scope": "Writing in Egyptian from the late fourth millennium BCE to late antiquity, with examples of Greek and Akkadian in multilingual Egypt and the continuing use of Coptic in worship.",
       "map": {
         "bounds": [
@@ -18,7 +18,7 @@
           34.3,
           32.1
         ],
-        "scope": "Modern Nile Valley, Fayum and Delta terrain. Pins represent approximate localities and may mark a find, an archive or a documented episode.",
+        "scope": "Choose a findspot for an explanation of the records. Rashid and Alexandria mark later events in the history of the Rosetta Stone.",
         "points": [
           {
             "id": "abydos",
@@ -58,6 +58,19 @@
             "description": "Cuneiform tablets from the royal archive attest to court correspondence in Akkadian and other languages.",
             "sources": [
               "https://www.metmuseum.org/essays/the-amarna-letters"
+            ]
+          },
+          {
+            "id": "deir-el-bahri-letters",
+            "label": "Deir el-Bahri · Heqanakht’s letters",
+            "coordinates": [
+              32.606,
+              25.739
+            ],
+            "date": "Early second millennium BCE",
+            "description": "Letter II and other household papers survived in the Tomb of Meseh. The findspot is separate from the later workers’ village at Deir el-Medina.",
+            "sources": [
+              "https://www.metmuseum.org/art/collection/search/545446"
             ]
           },
           {
@@ -127,7 +140,8 @@
               "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oimp32.pdf"
             ]
           }
-        ]
+        ],
+        "heading": "Findspots of letters, inscriptions and archives along the Nile"
       },
       "sections": [
         {
@@ -153,28 +167,58 @@
           "heading": "Four ways of writing Egyptian",
           "paragraphs": [
             {
-              "text": "Hieroglyphs are the familiar picture-shaped signs of temple walls and tombs. A sign might record a consonant or group of consonants, stand for a word, or classify a word written alongside it. A reader could use the picture to recognize a sign while reading the sounds or meaning that the script assigned to it. Hieroglyphs could also be drawn in ink.",
+              "text": "A script is a way of writing a language. Old, Middle and Late Egyptian name stages of the language. Several Egyptian scripts could be in use at the same time, and long-lived religious texts could preserve an older variety of Egyptian.",
+              "sources": [
+                "https://mes.uchicago.edu/languages/ancient-egyptian-language-program",
+                "https://www.ucl.ac.uk/museums-static/digitalegypt/writing/writingscope.html"
+              ]
+            }
+          ],
+          "columns": [
+            "Script",
+            "How to recognize it",
+            "Where it was used"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Hieroglyphs",
+                "Picture-shaped signs that represent sounds, words or categories",
+                "Carved and painted inscriptions, and inked texts"
+              ],
               "sources": [
                 "https://mes.uchicago.edu/languages/ancient-egyptian-language-program",
                 "https://www.ucl.ac.uk/museums-static/digitalegypt/writing/writingscope.html"
               ]
             },
             {
-              "text": "Hieratic was the quickly written companion to hieroglyphs. Different hands suited letters, accounts, teaching texts or ritual books. A scribe could brush it onto papyrus or write a short message on a chip of limestone or a broken pot. Later, priests retained hieratic for some religious writing while Demotic became the usual script for many contracts and accounts.",
+              "cells": [
+                "Hieratic",
+                "Handwritten forms related to hieroglyphs",
+                "Letters, accounts, teaching texts and ritual books"
+              ],
               "sources": [
                 "https://www.ucl.ac.uk/museums-static/digitalegypt/writing/hieratic.html",
                 "https://mes.uchicago.edu/languages/ancient-egyptian-language-program"
               ]
             },
             {
-              "text": "Demotic took shape in the first millennium BCE. It names both a highly cursive script and a later stage of Egyptian. Business and legal records survive in it, along with fiction, ritual and scholarship. Greek was used alongside Egyptian in the Ptolemaic and Roman periods. The second-century CE temple library at Tebtunis preserves Greek beside hieroglyphic, hieratic and Demotic texts.",
+              "cells": [
+                "Demotic",
+                "A more cursive script used from the first millennium BCE",
+                "Contracts, accounts, stories and learned texts"
+              ],
               "sources": [
                 "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oimp32.pdf",
                 "https://www.ucl.ac.uk/museums-static/digitalegypt/writing/library/tebt.html"
               ]
             },
             {
-              "text": "Coptic names the latest stage of the Egyptian language and the alphabet used to write it. That alphabet uses Greek letters plus signs derived from Demotic for Egyptian sounds Greek could not readily represent. Experiments in writing Egyptian with Greek letters predate the widespread use of Coptic in late antiquity. Coptic preserved letters and accounts as well as Christian texts, and it is still used in worship.",
+              "cells": [
+                "Coptic",
+                "An alphabet based on Greek with additional signs derived from Demotic",
+                "Letters, accounts, Christian literature and worship"
+              ],
               "sources": [
                 "https://mes.uchicago.edu/languages/ancient-egyptian-language-program",
                 "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/ois2_2007.pdf",
@@ -184,18 +228,20 @@
           ]
         },
         {
-          "heading": "Different scripts in the same place",
+          "heading": "Scripts used side by side",
           "paragraphs": [
             {
-              "text": "Old, Middle and Late Egyptian usually refer to stages of the language. A script is the set of signs used to write it. Middle Egyptian outlived its main period as a spoken form and remained in use for formal and religious texts. A tax receipt and a temple inscription made in the same century could use different scripts and different varieties of Egyptian.",
+              "text": "At Tebtunis, the temple library preserves Greek writing alongside material in hieroglyphic, hieratic and Demotic scripts. At the royal court in Amarna, most diplomatic letters used Akkadian written in cuneiform on clay.",
               "sources": [
                 "https://mes.uchicago.edu/languages/ancient-egyptian-language-program",
                 "https://www.ucl.ac.uk/museums-static/digitalegypt/writing/hieratic.html",
-                "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oimp32.pdf"
+                "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oimp32.pdf",
+                "https://www.ucl.ac.uk/museums-static/digitalegypt/writing/library/tebt.html",
+                "https://www.metmuseum.org/essays/the-amarna-letters"
               ]
             },
             {
-              "text": "The Amarna archive widens the picture. In the fourteenth century BCE, the Egyptian court received letters from other rulers on clay tablets. Most of these letters used Akkadian written in cuneiform. At the far end of the map and nearly two millennia later, people still incised Egyptian signs at Philae. The latest known dated hieroglyphic graffito there is from 394 CE and the latest dated Demotic graffito from 452 CE. These dates record surviving inscriptions, while the language continued in Coptic.",
+              "text": "The latest known dated hieroglyphic inscription at Philae is from 394 CE. The latest dated Demotic inscription there is from 452 CE. Coptic continued to record Egyptian and remains in liturgical use.",
               "sources": [
                 "https://www.metmuseum.org/essays/the-amarna-letters",
                 "https://egymonuments.gov.eg/en/archaeological-sites/philae/",
@@ -233,7 +279,7 @@
           "heading": "The working day at Thebes",
           "paragraphs": [
             {
-              "text": "The craftspeople living at Deir el-Medina carved and decorated royal tombs. Their settlement and work sites generated records about shifts, supplies, deliveries, debts and disputes. Offcuts from the building work gave writers an inexpensive surface. The register below is exceptional for its size, with black ink for names and dates and red for the reasons people missed work.",
+              "text": "Workers at Deir el-Medina used flakes of limestone and pieces of pottery for notes, accounts and records. In the surviving absence register, the scribe used black ink for names and dates and red for reasons people missed work.",
               "sources": [
                 "https://www.ucl.ac.uk/museums-static/digitalegypt/deirelmedine/ostraca.html",
                 "https://www.csmc.uni-hamburg.de/publications/aom/mom/54-en.html",
@@ -248,7 +294,7 @@
               ]
             },
             {
-              "text": "Some reasons for absence were other work. One man was carrying stones for a scribe. Another visited people and prepared remedies. Entries about illness, a scorpion sting and brewing beer point to the work and obligations that could keep a person away from the tomb. A separate inventory records furniture, cloth and oil, while an annotated map shows the houses of goldworkers near roads, mountains and a temple in the Eastern Desert.",
+              "text": "The register records illness, brewing beer and carrying stones. Other texts preserve separate details about daily work. An inventory lists beds, cloth and oil. A map labels the houses of goldworkers beside roads, mountains and a temple in the Eastern Desert.",
               "sources": [
                 "https://www.csmc.uni-hamburg.de/publications/aom/mom/54-en.html",
                 "https://cipl-cloud51.segi.ulg.ac.be/wp-content/uploads/2024/03/2_11_3_NKH_London-BM_Final.pdf",
@@ -296,7 +342,7 @@
               ]
             },
             {
-              "text": "The registers and scraps give access to particular literate communities and to people who could ask someone else to write. The distinction matters when a text seems to speak directly: Amunnakht transmits demands voiced by workers, a receipt records several women as taxpayers, and the love poem presents a speaker whose name is unknown. Read each source for who spoke, who took down the words and why the object was kept or discarded.",
+              "text": "The surviving records often pass through a scribe. Amunnakht recorded demands that workers voiced. A receipt names several women together as taxpayers, while the name of the speaker in a love poem is unknown.",
               "sources": [
                 "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Turin-Strike-Papyrus/",
                 "https://rivista.museoegizio.it/article/a-demotic-receipt-for-the-cubit-tax-on-pigeon-houses-from-drytons-family-archive-turin-o-dem-suppl-12791-tm-44876/",
@@ -439,6 +485,10 @@
         {
           "url": "https://petrieproject.com/book/egyptian-tales-1st-series-ivth-to-the-xiith-dynasty",
           "title": "W. M. Flinders Petrie, Egyptian Tales, Khafra’s Tale"
+        },
+        {
+          "title": "Metropolitan Museum of Art, Heqanakht Letter II (22.3.517)",
+          "url": "https://www.metmuseum.org/art/collection/search/545446"
         }
       ],
       "relatedGuideIds": [
@@ -446,19 +496,14 @@
       ],
       "referenceMaps": [
         {
-          "title": "Deir el-Medina village survey",
-          "url": "https://www.ifao.egnet.net/publications/catalogue/?nif=BIFAO123_art_07.pdf&nv=0",
-          "description": "The IFAO excavation team’s topographical plan locates the settlement’s surviving houses and structures."
+          "title": "The Theban necropolis and west bank",
+          "url": "https://whc.unesco.org/en/list/87/maps/",
+          "description": "Find the location of Deir el-Bahri relative to the other sites on the west bank."
         },
         {
-          "title": "Unas funerary complex",
-          "url": "https://egymonuments.gov.eg/en/news/a-virtual-tour-through-the-funerary-complex-of-king-unas/",
-          "description": "The Egyptian Ministry of Tourism and Antiquities links a virtual visit to the pyramid and its inscription-covered burial chamber."
-        },
-        {
-          "title": "Rashid and the western Nile Delta",
-          "url": "https://sais.webspace.durham.ac.uk/delta/rashid/",
-          "description": "Durham University’s archaeological survey places modern Rashid and Fort Qaitbey in the landscape of the Delta."
+          "title": "The painted Turin map of the Eastern Desert",
+          "url": "https://collezionepapiri.museoegizio.it/en-GB/document/9",
+          "description": "Open the original map of routes, mountains, quarries and mines with its inscriptions."
         }
       ]
     },

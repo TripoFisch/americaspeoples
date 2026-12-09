@@ -720,6 +720,13 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-egyptian-writing.html");
+  const hieraticOpening=page.locator(".world-writing-feature");
+  await hieraticOpening.locator("img").evaluate(img=>img.decode());
+  await hieraticOpening.getByRole("link",{name:"Read the object record"}).click();
+  await page.waitForURL(/#text-egypt-heqanakht-rations$/);
+  assert.equal(await page.locator("#reading-1 tbody tr").count(),4);
+  assert.equal(await page.locator("#area-map svg a").count(),9);
   await page.goto(url + "sites/world-africa-middle-east-art-habitations.html");
   const artSites=page.locator("#area-map svg a");
   assert.equal(await artSites.count(),23);
