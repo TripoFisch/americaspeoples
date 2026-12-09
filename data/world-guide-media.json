@@ -2658,9 +2658,9 @@
       "width": 1000,
       "height": 733,
       "sha256": "1a3d28d37d8bda30baa425755045e051336cc2f499b672b836b6d3b4fa434292",
-      "title": "Laetoli footprint trails",
-      "alt": "Cast of the \"Laetoli footprints\" -- the earliest known human footprints in the world, on display in the Hall of Human Origins in the Smithsonian Museum of Natural History in Washington, D.C. These footprints are...",
-      "caption": "Cast of the \"Laetoli footprints\" -- the earliest known human footprints in the world, on display in the Hall of Human Origins in the Smithsonian Museum of Natural History in Washington, D.C. These footprints are...",
+      "title": "Museum cast of the Laetoli footprints",
+      "alt": "Cast of the Laetoli trackway displayed at the Smithsonian National Museum of Natural History.",
+      "caption": "A museum cast on display at the Smithsonian. The Site S field photograph on this page shows footprints still in the excavated volcanic ash.",
       "credit": "Tim Evanson",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Earliest_known_human_footprints_-_one_set_-_australopithecus_afarensis_-_Smithsonian_Museum_of_Natural_History_-_2012-05-17.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Earliest_known_human_footprints_-_one_set_-_australopithecus_afarensis_-_Smithsonian_Museum_of_Natural_History_-_2012-05-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -3919,6 +3919,42 @@
       "credit": "Caesar Bita and Wes Forsythe",
       "sourceUrl": "https://doi.org/10.3390/heritage6120386",
       "imageUrl": "https://mdpi-res.com/heritage/heritage-06-00386/article_deploy/html/images/heritage-06-00386-g002.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "laetoli-field-map",
+      "guideIds": [
+        "world-laetoli"
+      ],
+      "file": "laetoli-field-map.png",
+      "width": 1031,
+      "height": 858,
+      "sha256": "b08508c8207ee68a5710c87e686b188f187402d9fa2021ea2cdb4db0e95bbfaf",
+      "title": "Three Laetoli trackways and the Site A prints",
+      "alt": "Published figure showing Site A impressions and a locality map of Sites A, G and S below them.",
+      "caption": "McNutt and colleagues, Figure 1. Select a marker in the lower-left map for that trail. The upper panels show the five Site A steps.",
+      "credit": "Ellison J. McNutt and colleagues",
+      "sourceUrl": "https://www.nature.com/articles/s41586-021-04187-7/figures/1",
+      "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-021-04187-7/MediaObjects/41586_2021_4187_Fig1_HTML.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "laetoli-site-s-photo",
+      "guideIds": [
+        "world-laetoli"
+      ],
+      "file": "laetoli-site-s-photo.jpg",
+      "width": 1792,
+      "height": 1193,
+      "sha256": "8df94a7c0cea7abbf01c1afcc6632e7fa89c79e22c60b966102f860edb0fcc9b",
+      "title": "Four excavated footprints at Laetoli Site S",
+      "alt": "Four hominin footprints, in a row across the excavated ash surface of Site S test pit L8.",
+      "caption": "Masao and colleagues, Figure 7. Four prints cross the ash from left to right in test pit L8.",
+      "credit": "Fidelis T. Masao and colleagues",
+      "sourceUrl": "https://doi.org/10.7554/eLife.19568.012",
+      "imageUrl": "https://cdn.elifesciences.org/articles/19568/elife-19568-fig7-v1.jpg",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }

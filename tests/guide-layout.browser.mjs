@@ -720,6 +720,12 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-laetoli.html");
+  const laetoliPlan=page.locator(".world-media-plan a[href^='#reading-']");
+  assert.equal(await laetoliPlan.count(),3);
+  await laetoliPlan.nth(2).click();
+  await page.waitForURL(/#reading-2$/);
+  assert.match(await page.locator("#reading-2").textContent(),/bear/);
   await page.goto(url + "sites/world-kilwa-kisiwani.html");
   assert.equal(await page.locator("#area-map svg a").count(),9);
   await page.locator("#area-map svg a").nth(8).click();
@@ -1106,7 +1112,7 @@ try {
 
   await page.goto(url + "sites/world-laetoli.html");
   await checkWideOpening();
-  await page.locator(".world-guide-visual #area-map svg a").first().waitFor();
+  await page.locator(".world-guide-opening .world-media-plan").getByRole("link").first().waitFor();
   await page.getByRole("navigation", { name: "Page sections" }).getByRole("link", { name: "Sources" }).click();
   await page.waitForURL(/\/world-laetoli\.html#sources$/);
 

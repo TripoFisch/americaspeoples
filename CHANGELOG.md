@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.121 — December 8, 2026
+
+Adds the published Laetoli trackway map with links to Sites G, S and A, plus an original field photograph and clearer dating and species discussion.
+
 ## 0.43.120 — December 8, 2026
 
 Maps nine distinct Swahili sites and adds the original Mida Creek field survey and a photograph of Songo Mnara.

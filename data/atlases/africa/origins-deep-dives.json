@@ -2916,9 +2916,9 @@
       ],
       "category": "places",
       "title": "Laetoli footprint trails",
-      "description": "Footprints in volcanic ash document upright walking about 3.66 million years ago.",
-      "intro": "The Laetoli trackways in northern Tanzania preserve individual steps. The feet that made them are long gone, but the prints record how hominins moved across a volcanic surface during the Pliocene.",
-      "scope": "The map shows Laetoli’s trackway area, within the Ngorongoro Conservation Area.",
+      "description": "Compare the 3.66-million-year-old footprints at Laetoli Sites G, S and A on the published map and in photographs.",
+      "intro": "Hominins crossed volcanic ash at Laetoli in northern Tanzania about 3.66 million years ago. The published figure locates the three trackways. Choose a marker to compare the classic Site G trail, the larger prints at Site S and the unusual steps at Site A.",
+      "scope": "Trackways A, G and S in the Ngorongoro Conservation Area, with a regional relief map and the published excavation figures.",
       "map": {
         "bounds": [
           34.82,
@@ -2926,82 +2926,83 @@
           35.55,
           -3.16
         ],
-        "scope": "Approximate public research locality on a modern terrain map.",
+        "scope": "The modern relief shows the approximate Laetoli locality. Use the original field maps to see the distances between tracks.",
         "points": [
           {
             "id": "laetoli",
-            "label": "Laetoli footprint trails",
+            "label": "Laetoli trackway area",
             "coordinates": [
               35.18,
               -3.23
             ],
             "date": "3.66 Ma",
-            "description": "Hominin trackways preserved in volcanic deposits near Laetoli.",
+            "description": "Footprint-bearing localities in the Ngorongoro Conservation Area.",
             "sources": [
-              "https://www.nature.com/articles/s41586-021-04187-7",
+              "https://whc.unesco.org/document/155246",
               "https://whc.unesco.org/en/list/39/",
-              "https://whc.unesco.org/document/155246"
+              "https://doi.org/10.1007/978-90-481-9956-3_4"
             ]
           }
-        ]
+        ],
+        "heading": "Laetoli in northern Tanzania"
       },
       "sections": [
         {
-          "heading": "The crossing",
+          "heading": "Site G · the classic trail",
           "paragraphs": [
             {
-              "text": "At Site G, a sequence of impressions preserves a forward-facing big toe and a repeated pattern of steps on two feet. The trackway captures locomotion directly, whereas a fossil foot preserves anatomy from which gait has to be inferred.",
+              "text": "The team excavated Site G in 1978. The footprints show repeated steps on two feet, with the big toe in line with the other toes. Some prints overlap. Researchers commonly attribute the trackmakers to *Australopithecus afarensis*, a species also known from skeletal fossils at Laetoli.",
               "sources": [
-                "https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails"
+                "https://doi.org/10.1038/278317a0",
+                "https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails",
+                "https://doi.org/10.7554/eLife.19568"
               ]
             }
           ]
         },
         {
-          "heading": "Dating the ash",
+          "heading": "Site S · a larger trackmaker",
           "paragraphs": [
             {
-              "text": "The impressions occur in layers of volcanic tuff dated to about 3.66 million years ago. The age describes the ancient crossing. Site G was excavated in 1978, and a nearby set of prints at Site S was reported decades later.",
+              "text": "Site S lies about 150 metres south of Site G. The excavators traced one longer trail and a single footprint attributed to a second individual. They estimated a roughly 1.65-metre stature for the larger trackmaker using footprint size. The estimate depends on how foot length is converted to height.",
               "sources": [
-                "https://www.nature.com/articles/s41586-021-04187-7",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC5156529/"
+                "https://doi.org/10.7554/eLife.19568"
+              ]
+            },
+            {
+              "text": "Tracks at G and S run in roughly the same direction on the same ancient surface. That leaves open whether the individuals crossed together. The field photograph shows four impressions in test pit L8 at Site S.",
+              "sources": [
+                "https://doi.org/10.7554/eLife.19568"
               ]
             }
           ]
         },
         {
-          "heading": "Who left the prints?",
+          "heading": "Site A · the cross-steps",
           "paragraphs": [
             {
-              "text": "The Site G tracks are usually attributed to Australopithecus afarensis, which is also represented by fossils at Laetoli. Re-excavation and comparison of the Site A trail suggested a different pattern of bipedal walking. The identity of that trackmaker remains uncertain.",
+              "text": "Five unusual prints were recorded in 1976. A bear had been proposed as one possible maker. After the trail was re-excavated in 2019, McNutt’s team compared the prints with bear, chimpanzee and human tracks. It found the best fit with a hominin. The placement of successive prints suggests the trackmaker crossed one foot in front of the other.",
               "sources": [
-                "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis",
-                "https://www.nature.com/articles/s41586-021-04187-7"
+                "https://doi.org/10.1038/s41586-021-04187-7"
+              ]
+            },
+            {
+              "text": "The researchers proposed that Site A and Site G could record different hominin species. No skeleton can be tied to the Site A prints, so the identity of the trackmaker remains open.",
+              "sources": [
+                "https://doi.org/10.1038/s41586-021-04187-7"
               ]
             }
           ]
         },
         {
-          "heading": "Site, age and evidence",
-          "paragraphs": [],
-          "columns": [
-            "Locality",
-            "Published age",
-            "Evidence",
-            "What the map shows"
-          ],
-          "rows": [
+          "heading": "How the ash is dated",
+          "paragraphs": [
             {
-              "cells": [
-                "Laetoli footprint trails",
-                "3.66 Ma",
-                "Hominin trackways preserved in volcanic deposits near Laetoli.",
-                "The map shows Laetoli’s trackway area, within the Ngorongoro Conservation Area."
-              ],
+              "text": "The impressions were made in the layer known as the Footprint Tuff. Argon measurements on volcanic minerals from the Laetoli sequence give an interpolated age of about 3.66 million years for this layer. The estimate dates the ash surface on which the tracks formed.",
               "sources": [
-                "https://www.nature.com/articles/s41586-021-04187-7",
-                "https://whc.unesco.org/en/list/39/",
-                "https://whc.unesco.org/document/155246"
+                "https://doi.org/10.1007/978-90-481-9956-3_4",
+                "https://doi.org/10.7554/eLife.19568",
+                "https://doi.org/10.1038/s41586-021-04187-7"
               ]
             }
           ]
@@ -3009,28 +3010,32 @@
       ],
       "sources": [
         {
-          "title": "McNutt et al. · Laetoli locomotor diversity (Nature, 2021)",
-          "url": "https://www.nature.com/articles/s41586-021-04187-7"
+          "title": "Leakey and Hay, first report of the Site G footprints",
+          "url": "https://doi.org/10.1038/278317a0"
         },
         {
-          "title": "UNESCO World Heritage Centre · Ngorongoro Conservation Area",
-          "url": "https://whc.unesco.org/en/list/39/"
-        },
-        {
-          "title": "Smithsonian Human Origins Program · Laetoli footprint trails",
+          "title": "Smithsonian Human Origins Program, Laetoli footprint trails",
           "url": "https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails"
         },
         {
-          "title": "Masao et al. · Laetoli Site S footprints (eLife, 2016)",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5156529/"
+          "title": "Masao and colleagues, Site S excavation, plans and photographs",
+          "url": "https://doi.org/10.7554/eLife.19568"
         },
         {
-          "title": "Smithsonian Human Origins Program · Australopithecus afarensis",
-          "url": "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis"
+          "title": "McNutt and colleagues, Site A re-excavation and footprint comparison",
+          "url": "https://doi.org/10.1038/s41586-021-04187-7"
         },
         {
-          "title": "Ngorongoro Conservation Area Authority · Laetoli site impact assessment and coordinates",
+          "title": "Deino, argon dating and the age of the Footprint Tuff",
+          "url": "https://doi.org/10.1007/978-90-481-9956-3_4"
+        },
+        {
+          "title": "Ngorongoro Conservation Area Authority, Laetoli impact assessment and area map",
           "url": "https://whc.unesco.org/document/155246"
+        },
+        {
+          "title": "UNESCO, Ngorongoro Conservation Area",
+          "url": "https://whc.unesco.org/en/list/39/"
         }
       ],
       "relatedGuideIds": [
@@ -3040,9 +3045,19 @@
       ],
       "referenceMaps": [
         {
-          "title": "McNutt et al. · Laetoli locomotor diversity (Nature, 2021)",
-          "url": "https://www.nature.com/articles/s41586-021-04187-7",
-          "description": "The Nature study locates Site A and shows the trackways and footprint models."
+          "title": "Laetoli trackways A, G and S",
+          "url": "https://www.nature.com/articles/s41586-021-04187-7/figures/1",
+          "description": "Figure 1 includes the locality map and models of the Site A trackway and individual prints."
+        },
+        {
+          "title": "Regional map and the Site G–Site S survey",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5156529/#fig1",
+          "description": "The original survey includes an inset with contours and the positions of the Site S excavation pits."
+        },
+        {
+          "title": "Site S footprint and excavation plan",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5156529/#fig2",
+          "description": "See which impressions and animal tracks were recorded in the four test pits."
         }
       ]
     },
