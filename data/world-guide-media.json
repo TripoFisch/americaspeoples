@@ -2766,9 +2766,9 @@
       "width": 1200,
       "height": 799,
       "sha256": "0a9a77ca163fb903e88f317190f84c7ee8d72665cc3450b0285ccfcb73885f18",
-      "title": "Lower Omo, Shungura Formation",
-      "alt": "People and places in the Omo Valley, Ethiopia.",
-      "caption": "People and places in the Omo Valley, Ethiopia.",
+      "title": "The wider Lower Omo landscape",
+      "alt": "Modern landscape in Ethiopia’s Lower Omo Valley.",
+      "caption": "A modern view of the wider Lower Omo landscape. The original research figures show the OMO 79 deposits.",
       "credit": "Gianfranco Gori",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Etiopia_-_omo_river_valley_DSC_2835_(43).jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Etiopia_-_omo_river_valley_DSC_2835_%2843%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -3993,6 +3993,42 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Harar_Gate.jpg",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "omo-79-stratigraphy",
+      "guideIds": [
+        "world-shungura"
+      ],
+      "file": "omo-79-stratigraphy.png",
+      "width": 1499,
+      "height": 1992,
+      "sha256": "366c1eb8dc32f2262b2dee33658d54521f013e8e1c33b979283e6a91fb66f35b",
+      "title": "Sediment layers and findspots at OMO 79",
+      "alt": "Two stratigraphic logs, an interpreted cross-section and a labeled panoramic field photograph of OMO 79.",
+      "caption": "Figure 2 from the OMO 79 excavations. The lower panel shows the outcrops and findspots in the field.",
+      "credit": "Anne Delagnes and colleagues",
+      "sourceUrl": "https://www.nature.com/articles/s41598-023-40793-3/figures/2",
+      "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-023-40793-3/MediaObjects/41598_2023_40793_Fig2_HTML.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "omo-79-deposits",
+      "guideIds": [
+        "world-shungura"
+      ],
+      "file": "omo-79-deposits.png",
+      "width": 968,
+      "height": 1495,
+      "sha256": "a48a72d4fe4fa7301712395c74e460cecd4bc9e9b4ac5d4f6522ed4cf3a1dd65",
+      "title": "Field photographs of OMO 79 deposits",
+      "alt": "Four field photographs of the excavated strata with scale marks.",
+      "caption": "Figure 3 from the OMO 79 study. The close-ups show deposits left by the channel, point bar and floodplain.",
+      "credit": "Anne Delagnes and colleagues",
+      "sourceUrl": "https://www.nature.com/articles/s41598-023-40793-3/figures/3",
+      "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-023-40793-3/MediaObjects/41598_2023_40793_Fig3_HTML.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }

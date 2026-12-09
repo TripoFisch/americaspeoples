@@ -720,6 +720,11 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-shungura.html");
+  await page.locator(".world-guide-opening .world-media-plan").getByRole("link").nth(1).click();
+  await page.waitForURL(/#reading-1$/);
+  assert.match(await page.locator("#reading-1").textContent(),/121 artifacts in place/);
+  assert.equal(await page.locator("#area-map svg a").count(),7);
   await page.goto(url + "sites/world-lalibela-harar-ethiopia.html");
   assert.equal(await page.locator("#area-map svg a").count(),5);
   await page.locator("#area-map svg a").nth(3).click();

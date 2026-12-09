@@ -4245,9 +4245,9 @@
       ],
       "category": "places",
       "title": "Lower Omo, Shungura Formation",
-      "description": "Early stone scatters document toolmaking along the lower Omo at about 2.33 million years ago.",
-      "intro": "The Shungura Formation in southern Ethiopia preserves ancient river and lake deposits north of Lake Turkana. In that sequence, stone artifacts can be compared with changes in the landscape and with the well-known fossil record of the lower Omo.",
-      "scope": "The map shows the lower Omo exposures of the Shungura Formation. The marker represents an area that includes several archaeological occurrences.",
+      "description": "Read the Lower Omo stoneworking sites on a river map and compare the archaeological layers at OMO 79.",
+      "intro": "Oldowan toolmakers returned to the ancestral Omo River in southern Ethiopia about 2.3 million years ago. The field photograph and geological drawings show where stone tools occur in the changing river deposits at OMO 79.",
+      "scope": "Member F of the Shungura Formation in southern Ethiopia. Site markers are approximate and follow the published survey. The opening figure shows the OMO 79 outcrops in greater detail.",
       "map": {
         "bounds": [
           35.44,
@@ -4255,81 +4255,155 @@
           36.43,
           5.53
         ],
-        "scope": "Approximate public research locality on a modern terrain map.",
+        "scope": "Choose a number to compare site complexes. The field survey below shows the individual findspots within them.",
         "points": [
           {
-            "id": "shungura",
-            "label": "Lower Omo, Shungura Formation",
+            "id": "ftji1",
+            "label": "FtJi 1–3–4",
             "coordinates": [
-              35.94,
-              5.13
+              36.017,
+              5.074
             ],
-            "date": "About 2.33 Ma",
-            "description": "Early Oldowan occurrences grouped across the Shungura Formation.",
+            "date": "c. 2.3 Ma, Member F",
+            "description": "One of the early excavated complexes. At FtJi 1, the river had moved artifacts into gravel.",
             "sources": [
-              "https://archeologie.culture.gouv.fr/monde/fr/la-formation-de-shungura",
-              "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800537/"
+              "https://doi.org/10.1038/s41598-023-40793-3",
+              "https://www.nature.com/articles/s41598-023-40793-3/figures/1"
+            ]
+          },
+          {
+            "id": "ftji2",
+            "label": "FtJi 2",
+            "coordinates": [
+              36.028,
+              5.084
+            ],
+            "date": "c. 2.3 Ma, Member F",
+            "description": "The deposits include an upper archaeological layer and artifacts redeposited in a lower channel.",
+            "sources": [
+              "https://doi.org/10.1038/s41598-023-40793-3",
+              "https://www.nature.com/articles/s41598-023-40793-3/figures/1"
+            ]
+          },
+          {
+            "id": "omo-79",
+            "label": "OMO 79",
+            "coordinates": [
+              36.014,
+              5.061
+            ],
+            "date": "c. 2.3 Ma, Member F",
+            "description": "Four well-defined phases of activity and a possible fifth. Excavators found 121 artifacts in place at A43.",
+            "sources": [
+              "https://doi.org/10.1038/s41598-023-40793-3",
+              "https://www.nature.com/articles/s41598-023-40793-3/figures/1"
+            ]
+          },
+          {
+            "id": "omo-123",
+            "label": "OMO 123",
+            "coordinates": [
+              36.0176,
+              5.06
+            ],
+            "date": "c. 2.3 Ma, Member F",
+            "description": "An upper layer with artifacts and a lower, spatially offset deposit containing reworked pieces.",
+            "sources": [
+              "https://doi.org/10.1038/s41598-023-40793-3",
+              "https://www.nature.com/articles/s41598-023-40793-3/figures/1"
+            ]
+          },
+          {
+            "id": "omo-371n",
+            "label": "OMO 371 North",
+            "coordinates": [
+              36.01,
+              5.021
+            ],
+            "date": "c. 2.3 Ma, Member F",
+            "description": "Includes occurrences preserved in or close to their original depositional layer.",
+            "sources": [
+              "https://doi.org/10.1038/s41598-023-40793-3",
+              "https://www.nature.com/articles/s41598-023-40793-3/figures/1"
+            ]
+          },
+          {
+            "id": "omo-371s",
+            "label": "OMO 371 South",
+            "coordinates": [
+              36.01,
+              5.015
+            ],
+            "date": "c. 2.3 Ma, Member F",
+            "description": "A separate complex with finds preserved in or close to their original depositional layer.",
+            "sources": [
+              "https://doi.org/10.1038/s41598-023-40793-3",
+              "https://www.nature.com/articles/s41598-023-40793-3/figures/1"
+            ]
+          },
+          {
+            "id": "omo-57",
+            "label": "OMO 57",
+            "coordinates": [
+              36.01,
+              5.009
+            ],
+            "date": "c. 2.3 Ma, Member F",
+            "description": "Multiple artifact concentrations associated with the same gravel left by a channel.",
+            "sources": [
+              "https://doi.org/10.1038/s41598-023-40793-3",
+              "https://www.nature.com/articles/s41598-023-40793-3/figures/1"
             ]
           }
-        ]
+        ],
+        "heading": "Stoneworking sites along the Lower Omo"
       },
       "sections": [
         {
-          "heading": "Small stoneworking occurrences",
+          "heading": "Volcanic ash and the age of Member F",
           "paragraphs": [
             {
-              "text": "Early groups of finds include the FtJi 1–3–4 complex. Many implements are small, and the Shungura researchers have examined how toolmakers used local raw materials such as quartz. The scattered concentrations preserve stopovers and activity on an ancient floodplain.",
+              "text": "Published estimates place the bounds of Member F at about 2.324 ± 0.020 and 2.271 ± 0.041 million years ago. The earliest tool-bearing deposits sit low in that member. Ash layers help researchers correlate exposures, but the river laid down different sediments from place to place between eruptions.",
               "sources": [
-                "https://archeologie.culture.gouv.fr/monde/fr/la-formation-de-shungura",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800537/"
+                "https://doi.org/10.1038/s41598-023-40793-3",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800537/",
+                "https://archeologie.culture.gouv.fr/monde/fr/la-formation-de-shungura"
               ]
             }
           ]
         },
         {
-          "heading": "Dating a formation",
+          "heading": "OMO 79 · what the river moved",
           "paragraphs": [
             {
-              "text": "The lower Omo sequence contains repeated volcanic ash layers between fossil and artifact-bearing sediments. Identifying and dating the ashes allows age comparisons between the Omo and nearby Turkana Basin sequences. Published syntheses place some Shungura Oldowan horizons near 2.33 million years ago.",
+              "text": "The team identified four distinct phases of toolmaking or use and a possible fifth. Early concentrations include tools moved by the river and left in gravel. Higher up, excavators found 121 artifacts in place at A43. The position of these finds helps distinguish where tools were used from where the river later deposited them.",
               "sources": [
-                "https://archeologie.culture.gouv.fr/monde/fr/la-formation-de-shungura",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800537/"
+                "https://doi.org/10.1038/s41598-023-40793-3",
+                "https://www.nature.com/articles/s41598-023-40793-3/figures/2"
               ]
             }
           ]
         },
         {
-          "heading": "A basin-wide comparison",
+          "heading": "Quartz and the distance to stone",
           "paragraphs": [
             {
-              "text": "The Omo occupations can be read alongside similarly old assemblages at Lokalalei in western Turkana. The latter includes many artifacts that can be refitted into the original blocks. Preservation and available stone vary across the basin, allowing different parts of the stoneworking process to come into view.",
+              "text": "The 2026 study found abundant quartz tools near the former river despite a shortage of suitable pebbles there. It identified larger quartz sources in the Hamar Range more than 10 kilometres away and proposed that toolmakers carried partly worked stone to the river. The model draws on the distribution of raw material and artifacts. The journeys themselves are inferred.",
               "sources": [
-                "https://archeologie.culture.gouv.fr/monde/fr/la-formation-de-shungura",
-                "https://www.nature.com/articles/19959"
+                "https://doi.org/10.1038/s41598-023-40793-3",
+                "https://doi.org/10.1038/s41598-026-39972-9"
               ]
             }
           ]
         },
         {
-          "heading": "Site, age and evidence",
-          "paragraphs": [],
-          "columns": [
-            "Locality",
-            "Published age",
-            "Evidence",
-            "What the map shows"
-          ],
-          "rows": [
+          "heading": "Who worked the stone?",
+          "paragraphs": [
             {
-              "cells": [
-                "Lower Omo, Shungura Formation",
-                "About 2.33 Ma",
-                "Early Oldowan occurrences grouped across the Shungura Formation.",
-                "The map shows the lower Omo exposures of the Shungura Formation. The marker represents an area that includes several archaeological occurrences."
-              ],
+              "text": "Fossils assigned to *Paranthropus aethiopicus* and early *Homo* occur in Member F. The assemblages cannot be assigned to one of those toolmakers from the stones alone. Omo-Kibish, where the much younger Omo I *Homo sapiens* fossil was found, is a separate formation.",
               "sources": [
-                "https://archeologie.culture.gouv.fr/monde/fr/la-formation-de-shungura",
-                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800537/"
+                "https://doi.org/10.1038/s41598-023-40793-3",
+                "https://doi.org/10.1038/s41586-021-04275-8"
               ]
             }
           ]
@@ -4337,24 +4411,36 @@
       ],
       "sources": [
         {
-          "title": "French Ministry of Culture · Shungura Formation research",
-          "url": "https://archeologie.culture.gouv.fr/monde/fr/la-formation-de-shungura"
+          "title": "Delagnes and colleagues, OMO 79 research and excavation figures",
+          "url": "https://doi.org/10.1038/s41598-023-40793-3"
         },
         {
-          "title": "Williams et al. · Chronological comparison of early Oldowan sites (Evolutionary Human Sciences, 2025)",
+          "title": "Shungura site map of Member F, Figure 1",
+          "url": "https://www.nature.com/articles/s41598-023-40793-3/figures/1"
+        },
+        {
+          "title": "Stratigraphy and photographic panorama of OMO 79, Figure 2",
+          "url": "https://www.nature.com/articles/s41598-023-40793-3/figures/2"
+        },
+        {
+          "title": "Regional Shungura raw-material and mobility study (2026)",
+          "url": "https://doi.org/10.1038/s41598-026-39972-9"
+        },
+        {
+          "title": "Williams and colleagues, comparison of early Oldowan ages",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800537/"
         },
         {
-          "title": "Roche et al. · Flaking at Lokalalei 2C (Nature, 1999)",
-          "url": "https://www.nature.com/articles/19959"
+          "title": "French Ministry of Culture, Shungura Formation field research",
+          "url": "https://archeologie.culture.gouv.fr/monde/fr/la-formation-de-shungura"
         },
         {
-          "title": "UNESCO World Heritage Centre · Lower Valley of the Omo",
+          "title": "UNESCO, Lower Valley of the Omo",
           "url": "https://whc.unesco.org/en/list/17/"
         },
         {
-          "title": "UNESCO World Heritage Centre · Shungura Formation",
-          "url": "https://whc.unesco.org/en/documents/138525"
+          "title": "Vidal and colleagues, the distinct fossil sequence at Omo-Kibish",
+          "url": "https://doi.org/10.1038/s41586-021-04275-8"
         }
       ],
       "relatedGuideIds": [
@@ -4364,9 +4450,14 @@
       ],
       "referenceMaps": [
         {
-          "title": "UNESCO World Heritage Centre · Shungura Formation",
-          "url": "https://whc.unesco.org/en/documents/138525",
-          "description": "The UNESCO site document shows Shungura exposures in the Lower Omo World Heritage property."
+          "title": "Northern Shungura outcrops and OMO 79",
+          "url": "https://www.nature.com/articles/s41598-023-40793-3/figures/1",
+          "description": "The original site map gives the survey extent, findspots and the finer detail around OMO 79."
+        },
+        {
+          "title": "OMO 79 layers and landscape",
+          "url": "https://www.nature.com/articles/s41598-023-40793-3/figures/2",
+          "description": "Compare the stratigraphic logs with the panorama and the locations of the individual artifact occurrences."
         }
       ]
     },
