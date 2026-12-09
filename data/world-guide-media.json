@@ -2,6 +2,114 @@
   "schemaVersion": 1,
   "assets": [
     {
+      "id": "micronesia-palau-stone-quarry",
+      "guideIds": [
+        "world-micronesia-stone-architectures"
+      ],
+      "file": "micronesia-palau-quarry.jpg",
+      "width": 960,
+      "height": 698,
+      "sha256": "cb225e022a7ffb539ad3505639c1ef6e0917b6cea4dc17c2bcadc2a053f89d85",
+      "title": "Scaffolding at a Palauan rai quarry",
+      "alt": "Historical black-and-white photograph of timber scaffolding against a rock face used to cut stone money in Palau.",
+      "caption": "Elisabeth Krämer-Bannow photographed a working arrangement for cutting stone money during the 1908–1910 Hamburg expedition.",
+      "credit": "Elisabeth Krämer-Bannow",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palaos,_%C3%89chafaudage_pour_tailler_la_monnaie_de_pierre,_Die_Hamburger_S%C3%BCdsee-Expedition_1908-1910.tif",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Palaos%2C_%C3%89chafaudage_pour_tailler_la_monnaie_de_pierre%2C_Die_Hamburger_S%C3%BCdsee-Expedition_1908-1910.tif/lossy-page1-960px-Palaos%2C_%C3%89chafaudage_pour_tailler_la_monnaie_de_pierre%2C_Die_Hamburger_S%C3%BCdsee-Expedition_1908-1910.tif.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "micronesia-nan-madol-stonework",
+      "guideIds": [
+        "world-micronesia-stone-architectures"
+      ],
+      "file": "micronesia-nan-madol-masonry.jpg",
+      "width": 960,
+      "height": 720,
+      "sha256": "b2d03d54fe81d67a96140b78c8da0c54f63b6be9038c1bf6304e2d121d787917",
+      "title": "Basalt stonework at Nan Madol",
+      "alt": "Layered basalt masonry among vegetation at Nan Madol on Pohnpei.",
+      "caption": "Basalt masonry at Nan Madol on Pohnpei. The walls are part of a wider complex of artificial islets, waterways and ceremonial places.",
+      "credit": "CT Snow",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nan_Madol_5.jpg",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nan_Madol_5.jpg/960px-Nan_Madol_5.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "bass-strait-flooding",
+      "file": "bass-strait-flooding.jpg",
+      "width": 1836,
+      "height": 1305,
+      "title": "The flooding of the Bass Strait land bridge",
+      "alt": "Four maps of the land bridge and islands between Victoria and Lutruwita showing different depths of seawater",
+      "caption": "Four stages of the Bass Strait reconstruction, from exposed land to separated islands. Kennedy and colleagues, figure 4.",
+      "credit": "David M. Kennedy and colleagues",
+      "sourceUrl": "https://otwayoceancare.org/wp-content/uploads/2025/10/Kennedy-et-al-2025.pdf#page=6",
+      "imageUrl": "https://otwayoceancare.org/wp-content/uploads/2025/10/Kennedy-et-al-2025.pdf",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "guideIds": [
+        "world-tasmania-lutruwita"
+      ],
+      "sha256": "71cac0629baf133656551957a1bc46ef8faf708d18f6dbb6654b090b0db95b74"
+    },
+    {
+      "id": "wybalenna-prout",
+      "file": "wybalenna-prout.jpg",
+      "width": 1280,
+      "height": 841,
+      "title": "Wybalenna in a lithograph published in 1846",
+      "alt": "A nineteenth-century black and white print showing the buildings of Wybalenna and the surrounding slopes",
+      "caption": "John Skinner Prout’s lithograph of Wybalenna, published in 1846, the year residents petitioned Queen Victoria. The National Gallery of Victoria holds the print. Read the account of the Aboriginal Land Council in the Wybalenna chapter.",
+      "credit": "John Skinner Prout, National Gallery of Victoria, Melbourne",
+      "sourceUrl": "https://www.ngv.vic.gov.au/explore/collection/work/28588/",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Prout_Residence_of_the_Aborigines_%28black_and_white%29.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Prout_Residence_of_the_Aborigines_(black_and_white).jpg#Licensing",
+      "guideIds": [
+        "world-tasmania-lutruwita"
+      ],
+      "sha256": "c9497f661a91b6d8d6d871127c81fa03739ac9659606fe7696b2044cb48bb7d9"
+    },
+    {
+      "id": "heeia-fishpond",
+      "guideIds": [
+        "world-hawaii-ahupuaa-unification"
+      ],
+      "file": "heeia-fishpond.jpg",
+      "width": 3648,
+      "height": 2048,
+      "sha256": "79225e632e553ec7a900a51ebf5669ffedbd90063f6b15be2d24d17f030ddb67",
+      "title": "Heʻeia Fishpond and the Koʻolau range",
+      "alt": "The broad shallow waters and stone boundary of Heʻeia Fishpond with the steep Koʻolau mountains behind",
+      "caption": "Heʻeia Fishpond at Kāneʻohe Bay and the Koʻolau mountains behind it. Joel Bradshaw took the photograph in 2010, during the years when Paepae o Heʻeia was restoring the pond.",
+      "credit": "Joel Bradshaw",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oahu-Heeia-fishpond%26Koolaus.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Oahu-Heeia-fishpond%26Koolaus.JPG",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Oahu-Heeia-fishpond%26Koolaus.JPG#Licensing"
+    },
+    {
+      "id": "bourewa-shell-jewellery",
+      "guideIds": [
+        "world-west-polynesia-tonga-fiji-samoa"
+      ],
+      "file": "bourewa-shell-jewellery.jpg",
+      "width": 877,
+      "height": 1096,
+      "sha256": "bd5bec5e7ad4babf260f26fb99d4111fdac2f073e0f4c4a96d543b66154be5c7",
+      "title": "Shell jewellery excavated at Bourewa",
+      "alt": "A group of small polished and perforated shell ornaments recovered at Bourewa in Fiji",
+      "caption": "Shell ornaments recovered at Bourewa include worked cone shell and giant-clam beads. The find preserves craft and personal adornment at an early coastal settlement on Viti Levu.",
+      "credit": "Patrick Nunn",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shell_jewellery_from_the_Bourewa_Lapita_site,_Fiji.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Shell_jewellery_from_the_Bourewa_Lapita_site%2C_Fiji.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
       "id": "otzi-find-area",
       "guideIds": [
         "world-otzi"
@@ -1479,8 +1587,7 @@
       "id": "murujuga-burrup-petroglyphs",
       "guideIds": [
         "world-rock-art-in-toto",
-        "world-australian-trade-routes",
-        "world-tasmania-lutruwita"
+        "world-australian-trade-routes"
       ],
       "file": "murujuga-burrup-petroglyphs.jpg",
       "width": 880,
@@ -3179,11 +3286,8 @@
       "guideIds": [
         "world-austronesian-languages",
         "world-polynesian-voyaging-east",
-        "world-hawaii-ahupuaa-unification",
-        "world-micronesia-stone-architectures",
         "world-lapita-melanesia-obsidian",
-        "world-new-guinea-highlands-exchange",
-        "world-west-polynesia-tonga-fiji-samoa"
+        "world-new-guinea-highlands-exchange"
       ],
       "file": "austronesian-languages.jpg",
       "width": 1181,

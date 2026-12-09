@@ -692,10 +692,10 @@
         "pacific"
       ],
       "category": "places",
-      "title": "Lutruwita / Tasmania: Ice-Age Caves, Bass Strait Separation & Aboriginal Survival",
-      "description": "41,600 years of fire ecology, glacial Southwest karst hunting, kelp-vessel engineering, resistance in the Black War, and survival.",
-      "intro": "Across the exposed Bassian land bridge before 41,600 years ago, Palawa ancestors entered Lutruwita—the southernmost ice-age frontier on Earth—before sea-level rise severed Bass Strait ~14–10 ka ago.",
-      "scope": "Landscape fire cores, Southwest karst refugia (Kutikina, Warreen, Nunamira), eastern Holocene sites, kelp *rikawa* water craft, and 1824–1847 colonial war and exile.",
+      "title": "Lutruwita / Tasmania from the Bass Strait land bridge to Wybalenna",
+      "description": "Compare evidence from ancient wetlands, archaeological deposits and rising seas with the histories of Wybalenna and Palawa Country today.",
+      "intro": "Palawa ancestors lived in Lutruwita while much of today’s Bass Strait was land. Wetland cores and cave deposits record different traces of that history. Later records document colonial dispossession, forced removal to Wybalenna and the work of Aboriginal communities caring for Country today.",
+      "scope": "Late Pleistocene environmental and archaeological evidence, the flooding of Bass Strait and Aboriginal history at Wybalenna.",
       "map": {
         "bounds": [
           143.5,
@@ -703,172 +703,175 @@
           149.2,
           -39.5
         ],
-        "scope": "Pleistocene karst caves, eastern open swamps, Bass Strait islands, and 19th-century exile landscapes of Lutruwita.",
+        "scope": "The map uses today’s coastline. The linked Bass Strait reconstruction shows where land was exposed. Cave markers give their wider regions.",
         "points": [
           {
             "id": "trowutta-burning",
-            "label": "NW Tasmania Fire & Pollen Archives",
+            "label": "Emerald Swamp, Three Hummock Island",
             "coordinates": [
-              145.1,
-              -41.05
+              144.913,
+              -40.44
             ],
-            "date": "41,600 BP onward",
-            "description": "Peat and lake charcoal cores document human fire regimes opening cool rainforests from 41.6 ka across northern Lutruwita.",
+            "date": "Change in burning about 41,100 years ago",
+            "description": "A core from western Bass Strait shows a smaller charcoal rise and less vegetation change than the eastern site. The authors interpret both records in light of climate and human activity.",
             "sources": [
-              "https://doi.org/10.1126/sciadv.adp6579",
-              "https://doi.org/10.1016/j.quascirev.2024.108572",
-              "https://doi.org/10.1111/1745-5871.12658"
+              "https://doi.org/10.1126/sciadv.adp6579"
             ]
           },
           {
-            "id": "kutikina-franklin",
-            "label": "Kutikina Cave (Franklin River)",
+            "id": "laymina-paywuta",
+            "label": "Laymina paywuta, Lungtalanana / Clarke Island",
             "coordinates": [
-              145.77,
-              -42.53
+              148.218,
+              -40.542
             ],
-            "date": "c. 20,000–14,800 BP",
-            "description": "Southernmost LGM hunters harvesting Bennett's wallaby near alpine glaciers and transporting Darwin meteorite glass 100 km.",
+            "date": "Charcoal rise about 41,600 years ago",
+            "description": "An eastern Bass Strait sediment core records increased charcoal followed by changes in forest pollen. The researchers interpret this as evidence of Aboriginal landscape burning.",
             "sources": [
-              "https://doi.org/10.1002/j.1834-4453.1995.tb00332.x",
-              "https://doi.org/10.1002/j.1834-4453.1995.tb00333.x",
-              "https://doi.org/10.1080/1031461x.2014.948021"
+              "https://doi.org/10.1126/sciadv.adp6579",
+              "https://tacinc.com.au/programs/land-and-sea-management/healing-lungtalanana/"
             ]
           },
           {
             "id": "warreen-southern",
-            "label": "Warreen & Southern Forests Karst",
+            "label": "Warreen Cave, southwest region",
             "coordinates": [
               146.15,
               -42.65
             ],
-            "date": "c. 35,000–13,000 BP",
-            "description": "Stratified Maxwell and Florentine valley caves recording glacial fauna bone fracture, ochre, and high-latitude adaptation.",
+            "date": "Earliest reported date range c. 41,050–38,800 cal BP",
+            "description": "Radiocarbon in excavated cave deposits places people in southwestern Lutruwita during the Ice Age. The point gives the surrounding region.",
             "sources": [
-              "https://doi.org/10.1080/03122417.1988.12093139",
-              "https://doi.org/10.1080/03122417.1988.12093164",
-              "https://doi.org/10.1002/oa.1008"
+              "https://doi.org/10.1016/j.quascirev.2025.109606",
+              "https://doi.org/10.1126/sciadv.adp6579"
             ]
           },
           {
-            "id": "fleurieu-eastern",
-            "label": "Eastern Lutruwita & Nicholas Swamp",
+            "id": "parmerpar-meethaner",
+            "label": "Parmerpar Meethaner, north-central region",
             "coordinates": [
-              148.07,
-              -41.52
+              146.6,
+              -41.63
             ],
-            "date": "Holocene to 1830 CE",
-            "description": "Coastal grassland mosaics, Fleurieu island watercraft crossings, and enduring *rikawa* bull-kelp vessel technology.",
+            "date": "Earliest reported date range c. 39,790–37,310 cal BP",
+            "description": "Calibrated radiocarbon from a separate rock shelter supports early occupation in north-central Lutruwita. The point gives the surrounding region.",
             "sources": [
-              "https://doi.org/10.1002/arco.5341",
-              "https://doi.org/10.1080/15564894.2023.2234877",
-              "https://doi.org/10.4000/11wun",
+              "https://doi.org/10.1016/j.quascirev.2025.109606",
+              "https://doi.org/10.1126/sciadv.adp6579"
+            ]
+          },
+          {
+            "id": "kutikina-franklin",
+            "label": "Kutikina and the Franklin River valley",
+            "coordinates": [
+              145.77,
+              -42.53
+            ],
+            "date": "Later Ice Age occupation",
+            "description": "Stone tools, hearth charcoal and large quantities of animal bone survive in the limestone cave. The point gives the wider Franklin River setting.",
+            "sources": [
+              "https://www.dcceew.gov.au/sites/default/files/env/pages/f99dbb51-03c2-4eb2-a66e-87c4044117b4/files/1989-nomination.pdf#page=13",
+              "https://doi.org/10.1002/j.1834-4453.1995.tb00332.x"
+            ]
+          },
+          {
+            "id": "kutalayna",
+            "label": "Kutalayna / Jordan River, lower valley",
+            "coordinates": [
+              147.21,
+              -42.74
+            ],
+            "date": "Stone artefacts and disputed oldest age",
+            "description": "Light-sensitive mineral grains were used to date sandy deposits containing artefacts. The heritage listing places Aboriginal use near 40,000 years ago. Some research still questions the oldest association.",
+            "sources": [
+              "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/jordan-river-levee",
+              "https://tacinc-com-au.assets.ionatahosting.net/uploads/2024/11/Mumirimina-People-of-the-Lower-Jordan-Valley-12.9.10.-29.4.12.pdf",
               "https://doi.org/10.1016/j.quaint.2026.110396"
             ]
           },
           {
             "id": "midlands-wybalenna",
-            "label": "Midlands Black War & Wybalenna (Flinders Island)",
+            "label": "Wybalenna, Flinders Island",
             "coordinates": [
-              147.92,
+              147.91,
               -40.02
             ],
-            "date": "1824–1847 CE",
-            "description": "Guerrilla resistance across Tasmania's Settled Districts culminating in the 1830 Black Line and Flinders Island exile.",
+            "date": "1830s to 1847",
+            "description": "Colonial officials forcibly moved Aboriginal people to Flinders Island. Survivors were later moved to Oyster Cove. Wybalenna is now held by the Aboriginal Land Council on behalf of the community.",
             "sources": [
-              "https://doi.org/10.4000/erea.5821",
-              "https://doi.org/10.1080/1031461x.2015.992830",
-              "https://doi.org/10.22459/im.06.2018.06",
-              "https://doi.org/10.1111/aehr.12282"
+              "https://alctas.org.au/project/wybalenna/",
+              "https://doi.org/10.22459/im.06.2018.06"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "From glacial karst hunters to island resilience",
+          "heading": "Fire records and the first dated occupation",
           "paragraphs": [
             {
-              "text": "By 41,600 years ago Aboriginal cultural burning cleared closed temperate rainforest tracts across northern Lutruwita. As ice-age winds intensified, families sheltered inside Southwest limestone caverns—Kutikina, Warreen, Nunamira—specializing in Bennett's wallaby marrow extraction and transporting impactite Darwin glass across icy river valleys.",
-              "sources": [
-                "https://doi.org/10.1126/sciadv.adp6579",
-                "https://doi.org/10.1080/03122417.1988.12093139",
-                "https://doi.org/10.1002/j.1834-4453.1995.tb00332.x",
-                "https://doi.org/10.1080/03122417.1993.11681476"
-              ]
-            },
-            {
-              "text": "Rising Bass Strait waters severed Tasmania around 14–10 ka. Palawa communities flourished along open eastern plains and offshore Hunter/Fleurieu islands, crafting bark canoes and bull-kelp *rikawa* water vessels prior to the 1824–1832 Black War and survival beyond colonial containment.",
-              "sources": [
-                "https://doi.org/10.1002/arco.5341",
-                "https://doi.org/10.4000/11wun",
-                "https://doi.org/10.4000/erea.5821",
-                "https://doi.org/10.22459/ph.09.2010.02"
-              ]
-            }
-          ],
-          "columns": [
-            "Horizon",
-            "Dates",
-            "Archaeological & Historical Record"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Bassian Arrival & Burning",
-                "41,600 cal BP",
-                "Peat/lake charcoal shift in NW Tasmania"
-              ],
+              "text": "Two wetland cores preserve charcoal and pollen from opposite sides of Bass Strait. At Laymina paywuta, charcoal increased about 41,600 years ago and the vegetation changed afterward. A smaller charcoal rise followed at Emerald Swamp about 41,100 years ago. Adeleye and colleagues interpret the changes as Aboriginal burning. The age estimates come from sediment models and the link to human activity is an interpretation.",
               "sources": [
                 "https://doi.org/10.1126/sciadv.adp6579"
               ]
             },
             {
-              "cells": [
-                "Karst Caves (Warreen / Kutikina)",
-                "35,000–13,000 BP",
-                "Wallaby hunting & Darwin glass transport"
-              ],
+              "text": "Warreen Cave and Parmerpar Meethaner preserve excavated evidence for human presence. At Kutalayna, the dating question is different. Luminescence estimates when sediment grains last saw sunlight before burial. The heritage listing places Aboriginal use of the levee near 40,000 years ago. Recent researchers call for more work to confirm that the earliest artefacts belong to deposits of that age.",
               "sources": [
-                "https://doi.org/10.1080/03122417.1988.12093139",
+                "https://doi.org/10.1016/j.quascirev.2025.109606",
+                "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/jordan-river-levee",
+                "https://tacinc-com-au.assets.ionatahosting.net/uploads/2024/11/Mumirimina-People-of-the-Lower-Jordan-Valley-12.9.10.-29.4.12.pdf",
+                "https://doi.org/10.1016/j.quaint.2026.110396"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Cave deposits and the changing coastline",
+          "paragraphs": [
+            {
+              "text": "At Kutikina, hearth charcoal and broken animal bones lie among stone flakes. Bennett’s wallaby was a major part of the remains. The cave deposits preserve recurring use of the Franklin River landscape during the cold late Pleistocene.",
+              "sources": [
+                "https://www.dcceew.gov.au/sites/default/files/env/pages/f99dbb51-03c2-4eb2-a66e-87c4044117b4/files/1989-nomination.pdf#page=13",
                 "https://doi.org/10.1002/j.1834-4453.1995.tb00332.x"
               ]
             },
             {
-              "cells": [
-                "Black War & Exile",
-                "1824–1847 CE",
-                "Guerrilla defense, Black Line & Wybalenna persistence"
-              ],
+              "text": "Rising seas flooded the low connection to mainland Australia in stages. A 2025 reconstruction places the final separation of the major Bass Strait islands from Lutruwita by roughly 12,000 years ago, with some smaller islands taking their present form later. The four maps show different depths in that reconstruction.",
               "sources": [
-                "https://doi.org/10.4000/erea.5821",
-                "https://doi.org/10.22459/im.06.2018.06"
+                "https://doi.org/10.1016/j.quascirev.2025.109606"
               ]
             }
           ]
         },
         {
-          "heading": "Cultural fire landscapes & coastal watercraft",
+          "heading": "Palawa knowledge and care for Country",
           "paragraphs": [
             {
-              "text": "Following Bass Strait's flooding ~14–10 ka, eastern Lutruwita communities sustained open grassy woodlands via selective firing while fabricating sturdy bark canoes and thick bull-kelp *rikawa* water containers to forage outer Hunter and Fleurieu islands.",
+              "text": "Rikawa, water containers made from kelp, preserve a distinct coastal technology. Surviving museum examples and work by Palawa artists and knowledge holders document its history. On Lungtalanana, the Tasmanian Aboriginal Centre leads work to restore Country and renew community access.",
               "sources": [
-                "https://doi.org/10.1111/1745-5871.12658",
-                "https://doi.org/10.1080/15564894.2023.2234877",
-                "https://doi.org/10.4000/11wun"
+                "https://doi.org/10.4000/11wun",
+                "https://tacinc.com.au/programs/land-and-sea-management/healing-lungtalanana/"
               ]
             }
           ]
         },
         {
-          "heading": "Black War resistance, Wybalenna & historiography",
+          "heading": "Dispossession, the Wybalenna petition and return",
           "paragraphs": [
             {
-              "text": "From 1824–1832 Palawa bands mounted coordinated resistance against settler pastoral intrusion across the Midlands, surviving the 1830 Black Line and Flinders Island exile (Wybalenna) to assert continuing heritage.",
+              "text": "During the Black War and its aftermath, colonial officials removed Aboriginal people from their Country. People held at Wybalenna petitioned Queen Victoria in 1846. After the station closed in 1847, the surviving residents were moved to Oyster Cove.",
               "sources": [
-                "https://doi.org/10.4000/erea.5821",
-                "https://doi.org/10.1080/1031461x.2015.992830",
+                "https://doi.org/10.22459/ph.09.2010.02",
+                "https://alctas.org.au/project/wybalenna/",
                 "https://doi.org/10.22459/im.06.2018.06"
+              ]
+            },
+            {
+              "text": "Wybalenna returned to Aboriginal ownership in 1999. The Aboriginal Land Council shares its history at the site today, and the Tasmanian Aboriginal Centre documents names and language relationships across Lutruwita.",
+              "sources": [
+                "https://alctas.org.au/project/wybalenna/",
+                "https://tacinc.com.au/programs/palawa-kani/aboriginal-and-dual-names/"
               ]
             }
           ]
@@ -966,12 +969,57 @@
         {
           "title": "Nicholas Dean Brodie (2017) · Other picture boards in Van Diemen’s Land: The recovery of lost illustrations of frontier violence and relationships",
           "url": "https://doi.org/10.22459/ah.41.2017.01"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.quascirev.2025.109606",
+          "title": "David Kennedy and colleagues — palaeogeography of the Bass Strait land bridge"
+        },
+        {
+          "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/jordan-river-levee",
+          "title": "Australian Government — national heritage listing for the Jordan River Levee"
+        },
+        {
+          "url": "https://tacinc-com-au.assets.ionatahosting.net/uploads/2024/11/Mumirimina-People-of-the-Lower-Jordan-Valley-12.9.10.-29.4.12.pdf",
+          "title": "Tasmanian Aboriginal Centre — Mumirimina people of the Lower Jordan Valley"
+        },
+        {
+          "url": "https://www.dcceew.gov.au/sites/default/files/env/pages/f99dbb51-03c2-4eb2-a66e-87c4044117b4/files/1989-nomination.pdf#page=13",
+          "title": "Tasmanian Wilderness nomination — Kutikina archaeological deposits"
+        },
+        {
+          "url": "https://alctas.org.au/project/wybalenna/",
+          "title": "Aboriginal Land Council of Tasmania — Wybalenna history and restoration"
+        },
+        {
+          "url": "https://tacinc.com.au/programs/land-and-sea-management/healing-lungtalanana/",
+          "title": "Tasmanian Aboriginal Centre — Healing Lungtalanana"
+        },
+        {
+          "url": "https://tacinc.com.au/programs/palawa-kani/aboriginal-and-dual-names/",
+          "title": "Tasmanian Aboriginal Centre — Aboriginal and dual names"
         }
       ],
       "relatedGuideIds": [
         "world-pleistocene-australia",
         "world-australian-frontier-conflicts",
         "world-origin-stories-australia"
+      ],
+      "referenceMaps": [
+        {
+          "title": "Four stages in the flooding of Bass Strait",
+          "url": "https://otwayoceancare.org/wp-content/uploads/2025/10/Kennedy-et-al-2025.pdf#page=6",
+          "description": "Figure 4 in Kennedy and colleagues shows the depth contours used to model the disappearance of the land bridge."
+        },
+        {
+          "title": "The two sediment cores and dated archaeological regions",
+          "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/f42cf7ca-be6e-47d4-9f52-16e4f29d47d9/content#page=2",
+          "description": "Figure 1 of the original charcoal and pollen study compares the western and eastern cores, rainfall and the surrounding landscape."
+        },
+        {
+          "title": "Aboriginal names and dual names in Lutruwita",
+          "url": "https://tacinc.com.au/programs/palawa-kani/aboriginal-and-dual-names/",
+          "description": "The Tasmanian Aboriginal Centre explains the names and provides its public place-name resources."
+        }
       ]
     },
     {
@@ -2229,10 +2277,10 @@
         "pacific"
       ],
       "category": "places",
-      "title": "Micronesia’s Stone & Coral Worlds: Marianas Latte, Palau, Yap, Nan Madol & Leluh",
-      "description": "Direct 1500 BCE open-ocean colonization followed by carved volcanic Palau hills, Yap *rai* stone money, Pohnpei basalt islets, and Kosrae coral pyramids.",
-      "intro": "Separated by vast sweeps of the tropical northwest Pacific, Micronesian navigators pioneered independent 2,000-km crossings by 1500 BCE and later raised some of the Pacific's boldest megalithic civic landscapes.",
-      "scope": "Marianas *latte* villages, Palau Babeldaob terraces, Yap *rai* quarries and *sawei* canoe tributes, Pohnpei Nan Madol, and Kosrae Leluh.",
+      "title": "How people built with earth, stone and coral in Micronesia",
+      "description": "Compare the latte foundations of the Marianas, Palau’s earthworks and quarries, Yap rai, Nan Madol’s walls and Leluh’s coral tombs.",
+      "intro": "Stone pillars supported homes in the Marianas. Farther south, people reshaped hills on Babeldaob and quarried limestone for Yapese rai. The sites of Nan Madol and Leluh show two different uses of coral and basalt in chiefly centres.",
+      "scope": "Seven public archaeological localities in the Marianas, Palau, Yap, Pohnpei and Kosrae.",
       "map": {
         "bounds": [
           132,
@@ -2240,172 +2288,164 @@
           174,
           20
         ],
-        "scope": "Western and Eastern Caroline and Mariana archipelagoes connected by outrigger canoe navigation.",
+        "scope": "Choose a marker to see what people built and how it was dated. The points distinguish the Palauan quarry region from the earthworks on Babeldaob.",
         "points": [
           {
             "id": "guam-tinian-saipan",
-            "label": "Guam, Tinian & Saipan (Marianas)",
+            "label": "Ritidian, northern Guam",
+            "coordinates": [
+              144.86,
+              13.65
+            ],
+            "date": "Latte-period villages, c. 1000–1700 CE",
+            "description": "Stone posts and capstones mark house platforms on the coastal plain and near the limestone headland. Nearby caves preserve different uses of the same landscape.",
+            "sources": [
+              "https://www.cambridge.org/core/journals/antiquity/article/cultural-spaces-inside-and-outside-caves-a-study-in-guam-western-micronesia/2851DE3F61AFA2FC47E245FD2C52FBF6"
+            ]
+          },
+          {
+            "id": "house-of-taga",
+            "label": "House of Taga, Tinian",
             "coordinates": [
               145.62,
-              14.97
+              14.965
             ],
-            "date": "c. 1500 BCE–1700 CE",
-            "description": "Direct Island SE Asian sea crossing leading to megalithic *haligi* Latte stone pillared houses and fish-weirs.",
+            "date": "Latte Period, second millennium CE",
+            "description": "A monumental arrangement of tall stone supports on Tinian. Earlier archaeological layers record separate building and occupation episodes.",
             "sources": [
-              "https://doi.org/10.1080/03122417.2020.1828764",
-              "https://doi.org/10.1080/15564894.2010.521539",
-              "https://doi.org/10.1080/00223344.2013.856666"
+              "https://dspace.ceu.es/server/api/core/bitstreams/3d80c8b1-0bea-4ce4-9d23-e2e677b20d3c/content"
             ]
           },
           {
             "id": "palau-babeldaob",
-            "label": "Babeldaob & Omis Quarry (Palau)",
+            "label": "Babeldaob’s earthworks, Palau",
             "coordinates": [
-              134.56,
-              7.52
+              134.57,
+              7.53
             ],
-            "date": "c. 450 BCE–1800 CE",
-            "description": "Monumental stepped hillside earthworks, rock art, and Rock Island aragonite caves quarried for Yap stone money.",
+            "date": "Main Earthwork Era, about 2400–1200 cal BP",
+            "description": "Terraced ridges, flattened hilltops and earth platforms altered the inland landscape. The period combines dates from several sites.",
             "sources": [
               "https://doi.org/10.1002/j.1834-4453.2009.tb00047.x",
-              "https://doi.org/10.34780/eye6-4y0x",
+              "https://www.uni-kiel.de/en/details/news/017-earthworks-babeldaob"
+            ]
+          },
+          {
+            "id": "rock-islands",
+            "label": "Rock Islands quarries, Palau",
+            "coordinates": [
+              134.34,
+              7.29
+            ],
+            "date": "Late precolonial and historical quarrying",
+            "description": "Excavations at Omis Cave recovered traces of work on limestone disks. This marker gives the wider Rock Islands setting.",
+            "sources": [
               "https://doi.org/10.1002/j.1834-4453.2001.tb00489.x",
-              "https://doi.org/10.1002/arco.5254"
+              "https://micronesica.org/sites/default/files/20_fitzpatrick_227-242.pdf#page=2"
             ]
           },
           {
             "id": "yap-sawei",
-            "label": "Yap Proper & *Sawei* Coral Corridor",
+            "label": "Yap Proper · rai",
             "coordinates": [
               138.12,
               9.52
             ],
-            "date": "c. 1000–1900 CE",
-            "description": "Village *malal* dancing grounds displaying *rai* stone money ledgers and coordinating atoll canoe tribute east across the Carolines.",
+            "date": "Traditional and historical exchange",
+            "description": "Stone disks brought from Palau had individual histories of ownership and transport. Other voyages and accounts document networks such as sawei across the Carolines.",
             "sources": [
               "https://doi.org/10.1017/s0003598x00090372",
-              "https://doi.org/10.1080/00223349208572704",
-              "https://doi.org/10.1016/j.jaa.2007.12.002",
-              "https://doi.org/10.1002/sea2.12154"
+              "https://doi.org/10.1080/00223349208572704"
             ]
           },
           {
             "id": "pohnpei-nan-madol",
-            "label": "Nan Madol (Temwen, Pohnpei)",
+            "label": "Nan Madol, Temwen and Pohnpei",
             "coordinates": [
-              158.34,
-              6.84
+              158.32,
+              6.85
             ],
-            "date": "c. 1100–1900 CE",
-            "description": "92+ seawalled islets stacked from rafted columnar basalt logs, XRF-sourced back to upland Pohnpei volcanic plugs.",
+            "date": "Nandowas tomb dated to 1180–1200 CE",
+            "description": "Stone walls enclose artificially built islets. Researchers used dated coral and the chemical composition of basalt to study the building sequence and stone sources.",
             "sources": [
-              "https://doi.org/10.1080/15564894.2011.559615",
-              "https://doi.org/10.70460/jpa.v3i1.68",
-              "https://doi.org/10.1353/rnj.2015.0000",
-              "https://doi.org/10.1002/arco.70015"
+              "https://doi.org/10.1093/pnasnexus/pgae399",
+              "https://doi.org/10.70460/jpa.v3i1.68"
             ]
           },
           {
             "id": "kosrae-leluh",
-            "label": "Leluh Stone Compounds (Kosrae)",
+            "label": "Insaru tomb complex, Leluh, Kosrae",
             "coordinates": [
               163.02,
               5.33
             ],
-            "date": "c. 1250–1850 CE",
-            "description": "Uranium-thorium *Porites* coral dating dates Leluh's basalt walled compounds and pyramidal *saru* royal tombs around 1400 CE.",
+            "date": "Lūrūn about 1322 CE and Bat about 1388 CE",
+            "description": "Two royal tombs were dated by measuring uranium and thorium in coral. The results place those buildings in the fourteenth century.",
             "sources": [
-              "https://doi.org/10.1126/sciadv.1400060",
-              "https://doi.org/10.1080/15564894.2020.1862369"
+              "https://doi.org/10.1126/sciadv.1400060"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Engineering stone & ledger networks across Oceania",
+          "heading": "Latte houses in Guam and Tinian",
           "paragraphs": [
             {
-              "text": "By ~1500 BCE, early Chamorro ancestors sailed >2,000 km east across open Pacific swells into the Marianas, later developing ranked *Latte* stone architecture and taro systems.",
+              "text": "In the Marianas, paired rows of stone shafts and capstones supported raised buildings. At Ritidian, excavation links these features with villages occupied through much of the second millennium CE. The House of Taga on Tinian preserves unusually large supports. Earlier deposits at both sites belong to separate occupations.",
               "sources": [
-                "https://doi.org/10.1080/03122417.2020.1828764",
-                "https://doi.org/10.1080/15564894.2010.521539",
-                "https://doi.org/10.1179/009346986791535771"
-              ]
-            },
-            {
-              "text": "Further south across Micronesia, societies reshaped entire volcanic landscapes into Babeldaob terraced hilltops, operated a multi-atoll ledger monetary system linking Palau and Yap via monumental *rai* stone disks, and built Nan Madol and Leluh as coral-basalt hydraulic capitals.",
-              "sources": [
-                "https://doi.org/10.34780/eye6-4y0x",
-                "https://doi.org/10.1017/s0003598x00090372",
-                "https://doi.org/10.70460/jpa.v3i1.68",
-                "https://doi.org/10.1126/sciadv.1400060"
+                "https://www.cambridge.org/core/journals/antiquity/article/cultural-spaces-inside-and-outside-caves-a-study-in-guam-western-micronesia/2851DE3F61AFA2FC47E245FD2C52FBF6",
+                "https://dspace.ceu.es/server/api/core/bitstreams/3d80c8b1-0bea-4ce4-9d23-e2e677b20d3c/content"
               ]
             }
-          ],
-          "columns": [
-            "Archipelago",
-            "Architectural Signature",
-            "Dating Basis"
-          ],
-          "rows": [
+          ]
+        },
+        {
+          "heading": "Babeldaob earthworks and Palauan quarrying",
+          "paragraphs": [
             {
-              "cells": [
-                "Marianas (Guam / Tinian)",
-                "Latte stone pillars & coastal weirs",
-                "Calibrated AMS & historic 1819 charts"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/03122417.2020.1828764",
-                "https://doi.org/10.1080/00223344.2013.856666"
-              ]
-            },
-            {
-              "cells": [
-                "Palau–Yap Corridor",
-                "Carved earthworks & limestone *rai* disks",
-                "Earthwork AMS & quarry excavations"
-              ],
+              "text": "An analysis of 131 radiocarbon dates at 31 earthwork sites places the start of widespread earthwork building at about 2,400 years before 1950. The role of the earthworks changed over time. The excavated terraces, ridges and flat-topped hills show different histories of construction and use.",
               "sources": [
                 "https://doi.org/10.1002/j.1834-4453.2009.tb00047.x",
-                "https://doi.org/10.1002/j.1834-4453.2001.tb00489.x"
+                "https://www.uni-kiel.de/en/details/news/017-earthworks-babeldaob"
               ]
             },
             {
-              "cells": [
-                "Pohnpei & Kosrae",
-                "Columnar basalt islets & coral *saru* tombs",
-                "XRF basalt sourcing & 230Th U-series"
-              ],
-              "sources": [
-                "https://doi.org/10.70460/jpa.v3i1.68",
-                "https://doi.org/10.1126/sciadv.1400060"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Yap *rai* limestone money & Carolinian *sawei* voyages",
-          "paragraphs": [
-            {
-              "text": "Excavations inside Omis Cave in Palau and village ceremonial grounds on Yap illuminate how massive limestone disks (*rai*) anchored hierarchical exchange and relational accounting across hundreds of kilometres of open Carolinian atolls.",
+              "text": "The limestone of the Rock Islands supplied stone for rai in a separate exchange history. At Omis Cave, archaeology records quarrying and working the disks. A photograph from the Hamburg expedition shows timber scaffolding at one Palauan quarry in the early twentieth century.",
               "sources": [
                 "https://doi.org/10.1002/j.1834-4453.2001.tb00489.x",
-                "https://doi.org/10.1017/s0003598x00090372",
-                "https://doi.org/10.1080/00223349208572704"
+                "https://micronesica.org/sites/default/files/20_fitzpatrick_227-242.pdf#page=2"
               ]
             }
           ]
         },
         {
-          "heading": "Basalt canals at Nan Madol & Leluh coral tombs",
+          "heading": "What rai carried between Palau and Yap",
           "paragraphs": [
             {
-              "text": "Trace-element XRF sourcing on Pohnpei alongside U-series coral dates at Kosrae reveal coordinated island states engineering monumental basalt-log sanctuaries, agroforestry seawalls, and coastal pyramidal tombs between 1100 and 1600 CE.",
+              "text": "Yapese voyagers took large stone disks home from Palau. Their value depended on who made and moved them as well as their physical qualities. Accounts of the sawei network describe further relationships between Yap and the outer islands, with food, goods and reciprocal obligations carried by canoe.",
               "sources": [
-                "https://doi.org/10.70460/jpa.v3i1.68",
-                "https://doi.org/10.1126/sciadv.1400060",
-                "https://doi.org/10.1002/arco.70015"
+                "https://doi.org/10.1017/s0003598x00090372",
+                "https://doi.org/10.1080/00223349208572704",
+                "https://micronesica.org/sites/default/files/20_fitzpatrick_227-242.pdf#page=2"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Nan Madol and the dated tombs on Kosrae",
+          "paragraphs": [
+            {
+              "text": "At Nan Madol, basalt walls and coral fill shaped artificial islets near Temwen. A dated piece of coral puts the Nandowas monument around 1180–1200 CE. Further samples suggest several phases of building. Chemical matches link some architectural stones to parts of Pohnpei beyond the site.",
+              "sources": [
+                "https://doi.org/10.1093/pnasnexus/pgae399",
+                "https://doi.org/10.70460/jpa.v3i1.68"
+              ]
+            },
+            {
+              "text": "At Leluh, Kosraean accounts connect coral gathering with the shallow reef. Laboratory dates on two tombs at the Insaru complex place Lūrūn around 1322 and Bat around 1388. The published photographs show how large coral pieces were used in separate tomb structures.",
+              "sources": [
+                "https://doi.org/10.1126/sciadv.1400060"
               ]
             }
           ]
@@ -2499,12 +2539,53 @@
         {
           "title": "Paul F. Gentle (2021) · Stone Money of Yap as an Early form of Money in the Economic Sense",
           "url": "https://doi.org/10.21272/fmir.5(2).114-119.2021"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/cultural-spaces-inside-and-outside-caves-a-study-in-guam-western-micronesia/2851DE3F61AFA2FC47E245FD2C52FBF6",
+          "title": "Archaeological survey and excavation at Ritidian, Guam"
+        },
+        {
+          "url": "https://dspace.ceu.es/server/api/core/bitstreams/3d80c8b1-0bea-4ce4-9d23-e2e677b20d3c/content",
+          "title": "Mike Carson — early settlement and the Latte Period in the Marianas"
+        },
+        {
+          "url": "https://www.uni-kiel.de/en/details/news/017-earthworks-babeldaob",
+          "title": "Kiel University — field photographs and earthwork research on Babeldaob"
+        },
+        {
+          "url": "https://micronesica.org/sites/default/files/20_fitzpatrick_227-242.pdf#page=2",
+          "title": "Scott Fitzpatrick — excavation and region map of Palauan stone-money quarries"
+        },
+        {
+          "url": "https://doi.org/10.1093/pnasnexus/pgae399",
+          "title": "New coral dates and construction phases at Nan Madol"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/1503/",
+          "title": "UNESCO — Nan Madol World Heritage property"
         }
       ],
       "relatedGuideIds": [
         "world-lapita-melanesia-obsidian",
         "world-west-polynesia-tonga-fiji-samoa",
         "world-austronesian-languages"
+      ],
+      "referenceMaps": [
+        {
+          "title": "Palau quarry research and the route to Yap",
+          "url": "https://micronesica.org/sites/default/files/20_fitzpatrick_227-242.pdf#page=2",
+          "description": "The excavation report’s locator map shows the quarry sites and the ocean crossing."
+        },
+        {
+          "title": "Official Nan Madol plans and property map",
+          "url": "https://whc.unesco.org/en/list/1503/maps/",
+          "description": "Follow the named islets and waterways in the original World Heritage maps."
+        },
+        {
+          "title": "Leluh survey and photographs of the three tombs",
+          "url": "https://fsm-data.sprep.org/system/files/15-Richards-SA-coral%20pyramid%20Leluh%20Kosrae.pdf#page=3",
+          "description": "The original study includes the survey map and field photographs of Lūrūn, Bat and Inol-1."
+        }
       ]
     },
     {
@@ -2514,10 +2595,10 @@
         "pacific"
       ],
       "category": "places",
-      "title": "Fiji, Tonga & Samoa: Lapita Foundations, Fortified Chiefdoms & the Tuʻi Tonga Network",
-      "description": "Lapita settlement at Nukuleka (~900 BCE) through monumental *langi* royal tombs, star mounds at Pulemelei, LiDAR earth forts, and basalt exchange.",
-      "intro": "Around the International Date Line, Fiji, Tonga, Samoa, and Futuna formed the crucible where Remote Oceanic Lapita voyagers transformed into classic Polynesian maritime chiefdoms.",
-      "scope": "Bourewa, Vatia & Bua Fijian hillforts, Talasiu/Nukuleka & Lapaha Tongan capital, Samoan Pulemelei star mound, Tataga-Matau adzes, and Futuna.",
+      "title": "Fiji, Tonga and Sāmoa from Lapita villages to chiefly centres",
+      "description": "Compare the early pottery settlements of Fiji, Tonga and Sāmoa, then follow the stone monuments and tool exchanges of later island communities.",
+      "intro": "Lapita pottery and dated coastal deposits show when people settled Fiji, Tonga and Sāmoa. Later monuments and stone tools tell a different part of the story, tracing the rise of chiefly centres and renewed links between the islands.",
+      "scope": "Dated coastal settlements, monuments, and stone exchange across Fiji, Tonga, Futuna and the Samoan islands.",
       "map": {
         "bounds": [
           174,
@@ -2525,78 +2606,148 @@
           195,
           -11
         ],
-        "scope": "Unwrapped across 180° (174°E to 165°W) spanning Fiji, Futuna, Tonga, and the Samoan islands.",
+        "scope": "The map crosses the 180° meridian. The close-set points on Tongatapu mark separate places. Choose a number for the dated evidence and its source.",
         "points": [
           {
-            "id": "fiji-bua-vatia",
-            "label": "Vatia & Bua Hillforts (*Koro ni Valu*, Fiji)",
+            "id": "bourewa",
+            "label": "Bourewa, Viti Levu",
             "coordinates": [
-              177.82,
-              -17.39
+              177.304114,
+              -18.08981
             ],
-            "date": "c. 1000–1860 CE",
-            "description": "Inter-visible hilltop forts, ring-ditch earthworks, and defensive ridge systems excavated across Viti Levu and Vanua Levu.",
+            "date": "First use modelled c. 915–820 BCE",
+            "description": "Pottery, shell refuse and jewellery preserve early coastal life. A revised model put initial occupation later than the first set of radiocarbon estimates.",
             "sources": [
-              "https://doi.org/10.1080/15564894.2019.1582119",
-              "https://doi.org/10.1002/j.1834-4453.2011.tb00101.x",
-              "https://doi.org/10.1080/15564894.2011.614320"
+              "https://pacificarchaeology.org/index.php/journal/article/download/NunnPetchey/NunnPetchey/560"
+            ]
+          },
+          {
+            "id": "naigani",
+            "label": "Matanamuani, Naigani",
+            "coordinates": [
+              178.683,
+              -17.583
+            ],
+            "date": "Onset modelled c. 1060–920 BCE",
+            "description": "Nunn and Petchey’s comparison put Matanamuani ahead of Bourewa among the securely dated early Fijian settlements. The point marks Naigani Island.",
+            "sources": [
+              "https://pacificarchaeology.org/index.php/journal/article/download/NunnPetchey/NunnPetchey/560"
+            ]
+          },
+          {
+            "id": "nukuleka",
+            "label": "Nukuleka, Tongatapu",
+            "coordinates": [
+              -175.12674,
+              -21.15191
+            ],
+            "date": "Coral tool c. 890 BCE",
+            "description": "Uranium–thorium dating of a worked coral file from a deep layer produced an age of 2838 ± 8 years before 1950.",
+            "sources": [
+              "https://doi.org/10.1371/journal.pone.0048769"
+            ]
+          },
+          {
+            "id": "mulifanua",
+            "label": "Mulifanua, ʻUpolu",
+            "coordinates": [
+              -172.11,
+              -13.838
+            ],
+            "date": "c. 930–800 BCE",
+            "description": "Dredging near the ferry berth exposed a submerged deposit containing dentate-stamped pottery. Radiocarbon dates place it among the first settlements of Sāmoa.",
+            "sources": [
+              "https://doi.org/10.1017/S0033822200031635"
             ]
           },
           {
             "id": "futuna-alofi",
-            "label": "Futuna & Alofi (West Polynesia)",
+            "label": "Futuna and Alofi",
             "coordinates": [
               -178.13,
               -14.28
             ],
-            "date": "c. 800 BCE–1900 CE",
-            "description": "Early Lapitoid coastal settlements, wetland *pā* pondfields, and stone ceremonial platforms tied to Tongan voyaging.",
+            "date": "Early Lapita-related deposits",
+            "description": "Excavated coastal deposits document Lapita-related pottery farther north of Tonga. The studies compare changes in pottery and other material across the two islands.",
             "sources": [
               "https://doi.org/10.1002/j.1834-4453.1981.tb00023.x",
               "https://doi.org/10.1002/j.1834-4453.2007.tb00006.x"
             ]
           },
           {
+            "id": "fiji-bua-vatia",
+            "label": "Vatia Peninsula, northern Viti Levu",
+            "coordinates": [
+              177.82,
+              -17.39
+            ],
+            "date": "Second millennium CE",
+            "description": "Excavations at two upland communities on the Vatia Peninsula document a move into the hills. Bua Province lies separately on Vanua Levu.",
+            "sources": [
+              "https://doi.org/10.1080/15564894.2011.614320"
+            ]
+          },
+          {
+            "id": "fiji-bua",
+            "label": "Bua Province, Vanua Levu",
+            "coordinates": [
+              178.62,
+              -16.96
+            ],
+            "date": "Second millennium CE",
+            "description": "The Bua survey recorded multiple koronivalu, or war-towns. The age and sequence vary between sites. The marker gives the approximate position of western Bua Province.",
+            "sources": [
+              "https://doi.org/10.1080/15564894.2019.1582119"
+            ]
+          },
+          {
+            "id": "heketa",
+            "label": "Heketā, Tongatapu",
+            "coordinates": [
+              -175.05,
+              -21.1333
+            ],
+            "date": "Monuments dated to the 1300s",
+            "description": "Fieldwork recorded stone platforms, a tiered tomb and the Haʻamonga ʻa Maui trilithon at this early chiefly centre. Tongan traditions connect it with the Tuʻi Tonga lineage.",
+            "sources": [
+              "https://openresearch-repository.anu.edu.au/items/a002aabc-243f-455c-b660-f8403d525ec8"
+            ]
+          },
+          {
             "id": "lapaha-talasiu-tonga",
-            "label": "Lapaha / Muʻa & Talasiu (Tongatapu, Tonga)",
+            "label": "Lapaha at Muʻa, Tongatapu",
             "coordinates": [
               -175.11,
               -21.18
             ],
-            "date": "c. 900 BCE–1900 CE",
-            "description": "Founding Lapita shore at Nukuleka/Talasiu succeeded by Tuʻi Tonga stepped *langi* royal tombs, harbors, and LiDAR defensive ditches.",
+            "date": "c. 1300–1750 CE exchange study",
+            "description": "Stepped stone royal tombs mark the later chiefly centre. Stone from Fiji, Sāmoa and other islands was identified among tools studied from Lapaha and Heketā.",
             "sources": [
-              "https://doi.org/10.1017/s0003598x00097738",
-              "https://doi.org/10.1080/15564894.2017.1337658",
-              "https://doi.org/10.70460/jpa.v9i1.231",
-              "https://doi.org/10.1002/arco.5223",
-              "https://doi.org/10.15184/aqy.2023.200"
+              "https://doi.org/10.1073/pnas.1406165111"
             ]
           },
           {
             "id": "pulemelei-samoa",
-            "label": "Pulemelei Mound (Savaiʻi, Samoa)",
+            "label": "Pulemelei, Savaiʻi",
             "coordinates": [
               -172.32,
               -13.74
             ],
-            "date": "c. 1000–1850 CE",
-            "description": "Monumental basalt-platform architecture reflecting collective-action shifts across Samoa's inland settlements 800 years ago.",
+            "date": "Second millennium CE",
+            "description": "Excavations at Letolo examined the large freestanding stone mound and neighbouring structures. The mound belongs to a wider settlement landscape.",
             "sources": [
-              "https://doi.org/10.1002/j.1834-4453.2007.tb00009.x",
-              "https://doi.org/10.1371/journal.pone.0304850",
-              "https://doi.org/10.1080/15564894.2025.2509519"
+              "https://doi.org/10.1002/j.1834-4453.2007.tb00009.x"
             ]
           },
           {
             "id": "tataga-matau-tutuila",
-            "label": "Tataga-Matau Basalt Quarry (Tutuila, Samoa)",
+            "label": "Tataga-Matau, Tutuila",
             "coordinates": [
               -170.79,
               -14.33
             ],
-            "date": "c. 1150–1750 CE",
-            "description": "Finest basalt adze quarry in West Polynesia, exported in prestige bundles across Tonga, Fiji, and Tokelau.",
+            "date": "Basalt quarry and workshops",
+            "description": "Chemical analysis distinguishes several Tutuila basalt sources. It allows researchers to compare adze stone found on other islands with the rock from quarries and workshops.",
             "sources": [
               "https://doi.org/10.1002/j.1834-4453.2007.tb00017.x",
               "https://doi.org/10.1073/pnas.1406165111"
@@ -2606,90 +2757,58 @@
       },
       "sections": [
         {
-          "heading": "Monumentality, warfare & prestige exchange",
+          "heading": "Three early dates and how they were measured",
           "paragraphs": [
             {
-              "text": "During the 12th–17th centuries CE, the Tuʻi Tonga state consolidated Tongatapu through monumental coral-faced *langi* royal tombs, canoe canals at Lapaha, and LiDAR-mapped earth-ditch forts forged amidst dynastic expansion and civil conflict.",
+              "text": "At Bourewa in Fiji, the initial results suggested activity as early as the twelfth century BCE. A 2013 reanalysis screened 80 dates from the Rove Peninsula and placed Bourewa’s first use around 915–820 BCE. It found an earlier securely dated interval at Matanamuani on Naigani. Shell and charcoal require different checks before dates from coastal deposits can be compared.",
               "sources": [
-                "https://doi.org/10.1017/s0003598x00097738",
-                "https://doi.org/10.1080/15564894.2015.1098754",
-                "https://doi.org/10.1080/15564894.2017.1337658",
-                "https://doi.org/10.70460/jpa.v9i1.231"
+                "https://pacificarchaeology.org/index.php/journal/article/download/NunnPetchey/NunnPetchey/560"
               ]
             },
             {
-              "text": "High-precision LA-ICP-MS geochemistry on stone tools from Lapaha reveals long-distance elite adze imports from Tutuila (Tataga-Matau, Samoa), Fiji, and Central Polynesia—integrating fortified Fijian hillfort provinces and Samoan *tiʻa*/Pulemelei chiefly hubs.",
+              "text": "At Nukuleka on Tongatapu, Burley and colleagues dated a worked coral file from an early Lapita layer using uranium and thorium. In Sāmoa, the submerged Mulifanua deposit was dated using radiocarbon evidence. The two studies put those occupations in overlapping broad periods. The numbers date particular samples and layers.",
               "sources": [
-                "https://doi.org/10.1073/pnas.1406165111",
-                "https://doi.org/10.1002/j.1834-4453.2007.tb00017.x",
-                "https://doi.org/10.1080/15564894.2019.1582119",
-                "https://doi.org/10.24135/tekaharoa.v17i1.348"
-              ]
-            }
-          ],
-          "columns": [
-            "Center",
-            "Monumental / Defensive Feature",
-            "Exchange Link"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Fiji (Bua & Vatia)",
-                "*Koro ni valu* hillforts & ditches",
-                "Tongan–Fijian maritime trade & conflict"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/15564894.2019.1582119",
-                "https://doi.org/10.1002/j.1834-4453.2011.tb00101.x"
-              ]
-            },
-            {
-              "cells": [
-                "Tonga (Lapaha / Talasiu)",
-                "Stepped *langi* tombs & earth forts",
-                "Imported Samoan/Fijian basalt adzes"
-              ],
-              "sources": [
-                "https://doi.org/10.1073/pnas.1406165111",
-                "https://doi.org/10.1080/15564894.2017.1337658"
-              ]
-            },
-            {
-              "cells": [
-                "Samoa (Pulemelei / Tutuila)",
-                "Stepped volcanic mounds & adze quarries",
-                "Prestige basalt blades shipped West Polynesia-wide"
-              ],
-              "sources": [
-                "https://doi.org/10.1002/j.1834-4453.2007.tb00009.x",
-                "https://doi.org/10.1002/j.1834-4453.2007.tb00017.x"
+                "https://doi.org/10.1371/journal.pone.0048769",
+                "https://doi.org/10.1017/S0033822200031635"
               ]
             }
           ]
         },
         {
-          "heading": "From Nukuleka Lapita villages to Ancestral Polynesian transformation",
+          "heading": "Heketā and Lapaha on Tongatapu",
           "paragraphs": [
             {
-              "text": "Early Lapita shell-midden layers at Nukuleka, Talasiu, and Futuna evolved into plainware horticultural villages across West Polynesia, setting the linguistic and social foundations of Polynesian chiefdoms.",
+              "text": "A large earthen mound on Tongatapu predates the well-known stone monuments. It shows that some communities could organise major construction before the later maritime polity. At Heketā, excavated platforms, a tomb and the Haʻamonga ʻa Maui trilithon are associated with ceremonies of the early Tuʻi Tonga. Lapaha later became the focus of royal tomb construction.",
               "sources": [
-                "https://doi.org/10.1002/arco.5223",
                 "https://doi.org/10.15184/aqy.2023.200",
-                "https://doi.org/10.1002/j.1834-4453.1981.tb00023.x"
+                "https://openresearch-repository.anu.edu.au/items/a002aabc-243f-455c-b660-f8403d525ec8",
+                "https://doi.org/10.1073/pnas.1406165111"
+              ]
+            },
+            {
+              "text": "Of 44 adzes and flakes analysed from Lapaha and Heketā, 29 came from beyond the Tongan archipelago. Most imports were linked to Sāmoa and Fiji. One was matched to the Society Islands. The stone chemistry identifies likely sources and shows the reach of exchange. The route and the people who carried individual pieces are usually unknown.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.1406165111"
               ]
             }
           ]
         },
         {
-          "heading": "Hillforts (*koro ni valu*) & Little Ice Age warfare",
+          "heading": "Upland towns and Samoan monuments",
           "paragraphs": [
             {
-              "text": "Archaeological GIS visibility modeling and LiDAR scans across Bua/Vatia (Fiji) and Tongatapu show widespread earth-ditch ramparts, watch ridges, and fortified enclosures protecting chiefly lineages amid regional competition.",
+              "text": "Excavations at Vatia and the survey of Bua document different Fijian upland communities. The deep archaeological signatures are local, with separate occupation histories. In Sāmoa, excavations at Pulemelei examined a large raised stone platform and features around it on Savaiʻi.",
               "sources": [
+                "https://doi.org/10.1080/15564894.2011.614320",
                 "https://doi.org/10.1080/15564894.2019.1582119",
-                "https://doi.org/10.70460/jpa.v9i1.231",
-                "https://doi.org/10.1080/15564894.2017.1337658"
+                "https://doi.org/10.1002/j.1834-4453.2007.tb00009.x"
+              ]
+            },
+            {
+              "text": "On ʻUpolu, a separate study in the Falefā Valley used aerial laser mapping and excavation to study mounds, walls and paths. The authors link construction and changes in settlement around 800 years ago to growing pressure on productive land. It is an interpretation of a particular valley, with a record distinct from that at Pulemelei.",
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0304850",
+                "https://doi.org/10.1002/j.1834-4453.2007.tb00009.x"
               ]
             }
           ]
@@ -2771,12 +2890,66 @@
         {
           "title": "Mathieu Leclerc (2019) · Lapita to Post-Lapita transition: Insights from the chemical analysis of pottery from the sites of Teouma, Mangaasi, Vao and Chachara, Vanuatu",
           "url": "https://doi.org/10.22459/ta52.2019.17"
+        },
+        {
+          "url": "https://pacificarchaeology.org/index.php/journal/article/download/NunnPetchey/NunnPetchey/560",
+          "title": "Patrick Nunn and Fiona Petchey — radiocarbon re-evaluation of Lapita settlement in Fiji"
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pone.0048769",
+          "title": "David Burley and colleagues — uranium–thorium dates for Nukuleka"
+        },
+        {
+          "url": "https://doi.org/10.1017/S0033822200031635",
+          "title": "Fiona Petchey — radiocarbon determinations from Mulifanua"
+        },
+        {
+          "url": "https://openresearch-repository.anu.edu.au/items/a002aabc-243f-455c-b660-f8403d525ec8",
+          "title": "Geoffrey Clark and Christian Reepmeyer — monumental stone architecture at Heketā"
+        },
+        {
+          "url": "https://pacificarchaeology.org/index.php/journal/article/download/NunnPetchey/NunnPetchey/560",
+          "title": "Patrick Nunn and Fiona Petchey — radiocarbon re-evaluation of Lapita settlement in Fiji"
+        },
+        {
+          "url": "https://doi.org/10.1371/journal.pone.0048769",
+          "title": "David Burley and colleagues — uranium–thorium dates for Nukuleka"
+        },
+        {
+          "url": "https://doi.org/10.1017/S0033822200031635",
+          "title": "Fiona Petchey — radiocarbon determinations from Mulifanua"
+        },
+        {
+          "url": "https://openresearch-repository.anu.edu.au/items/a002aabc-243f-455c-b660-f8403d525ec8",
+          "title": "Geoffrey Clark and Christian Reepmeyer — monumental stone architecture at Heketā"
         }
       ],
       "relatedGuideIds": [
         "world-lapita-melanesia-obsidian",
         "world-aotearoa-maori-moriori",
         "world-polynesian-voyaging-east"
+      ],
+      "referenceMaps": [
+        {
+          "title": "Nukuleka excavation section and dated coral files",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0048769#pone-0048769-g002",
+          "description": "The original drawing shows the sampled layers and their uranium–thorium date ranges."
+        },
+        {
+          "title": "Fiji settlement maps and radiocarbon comparisons",
+          "url": "https://pacificarchaeology.org/index.php/journal/article/download/NunnPetchey/NunnPetchey/560",
+          "description": "The regional and site maps locate the early deposits. The paper explains how the dates were filtered and modelled."
+        },
+        {
+          "title": "Stone-tool sources around the Central Pacific",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115531/#fig04",
+          "description": "The published network figure plots the island sources of analysed stone and the places where the objects were recovered."
+        },
+        {
+          "title": "Falefā Valley terrain and mapped earthworks",
+          "url": "https://journals.plos.org/plosone/article/figures?id=10.1371%2Fjournal.pone.0304850",
+          "description": "The research figures compare village features, soils and valley relief on eastern ʻUpolu."
+        }
       ]
     },
     {
@@ -3354,10 +3527,10 @@
         "pacific"
       ],
       "category": "places",
-      "title": "Hawaiʻi: Ahupuaʻa Landscapes, Mauna Kea Quarries, Heiau & Kingdom Unification",
-      "description": "Alpine basalt workshops at 3,780 m, walled *loko iʻa* fishponds, irrigated taro *loʻi*, monumental *heiau* temples, and Kamehameha I unification.",
-      "intro": "In the far northern apex of the Polynesian Triangle, Hawaiian *makaʻāinana* and *aliʻi* engineered integrated mountain-to-reef *ahupuaʻa* ecosystems culminating in island-wide kingdoms by the 18th century.",
-      "scope": "Mauna Kea summit quarry, Kīholo & Oʻahu *loko kuapā* fishponds, Hālawa Valley *heiau* temples, Nānākuli & Molokaʻi quarries, Kahoʻolawe reef sustainability, and 1782–1810 unification.",
+      "title": "Hawaiʻi from mountain quarries to fishponds and a united kingdom",
+      "description": "Follow Hawaiian land divisions, high-altitude basalt workshops, irrigated terraces, coastal fishponds and the places that shaped the kingdom.",
+      "intro": "From the adze workshops of Mauna Kea to the fishpond at Heʻeia, Hawaiian communities adapted to different parts of the islands. The map connects the places where people quarried stone, grew kalo, managed coastal waters and built a kingdom.",
+      "scope": "Public regional markers for fisheries, irrigated terraces, a quarry complex, a heiau and significant places in the formation of the kingdom.",
       "map": {
         "bounds": [
           -161.2,
@@ -3365,172 +3538,189 @@
           -154.3,
           22.8
         ],
-        "scope": "Primary Hawaiian archipelago quarry, aquaculture, temple, and political unification localities.",
+        "scope": "Choose a numbered place to see its evidence and dates. The Mauna Kea marker gives the wider quarry setting on the mountain’s southern slope.",
         "points": [
           {
-            "id": "mauna-kea-kiholo",
-            "label": "Mauna Kea Quarry & Kīholo Fishpond (Hawaiʻi)",
+            "id": "nanakuli-oahu-fishpond",
+            "label": "Heʻeia Fishpond, Oʻahu",
             "coordinates": [
-              -155.47,
-              19.78
+              -157.812,
+              21.439
             ],
-            "date": "c. 1200–1900 CE",
-            "description": "High-altitude summit basalt workshops alongside monumental Kīholo seawalled *loko kuapā* aquaculture.",
+            "date": "Historic fishpond, restoration through 2025",
+            "description": "A stone wall encloses brackish water beside Kāneʻohe Bay. Paepae o Heʻeia completed a 25-year restoration of the wall with community volunteers and partners.",
             "sources": [
-              "https://doi.org/10.1017/s0002731600047387",
-              "https://doi.org/10.1080/00438243.2011.586197",
-              "https://doi.org/10.70460/jpa.v5i1.119",
-              "https://doi.org/10.1179/jfa.2001.28.3-4.239"
+              "https://paepaeoheeia.org/the-fishpond/",
+              "https://www.hawaii.edu/news/2025/12/29/completion-heeia-fishpond/"
             ]
           },
           {
-            "id": "puukohola-kawaihae",
-            "label": "Puʻukoholā *Heiau* & Kukuipahu (Kawaihae)",
+            "id": "nuuanu",
+            "label": "Nuʻuanu Pali, Oʻahu",
             "coordinates": [
-              -155.82,
-              20.03
+              -157.797,
+              21.367
             ],
-            "date": "c. 1450–1810 CE",
-            "description": "Cut-and-dressed basalt architecture and Kamehameha I's war-temple dedication in 1791 anchoring unification campaigns.",
+            "date": "1795",
+            "description": "Kamehameha’s victory at Nuʻuanu brought Oʻahu under his control. The site is one episode in the wider history of unification.",
             "sources": [
-              "https://doi.org/10.1353/rnj.2019.0000",
-              "https://doi.org/10.70460/jpa.v5i2.142",
-              "https://doi.org/10.70460/jpa.v8i1.214"
+              "https://www.gohawaii.com/culture/history/king-kamehameha"
             ]
           },
           {
             "id": "halawa-honokoi-molokai",
-            "label": "Hālawa Valley & Honokoʻi Quarry (Molokaʻi)",
+            "label": "Hālawa Valley, Molokaʻi",
             "coordinates": [
-              -156.74,
-              21.16
+              -156.742,
+              21.157
             ],
-            "date": "c. 1000–1850 CE",
-            "description": "Early coastal dune workshops, basalt quarry production, and ranked valley-to-coast *heiau* temple systems.",
+            "date": "Terraces by the late 1200s or early 1300s",
+            "description": "Stone-faced terraces and a later irrigation canal document the growth of irrigated kalo farming. The valley also contains heiau studied separately.",
             "sources": [
-              "https://doi.org/10.1002/arco.5143",
-              "https://doi.org/10.1002/arco.5309",
-              "https://doi.org/10.1002/gea.70018"
+              "https://doi.org/10.1002/arco.70017",
+              "https://doi.org/10.1002/arco.5309"
             ]
           },
           {
-            "id": "kahoolawe-maui-fishpond",
-            "label": "Kahoʻolawe & Leeward Coral Reefs",
+            "id": "kawela",
+            "label": "Kawela, south Molokaʻi",
             "coordinates": [
-              -156.6,
-              20.55
+              -156.96,
+              21.07
             ],
-            "date": "c. 1200–1900 CE",
-            "description": "Palaeoecological cores documenting sustainable dryland agriculture and eight centuries of managed reef resilience.",
+            "date": "Occupation beginning in the 1100s",
+            "description": "Over centuries the shellfish people collected changed as sediment, shoreline conditions and fishpond walls altered nearshore habitats.",
             "sources": [
-              "https://doi.org/10.1177/09596836231219474",
-              "https://doi.org/10.1080/15564894.2021.1998936",
-              "https://doi.org/10.3390/su10113985"
+              "https://doi.org/10.1177/09596836231219474"
             ]
           },
           {
-            "id": "nanakuli-oahu-fishpond",
-            "label": "Nānākuli Quarry, Nuʻuanu & Oʻahu Fishponds",
+            "id": "mauna-kea-kiholo",
+            "label": "Keanakākoʻi quarry complex, Mauna Kea",
             "coordinates": [
-              -158.14,
-              21.39
+              -155.47,
+              19.78
             ],
-            "date": "c. 1200–1900 CE",
-            "description": "Oʻahu adze quarry distribution, plant microfossils around walled fishponds, and Nuʻuanu Pali's decisive 1795 battle.",
+            "date": "Use by about 1000 CE in the NPS summary",
+            "description": "Quarry pits, working floors and shelters on the southern slope survive where Hawaiians made adzes from fine-grained basalt. Activity grew after about 1400 CE.",
             "sources": [
-              "https://doi.org/10.70460/jpa.v4i2.122",
-              "https://doi.org/10.70460/jpa.v15i1.372",
-              "https://doi.org/10.1002/gea.21913"
+              "https://www.nps.gov/places/mauna-kea-adz-quarry.htm",
+              "https://doi.org/10.1017/s0002731600047387"
+            ]
+          },
+          {
+            "id": "kiholo",
+            "label": "Kīholo Bay, Hawaiʻi Island",
+            "coordinates": [
+              -155.925,
+              19.855
+            ],
+            "date": "Royal fishpond built in 1811–1812",
+            "description": "Kamehameha commissioned a stone wall across an inlet. The 1859 lava flow covered part of the pond and changed the bay’s outline.",
+            "sources": [
+              "https://dlnr.hawaii.gov/occl/files/2016/03/HA-16-01-Ka-Loko-o-Kiholo.pdf",
+              "https://doi.org/10.70460/jpa.v5i1.119"
+            ]
+          },
+          {
+            "id": "puukohola-kawaihae",
+            "label": "Puʻukoholā Heiau, Kawaihae",
+            "coordinates": [
+              -155.828,
+              20.027
+            ],
+            "date": "1790–1791",
+            "description": "Kamehameha commissioned the temple overlooking Kawaihae. The park map shows the relationship of Puʻukoholā to other heiau and the royal courtyard.",
+            "sources": [
+              "https://home.nps.gov/puhe/learn/historyculture/index.htm",
+              "https://home.nps.gov/puhe/planyourvisit/maps.htm"
+            ]
+          },
+          {
+            "id": "kauai",
+            "label": "Kauaʻi and the agreement with Kaumualiʻi",
+            "coordinates": [
+              -159.5,
+              22.04
+            ],
+            "date": "1810",
+            "description": "Kaumualiʻi reached an agreement with Kamehameha and accepted his authority. The marker identifies the island rather than the meeting location.",
+            "sources": [
+              "https://www.gohawaii.com/culture/history/king-kamehameha"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Specialized stone economies, aquaculture & statecraft",
+          "heading": "Ahupuaʻa and the waters of Heʻeia",
           "paragraphs": [
             {
-              "text": "Above 3,700 metres in alpine cold on Mauna Kea, specialist craftsmen worked the Pacific's largest adze quarry, supplying blades traced by geochemistry alongside Honokoʻi (Molokaʻi) and Nānākuli (Oʻahu) stone tool economies.",
+              "text": "An ahupuaʻa was a land division within a larger district, or moku. Many linked upland resources, cultivated land and the sea. Bishop Museum’s map lets readers compare the historical boundaries and find objects associated with individual districts.",
               "sources": [
-                "https://doi.org/10.1017/s0002731600047387",
-                "https://doi.org/10.1002/gea.70018",
-                "https://doi.org/10.70460/jpa.v4i2.122",
-                "https://doi.org/10.70460/jpa.v5i2.144"
+                "https://explore.bishopmuseum.org/places"
               ]
             },
             {
-              "text": "Lowland engineers simultaneously constructed walled *loko iʻa* fishponds and expansive leeward sweet-potato field systems while *aliʻi* networks raised massive *heiau* temples leading into Kamehameha I's unification by 1810.",
+              "text": "At Heʻeia on Oʻahu, a stone wall separates an enclosed fishpond from Kāneʻohe Bay. Fresh water from the watershed meets sea water at the coast. The Native Hawaiian organisation Paepae o Heʻeia and its partners restored the pond wall over 25 years, completing the project in 2025.",
               "sources": [
-                "https://doi.org/10.70460/jpa.v5i1.119",
-                "https://doi.org/10.70460/jpa.v15i1.372",
-                "https://doi.org/10.1002/arco.5309",
-                "https://doi.org/10.15286/jps.125.3.239-262"
+                "https://paepaeoheeia.org/the-fishpond/",
+                "https://www.hawaii.edu/news/2025/12/29/completion-heeia-fishpond/"
               ]
             }
-          ],
-          "columns": [
-            "Island / Complex",
-            "Core Systems",
-            "Key Findings"
-          ],
-          "rows": [
+          ]
+        },
+        {
+          "heading": "Irrigated terraces and a changing shoreline on Molokaʻi",
+          "paragraphs": [
             {
-              "cells": [
-                "Hawaiʻi Island (Mauna Kea / Kīholo)",
-                "c. 1200–1810 CE",
-                "Alpine adze quarry, *loko kuapā*, Puʻukoholā *heiau*"
-              ],
+              "text": "Excavations in Hālawa Valley show stone-faced irrigated terraces in use by the late thirteenth or early fourteenth century and a stone-lined canal by the mid-fifteenth century. Soil moved downhill and replenished the cultivated terraces. Separate excavations dated charcoal from the foundations of several heiau in the valley.",
               "sources": [
-                "https://doi.org/10.1017/s0002731600047387",
+                "https://doi.org/10.1002/arco.70017",
+                "https://doi.org/10.1002/arco.5309"
+              ]
+            },
+            {
+              "text": "At Kawela, food shells record a different relationship between uplands and shore. Sediment washed downslope and fishpond walls changed which species lived near the coast. The kinds and sizes of shells people brought home shifted over nearly eight centuries.",
+              "sources": [
+                "https://doi.org/10.1177/09596836231219474"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adze makers on Mauna Kea and builders at Kīholo",
+          "paragraphs": [
+            {
+              "text": "On the southern flank of Mauna Kea, craftspeople quarried fine-grained basalt for adzes. Scientists use the chemical composition of waste flakes and tools to compare sources within Keanakākoʻi and trace stone found elsewhere. The park service dates use of the quarry complex by about 1000 CE, with more intensive work after 1400.",
+              "sources": [
+                "https://www.nps.gov/places/mauna-kea-adz-quarry.htm",
+                "https://doi.org/10.1017/s0002731600047387"
+              ]
+            },
+            {
+              "text": "On the coast at Kīholo, Kamehameha I commissioned a royal fishpond in 1811–1812. A long stone wall enclosed part of an inlet. Mauna Loa lava covered much of the pond in 1859. The survey maps show how the wall and lava shaped the bay visible today.",
+              "sources": [
+                "https://dlnr.hawaii.gov/occl/files/2016/03/HA-16-01-Ka-Loko-o-Kiholo.pdf",
                 "https://doi.org/10.70460/jpa.v5i1.119"
               ]
-            },
-            {
-              "cells": [
-                "Molokaʻi (Hālawa / Honokoʻi)",
-                "c. 1000–1850 CE",
-                "Valley temple hierarchy & basalt quarry reduction"
-              ],
-              "sources": [
-                "https://doi.org/10.1002/arco.5309",
-                "https://doi.org/10.1002/gea.70018"
-              ]
-            },
-            {
-              "cells": [
-                "Oʻahu & Kahoʻolawe",
-                "c. 1200–1900 CE",
-                "Microfossil fishpond activity & sustainable dryland slopes"
-              ],
-              "sources": [
-                "https://doi.org/10.70460/jpa.v15i1.372",
-                "https://doi.org/10.1177/09596836231219474"
-              ]
             }
           ]
         },
         {
-          "heading": "*Loko iʻa* fishponds, dryland slopes & reef sustainability",
+          "heading": "Puʻukoholā and the formation of the Hawaiian Kingdom",
           "paragraphs": [
             {
-              "text": "Coastal engineering at Kīholo Bay and Oʻahu fishponds combined with extensive leeward colluvial rock-wall agriculture supported centuries of balanced terrestrial and nearshore marine harvesting.",
+              "text": "Puʻukoholā Heiau was built at Kawaihae in 1790–1791. The temple stands above a shore that includes the older Mailekini Heiau and the royal courtyard of Pelekane. The National Park Service map locates each part of the complex.",
               "sources": [
-                "https://doi.org/10.70460/jpa.v5i1.119",
-                "https://doi.org/10.70460/jpa.v15i1.372",
-                "https://doi.org/10.1177/09596836231219474"
+                "https://home.nps.gov/puhe/learn/historyculture/index.htm",
+                "https://home.nps.gov/puhe/planyourvisit/maps.htm"
               ]
-            }
-          ]
-        },
-        {
-          "heading": "Monumental *heiau* temples & 1782–1810 Kingdom unification",
-          "paragraphs": [
+            },
             {
-              "text": "Dressed basalt ritual complexes across Hālawa, Kukuipahu, and Kawaihae trace intensifying *aliʻi* authority leading to Kamehameha I's armed island campaigns and the 1810 unification of the Hawaiian Kingdom.",
+              "text": "Kamehameha gained Oʻahu after the battle at Nuʻuanu in 1795. He later reached an agreement with Kaumualiʻi in 1810, bringing Kauaʻi and Niʻihau under his authority. These episodes mark two distinct ways the kingdom took shape.",
               "sources": [
-                "https://doi.org/10.1002/arco.5309",
-                "https://doi.org/10.1353/rnj.2019.0000",
-                "https://doi.org/10.70460/jpa.v5i2.142"
+                "https://www.gohawaii.com/culture/history/king-kamehameha"
               ]
             }
           ]
@@ -3616,12 +3806,65 @@
         {
           "title": "Patrick Vinton Kirch (2014) · Understanding the Hawaiian Past: A personal reflection",
           "url": "https://doi.org/10.70460/jpa.v5i2.143"
+        },
+        {
+          "url": "https://explore.bishopmuseum.org/places",
+          "title": "Bishop Museum — moku and ahupuaʻa map"
+        },
+        {
+          "url": "https://doi.org/10.1002/arco.70017",
+          "title": "Patrick Kirch and colleagues — irrigated agriculture at Hālawa Valley"
+        },
+        {
+          "url": "https://www.nps.gov/places/mauna-kea-adz-quarry.htm",
+          "title": "National Park Service — Mauna Kea adze quarry"
+        },
+        {
+          "url": "https://dlnr.hawaii.gov/occl/files/2016/03/HA-16-01-Ka-Loko-o-Kiholo.pdf",
+          "title": "Hawaiʻi Department of Land and Natural Resources — Kīholo fishpond history"
+        },
+        {
+          "url": "https://paepaeoheeia.org/the-fishpond/",
+          "title": "Paepae o Heʻeia — the Heʻeia fishpond"
+        },
+        {
+          "url": "https://www.hawaii.edu/news/2025/12/29/completion-heeia-fishpond/",
+          "title": "University of Hawaiʻi — completion of the Heʻeia fishpond wall restoration"
+        },
+        {
+          "url": "https://home.nps.gov/puhe/learn/historyculture/index.htm",
+          "title": "National Park Service — history of Puʻukoholā"
+        },
+        {
+          "url": "https://www.gohawaii.com/culture/history/king-kamehameha",
+          "title": "Hawaiʻi Tourism Authority — Kamehameha and the unification of the islands"
+        },
+        {
+          "url": "https://home.nps.gov/puhe/planyourvisit/maps.htm",
+          "title": "National Park Service — map of Puʻukoholā"
         }
       ],
       "relatedGuideIds": [
         "world-polynesian-voyaging-east",
         "world-aotearoa-maori-moriori",
         "world-origin-stories-asia-pacific"
+      ],
+      "referenceMaps": [
+        {
+          "title": "Bishop Museum map of Hawaiian moku and ahupuaʻa",
+          "url": "https://explore.bishopmuseum.org/places",
+          "description": "Explore named land divisions by island and cross-reference the places in the museum’s collection."
+        },
+        {
+          "title": "Hālawa Valley heiau survey",
+          "url": "https://par.nsf.gov/servlets/purl/10502627#page=3",
+          "description": "Figure 1 locates the valley on Molokaʻi and plots the sites examined in the study."
+        },
+        {
+          "title": "Puʻukoholā Heiau National Historic Site",
+          "url": "https://home.nps.gov/puhe/planyourvisit/maps.htm",
+          "description": "The official site map locates the three heiau, royal courtyard and coastal trail."
+        }
       ]
     }
   ]

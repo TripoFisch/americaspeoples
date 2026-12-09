@@ -2,6 +2,30 @@
   "version": 1,
   "images": [
     {
+      "id": "budj-bim-lake-surprise",
+      "file": "budj-bim-lake-surprise.jpg",
+      "title": "Lake Surprise in the crater of Budj Bim",
+      "creator": "Dhx1",
+      "creatorUrl": "https://commons.wikimedia.org/wiki/User:Dhx1",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Budj_Bim_%E2%80%90_Mt_Eccles_National_Park,_Victoria,_Australia_28.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Budj_Bim_%E2%80%90_Mt_Eccles_National_Park%2C_Victoria%2C_Australia_28.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "The photographer released the image under CC0 on the original Wikimedia Commons file page.",
+      "width": 1440,
+      "height": 1080,
+      "guideIds": [
+        "budj-bim"
+      ],
+      "alt": "Lake Surprise, surrounded by trees and the walls of the crater of Budj Bim",
+      "caption": "Lake Surprise occupies the volcanic crater. Tae Rak, where the dated channel at Muldoons lies, is a separate wetland farther southwest along the lava flow.",
+      "checkedAt": "2026-12-08",
+      "changes": "Resized to 1,440 pixels wide.",
+      "projectLicenseApplies": false,
+      "bytes": 587951,
+      "sha256": "3ff0b043e785315df0b17e63d4cb0cac0227cfa87fa27a90a1bf2df61c6a3b67"
+    },
+    {
       "id": "casarabe-causeways-plan",
       "role": "site-plan",
       "file": "casarabe-enclosures-and-causeways.png",

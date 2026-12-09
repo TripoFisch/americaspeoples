@@ -3579,22 +3579,16 @@
     {
       "id": "kuk",
       "title": "Kuk: a working landscape through time",
-      "intro": "Kuk preserves separate episodes of cultivation and water management in the New Guinea highlands. It is an agricultural landscape with changing practices, not a single town founded once and occupied unchanged for ten thousand years.",
+      "intro": "At Kuk in Papua New Guinea’s upper Wahgi Valley, buried surfaces preserve about ten thousand years of changing relationships with a wetland. The strongest early evidence of cultivation comes from planting mounds. Later communities dug grids of drainage ditches and raised gardens above the water.",
       "sections": [
         {
-          "heading": "Reading the phases",
+          "heading": "The oldest evidence at the wetland edge",
           "paragraphs": [
             {
-              "text": "Early plant-use evidence and the later engineering of mounds and ditches answer different questions. The Phase 1 authors disagree about whether channel 101 was substantially artificial. The safer interpretation keeps early activity visible while explaining why a fully developed drainage system is less certain.",
-              "sources": [
-                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch11.xhtml"
-              ]
-            },
-            {
-              "text": "The two older atlas entries now use the scientific calibrated onset windows: 6950–6440 cal BP for mounding and 4350–3980 cal BP for ditching, referenced to 1950. An onset window is not a claim that every structure stayed in use throughout that range.",
+              "text": "An old land surface beside a stream channel dates to about 10,220–9,910 years before 1950. It preserves traces of disturbance and plant use. Jack Golson and Philip Hughes interpreted channel 101 as a dug diversion. Tim Denham found evidence that it followed an older natural channel. How much people changed the watercourse remains disputed.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch11.xhtml",
-                "https://pubmed.ncbi.nlm.nih.gov/12817084/"
+                "https://journals.australian.museum/media/Uploads/Journals/17987/1401_complete.pdf#page=2"
               ]
             }
           ],
@@ -3603,17 +3597,37 @@
               "name": "Phase 1: wetland margin",
               "dates": "About 10,220–9,910 cal BP",
               "architecture": "Plant use and modified surfaces; interpretation of channel 101 disputed.",
-              "limits": "Plant exploitation is better established than the strongest drainage/agriculture claim.",
+              "limits": "The origin of channel 101 remains disputed.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch11.xhtml",
                 "https://pubmed.ncbi.nlm.nih.gov/12817084/"
               ]
+            }
+          ]
+        },
+        {
+          "heading": "Planting mounds and the first ditch networks",
+          "paragraphs": [
+            {
+              "text": "By 6,950–6,440 calibrated years before 1950, cultivated mounds raised plants above the wettest ground. Microscopic plant remains help identify what grew nearby and how people altered the vegetation. The excavators give the mounds more weight than the older channel as evidence of cultivation.",
+              "sources": [
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch12.xhtml?page=21&referer=",
+                "https://pubmed.ncbi.nlm.nih.gov/12817084/"
+              ]
             },
+            {
+              "text": "Networked ditches appear around 4,350–3,980 years before 1950. Their layout shows that people were reshaping drainage across groups of plots. Layers of volcanic ash help the excavators tie separate trenches to the same period.",
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/12817084/"
+              ]
+            }
+          ],
+          "rows": [
             {
               "name": "Phase 2: mounds",
               "dates": "Onset window 6950–6440 cal BP",
               "architecture": "Mounded cultivation changes growing conditions at the wetland edge.",
-              "limits": "Agricultural practice, not first settlement of New Guinea.",
+              "limits": "The window dates early mounded cultivation at Kuk.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch11.xhtml",
                 "https://pubmed.ncbi.nlm.nih.gov/12817084/"
@@ -3623,17 +3637,38 @@
               "name": "Phase 3: ditching",
               "dates": "Onset window 4350–3980 cal BP",
               "architecture": "Ditched cultivation begins.",
-              "limits": "Not a continuous link between every earlier and later field system.",
+              "limits": "The dates come from the earliest documented ditch networks.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch14.xhtml",
                 "https://pubmed.ncbi.nlm.nih.gov/12817084/"
               ]
+            }
+          ]
+        },
+        {
+          "heading": "Gridded fields, tools and renewed gardening",
+          "paragraphs": [
+            {
+              "text": "Later gardeners dug large channels with narrower ditches between plots. Excavated timber and a wooden spade make the work visible. The dated tool and timber relate to a particular ditch and gardening episode. Channels had to be recut as silt built up, and old alignments were sometimes reopened.",
+              "sources": [
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch14.xhtml",
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch15.xhtml"
+              ]
             },
             {
+              "text": "In a later period, people planted sweet potatoes on raised ground and managed pigs nearby. The date of the crop’s first arrival at Kuk remains uncertain. Gardening on valley slopes also continued during some periods when parts of the wetland were left fallow.",
+              "sources": [
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml",
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml"
+              ]
+            }
+          ],
+          "rows": [
+            {
               "name": "Phase 4: gridded fields",
-              "dates": "Approximately 2000–1100 years before 1950; late ash boundary 720–980 CE",
+              "dates": "About 2,000–970 cal BP, with an uncertain end",
               "architecture": "Major disposal channels and narrow ditches divide fields.",
-              "limits": "Rounded phase and uncertain ending; not every plot cultivated every year.",
+              "limits": "The upper layers preserve different local sequences.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch14.xhtml"
               ]
@@ -3642,7 +3677,7 @@
               "name": "Phase 5: renewed drainage",
               "dates": "Charcoal 1310–1620 CE; ditch wood and spade association 1430–1650 CE",
               "architecture": "Flat-bottomed ditches and raised fields.",
-              "limits": "These dated materials do not fix the exact onset of the whole phase.",
+              "limits": "Charcoal and ditch wood date different contexts.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch15.xhtml"
               ]
@@ -3651,7 +3686,7 @@
               "name": "Phase 6: sweet-potato era",
               "dates": "Approximately 1700 into the early twentieth century",
               "architecture": "Renewed gardens, reuse of some ditches, changes in pig husbandry.",
-              "limits": "The first local sweet potato is not directly dated to 1700.",
+              "limits": "The first arrival of sweet potato at Kuk is undated.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
               ]
@@ -3659,44 +3694,20 @@
           ]
         },
         {
-          "heading": "Gardens, fallows and tools",
+          "heading": "Kawelka history and return to Kuk",
           "paragraphs": [
             {
-              "text": "Channels moved water, while field surfaces and raised ground affected the conditions around roots. The authors discuss soil fertility, crop pests, drought and the practical costs of maintaining ditches. These are explanations for changing land use, not measurements of annual crop yields.",
+              "text": "Kawelka oral histories connect the departure from Kuk in the early twentieth century with defeat in warfare. Visitors in 1933 described the wetland as overgrown. Kawelka families retained their ties to the land and gradually returned from around 1960.",
               "sources": [
-                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch14.xhtml"
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml",
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch23.xhtml?page=34&referer="
               ]
             },
             {
-              "text": "A wooden spade associated with dated ditch wood makes labour tangible: people dug, recut and maintained drainage. The evidence also allows disuse and renewal. Some older alignments were reused in later gardening, while others survived as abandoned features.",
+              "text": "Subsequent drainage for a research station exposed the old fields and channels to archaeologists. The upper Wahgi map and Barbara Greaves’s photograph show the landscape and some of the people involved in the 1970s investigations.",
               "sources": [
-                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch15.xhtml",
-                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
-              ]
-            },
-            {
-              "text": "Wetland gardening and cultivation on surrounding dry land had different histories at Kuk. Ditches could fall out of use and later be reused while farming continued elsewhere in the valley. Gaps in one agricultural system therefore need not mean that people left the wider landscape.",
-              "sources": [
-                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch11.xhtml",
-                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch15.xhtml"
-              ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Kawelka history, warfare and the twentieth-century observation",
-          "paragraphs": [
-            {
-              "text": "Kawelka oral histories connect departure from Kuk with defeat in warfare. Published reconstructions suggest dates around 1914 or 1920. This is represented as an approximate local episode; the record does not invent battle participants, casualties or a precisely surveyed relocation route.",
-              "sources": [
-                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
-              ]
-            },
-            {
-              "text": "European visitors found Kuk’s wetland overgrown and uninhabited in 1933, following Kawelka departure from the locality. Customary ownership continued, and the observation did not describe the whole Wahgi Valley. Later return, research, and land use added further chapters to this history.",
-              "sources": [
-                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml",
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch23.xhtml?page=34&referer="
               ]
             }
           ],
@@ -3705,7 +3716,7 @@
               "name": "Kawelka departure",
               "dates": "Approximately 1914–1920 in alternative reconstructions",
               "architecture": "Oral histories connect departure to warfare.",
-              "limits": "Chronology and circumstances remain qualified; no count of deaths is asserted.",
+              "limits": "Published reconstructions give different approximate dates.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
               ]
@@ -3714,24 +3725,12 @@
               "name": "1933 observation",
               "dates": "1933 CE",
               "architecture": "Wetland described as swamp grassland after departure.",
-              "limits": "A local observation, not the end of Kawelka identity or ownership.",
+              "limits": "Visitors described this wetland. The Kawelka later returned.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
               ]
             }
           ]
-        },
-        {
-          "heading": "Connections to the larger atlas",
-          "paragraphs": [
-            {
-              "text": "The independent sweet-potato movie follows the crop. This place movie instead follows Kuk in the shared world, including its earlier cultivation and later community history. Every dated observation is also available on the master map. Field geometry, local dryland settlements and more detailed exchange histories remain research priorities.",
-              "sources": [
-                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
-              ]
-            }
-          ],
-          "rows": []
         }
       ],
       "sources": [
@@ -3754,6 +3753,30 @@
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/12817084/",
           "title": "Tim P. Denham et al. (2003) — Origins of agriculture at Kuk Swamp"
+        },
+        {
+          "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml",
+          "title": "Jack Golson — maps, photographs and history of research at Kuk"
+        },
+        {
+          "url": "https://journals.australian.museum/media/Uploads/Journals/17987/1401_complete.pdf#page=2",
+          "title": "Tim Denham — Phase 1 excavation plan and interpretation"
+        },
+        {
+          "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch12.xhtml?page=21&referer=",
+          "title": "The archaeological and plant evidence for mounded cultivation"
+        },
+        {
+          "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch23.xhtml?page=34&referer=",
+          "title": "Kawelka history and return to Kuk"
+        },
+        {
+          "url": "https://science.nasa.gov/photojournal/kuk-new-guinea/",
+          "title": "NASA satellite image of Kuk in the Wahgi Valley"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/887/maps/",
+          "title": "World Heritage maps of the Kuk property"
         }
       ]
     },
@@ -6617,55 +6640,71 @@
     {
       "id": "budj-bim",
       "title": "Budj Bim: an engineered water landscape",
-      "intro": "Explore engineering and settlement in the Budj Bim cultural landscape with distinct dates for landforms, construction and continued use.",
+      "intro": "Across a lava flow in southwest Victoria, Gunditjmara people built systems of stone channels, weirs and ponds to raise and harvest kooyang, the short-finned eel.",
       "sections": [
         {
-          "heading": "Country provides the setting; engineering has its own chronology",
+          "heading": "Budj Bim and the lava flow",
           "paragraphs": [
             {
-              "text": "Budj Bim’s lava landscape gave later communities a particular terrain of rock and water. The eruption, the earliest dated channel infill and later wall building are different events. None should be used as a substitute date for the others.",
+              "text": "A lava flow from Budj Bim (Mount Eccles) spread southwest toward the coast. It shaped the wetlands and provided the basalt Gunditjmara people moved and reused. Lake Surprise, pictured below, occupies the volcanic crater. The excavated aquaculture channels lie farther down the flow.",
               "sources": [
                 "https://whc.unesco.org/en/list/1577/",
-                "https://www.sciencedirect.com/science/article/abs/pii/S0305440311003256"
+                "https://whc.unesco.org/document/175632"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Reading a system rather than an isolated wall",
+          "heading": "Tae Rak and the dates at Muldoons",
           "paragraphs": [
             {
-              "text": "Channels, weirs and dams worked together with wetlands to manage and harvest aquatic resources, including kooyang, short-finned eels. Excavation at Muldoons identifies successive local construction episodes; the whole landscape cannot be assigned one uniform building year.",
+              "text": "At the Muldoons complex near Tae Rak, people removed basalt blocks to make a channel. Charcoal in its lowest fill puts it at least about 6,600 years old. Some of the standing basalt walls beside the channel were added within the last 800 years.",
               "sources": [
-                "https://whc.unesco.org/en/list/1577/",
+                "https://www.sciencedirect.com/science/article/abs/pii/S0305440311003256",
                 "https://www.academia.edu/43065369/Phased_redevelopment_of_an_ancient_Gunditjmara_fish_trap_over_the_past_800_years_Muldoons_Trap_Complex_Lake_Condah_southwestern_Victoria"
               ]
-            }
-          ],
-          "rows": []
-        },
-        {
-          "heading": "Three components, broad public references",
-          "paragraphs": [
+            },
             {
-              "text": "The World Heritage property comprises a northern component around Tae Rak, central Kurtonitj and southern Tyrendarra. The public component coordinates orient the reader within a large cultural landscape. They do not identify individual channels, private places or excavation grids.",
+              "text": "The channel and walls belong to different building episodes at one complex. Dating the fill tells archaeologists the channel was already there by then. The national museum’s photographs show a channel, a holding pond and a woven eel trap.",
               "sources": [
-                "https://whc.unesco.org/en/list/1577/maps/"
+                "https://www.sciencedirect.com/science/article/abs/pii/S0305440311003256",
+                "https://digital-classroom.nma.gov.au/defining-moments/budj-bim-cultural-landscape-given-world-heritage-status"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Residence, access and the companion community history",
+          "heading": "Kurtonitj and Tyrendarra",
           "paragraphs": [
             {
-              "text": "The Kurtonitj house and Lake Condah Mission add nineteenth-century histories to the engineering record. They have their own dates and meanings. Gunditjmara histories follows the people and colonial institutions; this place study follows how evidence is situated in the landscape.",
+              "text": "At Kurtonitj, channels carried water and kooyang into low depressions. At Tyrendarra farther south, Gunditjmara people managed wetlands along the same lava flow. Stone weirs and dams let people direct seasonal water, hold eels and harvest them as conditions changed.",
+              "sources": [
+                "https://www.budjbim.com.au/visit/cultural-sites/kurtonitj/",
+                "https://www.gunditjmirring.com/indigenousprotectedareas",
+                "https://whc.unesco.org/en/list/1577/"
+              ]
+            },
+            {
+              "text": "Recent laser mapping compares channel elevations with modeled water levels. It helps explain how shallow changes in water level brought different parts of the system into use. The World Heritage map shows where the wetlands and the three protected areas lie.",
+              "sources": [
+                "https://doi.org/10.1080/03122417.2026.2655731",
+                "https://whc.unesco.org/document/175632"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Houses, the mission and Gunditjmara management",
+          "paragraphs": [
+            {
+              "text": "Archaeologists excavated a stone house at Kurtonitj dating to the mid-nineteenth century. At nearby Lake Condah Mission, Gunditjmara families stayed near Country after the mission was established in 1867. Gunditjmara organisations now manage the Indigenous Protected Areas and direct cultural and natural heritage work across the landscape.",
               "sources": [
                 "https://www.academia.edu/43294070/Kurtonitj_stone_house_Excavation_of_a_mid_nineteenth_century_Aboriginal_frontier_site_from_Gunditjmara_country_south_west_Victoria",
                 "https://www.budjbim.com.au/visit/cultural-sites/lake-condah-mission/",
-                "https://www.gunditjmirring.com/"
+                "https://www.gunditjmirring.com/indigenousprotectedareas"
               ]
             }
           ],
@@ -6712,6 +6751,18 @@
         {
           "url": "https://www.budjbim.com.au/visit/cultural-sites/kurtonitj/",
           "title": "Budj Bim Cultural Landscape — Kurtonitj"
+        },
+        {
+          "url": "https://whc.unesco.org/document/175632",
+          "title": "World Heritage map of the lava flow, wetlands and protected areas"
+        },
+        {
+          "url": "https://doi.org/10.1080/03122417.2026.2655731",
+          "title": "Research on channel elevations and changing water levels at Budj Bim"
+        },
+        {
+          "url": "https://www.gunditjmirring.com/indigenousprotectedareas",
+          "title": "Gunditj Mirring Traditional Owners Aboriginal Corporation — Indigenous Protected Areas"
         }
       ]
     },
@@ -8922,26 +8973,27 @@
     {
       "id": "micronesian-island-networks",
       "title": "Micronesia: island chains and many histories",
-      "intro": "Micronesia is a geographic frame for diverse communities and histories. Use the map to compare particular sites and connections, rather than reading one migration arrow as the story of every island.",
+      "intro": "Follow nine places from Saipan to the Marshall Islands and Kiribati. Pottery, dated buildings, voyaging accounts and ship records document different kinds of connections across the Pacific.",
       "sections": [
         {
-          "heading": "A regional name is not one people",
+          "heading": "Dated settlement at Unai Bapot",
           "paragraphs": [
             {
-              "text": "The Marianas, Palau, Yap, the central Caroline atolls, Pohnpei, Kosrae and the Marshall Islands present different settlement sequences and political histories. Languages, artifacts and genetic evidence do not collapse these into one founding population or one date. The atlas’s existing Bapot record, Palau evidence, Nan Madol phases and Leluh record should be opened separately. Even where communities are connected, the timing and nature of that relationship need evidence of their own. A later administrative border cannot safely be projected backward as a prehistoric cultural boundary.",
+              "text": "At Unai Bapot on Saipan, an updated study dates the oldest excavated occupation to about 1250–1130 BCE. Older results on marine shell had suggested an earlier date. The new analysis considers differences between dated materials and the conditions in which shells lived. This date applies to the sampled layers at Bapot.",
               "sources": [
-                "https://press-files.anu.edu.au/downloads/press/n2320/html/ch13.xhtml"
+                "https://doi.org/10.1002/arco.5108"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "High islands, limestone islands and atolls",
+          "heading": "From Palau to Ngulu and Yap",
           "paragraphs": [
             {
-              "text": "Island environments offered different combinations of garden land, timber, stone and marine resources. Palau’s volcanic Babeldaob and limestone Rock Islands show variation within a single archipelago. Atoll residents could sustain long-distance relationships without possessing the same raw materials as high-island communities. Pottery from Palau found at Ngulu is one archaeological trace of such movement. Its date constrains a midden context; it does not measure the frequency of visits or identify whether the vessel arrived in one exchange or several. Environmental contrasts help frame questions without mechanically determining what people did.",
+              "text": "Pottery recovered from middens on Ngulu resembles wares made in Palau and Yap. The excavator used its form and decoration to identify connections between islands. The dates apply to the archaeological context and the comparative pottery sequence.",
               "sources": [
+                "https://www.academia.edu/51334403/Reconnaissance_archaeological_research_on_Ngulu_Atoll_in_the_western_Caroline_Islands",
                 "https://micronesica.org/sites/default/files/supp02-18ed.pdf",
                 "https://whc.unesco.org/uploads/nominations/1386.pdf"
               ]
@@ -8950,16 +9002,16 @@
           "rows": []
         },
         {
-          "heading": "The Marshalls add another atoll history",
+          "heading": "Reef islets and food in the Marshall Islands",
           "paragraphs": [
             {
-              "text": "At Utrōk and Maloelap, dated islet formation can be compared with charcoal from cultural deposits. The existing atlas records keep the older geomorphic ages separate from the later human evidence: about 1850 and 1790 cal BP respectively. Land suitable for occupation must exist before a village can be built, but its formation is not itself a settlement event. This comparison makes changing island geography part of history without filling the intervening centuries with an assumed population.",
+              "text": "At Utrōk and Maloelap, samples from naturally formed islets are older than charcoal from cultural deposits. The earliest occupation evidence in those studies is dated to around 1,850 and 1,790 years before 1950 respectively.",
               "sources": [
                 "https://doi.org/10.1080/15564894.2011.616923"
               ]
             },
             {
-              "text": "Ebon adds a history of skilled harvesting. A study of four archaeological sites compared mollusc remains with the habitats available around the atoll and found locally adapted foraging over approximately two millennia. The sampled record did not show the expected depletion of those molluscs and nearshore intertidal habitats. This does not prove that every species or ecosystem was unaffected. It does show why atolls should be studied as places people understood and inhabited over long periods, rather than automatically characterized as impossible or uniformly degraded environments.",
+              "text": "At four sites on Ebon, researchers compared molluscs from food refuse with the habitats available around the atoll. The sampled species show local adaptation over about two millennia, with no clear evidence of widespread depletion in the assemblages studied.",
               "sources": [
                 "https://doi.org/10.1002/arco.5134"
               ]
@@ -8968,11 +9020,13 @@
           "rows": []
         },
         {
-          "heading": "Canoes carried relationships as well as cargo",
+          "heading": "Lamotrek and the routes of Carolinian navigators",
           "paragraphs": [
             {
-              "text": "The outer Caroline islands maintained specialist traditions of canoe construction and navigation. Knowledge was learned, practiced and passed between people; it cannot be represented as an automatic property of a coastline. The UNESCO account names living traditions, which provide context without supplying prehistoric start dates. Historical iron-seeking voyages to Guam and participation in Yap–Palau expeditions show voyagers pursuing particular purposes within larger networks. Stories of skill should also leave room for weather, danger, unequal obligations and the decisions of hosts at the destination.",
+              "text": "A 1787 chart records geographic knowledge shared by the navigator Luito of Lamotrek after he reached Guam. The voyage was part of a history of exchanges that included trades for iron. Today Carolinian canoe makers and navigators pass on knowledge of stars, swells and winds in communities across the outer islands of Yap State.",
               "sources": [
+                "https://habeleinstitute.org/wiki/Zotero_reference%3AH73TQDQT",
+                "https://ich.unesco.org/en/RL/carolinian-wayfinding-and-canoe-making-01735",
                 "https://ich.unesco.org/en/Decisions/16.com/8.a.4",
                 "https://doi.org/10.1007/BF03376723"
               ]
@@ -8981,11 +9035,13 @@
           "rows": []
         },
         {
-          "heading": "Compare monumental places without making them identical",
+          "heading": "Building at Nan Madol and Leluh",
           "paragraphs": [
             {
-              "text": "Nan Madol’s basalt and coral architecture, Leluh’s built landscape and Babeldaob’s earthworks all involved substantial labor, but their materials, chronology and institutions differ. The existing Nan Madol guide distinguishes building phases and individual dated contexts. Palau’s earthworks likewise cannot be assigned one construction event or exclusively military function. Comparison is useful when it sharpens questions about labor, food, authority and landscape change. It becomes misleading when one monument is treated as proof that every island society developed along the same political path.",
+              "text": "At Nan Madol on Pohnpei, dated coral points to more than one building phase, including the monumental tomb at Nandowas around 1180–1200 CE. At Leluh on Kosrae, dated coral places the building of two tombs around 1322 and 1388 CE. These dates belong to separate constructions. The detailed site guides show how particular walls, platforms and waterways fit together.",
               "sources": [
+                "https://doi.org/10.1093/pnasnexus/pgae399",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC4643814/",
                 "https://researchonline.jcu.edu.au/72787/1/ClarkandLitster2022TA54.pdf",
                 "https://whc.unesco.org/en/list/1503/"
               ]
@@ -8994,11 +9050,12 @@
           "rows": []
         },
         {
-          "heading": "Trade brought different kinds of outsiders",
+          "heading": "Quarries, rafts and trading ships",
           "paragraphs": [
             {
-              "text": "Nineteenth-century ships carried quarry workers, stone disks and commodities. Named examples distinguish those relationships from an abstract “European arrival”: Cheyne’s 1843 gift delivery, Vesta’s returning workers and Swan’s 1884 cargo each have their own documentary basis. Colonial administrations were another layer. Spanish officials and missionaries arrived to establish government on Yap in 1886; German rule followed, and Japanese forces seized the German-held islands in 1914. These dates describe changing outside power, not the disappearance of local leaders, households or knowledge.",
+              "text": "Yapese voyagers quarried limestone in Palau for rai, the large stone disks with their own histories of making, transport and ownership. The quarry study maps the route between the islands. In the nineteenth century, foreign ships also carried workers and disks. Ship records name particular voyages and cargos.",
               "sources": [
+                "https://micronesica.org/sites/default/files/20_fitzpatrick_227-242.pdf#page=2",
                 "https://repository.si.edu/bitstream/handle/10088/2422/SSHT-0023_Lo_res.pdf",
                 "https://www.micsem.org/pubs/articles/historical/forships/yap.htm",
                 "https://micsem.org/pubs/books/catholic/yap/index.htm"
@@ -9008,11 +9065,12 @@
           "rows": []
         },
         {
-          "heading": "By the early twentieth century, another network crossed the sea",
+          "heading": "Yap’s telegraph connections",
           "paragraphs": [
             {
-              "text": "Yap’s cable connections linked it with Menado, Guam and Shanghai by the 1905–1906 construction horizon. Messages then traveled through infrastructure whose ownership and operation mattered to rival states. This history adds another reason an island could become strategically important, alongside its harbor and trade. It also provides a chronological contrast with canoe routes: an engineering report can date a cable installation more narrowly than archaeology can usually date the beginning of a learned voyaging tradition. The atlas stops at 1934; it does not move later warfare, political transitions or continuing community life back to that cutoff.",
+              "text": "Reports from 1905–1906 trace submarine cables linking Yap with Guam, Menado and Shanghai. These new connections followed a different pattern from the older voyaging routes, linking island cable stations with distant ports under different administrations.",
               "sources": [
+                "https://www.usni.org/magazines/proceedings/1906/april/professional-notes",
                 "https://www.usni.org/magazines/proceedings/1906/april/professional-notes",
                 "https://blogs.mhs.ox.ac.uk/innovatingincombat/category/telegraph/index.html"
               ]
@@ -9021,10 +9079,10 @@
           "rows": []
         },
         {
-          "heading": "Gardens, workshops and trading towns across Kiribati",
+          "heading": "Gardens, workshops and ships in Kiribati",
           "paragraphs": [
             {
-              "text": "On Tarawa, people dug gardens down toward fresh groundwater to grow swamp taro. At Buota, charcoal and plant remains connect those gardens to a much older agricultural landscape. Far to the east, Manra’s fishhooks and basalt cores show fishing and toolmaking: the stone in the tested cores came from Tutuila in Samoa. Tabuaeran also has an imported adze made from Marquesan stone. Those objects establish connections, although they do not reveal every island visited along the way.",
+              "text": "On Tarawa, people dug pits toward groundwater to grow giant swamp taro. Excavations at Buota connect those gardens with older land use. Basalt from Tutuila was identified among cores at Manra, and a stone adze at Tabuaeran was traced to a Marquesan source. The materials establish links between island groups.",
               "sources": [
                 "https://repository.usp.ac.fj/id/eprint/8825/1/Frank-R.-Thomas%2810%29.pdf",
                 "https://hbs.bishopmuseum.org/pubs-online/pdf/ba11.pdf",
@@ -9032,15 +9090,10 @@
               ]
             },
             {
-              "text": "Later island histories include villages and chiefly courts, Christian missions, copra plantations and guano camps. Butaritari’s stores and port linked the Gilbert Islands with overseas shipping. From 1912 to 1929 the Alexa carried supplies and passengers from Australia and returned with copra. Its loss ended that vessel’s service, not the island’s trading history.",
+              "text": "In the early twentieth century, ships linked Butaritari with ports overseas. The Alexa brought people and supplies from Australia and returned with copra from 1912 to 1929. Earlier settlement histories remain unevenly known, especially the dates when people left parts of Manra and Orona.",
               "sources": [
                 "https://www-bib.hive.no/tekster/ekstern/stevenson/southseas/part3ch3.html",
-                "https://www.academia.edu/108476438/The_Alexa_Nexus_The_copra_industry_in_Butaritari_Kiribati_and_Australias_last_square_rigged_trading_vessel"
-              ]
-            },
-            {
-              "text": "The islands do not share one continuous settlement story. Kiritimati was reported uninhabited from 1905 to 1912 after the earlier estate failed, followed by renewed plantation occupation. For prehistoric Manra and Orona, the departure date remains unresolved. The map keeps a distinction between a documented gap and a period for which our evidence is still thin.",
-              "sources": [
+                "https://www.academia.edu/108476438/The_Alexa_Nexus_The_copra_industry_in_Butaritari_Kiribati_and_Australias_last_square_rigged_trading_vessel",
                 "https://repository.usp.ac.fj/id/eprint/8755/1/Thaman_and_Tye_Kiritimati_Flora_114-27-1891-1-10-20151125.pdf",
                 "https://hbs.bishopmuseum.org/pubs-online/pdf/ba11.pdf"
               ]
@@ -9434,6 +9487,34 @@
           "venue": "Gregg Press",
           "url": "https://georgehbalazs.com/wp-content/uploads/2024/08/Ward-1967-American-Activities-in-the-Central-Pacific-1790-1870.-Volume-4.pdf",
           "access": "Printed transcript of contemporary notices inspected."
+        },
+        {
+          "url": "https://doi.org/10.1002/arco.5108",
+          "title": "Fiona Petchey and colleagues — revised dates at Unai Bapot"
+        },
+        {
+          "url": "https://ich.unesco.org/en/RL/carolinian-wayfinding-and-canoe-making-01735",
+          "title": "UNESCO — Carolinian wayfinding and canoe making"
+        },
+        {
+          "url": "https://habeleinstitute.org/wiki/Zotero_reference%3AH73TQDQT",
+          "title": "Habele Institute — the 1787 chart made from Luito’s knowledge"
+        },
+        {
+          "url": "https://doi.org/10.1093/pnasnexus/pgae399",
+          "title": "New coral dates and building phases at Nan Madol"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4643814/",
+          "title": "Coral dates for the tombs of Leluh"
+        },
+        {
+          "url": "https://micronesica.org/sites/default/files/20_fitzpatrick_227-242.pdf#page=2",
+          "title": "Scott Fitzpatrick — Palau quarry research and locator map"
+        },
+        {
+          "url": "https://www.academia.edu/51334403/Reconnaissance_archaeological_research_on_Ngulu_Atoll_in_the_western_Caroline_Islands",
+          "title": "Michiko Intoh — pottery and interisland contacts at Ngulu"
         }
       ]
     },
@@ -15595,13 +15676,19 @@
     {
       "id": "fiji-tonga-samoa",
       "title": "Fiji, Tonga and Samoa after initial settlement",
-      "intro": "Dune deposits in Fiji, earthworks in Tonga and a monumental mound on Savai‘i show how island communities reshaped very different landscapes.",
+      "intro": "Five places show how island communities used dune landscapes, raised stone platforms, reshaped a lagoon shore and negotiated control of a port.",
       "sections": [
         {
-          "heading": "Changing use of the Sigatoka dunes",
+          "heading": "Settlement layers in the Sigatoka dunes",
           "paragraphs": [
             {
-              "text": "Looking across the dateline reveals several histories of island building and land use. On Viti Levu, the dunes at Sigatoka preserve more than one phase of activity. The later Navatu-phase deposits show how archaeological evidence extends beyond the first Lapita communities. The continuity of site names in a research report does not show that the same place was used in every intervening year.",
+              "text": "At Sigatoka, old soil surfaces separate lower Lapita deposits from a later Navatu phase, dated about 250–650 CE. Each soil surface formed while the dune was relatively stable. As new sand accumulated it buried traces of activity, leaving a record of different periods in the same dunes.",
+              "sources": [
+                "https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/3d01382e-5b7a-44d2-984f-f33ef89a98e2/content"
+              ]
+            },
+            {
+              "text": "The dunes also contain a cemetery used over a long period. Some graves were previously attributed to the Navatu phase from associated decorated pottery, but similar decoration occurs in older levels. Researchers used radiocarbon measurements to test the association.",
               "sources": [
                 "https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/3d01382e-5b7a-44d2-984f-f33ef89a98e2/content"
               ]
@@ -15610,40 +15697,52 @@
           "rows": []
         },
         {
-          "heading": "Mounds, paths, and new shores",
+          "heading": "Earth mounds on Tongatapu",
           "paragraphs": [
             {
-              "text": "On Tongatapu, flat-topped mounds, open places and roads developed at more than one locality. Work near Fua‘amotu adds a much earlier construction horizon than the better-known chiefly tombs. At Lapaha, reclamation pushed the shoreline outward around a later political center. On Savai‘i, the initial stage of Pulemelei mound provides another architectural history. Each record describes something people built on one island at one time and gives context for comparing similar shapes across the region.",
+              "text": "Near Fuaʻamotu, dated material from a flat-topped mound places construction in 360–480 CE in the authors’ model. Researchers also found traces of roads and an open space below it. Similar projects at Tokomololo and Hauloto date to around 1000 CE. Large gathering places took shape centuries before the chiefly tombs at Lapaha.",
               "sources": [
                 "https://link.springer.com/article/10.1007/s10816-024-09647-8",
+                "https://link.springer.com/article/10.1007/s10816-024-09647-8#Fig3"
+              ]
+            },
+            {
+              "text": "At Lapaha, fill brought land out into the shallow lagoon. Three samples place reclamation underway by 1310–1440 CE. The principal canoe wharf dates later, with a pooled estimate of 1490–1640 CE. The survey plan shows how the earthworks, tombs and waterfront fit together.",
+              "sources": [
                 "https://openresearch-repository.anu.edu.au/bitstream/1885/39600/2/01_Clark_Monumentality_and_the_2008.pdf",
-                "https://uu.diva-portal.org/smash/get/diva2%3A926766/FULLTEXT01.pdf"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115531/#fig02"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Levuka and sovereignty",
+          "heading": "Levuka and the Deed of Cession",
           "paragraphs": [
             {
-              "text": "At Levuka, the original Deed of Cession places a formal political action on Ovalau in 1874. The signing links an existing port to an imperial change in sovereignty and puts the political choices of Fijian chiefs within the mapped record. The map carries those changes alongside evidence of what communities built centuries earlier.",
+              "text": "The deed dated 10 October 1874 records the transfer of sovereignty to Britain by Cakobau and the other signatories. They acted from Levuka, a trading port on Ovalau. The World Heritage map shows the relationship between the port, the narrow shore and the signing site at Nasova.",
               "sources": [
-                "https://dlc.dlib.indiana.edu/dlcrest/api/core/bitstreams/9d2a5466-5647-40ce-b814-0c3c13a608a2/content"
+                "https://dlc.dlib.indiana.edu/dlcrest/api/core/bitstreams/9d2a5466-5647-40ce-b814-0c3c13a608a2/content",
+                "https://whc.unesco.org/en/list/1399/maps/"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Three different construction histories",
+          "heading": "Three building stages at Pulemelei",
           "paragraphs": [
             {
-              "text": "A calendar reference for construction may represent a single sample or a set of modelled estimates. The ranges for an early flat-topped Tongan mound, reclaimed land at Lapaha and the first phase of Pulemelei refer to different kinds of work. They reflect independent island chronologies even where people faced similar engineering tasks.",
+              "text": "At Letolo on Savaiʻi, the base of Pulemelei measures about 65 by 60 metres. Mapping distinguished three steps in construction, from the large lower platform to later work above it. Its builders used locally available volcanic stone.",
               "sources": [
-                "https://link.springer.com/article/10.1007/s10816-024-09647-8",
-                "https://openresearch-repository.anu.edu.au/bitstream/1885/39600/2/01_Clark_Monumentality_and_the_2008.pdf",
-                "https://uu.diva-portal.org/smash/get/diva2%3A926766/FULLTEXT01.pdf"
+                "https://www.sadil.ws/bitstream/handle/123456789/4598/Archaeology_in_Samoa_The_Pulemelei_Inves.pdf?sequence=1#page=44"
+              ]
+            },
+            {
+              "text": "The first major platform is generally placed around 1100–1300 CE. The excavators also found ovens, pavements and other mounds nearby. The measured sections show how the lower platform follows the slope and where later builders added to the monument.",
+              "sources": [
+                "https://uu.diva-portal.org/smash/get/diva2%3A926766/FULLTEXT01.pdf",
+                "https://www.sadil.ws/bitstream/handle/123456789/4598/Archaeology_in_Samoa_The_Pulemelei_Inves.pdf?sequence=1#page=44"
               ]
             }
           ],
@@ -15657,7 +15756,7 @@
               "name": "Sigatoka Sand Dunes, Viti Levu",
               "dates": "250–650 CE",
               "architecture": "The dunes on Viti Levu preserve a later Navatu-phase archaeological occupation layer above earlier Lapita deposits.",
-              "limits": "Approximate calibrated phase, converted using 1950 as the reference year.",
+              "limits": "Later Navatu-phase deposits, separated from the lower Lapita layers by buried soil horizons.",
               "sources": [
                 "https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/3d01382e-5b7a-44d2-984f-f33ef89a98e2/content"
               ]
@@ -15666,34 +15765,34 @@
               "name": "Fua‘amotu, Tongatapu",
               "dates": "360–480 CE",
               "architecture": "Radiocarbon results date early monumental construction near Fua‘amotu. The mound has nearby road traces and open space.",
-              "limits": "Bayesian highest-density interval for estimated mound construction.",
+              "limits": "Estimated construction interval at 90% probability in the published model.",
               "sources": [
                 "https://link.springer.com/article/10.1007/s10816-024-09647-8"
               ]
             },
             {
               "name": "Pulemelei (Letolo, Savai‘i)",
-              "dates": "1,100–1,300 CE",
+              "dates": "c. 1100–1300 CE",
               "architecture": "Archaeological study at Letolo dates the first large platform phase of Pulemelei mound to the first centuries of the second millennium.",
-              "limits": "Approximate initial phase, distinct from later additions.",
+              "limits": "Estimated start of the main platform. Later additions changed its shape.",
               "sources": [
                 "https://uu.diva-portal.org/smash/get/diva2%3A926766/FULLTEXT01.pdf"
               ]
             },
             {
               "name": "Lapaha, Tongatapu",
-              "dates": "1,310–1,440 CE",
+              "dates": "1310–1440 CE",
               "architecture": "Radiocarbon results place reclamation along the lagoon as the Lapaha chiefly precinct developed.",
-              "limits": "Dated reclamation evidence, separate from tomb construction and settlement founding.",
+              "limits": "Dates of lagoon reclamation. The later canoe wharf has a separate pooled date of 1490–1640 CE.",
               "sources": [
                 "https://openresearch-repository.anu.edu.au/bitstream/1885/39600/2/01_Clark_Monumentality_and_the_2008.pdf"
               ]
             },
             {
               "name": "Levuka (Ovalau)",
-              "dates": "1,874 CE",
+              "dates": "10 October 1874",
               "architecture": "Fijian chiefs including Cakobau and British representatives signed the Deed of Cession at Levuka. The original document records the formal transfer of sovereignty claimed by its signatories.",
-              "limits": "Documented day and town on the deed.",
+              "limits": "Date on the final deed executed at Levuka.",
               "sources": [
                 "https://dlc.dlib.indiana.edu/dlcrest/api/core/bitstreams/9d2a5466-5647-40ce-b814-0c3c13a608a2/content"
               ]
@@ -15721,6 +15820,22 @@
         {
           "url": "https://dlc.dlib.indiana.edu/dlcrest/api/core/bitstreams/9d2a5466-5647-40ce-b814-0c3c13a608a2/content",
           "title": "Cakobau and other Fijian chiefs; Hercules Robinson — Deed of Cession of Fiji to Great Britain"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s10816-024-09647-8#Fig3",
+          "title": "Tongatapu’s mound dates and terrain — figure 3"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115531/#fig02",
+          "title": "Lapaha survey plan — figure 2"
+        },
+        {
+          "url": "https://www.sadil.ws/bitstream/handle/123456789/4598/Archaeology_in_Samoa_The_Pulemelei_Inves.pdf?sequence=1#page=44",
+          "title": "Excavation report with Pulemelei’s measured plan and sections"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/1399/maps/",
+          "title": "World Heritage maps of Levuka and Nasova"
         }
       ]
     },

@@ -383,7 +383,7 @@
       "title": "Kuk",
       "href": "sites/kuk.html",
       "region": "Papua New Guinea · upper Wahgi Valley",
-      "description": "Kuk preserves separate episodes of cultivation and water management in the New Guinea highlands. It is an agricultural landscape with changing practices, not a single town founded once and occupied unchanged for ten thousand years.",
+      "description": "Planting mounds, drainage ditches and later Kawelka gardening in a highland wetland in Papua New Guinea.",
       "recordIds": [
         "early-kuk-phase1",
         "early-kuk-phase4",
@@ -2655,7 +2655,7 @@
         "graveyard-scilly",
         "graveyard-western-australia"
       ],
-      "mapAspectRatio": 1.0
+      "mapAspectRatio": 1
     },
     {
       "id": "graveyard-pacific-northwest",
@@ -2684,7 +2684,7 @@
         "graveyard-scilly",
         "graveyard-western-australia"
       ],
-      "mapAspectRatio": 1.0
+      "mapAspectRatio": 1
     },
     {
       "id": "graveyard-sable-island",
@@ -2809,7 +2809,7 @@
         "graveyard-scilly",
         "graveyard-western-australia"
       ],
-      "mapAspectRatio": 1.0
+      "mapAspectRatio": 1
     },
     {
       "id": "graveyard-scilly",
@@ -2861,7 +2861,7 @@
         "graveyard-great-lakes",
         "graveyard-scilly"
       ],
-      "mapAspectRatio": 1.0
+      "mapAspectRatio": 1
     }
   ]
 }

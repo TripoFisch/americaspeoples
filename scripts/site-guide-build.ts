@@ -209,7 +209,7 @@ export async function buildSiteGuides():Promise<void> {
     const priorityLinks=[
       ...(chacoRoads?[{id:'roads',label:'Chacoan roads'}]:[]),
       ...(incaRoads?[{id:'roads',label:'Qhapaq Ñan map'}]:[]),
-      ...(chronologyOpening?[guide.id==='maya-culture'?{id:'maya-chronology',label:'Maya chronology'}:{id:'mound-chronology',label:'Mound center timeline'}]:[]),
+      ...(chronologyOpening?[guide.id==='kuk'?{id:'kuk-chronology',label:'Kuk cultivation phases'}:guide.id==='maya-culture'?{id:'maya-chronology',label:'Maya chronology'}:{id:'mound-chronology',label:'Mound center timeline'}]:[]),
       ...(opening?[{id:'place-map',label:'Place map'}]:leadMap?[{id:`site-overview-${leadMap.id}-heading`,label:chacoRoads?'Canyon terrain':'Terrain map'}]:[]),
       ...(villagePlans?[{id:'village-plans',label:'Village plans'}]:[]),
       {id:'architecture',label:geographyLabel},

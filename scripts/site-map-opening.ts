@@ -301,6 +301,77 @@ const openings: Partial<Record<string,Opening>> = {
       {label:'The Kīngitanga’s regional map',href:'https://nzhistory.govt.nz/media/interactive/king-movement-map'},
     ],
   },
+  'budj-bim': {
+    title: 'From the volcano to the eel wetlands',
+    terrainAlt: 'Terrain map of the Budj Bim volcano and wetland landscape north of Portland Bay, in southwest Victoria',
+    mapId: 'budj-bim-area',
+    verticalCrop: [0,0.67],
+    horizontalCrop: [0.08,0.81],
+    caption: 'The numbered links follow the lava flow from Budj Bim and the wetlands of Tae Rak to the public reference points for Kurtonitj and Tyrendarra.',
+    groups: [
+      {heading:'Northern landscape',tone:'green',places:[
+        {id:'budj-bim-crater',name:'Budj Bim · volcano and crater',coordinates:[141.923,-38.06],section:0,row:null,offset:[16,0]},
+        {id:'tae-rak',name:'Tae Rak · the dated channel at Muldoons',record:'d19-budj-f10-minimum',section:1,row:null,offset:[-12,6]},
+      ]},
+      {heading:'Central and southern wetlands',tone:'blue',places:[
+        {id:'kurtonitj',name:'Kurtonitj · channels and house sites',coordinates:[141.78444,-38.13416],section:2,row:null,offset:[10,-8]},
+        {id:'tyrendarra',name:'Tyrendarra · wetland management',coordinates:[141.75639,-38.18999],section:2,row:null,offset:[-10,5]},
+      ]},
+    ],
+    links: [
+      {label:'World Heritage map · lava flow, wetlands and boundaries',href:'https://whc.unesco.org/document/175632'},
+      {label:'National Museum photographs of the channel, pond and trap',href:'https://digital-classroom.nma.gov.au/defining-moments/budj-bim-cultural-landscape-given-world-heritage-status'},
+      {label:'Lake Condah Mission',href:'#section-3'},
+    ],
+  },
+  'fiji-tonga-samoa': {
+    title: 'Five places across the date line',
+    terrainAlt: 'Regional relief map with Viti Levu and Ovalau to the west, Savaiʻi to the northeast and Tongatapu to the southeast',
+    caption: 'Choose a marker to compare settlement layers at Sigatoka, landscape construction on Tongatapu and Savaiʻi, or the deed signed at Levuka.',
+    groups: [
+      {heading:'Fiji',tone:'green',places:[
+        {id:'sigatoka',name:'Sigatoka · buried settlement layers',record:'cov15-fiji-tonga-samoa-sigatoka-navatu',section:0,row:null},
+        {id:'levuka',name:'Levuka · the Deed of Cession',record:'cov15-fiji-tonga-samoa-levuka-cession',section:2,row:null},
+      ]},
+      {heading:'Tonga and Sāmoa',tone:'blue',places:[
+        {id:'fuaamotu',name:'Fuaʻamotu · early mound',record:'cov15-fiji-tonga-samoa-fuaamotu-mound',section:1,row:null,offset:[18,18]},
+        {id:'lapaha',name:'Lapaha · reclamation and the wharf',record:'cov15-fiji-tonga-samoa-lapaha-wharf',section:1,row:null,offset:[-17,-14]},
+        {id:'pulemelei',name:'Pulemelei · raised stone platforms',record:'cov15-fiji-tonga-samoa-pulemelei-mound',section:3,row:null},
+      ]},
+    ],
+    links: [
+      {label:'Lapaha survey plan',href:'https://pmc.ncbi.nlm.nih.gov/articles/PMC4115531/#fig02'},
+      {label:'Pulemelei plan and measured sections',href:'https://www.sadil.ws/bitstream/handle/123456789/4598/Archaeology_in_Samoa_The_Pulemelei_Inves.pdf?sequence=1#page=44'},
+      {label:'Earlier Lapita settlements',href:'world-west-polynesia-tonga-fiji-samoa.html#area-map'},
+    ],
+  },
+  'micronesian-island-networks': {
+    title: 'Across the Marianas, Carolines and central Pacific',
+    terrainAlt: 'Island and atoll map spanning from Palau and Saipan in the west to Kiribati and the Marshall Islands in the east',
+    caption: 'Select a place to read the relevant evidence. The map shows pottery finds, settlement layers, buildings and historic connections at different dates.',
+    groups: [
+      {heading:'Western islands and voyaging',tone:'green',places:[
+        {id:'bapot',name:'Unai Bapot · dating early Saipan',coordinates:[145.75,15.17],section:0,row:null},
+        {id:'ngulu',name:'Ngulu · pottery from other islands',record:'ym-ngulu-palau-pottery',section:1,row:null,offset:[-12,-14]},
+        {id:'lamotrek',name:'Lamotrek · canoe navigation',record:'ym-lamotrek-guam-1787',section:3,row:null,offset:[9,-10]},
+      ]},
+      {heading:'Building and atoll settlement',tone:'blue',places:[
+        {id:'nan-madol',name:'Nan Madol · Pohnpei’s built islets',coordinates:[158.32,6.84],section:4,row:null,offset:[-14,-12]},
+        {id:'leluh',name:'Leluh · Kosrae’s dated tombs',coordinates:[163.02,5.33],section:4,row:null,offset:[12,14]},
+        {id:'utrok',name:'Utrōk · early occupation in the Marshalls',record:'r6-utrok-onset',section:2,row:null,offset:[17,-9]},
+        {id:'ebon',name:'Ebon · changes in coastal food gathering',coordinates:[168.72,4.62],section:2,row:null,offset:[-12,10]},
+      ]},
+      {heading:'Kiribati',tone:'rust',places:[
+        {id:'buota',name:'Buota · giant swamp taro',coordinates:[173.1273,1.3952],section:7,row:null,offset:[-16,-10]},
+        {id:'manra',name:'Manra · basalt brought from Tutuila',coordinates:[-171.25,-4.45],section:7,row:null,offset:[18,3]},
+      ]},
+    ],
+    links: [
+      {label:'Historic navigation chart of 1787',href:'https://habeleinstitute.org/wiki/Zotero_reference%3AH73TQDQT'},
+      {label:'Nan Madol guide and island plans',href:'nan-madol.html'},
+      {label:'Palau to Yap quarry map',href:'https://micronesica.org/sites/default/files/20_fitzpatrick_227-242.pdf#page=2'},
+    ],
+  },
   'maya-centers': {
     title: 'Four Maya cities from Yucatán to Copán',
     terrainAlt: 'Relief map from the Gulf of Mexico and northern Yucatán to the highlands and Copán Valley',
