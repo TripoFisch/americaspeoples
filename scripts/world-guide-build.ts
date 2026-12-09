@@ -194,6 +194,7 @@ const featureMediaIds:Partial<Record<string,string>>={
  'world-shungura':'omo-79-stratigraphy',
  'world-indian-ocean-monsoon':'maury-monsoon-chart',
  'world-lucy':'lucy-skeleton-cast-paris',
+ 'world-bantu-dispersal':'bantu-four-route-hypotheses',
  'world-roman-cities':'pont-du-gard-aqueduct',
  'world-roman-transformations':'theodosian-walls-constantinople',
 };
@@ -228,6 +229,11 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
     {href:'#reading-0',label:'Hill Complex',x:42,y:46},
     {href:'#reading-1',label:'Great Enclosure',x:46,y:64},
     {href:'#reading-2',label:'Valley Enclosures',x:55,y:55},
+  ]:guide.id==='world-bantu-dispersal'?[
+    {href:'#reading-0',label:'A. Northern route',x:38,y:35},
+    {href:'#reading-1',label:'B. Sangha crossing',x:87,y:35},
+    {href:'#reading-2',label:'C. Atlantic coastal route',x:38,y:85},
+    {href:'#reading-3',label:'D. Early forest crossing',x:87,y:85},
   ]:guide.id==='world-lucy'?[
     {href:'#reading-0',label:'Lower jaw and discovery',x:52,y:19},
     {href:'#reading-1',label:'Pelvis and walking',x:72,y:53},

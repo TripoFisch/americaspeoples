@@ -696,9 +696,9 @@
       ],
       "category": "subjects",
       "title": "The Bantu Expansion Across Sub-Saharan Africa",
-      "description": "How farming, yam and oil-palm arboriculture, pottery, ironworking, and over 500 related languages transformed half a continent over 3,500 years.",
-      "intro": "Beginning along the Nigeria–Cameroon borderland around 4,000–3,000 years ago, Bantu-speaking communities carried pottery, yams, pearl millet, and later iron metallurgy across tropical rainforest rivers and savanna corridors to the Cape of Good Hope.",
-      "scope": "Synthesizes dated radiocarbon ceramic horizons, rainforest paleoecology, lexical phylogeography, and sub-Saharan ancient genomes.",
+      "description": "Compare four proposed routes across Central Africa, then follow the evidence from Shum Laka burials, Congo Basin pottery and later farming settlements.",
+      "intro": "Hundreds of related languages trace part of their history to the Nigeria–Cameroon borderlands. Their spread took many generations. Compare the proposed first routes, then see where pottery, food remains and ancient DNA reveal local histories.",
+      "scope": "The opening figure compares language models. The terrain map locates archaeological evidence and explicitly labels regional pins.",
       "map": {
         "bounds": [
           -4,
@@ -706,91 +706,164 @@
           46,
           14
         ],
-        "scope": "Corridors linking Shum Laka and Yaoundé through Gabon and the Congo Basin to Urewe (Great Lakes), Kwale, and Mapungubwe.",
+        "scope": "Burials, pottery and settlement between the Cameroon Grassfields and the Limpopo valley. Regional pins are marked in their labels.",
         "points": [
           {
             "id": "g-ban-shum-laka",
             "label": "Shum Laka, Cameroon",
             "coordinates": [
-              10.07,
+              10.08,
               5.86
             ],
-            "date": "2000 BCE–1 CE",
-            "description": "Grassfields shelter illuminating deep West–Central forager-to-farmer proximity in aDNA.",
+            "date": "About 8,000 and 3,000 years ago",
+            "description": "Four children from two burial phases preserve ancestry closely related to that of present-day western Central African rainforest foragers.",
             "sources": [
               "https://doi.org/10.1038/s41586-020-1929-1"
             ]
           },
           {
             "id": "g-ban-lope",
-            "label": "Lopé & Ogooué, Gabon",
+            "label": "Lopé and the middle Ogooué, Gabon",
             "coordinates": [
               11.59,
               -0.18
             ],
-            "date": "500 BCE–600 CE",
-            "description": "Savanna–forest ironworking villages and post-400 CE regional settlement shifts.",
+            "date": "First millennium BCE onward",
+            "description": "Pottery and early ironworking occur at sites in this forest–savanna mosaic, including Otoumbi and Lopé.",
             "sources": [
-              "https://doi.org/10.1126/sciadv.abd8352",
-              "https://doi.org/10.1073/pnas.2112853119"
+              "https://whc.unesco.org/document/9006"
             ]
           },
           {
             "id": "g-ban-imbonga",
-            "label": "Imbonga / Middle Congo",
+            "label": "Middle Congo Imbonga horizon (region)",
             "coordinates": [
               18.25,
               0.05
             ],
-            "date": "400 BCE–500 CE",
-            "description": "River-levee potters and iron smiths navigating Congo–Sangha tributaries.",
+            "date": "About 400–100 BCE",
+            "description": "Imbonga pottery spread over much of the Inner Congo Basin in one of the earliest dated ceramic phases there. Iyonda-Centre preserves both pottery and plant remains.",
             "sources": [
               "https://doi.org/10.1126/sciadv.abd8352",
-              "https://doi.org/10.1073/pnas.2112853119"
+              "https://doi.org/10.1007/s00334-021-00865-8"
+            ]
+          },
+          {
+            "id": "g-ban-sangha",
+            "label": "Middle Sangha (region)",
+            "coordinates": [
+              16.65,
+              1.65
+            ],
+            "date": "Around the BCE–CE transition",
+            "description": "The Pikunda–Munda ceramic group helps date occupation along the Sangha. Excavated sites do not show that this corridor was the unique early crossing.",
+            "sources": [
+              "https://doi.org/10.1007/s10437-024-09576-7"
             ]
           },
           {
             "id": "g-ban-urewe",
-            "label": "Urewe, Lake Victoria",
+            "label": "Western Lake Victoria (regional comparison)",
             "coordinates": [
               31.82,
               -1.35
             ],
-            "date": "500 BCE–500 CE",
-            "description": "Tall brick iron-smelting furnaces and dimple-based agrarian vessels.",
+            "date": "Mid-first millennium BCE onward",
+            "description": "Urewe-style pottery occurs across the Great Lakes, often alongside some of the earliest local evidence of ironworking.",
             "sources": [
-              "https://doi.org/10.1038/s41586-023-06770-6",
-              "https://doi.org/10.1093/acrefore/9780190277734.013.191"
+              "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F9F92F9C6A16A9633E75508E836C9C46/S0021853722000780a.pdf/moving-histories-bantu-language-expansions-eclectic-economies-and-mobilities.pdf"
             ]
           },
           {
             "id": "g-ban-kwale",
-            "label": "Kwale & Limpopo Stream",
+            "label": "Kwale, coastal Kenya",
             "coordinates": [
               39.46,
               -4.18
             ],
-            "date": "100–1200 CE",
-            "description": "Eastern coastal and southern dispersal reaching Mapungubwe.",
+            "date": "First millennium CE",
+            "description": "Kwale is the namesake of an early ceramic tradition on the coast. Individual sites have their own occupational dates and histories.",
             "sources": [
-              "https://doi.org/10.1038/s41586-023-06770-6"
+              "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F9F92F9C6A16A9633E75508E836C9C46/S0021853722000780a.pdf/moving-histories-bantu-language-expansions-eclectic-economies-and-mobilities.pdf"
+            ]
+          },
+          {
+            "id": "g-ban-mapungubwe",
+            "label": "Mapungubwe, Limpopo valley",
+            "coordinates": [
+              29.39,
+              -22.21
+            ],
+            "date": "About 900–1300 CE",
+            "description": "Settlements including K2 and Mapungubwe developed into a major inland center tied to Indian Ocean trade, millennia after the earliest expansion.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1099/"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Through the forest or around the margin?",
+          "heading": "A. An early split north of the forest",
           "paragraphs": [
             {
-              "text": "Bayesian linguistic phylogeography and Sangha-Congo levee excavations increasingly favor an early crossing through naturally fractured seasonal forest corridors opened by mid-to-late Holocene drying after ~2,500–2,000 BP, rather than an exclusively northern savanna detour.",
+              "text": "In this model the eastern and western branches split near the homeland. The eastern branch follows the savanna north of the forest toward the Great Lakes. The model explains a broad east–west division, but the family tree reconstructed by Koile and colleagues places the eastern branch inside the earlier western diversification.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.2112853119"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "B. A later crossing through the Sangha",
+          "paragraphs": [
+            {
+              "text": "Grollemund and colleagues found that their reconstructed expansion favored savanna environments and that moves into rainforest were slower. A proposed route uses an opening in the forest near the Sangha around 2,500 years ago. The excavated pottery sequence does document settlement along the Sangha, but it has yet to establish a unique early corridor.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.1503793112",
+                "https://doi.org/10.1007/s10437-024-09576-7"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "C. A western route along the Atlantic",
+          "paragraphs": [
+            {
+              "text": "A coastal route would take communities south through the Atlantic lowlands and around the densest rainforest. Archaeology documents early ironworking in the Ogooué valley. Those finds date activity in Gabon, while the model still needs independent evidence tying those settlements to the early language split.",
               "sources": [
                 "https://doi.org/10.1073/pnas.2112853119",
-                "https://doi.org/10.1093/acrefore/9780190277734.013.191"
+                "https://whc.unesco.org/document/9006"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "D. An earlier crossing through the interior",
+          "paragraphs": [
+            {
+              "text": "The 2022 language model favors a crossing through the forest interior about 4,400 years ago, with a modeled interval of roughly 4,000–5,000 years ago. Rivers and more open woodland offer plausible passages. The result comes from comparing vocabularies and testing geographic models. The dated pottery record describes later occupation in much of the basin.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.2112853119",
+                "https://doi.org/10.1126/sciadv.abd8352",
+                "https://doi.org/10.1007/s10437-024-09576-7"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What pottery and food remains can date",
+          "paragraphs": [
+            {
+              "text": "Imbonga-style pots appear widely in the Inner Congo Basin by about 400–100 BCE. At Iyonda-Centre, plant remains show how people used forest resources. Evidence for early plantain cultivation is scattered. East of the basin, Urewe pottery often accompanied ironworking in the Great Lakes region. Across these sites, foods and crafts changed at different rates.",
+              "sources": [
+                "https://doi.org/10.1126/sciadv.abd8352",
+                "https://doi.org/10.1007/s00334-021-00865-8",
+                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F9F92F9C6A16A9633E75508E836C9C46/S0021853722000780a.pdf/moving-histories-bantu-language-expansions-eclectic-economies-and-mobilities.pdf"
               ]
             },
             {
-              "text": "New summed radiocarbon syntheses reveal a marked Central African rainforest settlement contraction around 400–600 CE before later Late Iron Age town resurgence.",
+              "text": "The synthesis of radiocarbon dates and ceramics identifies a sharp decline in documented rainforest activity from around 400 CE, followed centuries later by a resurgence. Its authors read the pattern as a regional population decline. The precise scale is harder to establish from surviving dates and sites.",
               "sources": [
                 "https://doi.org/10.1126/sciadv.abd8352"
               ]
@@ -798,25 +871,20 @@
           ]
         },
         {
-          "heading": "Encounter, admixture, and mosaic innovation",
+          "heading": "Migration, ancestry and local histories",
           "paragraphs": [
             {
-              "text": "Ancient and modern genomes confirm that dispersing Bantu groups did not march across an empty landscape: deep Central African hunter-gatherers (as seen directly in Shum Laka genomes), Cushitic-Nilotic eastern herders, and Southern African Khoekhoe–San groups repeatedly exchanged genes, cattle terms, and click consonants.",
+              "text": "The four Shum Laka children lived close to the proposed language homeland, but their ancestry differed substantially from that of most present-day Bantu speakers. A wider study found evidence for migration and gene flow with communities in the regions where Bantu languages spread. Genomes and objects illuminate different parts of that history. The language of an individual burial remains unknown without independent evidence.",
               "sources": [
                 "https://doi.org/10.1038/s41586-020-1929-1",
                 "https://doi.org/10.1038/s41586-023-06770-6"
               ]
-            }
-          ]
-        },
-        {
-          "heading": "Cattle, iron furnaces, and plateau chiefdoms in East & Southern Africa",
-          "paragraphs": [
+            },
             {
-              "text": "Moving from Great Lakes Urewe brick-tuyere iron furnaces southward down Coastal Kwale and interior highlands, agro-pastoral communities integrated Bantu crop systems with Nilotic/Cushitic and Khoe-San herding terminologies, laying the foundation for later stone-walled plateau kingdoms from Toutswemogala to Mapungubwe and Great Zimbabwe.",
+              "text": "Over much longer timescales, new farming, herding and trading economies developed locally. The Limpopo settlements that culminated at Mapungubwe belong to one of those later histories.",
               "sources": [
-                "https://doi.org/10.1038/s41586-023-06770-6",
-                "https://doi.org/10.1093/acrefore/9780190277734.013.191"
+                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F9F92F9C6A16A9633E75508E836C9C46/S0021853722000780a.pdf/moving-histories-bantu-language-expansions-eclectic-economies-and-mobilities.pdf",
+                "https://whc.unesco.org/en/list/1099/"
               ]
             }
           ]
@@ -842,6 +910,30 @@
         {
           "title": "The Bantu Expansion (Oxford Research Encyclopedia)",
           "url": "https://doi.org/10.1093/acrefore/9780190277734.013.191"
+        },
+        {
+          "title": "Grollemund et al. (2015) · Habitat and dispersal models",
+          "url": "https://doi.org/10.1073/pnas.1503793112"
+        },
+        {
+          "title": "Seidensticker (2024) · Sangha and Ubangi pottery sequences",
+          "url": "https://doi.org/10.1007/s10437-024-09576-7"
+        },
+        {
+          "title": "Neumann et al. (2022) · Plant remains at Iyonda",
+          "url": "https://doi.org/10.1007/s00334-021-00865-8"
+        },
+        {
+          "title": "Moving histories · Bantu language expansions and local economies",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F9F92F9C6A16A9633E75508E836C9C46/S0021853722000780a.pdf/moving-histories-bantu-language-expansions-eclectic-economies-and-mobilities.pdf"
+        },
+        {
+          "title": "UNESCO · Lopé–Okanda archaeological landscape",
+          "url": "https://whc.unesco.org/document/9006"
+        },
+        {
+          "title": "UNESCO · Mapungubwe Cultural Landscape",
+          "url": "https://whc.unesco.org/en/list/1099/"
         }
       ],
       "relatedGuideIds": [

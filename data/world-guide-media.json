@@ -4210,6 +4210,24 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Lucy_blackbg.jpg",
       "license": "CC BY 2.5",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"
+    },
+    {
+      "id": "bantu-four-route-hypotheses",
+      "guideIds": [
+        "world-bantu-dispersal"
+      ],
+      "file": "bantu-four-route-hypotheses.jpg",
+      "width": 688,
+      "height": 680,
+      "sha256": "b2ff6ae8f1f7948cbd9a0f2bf54647188ac262523258101fc5b816accce9f4f5",
+      "title": "Four hypotheses for the early Bantu expansion",
+      "alt": "Four maps compare a split north of the rainforest, a crossing along the Sangha, an Atlantic coastal route and an early crossing through the forest interior.",
+      "caption": "Figure 1 from Koile and colleagues (2022). Arrows show hypotheses. The star marks the proposed homeland, and E and W mark the eastern and western language branches.",
+      "credit": "Ezequiel Koile, Simon J. Greenhill, Damián E. Blasi, Remco Bouckaert and Russell D. Gray",
+      "sourceUrl": "https://doi.org/10.1073/pnas.2112853119",
+      "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/725a/9372543/c019fdca936d/pnas.2112853119fig01.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }
