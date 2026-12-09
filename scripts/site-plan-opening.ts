@@ -1,6 +1,25 @@
 import {guideImagePath,htmlEscape as esc,safeSourceURL,type GuideMedia} from './guide-enrichment';
 
 const plans = {
+  'nan-madol': {
+    mediaId:'nan-madol-islet-plan',
+    title:'Islets, seawalls and royal tombs',
+    places:[
+      {label:'Pahnkedira · chiefly residence',x:23,y:47,href:'#section-2'},
+      {label:'Pahnwi · southern seawall',x:9.7,y:80.8,href:'#section-1'},
+      {label:'Peinkitel · chiefly and ceremonial use',x:44,y:31,href:'#section-2'},
+      {label:'Dau · dated excavated layers',x:74.1,y:53.6,href:'#section-2'},
+      {label:'Kohnderek · charcoal samples',x:80.0,y:42.0,href:'#section-2'},
+      {label:'Nandowas · enclosure and vault',x:78.7,y:61.8,href:'#section-0'},
+    ],
+    links:[
+      {label:'Enlarge the research plan',href:'guide-media/nan-madol-islet-plan.jpg'},
+      {label:'World Heritage maps',href:'https://whc.unesco.org/en/list/1503/maps/'},
+      {label:'Aerial photograph and outer wall',href:'#historical-narrative'},
+      {label:'Pohnpei’s history and continuing authority',href:'#section-3'},
+    ],
+  },
+
   wari: {
     mediaId: 'wari-moquegua-map',
     title: 'Wari places in the Moquegua Valley',

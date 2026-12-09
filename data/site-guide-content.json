@@ -3286,94 +3286,96 @@
     {
       "id": "pacific-complexes",
       "title": "Pacific monumental places: four distinct island histories",
-      "intro": "This collection compares monuments across a vast ocean without treating them as one culture. Pohnpei, Tonga, Rapa Nui, and Hawaiʻi have distinct languages, political histories, ceremonial traditions, and relationships with their ancestral places.",
+      "intro": "Basalt islets, royal tombs, ancestral statues and a temple commissioned by Kamehameha each tell a different island history. Start with the map, then follow the local plans and photographs to see what was built and how its age was established.",
       "sections": [
         {
-          "heading": "Nan Madol and Pohnpei",
+          "heading": "Pohnpei · building islets at Nan Madol",
           "paragraphs": [
             {
-              "text": "Nan Madol combined chiefly residences, ceremonial places, and mortuary structures within Pohnpei's political history. UNESCO relates it to the Saudeleur era and continuing Nahnmwarki institutions, rather than a vanished people. Pohnpeian is a living language associated with the island; this contemporary linguistic connection is not a decoded record of every ancient resident's speech. Architecture and oral traditions provide complementary kinds of historical evidence.",
+              "text": "Builders stacked basalt walls, filled enclosures with coral and left channels between artificial islets. Chiefs of the Saudeleur era used the complex for residences, ceremonies and burials. Pohnpeian customary authority and traditions continue to shape how these places are understood and cared for.",
               "sources": [
                 "https://whc.unesco.org/en/list/1503/",
-                "https://lingweb.eva.mpg.de/channumerals/Pohnpeian.htm"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/"
               ]
             }
           ],
           "rows": [
             {
               "name": "Nan Madol, Pohnpei",
-              "dates": "UNESCO broadly dates the surviving stone palaces, temples, tombs, and residential domains to about 1200–1500 CE.",
-              "architecture": "More than one hundred constructed islets, basalt walls, coral fill, and waterways form a monumental complex off southeastern Pohnpei.",
-              "limits": "Islet counts are not house or population totals. Separate individual construction dates from the broad Saudeleur-era range; customary ownership and spiritual significance continue.",
+              "dates": "At Nandowas, dated corals place the enclosure at 1172–1186 CE and the fill at 1197–1209 CE. Other islets have their own building histories.",
+              "architecture": "More than 100 constructed islets stand off southeastern Pohnpei. Basalt walls enclose coral fill, while channels divide the islets.",
+              "limits": "The dated corals come from particular parts of Nandowas. UNESCO gives an approximate 1200–1500 CE range for the surviving complex.",
               "sources": [
-                "https://whc.unesco.org/en/list/1503/"
+                "https://whc.unesco.org/en/list/1503/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/"
               ]
             }
           ]
         },
         {
-          "heading": "Tonga: capitals, tombs, and continuing chiefly histories",
+          "heading": "Tongatapu · the gateway at Heketā and tombs at Lapaha",
           "paragraphs": [
             {
-              "text": "Heketā and Lapaha belong to the history of Tuʻi Tonga authority. Tonga's national submission associates royal tombs and ongoing burial traditions with both spiritual and political power. Tongan is a distinct living language; neither its relationship to other Polynesian languages nor similar stonework makes these monuments part of a single Pacific state. Genealogical traditions, recorded histories, and archaeological dates should be identified separately.",
+              "text": "At Heketā, two upright slabs of coral limestone carry a third slab to form Haʻamonga ʻa Maui. Tongan traditions connect it to the ruler Tuʻitātui. At Lapaha, stepped tombs stand beside a former anchorage in a landscape of continuing royal burial traditions.",
               "sources": [
                 "https://whc.unesco.org/en/tentativelists/5167/",
-                "https://www.educationcounts.govt.nz/data-services/code-sets-and-classifications/language_codes"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115531/"
               ]
             }
           ],
           "rows": [
             {
               "name": "Heketā and Lapaha, Tongatapu",
-              "dates": "The trilithon is traditionally attributed to Tuʻitātui around 1200; royal tomb development at Lapaha has a longer, varied history.",
-              "architecture": "Haʻamonga ʻa Maui uses two upright coral-limestone slabs and a lintel. Lapaha's langi are stepped earthen funerary platforms faced with stone.",
-              "limits": "These places are on Tonga's UNESCO Tentative List. The submission explicitly questions the origins of later sundial claims; oral attributions are not precise laboratory dates.",
+              "dates": "Tradition attributes the Heketā gateway to about 1200 CE. U-series dating puts one episode of harbour reclamation at Lapaha in 1310–1440 CE and wharf construction in 1490–1640 CE.",
+              "architecture": "The stone gateway stands at Heketā. At Lapaha, large stone slabs face stepped funerary platforms called langi.",
+              "limits": "The measured coral dates concern specific harbour works. The gateway’s exact construction date and original purpose remain open.",
               "sources": [
-                "https://whc.unesco.org/en/tentativelists/5167/"
+                "https://whc.unesco.org/en/tentativelists/5167/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115531/"
               ]
             }
           ]
         },
         {
-          "heading": "Rapa Nui: ancestors, platforms, and later ceremonial changes",
+          "heading": "Rapa Nui · from the quarry to ancestral platforms",
           "paragraphs": [
             {
-              "text": "Moai represented ancestors within Rapa Nui's own ceremonial landscape. Ahu platforms, quarries, rock art, houses, and the later Orongo ceremonial village record varied activities and changing practices. Rapa Nui is also a living Polynesian language supported by contemporary revitalization programmes. Political and ritual transformation and the severe effects of colonial intrusion should remain distinct from unsupported claims that monument building ended in one simple ecological collapse.",
+              "text": "Rano Raraku preserves moai at different stages of carving. Ancestors were represented in stone and erected on platforms called ahu, including the large coastal platform at Tongariki. Orongo, beside the Rano Kau crater, preserves a different ceremonial setting associated with the birdman tradition.",
               "sources": [
                 "https://whc.unesco.org/en/list/715/",
-                "https://www.pueblosoriginarios.gob.cl/lenguas-indigenas-en-chile/lengua-rapa-nui"
+                "https://www.sciencedirect.com/science/article/pii/S0305440320300182"
               ]
             }
           ],
           "rows": [
             {
               "name": "Rapa Nui: Rano Raraku, ahu, and Orongo",
-              "dates": "Monumental and ceremonial traditions changed over centuries; the UNESCO synthesis places major works broadly within the eleventh–seventeenth centuries.",
-              "architecture": "Rano Raraku preserves carving stages; ahu carried ancestral statues, including the fifteen-moai ensemble at Ahu Tongariki. Orongo has a different ceremonial and architectural character.",
-              "limits": "The broad span is not a secure first-settlement date. Standing displays and re-erected statues require separate conservation histories; no island-wide resident count is inferred.",
+              "dates": "A model of dated ahu activity found that platform building accelerated between the early 1300s and the mid-1400s. Construction continued beyond first recorded European contact in 1722.",
+              "architecture": "The quarry preserves unfinished statues. Ahu Tongariki now carries fifteen re-erected moai.",
+              "limits": "The dated sample tracks platform construction. The standing ensemble at Tongariki reflects twentieth-century restoration.",
               "sources": [
-                "https://whc.unesco.org/en/list/715/"
+                "https://whc.unesco.org/en/list/715/",
+                "https://www.sciencedirect.com/science/article/pii/S0305440320300182"
               ]
             }
           ]
         },
         {
-          "heading": "Hawaiʻi: a historically dated temple and political unification",
+          "heading": "Hawaiʻi · Puʻukoholā Heiau at Kawaihae",
           "paragraphs": [
             {
-              "text": "Puʻukoholā links a particular Hawaiian heiau with Kamehameha's rise, prophecy, and worship associated with Kū. NPS places it within a hierarchical chiefly society and the kapu system, which was overturned in 1819. ʻŌlelo Hawaiʻi is the Indigenous Hawaiian language and remains central to cultural continuity. These events have their own historical chronology, distinct from the earlier monuments of Pohnpei, Tonga, or Rapa Nui.",
+              "text": "Kamehameha commissioned this temple on a hill above Kawaihae. The National Park Service relates its construction to a prophecy by the priest Kapoukahi and its dedication to Kamehameha’s war god Kūkāʻilimoku. The same coastal landscape also includes the older Mailekini Heiau.",
               "sources": [
-                "https://www.nps.gov/puhe/learn/historyculture/index.htm",
-                "https://home.nps.gov/havo/learn/historyculture/olelo-hawaii.htm"
+                "https://www.nps.gov/puhe/learn/historyculture/index.htm"
               ]
             }
           ],
           "rows": [
             {
               "name": "Puʻukoholā Heiau, Kawaihae, Hawaiʻi Island",
-              "dates": "Built under Kamehameha in 1790–1791, a specifically documented late-eighteenth-century project.",
-              "architecture": "A substantial dry-stone temple platform occupies a coastal hill. Its construction and dedication formed part of Kamehameha's struggle for power.",
-              "limits": "The heiau's completion is distinct from the later unification of the Hawaiian Islands. It is a continuing culturally significant place, not a generic example of all Polynesian religion.",
+              "dates": "Puʻukoholā Heiau was built in 1790–1791. Unification of the Hawaiian Islands came later.",
+              "architecture": "Walls of dry-stacked lava stone form a high enclosure on the coastal hill.",
+              "limits": "The temple remains a place of historical and cultural significance in Hawaiʻi.",
               "sources": [
                 "https://www.nps.gov/places/puukohola-heiau.htm"
               ]
@@ -3387,36 +3389,32 @@
           "title": "UNESCO — Nan Madol: Ceremonial Centre of Eastern Micronesia"
         },
         {
-          "url": "https://lingweb.eva.mpg.de/channumerals/Pohnpeian.htm",
-          "title": "Max Planck Institute linguistic collection — Pohnpeian / Ponapean; language and locality"
-        },
-        {
           "url": "https://whc.unesco.org/en/tentativelists/5167/",
           "title": "Tonga National Commission for UNESCO — The Ancient Capitals of the Kingdom of Tonga; Tentative List submission"
-        },
-        {
-          "url": "https://www.educationcounts.govt.nz/data-services/code-sets-and-classifications/language_codes",
-          "title": "New Zealand Ministry of Education — Language codes, including Tongan"
         },
         {
           "url": "https://whc.unesco.org/en/list/715/",
           "title": "UNESCO — Rapa Nui National Park; architectural inventory used cautiously"
         },
         {
-          "url": "https://www.pueblosoriginarios.gob.cl/lenguas-indigenas-en-chile/lengua-rapa-nui",
-          "title": "Chile heritage authority — Lengua rapa nui"
-        },
-        {
           "url": "https://www.nps.gov/puhe/learn/historyculture/index.htm",
           "title": "NPS — Puʻukoholā Heiau: History and Culture"
         },
         {
-          "url": "https://home.nps.gov/havo/learn/historyculture/olelo-hawaii.htm",
-          "title": "NPS — ʻŌlelo Hawaiʻi: Hawaiian Language"
-        },
-        {
           "url": "https://www.nps.gov/places/puukohola-heiau.htm",
           "title": "NPS — Puʻukoholā Heiau"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/",
+          "title": "Shen and colleagues, High-precision chronology for Nan Madol"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115531/",
+          "title": "Clark and colleagues, chronology and survey of Lapaha’s harbour and royal tombs"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0305440320300182",
+          "title": "DiNapoli and colleagues, archaeological chronology of Rapa Nui platform building"
         }
       ]
     },
@@ -6555,13 +6553,13 @@
     {
       "id": "nan-madol",
       "title": "Nan Madol: building, water and chiefly life",
-      "intro": "Follow separate construction projects in Nan Madol and the evidence for changing use; an early tomb date is not the beginning of every islet.",
+      "intro": "Off Temwen Island, Pohnpeian builders raised islets from coral rubble and set columns of basalt around them. Follow the channels and surveyed compounds to see when walls, tombs and other buildings took shape.",
       "sections": [
         {
-          "heading": "Basalt, coral and architectural context",
+          "heading": "Two dates inside the Nandowas tomb complex",
           "paragraphs": [
             {
-              "text": "Nan Madol combines monumental basalt architecture with coral deposits used in construction. Dates from an enclosing wall and central-vault fill at Nandowas should remain separate observations, even when both contribute to one tomb complex’s history.",
+              "text": "At Nandowas, basalt walls enclose an outer court and a central stone chamber. McCoy and colleagues dated coral from the enclosure to 1172–1186 CE and coral from the central vault fill to 1197–1209 CE. If the coral was gathered alive for each job, the results put work at the wall and vault several years or decades apart.",
               "sources": [
                 "https://nach.gov.fm/wp-content/uploads/2019/01/mccoy-et-al-2016_earliest_direct_evidence_of_monument_building_at_the_archaeological_site_of_nan_madol_pohnpei_micronesia_identified_using_230thu_coral_dating_an.pdf"
               ]
@@ -6570,11 +6568,12 @@
           "rows": []
         },
         {
-          "heading": "A changing shoreline",
+          "heading": "Seawalls and rising water at Pahnwi",
           "paragraphs": [
             {
-              "text": "Relative sea-level reconstruction indicates that the site’s construction-era water setting differed from its modern appearance. Present canals and shorelines cannot simply be projected backward unchanged. This environmental result does not erase human engineering.",
+              "text": "Pahnwi lies at the southwestern end of the seawall. The site plan shows how the outer compounds line up along the channels. A reconstruction based on dated mangrove sediments estimates about a metre of relative sea-level rise since the large monuments were built. Some surfaces that now flood at high tide may have been higher above the water when builders laid the first blocks.",
               "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907147/"
               ]
             }
@@ -6582,10 +6581,17 @@
           "rows": []
         },
         {
-          "heading": "Building phases and unresolved causes",
+          "heading": "Building in Madol Pah and Madol Powe",
           "paragraphs": [
             {
-              "text": "The 2024 coral chronology distinguishes an early phase, a concentrated early cluster and a larger later phase. Climatic or political explanations are interpretations of those patterns; the ages do not by themselves prove a universal crisis, forced-labor system or exact date of political replacement.",
+              "text": "Shen and colleagues collected coral from 18 islets. The dates cluster in an early phase around 930–1130 CE and a second phase around 1170–1411 or 1425 CE, depending on how samples are treated. Pahnkedira was a chiefly residence. Peinkitel and the excavation islets of Dau and Kohnderek supply separate evidence about ceremonial use and construction.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/",
+                "https://whc.unesco.org/uploads/nominations/1503.pdf"
+              ]
+            },
+            {
+              "text": "The researchers suggest that changing water levels and stronger climate swings influenced building and repair. The dates show when people gathered coral. The relationship between those building episodes, climatic conditions and the change in chiefly rule remains open.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/"
               ]
@@ -6594,20 +6600,20 @@
           "rows": []
         },
         {
-          "heading": "Pohnpeian institutions and continuing meaning",
+          "heading": "A Pohnpeian place of continuing authority",
           "paragraphs": [
             {
-              "text": "The nomination’s historical discussion and the World Heritage description connect Nan Madol to continuing chiefly authority and social practice. The archaeological study concerns a living cultural inheritance, rather than an unnamed vanished population.",
+              "text": "The World Heritage nomination relates Nan Madol to Pohnpeian oral histories of the Saudeleur and to continuing authority under the Nahnmwarki. Its summary places the end of residential use by the 1820s. The detailed history records residence on a few chiefly islets into the early twentieth century. Construction, residence and ceremony have separate histories here.",
               "sources": [
                 "https://whc.unesco.org/uploads/nominations/1503.pdf",
                 "https://whc.unesco.org/en/list/1503/"
               ]
             },
             {
-              "text": "The nomination is internally uneven: its summary ends residential use by the 1820s, while its detailed history retains chiefly occupation on a few islets into the early 1900s. Its 1826–1885 phase supplies a context window, not a dated assembly or continuous occupation of every islet. Ceremonial significance and household residence are separate.",
+              "text": "Pohnpei’s State Historic Preservation Office produced a film about the site in the Pohnpeian language. The official map identifies the property and its surrounding reef and shore.",
               "sources": [
-                "https://whc.unesco.org/uploads/nominations/1503.pdf",
-                "https://whc.unesco.org/en/list/1503/"
+                "https://www.youtube.com/watch?v=GF_AZmoryS0",
+                "https://whc.unesco.org/en/list/1503/maps/"
               ]
             }
           ],
@@ -6634,6 +6640,14 @@
         {
           "url": "https://whc.unesco.org/uploads/nominations/1503.pdf",
           "title": "Nan Madol: Ceremonial Centre of Eastern Micronesia — nomination dossier"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/1503/maps/",
+          "title": "World Heritage property map and published survey plans"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GF_AZmoryS0",
+          "title": "Pohnpei State Historic Preservation Office — Nan Madol film in Pohnpeian"
         }
       ]
     },
@@ -10160,20 +10174,20 @@
     {
       "id": "new-guinea-islands",
       "title": "New Guinea and neighbouring islands: gardens, sea roads and colonial frontiers",
-      "intro": "New Guinea’s history combines ancient highland occupation, independent cultivation, island settlement and maritime exchange. The Bismarcks and south coast were connected to wider Pacific movements without sharing one chronology. Colonial ports and boundaries arrived much later, amid societies whose land, food systems and partnerships already had deep histories.",
+      "intro": "People left stone tools in New Guinea’s highlands almost 50,000 years ago. Later communities drained fields at Kuk, exchanged pottery and obsidian along the coast, and built ports in the Bismarcks. The map follows those histories from Waigeo and the central mountains to New Ireland and Hood Bay.",
       "sections": [
         {
-          "heading": "Highlands and offshore islands before Lapita",
+          "heading": "Caves and highland camps before Lapita",
           "paragraphs": [
             {
-              "text": "Archaeology places human adaptation and plant use in New Guinea’s highlands between roughly 49,000 and 44,000 calibrated years BP. These were inhabited landscapes long before pottery associated with Lapita appeared offshore. Mololo Cave on Waigeo supplies another early local record near western New Guinea, with plant processing and use of rainforest and marine resources. Neither locality alone establishes a complete route into Sahul.",
+              "text": "Stone tools and plant remains place people in the Ivane Valley, about 2,000 metres above sea level, 49,000–44,000 years ago. Across a sea passage to the west, Mololo Cave on Waigeo preserves a fragment of worked tree resin from a layer researchers date to around 50,000 years ago. Its purpose is unknown.",
               "sources": [
-                "https://pubmed.ncbi.nlm.nih.gov/20929808/",
+                "https://researchonline.jcu.edu.au/26594/",
                 "https://doi.org/10.15184/aqy.2024.83"
               ]
             },
             {
-              "text": "Buang Merabak on New Ireland adds an offshore history around 42,000 calibrated years BP. Its cave deposits include food remains and stone-working evidence; reaching New Ireland required sea travel. The map intentionally locates the island broadly, rather than claiming an exact cave coordinate. Early settlement establishes maritime capability, but it does not reveal the form of the vessels or the itinerary of the first successful crossing.",
+              "text": "People reached New Ireland by sea about 42,000 years ago. The stone-working debris and animal remains at Buang Merabak record activity in the cave. The vessels and crossing route remain unknown.",
               "sources": [
                 "https://doi.org/10.1080/00438243.2023.2172070"
               ]
@@ -10182,37 +10196,37 @@
           "rows": []
         },
         {
-          "heading": "Making productive landscapes at Kuk",
+          "heading": "Cultivating wet ground at Kuk",
           "paragraphs": [
             {
-              "text": "Kuk’s buried cultivation surfaces document people changing wet ground through mounds and drainage. The existing atlas separates early cultivation, mounded systems and later ditches rather than displaying one permanently operating farm. This sequence is central to the evidence for an independent development of agriculture in New Guinea. Work with plants and water preceded the arrival of Lapita pottery by millennia.",
-              "sources": [
-                "https://whc.unesco.org/en/list/887/",
-                "https://pubmed.ncbi.nlm.nih.gov/12817084/",
-                "https://whc.unesco.org/en/list/887/"
-              ]
-            },
-            {
-              "text": "These changes were practical achievements in a highland environment: the position of cultivated surfaces and the movement of water mattered to food production. Their survival below later deposits lets archaeologists recover activities that left no monumental buildings. A ditch’s date concerns that part of the landscape; it does not establish the foundation of every nearby settlement or the continuous use of every earlier field.",
+              "text": "At Kuk, archaeologists found cultivated mounds dated to about 6,950–6,440 years ago and a later phase of ditch drainage about 4,350–3,980 years ago. Buried field surfaces and the shape of the ditches show how growers made use of wet ground.",
               "sources": [
                 "https://whc.unesco.org/en/list/887/",
                 "https://pubmed.ncbi.nlm.nih.gov/12817084/"
               ]
+            },
+            {
+              "text": "The earliest deposits, about 10,220–9,910 years old, are harder to interpret. Excavators identified pits and other features along a channel as traces of plant exploitation and possible cultivation. The origin of the channel itself remains disputed.",
+              "sources": [
+                "https://whc.unesco.org/en/list/887/",
+                "https://pubmed.ncbi.nlm.nih.gov/12817084/",
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml"
+              ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Waim: craft and social life in the highlands",
+          "heading": "Stone carving and craft at Waim",
           "paragraphs": [
             {
-              "text": "At Waim in the Jimi Valley, an upper cultural horizon dated to 5050–4200 calibrated years BP preserves a carved stone face, formally made pestles, axe-adze production and a tool interpreted as evidence of fibercraft. These finds broaden the picture beyond food production. They show technical and expressive activities developing in the highlands before the later Lapita expansion.",
+              "text": "At Waim in the Jimi Valley, a layer dated to 5,050–4,200 years ago held a stone carved with a face, shaped pestles and evidence of axe-adze manufacture. An ochre-stained, incised stone may have helped colour fibres or string.",
               "sources": [
                 "https://doi.org/10.1126/sciadv.aay4573"
               ]
             },
             {
-              "text": "The study links this combination of practices with regional agricultural intensification. It does not require every innovation to have arrived as one imported package. The map’s broad Jimi River reference also keeps a public explanatory marker distinct from the modern village and excavation. A community’s place should not become a precise archaeological destination merely because its discoveries are scientifically significant.",
+              "text": "The authors connect this variety of crafts with the development of highland agriculture. The finds establish the age of the crafts at Waim. They provide a basis for testing how widespread those practices were.",
               "sources": [
                 "https://doi.org/10.1126/sciadv.aay4573"
               ]
@@ -10221,17 +10235,17 @@
           "rows": []
         },
         {
-          "heading": "Lapita settlements and several directions of movement",
+          "heading": "Lapita pottery in the Bismarcks",
           "paragraphs": [
             {
-              "text": "Mussau and other Bismarck sites document the early appearance of Lapita pottery, with modeled onset ranges rather than exact founding days. At Kamgot, an individual charcoal determination dates activity beside a changing lagoon edge. These records belong to particular settlements and environmental settings; decorated pottery is not a surveyed border around one ethnically uniform people.",
+              "text": "Decorated Lapita pottery appeared in the Bismarck Archipelago about 3,300 years ago. On Mussau, researchers combine dates from excavated layers to estimate when the pottery appeared. At Kamgot on Babase Island, southeast of New Ireland, excavations place Early Lapita activity beside a former lagoon.",
               "sources": [
                 "https://iarii.org/wp-content/uploads/2018/03/Rieth__Athens_2017-Late-Holocene-Human-Expansion.pdf",
                 "https://press-files.anu.edu.au/downloads/press/n6054/pdf/ch04.pdf"
               ]
             },
             {
-              "text": "Later settlement extended east through the island chains toward Vanuatu, Fiji, Tonga and Samoa. The atlas already contains those staged chronology records, so this guide links them rather than duplicating them. Their connecting lines are schematic: the dated arrival evidence is generally stronger than the identification of a particular departure island, and neighbouring destinations need not have been reached in one compulsory sequence.",
+              "text": "Related pottery later appears farther east in the southwest Pacific, including Vanuatu, Fiji, Tonga and Sāmoa. The dated layers establish when people used pottery at those places. The order and starting points of individual voyages remain open.",
               "sources": [
                 "https://doi.org/10.1002/j.1834-4453.2012.tb00113.x",
                 "https://doi.org/10.1371/journal.pone.0120795",
@@ -10242,17 +10256,17 @@
           "rows": []
         },
         {
-          "heading": "The south coast was part of the story too",
+          "heading": "Caution Bay and the south coast",
           "paragraphs": [
             {
-              "text": "Caution Bay’s Lapita ceramics reveal another direction of connection, onto New Guinea’s south coast. They belong to a ceramic sequence within an already inhabited region, not the first arrival of humans there. Obsidian sourced to Fergusson Island reached Caution Bay over a long span, showing material movement across a maritime network. The source of a stone and its destination are better established than the number of intermediaries who carried it.",
+              "text": "At Caution Bay, northwest of Port Moresby, Lapita pottery dates to about 2,900–2,500 years ago. Beneath it are earlier deposits from people fishing and gathering shellfish at least 4,200 years ago. The same coastline sustained communities before and after pottery appeared.",
               "sources": [
                 "https://researchonline.jcu.edu.au/17433/1/mcniven_etal_2011.pdf",
                 "https://doi.org/10.1080/03122417.2016.1252079"
               ]
             },
             {
-              "text": "The south coast therefore complicates a simple west-to-east migration arrow. People made connections along and toward the mainland as well as farther into the Pacific. A ceramic transition or a decline in the import of one material can signal changes in demand and partnership; neither automatically means that a settlement was abandoned or that voyaging ended.",
+              "text": "Obsidian traced to Fergusson Island also reached Caution Bay. That long-distance source drops out of the record about 1,900 years ago. The change marks the end of a documented supply of stone. The number of people who passed it along is unknown.",
               "sources": [
                 "https://researchonline.jcu.edu.au/17433/1/mcniven_etal_2011.pdf",
                 "https://doi.org/10.1080/03122417.2016.1252079"
@@ -10262,17 +10276,17 @@
           "rows": []
         },
         {
-          "heading": "Agila, Motupore and the work of exchange",
+          "heading": "Pottery trade at Agila and Motupore",
           "paragraphs": [
             {
-              "text": "Agila in Hood Bay lay among overlapping maritime networks. Excavation places its establishment within 770–550 calibrated years BP, with pottery resembling ancestral Motu material farther west. Later vessels, in contexts dated 490–300 calibrated years BP, have closer affinities with ancestral Mailu pottery to the east. Motupore supplies a valuable comparative sequence. This change reveals shifting connections without demonstrating a complete replacement of Agila’s inhabitants.",
+              "text": "Agila was established in Hood Bay about 770–550 calibrated years BP. Its early pots resemble those from Motupore to the west. By 490–300 calibrated years BP, the pottery had closer affinities with ancestral Mailu assemblages to the east. The surviving pots document a shift in trading relationships.",
               "sources": [
                 "https://doi.org/10.1080/03122417.2023.2238251",
                 "https://doi.org/10.1080/15564894.2023.2267503"
               ]
             },
             {
-              "text": "Historical hiri exchange involved Motu crews taking pottery and shell valuables westward and returning with sago and canoe hulls. Large lakatoi combined hulls into sailing vessels capable of carrying substantial cargo. Such voyages depended on seasonal conditions, knowledge and enduring relationships with partners ashore. Hood Bay communities participated in making connections between Motu and Mailu spheres; they were active negotiators rather than an anonymous gap between two better-known centres.",
+              "text": "In the later documented hiri trade, Motu crews travelled west on large sailing vessels called lakatoi, taking pottery and shell valuables and returning with sago and canoe hulls. The earlier Hood Bay finds show how villages could maintain and change their own partnerships.",
               "sources": [
                 "https://doi.org/10.1080/03122417.2023.2238251",
                 "https://doi.org/10.1080/15564894.2023.2267503"
@@ -10282,10 +10296,10 @@
           "rows": []
         },
         {
-          "heading": "Visits, colonial claims and a built waterfront",
+          "heading": "Colonial claims and Rabaul’s waterfront",
           "paragraphs": [
             {
-              "text": "John Moresby’s naval visit in February 1873 gave European names to Port Moresby and Fairfax Harbour. It did not discover an empty coast. In 1884, British and German claims divided the eastern part of New Guinea into different colonial administrations. British New Guinea was annexed in 1888 and became the Australian-administered Territory of Papua in 1906. Those legal changes should not be confused with first local habitation or equal colonial reach everywhere.",
+              "text": "In 1873 John Moresby’s naval visit gave Port Moresby and Fairfax Harbour their English names. In 1884 Britain and Germany claimed separate parts of eastern New Guinea. British New Guinea was annexed in 1888 and became the Australian-administered Territory of Papua in 1906.",
               "sources": [
                 "https://seapower.navy.gov.au/history/units/hmas-moresby-i",
                 "https://www.naa.gov.au/help-your-research/fact-sheets/records-papua-new-guinea-1883-1942",
@@ -10293,7 +10307,7 @@
               ]
             },
             {
-              "text": "A dated photograph of Rabaul’s waterfront in 1910 documents a colonial port with a newly erected wharf. In September 1914, Australian forces landed at Kabakaul and advanced toward Bita Paka, where German reservists and Melanesian police defended the wireless station. The fighting changed colonial control and involved islanders on the ground. The 1921 mandate created another administrative arrangement; Papua and mandated New Guinea remained distinct through this guide’s 1934 endpoint.",
+              "text": "The 1910 photograph shows people gathered near Rabaul’s newly built wharf. Four years later, fighting near the German wireless station at Bita Paka brought the area under Australian control. Australia began administering the former German territory under a League of Nations mandate in 1921.",
               "sources": [
                 "https://www.awm.gov.au/collection/C322391",
                 "https://www.awm.gov.au/about/media/media-kits/action-bita-paka",
@@ -10304,16 +10318,16 @@
           "rows": []
         },
         {
-          "heading": "The highlands continued to change",
+          "heading": "The Wahgi Valley before 1934",
           "paragraphs": [
             {
-              "text": "Kuk’s more recent agricultural history includes the adoption of sweet potato, changes in pig husbandry and new scales of production and exchange. These developments unfolded over generations, rather than beginning when Europeans reached the interior. The source distinguishes several local sequences and warns against turning a new crop into a single instantaneous social revolution.",
+              "text": "Kuk’s later field systems help trace the adoption of sweet potato and changes in pig husbandry. Those changes reshaped cultivation and exchange over generations before colonial officials reached the Wahgi Valley.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
               ]
             },
             {
-              "text": "In 1933, Europeans described Kuk’s wetland as grass-covered and uninhabited after the Kawelka had moved away. That local observation does not imply that the wider Wahgi Valley lacked people, or that customary relationships to Kuk had disappeared. Ending here holds two histories together: expanding colonial observation and continuing Indigenous decisions about land, cultivation, movement and belonging.",
+              "text": "In 1933 European visitors described grass-covered wetland at Kuk after the Kawelka had moved away. Their description records a moment in the history of that particular wetland. The Kawelka retained customary ties to the land.",
               "sources": [
                 "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
               ]
@@ -10324,7 +10338,7 @@
       ],
       "sources": [
         {
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20929808/",
+          "url": "https://researchonline.jcu.edu.au/26594/",
           "title": "Human adaptation and plant use in highland New Guinea 49,000 to 44,000 years ago"
         },
         {
@@ -10406,6 +10420,10 @@
         {
           "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml",
           "title": "Phase 6: Impact of the Sweet Potato on Swamp Landuse, Pig Rearing and Exchange Relations"
+        },
+        {
+          "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml",
+          "title": "Kuk Swamp: agricultural origins and the excavation sequence"
         }
       ]
     },

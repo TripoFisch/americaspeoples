@@ -1661,185 +1661,207 @@
         "pacific"
       ],
       "category": "places",
-      "title": "New Guinea & Papua: Highland Agriculture, Bird's Head Pioneers, Hiri & the Kula Ring",
-      "description": "From 50 ka montane forests and Kuk Swamp wetland drainage to coastal Hiri pottery fleets and Massim *Kula* exchange.",
-      "intro": "Joined to Australia throughout most of the Ice Age as northern Sahul, New Guinea became an independent center of highland agriculture and later anchored some of the Pacific's largest maritime exchange rings.",
-      "scope": "Ivane Valley, Kuk Swamp, Walufeni/Simbai Highlands, Lachitu, Auwim East Sepik, Caution Bay/Motupore Hiri, and Massim Kula ring.",
+      "title": "New Guinea from the first crossings to highland gardens and sea trade",
+      "description": "From the dated resin at Mololo and the planting mounds at Kuk to pottery and stone moving between the coasts and eastern islands.",
+      "intro": "Mololo Cave preserves evidence of people in the Raja Ampat islands more than 50,000 years ago. Much later, gardeners reshaped highland wetlands, and coastal communities exchanged pots, sago and stone. The map follows the separate places where those histories can be traced.",
+      "scope": "Raja Ampat, the interior of New Guinea, the Papuan Gulf, Caution Bay and the eastern Massim islands.",
       "map": {
         "bounds": [
-          139.5,
-          -11.5,
-          153.5,
-          -1
+          128.5,
+          -12,
+          156,
+          1
         ],
-        "scope": "Highland wetland basins, Sepik caves, south coast pottery villages, and Milne Bay island chains.",
+        "scope": "Modern shaded relief covers the full island and its neighbours. The study maps show the older coastlines and the separate districts involved in trade.",
         "points": [
           {
+            "id": "mololo",
+            "label": "Mololo Cave, Waigeo",
+            "coordinates": [
+              130.917,
+              -0.306
+            ],
+            "date": "Resin dated from about 49,600 to beyond 55,000 cal BP",
+            "description": "The dated object has flat sides and scrape marks. The team argues it was shaped by people and records early visits to a forested island that still required an ocean crossing.",
+            "sources": [
+              "https://www.cambridge.org/core/journals/antiquity/article/human-dispersal-and-plant-processing-in-the-pacific-55-00050-000-years-ago/49D5AEACCEA56622FEB88C0F248C63EE"
+            ]
+          },
+          {
             "id": "lachitu-auwim-sepik",
-            "label": "Lachitu & Auwim Caves (Sepik, PNG)",
+            "label": "Upper Karawari shelters, East Sepik",
             "coordinates": [
               143.65,
               -4.68
             ],
-            "date": "c. 6,800 BP–1900 CE",
-            "description": "Pre-Lapita coastal fishing bone points at Lachitu and exotic shell/rock art deep inside the Upper Karawari rainforests.",
+            "date": "Rock art and material exchange",
+            "description": "Auwim’s rock art and archaeological deposits provide local evidence for connections between parts of the Sepik region. The map gives the wider Upper Karawari region.",
             "sources": [
-              "https://doi.org/10.1177/09596836261450782",
-              "https://doi.org/10.1080/15564894.2020.1834472",
-              "https://doi.org/10.1080/03122417.2024.2317542"
+              "https://doi.org/10.1080/15564894.2020.1834472"
+            ]
+          },
+          {
+            "id": "walufeni",
+            "label": "Walufeni Cave, Great Papuan Plateau",
+            "coordinates": [
+              142.45,
+              -6.58
+            ],
+            "date": "Holocene cave use",
+            "description": "Excavations document changes in how people used the plateau. Marine shell inland records connections with other environments. The marker locates the plateau region.",
+            "sources": [
+              "https://doi.org/10.1080/03122417.2023.2175960"
             ]
           },
           {
             "id": "kuk-walufeni-simbai",
-            "label": "Kuk Swamp & Highlands (Wahgi–Simbai, PNG)",
+            "label": "Kuk Swamp, Upper Wahgi Valley",
             "coordinates": [
               144.33,
               -5.78
             ],
-            "date": "10,000 BP–1900 CE",
-            "description": "Independent highland ditch agriculture by 4,500 BP, Walufeni shell imports, and highland-coast pottery contact.",
+            "date": "Mounded cultivation from about 6950–6440 cal BP",
+            "description": "The mounds provide firmer evidence for cultivation than older features at the wetland margin. Drainage ditches date to roughly 4350–3980 cal BP.",
             "sources": [
-              "https://doi.org/10.1002/arco.5113",
-              "https://doi.org/10.22459/ta46.07.2017.13",
-              "https://doi.org/10.1080/03122417.2023.2175960",
-              "https://doi.org/10.1371/journal.pone.0134497"
+              "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml"
+            ]
+          },
+          {
+            "id": "waim",
+            "label": "Waim, central Highlands",
+            "coordinates": [
+              144.65,
+              -5.67
+            ],
+            "date": "Changes in activity 5050–4200 cal BP",
+            "description": "Plant processing, finely worked stone objects and traces of long-distance exchange broaden the evidence for changes in highland life. The point gives the wider highland region.",
+            "sources": [
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC7096170/"
             ]
           },
           {
             "id": "caution-bay-motupore",
-            "label": "Caution Bay, Emo & Motupore (South Coast)",
+            "label": "Caution Bay, south coast",
             "coordinates": [
               146.98,
               -9.31
             ],
-            "date": "c. 2,900 BP–1900 CE",
-            "description": "Earliest southern mainland Lapita landing feeding into later Motupore–Hiri *lagatoi* pottery-for-sago fleets to the Gulf.",
+            "date": "Lapita-era settlement about 2900 cal BP",
+            "description": "Excavated decorated ceramics document early sea connections. The later Motu hiri trade linked pottery communities with Gulf sago producers.",
             "sources": [
               "https://doi.org/10.1080/03122417.2011.11690525",
-              "https://doi.org/10.1002/arco.5258",
-              "https://doi.org/10.1080/03122417.2010.11681910",
-              "https://doi.org/10.1177/1469605319845441"
+              "https://pacific-data.sprep.org/resource/11311/download/file#page=77"
             ]
           },
           {
-            "id": "massim-kula-ring",
-            "label": "Fergusson, Trobriands & Tubetube (Massim)",
+            "id": "papuan-gulf",
+            "label": "Orokolo Bay and the Papuan Gulf",
             "coordinates": [
-              150.7,
-              -9.52
+              145.43,
+              -7.85
             ],
-            "date": "c. 450–1900 CE",
-            "description": "West Fergusson obsidian transport, ceramic temper networks, and *conus*/*chama* shell valuables underpinning the Kula Ring.",
+            "date": "Later long-distance hiri exchange",
+            "description": "Motu crews brought pots. Gulf households supplied sago and large hull logs. Oral histories describe the people who looked after voyagers and arranged those exchanges.",
             "sources": [
-              "https://doi.org/10.1002/arco.5167",
-              "https://doi.org/10.1002/arco.5224",
-              "https://doi.org/10.1007/s10816-025-09710-y",
-              "https://doi.org/10.1177/0959683620908641"
+              "https://www.sciencedirect.com/science/article/pii/S0278416522000927",
+              "https://doi.org/10.1080/03122417.2010.11681910"
             ]
           },
           {
             "id": "madang-vitiaz-bel",
-            "label": "Madang / Bel & Vitiaz Strait Corridor",
+            "label": "Madang coast",
             "coordinates": [
               145.8,
               -5.22
             ],
-            "date": "c. 1000–1900 CE",
-            "description": "Bel pottery networks and Siassi middleman voyagers connecting New Britain obsidian with Huon/Madang markets.",
+            "date": "Late Holocene coastal exchange",
+            "description": "Pottery and the sources of stone distinguish relationships involving Madang, neighbouring coasts and islands beyond the Vitiaz Strait.",
             "sources": [
               "https://doi.org/10.1080/15564894.2017.1315349",
-              "https://doi.org/10.1007/s12520-018-0713-8",
-              "https://doi.org/10.22459/ta52.2019.06"
+              "https://doi.org/10.1007/s12520-018-0713-8"
+            ]
+          },
+          {
+            "id": "massim-kula-ring",
+            "label": "Tubetube and the Massim exchange network",
+            "coordinates": [
+              151.04,
+              -10.1
+            ],
+            "date": "Fergusson obsidian in c. 1500–1650 CE deposits",
+            "description": "Obsidian from a village on Tubetube links it to western Fergusson. Other partnerships changed over time, and historic Kula routes capture only part of the movement.",
+            "sources": [
+              "https://doi.org/10.1002/arco.5224",
+              "https://doi.org/10.1002/arco.5167"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Highland agriculture & coastal maritime hubs",
+          "heading": "Mololo and the early sea crossing",
           "paragraphs": [
             {
-              "text": "In the Wahgi Valley (Kuk Swamp) and Southern Highlands, Papuan societies independently cleared montane forests, hunted, and dug drainage ditches by 4,500 BP while exchanging marine shells far inland over misty passes.",
+              "text": "At Mololo Cave the excavators recovered a piece of tree resin about 19 millimetres long. Its flat sides, breaks and scrape marks suggest it was worked by people. Direct radiocarbon dating reaches the limit of the calibration curve, with an estimate from about 49,600 to beyond 55,000 years before 1950. The resin’s intended use is unknown.",
               "sources": [
-                "https://doi.org/10.1002/arco.5113",
-                "https://doi.org/10.22459/ta46.07.2017.13",
-                "https://doi.org/10.1080/03122417.2025.2540136",
-                "https://doi.org/10.1177/0959683620919983"
+                "https://www.cambridge.org/core/journals/antiquity/article/human-dispersal-and-plant-processing-in-the-pacific-55-00050-000-years-ago/49D5AEACCEA56622FEB88C0F248C63EE"
               ]
             },
             {
-              "text": "Along coastal New Guinea, Lapita mariners reached Caution Bay and Giligilina ~2,900 BP before local specialization generated three legendary maritime systems: the Hiri *lagatoi* sago-pottery trade in the Papuan Gulf, Bel–Siassi Voyagers across Vitiaz Strait, and the Massim *Kula* Ring.",
+              "text": "Waigeo was part of a larger island during periods of lower seas. Deep channels still separated it from the mainland. The published map shows the route options, and the cave plan records which trench yielded the resin.",
               "sources": [
-                "https://doi.org/10.1080/03122417.2025.2545107",
-                "https://doi.org/10.1080/03122417.2018.1515146",
-                "https://doi.org/10.1002/arco.5167",
-                "https://doi.org/10.1017/9781009529594"
-              ]
-            }
-          ],
-          "columns": [
-            "Region / Network",
-            "Active Window",
-            "Core Materials"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Kuk Swamp & Highlands",
-                "10,000 BP–1800 CE",
-                "Taro/banana drains, stone adzes, shell imports"
-              ],
-              "sources": [
-                "https://doi.org/10.1002/arco.5113",
-                "https://doi.org/10.1080/03122417.2023.2175960"
-              ]
-            },
-            {
-              "cells": [
-                "Papuan Gulf Hiri",
-                "c. 1350–1900 CE",
-                "Motu ceramic pots exchanged for Gulf sago & hulls"
-              ],
-              "sources": [
-                "https://doi.org/10.1177/1469605319845441",
-                "https://doi.org/10.1080/03122417.2010.11681910"
-              ]
-            },
-            {
-              "cells": [
-                "Massim *Kula* Ring",
-                "450–1900 CE",
-                "Fergusson obsidian, *soulava* & *mwali* shells"
-              ],
-              "sources": [
-                "https://doi.org/10.1002/arco.5167",
-                "https://doi.org/10.1002/arco.5224"
+                "https://www.cambridge.org/core/journals/antiquity/article/human-dispersal-and-plant-processing-in-the-pacific-55-00050-000-years-ago/49D5AEACCEA56622FEB88C0F248C63EE"
               ]
             }
           ]
         },
         {
-          "heading": "Upper Karawari caves & highland-to-coast links",
+          "heading": "Cultivation and exchange in the Highlands",
           "paragraphs": [
             {
-              "text": "Rock-art shelters at Auwim along the Upper Karawari River and interior caves such as Walufeni preserve marine shell wealth and shared highland pottery motifs connecting remote mountain ridges to coastal estuaries.",
+              "text": "At Kuk, planting mounds are clear evidence of cultivation by about 7,000–6,400 years ago. Networked drainage ditches appeared later, around 4,350–3,980 years ago. Earlier use of the wetland is clear, but the earliest channel may have followed a natural course.",
               "sources": [
-                "https://doi.org/10.1080/15564894.2020.1834472",
-                "https://doi.org/10.1080/03122417.2025.2540136",
-                "https://doi.org/10.1371/journal.pone.0134497"
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml"
+              ]
+            },
+            {
+              "text": "At Waim, material dated to 5,050–4,200 years ago records changes in plant food processing, stone working and exchange. At Walufeni, marine shell shows how objects reached the plateau. Auwim adds a separate record of people using and marking places in the Upper Karawari landscape.",
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC7096170/",
+                "https://doi.org/10.1080/03122417.2023.2175960",
+                "https://doi.org/10.1080/15564894.2020.1834472"
               ]
             }
           ]
         },
         {
-          "heading": "Post-Lapita pottery towns & Massim sociopolitics",
+          "heading": "From Caution Bay to Motu and Gulf hiri voyages",
           "paragraphs": [
             {
-              "text": "From Caution Bay and Emo along southern Papua to Milne Bay island ossuaries, ceramic sourcing and genome-wide surveys trace centuries of evolving maritime kinship underpinning the Hiri and Kula networks.",
+              "text": "Decorated pottery from Caution Bay places Lapita-era communities on the south coast by about 2,900 years ago. Much later, the hiri linked pottery-making Motu communities to coastal and riverside villages in the Papuan Gulf. Pots moved west while sago and timber came back. Oral histories record the decisions and work of people on both ends of these voyages.",
               "sources": [
-                "https://doi.org/10.1080/03122417.2018.1515146",
-                "https://doi.org/10.1007/s10816-025-09710-y",
-                "https://doi.org/10.1093/molbev/msac165"
+                "https://doi.org/10.1080/03122417.2011.11690525",
+                "https://www.sciencedirect.com/science/article/pii/S0278416522000927",
+                "https://pacific-data.sprep.org/resource/11311/download/file#page=77"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Stone moving through the Massim and along the north coast",
+          "paragraphs": [
+            {
+              "text": "In the Massim, Kula partners passed shell necklaces and armbands from island to island. Analysis of obsidian from Tubetube points to distinct village-level relationships. Stone from western Fergusson reached one village around 1500–1650 CE, outside the historically documented Kula routes. The archaeological sources give those relationships a history of their own.",
+              "sources": [
+                "https://doi.org/10.1002/arco.5224",
+                "https://doi.org/10.1002/arco.5167"
+              ]
+            },
+            {
+              "text": "Along the Madang coast, potters and voyagers also connected communities. Archaeologists compare ceramics and match stone to source areas to distinguish some movements between the coast and nearby islands.",
+              "sources": [
+                "https://doi.org/10.1080/15564894.2017.1315349",
+                "https://doi.org/10.1007/s12520-018-0713-8"
               ]
             }
           ]
@@ -1957,12 +1979,54 @@
         {
           "title": "Mark Golitko (2012) · Identification of Fergusson Island obsidian on the Sepik coast of northern Papua New Guinea",
           "url": "https://doi.org/10.1002/j.1834-4453.2012.tb00127.x"
+        },
+        {
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/human-dispersal-and-plant-processing-in-the-pacific-55-00050-000-years-ago/49D5AEACCEA56622FEB88C0F248C63EE",
+          "title": "Dylan Gaffney and colleagues — the Mololo excavation and resin dating"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7096170/",
+          "title": "Ben Shaw and colleagues — excavations at Waim"
+        },
+        {
+          "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml",
+          "title": "Jack Golson and colleagues — chronology and publications of Kuk Swamp"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0278416522000927",
+          "title": "Archaeology and oral histories of the hiri exchange"
+        },
+        {
+          "url": "https://pacific-data.sprep.org/resource/11311/download/file#page=77",
+          "title": "Caution Bay field research and south-coast maps"
         }
       ],
       "relatedGuideIds": [
         "world-sahul-wallacea-hominins",
         "world-lapita-melanesia-obsidian",
         "world-australian-trade-routes"
+      ],
+      "referenceMaps": [
+        {
+          "title": "Mololo excavation plan",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/49D5AEACCEA56622FEB88C0F248C63EE/S0003598X24000838a.pdf/human-dispersal-and-plant-processing-in-the-pacific-55-000-50-000-years-ago.pdf#page=6",
+          "description": "The research map shows the cave entrance, chambers and excavated trenches."
+        },
+        {
+          "title": "Waim excavation and highland setting",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7096170/",
+          "description": "Open figure 1 for the field map, archaeological deposits and highland locator."
+        },
+        {
+          "title": "Kuk wetland gardens, dated phases and field plans",
+          "url": "https://americaspeoples.11mosswood.us/sites/kuk.html",
+          "description": "The local guide compares planting mounds, ditch grids and the archaeology of the wetland."
+        },
+        {
+          "title": "Caution Bay and the Papuan Gulf exchange route",
+          "url": "https://pacific-data.sprep.org/resource/11311/download/file#page=77",
+          "description": "The published regional map explains the route used by hiri voyagers and the distinct settings of the coast and Gulf."
+        }
       ]
     },
     {

@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.100 — December 8, 2026
+
+Reviews four Pacific guides. Adds the field plan of Nan Madol, the first crossings and later sea trade of New Guinea, the archival Rabaul waterfront photograph, and a clickable comparison of four Pacific monumental landscapes.
+
 ## 0.43.96 — December 8, 2026
 
 Reviews eight Deep Dives, with new opening maps or timelines for Budj Bim, Fiji, Tonga and Sāmoa, Hawaiʻi, Kuk, Lutruwita and Micronesia. The guides include original archaeological maps, dated evidence, and credited photographs.

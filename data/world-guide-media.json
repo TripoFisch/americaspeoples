@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "assets": [
     {
+      "id": "mololo-resin-figure",
+      "guideIds": [
+        "world-new-guinea-highlands-exchange"
+      ],
+      "file": "mololo-resin-figure.jpg",
+      "width": 1583,
+      "height": 1781,
+      "sha256": "a793ea0576148ec8cb31a7e9f78783078fa2af0bb2f444f6985ff12aa56807ca",
+      "title": "The worked resin from Mololo Cave",
+      "alt": "Four photographs of a small rectilinear resin fragment and a diagram illustrating how it may have been gathered and shaped",
+      "caption": "Figure 5 of Gaffney and colleagues shows both sides and edges of the resin, along with the authors’ suggested process for collecting and shaping it. The figure is reproduced as published.",
+      "credit": "Dylan Gaffney and colleagues",
+      "sourceUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/49D5AEACCEA56622FEB88C0F248C63EE/S0003598X24000838a.pdf/human-dispersal-and-plant-processing-in-the-pacific-55-000-50-000-years-ago.pdf#page=8",
+      "imageUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/49D5AEACCEA56622FEB88C0F248C63EE/S0003598X24000838a.pdf/human-dispersal-and-plant-processing-in-the-pacific-55-000-50-000-years-ago.pdf",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
       "id": "micronesia-palau-stone-quarry",
       "guideIds": [
         "world-micronesia-stone-architectures"
@@ -1567,8 +1585,7 @@
       "id": "ubirr-kakadu-rock-art",
       "guideIds": [
         "world-rock-art-in-toto",
-        "world-pleistocene-australia",
-        "world-new-guinea-highlands-exchange"
+        "world-pleistocene-australia"
       ],
       "file": "ubirr-kakadu-rock-art.jpg",
       "width": 1080,
@@ -3286,8 +3303,7 @@
       "guideIds": [
         "world-austronesian-languages",
         "world-polynesian-voyaging-east",
-        "world-lapita-melanesia-obsidian",
-        "world-new-guinea-highlands-exchange"
+        "world-lapita-melanesia-obsidian"
       ],
       "file": "austronesian-languages.jpg",
       "width": 1181,

@@ -2,6 +2,56 @@
   "version": 1,
   "images": [
     {
+      "id": "nan-madol-aerial-and-wall",
+      "file": "nan-madol-aerial-and-wall.jpg",
+      "title": "Nan Madol from the northeast and the Nandowas outer wall",
+      "sourcePage": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11443547/bin/pgae399f1.jpg",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11443547/bin/pgae399f1.jpg",
+      "width": 777,
+      "height": 274,
+      "alt": "An aerial photograph of forested artificial islets beside the shore and a ground-level photograph of the stacked basalt outer wall at Nandowas",
+      "caption": "Shen and colleagues, figure 1 panels C and D. The aerial view places Nandowas beside the breakwater. The ground view shows the interlocking basalt blocks of its outer wall.",
+      "changes": "Extracts panels C and D of the publisher figure. The separately credited panel E is outside the extract.",
+      "creator": "Chuan-Chou Shen and colleagues",
+      "creatorUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/",
+      "guideIds": [
+        "nan-madol",
+        "pacific-complexes"
+      ],
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "PNAS Nexus (2024), pgae399, distributed under CC BY 4.0. The islet schematic adapts the published survey by project coauthor Mark D. McCoy and J. Stephen Athens. The aerial and exterior photographs carry no separate credit in the source caption.",
+      "checkedAt": "2026-12-08",
+      "projectLicenseApplies": false,
+      "bytes": 104475,
+      "sha256": "429781269d3ee66cdf9be65a4dd7a5808cd92c0f3932f838186c9bdb5db962cb"
+    },
+    {
+      "id": "nan-madol-islet-plan",
+      "role": "site-plan",
+      "file": "nan-madol-islet-plan.jpg",
+      "title": "Nan Madol islets and sampling locations",
+      "sourcePage": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11443547/bin/pgae399f2.jpg",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11443547/bin/pgae399f2.jpg",
+      "width": 760,
+      "height": 468,
+      "alt": "Archaeological site plan of the lower and upper districts of Nan Madol, showing named islets and the locations of coral and charcoal samples",
+      "caption": "Shen and colleagues, figure 2. Madol Pah lies to the southwest and Madol Powe to the northeast. Cyan marks islets where the team sampled coral. The dark numbered markers link to the guide.",
+      "changes": "Original figure reproduced unchanged. The guide overlays numbered navigation markers.",
+      "creator": "Chuan-Chou Shen and colleagues",
+      "creatorUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/",
+      "guideIds": [
+        "nan-madol"
+      ],
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "PNAS Nexus (2024), pgae399, distributed under CC BY 4.0. The islet schematic adapts the published survey by project coauthor Mark D. McCoy and J. Stephen Athens. The aerial and exterior photographs carry no separate credit in the source caption.",
+      "checkedAt": "2026-12-08",
+      "projectLicenseApplies": false,
+      "bytes": 114176,
+      "sha256": "ebbb3905f4432aa7e05989130257915d56ad516a33b0ec2699487026db1affed"
+    },
+    {
       "id": "budj-bim-lake-surprise",
       "file": "budj-bim-lake-surprise.jpg",
       "title": "Lake Surprise in the crater of Budj Bim",
@@ -1275,6 +1325,103 @@
       "alt": "Measured plan of summit architecture at Cerro Mejía showing numbered excavation units and walls defining the summit area.",
       "caption": "Units 136 and 145 include Wari-style patio groups. The remaining buildings show other layouts and uses across the summit.",
       "changes": "Publisher figure reproduced as supplied."
+    },
+    {
+      "id": "rabaul-waterfront-1910",
+      "file": "rabaul-waterfront-1910.jpg",
+      "title": "Rabaul waterfront shortly after the wharf was built, 1910",
+      "creator": "Photographer unrecorded, Australian War Memorial collection",
+      "creatorUrl": "https://www.awm.gov.au/",
+      "sourcePage": "https://www.awm.gov.au/collection/C322391",
+      "sourceUrl": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/H11521/screen/4053695.JPG",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "licenseEvidence": "The Australian War Memorial catalogue marks accession H11521 as public domain with expired copyright.",
+      "width": 640,
+      "height": 449,
+      "guideIds": [
+        "new-guinea-islands"
+      ],
+      "alt": "People gathered on the Rabaul waterfront beside a ship, wooden buildings and a pier, with mountains across the harbour.",
+      "caption": "Rabaul in 1910, shortly after the wharf was built. Australian War Memorial, H11521.",
+      "checkedAt": "2026-12-08",
+      "changes": "Museum image reproduced as supplied.",
+      "projectLicenseApplies": false,
+      "bytes": 115303,
+      "sha256": "44821a29608179065262a37ed499dc8fcb5bda18e899f09bb30da3dd7d85cfdf"
+    },
+    {
+      "id": "pacific-hawaii-puukohola-heiau",
+      "file": "puukohola-heiau.jpg",
+      "title": "Puʻukoholā Heiau from the coastal slope",
+      "creator": "National Park Service / P. Gorman",
+      "creatorUrl": "https://www.nps.gov/",
+      "sourcePage": "https://www.nps.gov/places/puukohola-heiau.htm",
+      "sourceUrl": "https://www.nps.gov/common/uploads/cropped_image/primary/0EADE342-B131-A60E-C2EC5F38F0FFABA9.jpg?mode=crop&quality=90&width=1600",
+      "license": "Public domain",
+      "licenseUrl": "https://www.nps.gov/aboutus/disclaimer.htm",
+      "licenseEvidence": "The NPS place record credits NPS / P. Gorman. NPS identifies agency-created material without a separate copyright notice as public domain.",
+      "width": 1600,
+      "height": 900,
+      "alt": "Dark dry-stacked walls of Puʻukoholā Heiau above a yellow-grass slope.",
+      "caption": "The dry-stacked walls of Puʻukoholā Heiau above Kawaihae, Hawaiʻi Island.",
+      "guideIds": [
+        "pacific-complexes"
+      ],
+      "checkedAt": "2026-12-08",
+      "changes": "Photograph reproduced as supplied.",
+      "projectLicenseApplies": false,
+      "bytes": 387337,
+      "sha256": "9eb4d34fac615dc5e69150731265dc1d8c92c9dfe54a6ec8043b4fa48357be64"
+    },
+    {
+      "id": "pacific-rapa-nui-ahu-tongariki",
+      "file": "ahu-tongariki.jpg",
+      "title": "The restored moai at Ahu Tongariki",
+      "creator": "Ian Sewell",
+      "creatorUrl": "https://commons.wikimedia.org/wiki/User:Isewell",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:AhuTongariki.JPG",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/AhuTongariki.JPG",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "licenseEvidence": "The photographer’s Commons file page lists CC BY 2.5 as one of the available licenses.",
+      "width": 800,
+      "height": 600,
+      "alt": "The restored line of stone human figures on Ahu Tongariki seen across grass on Rapa Nui.",
+      "caption": "The fifteen moai now standing at Ahu Tongariki reflect a restoration completed in the 1990s.",
+      "guideIds": [
+        "pacific-complexes",
+        "rapa-nui"
+      ],
+      "checkedAt": "2026-12-08",
+      "changes": "Photograph reproduced as supplied.",
+      "projectLicenseApplies": false,
+      "bytes": 142075,
+      "sha256": "935e1b1b14488059c9aad3ccea169d7d4270582acbe7927a360a68f87436b512"
+    },
+    {
+      "id": "pacific-tonga-haamonga",
+      "file": "haamonga.jpg",
+      "title": "Haʻamonga ʻa Maui at Heketā in 1991",
+      "creator": "Miyasige Tosikazu / JIRCAS",
+      "creatorUrl": "https://www.flickr.com/photos/jircas/36585557701",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ha%27amonga_a_Maui_in_1991.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Ha%27amonga_a_Maui_in_1991.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "licenseEvidence": "Wikimedia Commons verified the JIRCAS Flickr original as CC BY 2.0 and records Miyasige Tosikazu as the photographer.",
+      "width": 1500,
+      "height": 1043,
+      "alt": "Haʻamonga ʻa Maui with two upright stones and a horizontal lintel among trees on Tongatapu.",
+      "caption": "Three slabs of coral limestone form the Haʻamonga ʻa Maui at Heketā, Tongatapu.",
+      "guideIds": [
+        "pacific-complexes"
+      ],
+      "checkedAt": "2026-12-08",
+      "changes": "Resized to 1500 pixels wide and saved as a web JPEG.",
+      "projectLicenseApplies": false,
+      "bytes": 479115,
+      "sha256": "36e5e774556eeada1779ec0d2403b3152b99a0654dc8fa8f1d19ea9f4769844a"
     }
   ]
 }

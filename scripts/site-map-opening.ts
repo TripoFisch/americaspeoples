@@ -345,6 +345,57 @@ const openings: Partial<Record<string,Opening>> = {
       {label:'Earlier Lapita settlements',href:'world-west-polynesia-tonga-fiji-samoa.html#area-map'},
     ],
   },
+  'pacific-complexes': {
+    mapId:'pacific-complexes-area',
+    title:'Four monumental landscapes across the Pacific',
+    terrainAlt:'Pacific Ocean relief map with Pohnpei in the west, Tonga in the southwest, Hawaiʻi in the north and Rapa Nui far to the southeast',
+    caption:'These places are thousands of kilometres apart. Choose a marker for the dated evidence and open the linked local guide to see individual structures.',
+    labels:[{name:'PACIFIC OCEAN',coordinates:[214,-4]},{name:'EQUATOR',coordinates:[243,0]}],
+    groups:[
+      {heading:'Western Pacific',tone:'green',places:[
+        {id:'pohnpei',name:'Pohnpei · Nan Madol',coordinates:[158.33,6.84],section:0,row:'Nan Madol, Pohnpei'},
+        {id:'tonga',name:'Tonga · Heketā and Lapaha',coordinates:[-175.08,-21.16],section:1,row:'Heketā and Lapaha, Tongatapu'},
+      ]},
+      {heading:'Central and eastern Pacific',tone:'blue',places:[
+        {id:'rapanui',name:'Rapa Nui · quarry, platforms and Orongo',coordinates:[-109.29,-27.12],section:2,row:'Rapa Nui: Rano Raraku, ahu, and Orongo'},
+        {id:'hawaii',name:'Hawaiʻi · Puʻukoholā Heiau',coordinates:[-155.82,20.03],section:3,row:'Puʻukoholā Heiau, Kawaihae, Hawaiʻi Island'},
+      ]},
+    ],
+    links:[
+      {label:'Nan Madol islets and channels',href:'nan-madol.html'},
+      {label:'Heketā and Lapaha on Tongatapu',href:'fiji-tonga-samoa.html#place-map'},
+      {label:'Rapa Nui from Anakena to Haŋa Roa',href:'rapa-nui.html'},
+      {label:'Hawaiian fishponds, fields and heiau',href:'world-hawaii-ahupuaa-unification.html#area-map'},
+    ],
+  },
+  'new-guinea-islands': {
+    title: 'From Waigeo to New Ireland and the south coast',
+    terrainAlt: 'Relief map of New Guinea, Raja Ampat, the Bismarck Archipelago and the Coral Sea coast',
+    caption: 'Cross the central mountains from the Gulf of Papua or follow the island arc northeast. Cave and valley markers show the local area. Choose a numbered place to jump to its evidence.',
+    labels: [{name:'NEW GUINEA',coordinates:[139.9,-4.95]},{name:'BISMARCK SEA',coordinates:[147.9,-3.29]},{name:'CORAL SEA',coordinates:[145.6,-11.2]}],
+    groups: [
+      {heading:'Early occupation',tone:'green',places:[
+        {id:'mololo',name:'Waigeo · Mololo Cave resin',coordinates:[130.917,-0.306],section:0,row:null},
+        {id:'ivane',name:'Ivane Valley · highland occupation',coordinates:[147.21,-8.46],section:0,row:null,offset:[12,-9]},
+        {id:'buang',name:'New Ireland · Buang Merabak cave',coordinates:[151.69,-3.17],section:0,row:null,offset:[14,1]},
+      ]},
+      {heading:'Gardens and crafts',tone:'rust',places:[
+        {id:'kuk',name:'Kuk · cultivation and drainage',coordinates:[144.33,-5.78],section:1,row:null,offset:[13,14]},
+        {id:'waim',name:'Jimi Valley · Waim stone carving',coordinates:[144.25,-5.21],section:2,row:null,offset:[-12,-12]},
+      ]},
+      {heading:'Pottery, trade and colonial ports',tone:'blue',places:[
+        {id:'mussau',name:'Mussau · early Lapita pottery',coordinates:[149.6,-1.5],section:3,row:null},
+        {id:'caution',name:'Caution Bay · shellfish, ceramics and obsidian',coordinates:[146.98,-9.31],section:4,row:null,offset:[-15,1]},
+        {id:'agila',name:'Hood Bay · Agila’s changing pottery trade',coordinates:[147.79,-10.09],section:5,row:null,offset:[16,5]},
+        {id:'rabaul',name:'Rabaul · the colonial waterfront',coordinates:[152.16,-4.2],section:6,row:null,offset:[17,10]},
+      ]},
+    ],
+    links: [
+      {label:'Kuk cultivation timeline',href:'kuk.html#kuk-chronology'},
+      {label:'Agila and the south-coast pottery sites',href:'https://doi.org/10.1080/03122417.2023.2238251'},
+      {label:'Mololo resin photos and the island-wide map',href:'world-new-guinea-highlands-exchange.html#area-map'},
+    ],
+  },
   'micronesian-island-networks': {
     title: 'Across the Marianas, Carolines and central Pacific',
     terrainAlt: 'Island and atoll map spanning from Palau and Saipan in the west to Kiribati and the Marshall Islands in the east',

@@ -528,20 +528,20 @@
     },
     {
       "id": "pacific-complexes",
-      "heading": "Monuments in different island worlds",
+      "heading": "What can be dated",
       "narrative": [
         {
-          "text": "At Nan Madol, residences and ceremonial and mortuary places formed part of Pohnpei’s chiefly history. Architecture and oral traditions contribute different kinds of knowledge about that past. The island’s continuing institutions and living Pohnpeian language keep the monumental complex within a human history that extends well beyond the construction of its walls.",
+          "text": "Coral helps date two very different kinds of work. At Nan Madol, samples date individual pieces of a walled islet and its fill. At Lapaha, dated building stone helps distinguish reclamation from a later wharf. The results give each place a sequence of building projects.",
           "sources": [
-            "https://whc.unesco.org/en/list/1503/",
-            "https://lingweb.eva.mpg.de/channumerals/Pohnpeian.htm"
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115531/"
           ]
         },
         {
-          "text": "Tonga’s Heketā and Lapaha belong to a different political and ceremonial world. Royal tombs connect spiritual authority with Tuʻi Tonga power and ongoing burial traditions. Comparing these places with Nan Madol brings varied island histories into focus. Similar stone construction does not make them parts of one Pacific state or turn genealogical traditions into identical archaeological clocks.",
+          "text": "On Rapa Nui, researchers combine dates across multiple platforms to estimate when construction accelerated and how long it continued. At Kawaihae, records and Hawaiian traditions identify the commission of a single temple under Kamehameha. Each method gives a different level of precision.",
           "sources": [
-            "https://whc.unesco.org/en/tentativelists/5167/",
-            "https://www.educationcounts.govt.nz/data-services/code-sets-and-classifications/language_codes"
+            "https://www.sciencedirect.com/science/article/pii/S0305440320300182",
+            "https://www.nps.gov/places/puukohola-heiau.htm"
           ]
         }
       ],
@@ -556,10 +556,10 @@
         }
       ],
       "citationTitles": {
-        "https://whc.unesco.org/en/list/1503/": "UNESCO — Nan Madol: Ceremonial Centre of Eastern Micronesia",
-        "https://lingweb.eva.mpg.de/channumerals/Pohnpeian.htm": "Max Planck Institute linguistic collection — Pohnpeian / Ponapean; language and locality",
-        "https://whc.unesco.org/en/tentativelists/5167/": "Tonga National Commission for UNESCO — The Ancient Capitals of the Kingdom of Tonga; Tentative List submission",
-        "https://www.educationcounts.govt.nz/data-services/code-sets-and-classifications/language_codes": "New Zealand Ministry of Education — Language codes, including Tongan"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/": "Shen and colleagues, dating the growth of Nan Madol",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115531/": "Clark and colleagues, survey and dating of Lapaha",
+        "https://www.sciencedirect.com/science/article/pii/S0305440320300182": "DiNapoli and colleagues, dating Rapa Nui platform construction",
+        "https://www.nps.gov/places/puukohola-heiau.htm": "National Park Service, Puʻukoholā Heiau"
       }
     },
     {
@@ -1380,20 +1380,18 @@
     },
     {
       "id": "nan-madol",
-      "heading": "Building among stone, coral and water",
+      "heading": "Reading the islets from the air and at the waterline",
       "narrative": [
         {
-          "text": "Nan Madol’s monumental basalt architecture also depended on coral construction deposits. At Nandowas, the enclosing wall and material within the central vault provide separate pieces of chronological evidence. Their relationship makes the complex a history of particular building acts, rather than a monument with one unquestioned birthday.",
+          "text": "The aerial photograph shows how close the islets lie to Temwen. The arrows mark roughly 1.5 kilometres along the coast and 700 metres across. Near Nandowas, the wall photograph shows long basalt columns laid across one another at a corner, holding shorter stones and coral behind the face.",
           "sources": [
-            "https://nach.gov.fm/wp-content/uploads/2019/01/mccoy-et-al-2016_earliest_direct_evidence_of_monument_building_at_the_archaeological_site_of_nan_madol_pohnpei_micronesia_identified_using_230thu_coral_dating_an.pdf"
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/"
           ]
         },
         {
-          "text": "The water setting changed too. Reconstructed relative sea levels indicate that construction-era shorelines differed from those visible now. Modern canals offer an immediate impression of the place, but their present appearance is not a photograph of its original environment. The settlement’s history brings environmental change together with deliberate human engineering and the continued significance of Pohnpeian places.",
+          "text": "The plan labels the coral samples in cyan and charcoal samples in magenta or orange. Different samples answer different questions. The charcoal from excavated layers at Dau and Kohnderek helps date activity on those islets. The coral embedded in walls and fill is tied more directly to construction when builders used it soon after harvest.",
           "sources": [
-            "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907147/",
-            "https://whc.unesco.org/uploads/nominations/1503.pdf",
-            "https://whc.unesco.org/en/list/1503/"
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/"
           ]
         }
       ],
