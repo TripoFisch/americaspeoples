@@ -172,6 +172,8 @@ const worldGuideOpeningCSS=`
 .world-guide-reading>section>p{max-width:75ch}
 .world-guide-opening .world-map,.world-guide-feature figure,.world-writing-feature{margin:0}
 .world-lucy-opening .world-media-plan{max-width:228px;margin-inline:auto}
+.world-rosetta-opening .world-media-plan{max-width:405px;margin-inline:auto}
+.world-rosetta-opening figcaption{max-width:62ch;margin-inline:auto}
 .world-lucy-opening figcaption{max-width:62ch;margin:0.65rem auto 0}
 .world-guide-opening .map-findings-drawer,.world-guide-opening .world-map figcaption{margin-top:.85rem}
 .world-guide-opening .guide-map-viewport{max-height:480px}
@@ -195,6 +197,7 @@ const featureMediaIds:Partial<Record<string,string>>={
  'world-shungura':'omo-79-stratigraphy',
  'world-indian-ocean-monsoon':'maury-monsoon-chart',
  'world-lucy':'lucy-skeleton-cast-paris',
+ 'world-rosetta-stone':'rosetta-stone-tablet',
  'world-bantu-dispersal':'bantu-four-route-hypotheses',
  'world-roman-cities':'pont-du-gard-aqueduct',
  'world-roman-transformations':'theodosian-walls-constantinople',
@@ -226,10 +229,14 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
   const familyTreeHTML=guide.id==='world-human-family'?renderHumanFamilyTreeSection(world,speciesMedia):'';
   const featuredImage=media.find(image=>image.id===featureMediaIds[guide.id]&&image.guideIds.includes(guide.id));
   const writingFeature=allTexts?writing.find(example=>example.id==='maya-fresh-cacao-cup'):guide.id==='world-egyptian-writing'?pairs.find(example=>example.id==='egypt-heqanakht-rations'):undefined;
-  const feature=guide.id==="world-mecca"?hajjRouteFigure():familyTreeHTML?renderHumanFamilyOverview():writingFeature?writingFeatureHTML(writingFeature):featuredImage?`<div class="world-guide-feature${guide.id==="world-lucy"?" world-lucy-opening":""}">${worldGuideMediaFigure(featuredImage,true,guide.id==='world-great-zimbabwe'?[
+  const feature=guide.id==="world-mecca"?hajjRouteFigure():familyTreeHTML?renderHumanFamilyOverview():writingFeature?writingFeatureHTML(writingFeature):featuredImage?`<div class="world-guide-feature${guide.id==="world-lucy"?" world-lucy-opening":guide.id==="world-rosetta-stone"?" world-rosetta-opening":""}">${worldGuideMediaFigure(featuredImage,true,guide.id==='world-great-zimbabwe'?[
     {href:'#reading-0',label:'Hill Complex',x:42,y:46},
     {href:'#reading-1',label:'Great Enclosure',x:46,y:64},
     {href:'#reading-2',label:'Valley Enclosures',x:55,y:55},
+  ]:guide.id==='world-rosetta-stone'?[
+    {href:'#reading-1',label:'Hieroglyphs at the top',x:66,y:18},
+    {href:'#reading-2',label:'Demotic in the middle',x:74,y:49},
+    {href:'#reading-3',label:'Greek at the bottom',x:76,y:76},
   ]:guide.id==='world-bantu-dispersal'?[
     {href:'#reading-0',label:'A. Northern route',x:38,y:35},
     {href:'#reading-1',label:'B. Sangha crossing',x:87,y:35},

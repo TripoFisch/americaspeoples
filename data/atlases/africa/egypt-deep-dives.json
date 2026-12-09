@@ -515,9 +515,9 @@
       ],
       "category": "subjects",
       "title": "The Rosetta Stone",
-      "description": "A priestly decree, a multilingual inscription and the route from Rashid to London.",
-      "intro": "Near the mouth of the Nile in 1799, French troops found a slab that had been reused as building stone. More than two thousand years earlier, Egyptian priests had ordered copies of their decree set up in temples. Three versions survive on the fragment. Comparing them helped scholars recover how hieroglyphs recorded the sounds of Egyptian.",
-      "scope": "From Ptolemaic Egypt in 196 BCE to nineteenth-century decipherment and the debate over the stone’s custody.",
+      "description": "Read the three scripts on the stone, compare translations and follow the fragment from the Nile Delta to London.",
+      "intro": "Egyptian priests issued a decree in 196 BCE honoring Ptolemy V. A broken copy found near Rashid in 1799 carries it in three scripts. Select a register on the photograph to see what survives and open a translation.",
+      "scope": "Compare the three registers, then follow the decree’s original setting, the fragment’s discovery and the transfer to Britain.",
       "map": {
         "bounds": [
           -3,
@@ -525,7 +525,7 @@
           34.5,
           54
         ],
-        "scope": "A modern regional map shows the decree’s Egyptian setting, the fort locality and transfer, and the stone’s current London collection.",
+        "scope": "Memphis is where the decree was issued. Rashid is where this fragment was found. The ancient display site is uncertain.",
         "points": [
           {
             "id": "memphis",
@@ -584,7 +584,8 @@
               "https://www.britishmuseum.org/collection/object/Y_EA24"
             ]
           }
-        ]
+        ],
+        "heading": "From Memphis and Rashid to London"
       },
       "sections": [
         {
@@ -599,77 +600,50 @@
               ]
             },
             {
-              "text": "The closing instructions called for copies in temples. Other fragments and versions of the Memphis Decree help scholars compare readings. Memphis marks the council that issued the decree, and Rashid marks where this particular fragment was recovered. The complete route from its original temple setting to the later fort is uncertain.",
+              "text": "The decree called for copies in temples. Other copies survive on stones from Nobareh and Noub Taha and on fragments from Elephantine. They preserve different parts of the text. The temple that first displayed the Rashid fragment remains uncertain.",
               "sources": [
-                "https://arce.org/resource/rosetta-stone-unlocking-ancient-egyptian-language/",
-                "https://sais.webspace.durham.ac.uk/delta/rashid/",
-                "https://www.attalus.org/egypt/rosettastone.html"
+                "https://www.attalus.org/egypt/rosettastone.html",
+                "https://doi.org/10.1515/9783111608051-010",
+                "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf"
               ]
             }
           ]
         },
         {
-          "heading": "Three scripts and two languages",
+          "heading": "1. Hieroglyphs at the top",
           "paragraphs": [
             {
-              "text": "The upper register is Egyptian in hieroglyphs, the middle is Egyptian in Demotic and the lower register is Ancient Greek. All three communicate the decree, with differences in formulation. The stone is a fragment of a much larger granodiorite stela. The hieroglyphic register has lost much of its text, so the surviving Greek and Demotic carry more of the decree.",
+              "text": "The upper register uses the monumental Egyptian script associated with temple inscriptions. The break cut away most of this version. The 14 surviving lines preserve only the end of the decree. Other copies help recover some of what is missing.",
               "sources": [
                 "https://www.britishmuseum.org/collection/object/Y_EA24",
                 "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf",
                 "https://www.attalus.org/egypt/rosettastone1.html"
               ]
             }
-          ],
-          "columns": [
-            "Register",
-            "Language",
-            "How to read the object"
-          ],
-          "rows": [
+          ]
+        },
+        {
+          "heading": "2. Demotic in the middle",
+          "paragraphs": [
             {
-              "cells": [
-                "Upper, hieroglyphic",
-                "Egyptian",
-                "The formal script of temple inscriptions. Much of this section is missing."
-              ],
+              "text": "This cursive Egyptian script was used for legal records, letters and other everyday writing. The middle register preserves 32 lines. Scholars could compare names and titles in this version with both the Greek and the surviving hieroglyphs.",
               "sources": [
+                "https://www.britishmuseum.org/collection/object/Y_EA24",
                 "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf",
-                "https://www.britishmuseum.org/collection/object/Y_EA24"
-              ]
-            },
-            {
-              "cells": [
-                "Middle, Demotic",
-                "Egyptian",
-                "The contemporary cursive script, rendered here by carving instead of ink."
-              ],
-              "sources": [
-                "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oimp32.pdf",
-                "https://www.britishmuseum.org/sites/default/files/2023-11/Room-4-Touch-Tour-Guide.pdf"
-              ]
-            },
-            {
-              "cells": [
-                "Lower, Greek alphabet",
-                "Ancient Greek",
-                "The version European scholars could already read and use for comparison."
-              ],
-              "sources": [
-                "https://arce.org/resource/rosetta-stone-unlocking-ancient-egyptian-language/",
-                "https://www.britishmuseum.org/sites/default/files/2023-11/Room-4-Touch-Tour-Guide.pdf"
+                "https://www.attalus.org/egypt/rosettastone1.html"
               ]
             }
           ]
         },
         {
-          "heading": "What the stone says about itself",
+          "heading": "3. Greek at the bottom",
           "paragraphs": [
             {
-              "text": "The Greek version ends with instructions to write the decree on hard stone in the three scripts visible on the slab. The copies were to stand near images of the king in temples. The decree sets out both the honors the priests had agreed to observe and a way to display that decision in the different registers of Ptolemaic government and ritual.",
+              "text": "The longest surviving register has 54 lines. Scholars could already read Greek, so they used it as a starting point. The final line directs that copies be engraved on stone in all three scripts and set near the king’s image in temples.",
               "sources": [
-                "https://www.attalus.org/egypt/rosettastone.html",
-                "https://www.attalus.org/egypt/rosettastone1.html",
-                "https://arce.org/resource/rosetta-stone-unlocking-ancient-egyptian-language/"
+                "https://www.britishmuseum.org/collection/object/Y_EA24",
+                "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf",
+                "https://www.attalus.org/egypt/rosettastone.html"
               ]
             }
           ]
@@ -705,7 +679,8 @@
                 "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf",
                 "https://catalogue.bnf.fr/ark%3A/12148/cb30219327z",
                 "https://www.bibliotheque-institutdefrance.fr/content/le-document-du-mois",
-                "https://mes.uchicago.edu/languages/ancient-egyptian-language-program"
+                "https://mes.uchicago.edu/languages/ancient-egyptian-language-program",
+                "https://gallica.bnf.fr/ark:/12148/bpt6k396352"
               ]
             }
           ]
@@ -714,7 +689,7 @@
           "heading": "From Alexandria to London",
           "paragraphs": [
             {
-              "text": "British and Ottoman forces defeated the French in 1801. With the capitulation at Alexandria, British officials took possession of the stone. It entered the British Museum in 1802, where it is catalogued as EA24. The military handover, the modern collection and the stone’s possible ancient display site are separate parts of its history.",
+              "text": "British and Ottoman forces defeated the French in 1801. British officials took possession of the stone under the capitulation at Alexandria. The British Museum received it in 1802 and displays it as EA24.",
               "sources": [
                 "https://www.britishmuseum.org/sites/default/files/2020-06/British-Museum_Egypt_Sudan_Newsletter3_2016.pdf",
                 "https://www.britishmuseum.org/sites/default/files/2023-11/Room-4-Touch-Tour-Guide.pdf",
@@ -794,6 +769,14 @@
         {
           "url": "https://www.repatriaterashid.org/",
           "title": "Repatriate Rashid, Egyptian petition for return"
+        },
+        {
+          "title": "BnF Gallica · Original scan of Champollion’s 1822 letter to Dacier",
+          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k396352"
+        },
+        {
+          "title": "Alexandra Nespoulous-Phalippou · The Memphis Decree and its surviving copies",
+          "url": "https://doi.org/10.1515/9783111608051-010"
         }
       ],
       "relatedGuideIds": [
