@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.127 — December 8, 2026
+
+Moves the dated voyage directory directly below the regional map and adds an original voyage illustration.
+
 ## 0.43.126 — December 8, 2026
 
 Maps the historic mosques of Timbuktu and the separate excavation sites at Gao, adds an Askia compound photograph and explains the debate over Tadmakka gold blanks.

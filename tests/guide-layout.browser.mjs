@@ -720,6 +720,13 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-voyages-africa.html");
+  const africanVoyages=page.locator("#connected-voyages");
+  assert.equal(await africanVoyages.locator("details").count(),15);
+  await page.getByRole("link",{name:"Browse dated voyages"}).click();
+  await page.waitForURL(/#connected-voyages$/);
+  await africanVoyages.locator("#voyage-beagle-1831-1836 summary").click();
+  await africanVoyages.getByRole("link",{name:"Follow this journey on the shared map"}).waitFor();
   await page.goto(url + "sites/world-timbuktu-gao-mali.html");
   const nigerSites=page.locator("#area-map svg a");
   assert.equal(await nigerSites.count(),9);

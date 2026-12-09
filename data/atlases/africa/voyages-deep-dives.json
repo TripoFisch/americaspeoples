@@ -8,9 +8,9 @@
       ],
       "category": "subjects",
       "title": "Africa and the Atlantic islands: linked voyages",
-      "description": "Ports, passages and return journeys linked to the same dated voyages already shown in the Americas and Pacific atlas.",
-      "intro": "Follow the voyages beyond the edge of one regional map. A departure port, an island stop and a return anchorage are parts of the same journey, with the same evidence and the same limits on what can be reconstructed.",
-      "scope": "This directory connects the existing voyage catalogue across regional guides. It does not add speculative stages or change the shared movie. Representative mapped anchors introduce the area; the complete dated regional list follows below.",
+      "description": "Compare documented ports, island stops and offshore passages from the Atlantic to the western Indian Ocean, then follow the complete voyages on the atlas.",
+      "intro": "From the Canary Islands to the Cape and Mauritius, these stops connect voyages that cross more than one atlas region. Choose a point for the recorded visit or passage. Open an itinerary to read its dated stops and follow the rest of its journey.",
+      "scope": "Selected encounters from fifteen voyages in the atlas catalogue. The opening map includes African coastal locations, Atlantic islands and western Indian Ocean ports.",
       "map": {
         "bounds": [
           -28,
@@ -18,7 +18,7 @@
           66,
           35
         ],
-        "scope": "Selected documented geographic anchors across the whole regional connection area. Dates label particular visits, not the foundation of the ports. Offshore sightings retain their offshore status.",
+        "scope": "Choose a numbered place for the recorded stop or passage. The itinerary cards below show other visits and their dates.",
         "points": [
           {
             "id": "port-1",
@@ -28,7 +28,7 @@
               14.91
             ],
             "date": "1832-01-16 – 1832-02-08",
-            "description": "One documented anchor in HMS Beagle: selected ship itinerary, 1831–1836. Volume II, pp. 51–56. Regional port stay; small sounding movements are not represented. The complete connection list below retains other visits and their separate dates.",
+            "description": "HMS Beagle anchored at Porto Praia in January 1832. Darwin went ashore on Santiago. FitzRoy’s account gives additional details of the stay.",
             "sources": [
               "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text",
               "https://darwin-online.org.uk/content/contentblock?itemID=A575&basepage=1&viewtype=text"
@@ -42,7 +42,7 @@
               28.09
             ],
             "date": "1492-09-06",
-            "description": "One documented anchor in Columbus: selected first-voyage anchors, 1492–1493. Journal, 6 September 1492. Departure observation; the preceding island movements are not resolved. The complete connection list below retains other visits and their separate dates.",
+            "description": "Columbus’s journal places departure from La Gomera on 6 September 1492, westward across the Atlantic.",
             "sources": [
               "https://ems.kcl.ac.uk/content/etext/e020.html"
             ]
@@ -55,7 +55,7 @@
               32.64
             ],
             "date": "1910-09-06 – 1910-09-09",
-            "description": "One documented anchor in Amundsen’s Fram · voyage to the Bay of Whales. Port call in the museum’s narrative chronology, where the crew learned about the change of plan. The complete connection list below retains other visits and their separate dates.",
+            "description": "Fram stopped at Funchal in September 1910. The Fram Museum’s expedition account records that Amundsen told the crew there about the plan to head south.",
             "sources": [
               "https://frammuseum.no/en/polar-history/expeditions/the-third-fram-expedition-1910-1914/"
             ]
@@ -68,7 +68,7 @@
               14.78
             ],
             "date": "1615-07-20 – 1615-08-01",
-            "description": "One documented anchor in Schouten and Le Maire · Eendracht around Cape Horn to Jacatra. Watering negotiations and stormy weather extended this coastal stay. The complete connection list below retains other visits and their separate dates.",
+            "description": "Schouten and Le Maire’s Eendracht stopped off the Cap-Vert peninsula in 1615. The published account describes negotiations over water and stormy weather.",
             "sources": [
               "https://archive.org/details/cu31924065997144"
             ]
@@ -81,7 +81,7 @@
               -15.95
             ],
             "date": "1617-03-31 – 1617-04-06",
-            "description": "One documented anchor in Schouten · Amsterdam return from Java. Amsterdam’s date is retained separately from the other vessel’s earlier arrival. The 6 March Cape passage is only a guess in the source and has no plotted fix. The complete connection list below retains other visits and their separate dates.",
+            "description": "Schouten was on Amsterdam when it reached Saint Helena in March 1617. The other return ship had arrived on a different date.",
             "sources": [
               "https://archive.org/details/cu31924065997144"
             ]
@@ -94,7 +94,7 @@
               -7.92
             ],
             "date": "1922-08-01",
-            "description": "One documented anchor in Frank Wild’s Quest · Antarctic survey and Atlantic return. Wild anchored at Ascension to take coal. The complete connection list below retains other visits and their separate dates.",
+            "description": "Quest anchored off Ascension on 1 August 1922 and took on coal during its Atlantic return.",
             "sources": [
               "https://www.gutenberg.org/cache/epub/58973/pg58973-images.html"
             ]
@@ -107,7 +107,7 @@
               -33.9
             ],
             "date": "1929-10-19",
-            "description": "One documented anchor in Mawson’s Discovery · first BANZARE field season. Discovery set out on the first BANZARE voyage. The complete connection list below retains other visits and their separate dates.",
+            "description": "Discovery left Cape Town on 19 October 1929 at the start of the first BANZARE voyage.",
             "sources": [
               "https://mawsonshuts.antarctica.gov.au/site/assets/files/1541/anarereportsno142.pdf"
             ]
@@ -120,7 +120,7 @@
               -34.36
             ],
             "date": "1522-05-19",
-            "description": "One documented anchor in Magellan–Elcano expedition: selected anchors, 1519–1522. Somos Afro, Victoria return chronology. Offshore passage anchor; no port visit or precise track is implied. The complete connection list below retains other visits and their separate dates.",
+            "description": "The record places Victoria off the Cape on 19 May 1522. It records a passage at sea.",
             "sources": [
               "https://philhistoricsites.nhcp.gov.ph/registry_database/mactan-ruta-ng-ekspedisyon-magallanes-elcano-sa-pilipinas/",
               "https://www.gutenberg.org/ebooks/74723",
@@ -135,7 +135,7 @@
               -20.16
             ],
             "date": "1836-04-29 – 1836-05-09",
-            "description": "One documented anchor in HMS Beagle: selected ship itinerary, 1831–1836. Volume II, p. 638. The complete connection list below retains other visits and their separate dates.",
+            "description": "The Beagle anchored at Port Louis on the homeward leg in 1836. Darwin’s itinerary distinguishes his visits on land from the ship’s movements.",
             "sources": [
               "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text",
               "https://darwin-online.org.uk/content/contentblock?itemID=A575&basepage=1&viewtype=text"
@@ -149,53 +149,48 @@
               -19.68
             ],
             "date": "1897-09-16",
-            "description": "One documented anchor in Joshua Slocum · Spray circumnavigation. The dated departure is used; the approximate length of stay is not turned into a falsely exact arrival. The complete connection list below retains other visits and their separate dates.",
+            "description": "Joshua Slocum records leaving Rodrigues on 16 September 1897. His account gives an approximate length of stay.",
             "sources": [
               "https://www.gutenberg.org/files/6317/6317-h/6317-h.htm"
             ]
           }
-        ]
+        ],
+        "heading": "Ports, island stops and offshore passages"
       },
       "sections": [
         {
-          "heading": "One journey across several regions",
+          "heading": "The Beagle on its way out and home",
           "paragraphs": [
             {
-              "text": "The dated lists retain each itinerary’s original descriptions. A documented landfall, a roadstead stay and a passage offshore are different kinds of evidence. Where the source leaves a gap, a linking animation is an illustration rather than a recovered daily ship track.",
+              "text": "In January 1832 the Beagle anchored at Porto Praia in Cabo Verde. Darwin wrote that the ship sailed on 8 February. On the homeward voyage in 1836 the Beagle stopped at Port Louis before heading toward the Cape. The diary and the ship’s narrative give different kinds of detail, including days spent on land and dated passages at sea.",
               "sources": [
+                "https://darwin-online.org.uk/converted/manuscripts/Darwin_C_R_BeagleDiary_EHBeagleDiary.html",
                 "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text",
-                "https://darwin-online.org.uk/content/contentblock?itemID=A575&basepage=1&viewtype=text",
-                "https://ems.kcl.ac.uk/content/etext/e020.html"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Read departures and returns together",
-          "paragraphs": [
-            {
-              "text": "The same port can occur more than once in a journey, and several expeditions can share a harbor. Keeping those visits separate makes it possible to follow preparation, outbound movement and return without turning a port into one timeless event.",
-              "sources": [
-                "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text",
-                "https://darwin-online.org.uk/content/contentblock?itemID=A575&basepage=1&viewtype=text",
-                "https://ems.kcl.ac.uk/content/etext/e020.html"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "3. Archival Coverage, Monsoon / Seasonal Constraints & Limits of Sea-Lane Maps",
-          "paragraphs": [
-            {
-              "text": "Historical route lines connecting Porto Praia, Santiago, La Gomera, departure, Funchal, Madeira aggregate recurring seasonal sailing tracks, diplomatic dispatches, and coastal provisioning harbors documented in Africa and the Atlantic islands: linked voyages rather than claiming every vessel followed identical GPS coordinates in every year.",
-              "sources": [
-                "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text"
-              ]
-            },
-            {
-              "text": "Unequal archival survival—where European admiralty logs or monumental stone harbors outnumber wooden dhow, outrigger, and domestic reed-papyrus records—makes comparative archaeological shipwrecks and bilingual inscriptions essential for reading ocean history evenly.",
-              "sources": [
                 "https://darwin-online.org.uk/content/contentblock?itemID=A575&basepage=1&viewtype=text"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Offshore evidence and island stops",
+          "paragraphs": [
+            {
+              "text": "The Victoria’s passage off the Cape of Good Hope records a position at sea. For comparison, the published account of Schouten’s return records an anchorage at Saint Helena. The itinerary cards preserve the distinction between sightings, offshore passages and landfalls.",
+              "sources": [
+                "https://archive.org/details/cu31924065997144",
+                "https://www.gutenberg.org/ebooks/74723",
+                "https://www.cultura.gob.es/dam/jcr%3Adfe6784f-db0b-4a48-bad4-6effb345a5ec/af-folleto-somosafro-web-def.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "A voyage can have several returns",
+          "paragraphs": [
+            {
+              "text": "Schouten and Le Maire sailed together on the outward voyage. The return accounts distinguish Amsterdam from the other ship and retain their separate arrivals. Some intervals have no dated positions. In the atlas, a link between recorded stops shows how the itinerary continues.",
+              "sources": [
+                "https://archive.org/details/cu31924065997144"
               ]
             }
           ]
@@ -245,6 +240,10 @@
         {
           "title": "Sailing Alone Around the World",
           "url": "https://www.gutenberg.org/files/6317/6317-h/6317-h.htm"
+        },
+        {
+          "title": "Darwin’s original Beagle diary, Cambridge University Library transcription",
+          "url": "https://darwin-online.org.uk/converted/manuscripts/Darwin_C_R_BeagleDiary_EHBeagleDiary.html"
         }
       ],
       "voyageIds": [
@@ -272,9 +271,14 @@
       ],
       "referenceMaps": [
         {
-          "title": "UNESCO WHC · Island of Gorée & African Maritime Ports",
-          "url": "https://whc.unesco.org/en/list/26/",
-          "description": "Reference port, maritime archive, or institutional corpus contextualizing Africa and the Atlantic islands: linked voyages."
+          "title": "The Beagle’s dated positions and shore visits",
+          "url": "https://darwin-online.org.uk/content/contentblock?itemID=A575&basepage=1&viewtype=text",
+          "description": "Darwin Online assembles the diary and ship records day by day, with the source of the coordinates."
+        },
+        {
+          "title": "The Magellan–Elcano return in the Spanish archival exhibition",
+          "url": "https://www.cultura.gob.es/dam/jcr%3Adfe6784f-db0b-4a48-bad4-6effb345a5ec/af-folleto-somosafro-web-def.pdf",
+          "description": "The catalogue maps the return and gives the African passages in the expedition chronology."
         }
       ]
     }

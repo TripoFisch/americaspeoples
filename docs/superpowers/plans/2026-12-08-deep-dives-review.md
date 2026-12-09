@@ -157,7 +157,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Namorotukunan](../../../sites/world-namorotukunan.html)
 - [x] [Nyayanga](../../../sites/world-nyayanga.html)
 - [x] [Timbuktu, Gao & Inland Niger Delta](../../../sites/world-timbuktu-gao-mali.html)
-- [ ] [Africa and the Atlantic islands: linked voyages](../../../sites/world-voyages-africa.html)
+- [x] [Africa and the Atlantic islands: linked voyages](../../../sites/world-voyages-africa.html)
 - [ ] [Australopithecus fossils and footprints across Africa](../../../sites/world-australopithecus-fossils.html)
 - [ ] [Early Art & First Settlements of Africa and the Middle East (to 100 BCE)](../../../sites/world-africa-middle-east-art-habitations.html)
 - [ ] [Egyptian writing, from hieroglyphs to household letters](../../../sites/world-egyptian-writing.html)

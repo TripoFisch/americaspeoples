@@ -2802,9 +2802,9 @@
       "width": 1200,
       "height": 900,
       "sha256": "cf57917e63be42cea71b88deffa4238cb017b9c1e02742cc5ae3208eafa9919f",
-      "title": "Africa and the Atlantic islands: linked voyages",
+      "title": "São Filipe Fortress, Cidade Velha, Cabo Verde",
       "alt": "São Filipe Fortress in Cidade Velha, Cabo Verde",
-      "caption": "São Filipe Fortress in Cidade Velha, Cabo Verde",
+      "caption": "São Filipe Fortress stands at Cidade Velha, elsewhere on Santiago Island. The mapped Beagle stop is the anchorage at Porto Praia.",
       "credit": "Gagum from Lisbon, Portugal",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:CidadeVelha-SaoFelipe2.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/CidadeVelha-SaoFelipe2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -4083,6 +4083,24 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Tombeau_dAskia_in_Gao_by_David_Sessoms.jpg",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "hms-beagle-conrad-martens",
+      "guideIds": [
+        "world-voyages-africa"
+      ],
+      "file": "hms-beagle-conrad-martens.jpg",
+      "width": 1235,
+      "height": 821,
+      "sha256": "f9683c2d34c521556cd557208d28e48cbe0aca4d5aa09e247c0eff0fe54de374",
+      "title": "HMS Beagle by voyage artist Conrad Martens",
+      "alt": "Watercolor of a sailing ship beneath steep hills in Tierra del Fuego.",
+      "caption": "Conrad Martens painted the Beagle in the waters of Tierra del Fuego during the same voyage. Use the dated itinerary to follow it beyond the African and Atlantic stops.",
+      "credit": "Conrad Martens",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/HMS_Beagle_by_Conrad_Martens.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   ]
 }
