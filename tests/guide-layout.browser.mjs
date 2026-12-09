@@ -720,6 +720,13 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-lucy.html");
+  const lucyCast=page.locator(".world-guide-opening .world-media-plan");
+  await lucyCast.locator("img").evaluate(img=>img.decode());
+  assert.equal(await lucyCast.getByRole("link").count(),2);
+  await lucyCast.getByRole("link",{name:/Pelvis and walking/}).click();
+  await page.waitForURL(/#reading-1$/);
+  assert.match(await page.locator("#reading-1").textContent(),/supported her weight/);
   await page.goto(url + "sites/world-indian-ocean-monsoon.html");
   const winds=page.locator(".world-guide-opening .world-media-plan").getByRole("link");
   assert.equal(await winds.count(),2);

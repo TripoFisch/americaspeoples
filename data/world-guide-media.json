@@ -2603,9 +2603,9 @@
       "width": 1200,
       "height": 1200,
       "sha256": "1164310073c7deea56a85ddbb622eda681292d52ed83f66c3df6a9c8d8afb1fa",
-      "title": "Lucy and her world",
-      "alt": "Australopithecus afarensisIMG 2928-black",
-      "caption": "Australopithecus afarensisIMG 2928-black",
+      "title": "Reconstructed Australopithecus afarensis skull",
+      "alt": "Museum reconstruction of an australopith skull, with dark fossil fragments surrounded by lighter reconstructed parts.",
+      "caption": "A museum reconstruction of an Australopithecus afarensis skull. The lighter parts show reconstructed anatomy.",
       "credit": "Rama",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australopithecus_afarensisIMG_2928-black.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Australopithecus_afarensisIMG_2928-black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -3943,7 +3943,8 @@
     {
       "id": "laetoli-site-s-photo",
       "guideIds": [
-        "world-laetoli"
+        "world-laetoli",
+        "world-lucy"
       ],
       "file": "laetoli-site-s-photo.jpg",
       "width": 1792,
@@ -4191,6 +4192,24 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Changsha_bowls_from_the_Belitung_shipwreck%2C_ArtScience_Museum%2C_Singapore_-_20110618-02.jpg",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "lucy-skeleton-cast-paris",
+      "guideIds": [
+        "world-lucy"
+      ],
+      "file": "lucy-skeleton-cast-paris.jpg",
+      "width": 622,
+      "height": 1500,
+      "sha256": "2f07486255fb4149bbd42a56a66400ab1f93867f9956b59f4b8064314193bd2d",
+      "title": "Lucy’s surviving bones",
+      "alt": "Cast of the surviving pieces of Lucy’s skull, lower jaw, ribs, arm bones, pelvis and legs, arranged against a dark background.",
+      "caption": "Cast of A.L. 288-1 from the Muséum national d’Histoire naturelle, Paris. The layout shows gaps where parts of the skeleton are missing. Photograph resized.",
+      "credit": "Wikimedia Commons contributor 120",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucy_blackbg.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Lucy_blackbg.jpg",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"
     }
   ]
 }

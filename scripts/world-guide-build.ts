@@ -170,6 +170,8 @@ const worldGuideOpeningCSS=`
 .world-guide-sidebar .world-study-play{margin-top:.8rem}
 .world-guide-reading>section>p{max-width:75ch}
 .world-guide-opening .world-map,.world-guide-feature figure,.world-writing-feature{margin:0}
+.world-lucy-opening .world-media-plan{max-width:228px;margin-inline:auto}
+.world-lucy-opening figcaption{max-width:62ch;margin:0.65rem auto 0}
 .world-guide-opening .map-findings-drawer,.world-guide-opening .world-map figcaption{margin-top:.85rem}
 .world-guide-opening .guide-map-viewport{max-height:480px}
 .world-guide-opening .guide-map-viewer:not(:fullscreen) .guide-map-viewport{max-height:min(480px,65vh)}
@@ -191,6 +193,7 @@ const featureMediaIds:Partial<Record<string,string>>={
  'world-laetoli':'laetoli-field-map',
  'world-shungura':'omo-79-stratigraphy',
  'world-indian-ocean-monsoon':'maury-monsoon-chart',
+ 'world-lucy':'lucy-skeleton-cast-paris',
  'world-roman-cities':'pont-du-gard-aqueduct',
  'world-roman-transformations':'theodosian-walls-constantinople',
 };
@@ -221,10 +224,13 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
   const familyTreeHTML=guide.id==='world-human-family'?renderHumanFamilyTreeSection(world,speciesMedia):'';
   const featuredImage=media.find(image=>image.id===featureMediaIds[guide.id]&&image.guideIds.includes(guide.id));
   const writingFeature=allTexts?writing.find(example=>example.id==='maya-fresh-cacao-cup'):guide.id==='world-egyptian-writing'?pairs.find(example=>example.id==='egypt-heqanakht-rations'):undefined;
-  const feature=guide.id==="world-mecca"?hajjRouteFigure():familyTreeHTML?renderHumanFamilyOverview():writingFeature?writingFeatureHTML(writingFeature):featuredImage?`<div class="world-guide-feature">${worldGuideMediaFigure(featuredImage,true,guide.id==='world-great-zimbabwe'?[
+  const feature=guide.id==="world-mecca"?hajjRouteFigure():familyTreeHTML?renderHumanFamilyOverview():writingFeature?writingFeatureHTML(writingFeature):featuredImage?`<div class="world-guide-feature${guide.id==="world-lucy"?" world-lucy-opening":""}">${worldGuideMediaFigure(featuredImage,true,guide.id==='world-great-zimbabwe'?[
     {href:'#reading-0',label:'Hill Complex',x:42,y:46},
     {href:'#reading-1',label:'Great Enclosure',x:46,y:64},
     {href:'#reading-2',label:'Valley Enclosures',x:55,y:55},
+  ]:guide.id==='world-lucy'?[
+    {href:'#reading-0',label:'Lower jaw and discovery',x:52,y:19},
+    {href:'#reading-1',label:'Pelvis and walking',x:72,y:53},
   ]:guide.id==='world-indian-ocean-monsoon'?[
     {href:'#reading-0',label:'February winds',x:24,y:59},
     {href:'#reading-1',label:'August winds',x:72,y:59},

@@ -8,8 +8,8 @@
       ],
       "category": "subjects",
       "title": "Lucy and her world",
-      "description": "A 3.2-million-year-old skeleton from Hadar, and the fossils and footprints that help explain how her species moved.",
-      "intro": "On November 24, 1974, Donald Johanson and Tom Gray found the first fragments of a remarkably complete skeleton at Hadar in Ethiopia’s Afar region. Known as Lucy and as Dinkinesh in Amharic, and catalogued as AL 288-1, she lived about 3.2 million years ago. Her bones connect the story of discovery to a much older story of walking on two legs.",
+      "description": "Explore Lucy’s surviving bones, where she was found and what nearby fossils and footprints reveal about walking and climbing.",
+      "intro": "Lucy, or Dinkinesh, lived in what is now Ethiopia just under 3.18 million years ago. The opening photograph shows a cast of the bones that survived. Select a marker on the cast to read what the jaw, pelvis and limbs reveal.",
       "scope": "Lucy’s find area in the Afar and selected East African evidence for Australopithecus afarensis and other hominins of its time.",
       "map": {
         "bounds": [
@@ -18,16 +18,16 @@
           42.3,
           12.7
         ],
-        "scope": "Approximate modern research localities. The regional extent links Hadar and Dikika to Laetoli in northern Tanzania.",
+        "scope": "The markers locate research areas. The Hadar point marks the locality of the Lucy discovery. The Laetoli markers and footprint panels are in the linked Laetoli guide.",
         "points": [
           {
             "id": "hadar",
-            "label": "Hadar, Ethiopia",
+            "label": "Hadar · Lucy (A.L. 288-1)",
             "coordinates": [
               40.61,
               11.15
             ],
-            "date": "About 3.2 Ma",
+            "date": "Just under 3.18 Ma",
             "description": "Lucy’s skeleton, AL 288-1, was recovered in the Hadar research area.",
             "sources": [
               "https://iho.asu.edu/aboutLucy",
@@ -77,18 +77,20 @@
               "https://whc.unesco.org/document/155246"
             ]
           }
-        ]
+        ],
+        "heading": "Lucy’s find area and other East African evidence"
       },
       "sections": [
         {
           "heading": "A skeleton from Hadar",
           "paragraphs": [
             {
-              "text": "Johanson and Gray were returning from a survey when they spotted a fragment of arm bone. The search recovered parts of the skull, trunk, pelvis and limbs, together representing about 40 percent of an individual skeleton by bone count. Lucy was assigned to Australopithecus afarensis, a species named for the Afar.",
+              "text": "Donald Johanson and Tom Gray found the first fragments at Hadar on November 24, 1974. The team recovered parts of the lower jaw, skull, ribs, spine, pelvis and limbs. Many of the hands and feet are missing. The catalogued specimen is A.L. 288-1.",
               "sources": [
                 "https://iho.asu.edu/aboutLucy",
                 "https://humanorigins.si.edu/evidence/human-fossils/fossils/al-288-1",
-                "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis"
+                "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis",
+                "https://www.nhm.ac.uk/discover/australopithecus-afarensis-lucy-species.html"
               ]
             },
             {
@@ -98,9 +100,16 @@
               ]
             },
             {
-              "text": "Lucy’s fused bones and erupted wisdom teeth indicate an adult. The National Museum of Ethiopia in Addis Ababa holds the original fossil. Researchers can study and exhibit casts made from molds of the bones.",
+              "text": "Lucy’s fused bones and erupted wisdom teeth indicate an adult. Many displays use casts, including the one above. Reconstructed skulls fill in areas where no original bone survived.",
               "sources": [
-                "https://iho.asu.edu/aboutLucy"
+                "https://iho.asu.edu/aboutLucy",
+                "https://www.nhm.ac.uk/discover/australopithecus-afarensis-lucy-species.html"
+              ]
+            },
+            {
+              "text": "Later analysis identified one vertebra once associated with the skeleton as belonging to a fossil monkey. Researchers sort the associated bones by preserving the find context and comparing details of their anatomy.",
+              "sources": [
+                "https://doi.org/10.1016/j.jhevol.2015.05.007"
               ]
             }
           ]
@@ -109,17 +118,20 @@
           "heading": "Walking on two feet",
           "paragraphs": [
             {
-              "text": "Lucy’s pelvis, thigh and knee preserve the alignment and joint structure of a biped. In combination, bones from the same skeleton bring more information about how she moved than a single fossil joint could provide. The species retained features, including curved finger bones, consistent with climbing.",
+              "text": "The pelvis and thigh show how Lucy supported her weight when walking on two legs. The fossils preserve enough of the hip and leg to study their relationship. Other fossils attributed to the species, including Selam’s shoulder blades, have features compatible with climbing.",
               "sources": [
                 "https://iho.asu.edu/aboutLucy",
-                "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis"
+                "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis",
+                "https://www.nhm.ac.uk/discover/australopithecus-afarensis-lucy-species.html",
+                "https://doi.org/10.1126/science.1230128"
               ]
             },
             {
-              "text": "At Laetoli, the Site G footprints record actual steps in volcanic sediment. They predate Lucy by almost half a million years, and their usual attribution to Australopithecus afarensis rests on the track anatomy and the fossils found at Laetoli. An unusual neighboring trail from Site A suggests another form of bipedal gait.",
+              "text": "At Laetoli, footprints at G and S record actual steps on a surface dated to about 3.66 million years ago. They are usually attributed to *Australopithecus afarensis*. The unusual trail at Site A may record a different gait and a different species.",
               "sources": [
                 "https://www.nature.com/articles/s41586-021-04187-7",
-                "https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails"
+                "https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails",
+                "https://doi.org/10.7554/eLife.19568"
               ]
             }
           ]
@@ -196,6 +208,22 @@
         {
           "title": "Ngorongoro Conservation Area Authority · Laetoli site impact assessment and coordinates",
           "url": "https://whc.unesco.org/document/155246"
+        },
+        {
+          "title": "Natural History Museum, the Lucy skeleton and its missing elements",
+          "url": "https://www.nhm.ac.uk/discover/australopithecus-afarensis-lucy-species.html"
+        },
+        {
+          "title": "Green and Alemseged, Selam’s shoulder blades and climbing",
+          "url": "https://doi.org/10.1126/science.1230128"
+        },
+        {
+          "title": "Meyer and colleagues, reassessment of Lucy’s vertebral remains",
+          "url": "https://doi.org/10.1016/j.jhevol.2015.05.007"
+        },
+        {
+          "title": "Masao and colleagues, footprint photographs and Site S at Laetoli",
+          "url": "https://doi.org/10.7554/eLife.19568"
         }
       ],
       "relatedGuideIds": [
@@ -204,13 +232,19 @@
         "world-laetoli",
         "world-hadar-oldowan",
         "world-australopithecus-fossils",
-        "world-pre-1ma-world"
+        "world-pre-1ma-world",
+        "world-dikika-tools"
       ],
       "referenceMaps": [
         {
           "title": "Wynn et al. · The geology of Dikika’s juvenile skeleton (Nature, 2006)",
           "url": "https://www.nature.com/articles/nature05048",
           "description": "The Dikika geological study places the juvenile find area in the Afar’s fossil-bearing landscape."
+        },
+        {
+          "title": "The field map of Laetoli Sites G, S and A",
+          "url": "https://www.nature.com/articles/s41586-021-04187-7/figures/1",
+          "description": "Compare the original locations and see where the Site A footprints were recorded."
         }
       ]
     },

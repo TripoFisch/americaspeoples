@@ -982,7 +982,7 @@
       ],
       "category": "subjects",
       "title": "Lucy and her world",
-      "description": "A 3.2-million-year-old skeleton from Hadar, and the fossils and footprints that help explain how her species moved.",
+      "description": "Explore Lucy’s surviving bones, where she was found and what nearby fossils and footprints reveal about walking and climbing.",
       "href": "sites/world-lucy.html",
       "relatedGuideIds": [
         "world-human-family",
@@ -990,7 +990,8 @@
         "world-laetoli",
         "world-hadar-oldowan",
         "world-australopithecus-fossils",
-        "world-pre-1ma-world"
+        "world-pre-1ma-world",
+        "world-dikika-tools"
       ]
     },
     {

@@ -163,7 +163,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Egyptian writing, from hieroglyphs to household letters](../../../sites/world-egyptian-writing.html)
 - [x] [Ibn Battuta’s Twenty-Nine Years Across the Afro-Eurasian World](../../../sites/world-ibn-battuta.html)
 - [x] [Indian Ocean Monsoon Trade Before European Sails](../../../sites/world-indian-ocean-monsoon.html)
-- [ ] [Lucy and her world](../../../sites/world-lucy.html)
+- [x] [Lucy and her world](../../../sites/world-lucy.html)
 - [x] [Ten early traces of hominin activity](../../../sites/world-earliest-activity.html)
 - [ ] [The Bantu Expansion Across Sub-Saharan Africa](../../../sites/world-bantu-dispersal.html)
 - [ ] [The Congo River: connections, rapids and rainforest histories](../../../sites/world-congo-river.html)
