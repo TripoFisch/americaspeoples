@@ -280,9 +280,9 @@
       ],
       "category": "places",
       "title": "Great Zimbabwe and the Zimbabwe Plateau",
-      "description": "Monumental dry-stone granite architecture, gold metallurgy, and regional Southern African states across Mapungubwe, Mapela, Great Zimbabwe, and Khami.",
-      "intro": "Built from fitted courses of split granite without mortar, Great Zimbabwe was Southern Africa’s largest precolonial urban capital. Rather than an isolated marvel, modern Bayesian radiocarbon work places it inside a polycentric network connecting Limpopo Valley centers, southwestern plateau hills, and Indian Ocean gold trade.",
-      "scope": "Middle-to-Late Iron Age sequences across the Shashe-Limpopo Basin and Zimbabwe Plateau, c. 900–1700 CE.",
+      "description": "Explore the Hill Complex, Great Enclosure, Valley Enclosures and the water system of Great Zimbabwe, with a map of related centres on the plateau and in the Limpopo basin.",
+      "intro": "Start with the survey map to find the hilltop compounds, the Great Enclosure and the homes in the valley. The city’s granite walls are its most visible remains. Excavations and water studies also tell us how people lived around them.",
+      "scope": "Great Zimbabwe and selected stone-built settlements in the Zimbabwe Plateau and Shashe–Limpopo basin.",
       "map": {
         "bounds": [
           27,
@@ -290,7 +290,7 @@
           32.5,
           -19.2
         ],
-        "scope": "Southern African plateau and Shashe-Limpopo confluence research localities. Points locate monumental capitals and stratified excavations, not territorial borders.",
+        "scope": "This regional map compares sites with overlapping histories. The opening survey map shows the much smaller area of Great Zimbabwe itself.",
         "points": [
           {
             "id": "great-zimbabwe",
@@ -299,29 +299,27 @@
               30.93,
               -20.27
             ],
-            "date": "c. 1100–1450 CE",
-            "description": "Hill Complex, Great Enclosure, Valley compounds, and surrounding unwalled dhaka town neighborhoods.",
+            "date": "Major construction in the second millennium CE",
+            "description": "The Hill Complex, Great Enclosure and Valley Enclosures form the core of a city with many earthen dwellings beyond the stone walls.",
             "sources": [
+              "https://www.nmmz.co.zw/southern-region-masvingo/",
+              "https://doi.org/10.1017/s0003598x00097726",
               "https://doi.org/10.1017/s0003598x00049516",
-              "https://doi.org/10.1163/21915784-20200006",
-              "https://whc.unesco.org/en/list/364/",
-              "https://www.zamaniproject.org/site-zimbabwe-Great-Zimbabwe.html",
-              "https://www.metmuseum.org/essays/great-zimbabwe-11th-15th-century"
+              "https://doi.org/10.1163/21915784-20200006"
             ]
           },
           {
             "id": "mapungubwe",
-            "label": "Mapungubwe Hill & K2",
+            "label": "Mapungubwe Hill and K2",
             "coordinates": [
               29.37,
               -22.2
             ],
-            "date": "c. 1000–1300 CE",
-            "description": "Shashe-Limpopo basin capital where sacred hilltop kingship, stone terracing, and royal gold burials developed.",
+            "date": "About 1000–1300 CE",
+            "description": "K2 and Mapungubwe preserve related but distinct occupations. Mapungubwe’s hilltop burials include gold objects.",
             "sources": [
-              "https://doi.org/10.17159/sajs.2021/8980",
               "https://whc.unesco.org/en/list/1099/",
-              "https://intchron.org/sadb/record"
+              "https://doi.org/10.17159/sajs.2021/8980"
             ]
           },
           {
@@ -331,8 +329,8 @@
               28.92,
               -20.88
             ],
-            "date": "c. 1050–1400 CE",
-            "description": "Southwestern plateau terraced hilltop revealing monumental elite architecture roughly contemporaneous with K2–Mapungubwe.",
+            "date": "Terrace activity from the eleventh century CE",
+            "description": "The excavators argue that early stone-walled terraces at Mapela complicate a single-centre model of political development.",
             "sources": [
               "https://doi.org/10.1371/journal.pone.0111224"
             ]
@@ -344,8 +342,8 @@
               29.3,
               -21.15
             ],
-            "date": "Early 2nd millennium CE",
-            "description": "Southern Zambezian settlement linking Limpopo and plateau agropastoral social networks.",
+            "date": "Early second millennium CE",
+            "description": "The settlement adds a smaller site to the regional evidence for farming, herding and exchange.",
             "sources": [
               "https://doi.org/10.1080/0067270x.2022.2115262"
             ]
@@ -357,92 +355,77 @@
               28.41,
               -20.16
             ],
-            "date": "c. 1400–1685 CE",
-            "description": "Western Torwa/Butua stone-terraced capital characterized by decorated retaining walls and Ming/European trade goods.",
+            "date": "Late fifteenth century and later",
+            "description": "Tiered retaining walls carry patterned stonework. The settlement expanded as Great Zimbabwe’s political role changed.",
             "sources": [
               "https://doi.org/10.1080/0067270x.2018.1540217",
               "https://whc.unesco.org/en/list/365/"
             ]
           }
-        ]
+        ],
+        "heading": "Great Zimbabwe and nearby centres"
       },
       "sections": [
         {
-          "heading": "Re-threading the chronology and urban layout",
+          "heading": "Hill Complex: stone walls and the houses behind them",
           "paragraphs": [
             {
-              "text": "Antiquarian treasure hunting by colonial syndicates in the late nineteenth century destroyed crucial stratigraphy inside Great Zimbabwe’s Great Enclosure. Careful re-examination of archival excavations alongside Bayesian radiocarbon modeling shows stone-walled phases overlapping Mapungubwe and peaking in the fourteenth and fifteenth centuries CE.",
+              "text": "Builders used granite from nearby outcrops. On the hill, walls enclose rooms and connect natural boulders and steep slopes. Archaeologists also found compacted earthen floors and foundations from buildings made with dhaka, an earth construction material. These buildings made up much of the inhabited city and survive less visibly than the walls.",
               "sources": [
-                "https://doi.org/10.1017/s0003598x00049516",
+                "https://www.nmmz.co.zw/southern-region-masvingo/",
                 "https://doi.org/10.1017/s0003598x00097726"
-              ]
-            },
-            {
-              "text": "Beyond the iconic curved granite walls (P-style and Q-style coursing) and Conical Tower, dense residential compounds of beaten dhaka clay floors surrounded the stone enclosures, where residents smelted iron and gold, spun cotton, kept cattle, and hosted craftsmen alongside royal court complexes.",
-              "sources": [
-                "https://doi.org/10.1163/21915784-20200006",
-                "https://doi.org/10.1007/s10437-013-9142-3"
-              ]
-            }
-          ],
-          "columns": [
-            "Capital / Site",
-            "Peak Chronology",
-            "Architectural & Political Significance"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "K2 & Mapungubwe",
-                "c. 1000–1300 CE",
-                "Transition from valley cattle kraal center to sacred hilltop terrace capital"
-              ],
-              "sources": [
-                "https://doi.org/10.17159/sajs.2021/8980"
-              ]
-            },
-            {
-              "cells": [
-                "Mapela Hill",
-                "c. 1050–1400 CE",
-                "Early terraced prestige walls challenging single-origin models of Zimbabwe complexity"
-              ],
-              "sources": [
-                "https://doi.org/10.1371/journal.pone.0111224"
-              ]
-            },
-            {
-              "cells": [
-                "Great Zimbabwe",
-                "c. 1100–1450 CE",
-                "Monolithic soapstone birds, Conical Tower, gold crucibles, and coastal trade ties"
-              ],
-              "sources": [
-                "https://doi.org/10.1017/s0003598x00049516",
-                "https://doi.org/10.1080/0067270x.2011.580149"
-              ]
-            },
-            {
-              "cells": [
-                "Khami (Torwa-Butua)",
-                "c. 1400–1685 CE",
-                "Checkered terraced platforms after Great Zimbabwe’s political decentralization"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/0067270x.2018.1540217",
-                "https://doi.org/10.1146/annurev-anthro-041224-121751"
               ]
             }
           ]
         },
         {
-          "heading": "Cattle, gold and Indian Ocean exchange",
+          "heading": "Great Enclosure: dating the walls and the tower",
           "paragraphs": [
             {
-              "text": "Archaeological syntheses increasingly move away from simple diffusion models toward multi-centric state formation across southern Zambezia. Local alluvial and reef gold mining, cattle herding, and ivory hunting fueled long-distance exchange reaching Swahili ports such as Kilwa Kisiwani.",
+              "text": "The broad curving wall and conical tower belong to the city’s monumental phases. Early digging removed or mixed many of the deposits that would normally date construction. Chirikure and colleagues combine later radiocarbon results with stratigraphy and earlier records. Huffman and Woodborne’s later model extends a phase of mixed P, P/Q and Q walling to about 1285–1395 CE. These are proposed phases for groups of deposits and walls. The tower has no securely established single function.",
               "sources": [
-                "https://doi.org/10.1146/annurev-anthro-041224-121751",
-                "https://doi.org/10.1177/1469605312457291"
+                "https://doi.org/10.1017/s0003598x00049516",
+                "https://doi.org/10.1163/21915784-20200006",
+                "https://www.metmuseum.org/essays/great-zimbabwe"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Valley Enclosures: homes, craft and exchange",
+          "paragraphs": [
+            {
+              "text": "The valley walls enclose the remains of compounds, and excavations have also identified houses and craft debris beyond the walled areas. Imported ceramics and glass beads reached the city through exchange connected to the Indian Ocean. They complement evidence for metalworking and household life at the site.",
+              "sources": [
+                "https://doi.org/10.1017/s0003598x00097726",
+                "https://www.nmmz.co.zw/southern-region-masvingo/",
+                "https://www.metmuseum.org/essays/great-zimbabwe"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Water: why the excavation pits matter",
+          "paragraphs": [
+            {
+              "text": "Researchers used airborne laser scanning, soils and local knowledge to examine closed depressions known as dhaka pits. Some had been understood as places to extract clay. Pikirayi and colleagues found evidence that at least some also held water and place them in a wider system with springs and wells. The study leaves the construction dates of the water features open.",
+              "sources": [
+                "https://doi.org/10.1016/j.ancene.2022.100357",
+                "https://www.repository.cam.ac.uk/items/b219ba1a-4c42-4ecb-beee-abc592f28ec7"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Mapela, Mapungubwe and Khami",
+          "paragraphs": [
+            {
+              "text": "Mapungubwe Hill and K2 preserve distinct parts of the Limpopo sequence. At Mapela, early activity on stone terraces overlaps with that sequence. The excavators argue for several centres of change across the region. Khami’s later patterned retaining walls and platforms show how building practices developed in the west of the plateau.",
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0111224",
+                "https://doi.org/10.17159/sajs.2021/8980",
+                "https://doi.org/10.1080/0067270x.2018.1540217",
+                "https://whc.unesco.org/en/list/365/"
               ]
             }
           ]
@@ -450,72 +433,60 @@
       ],
       "sources": [
         {
-          "title": "Chirikure et al. (2013) · A Bayesian chronology for Great Zimbabwe: re-threading the sequence of a vandalised monument (Antiquity)",
-          "url": "https://doi.org/10.1017/s0003598x00049516"
+          "title": "National Museums and Monuments of Zimbabwe, Great Zimbabwe",
+          "url": "https://www.nmmz.co.zw/southern-region-masvingo/"
         },
         {
-          "title": "Chirikure et al. (2008) · Inside and outside the dry stone walls: revisiting the material culture of Great Zimbabwe (Antiquity)",
-          "url": "https://doi.org/10.1017/s0003598x00097726"
-        },
-        {
-          "title": "Huffman et al. (2020) · AMS Dates and the Chronology of Great Zimbabwe (Journal of African Archaeology)",
-          "url": "https://doi.org/10.1163/21915784-20200006"
-        },
-        {
-          "title": "Pikirayi et al. (2011) · Debating Great Zimbabwe (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2011.580149"
-        },
-        {
-          "title": "Chirikure et al. (2013) · New Pathways of Sociopolitical Complexity in Southern Africa (African Archaeological Review)",
-          "url": "https://doi.org/10.1007/s10437-013-9142-3"
-        },
-        {
-          "title": "Huffman et al. (2021) · New AMS dates for the Middle Iron Age in the Mapungubwe landscape (South African Journal of Science)",
-          "url": "https://doi.org/10.17159/sajs.2021/8980"
-        },
-        {
-          "title": "Chirikure et al. (2014) · Zimbabwe Culture before Mapungubwe: New Evidence from Mapela Hill, South-Western Zimbabwe (PLoS ONE)",
-          "url": "https://doi.org/10.1371/journal.pone.0111224"
-        },
-        {
-          "title": "Scholfield et al. (2022) · Mtanye revisited: new insights into the Middle Iron Age of southern Zambezia (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2022.2115262"
-        },
-        {
-          "title": "Mukwende et al. (2018) · The chronology, craft production and economy of the Butua capital of Khami, southwestern Zimbabwe (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2018.1540217"
-        },
-        {
-          "title": "Chirikure et al. (2012) · When science alone is not enough: Radiocarbon timescales, history, ethnography and elite settlements in southern Africa (Journal of Social Archaeology)",
-          "url": "https://doi.org/10.1177/1469605312457291"
-        },
-        {
-          "title": "Manyanga et al. (2026) · Early State Formation in Southern Africa: A Reappraisal (Annual Review of Anthropology)",
-          "url": "https://doi.org/10.1146/annurev-anthro-041224-121751"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Great Zimbabwe National Monument (364)",
+          "title": "UNESCO World Heritage Centre, Great Zimbabwe",
           "url": "https://whc.unesco.org/en/list/364/"
         },
         {
-          "title": "Zamani Project (UCT) — Great Zimbabwe 3D/GIS documentation",
-          "url": "https://www.zamaniproject.org/site-zimbabwe-Great-Zimbabwe.html"
+          "title": "Chirikure and colleagues, modelled chronology of excavated areas",
+          "url": "https://doi.org/10.1017/s0003598x00049516"
         },
         {
-          "title": "The Metropolitan Museum of Art — Great Zimbabwe (11th–15th Century)",
-          "url": "https://www.metmuseum.org/essays/great-zimbabwe-11th-15th-century"
+          "title": "Huffman and Woodborne, later AMS dates and walling sequence",
+          "url": "https://doi.org/10.1163/21915784-20200006"
         },
         {
-          "title": "UNESCO World Heritage Centre — Mapungubwe Cultural Landscape (1099)",
+          "title": "Chirikure and Pikirayi, finds inside and outside the walls",
+          "url": "https://doi.org/10.1017/s0003598x00097726"
+        },
+        {
+          "title": "Pikirayi and colleagues, mapping and interpretation of dhaka pits",
+          "url": "https://doi.org/10.1016/j.ancene.2022.100357"
+        },
+        {
+          "title": "Pikirayi and colleagues, Great Zimbabwe’s water",
+          "url": "https://www.repository.cam.ac.uk/items/b219ba1a-4c42-4ecb-beee-abc592f28ec7"
+        },
+        {
+          "title": "Chirikure and colleagues, terrace excavations at Mapela Hill",
+          "url": "https://doi.org/10.1371/journal.pone.0111224"
+        },
+        {
+          "title": "Huffman and Woodborne, dating the Middle Iron Age in the Limpopo landscape",
+          "url": "https://doi.org/10.17159/sajs.2021/8980"
+        },
+        {
+          "title": "UNESCO World Heritage Centre, Mapungubwe",
           "url": "https://whc.unesco.org/en/list/1099/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Khami Ruins National Monument (365)",
+          "title": "Excavation and contextual research at Mtanye",
+          "url": "https://doi.org/10.1080/0067270x.2022.2115262"
+        },
+        {
+          "title": "Research on Khami’s settlement chronology and land use",
+          "url": "https://doi.org/10.1080/0067270x.2018.1540217"
+        },
+        {
+          "title": "UNESCO World Heritage Centre, Khami",
           "url": "https://whc.unesco.org/en/list/365/"
         },
         {
-          "title": "IntChron / Southern African Radiocarbon Database (SADB)",
-          "url": "https://intchron.org/sadb/record"
+          "title": "Metropolitan Museum of Art, Great Zimbabwe’s settlement and material culture",
+          "url": "https://www.metmuseum.org/essays/great-zimbabwe"
         }
       ],
       "relatedGuideIds": [
@@ -525,15 +496,16 @@
       ],
       "referenceMaps": [
         {
-          "title": "Official Site Dossier & Maps · Great Zimbabwe and the Zimbabwe Plateau",
-          "url": "https://whc.unesco.org/en/list/364/",
-          "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Great Zimbabwe and the Zimbabwe Plateau."
+          "title": "Great Zimbabwe survey and building models",
+          "url": "https://www.zamaniproject.org/site-zimbabwe-Great-Zimbabwe.html",
+          "description": "Zamani Project documentation of the stone complexes with photographs, 3D models and plans."
+        },
+        {
+          "title": "Great Zimbabwe water survey, original figures",
+          "url": "https://doi.org/10.1016/j.ancene.2022.100357",
+          "description": "Figures 1 and 6 show the monumental core and the depressions mapped in the surrounding catchment."
         }
-      ],
-      "sectionAliases": {
-        "reading-2": "reading-0",
-        "reading-3": "area-map"
-      }
+      ]
     },
     {
       "id": "world-aksum",
@@ -542,189 +514,159 @@
       ],
       "category": "places",
       "title": "Aksum, Yeha and the Northern Horn Highlands",
-      "description": "From Pre-Aksumite temples at Yeha and the Red Sea port of Adulis to Aksum’s monolithic stelae and Lalibela’s medieval rock-hewn churches.",
-      "intro": "Highland communities in northern Ethiopia and Eritrea domesticated teff and finger millet, erected stone temples by 800 BCE, and forged the Kingdom of Aksum—an international power minting its own coinage and linking the African interior with Rome, Persia, and India.",
-      "scope": "Archaeological sequences across Tigray, Eritrea, and Lasta highlands from c. 800 BCE to the Gondar era.",
+      "description": "See the stelae and burial grounds of Aksum, the early monuments at Yeha, the excavated basilica at Beta Samati and the Red Sea port of Adulis.",
+      "intro": "Follow the highland settlements and the Red Sea port that made up the Aksumite world. The map separates the early buildings at Yeha, the hilltop settlement above Aksum, the royal burial ground and the churches at Beta Samati and Adulis.",
+      "scope": "Northern Ethiopian and Eritrean archaeological sites from the early first millennium BCE through Late Antiquity.",
       "map": {
         "bounds": [
-          36.8,
-          11.4,
-          40.6,
-          15.8
+          38.36,
+          13.82,
+          39.94,
+          15.5
         ],
-        "scope": "Northern Ethiopian and Eritrean highlands and Red Sea coast locality anchors.",
+        "scope": "Choose a marker to compare the archaeological evidence at each locality. The mapped corridor reaches from the Tigray highlands to the Red Sea coast.",
         "points": [
           {
-            "id": "aksum",
-            "label": "Aksum (Bieta Giyorgis & Stelae Field)",
+            "id": "seg-lamen",
+            "label": "Seglamen, southwest of Aksum",
             "coordinates": [
-              38.72,
-              14.13
+              38.667,
+              14.008
             ],
-            "date": "c. 360 BCE–800 CE",
-            "description": "Highland capital preserving Pre-Aksumite Ona roots on Bieta Giyorgis, royal monolithic granite stelae, palaces, and coins.",
+            "date": "First millennium BCE",
+            "description": "Surveys and excavation identified a settlement with distinct architectural phases. The marker shows the modern village area.",
+            "sources": [
+              "https://unora.unior.it/bitstream/11574/192947/1/Rassegna%20Studi%20Etiopici_2019.pdf",
+              "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=7001834&nation=&place=&subjectid=8697468"
+            ]
+          },
+          {
+            "id": "bieta-giyorgis",
+            "label": "Bieta Giyorgis hill, Aksum",
+            "coordinates": [
+              38.71,
+              14.141
+            ],
+            "date": "Proto-Aksumite and later phases",
+            "description": "At Ona Nagast, excavation found a large elite residence. Ona Enda Aboi Zewgè has elite burials and early stelae.",
             "sources": [
               "https://doi.org/10.1080/00934690.2024.2430088",
-              "https://doi.org/10.1080/0067270x.2014.943484",
-              "https://doi.org/10.15460/aethiopica.23.0.1475",
+              "https://doi.org/10.1080/0067270x.2014.943484"
+            ]
+          },
+          {
+            "id": "aksum",
+            "label": "Northern Stelae Field, Aksum",
+            "coordinates": [
+              38.719,
+              14.132
+            ],
+            "date": "Decorated stelae, third to fourth centuries CE",
+            "description": "The major carved stelae marked tombs. The Tomb of the Brick Arches and Tomb of the False Door survive in the burial complex.",
+            "sources": [
               "https://whc.unesco.org/en/list/15/",
-              "https://www.zamaniproject.org/site-ethiopia-aksum-stelae-field.html",
-              "https://www.metmuseum.org/essays/foundations-of-aksumite-civilization-and-its-christian-legacy-1st-7th-century",
-              "https://pleiades.stoa.org/places/39303"
+              "https://doi.org/10.15460/aethiopica.23.0.1475",
+              "https://www.metmuseum.org/it/essays/monumental-architecture-and-stelae-of-the-aksumite-empire"
             ]
           },
           {
             "id": "yeha",
-            "label": "Yeha",
+            "label": "Yeha, Great Temple and Grat Beʿal Gebri",
             "coordinates": [
-              39.02,
-              14.28
+              39.019,
+              14.286
             ],
-            "date": "c. 800–400 BCE",
-            "description": "Pre-Aksumite monumental ashlar temple and elite complex with indigenous crops and Sabaic inscriptions.",
+            "date": "Monumental building from around 800 BCE",
+            "description": "Dated timber at Grat Beʿal Gebri and dressed stone at the Great Temple document two different building projects.",
             "sources": [
-              "https://doi.org/10.1179/009346908791071268",
-              "https://doi.org/10.1007/s10437-025-09618-8"
+              "https://whc.unesco.org/en/tentativelists/6477/",
+              "https://publications.dainst.org/journals/efb/article/view/1622"
             ]
           },
           {
             "id": "beta-samati",
-            "label": "Beta Samati",
+            "label": "Beta Samati, north of Yeha",
             "coordinates": [
-              39.29,
-              14.14
+              39.036,
+              14.343
             ],
-            "date": "c. 400 BCE–650 CE",
-            "description": "Excavated administrative trade town housing one of sub-Saharan Africa’s earliest dated Christian basilicas.",
+            "date": "Dated layers from 771–485 BCE to 538–645 CE",
+            "description": "The dated material spans early occupation and later activity. Two seeds from the basilica’s early deposits support use in the fourth century CE.",
             "sources": [
-              "https://doi.org/10.15184/aqy.2019.84"
+              "https://doi.org/10.15184/aqy.2019.84",
+              "https://mapcarta.com/N11897186881"
             ]
           },
           {
             "id": "adulis",
-            "label": "Adulis (Zula Bay)",
+            "label": "Adulis, Gulf of Zula",
             "coordinates": [
-              39.66,
-              15.26
+              39.659,
+              15.262
             ],
-            "date": "c. 100 BCE–650 CE",
-            "description": "Principal Aksumite Red Sea port channeling African interior goods and Mediterranean/Indian Ocean trade.",
+            "date": "Red Sea port of the first millennium CE",
+            "description": "Imported vessels, written accounts and excavated churches show the port’s maritime connections and later Christian communities.",
             "sources": [
-              "https://doi.org/10.30861/9781407311906"
-            ]
-          },
-          {
-            "id": "lalibela",
-            "label": "Lalibela",
-            "coordinates": [
-              39.04,
-              12.03
-            ],
-            "date": "c. 1100–1400 CE",
-            "description": "Eleven monumental monolithic and rock-cut churches carved from volcanic tuff in medieval Lasta.",
-            "sources": [
-              "https://doi.org/10.1080/0067270x.2011.647949",
-              "https://doi.org/10.1017/9781009106115",
-              "https://www.zamaniproject.org/site-ethiopia-lalibela-rock-hewn-churches.html"
-            ]
-          },
-          {
-            "id": "gondar",
-            "label": "Gondar (Fasil Ghebbi)",
-            "coordinates": [
-              37.47,
-              12.61
-            ],
-            "date": "1636–1855 CE",
-            "description": "Solomonic stone-palace capital grounded by fortified basalt-and-lime royal enclosures.",
-            "sources": [
-              "https://doi.org/10.5772/intechopen.88248"
+              "https://doi.org/10.30861/9781407311906",
+              "https://doi.org/10.15184/aqy.2022.136"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "From Pre-Aksumite highlands to Aksumite statehood",
+          "heading": "Yeha: a timber building and a stone temple",
           "paragraphs": [
             {
-              "text": "Excavations atop Bieta Giyorgis hill overlooking Aksum reveal continuous settlement back into the late first millennium BCE (Pre-Aksumite and Proto-Aksumite Ona phases), showing that Aksum’s rise grew out of indigenous upland ploughed agriculture, cistern management, and highland trade networks.",
+              "text": "At Grat Beʿal Gebri, charred timbers date an early phase of the immense stone-and-timber structure to around 800 BCE. The nearby Great Temple, commonly placed in the seventh century BCE, has walls of carefully fitted stone. Inscriptions and building forms document close links with South Arabia. At Seglamen, a separate excavated settlement southwest of Aksum provides another view of early highland communities.",
               "sources": [
-                "https://doi.org/10.1080/00934690.2024.2430088",
-                "https://doi.org/10.1080/0067270x.2014.943484"
-              ]
-            },
-            {
-              "text": "As the Aksumite Empire expanded from the first to seventh centuries CE, rulers quarried syenite-granite monoliths carved to resemble multi-story towers over underground royal tombs, while secondary centers like Beta Samati and Red Sea port Adulis integrated Mediterranean glass, Roman amphorae, and South Asian trade.",
-              "sources": [
-                "https://doi.org/10.15460/aethiopica.23.0.1475",
-                "https://doi.org/10.15184/aqy.2019.84",
-                "https://doi.org/10.30861/9781407311906",
-                "https://www.metmuseum.org/essays/the-monumental-stelae-of-aksum-3rd-4th-century"
-              ]
-            }
-          ],
-          "columns": [
-            "Site",
-            "Main Chronology",
-            "Core Evidence"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Yeha",
-                "c. 800–400 BCE",
-                "Pre-Aksumite ashlar masonry, D’MT inscriptions, agricultural continuity"
-              ],
-              "sources": [
-                "https://doi.org/10.1179/009346908791071268",
-                "https://doi.org/10.1007/s10437-025-09618-8"
-              ]
-            },
-            {
-              "cells": [
-                "Aksum (Bieta Giyorgis & Stelae)",
-                "c. 360 BCE–800 CE",
-                "Ona precursors, decorated monolithic stelae, Aksumite coins"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/00934690.2024.2430088",
-                "https://doi.org/10.15460/aethiopica.23.0.1475"
-              ]
-            },
-            {
-              "cells": [
-                "Beta Samati & Adulis",
-                "c. 100 BCE–650 CE",
-                "4th-c. basilica, Ayla-Aksum amphorae, Indian & Roman maritime links"
-              ],
-              "sources": [
-                "https://doi.org/10.15184/aqy.2019.84",
-                "https://doi.org/10.30861/9781407311906"
-              ]
-            },
-            {
-              "cells": [
-                "Lalibela & Gondar",
-                "c. 1100–1855 CE",
-                "Post-Aksumite rock-hewn churches at Lasta; later stone palaces at Gondar"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/0067270x.2011.647949",
-                "https://doi.org/10.5772/intechopen.88248"
+                "https://whc.unesco.org/en/tentativelists/6477/",
+                "https://publications.dainst.org/journals/efb/article/view/1622",
+                "https://unora.unior.it/bitstream/11574/192947/1/Rassegna%20Studi%20Etiopici_2019.pdf"
               ]
             }
           ]
         },
         {
-          "heading": "Highland agriculture, Christianity and later capitals",
+          "heading": "Beta Samati: a different sequence from nearby Yeha",
           "paragraphs": [
             {
-              "text": "Paleoenvironmental studies indicate indigenous cultural strategies stabilized Ethiopian cereal agriculture across shifting rainfall regimes before and during Aksumite state growth. After Aksum’s political center moved south in the late first millennium CE, medieval Christian monarchs sculpted Lalibela’s sunken church complexes before Gondar rose as the fixed seventeenth-century stone capital.",
+              "text": "Deep excavation at Beta Samati uncovered early pottery with dated seeds, including one with a calibrated range of 771–485 BCE. The excavators argue that activity continued in the region during a period previously associated with abandonment. Under the church forecourt at Yeha itself, a separate excavation identified an interval between late pre-Aksumite and early Aksumite deposits. The two trenches describe different places a few kilometres apart.",
               "sources": [
-                "https://doi.org/10.1007/s10437-025-09618-8",
-                "https://doi.org/10.1017/9781009106115",
-                "https://doi.org/10.1080/0067270x.2011.647949"
+                "https://doi.org/10.15184/aqy.2019.84",
+                "https://publications.dainst.org/journals/efb/article/view/2177"
+              ]
+            },
+            {
+              "text": "The excavated basilica at Beta Samati dates back to the fourth century CE based on seeds from early deposits. Later construction modified the building. Other contexts at the site yielded imported pottery and glass, and charcoal from the latest dated occupation extends into the seventh century.",
+              "sources": [
+                "https://doi.org/10.15184/aqy.2019.84"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bieta Giyorgis and the monuments of Aksum",
+          "paragraphs": [
+            {
+              "text": "Bieta Giyorgis preserves an elite residence at Ona Nagast and a cemetery at Ona Enda Aboi Zewgè. Radiocarbon and stratigraphy place some of that activity centuries before Aksum’s largest carved stelae. At the main burial ground below the hill, the monuments imitate doors, windows and the beams of multi-storey buildings. Photographs make the carving clear, and the Zamani survey shows how the stelae and tombs sit together.",
+              "sources": [
+                "https://doi.org/10.1080/00934690.2024.2430088",
+                "https://doi.org/10.1080/0067270x.2014.943484",
+                "https://doi.org/10.15460/aethiopica.23.0.1475",
+                "https://www.metmuseum.org/it/essays/monumental-architecture-and-stelae-of-the-aksumite-empire"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adulis: a port and a place of worship",
+          "paragraphs": [
+            {
+              "text": "Adulis stood on the Gulf of Zula. Ancient descriptions and imported material place it in trade networks that linked the inland kingdom to the Mediterranean and Indian Ocean. The dates of individual churches come from excavation and the materials associated with building and use. Castiglia’s analysis of the churches distinguishes local conversion and construction from a single royal event.",
+              "sources": [
+                "https://doi.org/10.30861/9781407311906",
+                "https://doi.org/10.15184/aqy.2022.136"
               ]
             }
           ]
@@ -732,86 +674,85 @@
       ],
       "sources": [
         {
-          "title": "Bard et al. (2025) · Excavations on Bieta Giyorgis Hill, Aksum and Evidence for the Origins and Development of the Aksumite Kingdom (Journal of Field Archaeology)",
+          "title": "Bard and colleagues, Bieta Giyorgis excavations and Aksum’s development",
           "url": "https://doi.org/10.1080/00934690.2024.2430088"
         },
         {
-          "title": "Bard et al. (2014) · The chronology of Aksum (Tigrai, Ethiopia): a view from Bieta Giyorgis (Azania Archaeological Research in Africa)",
+          "title": "Bard and colleagues, modelled Aksumite chronology",
           "url": "https://doi.org/10.1080/0067270x.2014.943484"
         },
         {
-          "title": "Manzo (2021) · The Great Aksumite Decorated Stelae: Architectural Characteristics, Functions, and Meanings (Aethiopica)",
-          "url": "https://doi.org/10.15460/aethiopica.23.0.1475"
+          "title": "Sernicola and colleagues, Seglamen excavation",
+          "url": "https://unora.unior.it/bitstream/11574/192947/1/Rassegna%20Studi%20Etiopici_2019.pdf"
         },
         {
-          "title": "D’Andrea et al. (2008) · The Pre-Aksumite and Aksumite Settlement of NE Tigrai, Ethiopia (Journal of Field Archaeology)",
-          "url": "https://doi.org/10.1179/009346908791071268"
+          "title": "Getty Thesaurus of Geographic Names, Seglamen",
+          "url": "https://www.getty.edu/vow/TGNFullDisplay?english=N&find=7001834&nation=&place=&subjectid=8697468"
         },
         {
-          "title": "Mekonnen et al. (2025) · The Role of Environmental Changes in the Development of the Agricultural Economy During Pre-Aksumite and Aksumite Cultures (African Archaeological Review)",
-          "url": "https://doi.org/10.1007/s10437-025-09618-8"
+          "title": "Ethiopian heritage dossier, Yeha Great Temple and Grat Beʿal Gebri",
+          "url": "https://whc.unesco.org/en/tentativelists/6477/"
         },
         {
-          "title": "Harrower et al. (2019) · Beta Samati: discovery and excavation of an Aksumite town (Antiquity)",
+          "title": "German Archaeological Institute, restoration and chronology of Grat Beʿal Gebri",
+          "url": "https://publications.dainst.org/journals/efb/article/view/1622"
+        },
+        {
+          "title": "Ethiopian–German archaeological team, stratigraphy under Yeha’s church forecourt",
+          "url": "https://publications.dainst.org/journals/efb/article/view/2177"
+        },
+        {
+          "title": "Harrower and colleagues, Beta Samati excavations and dated samples",
           "url": "https://doi.org/10.15184/aqy.2019.84"
         },
         {
-          "title": "Zazzaro (2013) · The Ancient Red Sea Port of Adulis and the Eritrean Coastal Region: Previous investigations and museum collections (University of Michigan Press eBooks)",
-          "url": "https://doi.org/10.30861/9781407311906"
+          "title": "Beta Samati public site location",
+          "url": "https://mapcarta.com/N11897186881"
         },
         {
-          "title": "Finneran (2012) · Lalibela in its landscape: archaeological survey at Lalibela, Lasta, Ethiopia, April to May 2009 (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2011.647949"
-        },
-        {
-          "title": "Binyam et al. (2024) · ‘Ethiopia’ and the World, 330–1500 CE (Cambridge University Press eBooks)",
-          "url": "https://doi.org/10.1017/9781009106115"
-        },
-        {
-          "title": "Shumuye et al. (2019) · Durability Issue for the Emperor Fasiladas Royal Palace in Gondar (Ethiopia) (IntechOpen eBooks)",
-          "url": "https://doi.org/10.5772/intechopen.88248"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Aksum (15)",
+          "title": "UNESCO World Heritage Centre, Aksum",
           "url": "https://whc.unesco.org/en/list/15/"
         },
         {
-          "title": "Zamani Project (UCT) — Aksum Stelae Field spatial 3D/GIS record",
-          "url": "https://www.zamaniproject.org/site-ethiopia-aksum-stelae-field.html"
+          "title": "Manzo, architectural form and meaning of the decorated stelae",
+          "url": "https://doi.org/10.15460/aethiopica.23.0.1475"
         },
         {
-          "title": "Zamani Project (UCT) — Lalibela Rock-Hewn Churches 3D/GIS survey",
-          "url": "https://www.zamaniproject.org/site-ethiopia-lalibela-rock-hewn-churches.html"
+          "title": "Metropolitan Museum of Art, Aksumite monuments and tombs",
+          "url": "https://www.metmuseum.org/it/essays/monumental-architecture-and-stelae-of-the-aksumite-empire"
         },
         {
-          "title": "The Metropolitan Museum of Art — Foundations of Aksumite Civilization and Its Christian Legacy",
-          "url": "https://www.metmuseum.org/essays/foundations-of-aksumite-civilization-and-its-christian-legacy-1st-7th-century"
+          "title": "Zazzaro, archaeological history of the Red Sea port of Adulis",
+          "url": "https://doi.org/10.30861/9781407311906"
         },
         {
-          "title": "The Metropolitan Museum of Art — The Monumental Stelae of Aksum (3rd–4th Century)",
-          "url": "https://www.metmuseum.org/essays/the-monumental-stelae-of-aksum-3rd-4th-century"
-        },
-        {
-          "title": "Pleiades Gazetteer — A(u)xoume / Aksum (39303)",
-          "url": "https://pleiades.stoa.org/places/39303"
+          "title": "Castiglia, chronology of the excavated Adulis churches",
+          "url": "https://doi.org/10.15184/aqy.2022.136"
         }
       ],
       "relatedGuideIds": [
         "world-kerma-meroe",
         "world-kilwa-kisiwani",
-        "world-voyages-africa"
+        "world-voyages-africa",
+        "world-lalibela-harar-ethiopia"
       ],
       "referenceMaps": [
         {
-          "title": "Official Site Dossier & Maps · Aksum, Yeha and the Northern Horn Highlands",
-          "url": "https://whc.unesco.org/en/list/15/",
-          "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Aksum, Yeha and the Northern Horn Highlands."
+          "title": "Aksum Stelae Field survey and 3D models",
+          "url": "https://www.zamaniproject.org/site-ethiopia-aksum-stelae-field.html",
+          "description": "University of Cape Town documentation of the stelae, tombs and their relationship on the ground."
+        },
+        {
+          "title": "Beta Samati excavation plans and photographs",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/beta-samati-discovery-and-excavation-of-an-aksumite-town/643FA872A5B2F9B5E0E765D850C4A526",
+          "description": "Figures 1–3 show the topographic survey, plan of Area A and excavated basilica plan and photograph in Area B."
+        },
+        {
+          "title": "Yeha monument maps and field photographs",
+          "url": "https://whc.unesco.org/en/tentativelists/6477/",
+          "description": "The Ethiopian heritage dossier identifies the Great Temple, Grat Beʿal Gebri and other monuments."
         }
-      ],
-      "sectionAliases": {
-        "reading-2": "reading-0",
-        "reading-3": "area-map"
-      }
+      ]
     },
     {
       "id": "world-kilwa-kisiwani",
@@ -3820,9 +3761,9 @@
       ],
       "category": "places",
       "title": "Carthage, Leptis Magna & North Africa",
-      "description": "Examine Phoenician–Punic Carthage and Kerkuane alongside Imperial Roman–Amazigh civic monuments at Leptis Magna, Timgad, Sabratha, Volubilis and Cyrene.",
-      "intro": "From ninth-century BCE Tyrian anchorage bays in Tunisia to lush Tripolitanian and Algerian cereal-and-olive hinterlands, North Africa built some of the ancient Mediterranean’s wealthiest cities—exporting bronze-age ironwork, Numidian cavalry, red-slip tableware and olive oil across sea lanes into Europe and overland toward Garamantian Fezzan.",
-      "scope": "UNESCO properties 37 (Carthage), 332 (Kerkuane), 183 (Leptis Magna), 191 (Timgad), 184 (Sabratha), 836 (Volubilis), 19 (Cyrene) and 193 (Tipasa) with archaeometric iron-working, amphora and civic survey research.",
+      "description": "Compare Carthage’s harbours and early neighbourhoods, the houses of Kerkuane, Leptis Magna’s Roman monuments and the later town of Walīla.",
+      "intro": "The harbours, houses and public buildings of North Africa preserve different phases of Mediterranean city life. Start with Carthage and Kerkuane, then follow the map to the Roman cities of Tripolitania and the later neighbourhoods of Walīla.",
+      "scope": "Selected Punic, Greek, Roman and early medieval settlements from Morocco to eastern Libya, with a comparison across the sea at Cartagena.",
       "map": {
         "bounds": [
           -7.5,
@@ -3830,163 +3771,207 @@
           23.5,
           38.2
         ],
-        "scope": "Spans ancient Maghreb and Cyrenaica from Moroccan Volubilis through Algerian Tipasa and Timgad to Tunisian Carthage/Kerkuane and Libyan Sabratha, Leptis Magna and Cyrene.",
+        "scope": "Each marker identifies a separate place. Carthage and Cartagena were on opposite shores, and the other markers let you compare the inland and coastal communities studied here.",
         "points": [
           {
-            "id": "na-carthage",
-            "label": "Carthage & Punic Kerkuane",
-            "coordinates": [
-              10.33,
-              36.85
-            ],
-            "date": "c. 814 BCE–698 CE",
-            "description": "Punic circular naval cothon, Bir Massouda iron foundries, Tophet inscriptions and subsequent Roman Africa Proconsularis metropolis.",
-            "sources": [
-              "https://whc.unesco.org/en/list/37/",
-              "https://whc.unesco.org/en/list/332/",
-              "https://doi.org/10.1016/j.jas.2016.04.002",
-              "https://pleiades.stoa.org/places/314921"
-            ]
-          },
-          {
-            "id": "na-leptis",
-            "label": "Leptis Magna & Sabratha",
-            "coordinates": [
-              14.29,
-              32.64
-            ],
-            "date": "c. 500 BCE–500 CE",
-            "description": "Septimius Severus’s monumental colonnaded marble port and forum, flanked by olive-estate survey roads linking coast to pre-desert wadis.",
-            "sources": [
-              "https://whc.unesco.org/en/list/183/",
-              "https://whc.unesco.org/en/list/184/",
-              "https://doi.org/10.1017/lis.2018.8",
-              "https://doi.org/10.1017/lis.2023.3",
-              "https://pleiades.stoa.org/places/344448"
-            ]
-          },
-          {
-            "id": "na-timgad",
-            "label": "Timgad (Thamugadi) & Tipasa",
-            "coordinates": [
-              6.47,
-              35.48
-            ],
-            "date": "c. 100–600 CE",
-            "description": "Orthogonal Aurès colonnaded frontier town founded by Trajan paired with coastal Mauretanian Punic–Roman–Christian clifftop Tipasa.",
-            "sources": [
-              "https://whc.unesco.org/en/list/191/",
-              "https://whc.unesco.org/en/list/193/",
-              "https://doi.org/10.56334/sei/8.7.14",
-              "https://doi.org/10.1007/s10437-023-09529-6"
-            ]
-          },
-          {
             "id": "na-volubilis",
-            "label": "Volubilis (Walīla, Morocco)",
+            "label": "Volubilis and Walīla, Morocco",
             "coordinates": [
               -5.55,
               34.07
             ],
-            "date": "c. 200 BCE–1100 CE",
-            "description": "Mauretanian–Roman olive-press mosaic town that endured as Amazigh–Idrisid Islamic urban capital Walīla well into the early Middle Ages.",
+            "date": "Roman and early medieval phases",
+            "description": "Excavation identified pottery production, new houses and later buildings including a bath complex used in early Islamic Walīla.",
             "sources": [
               "https://whc.unesco.org/en/list/836/",
-              "https://doi.org/10.14324/111.444.ai.2022.08"
+              "https://doi.org/10.14324/111.444.ai.2022.08",
+              "https://www.sciencedirect.com/science/article/pii/S2352409X26003986"
+            ]
+          },
+          {
+            "id": "na-tipasa",
+            "label": "Tipasa, Algeria",
+            "coordinates": [
+              2.45,
+              36.59
+            ],
+            "date": "Punic, Roman and late antique phases",
+            "description": "Survey found evidence of pottery and exchange across the territory surrounding the coastal town.",
+            "sources": [
+              "https://doi.org/10.1007/s10437-023-09529-6"
+            ]
+          },
+          {
+            "id": "na-timgad",
+            "label": "Timgad (Thamugadi), Algeria",
+            "coordinates": [
+              6.47,
+              35.48
+            ],
+            "date": "Roman colony founded in 100 CE",
+            "description": "The original grid around the forum, cardo and decumanus remains visible, alongside later expansion.",
+            "sources": [
+              "https://whc.unesco.org/en/list/191/"
+            ]
+          },
+          {
+            "id": "na-carthage",
+            "label": "Carthage, Tunisia",
+            "coordinates": [
+              10.33,
+              36.85
+            ],
+            "date": "Early settlement by the eighth century BCE",
+            "description": "Byrsa excavation shows an early settlement. The surviving harbour basins and Roman baths belong to later stages of the city.",
+            "sources": [
+              "https://open.rstfen.cnr.it/index.php/rsf/article/download/26/5/143",
+              "https://bollettinodiarcheologiaonline.beniculturali.it/wp-content/uploads/2019/01/6_Hurst_paper.pdf",
+              "https://whc.unesco.org/en/list/37/"
+            ]
+          },
+          {
+            "id": "na-kerkuane",
+            "label": "Kerkuane, Cap Bon, Tunisia",
+            "coordinates": [
+              11.1,
+              36.95
+            ],
+            "date": "Punic town, abandoned in the third century BCE",
+            "description": "A street plan and houses with plastered bathing areas survived without large-scale Roman rebuilding.",
+            "sources": [
+              "https://whc.unesco.org/en/list/332/"
+            ]
+          },
+          {
+            "id": "na-sabratha",
+            "label": "Sabratha, Libya",
+            "coordinates": [
+              12.48,
+              32.81
+            ],
+            "date": "Punic foundation and Roman expansion",
+            "description": "Excavated objects show life across several periods. The theatre is part of the later monumental city.",
+            "sources": [
+              "https://doi.org/10.1017/lis.2023.3",
+              "https://whc.unesco.org/en/list/184/"
+            ]
+          },
+          {
+            "id": "na-leptis",
+            "label": "Leptis Magna (Lepcis Magna), Libya",
+            "coordinates": [
+              14.29,
+              32.64
+            ],
+            "date": "Severan building programme around 200 CE",
+            "description": "The harbour, forum and basilica belong to a larger city with a road network extending inland.",
+            "sources": [
+              "https://whc.unesco.org/en/list/183/",
+              "https://doi.org/10.1017/lis.2018.8"
             ]
           },
           {
             "id": "na-cyrene",
-            "label": "Cyrene (Libya)",
+            "label": "Cyrene, Libya",
             "coordinates": [
               21.86,
               32.82
             ],
-            "date": "c. 631 BCE–643 CE",
-            "description": "Greek pentapolis famed for silphium export, Doric Sanctuary of Apollo and Ptolemaic–Roman provincial sculpture.",
+            "date": "Greek foundation in the seventh century BCE",
+            "description": "The sanctuary of Apollo and later public buildings belong to a long local sequence in the eastern uplands.",
             "sources": [
-              "https://whc.unesco.org/en/list/19/",
-              "https://doi.org/10.1017/asr.2026.10254"
+              "https://whc.unesco.org/en/list/19/"
+            ]
+          },
+          {
+            "id": "na-cartagena",
+            "label": "Cartagena (Qart Hadasht), Spain",
+            "coordinates": [
+              -0.98,
+              37.6
+            ],
+            "date": "Late third-century BCE context under investigation",
+            "description": "In December 2026, the excavation team announced human and horse remains below the amphitheatre. It is testing a possible link to the Roman capture in 209 BCE.",
+            "sources": [
+              "https://cultura.cartagena.es/ficha_noticias.asp?id=90864",
+              "https://doi.org/10.1007/s12520-024-01959-w"
             ]
           }
-        ]
+        ],
+        "heading": "Ports, towns and excavated sites"
       },
       "sections": [
         {
-          "heading": "From Punic Carthage and Kerkuane to Severan Tripolitania and Aurès cities",
+          "heading": "Early Carthage and the later Punic harbours",
           "paragraphs": [
             {
-              "text": "Founded by Tyrian mariners near Utica and the Bagradas agricultural valley, Qart-Hadasht (Carthage) and intact Cap Bon coastal town Kerkuane forged a Punic–Libyan maritime commonwealth stretching to Iberia, Sardinia and Sicily. Excavations in Carthage’s Bir Massouda quarter document industrial eighth–sixth-century BCE iron smithing and lime-fluxed metallurgy powering agricultural and nautical craft before Punic Wars restructured the western Mediterranean.",
+              "text": "The traditional foundation date is 814 BCE. Pottery and radiocarbon from early deposits on Byrsa point to the first half of the eighth century BCE, with some evidence in the lowest layer potentially reaching the late ninth. Finds at Bir Massouda include debris from iron-working. Together the two excavations show households and workshops at different places in the early city.",
               "sources": [
-                "https://whc.unesco.org/en/list/37/",
-                "https://whc.unesco.org/en/list/332/",
-                "https://doi.org/10.1016/j.jas.2016.04.002",
-                "https://doi.org/10.1007/s12520-024-01959-w"
+                "https://open.rstfen.cnr.it/index.php/rsf/article/download/26/5/143",
+                "https://doi.org/10.1016/j.jas.2016.04.002"
               ]
             },
             {
-              "text": "Under Numidian kings, Augustus and North African Emperor Septimius Severus, coastal and Aurès foothills urbanized into vast limestone provinces. Leptis Magna received marble colonnades and an artificial harbor fed by Tripolitanian wadi olive farms; Timgad deployed an exact chessboard cardo-decumanus plan near Legio III Augusta; Tipasa and Sabratha shipped garum, oil and African Red Slip tableware across Mediterranean ports.",
+              "text": "The square harbour and circular basin visible today belong to later coastal works. Henry Hurst’s team identified traces of an earlier channel and found remains consistent with shipsheds around the circular harbour and on its central island. Under Roman rule, new waterfront monuments included the Antonine Baths.",
               "sources": [
-                "https://whc.unesco.org/en/list/183/",
-                "https://whc.unesco.org/en/list/191/",
-                "https://whc.unesco.org/en/list/184/",
-                "https://doi.org/10.1017/lis.2018.8",
-                "https://doi.org/10.56334/sei/8.7.14"
-              ]
-            }
-          ],
-          "columns": [
-            "Civic Cluster",
-            "Span",
-            "Economic & Cultural Footprint"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Carthage & Punic Kerkuane",
-                "c. 814–146 BCE",
-                "Bagradas wheat heartland, Bir Massouda iron metallurgy, cothon docks & Iberian silver ties"
-              ],
-              "sources": [
-                "https://whc.unesco.org/en/list/37/",
-                "https://doi.org/10.1016/j.jas.2016.04.002",
-                "https://doi.org/10.1007/s12520-024-01959-w"
-              ]
-            },
-            {
-              "cells": [
-                "Leptis Magna, Sabratha & Timgad",
-                "c. 100 BCE–500 CE",
-                "Severan marble fora, pre-desert olive presses, theater reliefs & grid-planned veteran towns"
-              ],
-              "sources": [
-                "https://whc.unesco.org/en/list/183/",
-                "https://whc.unesco.org/en/list/191/",
-                "https://doi.org/10.1017/lis.2018.8"
-              ]
-            },
-            {
-              "cells": [
-                "Volubilis / Walīla Transition",
-                "c. 200 BCE–1100 CE",
-                "Mauretanian–Roman mosaics seamlessly reinhabited by Amazigh Christian and Idrisid Islamic townsfolk"
-              ],
-              "sources": [
-                "https://whc.unesco.org/en/list/836/",
-                "https://doi.org/10.14324/111.444.ai.2022.08"
+                "https://bollettinodiarcheologiaonline.beniculturali.it/wp-content/uploads/2019/01/6_Hurst_paper.pdf",
+                "https://whc.unesco.org/en/list/37/"
               ]
             }
           ]
         },
         {
-          "heading": "Saharan connectors and early Islamic transitions at Walīla",
+          "heading": "What the Tophet evidence can establish",
           "paragraphs": [
             {
-              "text": "Rather than standing isolated from Africa’s interior, North African coastal towns depended on Garamantian Fezzan oases and Atlas pastoral valleys for dates, alum and caravan guides. Recent excavations in extra-mural quarters of Volubilis (Walīla) demonstrate unbroken continuity from late antique Christian Berber households through eighth-century Idrisid glasswork, coins and public baths, anchoring the bridge from Punic–Roman North Africa to medieval Kairouan, Fes and Córdoba.",
+              "text": "Urns at the Tophet contained cremated remains, principally of very young children, alongside some animal remains. The teams disagree about the age profile. Smith and colleagues interpret their estimates as supporting sacrifice. Schwartz and colleagues find that the ages are consistent with ordinary perinatal mortality and argue against systematic sacrifice. Written accounts and inscriptions remain part of the debate.",
               "sources": [
+                "https://doi.org/10.1371/journal.pone.0009177",
+                "https://www.cambridge.org/core/journals/antiquity/article/abs/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/EA2F96A8FD7229800391B766C95ECBE1",
+                "https://www.cambridge.org/core/journals/antiquity/article/two-tales-of-one-city-data-inference-and-carthaginian-infant-sacrifice/5006E240CB75A1E324B3230F6DA17389"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kerkuane and the cities of Tripolitania",
+          "paragraphs": [
+            {
+              "text": "At Kerkuane on Cap Bon, house plans and bathing areas survive from a Punic town abandoned in the third century BCE. Sabratha and Leptis Magna took different courses. Their Roman buildings include theatres, and Leptis added a major forum and basilica under the Severans. Survey by Marco Zocchi traced roads and land divisions inland from Leptis.",
+              "sources": [
+                "https://whc.unesco.org/en/list/332/",
+                "https://doi.org/10.1017/lis.2023.3",
+                "https://whc.unesco.org/en/list/184/",
+                "https://whc.unesco.org/en/list/183/",
+                "https://doi.org/10.1017/lis.2018.8"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "From Timgad to Walīla",
+          "paragraphs": [
+            {
+              "text": "The town grid of Timgad and the coastal survey around Tipasa show distinct kinds of settlement. Farther east, Cyrene’s sanctuary and city preserve a Greek foundation with later Roman phases. At Volubilis, later inhabitants built in and beyond parts of the former Roman city. Archaeologists at Walīla identified successive changes from pottery kilns to houses, as well as a later courtyard complex with a bath.",
+              "sources": [
+                "https://whc.unesco.org/en/list/191/",
+                "https://doi.org/10.1007/s10437-023-09529-6",
+                "https://whc.unesco.org/en/list/19/",
+                "https://whc.unesco.org/en/list/836/",
                 "https://doi.org/10.14324/111.444.ai.2022.08",
-                "https://doi.org/10.1017/asr.2026.10254",
-                "https://whc.unesco.org/en/list/499/"
+                "https://www.sciencedirect.com/science/article/pii/S2352409X26003986"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Across the sea at Cartagena",
+          "paragraphs": [
+            {
+              "text": "Analysis of amphorae at Cartagena identifies central Mediterranean imports in the late third century BCE. In December 2026, excavators announced a deposit beneath the later amphitheatre with hundreds of human crania and remains of horses. A date from horse bone and associated finds inform the context. The excavators propose a possible link to the Roman capture in 209 BCE, while direct human dates and the cause of deposition remain under study.",
+              "sources": [
+                "https://doi.org/10.1007/s12520-024-01959-w",
+                "https://cultura.cartagena.es/ficha_noticias.asp?id=90864"
               ]
             }
           ]
@@ -3994,80 +3979,84 @@
       ],
       "sources": [
         {
-          "title": "Kaufman et al. (2016) · Ferrous metallurgy from the Bir Massouda metallurgical precinct at Phoenician and Punic Carthage and the beginning of the North African Iron Age (Journal of Archaeological Science)",
+          "title": "Maraoui Telmini and Schön, early pottery and radiocarbon results from Byrsa",
+          "url": "https://open.rstfen.cnr.it/index.php/rsf/article/download/26/5/143"
+        },
+        {
+          "title": "Kaufman and colleagues, Bir Massouda iron-working analysis",
           "url": "https://doi.org/10.1016/j.jas.2016.04.002"
         },
         {
-          "title": "Victoria et al. (2024) · Trade dynamics between Carthage and Iberia at the end of the 3rd century BC: analytical characterisation of central mediterranean amphorae from Qart-Hadasht (Cartagena, Spain) (Archaeological and Anthropological Sciences)",
-          "url": "https://doi.org/10.1007/s12520-024-01959-w"
+          "title": "Hurst, the excavated harbours and earlier shoreline",
+          "url": "https://bollettinodiarcheologiaonline.beniculturali.it/wp-content/uploads/2019/01/6_Hurst_paper.pdf"
         },
         {
-          "title": "Zocchi (2018) · The periphery of Lepcis Magna: new data related to the ancient road network and land partition (Libyan Studies)",
-          "url": "https://doi.org/10.1017/lis.2018.8"
-        },
-        {
-          "title": "Allason‐Jones et al. (2023) · Excavations at Sabratha, 1948–1951: the small finds (Libyan Studies)",
-          "url": "https://doi.org/10.1017/lis.2023.3"
-        },
-        {
-          "title": "Houda (2025) · British Research on the Ancient City of Timgad: The British Traveler James Bruce as a Model (Science Education and Innovations in the Context of Modern Problems)",
-          "url": "https://doi.org/10.56334/sei/8.7.14"
-        },
-        {
-          "title": "Quevedo et al. (2023) · The Territory of Ancient Tipasa, Algeria: Archaeological Survey, Material Culture, and Connectivity in Central Maghreb (African Archaeological Review)",
-          "url": "https://doi.org/10.1007/s10437-023-09529-6"
-        },
-        {
-          "title": "Fentress et al. (2022) · Urban life in early Islamic Morocco: new light from the excavations at Walīla (Roman Volubilis) (Archaeology International)",
-          "url": "https://doi.org/10.14324/111.444.ai.2022.08"
-        },
-        {
-          "title": "Mamoudou (2026) · David J. Mattingly. Between Sahara and Sea: Africa in the Roman Empire. University of Michigan Press, 2023. ix + 744 pp. Appendix. Bibliography. Index. $70.00. Hardcover. ISBN: 9780472133451. (African Studies Review)",
-          "url": "https://doi.org/10.1017/asr.2026.10254"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Archaeological Site of Carthage (37)",
+          "title": "UNESCO World Heritage Centre, Carthage",
           "url": "https://whc.unesco.org/en/list/37/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Punic Town of Kerkuane and its Necropolis (332)",
+          "title": "Schwartz and colleagues, age estimates at the Carthage Tophet",
+          "url": "https://doi.org/10.1371/journal.pone.0009177"
+        },
+        {
+          "title": "Smith and colleagues, the case for infant sacrifice at the Tophet",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/cemetery-or-sacrifice-infant-burials-at-the-carthage-tophet/EA2F96A8FD7229800391B766C95ECBE1"
+        },
+        {
+          "title": "Discussion of competing evidence from bones, inscriptions and texts",
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/two-tales-of-one-city-data-inference-and-carthaginian-infant-sacrifice/5006E240CB75A1E324B3230F6DA17389"
+        },
+        {
+          "title": "Cartagena excavation team and city announcement, December 2, 2026",
+          "url": "https://cultura.cartagena.es/ficha_noticias.asp?id=90864"
+        },
+        {
+          "title": "Victoria and colleagues, amphorae from Cartagena",
+          "url": "https://doi.org/10.1007/s12520-024-01959-w"
+        },
+        {
+          "title": "UNESCO World Heritage Centre, Kerkuane and its necropolis",
           "url": "https://whc.unesco.org/en/list/332/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Archaeological Site of Leptis Magna (183)",
+          "title": "UNESCO World Heritage Centre, Leptis Magna",
           "url": "https://whc.unesco.org/en/list/183/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Archaeological Site of Sabratha (184)",
+          "title": "Zocchi, roads and land partition around Lepcis Magna",
+          "url": "https://doi.org/10.1017/lis.2018.8"
+        },
+        {
+          "title": "Allason-Jones and colleagues, excavated small finds at Sabratha",
+          "url": "https://doi.org/10.1017/lis.2023.3"
+        },
+        {
+          "title": "UNESCO World Heritage Centre, Sabratha",
           "url": "https://whc.unesco.org/en/list/184/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Timgad (191)",
+          "title": "UNESCO World Heritage Centre, Timgad",
           "url": "https://whc.unesco.org/en/list/191/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Tipasa (193)",
-          "url": "https://whc.unesco.org/en/list/193/"
+          "title": "Quevedo and colleagues, survey around Tipasa",
+          "url": "https://doi.org/10.1007/s10437-023-09529-6"
         },
         {
-          "title": "UNESCO World Heritage Centre — Archaeological Site of Volubilis (836)",
-          "url": "https://whc.unesco.org/en/list/836/"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Archaeological Site of Cyrene (19)",
+          "title": "UNESCO World Heritage Centre, Cyrene",
           "url": "https://whc.unesco.org/en/list/19/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Kairouan (499)",
-          "url": "https://whc.unesco.org/en/list/499/"
+          "title": "UNESCO World Heritage Centre, Volubilis",
+          "url": "https://whc.unesco.org/en/list/836/"
         },
         {
-          "title": "Pleiades Gazetteer — Carthago (314921)",
-          "url": "https://pleiades.stoa.org/places/314921"
+          "title": "Fentress and colleagues, excavations at Walīla",
+          "url": "https://doi.org/10.14324/111.444.ai.2022.08"
         },
         {
-          "title": "Pleiades Gazetteer — Lepcis Magna (344448)",
-          "url": "https://pleiades.stoa.org/places/344448"
+          "title": "2026 study of early medieval pottery production at Walīla",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26003986"
         }
       ],
       "relatedGuideIds": [
@@ -4078,15 +4067,21 @@
       ],
       "referenceMaps": [
         {
-          "title": "Official Site Dossier & Maps · Carthage, Leptis Magna & North Africa",
-          "url": "https://whc.unesco.org/en/list/37/",
-          "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Carthage, Leptis Magna & North Africa."
+          "title": "Carthage harbour excavation plans",
+          "url": "https://bollettinodiarcheologiaonline.beniculturali.it/wp-content/uploads/2019/01/6_Hurst_paper.pdf",
+          "description": "The excavator’s plans and sections show how the modern basins relate to earlier shoreline features and ship sheds."
+        },
+        {
+          "title": "Carthage monument and protection maps",
+          "url": "https://whc.unesco.org/en/list/037/maps/",
+          "description": "UNESCO maps locate archaeological areas across the modern city."
+        },
+        {
+          "title": "Leptis Magna monument map",
+          "url": "https://whc.unesco.org/en/list/183/maps/",
+          "description": "View the archaeological property boundary and the position of the ancient town."
         }
-      ],
-      "sectionAliases": {
-        "reading-2": "reading-0",
-        "reading-3": "area-map"
-      }
+      ]
     },
     {
       "id": "world-gobekli-catalhoyuk-anatolia",

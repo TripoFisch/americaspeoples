@@ -358,9 +358,9 @@
       "width": 1280,
       "height": 989,
       "sha256": "f9a2a8c2d982f0db10cba37f3f95c74b7d19ea10ad24002706c9b30a610db036",
-      "title": "Granite stelae at Aksum, northern Ethiopia",
+      "title": "Northern Stelae Field at Aksum",
       "alt": "Carved monolithic Aksumite stone obelisks rising in the Northern Stelae Park.",
-      "caption": "Carved single-block nepheline-syenite stelae memorialized royal tombs during Aksum's classical third-to-fourth century peak.",
+      "caption": "Some of the stelae imitate the windows, doors and horizontal beams of buildings. The cut stone monuments stand near the tombs they marked.",
       "credit": "Rod Waddington from Kergunyah, Australia",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stelae,_Aksum,_Ethiopia_(7158408756).jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Stelae%2C_Aksum%2C_Ethiopia_%287158408756%29.jpg/1280px-Stelae%2C_Aksum%2C_Ethiopia_%287158408756%29.jpg",
@@ -3723,6 +3723,96 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Budj_Bim_%E2%80%90_Mt_Eccles_National_Park%2C_Victoria%2C_Australia_28.jpg",
       "license": "CC0 1.0",
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "yeha-great-temple-photo",
+      "guideIds": [
+        "world-aksum"
+      ],
+      "file": "yeha-great-temple.jpg",
+      "width": 900,
+      "height": 596,
+      "sha256": "d944d3a02c06e3d4712bd7eca8960cfe2393c5e553cdd6804857a04528d11dc5",
+      "title": "The Great Temple at Yeha, photographed in 2002",
+      "alt": "Tall, closely fitted blocks form the surviving walls of the Great Temple at Yeha.",
+      "caption": "The surviving ashlar walls at Yeha belong to the Great Temple. The nearby Grat Beʿal Gebri building has its own sequence, dated in part from surviving timbers.",
+      "credit": "Jialiang Gao / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yeha_Tigray_Ethiopia.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Yeha_Tigray_Ethiopia.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "carthage-aerial-harbour",
+      "guideIds": [
+        "world-carthage-leptis-north-africa"
+      ],
+      "file": "carthage-punic-harbours.jpg",
+      "width": 1440,
+      "height": 1080,
+      "sha256": "e4bc414cda7f1749c0c769f0e5251c80f6fd6b43a02df435d59eb7216df82557",
+      "title": "Carthage’s Punic harbours from the air",
+      "alt": "At the upper right of the modern shoreline, a round harbour with a central island lies behind an oblong basin.",
+      "caption": "The circular harbour and island are just behind the seaward basin in the upper right. Their layout is easier to see from above. Photograph resized to 1,440 pixels wide.",
+      "credit": "Citizen59 / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PortsPuniquesCarthage.JPG",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/PortsPuniquesCarthage.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "leptis-magna-amphitheatre-photo",
+      "guideIds": [
+        "world-carthage-leptis-north-africa"
+      ],
+      "file": "leptis-magna-amphitheatre.jpg",
+      "width": 1024,
+      "height": 674,
+      "sha256": "5cbae2d5fd618bec7492e8f6976e7b5a580918ce50e2cd5d9610d7b37bc50e83",
+      "title": "Amphitheatre at Leptis Magna",
+      "alt": "Rows of stone seats surround the amphitheatre arena at Leptis Magna.",
+      "caption": "The amphitheatre stands east of the ancient harbour beside the coastal circus. It is a separate building from the theatre in the town centre.",
+      "credit": "David Stanley / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amphitheatre_-_Leptis_Magna.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Amphitheatre_-_Leptis_Magna.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "great-zimbabwe-core-survey",
+      "guideIds": [
+        "world-great-zimbabwe"
+      ],
+      "file": "great-zimbabwe-core-survey.jpg",
+      "width": 2661,
+      "height": 1848,
+      "sha256": "160a1564bcb8a803532404ead007e5b8d475228cb157055d92cd52dcd5de2208",
+      "title": "Survey map of Great Zimbabwe’s main complexes",
+      "alt": "Elevation map showing the Hill Complex north of the Valley Enclosures and Great Enclosure, with an inset showing the site in Zimbabwe.",
+      "caption": "Figure 1 in Pikirayi and colleagues. Choose a numbered marker to read about that part of the site.",
+      "credit": "Innocent Pikirayi and colleagues / Anthropocene",
+      "sourceUrl": "https://repository.up.ac.za/server/api/core/bitstreams/48eaba75-f672-4c6b-9692-a89ba46d471d/content#page=2",
+      "imageUrl": "https://ars.els-cdn.com/content/image/1-s2.0-S2213305422000388-gr1_lrg.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "great-zimbabwe-dhaka-survey",
+      "guideIds": [
+        "world-great-zimbabwe"
+      ],
+      "file": "great-zimbabwe-dhaka-survey.jpg",
+      "width": 3160,
+      "height": 2641,
+      "sha256": "c7fa5225ee2f2157054fbd79aedf3e9b48908888ae4a0518f51b054cb1fb92e2",
+      "title": "Water features around Great Zimbabwe",
+      "alt": "Topographic map of drainage, mapped depressions, dhaka pits and measured elevation profiles around Great Zimbabwe.",
+      "caption": "Figure 6 in Pikirayi and colleagues. The survey identifies depressions that could retain water and places them within the surrounding drainage system.",
+      "credit": "Innocent Pikirayi and colleagues / Anthropocene",
+      "sourceUrl": "https://repository.up.ac.za/server/api/core/bitstreams/48eaba75-f672-4c6b-9692-a89ba46d471d/content#page=6",
+      "imageUrl": "https://ars.els-cdn.com/content/image/1-s2.0-S2213305422000388-gr6_lrg.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }

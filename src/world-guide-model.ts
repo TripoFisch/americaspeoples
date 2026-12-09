@@ -1,7 +1,7 @@
 import type {AtlasId} from './atlas-catalog';
 export interface WorldGuide {
  id:string;atlasIds:AtlasId[];category:'places'|'subjects'|'cultures'|'languages'|'origin-stories';title:string;description:string;intro:string;scope:string;
- map:{bounds:[number,number,number,number];scope:string;points:{id:string;label:string;coordinates:[number,number];date:string;description:string;sources:string[]}[]};
+ map:{bounds:[number,number,number,number];scope:string;heading?:string;points:{id:string;label:string;coordinates:[number,number];date:string;description:string;sources:string[]}[]};
  sections:{heading:string;paragraphs:{text:string;sources:string[]}[];columns?:string[];rows?:{cells:string[];sources:string[]}[]}[];
  sectionAliases?:Record<string,string>;
  exploreBounds?:{from:number;to:number};
@@ -27,6 +27,7 @@ export function validateWorldGuides(input:unknown):WorldGuide[]{
   const cited=(urls:unknown)=>Array.isArray(urls)&&urls.length>0&&urls.every(u=>sources.has(u));
   const b=g.map?.bounds;
   if(!Array.isArray(b)||b.length!==4||!b.every(Number.isFinite)||b[0]<-180||b[2]>360||b[2]-b[0]>360||b[0]>=b[2]||b[1]<=-85||b[3]>=85||b[1]>=b[3]||!text(g.map.scope))fail('invalid map extent');
+  if(g.map.heading!==undefined&&!text(g.map.heading))fail('invalid map heading');
   if(!Array.isArray(g.map.points)||!g.map.points.length)fail('missing mapped localities');
   const points=new Set<string>();
   for(const p of g.map.points){

@@ -103,9 +103,13 @@ export async function copyWorldGuideMedia(rootDirectory = '.'): Promise<WorldGui
   return media;
 }
 
-export function worldGuideMediaFigure(image: WorldGuideMedia, featured = false): string {
+export function worldGuideMediaFigure(image: WorldGuideMedia, featured = false,
+  mapLinks: readonly {href:string;label:string;x:number;y:number}[] = [],
+): string {
   const url = 'media/' + esc(image.file);
-  return `<figure><a href="${url}"><img src="${url}" width="${image.width}" height="${image.height}" alt="${esc(image.alt)}" loading="${featured ? 'eager' : 'lazy'}" decoding="async"></a><figcaption><strong>${esc(image.title)}</strong><br>${esc(image.caption)}<span class="world-guide-media-credit">${esc(image.credit)} · <a href="${esc(image.sourceUrl)}">Image source</a> · <a href="${esc(image.licenseUrl)}">${esc(image.license)}</a> · <a href="${url}">Full-size image</a></span></figcaption></figure>`;
+  const picture = `<img src="${url}" width="${image.width}" height="${image.height}" alt="${esc(image.alt)}" loading="${featured ? 'eager' : 'lazy'}" decoding="async">`;
+  const map = mapLinks.length ? `<div class="world-media-plan">${picture}${mapLinks.map((link,index)=>`<a href="${esc(link.href)}" aria-label="${esc(link.label)}" style="left:${link.x}%;top:${link.y}%">${index+1}</a>`).join('')}</div>` : `<a href="${url}">${picture}</a>`;
+  return `<figure>${map}<figcaption><strong>${esc(image.title)}</strong><br>${esc(image.caption)}<span class="world-guide-media-credit">${esc(image.credit)} · <a href="${esc(image.sourceUrl)}">Image source</a> · <a href="${esc(image.licenseUrl)}">${esc(image.license)}</a> · <a href="${url}">Full-size image</a></span></figcaption></figure>`;
 }
 
 export function worldGuideMediaHTML(guideId: string, media: readonly WorldGuideMedia[], exclude?: string): string {
@@ -113,4 +117,4 @@ export function worldGuideMediaHTML(guideId: string, media: readonly WorldGuideM
   return figures.length ? `<section id="guide-media"><h2>Landscape and objects</h2><div class="world-guide-media">${figures.join('')}</div></section>` : '';
 }
 
-export const worldGuideMediaCSS = '.world-guide-media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}.world-guide-media figure{margin:0;min-width:0}.world-guide-media img{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;background:#edf1eb}.world-guide-media figcaption{margin-top:.55rem}.world-guide-media-credit{display:block;margin-top:.35rem;font-size:.85rem;overflow-wrap:anywhere}';
+export const worldGuideMediaCSS = '.world-guide-media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}.world-guide-media figure{margin:0;min-width:0}.world-guide-media img{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;background:#edf1eb}.world-guide-media figcaption{margin-top:.55rem}.world-guide-media-credit{display:block;margin-top:.35rem;font-size:.85rem;overflow-wrap:anywhere}.world-media-plan{position:relative}.world-guide-feature .world-media-plan img{max-height:none}.world-media-plan a{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;width:30px;height:30px;border:2px solid #ffe0a0;background:#183f4c;color:#fff;border-radius:50%;font-weight:700;text-decoration:none}.world-media-plan a:focus-visible,.world-media-plan a:hover{outline:3px solid #a63108;outline-offset:2px}';

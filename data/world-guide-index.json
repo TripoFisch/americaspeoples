@@ -414,7 +414,7 @@
       ],
       "category": "places",
       "title": "Great Zimbabwe and the Zimbabwe Plateau",
-      "description": "Monumental dry-stone granite architecture, gold metallurgy, and regional Southern African states across Mapungubwe, Mapela, Great Zimbabwe, and Khami.",
+      "description": "Explore the Hill Complex, Great Enclosure, Valley Enclosures and the water system of Great Zimbabwe, with a map of related centres on the plateau and in the Limpopo basin.",
       "href": "sites/world-great-zimbabwe.html",
       "relatedGuideIds": [
         "world-kilwa-kisiwani",
@@ -429,12 +429,13 @@
       ],
       "category": "places",
       "title": "Aksum, Yeha and the Northern Horn Highlands",
-      "description": "From Pre-Aksumite temples at Yeha and the Red Sea port of Adulis to Aksum’s monolithic stelae and Lalibela’s medieval rock-hewn churches.",
+      "description": "See the stelae and burial grounds of Aksum, the early monuments at Yeha, the excavated basilica at Beta Samati and the Red Sea port of Adulis.",
       "href": "sites/world-aksum.html",
       "relatedGuideIds": [
         "world-kerma-meroe",
         "world-kilwa-kisiwani",
-        "world-voyages-africa"
+        "world-voyages-africa",
+        "world-lalibela-harar-ethiopia"
       ]
     },
     {
@@ -601,7 +602,7 @@
       ],
       "category": "places",
       "title": "Carthage, Leptis Magna & North Africa",
-      "description": "Examine Phoenician–Punic Carthage and Kerkuane alongside Imperial Roman–Amazigh civic monuments at Leptis Magna, Timgad, Sabratha, Volubilis and Cyrene.",
+      "description": "Compare Carthage’s harbours and early neighbourhoods, the houses of Kerkuane, Leptis Magna’s Roman monuments and the later town of Walīla.",
       "href": "sites/world-carthage-leptis-north-africa.html",
       "relatedGuideIds": [
         "world-mediterranean-trade",
