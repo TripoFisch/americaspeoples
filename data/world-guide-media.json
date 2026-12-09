@@ -2423,9 +2423,9 @@
       "width": 1200,
       "height": 1200,
       "sha256": "cde932f353d8f75a392014f959a75a461653024ffdcefd739da00ab4047da062",
-      "title": "Ibn Battuta’s Twenty-Nine Years Across the Afro-Eurasian World",
+      "title": "Fourteenth-century Qur’an in Tangier",
       "alt": "Qur'an, parchment manuscript stylised in Maghribi calligraphy in brown ochre, vocalisation in red ink. 14th century. Kasbah Museum, Tangier, Morocco.",
-      "caption": "Qur'an, parchment manuscript stylised in Maghribi calligraphy in brown ochre, vocalisation in red ink. 14th century. Kasbah Museum, Tangier, Morocco.",
+      "caption": "A Qur’an in Maghribi script in the Kasbah Museum, Tangier. It illustrates the period’s manuscript culture.",
       "credit": "Melenn14",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coran_in_Kasbah_Museum_of_Tangier_2023.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Coran_in_Kasbah_Museum_of_Tangier_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -4137,6 +4137,24 @@
       "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-025-63417-y/MediaObjects/41467_2025_63417_Fig3_HTML.png",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "mansa-musa-catalan-atlas",
+      "guideIds": [
+        "world-ibn-battuta"
+      ],
+      "file": "mansa-musa-catalan-atlas.jpg",
+      "width": 1358,
+      "height": 1550,
+      "sha256": "df0229fa8f6fa1f71f9010ea85358542a4334b01ce20a674790b5ac886f5cd04",
+      "title": "Mansa Musa in the Catalan Atlas, 1375",
+      "alt": "Detail of a medieval map showing a ruler holding gold, with place names drawn around him.",
+      "caption": "The Catalan Atlas depicts Mansa Musa, an earlier ruler of Mali. Ibn Battuta encountered Mansa Sulayman. Detail cropped from the atlas and resized.",
+      "credit": "Catalan Atlas, attributed to Abraham Cresques / Bibliothèque nationale de France",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_%28cropped%29.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   ]
 }

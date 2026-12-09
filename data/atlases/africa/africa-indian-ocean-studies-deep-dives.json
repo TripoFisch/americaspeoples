@@ -9,9 +9,9 @@
       ],
       "category": "subjects",
       "title": "Ibn Battuta’s Twenty-Nine Years Across the Afro-Eurasian World",
-      "description": "Trace the 1325–1354 CE travels of Tangier jurist Ibn Battuta from Mamluk Cairo and Swahili Kilwa to Delhi, the Maldives, Yuan Quanzhou, and Mali’s court.",
-      "intro": "Leaving Tangier at twenty-one in 1325 CE, Maliki scholar Muhammad ibn Battuta crossed an interconnected hemispheric world where Arabic jurisprudence, caravanserai endowments, and monsoon dhows linked Moroccan mosques with Indian Ocean sultanates and West African Niger capitals.",
-      "scope": "Connects primary textual testimony dictated to Ibn Juzayy in Fez (1355–1356 CE) with dated architectural, numismatic, and port excavations at Cairo, Mogadishu, Kilwa, Delhi, Quanzhou, and Mali.",
+      "description": "Follow the itinerary in Ibn Battuta’s Rihla from Tangier through the Swahili coast and Indian Ocean, and compare the disputed stops in China and Mali.",
+      "intro": "Ibn Battuta left Tangier in 1325 intending to make the pilgrimage to Mecca. The travel account he later dictated ranges from the Swahili coast to India, Southeast Asia and China, and ends after a journey across the Sahara. The map marks selected places described in the account.",
+      "scope": "Selected stops, approximate dates and disputed identifications from the Rihla, compiled in the 1350s. Archaeology at a port can confirm what the port was like without establishing which travellers visited it.",
       "map": {
         "bounds": [
           -18,
@@ -19,119 +19,277 @@
           128,
           52
         ],
-        "scope": "Key cities visited and documented across the Rihla itinerary from Tangier through East Africa and South Asia to Quanzhou and the Niger Bend.",
+        "scope": "Choose a numbered stop to read the evidence. The route movie links selected locations. A disputed city is labeled as such and Mali’s royal residence has no fixed marker.",
         "points": [
           {
             "id": "g-ibn-tangier",
-            "label": "Tangier, Morocco",
+            "label": "Tangier",
             "coordinates": [
               -5.81,
-              35.76
+              35.78
             ],
             "date": "1325 CE",
-            "description": "Departure harbor where Ibn Battuta began his scholarly pilgrimage eastward.",
+            "description": "He left his home city for the first pilgrimage.",
             "sources": [
-              "https://doi.org/10.1017/cbo9781139162180"
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey"
+            ]
+          },
+          {
+            "id": "g-ibn-cairo",
+            "label": "Cairo",
+            "coordinates": [
+              31.24,
+              30.04
+            ],
+            "date": "1326 CE",
+            "description": "He travelled through Egypt on the way to the Hijaz.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey"
+            ]
+          },
+          {
+            "id": "g-ibn-mecca",
+            "label": "Mecca",
+            "coordinates": [
+              39.83,
+              21.42
+            ],
+            "date": "First pilgrimage in 1326 CE",
+            "description": "The account returns to Mecca at several points.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey"
+            ]
+          },
+          {
+            "id": "g-ibn-aden",
+            "label": "Aden",
+            "coordinates": [
+              45.03,
+              12.79
+            ],
+            "date": "Around 1330–1331 CE",
+            "description": "The account describes the trading port on the route toward East Africa.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey"
+            ]
+          },
+          {
+            "id": "g-ibn-mogadishu",
+            "label": "Mogadishu",
+            "coordinates": [
+              45.34,
+              2.04
+            ],
+            "date": "Around 1331 CE",
+            "description": "He describes the reception of visiting merchants and the sultan’s household.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey"
             ]
           },
           {
             "id": "g-ibn-kilwa",
-            "label": "Kilwa Kisiwani, Tanzania",
+            "label": "Kilwa Kisiwani",
             "coordinates": [
-              39.51,
-              -8.96
+              39.5228,
+              -8.958
             ],
-            "date": "1331 CE",
-            "description": "Swahili stone port visited during Sultan al-Hasan ibn Sulaiman’s rule.",
+            "date": "Around 1331 CE",
+            "description": "The account praises the sultan’s generosity. Surviving buildings and excavations document the town independently.",
             "sources": [
               "https://doi.org/10.1017/cbo9781139162180",
-              "https://whc.unesco.org/en/list/144"
+              "https://whc.unesco.org/en/list/144/"
             ]
           },
           {
             "id": "g-ibn-delhi",
-            "label": "Delhi Sultanate Court",
+            "label": "Delhi",
             "coordinates": [
               77.22,
-              28.53
+              28.65
             ],
-            "date": "1334–1341 CE",
-            "description": "Served as Maliki qadi under Muhammad ibn Tughluq.",
+            "date": "1330s to early 1340s CE",
+            "description": "The account describes service as a judge at the court of Muhammad bin Tughluq.",
             "sources": [
-              "https://doi.org/10.1017/cbo9781139162180"
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey",
+              "https://doi.org/10.1017/S0041977X23000204"
+            ]
+          },
+          {
+            "id": "g-ibn-calicut",
+            "label": "Calicut (Kozhikode)",
+            "coordinates": [
+              75.77,
+              11.25
+            ],
+            "date": "Early 1340s CE",
+            "description": "The account describes the departure of ships for a diplomatic journey toward China.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey"
+            ]
+          },
+          {
+            "id": "g-ibn-maldives",
+            "label": "Malé, Maldives",
+            "coordinates": [
+              73.51,
+              4.18
+            ],
+            "date": "Mid-1340s CE",
+            "description": "He describes service as a judge and gives his account of local life and law.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey"
+            ]
+          },
+          {
+            "id": "g-ibn-pasai",
+            "label": "Samudra Pasai, Sumatra",
+            "coordinates": [
+              97.15,
+              5.1
+            ],
+            "date": "Mid-1340s CE",
+            "description": "The account describes the sultan’s court and its place in Indian Ocean travel.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey"
             ]
           },
           {
             "id": "g-ibn-quanzhou",
-            "label": "Zaytun (Quanzhou), China",
+            "label": "Zaytun (Quanzhou) · reported",
             "coordinates": [
-              118.59,
+              118.58,
               24.91
             ],
-            "date": "1345–1346 CE",
-            "description": "Yuan maritime customs metropolis hosting diverse Muslim port quarters.",
+            "date": "Mid-1340s CE, in the account",
+            "description": "The Rihla names the port. Scholars differ on the extent of Ibn Battuta’s travel in China. Archaeology independently documents the port.",
             "sources": [
               "https://doi.org/10.1017/cbo9781139162180",
-              "https://doi.org/10.4324/9780203340448"
+              "https://isamveri.org/pdfdkm/09/DKM090201.pdf#page=124",
+              "https://whc.unesco.org/en/list/1561/"
             ]
           },
           {
             "id": "g-ibn-mali",
-            "label": "Mali Royal Court & Timbuktu",
+            "label": "Walata",
             "coordinates": [
-              -6.82,
-              12.64
+              -7.02,
+              17.3
             ],
-            "date": "1352–1353 CE",
-            "description": "Saharan salt route journey under Marinid royal commission to Mansa Sulayman.",
+            "date": "1352 CE",
+            "description": "A recorded stop on the Sahara crossing to the kingdom of Mali. The royal residence is a distinct place with an unsettled identification.",
             "sources": [
               "https://doi.org/10.1017/cbo9781139162180",
-              "https://whc.unesco.org/en/list/119"
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351",
+              "https://blogs.univ-tlse2.fr/palethnologie/wp-content/files/2012/en-GB/Palethnology-2012-GB-10-Fauvelle-Aymar.pdf"
+            ]
+          },
+          {
+            "id": "g-ibn-timbuktu",
+            "label": "Timbuktu",
+            "coordinates": [
+              -3.01,
+              16.77
+            ],
+            "date": "1353 CE in the account",
+            "description": "A separate stop after visiting Mali’s court.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351",
+              "https://whc.unesco.org/en/list/119/"
+            ]
+          },
+          {
+            "id": "g-ibn-gao",
+            "label": "Gao",
+            "coordinates": [
+              -0.045,
+              16.29
+            ],
+            "date": "1353 CE in the account",
+            "description": "A Niger River town described during his homeward travel.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139162180",
+              "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351",
+              "https://whc.unesco.org/uploads/nominations/1139.pdf#page=80"
             ]
           }
-        ]
+        ],
+        "heading": "Places named in the Rihla, 1325–1354"
       },
       "sections": [
         {
-          "heading": "An institutional world before national borders",
+          "heading": "From Tangier to Mecca and the Swahili coast",
           "paragraphs": [
             {
-              "text": "Throughout the fourteenth century, trained scholars carried portable Maliki and Shafi‘i legal credentials along overland post-roads and seasonal maritime fleets from Andalusia to Southeast Asia. Wherever mosque endowments and merchant hostels existed, jurists could step directly into salaried judgeships and ambassadorial offices.",
+              "text": "The account begins with the journey from Tangier through Egypt to the Hijaz. On a later voyage, Ibn Battuta describes ports including Mogadishu and Kilwa. The account praises Kilwa’s ruler. The buildings and excavated material show the wealth of the port through a separate line of evidence.",
               "sources": [
                 "https://doi.org/10.1017/cbo9781139162180",
-                "https://doi.org/10.4324/9780203340448"
-              ]
-            },
-            {
-              "text": "In East Africa (Zeila, Mogadishu, Mombasa, and Kilwa) and later the Maldives and coastal Sumatra, Ibn Battuta recorded how Islamic courtly etiquette braided seamlessly with Swahili stone urbanism, cowrie currencies, and local matrilineal traditions.",
-              "sources": [
-                "https://doi.org/10.1080/03057070.2017.1345266",
-                "https://whc.unesco.org/en/list/144"
+                "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey",
+                "https://whc.unesco.org/en/list/144/"
               ]
             }
           ]
         },
         {
-          "heading": "Corroborating memory and hindsight in the Rihla",
+          "heading": "Delhi, maritime travel and the Maldives",
           "paragraphs": [
             {
-              "text": "Dictated without continuous ship logs after returning to Fez around 1354 CE, the Rihla blends remarkable eyewitness precision—names of obscure provincial governors confirmed by inscriptions in Pasai and Malé—with telescoped chronology on northern excursions to Bulgar or Khanbaliq.",
+              "text": "At Delhi, Ibn Battuta describes holding office under Muhammad bin Tughluq. A later diplomatic mission took him to India’s southwest coast. His account of the Maldives discusses his work as a judge and the differences he encountered between local practice and his own expectations.",
               "sources": [
                 "https://doi.org/10.1017/cbo9781139162180",
-                "https://doi.org/10.4324/9780203340448"
+                "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey",
+                "https://doi.org/10.1017/S0041977X23000204"
               ]
             }
           ]
         },
         {
-          "heading": "Archaeology and inscriptions corroborating fourteenth-century routes",
+          "heading": "What the account establishes about China",
           "paragraphs": [
             {
-              "text": "Standing coral-rag palaces and vaulted baths at Kilwa Kisiwani match Ibn Battuta’s 1331 CE description of Sultan Abu al-Mawahib’s court, while royal funerary inscriptions in Pasai and Maldivian chronicle synchronisms anchor his Indian Ocean passage in independent material evidence.",
+              "text": "The Rihla names Zaytun, usually identified as Quanzhou. The city’s harbor and commercial sites survive in the archaeological record. Scholars have questioned how far Ibn Battuta went in China and which parts of the narrative come from his own travel. The port remains on the map as a reported destination.",
               "sources": [
-                "https://doi.org/10.1080/03057070.2017.1345266",
-                "https://whc.unesco.org/en/list/144",
-                "https://doi.org/10.1017/cbo9781139162180"
+                "https://doi.org/10.1017/cbo9781139162180",
+                "https://doi.org/10.1017/S0041977X23000204",
+                "https://isamveri.org/pdfdkm/09/DKM090201.pdf#page=124",
+                "https://whc.unesco.org/en/list/1561/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Across the Sahara to Mali’s court",
+          "paragraphs": [
+            {
+              "text": "The account describes Walata, a stay with Mansa Sulayman, and later stops at Timbuktu and Gao. The court’s exact location remains debated. The long-standing identification with Niani has been challenged on archaeological grounds. The map shows Walata, Timbuktu and Gao individually.",
+              "sources": [
+                "https://doi.org/10.1017/cbo9781139162180",
+                "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351",
+                "https://blogs.univ-tlse2.fr/palethnologie/wp-content/files/2012/en-GB/Palethnology-2012-GB-10-Fauvelle-Aymar.pdf",
+                "https://whc.unesco.org/en/list/119/",
+                "https://whc.unesco.org/uploads/nominations/1139.pdf#page=80"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "How the Rihla was put together",
+          "paragraphs": [
+            {
+              "text": "After returning to Morocco, Ibn Battuta dictated his travels. Ibn Juzayy arranged the text in the 1350s. That process helps explain why an episode can carry specific observations even when the order or date is difficult to reconstruct. Compare the printed Arabic edition, translated account and archaeological records.",
+              "sources": [
+                "https://www.loc.gov/item/2021666192/",
+                "https://doi.org/10.1017/cbo9781139162180",
+                "https://doi.org/10.1017/S0041977X23000204"
               ]
             }
           ]
@@ -139,29 +297,70 @@
       ],
       "sources": [
         {
-          "title": "Gibb / Cambridge (2012) · The Travels of Ibn Battuta, A.D. 1325–1354",
+          "title": "Ibn Battuta, the Rihla, translated by H.A.R. Gibb and C.F. Beckingham",
           "url": "https://doi.org/10.1017/cbo9781139162180"
         },
         {
-          "title": "Gibb / Routledge (2004) · Travels in Asia and Africa",
-          "url": "https://doi.org/10.4324/9780203340448"
+          "title": "Library of Congress, Arabic Rihla edition (1904)",
+          "url": "https://www.loc.gov/item/2021666192/"
         },
         {
-          "title": "The Swahili Coast and Indian Ocean Trade Patterns (JSAS, 2017)",
-          "url": "https://doi.org/10.1080/03057070.2017.1345266"
+          "title": "UC Berkeley, regional itinerary readings and maps",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey"
         },
         {
-          "title": "UNESCO · Ruins of Kilwa Kisiwani and Songo Mnara (List 144)",
-          "url": "https://whc.unesco.org/en/list/144"
+          "title": "Cambridge, the Rihla manuscripts, editing and chronology",
+          "url": "https://doi.org/10.1017/S0041977X23000204"
         },
         {
-          "title": "UNESCO · Timbuktu (List 119)",
-          "url": "https://whc.unesco.org/en/list/119"
+          "title": "Studies in the Royal Asiatic Society journal, assessing the reported travels",
+          "url": "https://isamveri.org/pdfdkm/09/DKM090201.pdf#page=124"
+        },
+        {
+          "title": "UNESCO, Kilwa Kisiwani and Songo Mnara",
+          "url": "https://whc.unesco.org/en/list/144/"
+        },
+        {
+          "title": "UNESCO, archaeology and heritage maps of Song–Yuan Quanzhou",
+          "url": "https://whc.unesco.org/en/list/1561/"
+        },
+        {
+          "title": "UC Berkeley, Walata and the journey to Mali",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351"
+        },
+        {
+          "title": "Fauvelle, what the archaeological evidence at Niani can show",
+          "url": "https://blogs.univ-tlse2.fr/palethnologie/wp-content/files/2012/en-GB/Palethnology-2012-GB-10-Fauvelle-Aymar.pdf"
+        },
+        {
+          "title": "Mali heritage dossier, historical map of Gao",
+          "url": "https://whc.unesco.org/uploads/nominations/1139.pdf#page=80"
+        },
+        {
+          "title": "UNESCO, Timbuktu",
+          "url": "https://whc.unesco.org/en/list/119/"
         }
       ],
       "relatedGuideIds": [
         "world-swahili-coast-world",
         "world-west-african-sahel-empires"
+      ],
+      "referenceMaps": [
+        {
+          "title": "Regional maps and itinerary readings",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey",
+          "description": "UC Berkeley’s course resource follows selected segments of the journey in narrative order."
+        },
+        {
+          "title": "Song–Yuan Quanzhou heritage maps",
+          "url": "https://whc.unesco.org/en/list/1561/maps/",
+          "description": "See the archaeological sites and monuments of the port identified as Zaytun."
+        },
+        {
+          "title": "Historical plan of Gao",
+          "url": "https://whc.unesco.org/uploads/nominations/1139.pdf#page=80",
+          "description": "See the Niger River and the distinct locations associated with different periods of the city."
+        }
       ]
     },
     {

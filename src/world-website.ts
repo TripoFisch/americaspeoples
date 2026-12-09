@@ -288,7 +288,7 @@ function renderMethodologyPage(summary:WorldSummary):string{
 `;
 }
 
-function renderDownloadsPage(summary:WorldSummary):string{
+function renderDownloadsPage():string{
  return `<!doctype html><html lang="en"><head>${sharedHead}<meta name="description" content="Download the self-hostable Spread of Peoples bundle, SQLite database, researched Excel workbooks, open licenses, and local research privacy notice."><meta name="robots" content="index,follow"><title>Downloads, Self-Hosting &amp; Licenses · The Spread of Peoples | TripoFisch</title><link rel="canonical" href="https://tripofisch.com${base}downloads/">${subpageStyles}</head><body>${siteHeader}<main id="main"><a class="back" href="${base}">← The Spread of Peoples</a>
 <article class="ap-doc">
  <span class="eyebrow">Open Code, Data &amp; Classroom Reuse</span>
@@ -296,13 +296,13 @@ function renderDownloadsPage(summary:WorldSummary):string{
  <p class="ap-doc-lede">The Spread of Peoples is and will remain free with zero ads, paywalls, or accounts. The full source tree, researched Excel workbooks, SQLite database, and self-host bundle live directly on GitHub.</p>
 
  <section class="ap-doc-section" id="self-host-bundle">
-  <h2>1. Self-host bundle &amp; source code (${esc(summary.version)})</h2>
-  <p>Rather than maintaining separate version-pinned file mirrors here, every release artifact ships together on GitHub with SHA-256 checksums:</p>
+  <h2>1. Self-host bundle &amp; source code</h2>
+  <p>The latest published self-host release includes the ZIP bundle, spreadsheets and SHA-256 checksums.</p>
   <ul>
    <li><strong>Self-host bundle:</strong> Frontend web app, Python API server, SQLite database (<code>atlas.sqlite3</code>), license notices, and HTTP setup instructions.</li>
    <li><strong>Workbooks &amp; schemas:</strong> Researched Excel workbook (XLSX), blank contributor import template, and JSON datasets in the latest GitHub Release.</li>
   </ul>
-  <p class="ap-doc-links"><a class="ap-btn-primary" href="https://github.com/gavinfischer-keenan/americaspeoples/releases/latest">Latest GitHub Release (ZIP, XLSX &amp; SHA-256) ↗</a> <a class="ap-btn-secondary" href="https://github.com/gavinfischer-keenan/americaspeoples">Source code on GitHub ↗</a></p>
+  <p class="ap-doc-links"><a class="ap-btn-primary" href="https://github.com/TripoFisch/americaspeoples/releases/latest">Latest published release (ZIP, XLSX &amp; SHA-256) ↗</a> <a class="ap-btn-secondary" href="https://github.com/gavinfischer-keenan/americaspeoples">Source code on GitHub ↗</a></p>
   <p class="ap-doc-links"><a href="${app}/docs/bulk-import-guide.html">Contribution format &amp; bulk import guide ↗</a></p>
  </section>
 
@@ -336,7 +336,7 @@ export function renderWorldWebsite(summary:WorldSummary):Map<string,string>{
  const output=new Map<string,string>();
  output.set('index.html',renderLandingPage(summary));
  output.set('methodology/index.html',renderMethodologyPage(summary));
- output.set('downloads/index.html',renderDownloadsPage(summary));
+ output.set('downloads/index.html',renderDownloadsPage());
  for(const r of summary.regions){
   output.set(`${r.id}/index.html`,renderRegionRedirect(r,summary));
  }
