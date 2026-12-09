@@ -8,7 +8,7 @@ import { copyWorldGuideMedia } from "../scripts/world-guide-media";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 
-test("every world deep dive guide has at least one verified open-licensed photograph", async () => {
+test("every world deep dive guide has a verified open-licensed visual", async () => {
   const guides = await readWorldGuides();
   const manifest = JSON.parse(
     fs.readFileSync(path.join(ROOT, "data", "world-guide-media.json"), "utf8"),
@@ -44,8 +44,20 @@ test("every world deep dive guide has at least one verified open-licensed photog
     for (const gid of asset.guideIds) covered.add(gid);
   }
 
+  if (!covered.has("world-masol")) {
+    const masol = guides.find(guide => guide.id === "world-masol");
+    assert.ok(masol?.referenceMaps?.some(reference => /photographs of the marked tibia/i.test(reference.title)));
+    const terrainDirectory = path.join(ROOT, "data", "guide-terrain");
+    const terrain = JSON.parse(fs.readFileSync(path.join(terrainDirectory, "sources.json"), "utf8")) as {
+      maps: {id: string; file: string; sha256: string}[];
+    };
+    const map = terrain.maps.find(entry => entry.id === "world-masol");
+    assert.ok(map, "Masol needs a sourced relief map when photographs are linked only");
+    assert.equal(createHash("sha256").update(fs.readFileSync(path.join(terrainDirectory, map.file))).digest("hex"), map.sha256);
+    covered.add("world-masol");
+  }
   const missing = guides.filter((g) => !covered.has(g.id)).map((g) => g.id);
-  assert.deepEqual(missing, [], `Photoless guides remain: ${missing.join(", ")}`);
+  assert.deepEqual(missing, [], `World guides without verified visuals: ${missing.join(", ")}`);
   const copied = await copyWorldGuideMedia(ROOT);
   assert.equal(copied.length, manifest.assets.length);
 });

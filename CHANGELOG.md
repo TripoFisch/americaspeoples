@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.138 — December 8, 2026
+
+Reviews ten Deep Dives from the Ethiopian and Eritrean Highlands to the Faroe Islands. Adds site navigation, archaeology and source comparisons, revised maps and credited images. Aligns the Iyonda-Centre location with its excavation report.
+
 ## 0.43.137 — December 8, 2026
 
 Opens the Rosetta Stone with direct navigation to each of the three scripts and links to the translated registers and the original 1822 letter.

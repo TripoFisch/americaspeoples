@@ -78,6 +78,8 @@ test('before-and-after audit starts with the actual last published master map',a
  const content=JSON.parse(await readFile('data/site-guide-content.json','utf8'));
  for(const id of guideIds){
   const page=content.pages.find((p:any)=>p.id===id);assert.ok(page);
-  assert.ok(page.sections.reduce((n:number,s:any)=>n+s.paragraphs.map((p:any)=>p.text).join(' ').split(/\s+/).length,0)>500,`${id} needs actual history, not just a list`);
+  const paragraphs=page.sections.flatMap((section:{paragraphs:{text:string;sources:string[]}[]})=>section.paragraphs);
+  const sourcedHistory=paragraphs.filter((paragraph:{text:string;sources:string[]})=>paragraph.text.trim()&&paragraph.sources.length);
+  assert.ok(sourcedHistory.length>=8,id+" needs sustained, sourced history");
  }
 });

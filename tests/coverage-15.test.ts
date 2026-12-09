@@ -26,7 +26,11 @@ test('regional source support stays public while private excerpts stay out of da
  const pages=read('site-guide-content.json').pages;
  for(const region of baseline.regions){
   const page=pages.find((p:any)=>p.id===region.id);assert.ok(page,region.id);
-  assert.ok(page.sections.length>=4,region.id);
+  const entries=page.sections.flatMap((section:{paragraphs:{text:string;sources:string[]}[];rows:{name:string;sources:string[]}[]})=>[
+   ...section.paragraphs.filter(paragraph=>paragraph.text.trim()&&paragraph.sources.length),
+   ...section.rows.filter(row=>row.name.trim()&&row.sources.length),
+  ]);
+  assert.ok(entries.length>=4,region.id);
   assert.ok(page.sources.length>=2,region.id);
  }
  const serialized=JSON.stringify(expansion);

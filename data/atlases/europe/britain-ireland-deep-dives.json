@@ -8,9 +8,9 @@
       ],
       "category": "places",
       "title": "England from ice-age landscapes to 1900",
-      "description": "Early people, Roman towns, port cities, industry and reform across England.",
-      "intro": "England’s earliest record begins with footprints in Norfolk and worked flint in Suffolk. Much later, the archive includes boat planks near Dover, Roman road remains, medieval land surveys and factory disputes. These sources measure different things and make different lives visible. Follow several of them across the map to see how movement, labour and authority changed between the Pleistocene and 1900.",
-      "scope": "Selected histories in the area now called England, with cross-border connections wherever the record allows. The mapped places represent discoveries, built sites or documented events.",
+      "description": "Explore dated finds and places from Happisburgh footprints and Barnham’s fire evidence to railways, protests and census records.",
+      "intro": "Footprints in Norfolk, worked flint in Suffolk and a Bronze Age boat in Dover each preserve a moment in a changing landscape. Later records follow Roman infrastructure, medieval land and industrial work. Pick a period or open a location on the map.",
+      "scope": "A map of selected sites and records in present-day England, from the Pleistocene to 1900.",
       "map": {
         "bounds": [
           -7,
@@ -18,7 +18,7 @@
           2.4,
           56.1
         ],
-        "scope": "Approximate discovery sites, built places and historical reference localities on a modern basemap.",
+        "scope": "Choose a locality for its date and source. Nearby markers use leader lines to keep distinct sites visible.",
         "points": [
           {
             "id": "happisburgh-footprints",
@@ -31,6 +31,33 @@
             "description": "A footprint surface records several people walking across estuarine mud on a landscape now on the Norfolk coast.",
             "sources": [
               "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0088329"
+            ]
+          },
+          {
+            "id": "pakefield-flint",
+            "label": "Pakefield coast, Suffolk",
+            "coordinates": [
+              1.74,
+              52.45
+            ],
+            "date": "About 700,000 years ago",
+            "description": "Flint artifacts came from an interglacial layer. Animal fossils and several dating methods help place the deposit.",
+            "sources": [
+              "https://doi.org/10.1038/nature04227"
+            ]
+          },
+          {
+            "id": "barnham-fire",
+            "label": "Barnham area, Suffolk",
+            "coordinates": [
+              0.75,
+              52.38
+            ],
+            "date": "About 400,000 years ago",
+            "description": "Heated sediment, fire-cracked handaxes and fragments of pyrite were found in a buried land surface. The excavators interpret the combination as evidence of deliberate fire-making.",
+            "sources": [
+              "https://doi.org/10.1038/s41586-025-09855-6",
+              "https://doi.org/10.1038/d41586-025-03735-9"
             ]
           },
           {
@@ -105,10 +132,12 @@
               -0.102,
               52.563
             ],
-            "date": "About 900–800 BCE",
-            "description": "A settlement built over a wet channel burned. The collapse preserved objects near where people last used them.",
+            "date": "Around 850 BCE",
+            "description": "A fire destroyed the pile-dwelling settlement soon after construction. Household objects survived as they fell into the river. The cause of the fire remains unknown.",
             "sources": [
-              "https://historicengland.org.uk/whats-new/in-your-area/east-of-england/must-farm-story-told-in-new-publications/"
+              "https://historicengland.org.uk/whats-new/in-your-area/east-of-england/must-farm-story-told-in-new-publications/",
+              "https://doi.org/10.17863/CAM.106697",
+              "https://historicengland.org.uk/research/results/reports/256-2020"
             ]
           },
           {
@@ -223,9 +252,10 @@
               51.061
             ],
             "date": "1086 CE",
-            "description": "Royal commissioners recorded estates, livestock, some inhabitants and values across much of England.",
+            "description": "The crown documented estates and resources in the Domesday survey. Winchester was an early place of custody for the book.",
             "sources": [
-              "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/domesday-book/"
+              "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/domesday-book/",
+              "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/domesday/"
             ]
           },
           {
@@ -319,28 +349,37 @@
               "https://www.visionofbritain.org.uk/census/table/EW1911GEN_M11"
             ]
           }
-        ]
+        ],
+        "heading": "Dated sites and places in England"
       },
       "sections": [
         {
-          "heading": "Changing landscapes and early work",
+          "heading": "From early footprints to farming landscapes",
           "paragraphs": [
             {
-              "text": "The tracks at Happisburgh and the bones at Boxgrove belong to different Pleistocene landscapes. The long gaps between them are part of the archaeological record. At Star Carr, waterlogged lake-edge deposits preserve evidence of more recent hunter-gatherers. Later still, pegged wooden walkways in the Somerset Levels show how farming communities engineered routes across wet ground.",
+              "text": "The Happisburgh footprints formed in estuarine mud. Worked flint from Pakefield dates to a later interglacial. At Barnham, a burned area, heat-cracked tools and two pyrite fragments led excavators to propose deliberate fire-making about 400,000 years ago. Pyrite is uncommon locally. The proposed ignition method remains an inference from the finds.",
               "sources": [
                 "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0088329",
-                "https://www.nhm.ac.uk/discover/news/2022/november/earliest-human-fossils-in-the-uk-reveal-how-europeans-connected.html",
+                "https://doi.org/10.1038/nature04227",
+                "https://doi.org/10.1038/s41586-025-09855-6",
+                "https://doi.org/10.1038/d41586-025-03735-9"
+              ]
+            },
+            {
+              "text": "Waterlogged deposits at Star Carr preserve equipment from early Holocene hunter-gatherers. Later wooden trackways in Somerset show how farming communities crossed wet ground. At Must Farm, roundhouses built over a channel burned about 850 BCE. Their contents fell into water and river silt, preserving details of daily work.",
+              "sources": [
                 "https://historicengland.org.uk/listing/the-list/list-entry/1401425/",
-                "https://historicengland.org.uk/listing/heritage-gateway/results/record/7ae57b43-b498-445d-8bed-e1e4f9b8947c/10739"
+                "https://historicengland.org.uk/listing/heritage-gateway/results/record/7ae57b43-b498-445d-8bed-e1e4f9b8947c/10739",
+                "https://doi.org/10.17863/CAM.106697"
               ]
             }
           ]
         },
         {
-          "heading": "Coastal travel, town streets and Rome",
+          "heading": "Boats, roads and Roman towns",
           "paragraphs": [
             {
-              "text": "The Dover boat documents Bronze Age woodworking and seafaring. Roman ditches at Richborough belong to a later invasion and supply system. Roads linked ports, forts and civilian towns. At Wroxeter, a military site developed into an urban settlement with its own public buildings and households. The separate Hadrian’s Wall guide traces the frontier at the scale of forts, crossings and neighbouring settlements.",
+              "text": "The Dover boat preserves Bronze Age plank construction. Roman ditches at Richborough document a much later landing and supply system. Roads linked ports, forts and civilian towns, and at Wroxeter a military settlement developed into an urban center.",
               "sources": [
                 "https://heritage.kent.gov.uk/Monument/MKE15994",
                 "https://www.english-heritage.org.uk/visit/places/richborough-roman-fort-and-amphitheatre/history-and-stories/recreating-a-roman-gate",
@@ -352,25 +391,26 @@
           ]
         },
         {
-          "heading": "North Sea contacts and medieval power",
+          "heading": "North Sea travel and medieval land",
           "paragraphs": [
             {
-              "text": "The Sutton Hoo burial joined local power to a wider world of ships and traded or gifted objects. Lindisfarne drew people and books across the North Sea and Irish Sea, while York’s excavated workshops show the ordinary trade and craft of a later urban community. After 1066 a new ruling elite used tools such as the Domesday survey to record land and its resources.",
+              "text": "At Sutton Hoo, grave goods and a ship burial link an East Anglian elite to a wider world of travel and exchange. Books and people moved through Lindisfarne, and the Coppergate excavations preserve craft and trade in York. After 1066, the Domesday survey recorded estates and their resources for the new regime.",
               "sources": [
                 "https://www.britishmuseum.org/sites/default/files/2021-05/large_print_guide_room_41.pdf",
                 "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/",
                 "https://www.jorvikvikingcentre.co.uk/about/jorvik-story/coppergate-dig/",
                 "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/battle-of-hastings-location/",
-                "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/domesday-book/"
+                "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/domesday-book/",
+                "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/domesday/"
               ]
             }
           ]
         },
         {
-          "heading": "Land, representation and the royal state",
+          "heading": "Charters, land and royal government",
           "paragraphs": [
             {
-              "text": "The Runnymede agreement and later parliamentary summons grew from conflicts over how kings should govern. Surviving documents usually speak in the voices of people who could call assemblies, grant charters or order surveys. Tudor records of the dissolution also expose transfers of property that changed work, welfare and land use around former monasteries.",
+              "text": "Magna Carta grew from a dispute over royal authority. Later parliamentary summons show how assemblies changed. The dissolution records document transfers of monastic property and help trace how local work and land use changed.",
               "sources": [
                 "https://www.nationalarchives.gov.uk/education/resources/significant-events/magna-carta-agreed-1215/",
                 "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/simondemontfort/demontfortparliament/",
@@ -381,7 +421,7 @@
           ]
         },
         {
-          "heading": "Industry, Atlantic trade and urban protest",
+          "heading": "Industry, Atlantic trade and protest",
           "paragraphs": [
             {
               "text": "The Severn’s ironworks and the Liverpool–Manchester railway moved goods through expanding industrial districts. Liverpool investment also enabled forced Atlantic transportation, as the Brookes voyage record documents. In the new industrial towns people organised over public representation and conditions at work. The records of Peterloo and the Bow matchworkers show different tools of protest and collective action.",
@@ -396,10 +436,10 @@
           ]
         },
         {
-          "heading": "Measuring urban growth",
+          "heading": "London’s growth in the census",
           "paragraphs": [
             {
-              "text": "For London, the nineteenth-century census comparisons count nearly 2.81 million people in 1861 and 4.23 million in 1891 within the administrative county used by the retrospective table. Its geographic scope differs from the broader metropolitan area. The exhibition in Hyde Park gives another view of the city during this period, as a place where imperial and industrial goods were staged for a mass public.",
+              "text": "Within the administrative county used by the retrospective census table, London grew from nearly 2.81 million people in 1861 to 4.23 million in 1891. This area differs from the wider metropolis. The Great Exhibition of 1851 shows another aspect of the growing city through the objects and industries displayed in Hyde Park.",
               "sources": [
                 "https://www.visionofbritain.org.uk/census/table/EW1911GEN_M11",
                 "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851"
@@ -516,6 +556,30 @@
         {
           "title": "The Great Exhibition of 1851",
           "url": "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851"
+        },
+        {
+          "url": "https://doi.org/10.1038/nature04227",
+          "title": "Parfitt et al. · Worked flint and early dating at Pakefield"
+        },
+        {
+          "url": "https://doi.org/10.1038/s41586-025-09855-6",
+          "title": "Davis et al. · Fire and pyrite in the Barnham landsurface"
+        },
+        {
+          "url": "https://doi.org/10.1038/d41586-025-03735-9",
+          "title": "Nature commentary · What the Barnham evidence can establish"
+        },
+        {
+          "url": "https://doi.org/10.17863/CAM.106697",
+          "title": "Cambridge Archaeological Unit · Must Farm excavation volume"
+        },
+        {
+          "url": "https://historicengland.org.uk/research/results/reports/256-2020",
+          "title": "Historic England · Must Farm radiocarbon and tree-ring dates"
+        },
+        {
+          "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/domesday/",
+          "title": "The National Archives · The original Domesday books"
         }
       ],
       "relatedGuideIds": [
@@ -539,6 +603,11 @@
           "title": "Historical census geographies",
           "url": "https://www.visionofbritain.org.uk/travellers/Cen_Guide/19",
           "description": "Identify the historical units used in the census before comparing place totals."
+        },
+        {
+          "title": "Must Farm excavation plans and site archive",
+          "url": "https://doi.org/10.17863/CAM.106697",
+          "description": "The first excavation volume includes trench plans, the settlement layout and the sequence of the fire."
         }
       ]
     },

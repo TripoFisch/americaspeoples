@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { mergeWorldShards } from "../scripts/world-build";
 import { readEuropeData } from "../scripts/europe-build";
+import { readWorldGuides } from "../scripts/world-guide-data";
+import { worldGuideHTML } from "../scripts/world-guide-build";
 import { worldGuides, relatedWorldGuidesFor } from "../src/world-guides";
 import { exploreRecords } from "../src/explore";
 import { adaptWorldDataForExplore, adaptEuropeDataForExplore } from "../src/explore-world";
@@ -38,6 +40,20 @@ test("all World Deep Dives are reachable from map pins or related guide links", 
   ];
   for (const id of checkIds) {
     for (const g of relatedWorldGuidesFor(id)) linkedIds.add(g.id);
+  }
+
+  const guidePages = await readWorldGuides();
+  const byId = new Map(guidePages.map(guide => [guide.id, guide]));
+  const pending = [...linkedIds];
+  for (const id of pending) {
+    const guide = byId.get(id);
+    if (!guide) continue;
+    const html = worldGuideHTML(guide, guidePages, { type: "FeatureCollection", features: [] });
+    for (const [, target] of html.matchAll(/href="(world-[a-z0-9-]+)\.html(?:#[^"]*)?"/g)) {
+      if (!byId.has(target) || linkedIds.has(target)) continue;
+      linkedIds.add(target);
+      pending.push(target);
+    }
   }
 
   const unlinked = worldGuides.filter((g) => !linkedIds.has(g.id)).map((g) => g.id);

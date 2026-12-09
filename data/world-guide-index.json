@@ -331,7 +331,7 @@
       ],
       "category": "languages",
       "title": "Niger–Congo & Bantu Languages: Noun Classes & Continental Reach",
-      "description": "Explore Africa’s largest language phylum, from Mande and Atlantic–Volta–Niger lineages to the 500+ Bantu tongues linking Cameroon to Cape Town.",
+      "description": "Compare noun classes, regional languages and writing traditions, then explore what linguistic models can tell us about the Bantu expansion.",
       "href": "sites/world-niger-congo-bantu-languages.html",
       "relatedGuideIds": [
         "world-bantu-dispersal",
@@ -345,9 +345,11 @@
       ],
       "category": "languages",
       "title": "Afroasiatic & Semitic Languages: From the Nile to Red Sea Scripts",
-      "description": "How Egyptian, Amazigh (Berber), Cushitic, Chadic, Omotic, and Semitic tongues share triliteral roots spanning five millennia of written history.",
+      "description": "Compare early Egyptian labels, Libyco-Berber and Punic inscriptions, and Geʽez texts alongside living Afroasiatic languages.",
       "href": "sites/world-afroasiatic-semitic-languages.html",
       "relatedGuideIds": [
+        "world-egyptian-writing",
+        "world-rosetta-stone",
         "world-ethiopian-highland-tradition"
       ]
     },
@@ -358,11 +360,14 @@
       ],
       "category": "cultures",
       "title": "The Swahili Coast: Coral-Stone Towns of Africa’s Monsoon Shore",
-      "description": "From eighth-century timber-built fishing villages at Shanga to fourteen-century domed stone architecture and cosmopolitan poetry from Mogadishu to Sofala.",
+      "description": "Compare coastal settlements, coral-stone towns and inland trading centers from the Lamu archipelago to Mozambique.",
       "href": "sites/world-swahili-coast-world.html",
       "relatedGuideIds": [
         "world-indian-ocean-monsoon",
-        "world-niger-congo-bantu-languages"
+        "world-niger-congo-bantu-languages",
+        "world-kilwa-kisiwani",
+        "world-great-zimbabwe",
+        "world-bantu-dispersal"
       ]
     },
     {
@@ -372,11 +377,11 @@
       ],
       "category": "cultures",
       "title": "West African Sahel & Forest States: Wagadu, Mali, Songhai, Ife & Benin",
-      "description": "Archaeological towns, Saharan gold–salt corridors, bronze lost-wax guilds, and mud-brick manuscript libraries across West Africa.",
+      "description": "Follow trade and scholarship from Wagadu and the Niger Bend to glassmaking at Ilé-Ifẹ̀ and court art in Benin City.",
       "href": "sites/world-west-african-sahel-empires.html",
       "relatedGuideIds": [
-        "world-ibn-battuta",
-        "world-niger-congo-bantu-languages"
+        "world-jenne-jeno",
+        "world-timbuktu-gao-mali"
       ]
     },
     {
@@ -386,10 +391,12 @@
       ],
       "category": "cultures",
       "title": "Ethiopian & Eritrean Highland Traditions: Aksum, Lalibela & Gondar",
-      "description": "Teff agriculture, Aksumite gold coinage and carved monoliths, Zagwe rock-hewn churches, and Gondar Solomonic libraries across the roof of East Africa.",
+      "description": "Explore Eritrea’s Red Sea port and plateau sites, the churches of Aksum and Lalibela, a Geʽez manuscript from Tigray and Gondar’s royal compound.",
       "href": "sites/world-ethiopian-highland-tradition.html",
       "relatedGuideIds": [
-        "world-afroasiatic-semitic-languages"
+        "world-afroasiatic-semitic-languages",
+        "world-aksum",
+        "world-lalibela-harar-ethiopia"
       ]
     },
     {
@@ -968,7 +975,7 @@
       ],
       "category": "origin-stories",
       "title": "African Origin Stories: Ilé-Ifẹ̀, Mande & Dogon Cosmogonies, Ancient Egyptian Creation Centers, Unkulunkulu & ǀKaggen",
-      "description": "Creation narratives across Africa: Yoruba Odùduwà and Ọbàtálá at Ilé-Ifẹ̀, Mande Niger ordering, Dogon Amma and Nommo, Egyptian Heliopolis/Memphis/Khnum, Baganda Kintu, Kongo Kalûnga, Zulu Uhlanga reeds and San ǀKaggen.",
+      "description": "Find the temples, towns and regions associated with selected African origin traditions, and open the objects and first-hand records that preserve them.",
       "href": "sites/world-origin-stories-africa.html",
       "relatedGuideIds": [
         "world-origin-stories-compendium",
@@ -1293,7 +1300,7 @@
       ],
       "category": "places",
       "title": "Faroe Islands — early livestock, ocean connections and local institutions",
-      "description": "A whole-archipelago study from pre-Norse evidence to the end of the trade monopoly and nineteenth-century change.",
+      "description": "Compare two clues to activity before Norse settlement, then follow a Viking farm, the Løgting and trade through Tórshavn.",
       "href": "sites/world-faroe-islands-history.html",
       "relatedGuideIds": [
         "world-iceland-history"
@@ -1306,7 +1313,7 @@
       ],
       "category": "places",
       "title": "England from ice-age landscapes to 1900",
-      "description": "Early people, Roman towns, port cities, industry and reform across England.",
+      "description": "Explore dated finds and places from Happisburgh footprints and Barnham’s fire evidence to railways, protests and census records.",
       "href": "sites/world-england.html",
       "relatedGuideIds": [
         "world-britain-ireland-ice-age",
@@ -1746,7 +1753,7 @@
       ],
       "category": "places",
       "title": "Denmark from Ice Age hunters to 1900",
-      "description": "Jutland and island communities, early markets, Sound shipping, overseas commerce, urban growth and rural cooperation.",
+      "description": "Follow Danish archaeological sites, the five Viking ring fortresses, the Sound Toll ledgers and records of nineteenth-century urban growth.",
       "href": "sites/world-denmark.html",
       "relatedGuideIds": [
         "world-norway",
@@ -1875,7 +1882,7 @@
       ],
       "category": "places",
       "title": "Calanais and the stone settings of Loch Roag",
-      "description": "The Lewis stone circle, avenue and burial cairn in a wider landscape of ridges, lochs and satellite monuments.",
+      "description": "Start with the plan of the main circle and avenue, then follow eleven settings and places around Loch Roag.",
       "href": "sites/world-calanais.html",
       "relatedGuideIds": [
         "world-scotland-stones",

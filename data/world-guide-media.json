@@ -486,7 +486,8 @@
       "id": "rosetta-stone-tablet",
       "guideIds": [
         "world-rosetta-stone",
-        "world-egyptian-writing"
+        "world-egyptian-writing",
+        "world-afroasiatic-semitic-languages"
       ],
       "file": "rosetta-stone-trilingual-stele.jpg",
       "width": 1280,
@@ -2874,9 +2875,9 @@
       "width": 1200,
       "height": 799,
       "sha256": "b1b67b786464571588c582f2dd8d3fe4b3bb3ebb16678ed8b12d85d9fbc05f78",
-      "title": "Faroe Islands — early livestock, ocean connections and local institutions",
-      "alt": "Die Domruine (Magnuskathedrale) von Kirkjubøur/Färöer, im Hintergrund der traditionsreiche Hof aus dem 11. Jahrhundert.",
-      "caption": "Die Domruine (Magnuskathedrale) von Kirkjubøur/Färöer, im Hintergrund der traditionsreiche Hof aus dem 11. Jahrhundert.",
+      "title": "St Magnus Cathedral ruins at Kirkjubøur",
+      "alt": "Stone walls of the ruined St Magnus Cathedral at Kirkjubøur, with a roofed building and hillside behind.",
+      "caption": "The medieval church ruins stand on southern Streymoy, separate from the old assembly site at Tinganes.",
       "credit": "Erik Christensen , ( Contact at the Danish Wikipedia )",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirkjub%C3%B8ur,_Faroe_Islands.JPG",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kirkjub%C3%B8ur%2C_Faroe_Islands.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -2892,9 +2893,9 @@
       "width": 1200,
       "height": 1078,
       "sha256": "846f286d77fce9f4de25459d4d8ce4c12b35f36c1409174c35fb479bdfb201db",
-      "title": "England from ice-age landscapes to 1900",
-      "alt": "The Helmet",
-      "caption": "England from ice-age landscapes to 1900 — documented historical and archaeological context.",
+      "title": "The Sutton Hoo helmet",
+      "alt": "The reconstructed Sutton Hoo helmet, with a metal face mask and decorated panels.",
+      "caption": "The helmet from the early seventh-century ship burial at Sutton Hoo, photographed on display at the British Museum.",
       "credit": "amandabhslater",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_Treasure_-_51365986960.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sutton_Hoo_Treasure_-_51365986960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -3093,9 +3094,9 @@
       "width": 1200,
       "height": 797,
       "sha256": "3f1f6e1d633cd73a45342cc399f5eaee37a368f8a533eb2c1250ae4a62a9445d",
-      "title": "Denmark from Ice Age hunters to 1900",
-      "alt": "in the Heritage Agency of Denmark database for Sites and Monuments.",
-      "caption": "in the Heritage Agency of Denmark database for Sites and Monuments.",
+      "title": "The Jelling rune stones",
+      "alt": "The carved Jelling rune stones stand outside Jelling Church.",
+      "caption": "The stones record royal commemoration and claims about power and Christianity. Harald’s larger stone was raised around 965.",
       "credit": "Ajepbah",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jelling_rune_stones.2.ajb.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Jelling_rune_stones.2.ajb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -3889,7 +3890,8 @@
     {
       "id": "songo-mnara-interior",
       "guideIds": [
-        "world-kilwa-kisiwani"
+        "world-kilwa-kisiwani",
+        "world-swahili-coast-world"
       ],
       "file": "songo-mnara-interior.jpg",
       "width": 810,
@@ -3962,7 +3964,8 @@
     {
       "id": "gondar-fasil-ghebbi",
       "guideIds": [
-        "world-lalibela-harar-ethiopia"
+        "world-lalibela-harar-ethiopia",
+        "world-ethiopian-highland-tradition"
       ],
       "file": "gondar-fasil-ghebbi.jpg",
       "width": 1511,
@@ -4070,7 +4073,8 @@
     {
       "id": "gao-tomb-of-askia",
       "guideIds": [
-        "world-timbuktu-gao-mali"
+        "world-timbuktu-gao-mali",
+        "world-west-african-sahel-empires"
       ],
       "file": "gao-tomb-of-askia.jpg",
       "width": 1600,
@@ -4214,7 +4218,8 @@
     {
       "id": "bantu-four-route-hypotheses",
       "guideIds": [
-        "world-bantu-dispersal"
+        "world-bantu-dispersal",
+        "world-niger-congo-bantu-languages"
       ],
       "file": "bantu-four-route-hypotheses.jpg",
       "width": 688,
@@ -4246,6 +4251,61 @@
       "imageUrl": "https://esrs.jsc.nasa.gov/DatabaseImages/EO/highres/ISS007/ISS007-E-6305.JPG",
       "license": "Public domain",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "id": "gunda-gunde-gospels",
+      "guideIds": [
+        "world-ethiopian-highland-tradition",
+        "world-afroasiatic-semitic-languages"
+      ],
+      "file": "gunda-gunde-gospels.jpg",
+      "width": 1300,
+      "height": 835,
+      "sha256": "709749e8ddf7586081b731f9435d0c14f0cb1192776413b7bddebc7a63c98228",
+      "title": "John the Evangelist in the Gunda Gunde Gospels",
+      "alt": "An illuminated portrait of John beside two columns of Geʽez text on parchment.",
+      "caption": "Walters W.850, folios 153v–154r, made at Gunda Gunde in the first half of the sixteenth century. Photograph resized.",
+      "credit": "Walters Art Museum",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ethiopian_-_John_the_Evangelist_-_Walters_W850153V_-_Open_Group.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ethiopian_-_John_the_Evangelist_-_Walters_W850153V_-_Open_Group.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "gedi-great-mosque",
+      "guideIds": [
+        "world-swahili-coast-world"
+      ],
+      "file": "gedi-great-mosque.jpg",
+      "width": 1984,
+      "height": 1488,
+      "sha256": "d0fb5d189fea6c76b7e0e8f4aaa2aab4b9dc074a0db3ec671a8efd42f46e9630",
+      "title": "Great Mosque at Gedi",
+      "alt": "Standing stone walls and arches of the Great Mosque amid trees at Gedi, Kenya.",
+      "caption": "The Great Mosque is part of a town of coral-stone buildings, wells and walled compounds. Gedi lies inland from the modern shore.",
+      "credit": "Mgiganteus",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Gede.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Great_Mosque_of_Gede.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "calanais-plan",
+      "guideIds": [
+        "world-calanais"
+      ],
+      "file": "calanais-plan.png",
+      "width": 600,
+      "height": 1500,
+      "sha256": "4630c49dd548c477a429f0f9081a378d2e6c4d55d9ff009d7f8c096cd545ba69",
+      "title": "Plan of the main Calanais stone setting",
+      "alt": "Plan with the long double row of stones to the north, three shorter alignments, a circle and the central cairn.",
+      "caption": "Pasicles’s simplified drawing after Henry James’s plan as published in 1872. It shows the avenue and the relationship between the ring and the later cairn.",
+      "credit": "Henry James, adapted by Wikimedia Commons contributor Pasicles",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plan_of_the_Callanish_Stones.png",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Plan_of_the_Callanish_Stones.png",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
     }
   ]
 }

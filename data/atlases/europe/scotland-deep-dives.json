@@ -1248,9 +1248,9 @@
       ],
       "category": "places",
       "title": "Calanais and the stone settings of Loch Roag",
-      "description": "The Lewis stone circle, avenue and burial cairn in a wider landscape of ridges, lochs and satellite monuments.",
-      "intro": "The long avenue on the west coast of Lewis leads to a stone circle, a taller central monolith and a small burial cairn. Other rings and stone settings occupy neighboring ridges and the shores of Loch Roag. Peat and changes in sea level have transformed the land between them, altering what people can see of the prehistoric landscape.",
-      "scope": "The guide covers the architecture and use of Calanais I, nearby settings, and the effects of farming, peat accumulation and coastal change on the archaeological record around Loch Roag.",
+      "description": "Start with the plan of the main circle and avenue, then follow eleven settings and places around Loch Roag.",
+      "intro": "A long avenue leads into the main Calanais circle on Lewis. At its center, a tall monolith stands close to a later burial cairn. The opening plan shows their arrangement. Use the second map to follow the smaller rings, rows and shore sites around Loch Roag.",
+      "scope": "The main stone setting and neighboring sites on Lewis and Great Bernera, from construction through later changes and surveys.",
       "map": {
         "bounds": [
           -6.86,
@@ -1258,7 +1258,7 @@
           -6.648,
           58.237
         ],
-        "scope": "Approximate locations across the Loch Roag setting from Great Bernera to the ridges east of Calanais I. Individual arms and the cairn at Calanais I are represented by nearby points.",
+        "scope": "Choose a numbered site to compare standing stones, smaller settings and coastal survey locations.",
         "points": [
           {
             "id": "calanais-circle",
@@ -1415,97 +1415,39 @@
               "https://www.mdpi.com/2072-4292/11/24/2975"
             ]
           }
-        ]
+        ],
+        "heading": "The Calanais settings around Loch Roag"
       },
       "sections": [
         {
-          "heading": "A standing circle acquired a burial chamber",
+          "heading": "The circle, central stone and later cairn",
           "paragraphs": [
             {
-              "text": "At Calanais I, the avenue approaches a ring on a low rise. A larger monolith commands its interior, with short rows branching east, west and south. Excavations showed that the small chambered cairn was introduced after the circle had been erected. The surviving stone plan therefore contains work from separate moments. Archaeologists have also examined the adjacent rock outcrop as part of the setting, though its role remains an interpretation.",
+              "text": "The principal stone setting was probably erected around 2900–2600 BCE. A monolith about 4.8 metres tall stands within the ring. Archaeologists identified a later chambered cairn. The two features occupy much the same central space, but their sequence means the cairn should be read as a later use of the monument.",
               "sources": [
+                "https://www.historicenvironment.scot/visit/all/calanais-standing-stones/history-and-stories/",
                 "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,SM90054",
                 "https://www.historicenvironment.scot/visit/all/calanais-standing-stones/history-and-stories/",
                 "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/795d66fc-e87b-459d-9ea4-b3b1007b36d8",
                 "https://www.historicenvironment.scot/publications/all/publication/?publicationId=b6aee5fd-5980-4872-a2e0-a63c00cc7b68"
               ]
             }
-          ],
-          "columns": [
-            "Date",
-            "Change or site",
-            "Basis for dating"
-          ],
-          "rows": [
+          ]
+        },
+        {
+          "heading": "The avenue and radiating rows",
+          "paragraphs": [
             {
-              "cells": [
-                "Before the circle",
-                "People cultivated ground near the site.",
-                "Excavation identified evidence of earlier activity beneath or around monument features."
-              ],
-              "sources": [
-                "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,SM90054",
-                "https://www.historicenvironment.scot/publications/all/publication/?publicationId=b6aee5fd-5980-4872-a2e0-a63c00cc7b68"
-              ]
-            },
-            {
-              "cells": [
-                "Around 2900–2600 BCE",
-                "People erect the main circle.",
-                "The published excavation chronology uses dated material and relative sequences of deposits."
-              ],
-              "sources": [
-                "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,SM90054",
-                "https://www.historicenvironment.scot/publications/all/publication/?publicationId=b6aee5fd-5980-4872-a2e0-a63c00cc7b68"
-              ]
-            },
-            {
-              "cells": [
-                "Later Neolithic and Bronze Age",
-                "A small chambered cairn is added and subsequently disturbed.",
-                "Excavated relationships place the burial structure after the ring. The later history includes disturbance and possible further ritual use."
-              ],
-              "sources": [
-                "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,SM90054",
-                "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/795d66fc-e87b-459d-9ea4-b3b1007b36d8"
-              ]
-            },
-            {
-              "cells": [
-                "Around 1000–500 BCE",
-                "Peat progressively covers parts of the site.",
-                "Stratigraphy and environmental evidence show peat growing over the older surface."
-              ],
+              "text": "Two rows approach from the north. Shorter lines extend east, west and south. The drawing made from a nineteenth-century plan helps show where they meet the circle. The dates and order of erection remain less precise than the visible layout.",
               "sources": [
                 "https://www.historicenvironment.scot/visit/all/calanais-standing-stones/history-and-stories/",
-                "https://www.historicenvironment.scot/publications/all/publication/?publicationId=b6aee5fd-5980-4872-a2e0-a63c00cc7b68"
-              ]
-            },
-            {
-              "cells": [
-                "1857 CE",
-                "Peat clearance exposes the lower stones and cairn.",
-                "Historical drawings and accounts document the exposed monument."
-              ],
-              "sources": [
-                "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,SM90054",
-                "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/795d66fc-e87b-459d-9ea4-b3b1007b36d8"
-              ]
-            },
-            {
-              "cells": [
-                "1979–88 CE",
-                "Modern survey and excavation record the site and its phases.",
-                "The research included excavation at the ring and alignments, published by Patrick Ashmore."
-              ],
-              "sources": [
-                "https://www.historicenvironment.scot/publications/all/publication/?publicationId=b6aee5fd-5980-4872-a2e0-a63c00cc7b68"
+                "https://commons.wikimedia.org/wiki/File:Plan_of_the_Callanish_Stones.png"
               ]
             }
           ]
         },
         {
-          "heading": "Different kinds of setting around Loch Roag",
+          "heading": "The neighboring settings",
           "paragraphs": [
             {
               "text": "Calanais II and III are close to the main ring but have different plans. The second site has a cairn and evidence of a timber setting. At the third, an inner setting lies within a broader ring. Calanais IV encloses another small cairn. On Great Bernera, the stones at Cleitir form an arc on a slope facing water. Several more sites survive as fallen stones or partly buried features. The distribution shows repeated choices to build in this landscape, with much less certainty about how closely in time their builders worked.",
@@ -1516,11 +1458,17 @@
                 "https://her.cne-siar.gov.uk/Monument/MWE4112",
                 "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/6f1c2191-d825-4388-91d6-a80700d63df3"
               ]
+            },
+            {
+              "text": "At Calanais XI, geophysics identified anomalies consistent with former standing stones and a separate star-shaped feature. The survey team suggested a lightning strike or repeated strikes for the latter. The connection between those signals and the builders’ choices remains a hypothesis.",
+              "sources": [
+                "https://doi.org/10.3390/rs11242975"
+              ]
             }
           ]
         },
         {
-          "heading": "People worked the ground before and after the stones",
+          "heading": "Peat, shorelines and what survives",
           "paragraphs": [
             {
               "text": "Cultivation at the main site places the monument in land already used by farming communities. The relationship is more secure than the location of their homes. Historic Environment Scotland notes that no contemporary settlement has been recognized beside the main ring. Later shieling huts at Beinn Bheag and the remains of a house and drying kiln near Calanais I demonstrate further uses of the ground. These later buildings cannot fill the gap in Neolithic settlement evidence.",
@@ -1529,24 +1477,18 @@
                 "https://hbsmrweb-westernisles.esdm.co.uk/Monument/MWE4151",
                 "https://www.historicenvironment.scot/publications/all/publication/?publicationId=b6aee5fd-5980-4872-a2e0-a63c00cc7b68"
               ]
-            }
-          ]
-        },
-        {
-          "heading": "A coast that changed and a landscape hidden by peat",
-          "paragraphs": [
+            },
             {
-              "text": "Researchers have combined field survey, coring and geophysical work on land and in the sea loch. Offshore sediments and buried surfaces point to changes in shoreline and vegetation. At Site XI, anomalies and surveyed remains strengthen the case that a single upright was one element of a larger stone setting. A network of sites, outlooks and potentially navigable approaches helps explain why the loch matters to the monuments. Reconstructed shorelines and routes remain estimates.",
+              "text": "By 1857, peat had grown up around the stones. Its removal exposed more of their height. The survey around Loch Roag records structures along the changing coast. Some monuments visible on a modern map once stood in a different relationship to the shore.",
               "sources": [
-                "https://www.mdpi.com/2072-4292/11/24/2975",
-                "https://scapetrust.org/wp-content/uploads/reports/CalanaisCoastalSurvey-SCAPE-Report_withAppendices.pdf",
-                "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9CDEB4C09EA1156F220BAD7CE4316E31/S0079497X24000100a.pdf/sailing-to-calanais-monument-complexes-and-the-sea-in-the-neolithic-of-western-scotland-and-beyond.pdf"
+                "https://www.historicenvironment.scot/visit/all/calanais-standing-stones/history-and-stories/",
+                "https://scapetrust.org/wp-content/uploads/reports/CalanaisCoastalSurvey-SCAPE-Report_withAppendices.pdf"
               ]
             }
           ]
         },
         {
-          "heading": "From alignment to interpretation",
+          "heading": "What an alignment can show",
           "paragraphs": [
             {
               "text": "The bearings of the rows and the position of the local horizon can be measured. Researchers have compared them to where the Moon or Sun would have appeared at particular times, as well as to nearby hills and outcrops. Such studies help describe the experiences a setting could have offered. Establishing which views mattered to the builders, and which were intended when stones were first placed, remains more difficult.",
@@ -1614,6 +1556,14 @@
         {
           "title": "Sailing to Calanais: monument complexes and the sea — Garrow and Sturt",
           "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9CDEB4C09EA1156F220BAD7CE4316E31/S0079497X24000100a.pdf/sailing-to-calanais-monument-complexes-and-the-sea-in-the-neolithic-of-western-scotland-and-beyond.pdf"
+        },
+        {
+          "url": "https://doi.org/10.3390/rs11242975",
+          "title": "Bates and colleagues · Loch Roag geophysical survey"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Plan_of_the_Callanish_Stones.png",
+          "title": "Henry James, adapted by Pasicles · Plan of the main setting"
         }
       ],
       "relatedGuideIds": [

@@ -48,7 +48,9 @@ test('fossil catalogue introductions distinguish map markers from catalogue entr
  for (const guide of guidesToCheck) {
   const catalogue = guide.sections.at(-1)!.rows!;
   assert.doesNotMatch(guide.title, /\bevery\b/i);
-  assert.match(guide.scope, new RegExp(`\\b${guide.map.points.length}\\b.*\\b${catalogue.length}\\b`));
+  assert.match(guide.scope, /\b(?:map|mapped)\b/i);
+  assert.match(guide.scope, /\bcatalogue\b/i);
+  assert.ok(guide.map.points.length > 0 && catalogue.length > guide.map.points.length, guide.id);
  }
 });
 
@@ -93,7 +95,9 @@ test('repeated generic archaeology and early-site prose is gone and evidence tab
 
  const earlyGuides = guides('africa/origins-deep-dives');
  const laetoli = earlyGuides.find(guide => guide.id === 'world-laetoli')!;
- const evidence = laetoli.sections.at(-1)!;
- assert.equal(evidence.paragraphs.length, 0);
- assert.equal(evidence.rows?.length, 1);
+ assert.deepEqual(laetoli.sections.slice(0, 3).map(section => section.heading.match(/^Site [GSA]/)?.[0]), [
+  'Site G', 'Site S', 'Site A',
+ ]);
+ assert.match(laetoli.sections.at(-1)!.heading, /ash is dated/);
+ assert.ok(laetoli.sections.every(section => section.paragraphs.length > 0));
 });

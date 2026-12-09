@@ -1428,9 +1428,9 @@
       ],
       "category": "places",
       "title": "Denmark from Ice Age hunters to 1900",
-      "description": "Jutland and island communities, early markets, Sound shipping, overseas commerce, urban growth and rural cooperation.",
-      "intro": "At Slotseng, reindeer bones and flint record work on a late Ice Age landscape. At Helsingør, toll entries record ships passing a narrow sound. In Copenhagen, two censuses record an increasing urban population more than a century apart. The details of these records go beyond familiar royal monuments. Fishing, ferrying, building, manufacturing and farming link the islands and peninsula to changing networks of work.",
-      "scope": "The map covers present-day Denmark, including Bornholm, using modern relief for orientation. It follows regional life through 1900 and treats the Danish monarchy’s changing connections to other places separately. Tranquebar and St Thomas appear as external endpoints in the Europe movie.",
+      "description": "Follow Danish archaeological sites, the five Viking ring fortresses, the Sound Toll ledgers and records of nineteenth-century urban growth.",
+      "intro": "Start with a period, then use the map to compare finds and records across Denmark. Reindeer bone and flint open the story at Slotseng. Rune stones, toll ledgers and censuses illuminate later changes in power, work and trade.",
+      "scope": "Dated places and records from the late Ice Age to 1900, with separate evidence for the islands and Jutland.",
       "map": {
         "bounds": [
           7.7,
@@ -1438,7 +1438,7 @@
           15.7,
           58.1
         ],
-        "scope": "Jutland, Funen, Zealand and the Baltic islands with example sites spanning late Ice Age activity, archaeology, trade and nineteenth-century institutions. Pin coverage varies by period.",
+        "scope": "Select a dated point. All five Viking ring fortresses have their own markers from Limfjord to Zealand.",
         "points": [
           {
             "id": "slotseng",
@@ -1526,10 +1526,11 @@
               9.419,
               55.756
             ],
-            "date": "Mid-to-late tenth century CE",
-            "description": "Mounds, rune stones and a church mark a royal commemorative landscape.",
+            "date": "Large rune stone about 965 CE",
+            "description": "Harald’s large rune stone commemorates his parents and proclaims political and Christian achievements in the king’s own terms.",
             "sources": [
-              "https://whc.unesco.org/en/list/697/"
+              "https://whc.unesco.org/en/list/697/",
+              "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/"
             ]
           },
           {
@@ -1648,15 +1649,55 @@
             "sources": [
               "https://bornholmsmuseum.dk/media/8110/aarsberetning-2022-bm.pdf"
             ]
+          },
+          {
+            "id": "fyrkat",
+            "label": "Fyrkat, near Hobro",
+            "coordinates": [
+              9.7703,
+              56.6231
+            ],
+            "date": "About 970–980 CE",
+            "description": "A ring fortress above the approaches to Mariager Fjord.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1660/maps/"
+            ]
+          },
+          {
+            "id": "nonnebakken",
+            "label": "Nonnebakken, Odense",
+            "coordinates": [
+              10.3892,
+              55.3914
+            ],
+            "date": "About 970–980 CE",
+            "description": "A ring fortress whose surviving traces lie beneath the modern city.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1660/maps/"
+            ]
+          },
+          {
+            "id": "borgring",
+            "label": "Borgring, near Køge",
+            "coordinates": [
+              12.1233,
+              55.4697
+            ],
+            "date": "About 970–980 CE",
+            "description": "A ring fortress next to a river valley and a route across eastern Zealand.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1660/maps/"
+            ]
           }
-        ]
+        ],
+        "heading": "Sites and records across Denmark"
       },
       "sections": [
         {
-          "heading": "Survival, settlement and changing records",
+          "heading": "Ice Age hunters and coastal equipment",
           "paragraphs": [
             {
-              "text": "Slotseng’s reindeer deposit has calibrated radiocarbon dates and flint from a broader, separately studied site complex. Tybrind Vig gives a different record, where waterlogged wood preserves practical equipment. A written census can measure people across a municipality, but only using the categories of its own date. Each of these records tells us something different about where and how many people lived.",
+              "text": "At Slotseng, radiocarbon dates place reindeer remains near the end of the Ice Age. At Tybrind Vig, waterlogged deposits preserve paddles, canoes and other equipment that rarely survive on dry land. These sites show different ways people used a changing landscape.",
               "sources": [
                 "https://natmus.dk/presse-og-nyheder/nyhedsarkiv/2013/en-novemberdag-for-14000-aar-siden-kom-de-foerste-mennesker-til-danmark/",
                 "https://tidsskrift.dk/jda/article/download/127462/173744/269150",
@@ -1730,18 +1771,10 @@
           ]
         },
         {
-          "heading": "Buried evidence and the limits of exceptional finds",
+          "heading": "Enclosures, burials and bogs",
           "paragraphs": [
             {
-              "text": "At Slotseng, radiocarbon results date a concentrated deposit associated with late Ice Age toolmaking and reindeer processing. The assemblage gives insight into season, subsistence and site organization, while the landscape contains evidence from more than one activity phase. At submerged Tybrind Vig, paddle and canoe remains show what changes when archaeology can recover wood. Waterlogged contexts also preserve clues to diets and technologies that disappear from many dry sites.",
-              "sources": [
-                "https://natmus.dk/presse-og-nyheder/nyhedsarkiv/2013/en-novemberdag-for-14000-aar-siden-kom-de-foerste-mennesker-til-danmark/",
-                "https://tidsskrift.dk/jda/article/download/127462/173744/269150",
-                "https://tidsskrift.dk/jda/issue/download/9139/1465"
-              ]
-            },
-            {
-              "text": "Sarup’s two enclosure phases record the investment required for repeated large construction in a Neolithic farming landscape. The coffin at Egtved preserves clothing and organic remains and the tree rings provide a particularly strong chronological anchor. Tollund Man’s calibrated date belongs to a later Iron Age context. A well-preserved person can supply unusually specific information about diet or treatment, while why a body was placed in a bog may still be contested.",
+              "text": "Repeated construction at Sarup produced two closely dated enclosures. Tree rings in the Egtved coffin date the burial to the summer of 1370 BCE. Tollund Man’s remains belong to the Iron Age. The bog preserved exceptional details, while the reason the body was placed there is still debated.",
               "sources": [
                 "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-neolithic-period/the-megalithic-tombs-of-the-stone-age/the-enclosed-gathering-places-of-the-neolitic-period/",
                 "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-egtved-girl/the-egtved-girls-grave/",
@@ -1751,21 +1784,23 @@
           ]
         },
         {
-          "heading": "Toll accounts, religious institutions and work overseas",
+          "heading": "Markets, ring fortresses and the Sound",
           "paragraphs": [
             {
-              "text": "Ribe’s market developed around access, craft production and exchange. Jelling’s large rune stone records political and Christian claims made in royal language. The ring fortresses place labor and construction in another set of locations within a tight time window. Centuries later, Roskilde Cathedral and the University of Copenhagen document new kinds of concentration. The Reformation changed institutional authority and financing in the sixteenth century, and households continued to encounter the changes through particular parishes.",
+              "text": "Ribe’s market grew around exchange and craft production. Around 965, Harald’s large stone at Jelling commemorated Gorm and Thyra and proclaimed the king’s achievements. Between about 970 and 980, five ring fortresses used a common geometric design. Separate markers show how they occupied different routes and landscapes.",
               "sources": [
                 "https://www.ribevikingecenter.dk/en/explore/the-marketplace",
                 "https://whc.unesco.org/en/list/697/",
                 "https://whc.unesco.org/en/decisions/8397/",
                 "https://whc.unesco.org/en/list/695/",
                 "https://about.ku.dk/profile-history/history/history/",
-                "https://en.natmus.dk/historical-knowledge/denmark/renaissance-1536-1660/"
+                "https://en.natmus.dk/historical-knowledge/denmark/renaissance-1536-1660/",
+                "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/",
+                "https://whc.unesco.org/en/list/1660/maps/"
               ]
             },
             {
-              "text": "The Sound Toll Registers preserve dated passages and cargo declarations, while Kronborg marks a strategic setting where a route could be observed and taxed. An agreement at Tranquebar in 1620 and the Danish company’s establishment at St Thomas in 1672 reveal other kinds of maritime connection. India’s Coromandel economy supplied its own merchants, goods and labor. The Caribbean network developed through plantation production and enslaved work. Linking the endpoints gives a starting place to examine the records, and reading an individual voyage requires its own itinerary.",
+              "text": "At Helsingør, ships entering the Sound passed Kronborg and paid tolls. Registers save dates, destinations and declared cargo. Denmark’s overseas connections also took different forms: trade at Tranquebar on India’s Coromandel coast and Caribbean plantation economies that depended on enslaved labor.",
               "sources": [
                 "https://arkivalieronline.rigsarkivet.dk/da/other/other-collection/145",
                 "https://whc.unesco.org/en/list/696/",
@@ -1783,10 +1818,10 @@
           ]
         },
         {
-          "heading": "Copenhagen’s population and voices outside the capital",
+          "heading": "Copenhagen and nineteenth-century change",
           "paragraphs": [
             {
-              "text": "The 1801 census counted 100,975 people in the Copenhagen column and the 1890 census counted 312,859 there. Frederiksberg appears in a separate column. Those two counts document urban growth, while suburbs, annexations and later conventions make a metropolitan series a different measure. The 1853 cholera register makes people visible individually through names, occupations or social positions and ages. It offers a contemporary view of epidemic effects alongside the aggregate numbers.",
+              "text": "The census counted 100,975 people in Copenhagen in 1801 and 312,859 in 1890, with Frederiksberg reported separately. The 1853 cholera register works at a different scale. Entries record individual people, sometimes including occupations or social positions and ages.",
               "sources": [
                 "https://www.kk.dk/sites/default/files/2022-02/1955%20%C3%A5rbog%20-%20OK.pdf",
                 "https://bibliotek.kk.dk/work/work-of%3A870970-basis%3A43768514"
@@ -1828,6 +1863,11 @@
           "title": "Christiansfeld mapping",
           "url": "https://whc.unesco.org/document/200749",
           "description": "Documented map of the Moravian settlement and building blocks."
+        },
+        {
+          "title": "Plans of all five Viking ring fortresses",
+          "url": "https://whc.unesco.org/en/list/1660/maps/",
+          "description": "Each site has its own property map, boundary and coordinates."
         }
       ],
       "sources": [
@@ -1954,6 +1994,14 @@
         {
           "url": "https://bornholmsmuseum.dk/media/8110/aarsberetning-2022-bm.pdf",
           "title": "Sorte Muld excavation project and 2022 dating report"
+        },
+        {
+          "title": "UNESCO · The five ring fortress maps and coordinates",
+          "url": "https://whc.unesco.org/en/list/1660/maps/"
+        },
+        {
+          "title": "National Museum of Denmark · Harald’s rune stone at Jelling",
+          "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/"
         }
       ]
     },

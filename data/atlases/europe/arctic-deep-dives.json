@@ -307,7 +307,7 @@
             "label": "Kalaallit Nunaat / Greenland, island-wide reference",
             "coordinates": [
               -42.5,
-              70.0
+              70
             ],
             "date": "From around 1200 CE, continuing after 1900",
             "description": "The ancestors of present-day Greenlandic Inuit communities reached Greenland around 1200, and Inuit communities continue beyond this timeline.",
@@ -1017,121 +1017,29 @@
       ],
       "category": "places",
       "title": "Faroe Islands — early livestock, ocean connections and local institutions",
-      "description": "A whole-archipelago study from pre-Norse evidence to the end of the trade monopoly and nineteenth-century change.",
-      "intro": "The Faroes sit within the sea routes connecting northern Britain, Norway, Iceland and Greenland. Their history includes early activity before the familiar Viking narrative, local assemblies and changing external crowns. Sea connections did not erase an island language or community.",
-      "scope": "Earliest supported regional evidence through 1900. Modern discovery, conservation and reference-map information retain their actual dates. This is selected evidence, not a complete census of every community or event.",
+      "description": "Compare two clues to activity before Norse settlement, then follow a Viking farm, the Løgting and trade through Tórshavn.",
+      "intro": "Two sites preserve clues to activity before ninth-century Norse settlement in the Faroes. Lake sediments at Eiðisvatn record sheep, and burned layers at Á Sondum preserve barley. Later archaeological finds and written records tell the history of farms, churches, assemblies and trade.",
+      "scope": "The evidence before Norse settlement and dated island institutions through the nineteenth century.",
       "map": {
         "bounds": [
           -7.9,
           61.2,
-          -6.0,
+          -6,
           62.7
         ],
-        "scope": "The whole regional area, with modern terrain and coastlines. Point dates refer to historical evidence; the relief does not reconstruct ancient ice, sea level or political control.",
+        "scope": "Lake sediments, excavated buildings and historically documented places have separate markers. Assembly dates share the Tinganes marker.",
         "points": [
           {
             "id": "eu-arctic-fo-early",
-            "label": "Eiðisvatn catchment, Eysturoy",
+            "label": "Eiðisvatn, Eysturoy",
             "coordinates": [
               -7.06,
               62.28
             ],
-            "date": "370–610 CE, modelled 95% dating interval",
-            "description": "Sheep DNA and fecal biomarkers indicate human introduction of livestock centuries before the familiar Norse settlement period.",
+            "date": "Around 500 CE, modeled 95% interval 370–610 CE",
+            "description": "Sheep DNA and fecal biomarkers appear in dated lake sediments. They indicate livestock and human activity in the catchment.",
             "sources": [
               "https://www.nature.com/articles/s43247-021-00318-0"
-            ]
-          },
-          {
-            "id": "eu-arctic-fo-norse",
-            "label": "Central Faroes / Streymoy",
-            "coordinates": [
-              -6.9,
-              62.1
-            ],
-            "date": "Ninth century CE",
-            "description": "Norse settlement belongs to the ninth-century expansion across the North Atlantic.",
-            "sources": [
-              "https://www.faroeislands.fo/the-big-picture/history-of-the-faroe-islands/historical-timeline",
-              "https://www.nature.com/articles/s43247-021-00318-0"
-            ]
-          },
-          {
-            "id": "eu-arctic-fo-law",
-            "label": "Tinganes, Tórshavn",
-            "coordinates": [
-              -6.77,
-              62.01
-            ],
-            "date": "Around 1035 CE",
-            "description": "The conventional political chronology places the Faroes under the Norwegian crown in 1035. A retrospective constitutional anchor, not proof of uniform day-to-day control.",
-            "sources": [
-              "https://www.faroeislands.fo/the-big-picture/history-of-the-faroe-islands/historical-timeline"
-            ]
-          },
-          {
-            "id": "eu-arctic-fo-kiel",
-            "label": "Tórshavn",
-            "coordinates": [
-              -6.77,
-              62.01
-            ],
-            "date": "1814 CE",
-            "description": "The Faroes remained under the Danish crown when Norway passed into union with Sweden. Treaty relationship; not a claim that the islands had no local political life.",
-            "sources": [
-              "https://www.government.fo/en/foreign-relations/the-political-and-legal-status-of-the-faroe-islands/"
-            ]
-          },
-          {
-            "id": "eu-arctic-fo-abolition",
-            "label": "Tinganes, Tórshavn",
-            "coordinates": [
-              -6.77,
-              62.01
-            ],
-            "date": "1816 CE",
-            "description": "Danish authorities abolished the Løgting in 1816. The map marks an institutional act, not the disappearance of Faroese identity.",
-            "sources": [
-              "https://visitfaroeislands.com/en/about-vfi/history-governance-and-economy/history-of-the-faroe-islands"
-            ]
-          },
-          {
-            "id": "eu-arctic-fo-writing",
-            "label": "Tórshavn regional reference",
-            "coordinates": [
-              -6.77,
-              62.01
-            ],
-            "date": "1846 CE",
-            "description": "Hammersheimb developed an influential orthography for Faroese in 1846. City reference only; the marker is not the documented desk where the system was written.",
-            "sources": [
-              "https://visitfaroeislands.com/en/about-vfi/history-governance-and-economy/history-of-the-faroe-islands"
-            ]
-          },
-          {
-            "id": "eu-arctic-fo-restoration",
-            "label": "Tórshavn",
-            "coordinates": [
-              -6.77,
-              62.01
-            ],
-            "date": "1852 CE",
-            "description": "The Løgting was re-established with an advisory role in 1852. Institutional date; powers should be read in their nineteenth-century setting.",
-            "sources": [
-              "https://visitfaroeislands.com/en/about-vfi/history-governance-and-economy/history-of-the-faroe-islands"
-            ]
-          },
-          {
-            "id": "eu-arctic-fo-monopoly-end",
-            "label": "Tórshavn harbour",
-            "coordinates": [
-              -6.765,
-              62.008
-            ],
-            "date": "1856 CE",
-            "description": "The end of the monopoly widened opportunities for Faroese commercial trade. The date is a legal change, not the beginning of all local exchange or a measured surge on every route.",
-            "sources": [
-              "https://www.faroeislands.fo/the-big-picture/history-of-the-faroe-islands/historical-timeline"
             ]
           },
           {
@@ -1142,19 +1050,73 @@
               61.838
             ],
             "date": "351–543 and 601–765 calibrated CE",
-            "description": "Two groups of peat ash and charred barley beneath later structures supply direct archaeological evidence of earlier Faroese activity.",
+            "description": "Charred barley from two peat-ash deposits gives separate evidence of activity before the main Norse settlement period.",
             "sources": [
-              "https://durham-repository.worktribe.com/OutputFile/1501880"
+              "https://durham-repository.worktribe.com/OutputFile/1501880",
+              "https://dspace.stir.ac.uk/handle/1893/19687"
+            ]
+          },
+          {
+            "id": "eu-arctic-fo-norse",
+            "label": "Toftanes, Leirvík",
+            "coordinates": [
+              -6.71,
+              62.21
+            ],
+            "date": "Ninth–tenth centuries CE",
+            "description": "Excavated farm structures and household artifacts document an early Norse-period settlement.",
+            "sources": [
+              "https://tidsskrift.dk/Hikuin/article/view/150607"
+            ]
+          },
+          {
+            "id": "eu-arctic-fo-kirkjubour",
+            "label": "Kirkjubøur, Streymoy",
+            "coordinates": [
+              -6.79,
+              61.956
+            ],
+            "date": "Medieval bishopric and church ruins",
+            "description": "The ruins of St Magnus Cathedral record the islands’ connections to the medieval church.",
+            "sources": [
+              "https://visitfaroeislands.fo/en/whatson/places/place/st-magnus-cathedral?lang=en"
+            ]
+          },
+          {
+            "id": "eu-arctic-fo-law",
+            "label": "Tinganes, Tórshavn",
+            "coordinates": [
+              -6.77,
+              62.011
+            ],
+            "date": "Assembly abolished in 1816 and restored in 1852",
+            "description": "The old assembly met on this headland. The restored Løgting initially advised Danish authorities.",
+            "sources": [
+              "https://www.logting.fo/um-logtingid/soga/soga-logtingsins/"
+            ]
+          },
+          {
+            "id": "eu-arctic-fo-monopoly-end",
+            "label": "Tórshavn harbour",
+            "coordinates": [
+              -6.765,
+              62.008
+            ],
+            "date": "Royal trade monopoly ended in 1856",
+            "description": "The end of the monopoly changed who could trade. Exports and fishing expanded through the later nineteenth century.",
+            "sources": [
+              "https://www.faroeislands.fo/the-big-picture/history-of-the-faroe-islands/historical-timeline"
             ]
           }
-        ]
+        ],
+        "heading": "From the early evidence to the harbour at Tórshavn"
       },
       "sections": [
         {
-          "heading": "Evidence before the Norse settlement period",
+          "heading": "Two traces before Norse settlement",
           "paragraphs": [
             {
-              "text": "Lake sediments at Eiðisvatn contain sheep DNA and fecal biomarkers that indicate livestock and human activity before ninth-century Norse settlement. The study dates the first signal to around 500 CE, within a range of 370–610 CE. Separately, charred barley from two peat ash layers at Á Sondum, on Sandoy, produced earlier and later calibrated ranges. Neither record identifies the communities responsible.",
+              "text": "At Eiðisvatn, sheep DNA appears together with chemical markers of animal waste. At Á Sondum, burned grains of barley survive in peat ash. Neither study identifies who brought the animals or grain to the islands.",
               "sources": [
                 "https://www.nature.com/articles/s43247-021-00318-0",
                 "https://durham-repository.worktribe.com/OutputFile/1501880"
@@ -1163,32 +1125,71 @@
           ]
         },
         {
-          "heading": "Read the uncertainty interval",
+          "heading": "Compare the dating evidence",
           "paragraphs": [
             {
-              "text": "The published 95% interval is a dating result for the environmental signal. A broad bar on the timeline must not be read as continuous habitation throughout every year of that bar. The lake catchment is the evidence’s spatial setting, not a map of the entire early population.",
+              "text": "The intervals below date different samples. They overlap in part. Together they provide evidence of early activity, while the length and character of that activity are still open questions.",
+              "sources": [
+                "https://www.nature.com/articles/s43247-021-00318-0",
+                "https://durham-repository.worktribe.com/OutputFile/1501880"
+              ]
+            }
+          ],
+          "columns": [
+            "Place and sample",
+            "Published date",
+            "What it records"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Eiðisvatn lake sediment",
+                "370–610 CE (95% interval around about 500 CE)",
+                "First sheep DNA and a rise in fecal biomarkers in the sampled lake sequence."
+              ],
               "sources": [
                 "https://www.nature.com/articles/s43247-021-00318-0"
               ]
-            }
-          ]
-        },
-        {
-          "heading": "Norse connections and an island society",
-          "paragraphs": [
+            },
             {
-              "text": "Ninth-century settlement connected the archipelago with the wider Norse world. The local sequence should be kept distinct from later incorporation under a crown. Voyages, migration and political authority are separate layers.",
+              "cells": [
+                "Á Sondum, earlier ash",
+                "351–543 CE (calibrated)",
+                "Charred barley in an excavated deposit on Sandoy."
+              ],
               "sources": [
-                "https://www.faroeislands.fo/the-big-picture/history-of-the-faroe-islands/historical-timeline"
+                "https://durham-repository.worktribe.com/OutputFile/1501880"
+              ]
+            },
+            {
+              "cells": [
+                "Á Sondum, later ash",
+                "601–765 CE (calibrated)",
+                "A second group of dated barley grains in a separate deposit."
+              ],
+              "sources": [
+                "https://durham-repository.worktribe.com/OutputFile/1501880"
               ]
             }
           ]
         },
         {
-          "heading": "Crowns and jurisdiction",
+          "heading": "Norse farms and the medieval church",
           "paragraphs": [
             {
-              "text": "The Faroes followed changing Norwegian and Danish crown relationships. The 1814 settlement retained them under Denmark while Norway entered its Swedish union. Their separate jurisdiction and cultural identity did not become an empty detail in that diplomatic change.",
+              "text": "The excavated farm at Toftanes dates to the ninth–tenth centuries. Its buildings and artifacts record daily work on Eysturoy. At Kirkjubøur, the cathedral ruins record a later part of Faroese history and an ecclesiastical network extending across the North Atlantic.",
+              "sources": [
+                "https://tidsskrift.dk/Hikuin/article/view/150607",
+                "https://visitfaroeislands.fo/en/whatson/places/place/st-magnus-cathedral?lang=en"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The crown changes in 1814",
+          "paragraphs": [
+            {
+              "text": "Under the Treaty of Kiel in 1814, the Faroes remained under Denmark while Norway entered a union with Sweden. The agreement changed sovereignty over Norway and preserved a separate place for the Faroes under the Danish crown.",
               "sources": [
                 "https://www.government.fo/en/foreign-relations/the-political-and-legal-status-of-the-faroe-islands/"
               ]
@@ -1196,47 +1197,36 @@
           ]
         },
         {
-          "heading": "The Løgting changes role",
+          "heading": "The Løgting at Tinganes",
           "paragraphs": [
             {
-              "text": "The assembly’s abolition in 1816 and restoration as an advisory body in 1852 mark institutional change. They do not imply equivalent political powers before and after, or a modern franchise in either period.",
+              "text": "The older Løgting was abolished in 1816. Faroese petitions led to its restoration in 1852. The new assembly had an advisory role in the Danish administration.",
               "sources": [
-                "https://visitfaroeislands.com/en/about-vfi/history-governance-and-economy/history-of-the-faroe-islands",
                 "https://www.logting.fo/um-logtingid/soga/soga-logtingsins/"
               ]
             }
           ]
         },
         {
-          "heading": "A language on the page",
+          "heading": "Writing Faroese",
           "paragraphs": [
             {
-              "text": "Hammersheimb’s orthography in 1846 belongs to a written-language history that drew on a continuing spoken language. The Tórshavn marker is a regional reference, not a claim that one building contains the whole story.",
+              "text": "V. U. Hammershaimb helped develop a spelling system based on the language’s history. Early examples appeared in a journal volume dated 1846. Scholars have argued for 1847 as the actual date of publication of one of the foundational texts. Hammershaimb’s grammar and later publications helped spread the spelling.",
               "sources": [
-                "https://visitfaroeislands.com/en/about-vfi/history-governance-and-economy/history-of-the-faroe-islands"
+                "https://ojs.setur.fo/index.php/frit/article/download/61/pdf/391#page=1",
+                "https://researchprofiles.ku.dk/en/publications/f%C3%B8roysk-r%C3%A6ttskriving-er-fr%C3%A1-1847-ikki-1846/",
+                "https://lex.dk/V.U._Hammershaimb"
               ]
             }
           ]
         },
         {
-          "heading": "Opening commerce",
+          "heading": "Tórshavn and open trade",
           "paragraphs": [
             {
-              "text": "The royal monopoly ended in 1856. Fishing and export commerce expanded in the later nineteenth century, connecting changes in law with work at sea. This does not mean that exchange had been absent before the legal change.",
+              "text": "The royal trade monopoly ended in 1856. Later nineteenth-century fishing and export grew through Tórshavn and other harbours.",
               "sources": [
                 "https://www.faroeislands.fo/the-big-picture/history-of-the-faroe-islands/historical-timeline"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "How to read this map",
-          "paragraphs": [
-            {
-              "text": "Whole-island modern relief shows the physical setting of settlement and travel. Early evidence, institutional dates and harbour references have different precision. Blank years are gaps in this selected collection, not declarations that the islands were uninhabited.",
-              "sources": [
-                "https://www.nature.com/articles/s43247-021-00318-0",
-                "https://www.government.fo/en/foreign-relations/the-political-and-legal-status-of-the-faroe-islands/"
               ]
             }
           ]
@@ -1266,6 +1256,30 @@
         {
           "title": "The Faroese Løgting’s institutional history",
           "url": "https://www.logting.fo/um-logtingid/soga/soga-logtingsins/"
+        },
+        {
+          "url": "https://dspace.stir.ac.uk/handle/1893/19687",
+          "title": "Church and colleagues · The Á Sondum excavations"
+        },
+        {
+          "url": "https://tidsskrift.dk/Hikuin/article/view/150607",
+          "title": "Stummann Hansen · Excavation of the Toftanes farm"
+        },
+        {
+          "url": "https://visitfaroeislands.fo/en/whatson/places/place/st-magnus-cathedral?lang=en",
+          "title": "St Magnus Cathedral site record"
+        },
+        {
+          "url": "https://researchprofiles.ku.dk/en/publications/f%C3%B8roysk-r%C3%A6ttskriving-er-fr%C3%A1-1847-ikki-1846/",
+          "title": "University of Copenhagen research record · A 1847 publication date"
+        },
+        {
+          "url": "https://lex.dk/V.U._Hammershaimb",
+          "title": "Lex · Hammershaimb and the dated journal volume"
+        },
+        {
+          "url": "https://ojs.setur.fo/index.php/frit/article/download/61/pdf/391#page=1",
+          "title": "University of the Faroe Islands · Early printed Faroese"
         }
       ],
       "referenceMaps": [
@@ -1278,11 +1292,24 @@
           "title": "Á Sondum archaeological figures",
           "url": "https://durham-repository.worktribe.com/OutputFile/1501880",
           "description": "Figure 1 locates the site on Sandoy. The section drawings distinguish the earlier dated ash deposits from the later structures."
+        },
+        {
+          "title": "Eiðisvatn sampling map",
+          "url": "https://www.nature.com/articles/s43247-021-00318-0",
+          "description": "Figure 1 locates the lake and the sediment coring site."
+        },
+        {
+          "title": "The Toftanes farm excavation",
+          "url": "https://tidsskrift.dk/Hikuin/article/view/150607",
+          "description": "The field report locates excavated buildings and artifacts at Leirvík."
         }
       ],
       "relatedGuideIds": [
         "world-iceland-history"
-      ]
+      ],
+      "sectionAliases": {
+        "reading-7": "area-map"
+      }
     }
   ]
 }
