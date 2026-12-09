@@ -1295,10 +1295,10 @@
         "pacific"
       ],
       "category": "subjects",
-      "title": "Conflict & Resistance in Australia: From Pre-Colonial Evidence to the Frontier Wars",
-      "description": "Bioarchaeological conflict trauma along the Darling River paired with 1794–1900 archaeological and historical records of Frontier Wars resistance.",
-      "intro": "Archaeology and historical forensics reveal both deeply rooted pre-colonial conflict regulation (and lethal weapon trauma like Kaakutja on the Baaka–Darling River) and a century-long guerrilla defense across colonial pastoral and policing frontiers.",
-      "scope": "Pre-colonial Kaakutja/Roonka trauma, Darug Hawkesbury–Appin resistance, Tasmanian Black War, Pinjarra, Waterloo/Myall Creek, Rufus River, Queensland Native Mounted Police forensics, Kalkadoon & Jandamarra.",
+      "title": "Aboriginal resistance and Australia’s Frontier Wars",
+      "description": "Follow specific places and records from the early Sydney frontier to Lutruwita, Pinjarra, the Murray River, Kalkadoon Country and Bunuba Country.",
+      "intro": "Aboriginal peoples defended Country as British settlement expanded. Community histories, colonial records and memorials preserve accounts from distinct places. The map also includes the earlier case of Kaakutja, whose injuries tell a separate, precolonial history.",
+      "scope": "Selected Aboriginal communities and frontier events in Australia, with place-level source links and present-day commemorations.",
       "map": {
         "bounds": [
           114,
@@ -1306,182 +1306,232 @@
           154,
           -12
         ],
-        "scope": "Key conflict, rock-art, and frontier-archaeology localities between 1200 CE and 1900 CE.",
+        "scope": "The markers separate events and regional accounts. Points for the Sydney frontier, the Black Line and the Kalkadoon conflict give geographic context for histories that covered larger areas.",
         "points": [
           {
             "id": "kaakutja-baaka",
-            "label": "Kaakutja / Toorale (Baaka River, NSW)",
+            "label": "Kaakutja, Baaka River district",
             "coordinates": [
               145.38,
               -30.41
             ],
-            "date": "c. 1200 CE",
-            "description": "Pre-colonial skeleton exhibiting lethal boomerang blade trauma along the Darling River corridor.",
+            "date": "About the thirteenth century",
+            "description": "Radiocarbon and burial evidence place him before British colonisation. The study discusses several explanations for the injuries.",
             "sources": [
-              "https://doi.org/10.1007/s10816-019-09418-w",
-              "https://doi.org/10.1080/13241583.2025.2576288",
-              "https://doi.org/10.1080/03122417.2023.2214336"
+              "https://doi.org/10.15184/aqy.2016.173"
+            ]
+          },
+          {
+            "id": "pemulwuy",
+            "label": "Pemulwuy, Botany Bay and western Sydney",
+            "coordinates": [
+              151.08,
+              -33.97
+            ],
+            "date": "Resistance in the 1790s and early 1800s",
+            "description": "Pemulwuy was a Bidjigal leader and organised resistance in the Sydney region until his death in 1802.",
+            "sources": [
+              "https://www.nma.gov.au/defining-moments/resources/pemulwuy"
             ]
           },
           {
             "id": "hawkesbury-appin",
-            "label": "Hawkesbury, Nepean & Appin (NSW)",
+            "label": "Cataract River and Appin, Dharawal Country",
             "coordinates": [
-              150.82,
-              -33.6
+              150.78,
+              -34.2
             ],
-            "date": "1794–1816 CE",
-            "description": "Pemulwuy and Darug tactical crop-raids and ambushes met by fortified Macarthur blockhouses and 1816 military reprisals.",
+            "date": "17 April 1816",
+            "description": "A British military expedition killed at least 14 Aboriginal people. Colonial documents and Dharawal accounts preserve different perspectives on the massacre.",
             "sources": [
-              "https://doi.org/10.1080/14623528.2013.789206",
-              "https://doi.org/10.1080/14490854.2020.1717351",
-              "https://doi.org/10.55939/a3997pwac2"
+              "https://mhnsw.au/stories/first-nations/massacre-appin-17-april-1816/",
+              "https://australian.museum/learn/first-nations/unsettled/fighting-wars/appin-massacre/"
             ]
           },
           {
-            "id": "myall-rufus",
-            "label": "Myall Creek (1838) & Rufus River (1841)",
+            "id": "black-line",
+            "label": "Lutruwita, Midlands region",
             "coordinates": [
-              150.7,
-              -29.83
+              147.28,
+              -42.02
             ],
-            "date": "1838–1841 CE",
-            "description": "Massacres on the Gwydir frontier and Murray overlander clashes marking escalating pastoral violence.",
+            "date": "Black Line, 1830",
+            "description": "Colonial authorities tried to drive Aboriginal people from the settled districts in the course of the Black War.",
             "sources": [
-              "https://doi.org/10.1080/14623528.2016.1120466",
-              "https://doi.org/10.1080/03721426.2022.2111055",
-              "https://doi.org/10.31219/osf.io/3pfjw"
+              "https://www.nma.gov.au/defining-moments/resources/the-black-line"
+            ]
+          },
+          {
+            "id": "wybalenna",
+            "label": "Wybalenna, Flinders Island",
+            "coordinates": [
+              147.89,
+              -40.01
+            ],
+            "date": "Established in 1833",
+            "description": "Survivors from Lutruwita were taken to Wybalenna. The land is held today by the Aboriginal Land Council of Tasmania.",
+            "sources": [
+              "https://alctas.org.au/project/wybalenna/"
             ]
           },
           {
             "id": "pinjarra-jandamarra",
-            "label": "Pinjarra (1834) & Windjana Gorge (WA, 1894–97)",
+            "label": "Pinjarra, Bindjareb Country",
             "coordinates": [
-              124.95,
-              -17.41
+              115.88,
+              -32.63
             ],
-            "date": "1834–1897 CE",
-            "description": "From Swan/Murray River cavalry attacks to Bunuba leader Jandamarra's limestone-gorge guerrilla resistance in the Kimberley.",
+            "date": "28 October 1834",
+            "description": "A party led by Governor James Stirling killed Bindjareb people near the Murray River. The place is now a memorial site.",
             "sources": [
-              "https://doi.org/10.1080/14623528.2021.2023986",
-              "https://doi.org/10.1080/00438243.2020.1711153",
-              "https://doi.org/10.1002/arco.5246"
+              "https://inherit.dplh.wa.gov.au/public/content/pdfloader.aspx?id=9d613355-b318-4024-a2d5-12cd230b9614"
+            ]
+          },
+          {
+            "id": "myall-rufus",
+            "label": "Myall Creek, Gwydir district",
+            "coordinates": [
+              150.76,
+              -29.92
+            ],
+            "date": "10 June 1838",
+            "description": "Colonial stockmen killed at least 28 Aboriginal people. Seven men were convicted in a second trial.",
+            "sources": [
+              "https://www.nma.gov.au/defining-moments/resources/myall-creek-massacre"
+            ]
+          },
+          {
+            "id": "rufus",
+            "label": "Rufus River near Lake Victoria",
+            "coordinates": [
+              141.2,
+              -34.04
+            ],
+            "date": "August 1841",
+            "description": "Violence along the overland cattle route culminated in the killing of at least 30 Aboriginal people at the Rufus River.",
+            "sources": [
+              "https://c21ch.newcastle.edu.au/colonialmassacres/detail.php?r=1059"
             ]
           },
           {
             "id": "qld-nmp-kalkadoon",
-            "label": "Queensland Frontier, Warrior Lodges & Kalkadoon",
+            "label": "Kalkadoon Country, north-west Queensland",
             "coordinates": [
-              141.6,
-              -24.2
+              139.75,
+              -20.43
             ],
-            "date": "1848–1900 CE",
-            "description": "Cartridge casings at Native Mounted Police bases, Channel Country Warrior Lodges, and Kalkadoon ridge defense in 1884.",
+            "date": "Battle Mountain, September 1884",
+            "description": "Local histories remember Kalkadoon resistance and the people killed in the confrontation with a colonial force.",
             "sources": [
-              "https://doi.org/10.25120/qar.23.2020.3720",
-              "https://doi.org/10.1007/s10761-024-00731-z",
-              "https://doi.org/10.1002/ocea.5420",
-              "https://doi.org/10.30722/sup.9781761540523"
+              "https://www.qld.gov.au/firstnations/cultural-awareness-heritage-arts/community-histories/community-histories-m/community-histories-mount-isa",
+              "https://www.qld.gov.au/recreation/arts/heritage/archives/collection/war/frontier-wars"
+            ]
+          },
+          {
+            "id": "bandilngan",
+            "label": "Bandilngan, Bunuba Country",
+            "coordinates": [
+              124.95,
+              -17.41
+            ],
+            "date": "November 1894",
+            "description": "Bunuba history records armed confrontation at the place also known as Windjana Gorge.",
+            "sources": [
+              "https://www.bunuba.com/history",
+              "https://www.nma.gov.au/learn/encounters-education/community-stories/west-kimberley"
+            ]
+          },
+          {
+            "id": "dimalurru",
+            "label": "Dimalurru, Bunuba Country",
+            "coordinates": [
+              125.15,
+              -17.61
+            ],
+            "date": "1 April 1897",
+            "description": "Bunuba accounts place Jandamarra’s death at the place also known as Tunnel Creek.",
+            "sources": [
+              "https://www.bunuba.com/history",
+              "https://www.nma.gov.au/learn/encounters-education/community-stories/west-kimberley"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Material traces of pre-colonial conflict & asymmetrical frontier war",
+          "heading": "The earlier case of Kaakutja",
           "paragraphs": [
             {
-              "text": "Despite older generalizations about the 'archaeological invisibility' of Australian warfare, close osteology (e.g., Kaakutja on the Baaka–Darling and Roonka on the Murray) alongside shield and spear depictions confirm regulated pre-colonial violence.",
+              "text": "A dated burial near the Baaka preserves evidence of injuries around the time of Kaakutja’s death, centuries before colonisation. The researchers suggested a sharp-edged wooden implement and considered several possibilities. The injuries document what happened to one person. The circumstances and the identity of those involved remain unknown.",
               "sources": [
-                "https://doi.org/10.1007/s10816-019-09418-w",
-                "https://doi.org/10.1080/03721426.2022.2111055",
-                "https://doi.org/10.1080/03122417.2020.1812796"
-              ]
-            },
-            {
-              "text": "Between 1788 and 1900, British settlers, militias, and Native Mounted Police detachments faced agile Indigenous guerrilla resistance—from Hawkesbury sandstone ridges and Tasmania's Midlands to Kooroongoora Warrior Lodges and Kimberley limestone caves—reconstructed via ballistic artifact surveys and conflict rock art.",
-              "sources": [
-                "https://doi.org/10.52289/hej10.205",
-                "https://doi.org/10.25120/qar.26.2023.4022",
-                "https://doi.org/10.1002/ocea.5420",
-                "https://doi.org/10.1002/arco.5246"
-              ]
-            }
-          ],
-          "columns": [
-            "Theater / Site",
-            "Years",
-            "Evidence Base"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Baaka–Darling (Kaakutja)",
-                "c. 1200 CE",
-                "Sharp-force boomerang trauma & hardwood weapons"
-              ],
-              "sources": [
-                "https://doi.org/10.1007/s10816-019-09418-w",
-                "https://doi.org/10.1080/03122417.2023.2214336"
-              ]
-            },
-            {
-              "cells": [
-                "Hawkesbury & Midlands",
-                "1794–1832 CE",
-                "Flintlock-frontier archaeology & Black War records"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/14623528.2013.789206",
-                "https://doi.org/10.4000/erea.5821"
-              ]
-            },
-            {
-              "cells": [
-                "Queensland Frontier / NMP",
-                "1848–1900 CE",
-                "Cartridge ballistics, camp surveys & Warrior Lodges"
-              ],
-              "sources": [
-                "https://doi.org/10.25120/qar.23.2020.3720",
-                "https://doi.org/10.1007/s10761-024-00731-z"
-              ]
-            },
-            {
-              "cells": [
-                "Kimberley & Victoria River",
-                "1890–1900 CE",
-                "Gunfire contact rock art & police campaign logs"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/00438243.2020.1711153",
-                "https://doi.org/10.1002/arco.5246"
+                "https://doi.org/10.15184/aqy.2016.173"
               ]
             }
           ]
         },
         {
-          "heading": "Regional resistance from Hawkesbury & Pinjarra to Windjana Gorge",
+          "heading": "Pemulwuy and the Appin massacre",
           "paragraphs": [
             {
-              "text": "Organized Indigenous tactics evolved rapidly across terrains—ranging from Darug corn-raid guerrilla strategy along the Hawkesbury (1794–1816) and Kalkadoon defense in NW Queensland crags (1884) to Bunuba leader Jandamarra's Kimberley gorge campaign (1894–1897).",
+              "text": "The Bidjigal leader Pemulwuy resisted colonial expansion around Sydney until his death in 1802. Years later, Governor Macquarie ordered expeditions across several districts. At Appin in April 1816, soldiers killed at least 14 Aboriginal people. The colonial reports preserve the official count. The Australian Museum notes that the toll was likely higher.",
               "sources": [
-                "https://doi.org/10.1080/14623528.2013.789206",
-                "https://doi.org/10.1080/00438243.2020.1711153",
-                "https://doi.org/10.1007/s10761-024-00731-z"
+                "https://www.nma.gov.au/defining-moments/resources/pemulwuy",
+                "https://mhnsw.au/stories/first-nations/massacre-appin-17-april-1816/",
+                "https://australian.museum/learn/first-nations/unsettled/fighting-wars/appin-massacre/"
               ]
             }
           ]
         },
         {
-          "heading": "Archival silence, Native Mounted Police & landscape forensics",
+          "heading": "Lutruwita from the Black War to Wybalenna",
           "paragraphs": [
             {
-              "text": "Systematic archaeological surveys of Queensland Native Mounted Police detachments, cartridge spreads, and oral histories across Overland Corner and Dead Man's Flat recover conflict events systematically omitted from colonial ledgers.",
+              "text": "The Black Line of 1830 was an attempt to force Aboriginal people from the occupied districts toward the Tasman Peninsula. The Aboriginal Land Council of Tasmania describes the founding of Wybalenna in 1833 as part of a campaign to remove people from Country. The council holds the site today on behalf of the Tasmanian Aboriginal community.",
               "sources": [
-                "https://doi.org/10.25120/qar.23.2020.3720",
-                "https://doi.org/10.30722/sup.9781761540523",
-                "https://doi.org/10.31219/osf.io/3pfjw"
+                "https://www.nma.gov.au/defining-moments/resources/the-black-line",
+                "https://alctas.org.au/project/wybalenna/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pinjarra, Myall Creek and the Rufus River",
+          "paragraphs": [
+            {
+              "text": "At Pinjarra, the Western Australian heritage register records the killing of Bindjareb people by Governor Stirling’s party in 1834. At Myall Creek in 1838, stockmen killed at least 28 Aboriginal people. Seven perpetrators were convicted in a second trial. The memorial marks the site and honours the people killed.",
+              "sources": [
+                "https://inherit.dplh.wa.gov.au/public/content/pdfloader.aspx?id=9d613355-b318-4024-a2d5-12cd230b9614",
+                "https://www.nma.gov.au/defining-moments/resources/myall-creek-massacre"
+              ]
+            },
+            {
+              "text": "At the Rufus River, several confrontations followed the expansion of cattle routes around the Murray. The August 1841 massacre drew a colonial inquiry. The surviving reports differ in what they recorded about the people killed, and later research brings those accounts together.",
+              "sources": [
+                "https://c21ch.newcastle.edu.au/colonialmassacres/detail.php?r=1059"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kalkadoon resistance and the Native Police",
+          "paragraphs": [
+            {
+              "text": "Queensland’s archives describe the Native Police as Aboriginal troopers serving under white officers. In September 1884 a colonial force confronted Kalkadoon people at Battle Mountain. The Kalkadoon memorial unveiled at Kajabbi in 1984 records how the deaths are remembered a century later.",
+              "sources": [
+                "https://www.qld.gov.au/recreation/arts/heritage/archives/collection/war/frontier-wars",
+                "https://www.qld.gov.au/firstnations/cultural-awareness-heritage-arts/community-histories/community-histories-m/community-histories-mount-isa"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Jandamarra and Bunuba Country",
+          "paragraphs": [
+            {
+              "text": "Bunuba histories recount the 1894 confrontation at Bandilngan and Jandamarra’s death in 1897 at Dimalurru. They also describe the repression Bunuba people experienced during the search for him. The community’s account follows that history through to its continuing authority and care for Country.",
+              "sources": [
+                "https://www.bunuba.com/history",
+                "https://www.nma.gov.au/learn/encounters-education/community-stories/west-kimberley"
               ]
             }
           ]
@@ -1489,104 +1539,56 @@
       ],
       "sources": [
         {
-          "title": "Christophe Darmangeat (2019) · Vanished Wars of Australia: the Archeological Invisibility of Aboriginal Collective Conflicts",
-          "url": "https://doi.org/10.1007/s10816-019-09418-w"
+          "title": "Westaway and colleagues, dating the death of Kaakutja and interpreting his injuries",
+          "url": "https://doi.org/10.15184/aqy.2016.173"
         },
         {
-          "title": "Neil Michael Argent (2025) · Aboriginal and non-Aboriginal scientist knowledge shared on-country at Toorale: a case study to encourage non-Aboriginal scientists to take their first step",
-          "url": "https://doi.org/10.1080/13241583.2025.2576288"
+          "title": "National Museum of Australia, the Bidjigal resistance leader Pemulwuy",
+          "url": "https://www.nma.gov.au/defining-moments/resources/pemulwuy"
         },
         {
-          "title": "Gaye Sculthorpe (2023) · Will my boomerang come back? New insights into Aboriginal material culture of early Sydney and affiliated coastal zone from British collections",
-          "url": "https://doi.org/10.1080/03122417.2023.2214336"
+          "title": "Museums of History NSW, the Appin massacre and colonial records",
+          "url": "https://mhnsw.au/stories/first-nations/massacre-appin-17-april-1816/"
         },
         {
-          "title": "Lyndall Ryan (2013) · Untangling Aboriginal resistance and the settler punitive expedition: the Hawkesbury River frontier in New South Wales, 1794–1810",
-          "url": "https://doi.org/10.1080/14623528.2013.789206"
+          "title": "Australian Museum, First Nations account and records of Appin",
+          "url": "https://australian.museum/learn/first-nations/unsettled/fighting-wars/appin-massacre/"
         },
         {
-          "title": "Mick Warren (2020) · ‘When the Moon shall become as large as the Sun’: Unsettled settlers and the early Sydney press",
-          "url": "https://doi.org/10.1080/14490854.2020.1717351"
+          "title": "National Museum of Australia, the Black Line of 1830",
+          "url": "https://www.nma.gov.au/defining-moments/resources/the-black-line"
         },
         {
-          "title": "Saul Deane (2022) · The Sandstone Squarehouses of Macarthur: The Ultra Vires Blockhouses of Sydney Basin’s Dispossession",
-          "url": "https://doi.org/10.55939/a3997pwac2"
+          "title": "Aboriginal Land Council of Tasmania, Wybalenna and forced removal",
+          "url": "https://alctas.org.au/project/wybalenna/"
         },
         {
-          "title": "Thomas James Rogers (2016) · Genocide and frontier violence in Australia",
-          "url": "https://doi.org/10.1080/14623528.2016.1120466"
+          "title": "Western Australia Register of Heritage Places, Pinjarra Massacre Site",
+          "url": "https://inherit.dplh.wa.gov.au/public/content/pdfloader.aspx?id=9d613355-b318-4024-a2d5-12cd230b9614"
         },
         {
-          "title": "Amy L. Roberts (2022) · Ochre, flint and violence: an Aboriginal history of the Ma:ko region (Overland Corner)",
-          "url": "https://doi.org/10.1080/03721426.2022.2111055"
+          "title": "National Museum of Australia, Myall Creek massacre and trials",
+          "url": "https://www.nma.gov.au/defining-moments/resources/myall-creek-massacre"
         },
         {
-          "title": "Ian Moffat (2021) · Invasion, retaliation, concealment and silences at Dead Man’s Flat, South Australia: A consideration of the historical, archaeological and geophysical evidence of frontier conflict",
-          "url": "https://doi.org/10.31219/osf.io/3pfjw"
+          "title": "University of Newcastle, evidence and source accounts for the Rufus River massacre",
+          "url": "https://c21ch.newcastle.edu.au/colonialmassacres/detail.php?r=1059"
         },
         {
-          "title": "Ann Curthoys (2022) · The Pinjarra Massacre in the Age of the Statue Wars",
-          "url": "https://doi.org/10.1080/14623528.2021.2023986"
+          "title": "Queensland State Archives, records of the Indigenous troopers and white officers of the Native Police",
+          "url": "https://www.qld.gov.au/recreation/arts/heritage/archives/collection/war/frontier-wars"
         },
         {
-          "title": "Iain M. T. Davidson (2019) · Cultural conflict in text and materiality: the impact of words and lead on the northwest Queensland colonial frontier, Australia",
-          "url": "https://doi.org/10.1080/00438243.2020.1711153"
+          "title": "Queensland Government, local history of Kalkadoon Country and the Battle Mountain memorial",
+          "url": "https://www.qld.gov.au/firstnations/cultural-awareness-heritage-arts/community-histories/community-histories-m/community-histories-mount-isa"
         },
         {
-          "title": "Madeleine Kelly (2021) · Resistance and remembering through rock art: Contact‐period rock art in Wardaman country, Northern Australia",
-          "url": "https://doi.org/10.1002/arco.5246"
+          "title": "Bunuba Dawangarri Aboriginal Corporation, the history of Bunuba Country",
+          "url": "https://www.bunuba.com/history"
         },
         {
-          "title": "Bryce Barker (2020) · The archaeology of the ‘Secret War’: The material evidence of conflict on the Queensland frontier, 1849–1901",
-          "url": "https://doi.org/10.25120/qar.23.2020.3720"
-        },
-        {
-          "title": "Anthony Pagels (2024) · Archaeological Insights into Asymmetrical Warfare on the Queensland Frontier",
-          "url": "https://doi.org/10.1007/s10761-024-00731-z"
-        },
-        {
-          "title": "Ray Kerkhove (2025) · Alice Duncan‐Kemp's ‘Warrior Lodges’ and Kooroongoora: Structures of Resistance During Australia's Frontier Wars",
-          "url": "https://doi.org/10.1002/ocea.5420"
-        },
-        {
-          "title": "Heather Burke (2026) · Buried: Archaeology, frontier conflict and the Queensland Native Mounted Police",
-          "url": "https://doi.org/10.30722/sup.9781761540523"
-        },
-        {
-          "title": "John A. Hayward (2020) · Two rare shield depictions from the Burrungkuy rock art region of Western Arnhem Land, Australia",
-          "url": "https://doi.org/10.1080/03122417.2020.1812796"
-        },
-        {
-          "title": "Samuel White (2023) · (Flint)lock, stock and two smoking barrels: A modern military interpretation of frontier economic warfare",
-          "url": "https://doi.org/10.52289/hej10.205"
-        },
-        {
-          "title": "Anthony Pagels (2023) · Weapons of the frontier wars: Firearms and ammunition of the Native Mounted Police in Queensland",
-          "url": "https://doi.org/10.25120/qar.26.2023.4022"
-        },
-        {
-          "title": "Matthew Graves (2017) · Black Wars and White Settlement: the Conflict over Space in the Australian Commemorative Landscape",
-          "url": "https://doi.org/10.4000/erea.5821"
-        },
-        {
-          "title": "Ray Kerkhove (2015) · Aboriginal ‘resistance war’ tactics – ‘The Black War’ of southern Queensland",
-          "url": "https://doi.org/10.5130/ccs.v6i3.4218"
-        },
-        {
-          "title": "Mirani Litster (2011) · Looking for the proverbial needle? The archaeology of Australian colonial frontier massacres",
-          "url": "https://doi.org/10.1002/j.1834-4453.2011.tb00105.x"
-        },
-        {
-          "title": "Jane Lydon (2018) · Colonial “Blind Spots”: Images of Australian Frontier Conflict",
-          "url": "https://doi.org/10.1080/14443058.2018.1526816"
-        },
-        {
-          "title": "et al. (2004) · The Australian frontier wars, 1788-1838",
-          "url": "https://doi.org/10.5860/choice.41-4824"
-        },
-        {
-          "title": "Matthew Graves (2024) · Australia’s “Moment of Truth” and the Burden of Historical Proof",
-          "url": "https://doi.org/10.35562/rma.1069"
+          "title": "National Museum of Australia, Bunuba perspectives on Jandamarra",
+          "url": "https://www.nma.gov.au/learn/encounters-education/community-stories/west-kimberley"
         }
       ],
       "relatedGuideIds": [
@@ -3231,10 +3233,10 @@
         "pacific"
       ],
       "category": "subjects",
-      "title": "Central & Eastern Polynesia: Taputapuātea, Eiao Adze Trade, Rapa Iti Forts & Rapa Nui",
-      "description": "Pan-Polynesian ritual voyages at Raʻiatea, 2,400-km Eiao basalt trade, Rapa Iti stone hilltop *pā*, Mangareva–Pitcairn links, and Rapa Nui resilience.",
-      "intro": "Across an ocean triangle twice the size of Asia, East Polynesian double-hulled voyagers knit distant Societies, Marquesas, Australs, Cooks, Mangareva, Pitcairn, and Rapa Nui into shared sacred and lithic spheres.",
-      "scope": "Taputapuātea *marae*, Tetiʻaroa atoll imports, Eiao quarry basalt network, Rapa Iti forts, Pitcairn/Mangareva sphere, and Rapa Nui's Anakena/Rano Raraku/*mataʻa* sequence.",
+      "title": "Voyaging and exchange in central and eastern Polynesia",
+      "description": "Trace stone from Eiao to Rarotonga, inspect the imports found on Tetiʻaroa, and compare the local histories of Rapa Iti and Rapa Nui.",
+      "intro": "A stone tool can link islands more than 2,500 kilometres apart. The places on this map show where people quarried basalt, where imported tools turned up, and where communities built ceremonial sites or fortified settlements. The sources explain what each connection can tell us.",
+      "scope": "The Cook Islands, Society Islands, Marquesas, Rapa Iti, Mangareva, Pitcairn and Rapa Nui.",
       "map": {
         "bounds": [
           198,
@@ -3242,172 +3244,177 @@
           254,
           -5
         ],
-        "scope": "Unwrapped Central & Eastern Polynesia from Cook and Society Islands (162°W) across Marquesas and Australs to Rapa Nui (109°W).",
+        "scope": "Modern relief shows the distance between islands. Each marker identifies evidence at that place. Tool provenance can link an object to a source hundreds of kilometres away without identifying its route.",
         "points": [
           {
             "id": "taputapuatea-tetiaroa",
-            "label": "Taputapuātea & Tetiʻaroa (Society Islands)",
+            "label": "Taputapuātea, Raiātea",
             "coordinates": [
               -151.36,
               -16.84
             ],
-            "date": "c. 1000–1900 CE",
-            "description": "International *marae* at Opoa paired with atoll sites receiving sourced basalt from Raʻiatea, Tahiti, Eiao, and the Australs.",
+            "date": "Several periods of building and use",
+            "description": "The coastal marae faces a sacred reef pass and sits below older marae and agricultural terraces.",
             "sources": [
-              "https://doi.org/10.4000/jso.11070",
-              "https://doi.org/10.1002/arco.5187",
-              "https://doi.org/10.15184/aqy.2025.96"
+              "https://whc.unesco.org/en/list/1529/",
+              "https://doi.org/10.4000/jso.11070"
+            ]
+          },
+          {
+            "id": "tetiaroa",
+            "label": "Tetiʻaroa, Windward Society Islands",
+            "coordinates": [
+              -149.56,
+              -17.01
+            ],
+            "date": "Imported stone in domestic and ceremonial contexts",
+            "description": "Imported Tahitian volcanic stone includes cooking stones and building material. Several other samples may come from farther away.",
+            "sources": [
+              "https://onlinelibrary.wiley.com/doi/full/10.1002/arco.5187"
             ]
           },
           {
             "id": "eiao-marquesas",
-            "label": "Eiao Island Basalt Quarry (Marquesas)",
+            "label": "Eiao, northern Marquesas",
             "coordinates": [
               -140.7,
               -8
             ],
-            "date": "c. 1200–1550 CE",
-            "description": "XRF-sourced fine phonolitic basalt quarry exporting adze blades >2,400 km southwest into the Societies, Tuamotus, and Cooks.",
+            "date": "Toolstone documented beyond the Marquesas",
+            "description": "Fine-grained basalt from Eiao has a distinctive geochemical signature. Archaeologists used it to attribute axes and adzes found on other islands.",
             "sources": [
               "https://doi.org/10.70460/jpa.v5i1.130",
-              "https://doi.org/10.15286/jps.122.3.257-274",
-              "https://doi.org/10.1073/pnas.93.4.1381"
+              "https://thepolynesiansociety.org/jps/index.php/JPS/article/download/82/78"
+            ]
+          },
+          {
+            "id": "rarotonga",
+            "label": "Rarotonga, southern Cook Islands",
+            "coordinates": [
+              -159.78,
+              -21.23
+            ],
+            "date": "Museum adze without an excavated date",
+            "description": "The closest match for this curated Rarotonga adze is Eiao, more than 2,500 kilometres away.",
+            "sources": [
+              "https://thepolynesiansociety.org/jps/index.php/JPS/article/download/82/78"
             ]
           },
           {
             "id": "rapa-iti",
-            "label": "Rapa Iti Hilltop *Pā* Citadels (Australs)",
+            "label": "Rapa Iti, Austral Islands",
             "coordinates": [
               -144.33,
               -27.6
             ],
-            "date": "c. 1400–1825 CE",
-            "description": "Dry-stone summit fortresses crowding central ridges above terraced irrigated taro pondfields.",
+            "date": "Some fortified sites established around 1300–1400 CE",
+            "description": "Dates for early hilltop sites and later expansion follow separate dated evidence from coastal shelters.",
             "sources": [
-              "https://doi.org/10.1080/15564894.2016.1276490",
-              "https://doi.org/10.1080/00438243.2023.2185288"
+              "https://press-files.anu.edu.au/downloads/press/p204851/pdf/book.pdf#page=197"
+            ]
+          },
+          {
+            "id": "mangareva",
+            "label": "Mangareva, Gambier Islands",
+            "coordinates": [
+              -134.97,
+              -23.11
+            ],
+            "date": "Eiao and Pitcairn stone in analyzed collections",
+            "description": "An adze from Rikitea matches Eiao. Two flakes from Mangareva match Tautama on Pitcairn.",
+            "sources": [
+              "https://escholarship.org/content/qt8n28k36r/qt8n28k36r_noSplash_2e3b7da0ced005965e6da7fcecd3749e.pdf#page=172"
             ]
           },
           {
             "id": "mangareva-pitcairn",
-            "label": "Mangareva & Pitcairn Quarry",
+            "label": "Pitcairn Island and Tautama",
             "coordinates": [
               -130.1,
               -25.07
             ],
-            "date": "c. 1000–1500 CE",
-            "description": "Museum and field basalt analyses uniting Pitcairn volcanic glass, Mangareva, and isolated Henderson Island prior to abandonment.",
+            "date": "Island stone in excavated and museum collections",
+            "description": "Quarry material from Pitcairn reached other islands in the southeast Pacific. The Auckland Museum collection also contains tools made from different stone sources.",
             "sources": [
-              "https://doi.org/10.32912/ram.2023.57.1",
-              "https://doi.org/10.1002/arco.5297",
-              "https://doi.org/10.3390/d9030037"
+              "https://www.aucklandmuseum.com/discover/research/publications/papahou/vol57/stonetools",
+              "https://escholarship.org/content/qt8n28k36r/qt8n28k36r_noSplash_2e3b7da0ced005965e6da7fcecd3749e.pdf#page=172"
             ]
           },
           {
             "id": "rapa-nui",
-            "label": "Rapa Nui (*Rano Raraku* & *Anakena*)",
+            "label": "Rapa Nui",
             "coordinates": [
               -109.29,
               -27.12
             ],
-            "date": "c. 1200–1900 CE",
-            "description": "Monumental *moai* carving, freshwater-anchored *ahu*, rock-mulch gardens, and *mataʻa* re-analysis challenging classic 'ecocide' collapse.",
+            "date": "Platform building continued beyond 1722",
+            "description": "Chronologies for ahu platforms and research on farming document different parts of island life.",
             "sources": [
-              "https://doi.org/10.1126/sciadv.ado1459",
-              "https://doi.org/10.1038/s41467-021-24252-z",
-              "https://doi.org/10.1371/journal.pone.0336251",
-              "https://doi.org/10.15184/aqy.2015.189",
-              "https://doi.org/10.1073/pnas.1420712112"
+              "https://www.sciencedirect.com/science/article/pii/S0305440320300182",
+              "https://doi.org/10.1126/sciadv.ado1459"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Voyaging spheres & divergent island trajectories",
+          "heading": "Raiātea and Tetiʻaroa",
           "paragraphs": [
             {
-              "text": "Geochemical fingerprinting across Tetiʻaroa, Mangareva, the Cook Islands, and Marquesan quarries proves Central East Polynesians operated deliberate two-way multi-archipelago trade networks between 1000 and 1550 CE before regional isolation.",
+              "text": "Visiting crews waited near the reef pass at Taputapuātea before being welcomed into the ceremonial complex. On Tetiʻaroa, the evidence is different. The limestone atoll holds imported volcanic stone in tools, cooking stones and marae. Analysis of several pieces points to Tahiti, while some possible longer-distance sources remain harder to distinguish.",
               "sources": [
-                "https://doi.org/10.1002/arco.5187",
-                "https://doi.org/10.15286/jps.122.3.257-274",
-                "https://doi.org/10.1016/j.jasrep.2017.03.024",
-                "https://doi.org/10.1002/j.1834-4453.2010.tb00079.x"
-              ]
-            },
-            {
-              "text": "In isolation across the far southeastern corner, Rapa Iti built densely fortified hilltop *pā* whereas Rapa Nui raised *moai* statues near coastal freshwater lenses and maintained cooperative rock-mulch farms well past 1722 until Peruvian blackbirding raids of 1862–1863.",
-              "sources": [
-                "https://doi.org/10.1080/15564894.2016.1276490",
-                "https://doi.org/10.1126/sciadv.ado1459",
-                "https://doi.org/10.1371/journal.pone.0210409",
-                "https://doi.org/10.1093/ahr/rhae466"
+                "https://whc.unesco.org/en/list/1529/",
+                "https://doi.org/10.4000/jso.11070",
+                "https://onlinelibrary.wiley.com/doi/full/10.1002/arco.5187"
               ]
             }
-          ],
-          "columns": [
-            "Archipelago / Node",
-            "Chronology",
-            "Material Signature"
-          ],
-          "rows": [
+          ]
+        },
+        {
+          "heading": "Eiao to Rarotonga",
+          "paragraphs": [
             {
-              "cells": [
-                "Taputapuātea & Tetiʻaroa",
-                "1000–1900 CE",
-                "Imported basalt tools & regional *marae* confederation"
-              ],
-              "sources": [
-                "https://doi.org/10.4000/jso.11070",
-                "https://doi.org/10.1002/arco.5187"
-              ]
-            },
-            {
-              "cells": [
-                "Eiao & Pitcairn Quarries",
-                "1000–1550 CE",
-                "Fine-grained adzes traced across 2,400+ km"
-              ],
+              "text": "Eiao’s basalt can be traced by comparing the elements in an artifact with rock samples from known sources. The closest match for a museum adze recorded from Rarotonga was Eiao, more than 2,500 kilometres away. Its collection record locates the object. The date it travelled and the number of voyages that brought it there remain unknown.",
               "sources": [
                 "https://doi.org/10.70460/jpa.v5i1.130",
-                "https://doi.org/10.32912/ram.2023.57.1"
-              ]
-            },
-            {
-              "cells": [
-                "Rapa Nui (*Ahu* / *Moai*)",
-                "1200–1900 CE",
-                "Rock-mulch agriculture, obsidian exchange & *mataʻa*"
-              ],
-              "sources": [
-                "https://doi.org/10.1126/sciadv.ado1459",
-                "https://doi.org/10.1080/15564894.2012.745457"
+                "https://thepolynesiansociety.org/jps/index.php/JPS/article/download/82/78"
               ]
             }
           ]
         },
         {
-          "heading": "Rapa Iti stone citadels vs Rapa Nui *moai* landscapes",
+          "heading": "Mangareva and Pitcairn",
           "paragraphs": [
             {
-              "text": "Isolated after ~1500 CE, East Polynesian islands pursued striking political divergence—from densely terraced hilltop *pā* forts crowding remote Rapa Iti to Rapa Nui's ceremonial coastal *ahu* anchored near freshwater lenses.",
+              "text": "An adze from Rikitea matches Eiao, while two stone flakes from Mangareva point to Tautama on Pitcairn. The finds show that people drew on several stone sources across the southeast Pacific. The Auckland Museum study uses the Pitcairn tool collection alongside excavated finds from the wider region.",
               "sources": [
-                "https://doi.org/10.1080/15564894.2016.1276490",
-                "https://doi.org/10.1080/00438243.2023.2185288",
-                "https://doi.org/10.1371/journal.pone.0210409"
+                "https://escholarship.org/content/qt8n28k36r/qt8n28k36r_noSplash_2e3b7da0ced005965e6da7fcecd3749e.pdf#page=172",
+                "https://www.aucklandmuseum.com/discover/research/publications/papahou/vol57/stonetools"
               ]
             }
           ]
         },
         {
-          "heading": "Reassessing *mataʻa* obsidian & ecological resilience",
+          "heading": "Rapa Iti from coastal shelters to hilltops",
           "paragraphs": [
             {
-              "text": "Modern morphometric studies of stemmed *mataʻa*, stable-isotope diets, and island-wide rock-mulch mapping challenge simple 'ecocide collapse' narratives on Rapa Nui prior to 1860s colonial kidnapping raids.",
+              "text": "Excavated rooms, hearths and deposits help distinguish early activity around Haʻurei Bay from later building on ridges. A radiocarbon model places the establishment of two fortified sites, Noogurupe and Ruatara, about 1300–1400 CE. Morongo Uta grew into a larger complex during later phases. Coastal and hilltop sites were used over overlapping periods.",
               "sources": [
-                "https://doi.org/10.15184/aqy.2015.189",
+                "https://press-files.anu.edu.au/downloads/press/p204851/pdf/book.pdf#page=197"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Rapa Nui’s platforms, farming and later disruption",
+          "paragraphs": [
+            {
+              "text": "A model of radiocarbon dates and construction sequences places platform building beyond first recorded European contact in 1722. Mapping of rock gardens documents how growers used stone to improve growing conditions in some parts of the island. A separate genome study found no evidence of the large seventeenth-century population collapse proposed in older accounts. Nineteenth-century enslavement and colonial confinement are documented in their own records.",
+              "sources": [
+                "https://www.sciencedirect.com/science/article/pii/S0305440320300182",
                 "https://doi.org/10.1126/sciadv.ado1459",
-                "https://doi.org/10.1038/s41467-021-24252-z"
+                "https://www.nature.com/articles/s41586-024-07881-4",
+                "https://www.cultura.gob.cl/redcultura/wp-content/uploads/sites/69/2023/06/plan-municipal-de-cultura-rapa-nui.pdf#page=11"
               ]
             }
           ]
@@ -3415,108 +3422,52 @@
       ],
       "sources": [
         {
-          "title": "Bernard Salvat (2019) · The marae of Taputapuātea (Ra’iatea, Society Islands) in 2016: nature, age and origin of coral erected stones",
+          "title": "UNESCO, Taputapuātea’s marae and cultural seascape",
+          "url": "https://whc.unesco.org/en/list/1529/"
+        },
+        {
+          "title": "Salvat, dates and origins of coral building stones at Taputapuātea",
           "url": "https://doi.org/10.4000/jso.11070"
         },
         {
-          "title": "Aymeric Hermann (2019) · Geochemical sourcing of volcanic materials imported into Teti'aroa Atoll shows multiple long‐distance interactions in the Windward Society Islands, French Polynesia",
-          "url": "https://doi.org/10.1002/arco.5187"
+          "title": "Hermann and colleagues, the sources of stone imported to Tetiʻaroa",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/arco.5187"
         },
         {
-          "title": "Paul Wallin (2025) · From ritual spaces to monumental expressions: rethinking East Polynesian ritual practices",
-          "url": "https://doi.org/10.15184/aqy.2025.96"
-        },
-        {
-          "title": "Michel Charleux (2014) · Non-destructive XRF Analyses of Fine-grained Basalts from Eiao, Marquesas Islands",
+          "title": "Charleux and colleagues, X-ray fluorescence measurements of Eiao basalt",
           "url": "https://doi.org/10.70460/jpa.v5i1.130"
         },
         {
-          "title": "Andrew McAlister (2013) · The identification of a Marquesan adze in the Cook Islands",
-          "url": "https://doi.org/10.15286/jps.122.3.257-274"
+          "title": "McAlister, Sheppard and Allen, the likely Eiao adze recorded from Rarotonga",
+          "url": "https://thepolynesiansociety.org/jps/index.php/JPS/article/download/82/78"
         },
         {
-          "title": "Marshall I. Weisler (1996) · Interisland and interarchipelago transfer of stone tools in prehistoric Polynesia.",
-          "url": "https://doi.org/10.1073/pnas.93.4.1381"
+          "title": "Auckland Museum, the Pitcairn stone tool collection and exchange",
+          "url": "https://www.aucklandmuseum.com/discover/research/publications/papahou/vol57/stonetools"
         },
         {
-          "title": "Robert J. DiNapoli (2017) · East Polynesian Islands as Models of Cultural Divergence: The Case of Rapa Nui and Rapa Iti",
-          "url": "https://doi.org/10.1080/15564894.2016.1276490"
+          "title": "Kirch and colleagues, material culture and stone sources of Mangareva",
+          "url": "https://escholarship.org/content/qt8n28k36r/qt8n28k36r_noSplash_2e3b7da0ced005965e6da7fcecd3749e.pdf#page=172"
         },
         {
-          "title": "Seth Quintus (2022) · Materializations of variable power strategies and inequalities in Polynesia",
-          "url": "https://doi.org/10.1080/00438243.2023.2185288"
+          "title": "Kennett and colleagues, chronology of initial settlement and fortification on Rapa Iti",
+          "url": "https://press-files.anu.edu.au/downloads/press/p204851/pdf/book.pdf#page=197"
         },
         {
-          "title": "Emma Ash (2023) · The Auckland War Memorial Museum Collection of Stone Tools from Pitcairn Island, Southeast Polynesia",
-          "url": "https://doi.org/10.32912/ram.2023.57.1"
+          "title": "DiNapoli and colleagues, dated platform construction on Rapa Nui",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0305440320300182"
         },
         {
-          "title": "Christopher Gregg Jennings (2023) · An archaeological review of Polynesian adze quarries and sources",
-          "url": "https://doi.org/10.1002/arco.5297"
-        },
-        {
-          "title": "K. Horsburgh (2017) · Dispersal, Isolation, and Interaction in the Islands of Polynesia: A Critical Review of Archaeological and Genetic Evidence",
-          "url": "https://doi.org/10.3390/d9030037"
-        },
-        {
-          "title": "Dylan S. Davis (2024) · Island-wide characterization of agricultural production challenges the demographic collapse hypothesis for Rapa Nui (Easter Island)",
+          "title": "Davis and colleagues, island-wide evidence for Rapanui rock gardens",
           "url": "https://doi.org/10.1126/sciadv.ado1459"
         },
         {
-          "title": "Robert J. DiNapoli (2021) · Approximate Bayesian Computation of radiocarbon and paleoenvironmental record shows population resilience on Rapa Nui (Easter Island)",
-          "url": "https://doi.org/10.1038/s41467-021-24252-z"
+          "title": "Moreno-Mayar and colleagues, ancient genome evidence from Rapa Nui",
+          "url": "https://www.nature.com/articles/s41586-024-07881-4"
         },
         {
-          "title": "Carl P. Lipo (2025) · Megalithic statue (moai) production on Rapa Nui (Easter Island, Chile)",
-          "url": "https://doi.org/10.1371/journal.pone.0336251"
-        },
-        {
-          "title": "Carl P. Lipo (2016) · Weapons of war? Rapa Nui mata'a morphometric analyses",
-          "url": "https://doi.org/10.15184/aqy.2015.189"
-        },
-        {
-          "title": "Christopher M. Stevenson (2015) · Variation in Rapa Nui (Easter Island) land use indicates production and population peaks prior to European contact",
-          "url": "https://doi.org/10.1073/pnas.1420712112"
-        },
-        {
-          "title": "Aymeric Hermann (2017) · Combined geochemical and geochronological analyses of stone artefacts provide unambiguous evidence of intra- and inter-island interactions in Polynesia",
-          "url": "https://doi.org/10.1016/j.jasrep.2017.03.024"
-        },
-        {
-          "title": "Melinda S. Allen (2010) · Central East Polynesia: an introduction",
-          "url": "https://doi.org/10.1002/j.1834-4453.2010.tb00079.x"
-        },
-        {
-          "title": "Robert J. DiNapoli (2019) · Rapa Nui (Easter Island) monument (ahu) locations explained by freshwater sources",
-          "url": "https://doi.org/10.1371/journal.pone.0210409"
-        },
-        {
-          "title": "Gregory T. Cushman (2024) · Ecologies of Resilience",
-          "url": "https://doi.org/10.1093/ahr/rhae466"
-        },
-        {
-          "title": "Christopher M. Stevenson (2013) · Prehistoric Obsidian Exchange on Rapa Nui",
-          "url": "https://doi.org/10.1080/15564894.2012.745457"
-        },
-        {
-          "title": "Catrine Jarman (2017) · Diet of the prehistoric population of Rapa Nui (Easter Island, Chile) shows environmental adaptation and resilience",
-          "url": "https://doi.org/10.1002/ajpa.23273"
-        },
-        {
-          "title": "Christopher M. Stevenson (2018) · The temporal occurrence and possible uses of obsidian mata'a on Rapa Nui (Easter Island, Chile)",
-          "url": "https://doi.org/10.1002/arco.5145"
-        },
-        {
-          "title": "Robert J. DiNapoli (2020) · Revisiting warfare, monument destruction, and the ‘Huri Moai’ phase in Rapa Nui (Easter Island) culture history",
-          "url": "https://doi.org/10.70460/jpa.v12i1.313"
-        },
-        {
-          "title": "Valentí Rull (2016) · Natural and anthropogenic drivers of cultural change on Easter Island: Review and new insights",
-          "url": "https://doi.org/10.1016/j.quascirev.2016.08.015"
-        },
-        {
-          "title": "Robert J. DiNapoli (2021) · Triumph of the Commons: Sustainable Community Practices on Rapa Nui (Easter Island)",
-          "url": "https://doi.org/10.3390/su132112118"
+          "title": "Rapa Nui municipal cultural plan, historical timeline of raids and confinement",
+          "url": "https://www.cultura.gob.cl/redcultura/wp-content/uploads/sites/69/2023/06/plan-municipal-de-cultura-rapa-nui.pdf#page=11"
         }
       ],
       "relatedGuideIds": [

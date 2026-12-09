@@ -88,7 +88,8 @@
       "license": "Public domain",
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Prout_Residence_of_the_Aborigines_(black_and_white).jpg#Licensing",
       "guideIds": [
-        "world-tasmania-lutruwita"
+        "world-tasmania-lutruwita",
+        "world-australian-frontier-conflicts"
       ],
       "sha256": "c9497f661a91b6d8d6d871127c81fa03739ac9659606fe7696b2044cb48bb7d9"
     },
@@ -3628,6 +3629,44 @@
       "credit": "Yousuke Kaifu and colleagues",
       "sourceUrl": "https://www.nature.com/articles/s41467-024-50649-7/figures/1",
       "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-024-50649-7/MediaObjects/41467_2024_50649_Fig1_HTML.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "world-taputapuatea-raiatea",
+      "guideIds": [
+        "world-polynesian-voyaging-east"
+      ],
+      "file": "taputapuatea-raiatea.jpg",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "79e884298610bdbc818e422852d47056e6f1c3eb182db9a3e9473719037b40de",
+      "title": "The Taputapuātea coastal marae complex",
+      "alt": "Low stonework and upright carved stone at the Taputapuātea complex on Raiātea.",
+      "caption": "The coastal complex at Ōpoa links the reef pass, shore and cultivable valleys behind it.",
+      "credit": "Sur la route",
+      "creatorUrl": "https://www.flickr.com/people/sebetlo/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taputapuatea_marae_Raiatea.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Taputapuatea_marae_Raiatea.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "australia-myall-creek-memorial",
+      "guideIds": [
+        "world-australian-frontier-conflicts"
+      ],
+      "file": "myall-creek-memorial.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "3bcb0d1c2895d869822776951a81351f020496c43e0c5a44ce51be01a0e6a6c0",
+      "title": "The memorial at Myall Creek",
+      "alt": "A visitor at the Myall Creek memorial, a rock with an inscription and a cairn of smaller stones.",
+      "caption": "The memorial at Myall Creek commemorates Aboriginal people killed in June 1838.",
+      "credit": "Tracy Appel / New South Wales Office of Environment and Heritage",
+      "creatorUrl": "https://www.environment.nsw.gov.au/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1844_-_Myall_Creek_Massacre_and_Memorial_Site_-_The_Myall_Creek_Massacre_Memorial_%285056626b5%29.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/1844_-_Myall_Creek_Massacre_and_Memorial_Site_-_The_Myall_Creek_Massacre_Memorial_%285056626b5%29.jpg",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
