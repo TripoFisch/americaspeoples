@@ -718,9 +718,9 @@
       ],
       "category": "places",
       "title": "Kilwa Kisiwani and the Swahili Coral-Stone Towns",
-      "description": "Maritime urbanism from sixth-century earth-and-thatch ports at Unguja Ukuu to coral-limestone mosques, coin minting, and the palace of Kilwa Kisiwani.",
-      "intro": "Dotting the East African shoreline and offshore islands from Kenya through southern Tanzania, Swahili port towns linked African interior gold, ivory, timber, and iron networks to monsoon-driven Indian Ocean commerce. Beneath iconic white coral ruins lie centuries of earlier African earth-and-timber towns.",
-      "scope": "Archaeological sequences across Gedi, Chwaka (Pemba), Unguja Ukuu (Zanzibar), Kilwa Kisiwani, and Songo Mnara, c. 550–1600 CE.",
+      "description": "Explore nine places along the Swahili Coast, from early fishing and trading settlements to coral-stone mosques, palaces and houses.",
+      "intro": "The Swahili towns developed among East African fishing, farming and trading communities. Follow the coast from Shanga to Songo Mnara, then look closer at the courtyards and mosques on land and the anchorages and passages offshore.",
+      "scope": "Selected towns, monuments and waterfronts in coastal Kenya and Tanzania, principally from the seventh to the seventeenth centuries CE.",
       "map": {
         "bounds": [
           37.5,
@@ -728,163 +728,213 @@
           42.5,
           -1.8
         ],
-        "scope": "Swahili coast islands and coastal townlands from central Kenya to southern Tanzania.",
+        "scope": "Choose a numbered place to compare the excavations. The Mida Creek and Kilwa plans below show details too close together to resolve on the regional map.",
         "points": [
           {
-            "id": "kilwa-kisiwani",
-            "label": "Kilwa Kisiwani & Songo Mnara",
+            "id": "shanga",
+            "label": "Shanga, Pate Island",
             "coordinates": [
-              39.51,
-              -8.96
+              41.0675,
+              -2.1332
             ],
-            "date": "c. 800–1505 CE",
-            "description": "Southern Swahili island capital famous for the domed Great Mosque, Husuni Kubwa clifftop palace, copper/silver coins, and nearby Songo Mnara.",
+            "date": "From the late first millennium CE",
+            "description": "Successive timber and stone buildings record changes in a Swahili town and its mosque.",
             "sources": [
-              "https://doi.org/10.1080/00934690.2024.2439219",
-              "https://doi.org/10.1080/15564894.2021.1988007",
-              "https://doi.org/10.4995/fortmed2024.2024.17944",
-              "https://whc.unesco.org/en/list/144/",
-              "https://www.zamaniproject.org/site-tanzania-kilwa-kisiwani.html",
-              "https://www.metmuseum.org/perspectives/kilwa-kisiwani-songo-mnara"
-            ]
-          },
-          {
-            "id": "unguja-ukuu",
-            "label": "Unguja Ukuu (Zanzibar)",
-            "coordinates": [
-              39.37,
-              -6.31
-            ],
-            "date": "c. 550–950 CE",
-            "description": "First-millennium trading harbor built in wattle-and-daub architecture mixing Tana ceramics, Gulf imports, and Asian rice.",
-            "sources": [
-              "https://doi.org/10.15184/aqy.2017.141",
-              "https://doi.org/10.1080/00934690.2020.1854549",
-              "https://doi.org/10.1073/pnas.1522714113"
-            ]
-          },
-          {
-            "id": "chwaka",
-            "label": "Chwaka (Pemba Island)",
-            "coordinates": [
-              39.81,
-              -4.96
-            ],
-            "date": "c. 1050–1550 CE",
-            "description": "Urban neighborhood sequence showing four superimposed Porites coral mosques amidst earthen houses.",
-            "sources": [
-              "https://doi.org/10.1177/14696053231151667"
-            ]
-          },
-          {
-            "id": "gedi",
-            "label": "Gedi & Mida Creek (Kenya)",
-            "coordinates": [
-              40.02,
-              -3.31
-            ],
-            "date": "c. 1050–1650 CE",
-            "description": "Walled coastal forest town with palace, pillar tombs, Friday Mosque, and mangrove creek outports.",
-            "sources": [
-              "https://doi.org/10.3390/heritage6120386",
+              "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/Gulf-Priestman2013.pdf#page=237",
               "https://doi.org/10.1007/s10814-025-09218-9"
             ]
           },
           {
-            "id": "shanga",
-            "label": "Lamu Archipelago / Shanga region",
+            "id": "gedi",
+            "label": "Gedi",
             "coordinates": [
-              41.03,
-              -2.13
+              40.01726,
+              -3.31026
             ],
-            "date": "c. 750–1400 CE",
-            "description": "Northern Swahili island cluster charting the gradual timber-to-coral transformation of coastal mosques.",
+            "date": "c. 10th–17th centuries CE",
+            "description": "An inland town with a palace, mosques, stone houses and tombs, set within coastal forest.",
             "sources": [
-              "https://doi.org/10.1007/s10814-025-09218-9",
+              "https://whc.unesco.org/en/list/1720/",
+              "https://doi.org/10.3390/heritage6120386"
+            ]
+          },
+          {
+            "id": "mida-creek",
+            "label": "Mida Creek survey area",
+            "coordinates": [
+              39.999,
+              -3.358
+            ],
+            "date": "Medieval deposits at multiple locations",
+            "description": "Pottery marks activity around the tidal creek. Its role as Gedi’s outport remains a proposal. The marker locates the survey area.",
+            "sources": [
+              "https://doi.org/10.3390/heritage6120386"
+            ]
+          },
+          {
+            "id": "tumbe",
+            "label": "Tumbe, Pemba",
+            "coordinates": [
+              39.7983,
+              -4.96408
+            ],
+            "date": "c. 7th–10th centuries CE",
+            "description": "Early settlement with regional links and remains of ironworking.",
+            "sources": [
+              "https://doi.org/10.1007/s12520-023-01768-7"
+            ]
+          },
+          {
+            "id": "chwaka",
+            "label": "Chwaka, Pemba",
+            "coordinates": [
+              39.80446,
+              -4.96835
+            ],
+            "date": "c. 11th–16th centuries CE",
+            "description": "Four successive mosques survive in the archaeological record alongside earthen houses.",
+            "sources": [
+              "https://doi.org/10.1007/s12520-023-01768-7",
               "https://doi.org/10.1177/14696053231151667"
             ]
+          },
+          {
+            "id": "unguja-ukuu",
+            "label": "Unguja Ukuu, Zanzibar",
+            "coordinates": [
+              39.37553,
+              -6.31781
+            ],
+            "date": "Occupied by the 7th century CE",
+            "description": "Excavated settlement with earthen buildings and both local and imported pottery.",
+            "sources": [
+              "https://doi.org/10.15184/aqy.2017.141",
+              "https://doi.org/10.1080/0067270X.2026.2754621",
+              "https://doi.org/10.1007/s12520-023-01768-7"
+            ]
+          },
+          {
+            "id": "kilwa-kisiwani",
+            "label": "Kilwa Kisiwani",
+            "coordinates": [
+              39.5228,
+              -8.958
+            ],
+            "date": "Secure evidence from the 9th century CE",
+            "description": "Early pits predate the town’s coral buildings. The Great Mosque was enlarged in later centuries.",
+            "sources": [
+              "https://doi.org/10.1007/s10437-022-09476-8",
+              "https://whc.unesco.org/en/list/144/",
+              "https://whc.unesco.org/document/224851#page=14"
+            ]
+          },
+          {
+            "id": "husuni-kubwa",
+            "label": "Husuni Kubwa, Kilwa Kisiwani",
+            "coordinates": [
+              39.5129,
+              -8.9598
+            ],
+            "date": "Early 14th century CE",
+            "description": "Clifftop palace complex with courtyards and an octagonal pool.",
+            "sources": [
+              "https://www.sdhtanzania.org/omeka/items/show/37",
+              "https://whc.unesco.org/en/list/144/"
+            ]
+          },
+          {
+            "id": "songo-mnara",
+            "label": "Songo Mnara",
+            "coordinates": [
+              39.5672,
+              -9.0494
+            ],
+            "date": "Late 14th to early 16th centuries CE",
+            "description": "Survey and excavations trace stone houses, open spaces and traces of earthen buildings.",
+            "sources": [
+              "https://doi.org/10.1080/15564894.2021.1988007",
+              "https://doi.org/10.1002/arp.1487",
+              "https://whc.unesco.org/en/list/144/"
+            ]
           }
-        ]
+        ],
+        "heading": "Coastal sites from Shanga to Songo Mnara"
       },
       "sections": [
         {
-          "heading": "Indigenous African coastal roots and Porites coral urbanism",
+          "heading": "Pate and the Kenyan coast",
           "paragraphs": [
             {
-              "text": "Earlier colonial scholarship falsely portrayed Swahili towns as foreign Arab colonies. Stratified excavations at Unguja Ukuu, Chwaka, and Kilwa refute that claim: early towns grew directly out of Bantu-speaking coastal Iron Age fishing and farming communities using local Tana Tradition pottery centuries before coral-stone mosques replaced timber-and-daub architecture.",
+              "text": "At Shanga, local ceramics and successive buildings give a long view of a town on Pate Island. Its mosque was rebuilt over time, leaving evidence of timber construction beneath later stone phases.",
               "sources": [
-                "https://doi.org/10.1080/00934690.2020.1854549",
-                "https://doi.org/10.1007/s10814-025-09218-9",
-                "https://doi.org/10.1177/14696053231151667"
+                "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/Gulf-Priestman2013.pdf#page=237",
+                "https://doi.org/10.1007/s10814-025-09218-9"
               ]
             },
             {
-              "text": "Between the eleventh and fifteenth centuries CE, elite Swahili merchants shaped fresh marine Porites coral and lime mortar into vaulted mosques, multi-story courtyard houses, and clifftop palaces such as Husuni Kubwa at Kilwa Kisiwani, surrounded by dense wattle-and-daub urban quarters.",
+              "text": "Gedi’s mosques, tombs and houses lie inland behind the modern shore. At Mida Creek, survey and excavations found pottery at several locations, including Chafisi and Kilepwa. The creek offered sheltered water, and the authors discuss several possible points of access for Gedi. Where its vessels actually loaded and unloaded remains open.",
               "sources": [
-                "https://doi.org/10.1080/00934690.2024.2439219",
-                "https://doi.org/10.1080/15564894.2021.1988007"
-              ]
-            }
-          ],
-          "columns": [
-            "Swahili Town",
-            "Primary Dating",
-            "Characteristic Archaeology"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Unguja Ukuu",
-                "c. 550–950 CE",
-                "Wattle-and-daub trade harbor, Siraf pottery, Asian rice & cotton"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/00934690.2020.1854549",
-                "https://doi.org/10.1073/pnas.1522714113"
-              ]
-            },
-            {
-              "cells": [
-                "Chwaka (Pemba)",
-                "c. 1050–1550 CE",
-                "Four sequential coral mosques surrounded by earthen houses"
-              ],
-              "sources": [
-                "https://doi.org/10.1177/14696053231151667"
-              ]
-            },
-            {
-              "cells": [
-                "Gedi & Mida Creek",
-                "c. 1050–1650 CE",
-                "Inland forest stone town linked to creek anchorages"
-              ],
-              "sources": [
+                "https://whc.unesco.org/en/list/1720/",
                 "https://doi.org/10.3390/heritage6120386"
-              ]
-            },
-            {
-              "cells": [
-                "Kilwa Kisiwani & Songo Mnara",
-                "c. 800–1505 CE",
-                "Great Mosque, Husuni Kubwa palace, local minting, Portuguese fort (1505)"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/00934690.2024.2439219",
-                "https://doi.org/10.4995/fortmed2024.2024.17944"
               ]
             }
           ]
         },
         {
-          "heading": "Hard history, enslaved labor and oceanic disruption",
+          "heading": "Pemba and Zanzibar",
           "paragraphs": [
             {
-              "text": "Recent urban archaeology at Songo Mnara and Zanzibar examines everyday domestic space alongside material signatures of inequality and enslaved labor that sustained maritime ports. Portuguese warships bombarded Kilwa and constructed Fort Santiago in 1505, disrupting independent Swahili monsoon commerce.",
+              "text": "Tumbe preserves an early phase of settlement and ironworking on Pemba. Nearby Chwaka developed later. Four successive mosques at Chwaka document changes in building and worship across several centuries. The surrounding earthen houses offer a view of the town beyond the later stone ruins.",
               "sources": [
-                "https://doi.org/10.1080/0067270x.2020.1841978",
-                "https://doi.org/10.1017/s0959774325100292",
-                "https://doi.org/10.4995/fortmed2024.2024.17944"
+                "https://doi.org/10.1007/s12520-023-01768-7",
+                "https://doi.org/10.1177/14696053231151667"
+              ]
+            },
+            {
+              "text": "At Unguja Ukuu, survey and trenches put settlement around the bay by the seventh century. Locally made pottery appears alongside imported ceramics. The imported vessels tie particular excavated deposits to maritime trade across the Indian Ocean.",
+              "sources": [
+                "https://doi.org/10.15184/aqy.2017.141",
+                "https://doi.org/10.1080/0067270X.2026.2754621"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Kilwa’s harbor, mosque and palace",
+          "paragraphs": [
+            {
+              "text": "Radiocarbon modelling at Kilwa puts the first securely dated pits in the ninth century. The excavated sequence places the first coins and early coral buildings around the late tenth century. UNESCO describes the earliest Great Mosque as eleventh century, with substantial later additions.",
+              "sources": [
+                "https://doi.org/10.1007/s10437-022-09476-8",
+                "https://whc.unesco.org/en/list/144/"
+              ]
+            },
+            {
+              "text": "The early fourteenth-century palace at Husuni Kubwa occupied a separate stretch of coast. Surveyors also recorded platforms and causeways on the intertidal reef. Their positions suggest several possible uses, including marking approaches and aiding movement on the reef as tides changed.",
+              "sources": [
+                "https://www.sdhtanzania.org/omeka/items/show/37",
+                "https://doi.org/10.1111/j.1095-9270.2007.00167.x",
+                "https://whc.unesco.org/document/224851#page=14"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Households at Songo Mnara and changes at Kilwa",
+          "paragraphs": [
+            {
+              "text": "Songo Mnara’s stone houses and mosques frame open areas. Geophysics and excavation also found traces of earthen buildings, which make the surviving ruins an incomplete picture of the settlement. Other work asks how the households of enslaved people might be recognized in the archaeological record.",
+              "sources": [
+                "https://doi.org/10.1080/15564894.2021.1988007",
+                "https://doi.org/10.1002/arp.1487",
+                "https://doi.org/10.1080/0067270x.2020.1841978"
+              ]
+            },
+            {
+              "text": "A Portuguese force took Kilwa in 1505 and built a fort. The fort belongs to a much later phase than the first stone buildings. Today, Tanzanian conservators and international partners document the buildings and work to protect them from coastal erosion.",
+              "sources": [
+                "https://doi.org/10.4995/fortmed2024.2024.17944",
+                "https://www.metmuseum.org/perspectives/kilwa-kisiwani-songo-mnara"
               ]
             }
           ]
@@ -892,59 +942,79 @@
       ],
       "sources": [
         {
-          "title": "Pollard et al. (2025) · Climate Change, Coastal Heritage Digitization, and Local Community Engagement at the Ruins of Kilwa Kisiwani World Heritage Site, Tanzania (Journal of Field Archaeology)",
-          "url": "https://doi.org/10.1080/00934690.2024.2439219"
+          "title": "Horton and colleagues, radiocarbon chronology from Kilwa excavations",
+          "url": "https://doi.org/10.1007/s10437-022-09476-8"
         },
         {
-          "title": "Pawlowicz et al. (2021) · Exploring Swahili urbanism through survey of Songo Mnara Island, Tanzania (The Journal of Island and Coastal Archaeology)",
-          "url": "https://doi.org/10.1080/15564894.2021.1988007"
-        },
-        {
-          "title": "Campos (2024) · Kilwa, the first European overseas’ fortification built in the East (International Conference on Fortifications of the Mediterranean Coast (FORTMED))",
-          "url": "https://doi.org/10.4995/fortmed2024.2024.17944"
-        },
-        {
-          "title": "Fitton et al. (2017) · Understanding the layout of early coastal settlement at Unguja Ukuu, Zanzibar (Antiquity)",
-          "url": "https://doi.org/10.15184/aqy.2017.141"
-        },
-        {
-          "title": "Wynne‐Jones et al. (2020) · Urban Chronology at a Human Scale on the Coast of East Africa in the 1st Millennium a.d. (Journal of Field Archaeology)",
-          "url": "https://doi.org/10.1080/00934690.2020.1854549"
-        },
-        {
-          "title": "Crowther et al. (2016) · Ancient crops provide first archaeological signature of the westward Austronesian expansion (Proceedings of the National Academy of Sciences)",
-          "url": "https://doi.org/10.1073/pnas.1522714113"
-        },
-        {
-          "title": "LaViolette et al. (2023) · Assembling Islamic practice in a Swahili urban landscape, 11th–16th centuries (Journal of Social Archaeology)",
-          "url": "https://doi.org/10.1177/14696053231151667"
-        },
-        {
-          "title": "Bita et al. (2023) · An Outport for Gedi?—Archaeological Survey in Mida Creek, Kenya (Heritage)",
-          "url": "https://doi.org/10.3390/heritage6120386"
-        },
-        {
-          "title": "Alders (2026) · Townlands of the Swahili Coast: A Framework for Compact, High-Density Tropical Urbanism on Eastern Africa’s Indian Ocean Rim (Journal of Archaeological Research)",
-          "url": "https://doi.org/10.1007/s10814-025-09218-9"
-        },
-        {
-          "title": "Rødland et al. (2020) · No such thing as invisible people: toward an archaeology of slavery at the fifteenth-century Swahili site of Songo Mnara (Azania Archaeological Research in Africa)",
-          "url": "https://doi.org/10.1080/0067270x.2020.1841978"
-        },
-        {
-          "title": "Rødland (2025) · Traces of Clay: Exploring Slave and Migrant Identities in Medieval Swahili Zanzibar (Cambridge Archaeological Journal)",
-          "url": "https://doi.org/10.1017/s0959774325100292"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Ruins of Kilwa Kisiwani and Ruins of Songo Mnara (144)",
+          "title": "UNESCO, Kilwa Kisiwani and Songo Mnara",
           "url": "https://whc.unesco.org/en/list/144/"
         },
         {
-          "title": "Zamani Project (UCT) — Kilwa Kisiwani & Swahili Monuments GIS/3D survey",
-          "url": "https://www.zamaniproject.org/site-tanzania-kilwa-kisiwani.html"
+          "title": "Tanzanian conservation report, detailed plan of Kilwa Kisiwani",
+          "url": "https://whc.unesco.org/document/224851#page=14"
         },
         {
-          "title": "The Metropolitan Museum of Art — Historic Towns of Kilwa Kisiwani and Songo Mnara",
+          "title": "Swahili Digital Heritage Tanzania, Husuni Kubwa survey and location",
+          "url": "https://www.sdhtanzania.org/omeka/items/show/37"
+        },
+        {
+          "title": "Pollard, survey of reef causeways and platforms",
+          "url": "https://doi.org/10.1111/j.1095-9270.2007.00167.x"
+        },
+        {
+          "title": "Pawlowicz and colleagues, Songo Mnara Island survey",
+          "url": "https://doi.org/10.1080/15564894.2021.1988007"
+        },
+        {
+          "title": "Fleisher and colleagues, Songo Mnara geophysical survey and excavations",
+          "url": "https://doi.org/10.1002/arp.1487"
+        },
+        {
+          "title": "Songo Mnara excavation plan, Figure 1",
+          "url": "https://repository.rice.edu/bitstreams/1cb68158-2490-4231-bd2b-e9e97f18001e/download#page=4"
+        },
+        {
+          "title": "Fitton and Wynne-Jones, survey and excavation at Unguja Ukuu",
+          "url": "https://doi.org/10.15184/aqy.2017.141"
+        },
+        {
+          "title": "Priestman and colleagues, Unguja Ukuu trade ceramics",
+          "url": "https://doi.org/10.1080/0067270X.2026.2754621"
+        },
+        {
+          "title": "Archaeometallurgical survey and dated sites on Pemba",
+          "url": "https://doi.org/10.1007/s12520-023-01768-7"
+        },
+        {
+          "title": "LaViolette and colleagues, Chwaka mosque excavations",
+          "url": "https://doi.org/10.1177/14696053231151667"
+        },
+        {
+          "title": "UNESCO, the historic town and archaeological site of Gedi",
+          "url": "https://whc.unesco.org/en/list/1720/"
+        },
+        {
+          "title": "Bita and Forsythe, Mida Creek archaeological survey",
+          "url": "https://doi.org/10.3390/heritage6120386"
+        },
+        {
+          "title": "Priestman, ceramic evidence and location of Shanga",
+          "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/Gulf-Priestman2013.pdf#page=237"
+        },
+        {
+          "title": "Alders, archaeological review of Swahili townlands",
+          "url": "https://doi.org/10.1007/s10814-025-09218-9"
+        },
+        {
+          "title": "Rødland and colleagues, archaeological approaches to slavery at Songo Mnara",
+          "url": "https://doi.org/10.1080/0067270x.2020.1841978"
+        },
+        {
+          "title": "Campos, architectural study of the Portuguese fort at Kilwa",
+          "url": "https://doi.org/10.4995/fortmed2024.2024.17944"
+        },
+        {
+          "title": "Metropolitan Museum of Art and Tanzanian partners, conserving Kilwa and Songo Mnara",
           "url": "https://www.metmuseum.org/perspectives/kilwa-kisiwani-songo-mnara"
         }
       ],
@@ -955,15 +1025,21 @@
       ],
       "referenceMaps": [
         {
-          "title": "Official Site Dossier & Maps · Kilwa Kisiwani and the Swahili Coral-Stone Towns",
-          "url": "https://whc.unesco.org/en/list/144/",
-          "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Kilwa Kisiwani and the Swahili Coral-Stone Towns."
+          "title": "Kilwa Kisiwani monument plan",
+          "url": "https://whc.unesco.org/document/224851#page=14",
+          "description": "Locate the Great Mosque, the fort and the separate Husuni Kubwa complex on the Tanzanian conservation survey."
+        },
+        {
+          "title": "Songo Mnara excavation plan",
+          "url": "https://repository.rice.edu/bitstreams/1cb68158-2490-4231-bd2b-e9e97f18001e/download#page=4",
+          "description": "See the houses, open areas and excavated locations within the town."
+        },
+        {
+          "title": "Mida Creek survey",
+          "url": "https://doi.org/10.3390/heritage6120386",
+          "description": "Find the surveyed creek margins and archaeological sites in Figure 2, reproduced on this page."
         }
-      ],
-      "sectionAliases": {
-        "reading-2": "reading-0",
-        "reading-3": "area-map"
-      }
+      ]
     },
     {
       "id": "world-kerma-meroe",

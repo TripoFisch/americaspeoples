@@ -530,7 +530,7 @@
       "sha256": "e69bf1dfdda183c3c7eb74629ae7ab35388cbc478e179883f9b0e285a557016c",
       "title": "Porites coral arches of the Great Mosque of Kilwa Kisiwani, Tanzania",
       "alt": "Arched domed coral-stone bays overlooking coastal palm ruins at Kilwa Kisiwani.",
-      "caption": "Dressed submarine Porites coral and lime mortar vaulted the Swahili Coast's monumental 14th-century congregational mosque.",
+      "caption": "The surviving vaulted bays show one phase of the Great Mosque. A smaller early mosque was extended over several centuries.",
       "credit": "Halidtz",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Mosque_Kilwa_Kisiwani.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Great_Mosque_Kilwa_Kisiwani.jpg/1280px-Great_Mosque_Kilwa_Kisiwani.jpg",
@@ -3883,6 +3883,42 @@
       "credit": "Jane Humphris and Thomas Scheibner",
       "sourceUrl": "https://link.springer.com/article/10.1007/s10437-017-9267-x#Fig1",
       "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs10437-017-9267-x/MediaObjects/10437_2017_9267_Fig1_HTML.gif",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "songo-mnara-interior",
+      "guideIds": [
+        "world-kilwa-kisiwani"
+      ],
+      "file": "songo-mnara-interior.jpg",
+      "width": 810,
+      "height": 1440,
+      "sha256": "48c059a28dc23b624a31f44f9b59a9bc11db3ecfb24470cc324ff4ab5578ff69",
+      "title": "Inside the ruins of Songo Mnara",
+      "alt": "Coral-stone walls and doorways at the archaeological site of Songo Mnara.",
+      "caption": "Doorways and walls in the coral-stone ruins. Archaeologists also found traces of earthen buildings in the settlement. Photograph resized.",
+      "credit": "Plouf250 / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_the_ruins_of_Songo_Mnara.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Inside_the_ruins_of_Songo_Mnara.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "mida-creek-survey",
+      "guideIds": [
+        "world-kilwa-kisiwani"
+      ],
+      "file": "mida-creek-survey.png",
+      "width": 3714,
+      "height": 3046,
+      "sha256": "d7316959661c7eb4e716d860c5b5742ddd99430f2acdff79570b06c44fa59682",
+      "title": "Field survey of Gedi and Mida Creek",
+      "alt": "Original archaeological publication map of the creek, shoreline and surveyed locations around Gedi.",
+      "caption": "Figure 2 from Bita and Forsythe’s Mida Creek survey. Several areas produced archaeological finds. The survey considers how each might have served Gedi.",
+      "credit": "Caesar Bita and Wes Forsythe",
+      "sourceUrl": "https://doi.org/10.3390/heritage6120386",
+      "imageUrl": "https://mdpi-res.com/heritage/heritage-06-00386/article_deploy/html/images/heritage-06-00386-g002.png",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }

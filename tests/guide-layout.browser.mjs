@@ -720,6 +720,11 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-kilwa-kisiwani.html");
+  assert.equal(await page.locator("#area-map svg a").count(),9);
+  await page.locator("#area-map svg a").nth(8).click();
+  await page.waitForURL(/#find-songo-mnara$/);
+  assert.match(await page.locator(".guide-map-popup:not([hidden])").textContent(),/earthen buildings/);
   await page.goto(url + "sites/world-kerma-meroe.html");
   const kushPlaces = page.locator("#area-map svg a");
   assert.equal(await kushPlaces.count(),12);
