@@ -345,6 +345,52 @@ const openings: Partial<Record<string,Opening>> = {
       {label:'Earlier Lapita settlements',href:'world-west-polynesia-tonga-fiji-samoa.html#area-map'},
     ],
   },
+  'rapa-nui': {
+    title:'From Anakena beach to Rano Kau and Haŋa Roa',
+    terrainAlt:'Island relief map of Rapa Nui showing Anakena on the north coast, Rano Raraku and Ahu Tongariki in the east, and Haŋa Roa and Rano Kau in the southwest',
+    caption:'Start at Anakena for the early settlement evidence, then follow the quarry and coastal platform or jump to the ceremonial village and the 1888 document.',
+    labels:[{name:'TEREVAKA',coordinates:[-109.366,-27.095]},{name:'POIKE',coordinates:[-109.245,-27.087]}],
+    groups:[
+      {heading:'Settlement, quarry and platforms',tone:'green',places:[
+        {id:'anakena',name:'Anakena · Ahu Nau Nau',coordinates:[-109.32,-27.07],section:0,row:null},
+        {id:'raraku',name:'Rano Raraku · moai quarry and garden soils',coordinates:[-109.29,-27.12],section:1,row:null,offset:[-12,-8]},
+        {id:'tongariki',name:'Ahu Tongariki · restored coastal platform',coordinates:[-109.277,-27.125],section:2,row:null,offset:[13,8]},
+      ]},
+      {heading:'Ceremony and sovereignty',tone:'blue',places:[
+        {id:'orongo',name:'Ōroŋo · ceremonial village at Rano Kau',coordinates:[-109.44,-27.19],section:3,row:null,offset:[-5,-8]},
+        {id:'hangaroa',name:'Haŋa Roa · the 1888 agreement',coordinates:[-109.43,-27.15],section:4,row:null,offset:[-8,-8]},
+      ]},
+    ],
+    links:[
+      {label:'Read the 1888 proclamation',href:'https://www.memoriachilena.gob.cl/602/w3-article-70701.html'},
+      {label:'See the Ōroŋo field study',href:'https://pacificarchaeology.org/index.php/journal/article/view/198'},
+      {label:'Maʻu Henua and Rapa Nui National Park',href:'https://www.rapanuinationalpark.com/en/'},
+    ],
+  },
+  'palau': {
+    title:'From Babeldaob’s terraces to Ulong and the Rock Islands',
+    terrainAlt:'Relief map of Babeldaob, the Koror islands, Ulong and the Rock Islands Southern Lagoon',
+    caption:'Babeldaob’s volcanic hills rise north of the limestone islands. Numbered markers link to the places in the guide. Ulong has two markers because the early garden evidence and the 1783 wreck account refer to the same island.',
+    labels:[{name:'BABELDAOB',coordinates:[134.49,7.51]},{name:'ROCK ISLANDS',coordinates:[134.22,7.22]},{name:'KOROR',coordinates:[134.43,7.37]}],
+    groups:[
+      {heading:'Early occupation and land use',tone:'green',places:[
+        {id:'ulong',name:'Ulong · plants and early pottery',coordinates:[134.3,7.28],section:1,row:null,offset:[-13,-11]},
+        {id:'orrak',name:'Chelechol ra Orrak · cemetery around 3,000 years ago',coordinates:[134.564667,7.350306],section:0,row:null,offset:[19,-13]},
+        {id:'babeldaob',name:'Babeldaob · terraces and hilltops',coordinates:[134.6,7.53],section:2,row:null,offset:[4,-4]},
+      ]},
+      {heading:'Villages, quarries and the reef encounter',tone:'blue',places:[
+        {id:'rock-islands',name:'Southern Lagoon · stone villages',coordinates:[134.3,7.2],section:3,row:null},
+        {id:'omis',name:'Koror · Omis Cave',coordinates:[134.5,7.36],section:4,row:null,offset:[-14,9]},
+        {id:'metuker',name:'Ngerusar · Metuker quarry',coordinates:[134.53,7.36],section:4,row:null,offset:[8,-15]},
+        {id:'antelope',name:'Ulong · Antelope wreck and refuge, 1783',coordinates:[134.3,7.28],section:5,row:null,offset:[15,11]},
+      ]},
+    ],
+    links:[
+      {label:'Babeldaob earthwork maps and profiles',href:'https://press-files.anu.edu.au/downloads/press/n9214/html/ch07.xhtml'},
+      {label:'Rock Islands village maps and inventory',href:'https://whc.unesco.org/uploads/nominations/1386.pdf'},
+      {label:'Where Palauan stone travelled',href:'yap-rai.html'},
+    ],
+  },
   'pacific-complexes': {
     mapId:'pacific-complexes-area',
     title:'Four monumental landscapes across the Pacific',

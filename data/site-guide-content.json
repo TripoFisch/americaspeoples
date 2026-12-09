@@ -8833,27 +8833,33 @@
     {
       "id": "palau",
       "title": "Palau: inhabited islands, earthworks and connected shores",
-      "intro": "Palau’s history is larger than its role in Yapese stone money. Follow early occupation, working landscapes, villages, maritime relationships and a major eighteenth-century encounter.",
+      "intro": "Pottery and burials trace settlement to about 3,000 years ago. Later communities cut terraces into Babeldaob’s volcanic hills, built stone villages in the lagoon and worked limestone that travelled to Yap. Start with the map and follow the places from Ulong to the northern quarries.",
       "sections": [
         {
-          "heading": "Early evidence across different island settings",
+          "heading": "Early pottery and burials",
           "paragraphs": [
             {
-              "text": "Ulong’s pottery sequence and the Chelechol ra Orrak cemetery place people in Palau around three thousand years ago. They preserve different activities: occupation and material production at one place, burial at another. Earlier environmental signals have also been proposed as evidence of arrival, but their relationship to human activity has been debated. Neither a rounded age nor a group of early sites identifies the exact canoe, homeland community or landing place of the first settlers. Palau belongs in the broad history of Austronesian-speaking maritime societies while retaining a distinct archaeological sequence.",
+              "text": "Pottery on Ulong and burials at Chelechol ra Orrak place people in Palau about 3,000 years ago. New radiocarbon measurements and a model of when the burials took place strengthen the early cemetery chronology. Some environmental records have been read as signs of earlier activity. Whether those signs record people remains debated.",
               "sources": [
                 "https://researchportalplus.anu.edu.au/en/publications/a-3000-year-culture-sequence-from-palau-western-micronesia/",
                 "https://doi.org/10.15184/aqy.2017.229",
                 "https://press-files.anu.edu.au/downloads/press/n2320/html/ch13.xhtml"
+              ]
+            },
+            {
+              "text": "A 2026 study reported genomes from 21 ancient individuals at four sites. Its models infer that the East Asian-related and Papuan-related ancestry present in these individuals had begun to mix before Palau was settled. The location of that earlier mixing remains uncertain.",
+              "sources": [
+                "https://doi.org/10.1016/j.cell.2026.02.011"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Food and changing landscapes on Ulong",
+          "heading": "Plants and changing land use on Ulong",
           "paragraphs": [
             {
-              "text": "Sediment evidence expands the story beyond durable artifacts. Starch grains, charcoal and changing chemistry in a Ulong sequence indicate cultivated plants, clearance and later changes in land use. Farley and colleagues divide this record into phases rather than assuming constant occupation. Their interpretation of more established habitation also differs from chronologies inferred from some settlement remains. The contrast is productive: a ponded catchment records activity across surrounding ground, while an excavation samples a particular place. Agreement supports an interpretation, but disagreement should remain visible instead of being averaged into a fictitious single date.",
+              "text": "A sediment core from Ulong preserves starch from plants including banana and yam, along with charcoal and changes in sediment chemistry. Farley and colleagues distinguish three periods of land use. The earliest starch, about 3,000–2,000 years ago, records plants people used or grew. Activity across the catchment can register in pond sediment before buildings or occupation layers appear in a given excavation.",
               "sources": [
                 "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/89642e97-7e77-49f9-a2bf-7311f24e163f/content"
               ]
@@ -8862,22 +8868,23 @@
           "rows": []
         },
         {
-          "heading": "Babeldaob: earth moved at a monumental scale",
+          "heading": "Earthworks on Babeldaob",
           "paragraphs": [
             {
-              "text": "Palau’s large volcanic island holds extensive terraces, ditches and modified hilltops. Liston’s synthesis places major earthwork construction and occupation around 2400–1100 cal BP. These were lived and worked landscapes, with possible cultivated areas, burials, movement routes and ceremonial functions. Ditches and commanding positions invite defensive interpretations, but a fortification claim requires more than an impressive shape. The reviewed discussion notes limited direct evidence of weapons or traumatic injury for this phase. The regional marker therefore represents an earthwork landscape rather than naming every crown a fortress or assigning all terraces one building year.",
+              "text": "Jolie Liston places the main earthwork era about 2,400–1,100 calibrated years ago. The modified hilltops, terraces and ditches include residential, cultivation, burial and ceremonial spaces. Liston argues that some earthworks also helped control access. Direct evidence for fighting during this period is scarce.",
               "sources": [
-                "https://researchonline.jcu.edu.au/72787/1/ClarkandLitster2022TA54.pdf"
+                "https://researchonline.jcu.edu.au/72787/1/ClarkandLitster2022TA54.pdf",
+                "https://press-files.anu.edu.au/downloads/press/n9214/html/ch07.xhtml"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Stonework villages and movement within Palau",
+          "heading": "Stone villages in the Rock Islands",
           "paragraphs": [
             {
-              "text": "The existing Rock Islands village record covers a later settlement history, including eventual movement toward larger islands. Stone platforms, walls, paths and middens reveal communities organizing shorelines and food-producing environments. The official World Heritage dossier connects relocation with changing subsistence, population pressure and climatic conditions; these are explanations to test locally, not a single rule for every village. An abandoned structure does not mean its people vanished. Oral histories, names and continuing connections can follow communities beyond the last occupation layer of a particular island settlement.",
+              "text": "Stone platforms, paths, walls and shell middens in the Southern Lagoon mark former villages. Communities later moved to larger islands. The World Heritage dossier connects these moves with changing resources, population and climate. Oral histories and place names trace relationships that continued after people left particular settlements.",
               "sources": [
                 "https://whc.unesco.org/uploads/nominations/1386.pdf"
               ]
@@ -8886,10 +8893,10 @@
           "rows": []
         },
         {
-          "heading": "Why quarries belong in Palauan history",
+          "heading": "Palauan quarries and Yapese rai",
           "paragraphs": [
             {
-              "text": "Yapese stone-money expeditions depended on Palauan rights and relationships. Coastal Chelechol ra Orrak and inland Uet el Daob ma Uet el Beluu show contrasting working environments; Omis and Metuker add excavated evidence of engineering, food and tools. The surviving quarries were not all used at the same moment, and older burial or camping layers must remain separate. Exchange might involve beads, food, labor and alliances as well as finished disks. Palau was consequently an active setting for negotiation and innovation, rather than a geological footnote to a story located only on Yap.",
+              "text": "Yapese visitors worked limestone in Palau with the cooperation of Palauan communities. At Omis Cave, later quarrying disturbed older camp deposits. Dates from Metuker point to work after 1650, probably in the early to mid-1700s. The date of work at inland Uet el Daob ma Uet el Beluu remains open.",
               "sources": [
                 "https://whc.unesco.org/en/tentativelists/1932/",
                 "https://doi.org/10.1007/BF03376723",
@@ -8900,22 +8907,23 @@
           "rows": []
         },
         {
-          "heading": "1783: a wreck becomes a consequential encounter",
+          "heading": "The Antelope wreck in 1783",
           "paragraphs": [
             {
-              "text": "Antelope struck the reef near Ulong on 9 August 1783. The survivors’ camp and construction of a replacement vessel created a prolonged encounter with Palauan leaders and communities. The museum account records a return to Macau and the onward travel of a chief’s son to Britain. This episode joined local relationships to a much wider imperial and commercial world, but it did not begin Palauan ocean travel or erase earlier encounters. Keep the wreck’s 1783 date separate from the 1808 commemorative print used in the museum catalogue and from any precise archaeological identification of the wreck itself.",
+              "text": "The East India Company ship Antelope struck a reef near Ulong on 9 August 1783. The crew built a replacement vessel and resumed their journey through Macau. Lee Boo, a son of the Palauan leader Abba Thulle, travelled with them to Britain. George Keate’s 1788 account draws on the crew’s journals. The museum engraving appeared in 1808.",
               "sources": [
-                "https://www.rmg.co.uk/collections/objects/rmgc-object-155461"
+                "https://www.rmg.co.uk/collections/objects/rmgc-object-155461",
+                "https://natlib.govt.nz/records/21209046"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Connections without a single island empire",
+          "heading": "Palauan pottery beyond the archipelago",
           "paragraphs": [
             {
-              "text": "Pottery attributed to Palau reached Ngulu and Lamotrek. These finds show material movement beyond the archipelago, but they do not reveal every intermediary or prove that one Palauan boat sailed the whole distance. The historical rai trade is more specific because several accounts identify workers, ships and destinations. Comparing the evidence teaches a useful discipline: a provenance study, a dated midden, a ship journal and an oral history answer different questions. Connected islands need not share one government, one language, one currency or one chronology.",
+              "text": "Pottery attributed to Palau reached Ngulu and Lamotrek. The finds show where objects ended up and where the clay or pots likely came from. They leave open who carried the pottery along each part of the journey. Later records of rai quarrying and transport name some of the workers and vessels involved.",
               "sources": [
                 "https://micronesica.org/sites/default/files/supp02-18ed.pdf",
                 "https://micronesica.org/sites/default/files/20_fitzpatrick_227-242.pdf"
@@ -8981,6 +8989,18 @@
         {
           "url": "https://en.wikipedia.org/wiki/Rock_Islands",
           "title": "Wikipedia: Rock Islands — regional geography"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.cell.2026.02.011",
+          "title": "Liu and colleagues, ancient genomes and ancestry in Palau"
+        },
+        {
+          "url": "https://press-files.anu.edu.au/downloads/press/n9214/html/ch07.xhtml",
+          "title": "Jolie Liston, earthwork survey and functional interpretations"
+        },
+        {
+          "url": "https://natlib.govt.nz/records/21209046",
+          "title": "George Keate’s 1788 account of the Antelope, National Library of New Zealand"
         }
       ]
     },
@@ -14692,15 +14712,27 @@
     {
       "id": "rapa-nui",
       "title": "Rapa Nui from Anakena to Haŋa Roa",
-      "intro": "Follow coastal platforms, quarry gardens and ceremonial sites into the period of colonial agreements and restrictions on Rapanui people.",
+      "intro": "At Anakena, dated charcoal and rat bone help piece together when people settled the island and built Ahu Nau Nau. From there the map takes you to the moai quarry, the rebuilt platform at Tongariki, the ceremonial village on Rano Kau and the 1888 proclamation preserved in two languages.",
       "sections": [
         {
-          "heading": "Coastal places and stone work",
+          "heading": "Anakena and the first courtyard at Ahu Nau Nau",
           "paragraphs": [
             {
-              "text": "Rapa Nui’s monuments occupy a landscape of beaches, gardens, water sources and stone working. At Anakena, careful redating distinguishes signs of early activity in the dunes from separate construction phases of Ahu Nau Nau. At Rano Raraku, the soft volcanic material that gave form to statues also produced unusually fertile soils when worked. Plant remains suggest that people cultivated the inner slopes alongside quarrying. The dates from one patch of quarry soil describe its use, with other parts of the island following their own histories.",
+              "text": "Excavated dune deposits at Anakena support settlement around 1200 CE. A charcoal sample from in front of Ahu Nau Nau’s first platform wall dates courtyard activity to 1228–1407 CE. Later walls, pavements and deposits show that people rebuilt and used the same place for generations.",
               "sources": [
                 "https://www.diva-portal.org/smash/get/diva2%3A374513/fulltext01.pdf",
+                "https://faculty.washington.edu/plape/pacificarchaut12/Hunt%202007.pdf"
+              ]
+            }
+          ],
+          "rows": []
+        },
+        {
+          "heading": "Rano Raraku · a quarry with cultivated soil",
+          "paragraphs": [
+            {
+              "text": "Unfinished moai trace the stages of carving in the crater’s volcanic tuff. Excavations on the inner slope also found traces of sweet potato and taro. Sherwood and colleagues argue that fine material from cutting stone contributed to unusually fertile soil. Their date model places the sampled Zone I deposits in 1455–1605 CE.",
+              "sources": [
                 "https://www.sciencedirect.com/science/article/pii/S0305440319300809"
               ]
             }
@@ -14708,81 +14740,89 @@
           "rows": []
         },
         {
-          "heading": "Ceremony and political change",
+          "heading": "Ahu Tongariki · the platform and its restoration",
           "paragraphs": [
             {
-              "text": "On the rim of Rano Kau, ‘Orongo’s stone buildings and rock carvings mark a later concentration of ceremonial activity. The nineteenth century brought foreign slave raiding and new demands over land and sovereignty. A bilingual document records the agreement negotiated by Rapanui leaders and Chilean representatives in 1888. That document’s versions require careful reading alongside later acts of confinement, including the islanders’ experience in Haŋa Roa already represented on the atlas.",
+              "text": "Fifteen moai stand on the restored platform at Tongariki. A tsunami from the 1960 Valdivia earthquake scattered blocks and statues across the coastal site. The University of Chile’s reconstruction project used excavations, surveys and older records to reassemble the platform in the 1990s. Later conservation focused on the weathering of the statues.",
               "sources": [
-                "https://pacificarchaeology.org/index.php/journal/article/view/198",
-                "https://www.memoriachilena.gob.cl/602/w3-article-70701.html"
+                "https://www.revistatrabajo.uchile.cl/index.php/RA/article/view/30610",
+                "https://www.cncr.gob.cl/publicaciones/ahu-tongariki-trabajos-de-conservacion-de-sus-15-moai"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Cultivation at different scales",
+          "heading": "Ōroŋo · ceremonial buildings above Rano Kau",
           "paragraphs": [
             {
-              "text": "Date-bearing charcoal and rat bones can bracket stages of platform use at Anakena. They cannot establish the date of every stone or of first landfall. At Rano Raraku the evidence concerns both deposited soil and the plants found in it. Comparing the two sites makes it possible to ask how the use of beach settlements, ceremonial platforms and inland slopes changed over generations.",
+              "text": "Stone houses and carvings occupy the rim of Rano Kau. Archaeologists date activity in front of the houses to the early 1600s. They propose that the houses were built around 1800, when use of the site intensified. The dates of the activities and the buildings describe separate phases of the birdman ceremonial centre.",
               "sources": [
-                "https://www.diva-portal.org/smash/get/diva2%3A374513/fulltext01.pdf",
-                "https://www.sciencedirect.com/science/article/pii/S0305440319300809"
+                "https://pacificarchaeology.org/index.php/journal/article/view/198"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "What survived in the archives",
+          "heading": "Haŋa Roa · an agreement read in two languages",
           "paragraphs": [
             {
-              "text": "The bilingual proclamation at the end of this sequence survives in an archive assembled under later governments. Its precise date marks the record of an agreement. The parties’ understandings, and the consequences of later administration for islanders confined around Haŋa Roa, require separate evidence. The local archaeology supplies an independent history of social and economic change before those external records.",
+              "text": "Atamu Tekena and other Rapanui leaders negotiated with Chilean naval officer Policarpo Toro in 1888. The surviving proclamation reproduced here is Toro’s acceptance. The National Library identifies Spanish in one column and a mixture of Tahitian and older Rapanui in the other. The Spanish states that sovereignty was ceded. Rapanui readings describe a relationship of protection with continuing local authority.",
               "sources": [
-                "https://www.memoriachilena.gob.cl/602/w3-article-70701.html"
+                "https://www.memoriachilena.gob.cl/602/w3-article-70701.html",
+                "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2020/12/Cap200720DDHH20de20lso20pueblos20indigenas.pdf#page=11"
+              ]
+            },
+            {
+              "text": "Under later leasing and sheep ranching, Rapanui people were confined around Haŋa Roa and excluded from much of their island. The Indigenous community Maʻu Henua now administers Rapa Nui National Park.",
+              "sources": [
+                "https://www.cultura.gob.cl/redcultura/wp-content/uploads/sites/69/2023/06/plan-municipal-de-cultura-rapa-nui.pdf#page=11",
+                "https://www.rapanuinationalpark.com/en/"
               ]
             }
           ],
           "rows": []
         },
         {
-          "heading": "Dated places and evidence",
+          "heading": "What the dates refer to",
           "paragraphs": [],
           "rows": [
             {
               "name": "Anakena and Ahu Nau Nau",
-              "dates": "1,228–1,407 CE",
-              "architecture": "Charcoal from a feature in front of the primary platform wall constrains the age of the first courtyard phase. The excavation identified multiple subsequent phases.",
-              "limits": "Calibrated two-sigma interval for a sample associated with the primary courtyard phase, separate from island arrival and construction dates of other features.",
+              "dates": "1228–1407 CE",
+              "architecture": "A charcoal sample from in front of the first platform wall dates activity in its courtyard.",
+              "limits": "The sample provides a range for courtyard use. Other deposits at Anakena concern earlier settlement.",
               "sources": [
                 "https://www.diva-portal.org/smash/get/diva2%3A374513/fulltext01.pdf"
               ]
             },
             {
               "name": "Rano Raraku",
-              "dates": "1,455–1,605 CE",
-              "architecture": "Among deposits on the inner quarry slopes are traces of cultivated plants, including sweet potato and taro. The archaeological team relates the quarry soil’s fertility in part to weathered stone debris.",
-              "limits": "Modelled age range for Zone I’s deposits, which date part of a longer cultivation history.",
+              "dates": "1455–1605 CE",
+              "architecture": "The published model dates part of the soil sequence on the inner quarry slope. Traces of sweet potato and taro occur in the excavated deposits.",
+              "limits": "These dates describe one excavated zone in a wider quarry and cultivation landscape.",
               "sources": [
                 "https://www.sciencedirect.com/science/article/pii/S0305440319300809"
               ]
             },
             {
-              "name": "‘Orongo",
-              "dates": "1,600–1,650 CE",
-              "architecture": "Samples support early seventeenth-century ceremonial activity by the village’s stone houses.",
-              "limits": "Broad early-seventeenth-century archaeological bracket.",
+              "name": "Ōroŋo",
+              "dates": "Early 1600s and around 1800 CE",
+              "architecture": "Researchers date early ceremonial activity to the 1600s and suggest that the stone houses were built during a more intensive phase around 1800.",
+              "limits": "The earliest dated activity took place in front of the later houses.",
               "sources": [
                 "https://pacificarchaeology.org/index.php/journal/article/view/198"
               ]
             },
             {
               "name": "Haŋa Roa, Rapa Nui",
-              "dates": "1,888 CE",
-              "architecture": "Atamu Tekena and other Rapanui leaders negotiated with Policarpo Toro. The preserved proclamation documents the parties’ agreement in versions that carry materially different language.",
-              "limits": "Documented date of the proclamation.",
+              "dates": "9 September 1888",
+              "architecture": "The surviving proclamation is signed by Policarpo Toro and has Spanish and Tahitian–Rapanui text.",
+              "limits": "The documents and their translations differ in how they describe the transfer of authority.",
               "sources": [
-                "https://www.memoriachilena.gob.cl/602/w3-article-70701.html"
+                "https://www.memoriachilena.gob.cl/602/w3-article-70701.html",
+                "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2020/12/Cap200720DDHH20de20lso20pueblos20indigenas.pdf#page=11"
               ]
             }
           ]
@@ -14804,6 +14844,30 @@
         {
           "url": "https://www.memoriachilena.gob.cl/602/w3-article-70701.html",
           "title": "Atamu Tekena, Rapanui chiefs and Policarpo Toro — Acta de proclamación: septiembre 9 del 1888"
+        },
+        {
+          "url": "https://faculty.washington.edu/plape/pacificarchaut12/Hunt%202007.pdf",
+          "title": "Hunt, Anakena radiocarbon dates and the first settlement of Rapa Nui"
+        },
+        {
+          "url": "https://www.revistatrabajo.uchile.cl/index.php/RA/article/view/30610",
+          "title": "University of Chile, excavation and reconstruction at Ahu Tongariki"
+        },
+        {
+          "url": "https://www.cncr.gob.cl/publicaciones/ahu-tongariki-trabajos-de-conservacion-de-sus-15-moai",
+          "title": "National Center for Conservation and Restoration, conservation at Ahu Tongariki"
+        },
+        {
+          "url": "https://www.cultura.gob.cl/redcultura/wp-content/uploads/sites/69/2023/06/plan-municipal-de-cultura-rapa-nui.pdf#page=11",
+          "title": "Municipality of Rapa Nui, local history and the confinement of islanders"
+        },
+        {
+          "url": "https://derechoshumanos.udp.cl/cms/wp-content/uploads/2020/12/Cap200720DDHH20de20lso20pueblos20indigenas.pdf#page=11",
+          "title": "Universidad Diego Portales, historical readings of the 1888 agreement and land rights"
+        },
+        {
+          "url": "https://www.rapanuinationalpark.com/en/",
+          "title": "Maʻu Henua, the Rapanui community’s national park"
         }
       ]
     },

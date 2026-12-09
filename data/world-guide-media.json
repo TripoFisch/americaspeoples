@@ -3592,6 +3592,25 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Waitangi%2C_Chatham_Islands.jpg",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "pleistocene-australia-mungo-lunette",
+      "guideIds": [
+        "world-pleistocene-australia"
+      ],
+      "file": "mungo-lunette.jpg",
+      "width": 2400,
+      "height": 1600,
+      "sha256": "7d8cd4292b8f7b4391cd8a3f60f03a71f0f718ea5e4a1c61e966f123a8d789bb",
+      "title": "Lake Mungo’s eastern lunette",
+      "alt": "Pale eroded sand and clay ridges beside the dry basin of Lake Mungo.",
+      "caption": "Wind and changing water levels built the lunette along Lake Mungo’s eastern shore. Layers in the dune preserve successive lake conditions and traces of human activity.",
+      "credit": "Will Hore-Lacy",
+      "creatorUrl": "https://commons.wikimedia.org/wiki/User:Willhlacy",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MungoNationalParkWallsOfChina.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/MungoNationalParkWallsOfChina.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ]
 }

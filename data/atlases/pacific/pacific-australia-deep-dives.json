@@ -341,10 +341,10 @@
         "pacific"
       ],
       "category": "places",
-      "title": "Pleistocene Australia: Madjedbebe, Kimberley Shelters, Willandra & Arid Pioneers",
-      "description": "First Nations settlement across tropical Arnhem Land, Kimberley coastlands, Flinders Ranges, and the Murray–Darling lakes from 65,000 years ago onward.",
-      "intro": "Within millennia of Sahul landfall, Aboriginal families adapted across every Australian biome—from Kakadu escarpments and shelf islands in the northwest to freezing glacial claypans along Lake Mungo, the Nullarbor subterranean karsts, and Blue Mountains ridge camps.",
-      "scope": "Key Australian Pleistocene stratigraphic, fossil, rock-art, and paleoecological localities before 10,000 BCE.",
+      "title": "Pleistocene Australia from Arnhem Land to the Willandra Lakes",
+      "description": "Separate the evidence for occupation, technology, rock art and burials, from the disputed early date at Madjedbebe to the lakes and uplands of southeast Australia.",
+      "intro": "Aboriginal people left evidence in rock shelters, ancient lake beds and coastlines that look very different today. The map separates excavated sites from regional records of rock art. Start at Madjedbebe for the debate over the earliest date, or compare the well-dated layers at Barrow Island, Warratyi and Lake Mungo.",
+      "scope": "Archaeological sites and region-level locations in mainland Australia and the northwestern coastal shelf.",
       "map": {
         "bounds": [
           112,
@@ -352,201 +352,231 @@
           155,
           -10
         ],
-        "scope": "Key Pleistocene sites across continental Australia; Barrow Island and Arnhem/Kimberley plains once overlooked wide exposed shelves.",
+        "scope": "Modern relief gives the setting. Lower Ice Age seas exposed the shelf west of present-day Australia. Markers for restricted caves and widespread rock art identify their region.",
         "points": [
           {
             "id": "madjedbebe",
-            "label": "Madjedbebe & Nauwalabila (Arnhem Land, NT)",
+            "label": "Madjedbebe, western Arnhem Land",
             "coordinates": [
               132.9,
               -12.5
             ],
-            "date": "65,000–45,000 BP",
-            "description": "Ground-edge stone hatchets, hematite processing, Pandanus nutshells, and continuous 65 ka seed-grinding stones.",
+            "date": "About 65,000 years, debated",
+            "description": "Excavators date the sand around early tools and pigments to about 65,000 years. Other researchers argue that some objects could have moved into older sand.",
             "sources": [
-              "https://doi.org/10.1038/s41467-020-14723-0",
-              "https://doi.org/10.1038/s41598-022-15174-x",
-              "https://doi.org/10.1016/j.jhevol.2015.03.014",
-              "https://doi.org/10.1002/gea.21822"
+              "https://doi.org/10.1038/nature22968",
+              "https://doi.org/10.1073/pnas.1808385115",
+              "https://faculty.washington.edu/bmarwick/PDFs/Clarkson-Roberts-Jacobs-Marwick-et-al-2018-AA-reply.pdf"
             ]
           },
           {
             "id": "boodie-kimberley",
-            "label": "Boodie Cave & Kimberley Shelters (WA)",
+            "label": "Boodie Cave, Barrow Island",
             "coordinates": [
               115.38,
               -20.8
             ],
-            "date": "51,000–12,000 BP",
-            "description": "Pleistocene marine shelf shells, ochre-dusted necklaces, and 16–12 ka mud-wasp-dated Gwion rock paintings in NW Australia.",
+            "date": "Earliest phase 51,100–46,200 years ago",
+            "description": "Stone artifacts, shell and animal bones show people used the cave when Barrow Island was part of the mainland shelf.",
             "sources": [
-              "https://doi.org/10.1016/j.quascirev.2022.107577",
-              "https://doi.org/10.1016/j.quascirev.2022.107706",
+              "https://doi.org/10.1016/j.quascirev.2017.05.002"
+            ]
+          },
+          {
+            "id": "kimberley-art",
+            "label": "Northern Kimberley rock art",
+            "coordinates": [
+              127.3,
+              -14.7
+            ],
+            "date": "One Naturalistic painting about 17,300 years old",
+            "description": "Dates on wasp nests bracket the age of particular motifs. Many of the studied Gwion figures date to around 12,000 years ago.",
+            "sources": [
               "https://doi.org/10.1038/s41562-020-01041-0",
-              "https://doi.org/10.1080/03122417.2014.11681994"
+              "https://doi.org/10.1126/sciadv.aay3922"
             ]
           },
           {
             "id": "warratyi-koonalda",
-            "label": "Warratyi (Flinders) & Koonalda (Nullarbor, SA)",
+            "label": "Warratyi, northern Flinders Ranges",
             "coordinates": [
               138.9,
               -30.5
             ],
-            "date": "49,000–15,000 BP",
-            "description": "Australia's oldest arid-zone sequence (49 ka gypsum-ash strata) paired with LGM deep subterranean flint mines on the Nullarbor Plain.",
+            "date": "Occupation about 49,000 years ago",
+            "description": "Excavations date Aboriginal occupation of this arid shelter to about 49,000 years ago.",
             "sources": [
-              "https://doi.org/10.1016/j.quascirev.2015.06.018",
-              "https://doi.org/10.1515/geochr-2015-0081",
-              "https://doi.org/10.1179/1758571615z.00000000036"
+              "https://doi.org/10.1038/nature20125"
+            ]
+          },
+          {
+            "id": "koonalda",
+            "label": "Koonalda Cave, Nullarbor Plain",
+            "coordinates": [
+              129.8,
+              -31.4
+            ],
+            "date": "Late Pleistocene visits",
+            "description": "People obtained flint and left markings inside the cave. Different dating methods have produced conflicting results for parts of the deposits.",
+            "sources": [
+              "https://www.geochronometria.com/Koonalda-Cave-Nullarbor-Plain-South-Australia-issues-in-optical-and-radiometric-dating%2C184534%2C0%2C2.html",
+              "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/koonalda"
             ]
           },
           {
             "id": "mungo-kow-willandra",
-            "label": "Lake Mungo, Willandra Tracks & Kow Swamp",
+            "label": "Lake Mungo, Willandra Lakes",
             "coordinates": [
               143.09,
               -33.75
             ],
-            "date": "42,000–10,000 BP",
-            "description": "WLH 1 cremation, WLH 3 ochre burial, >450 fossilized human footprints (~20 ka), and terminal Pleistocene cemeteries across the Murray–Willandra system.",
+            "date": "Occupation by 50,000–46,000 years ago",
+            "description": "Earlier occupation layers and later burials tell different parts of the lake’s history. The burials were estimated at 40,000 ± 2,000 years ago.",
             "sources": [
-              "https://doi.org/10.1080/00438243.1970.9979463",
-              "https://doi.org/10.1016/j.jhevol.2005.10.002",
-              "https://doi.org/10.1017/s0003598x00079266",
-              "https://doi.org/10.1002/j.1834-4453.2009.tb00052.x"
+              "https://doi.org/10.1038/nature01383",
+              "https://www.dcceew.gov.au/parks-heritage/heritage/places/world/willandra"
+            ]
+          },
+          {
+            "id": "willandra-footprints",
+            "label": "Willandra Lakes footprint beds",
+            "coordinates": [
+              143.45,
+              -33.2
+            ],
+            "date": "Around 20,000 years ago",
+            "description": "Footprints record people moving across damp clay during the last Ice Age. The point represents the lakes region.",
+            "sources": [
+              "https://doi.org/10.1016/j.jhevol.2005.10.002"
             ]
           },
           {
             "id": "dargan-cloggs-se",
-            "label": "Dargan Shelter, Parramatta & Cloggs Cave (SE Australia)",
+            "label": "Dargan Shelter, upper Blue Mountains",
             "coordinates": [
               150.25,
               -33.48
             ],
-            "date": "34,000–13,000 BP",
-            "description": "Pre-LGM alluvial ochre workshops, 20 ka Blue Mountains high-elevation habitation (1,073 m), and 25 ka Gunaikurnai Gippsland deposits.",
+            "date": "About 21,000–19,000 years ago",
+            "description": "People used a sandstone shelter above 1,000 metres when the upper Blue Mountains were much colder than today.",
             "sources": [
-              "https://doi.org/10.1038/s41562-025-02180-y",
-              "https://doi.org/10.1038/s41598-024-52000-y",
-              "https://doi.org/10.1002/arco.5313",
-              "https://doi.org/10.3389/fearc.2024.1488477"
+              "https://doi.org/10.1038/s41562-025-02180-y"
+            ]
+          },
+          {
+            "id": "cloggs",
+            "label": "Cloggs Cave, GunaiKurnai Country",
+            "coordinates": [
+              148.15,
+              -37.48
+            ],
+            "date": "Evidence of use by about 25,000 years ago",
+            "description": "Stone artifacts predate two small fireplaces associated with ritual activities about 12,000 and 11,000 years ago.",
+            "sources": [
+              "https://doi.org/10.1038/s41562-024-01912-w"
             ]
           },
           {
             "id": "cuddie-springs",
-            "label": "Cuddie Springs Claypan (NSW)",
+            "label": "Cuddie Springs, western New South Wales",
             "coordinates": [
               147.31,
               -30.37
             ],
-            "date": "c. 40,000–30,000 BP",
-            "description": "Ephemeral wetland preserving Diprotodon bones alongside grinding stones, central to debates over human-megafauna overlap vs taphonomic reworking.",
+            "date": "Age and association of finds are debated",
+            "description": "Animal bones and stone artifacts occur together in some deposits. Researchers disagree about when the bones entered those layers.",
             "sources": [
-              "https://doi.org/10.1002/j.1834-4453.1993.tb00320.x",
-              "https://doi.org/10.1002/j.1834-4453.2006.tb00600.x",
-              "https://doi.org/10.1098/rsos.250078"
+              "https://doi.org/10.1080/03122417.2006.11681834",
+              "https://www.sciencedirect.com/science/article/pii/S0277379109003679"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Continental dispersal & deep-time technology",
+          "heading": "Madjedbebe and the first settlement debate",
           "paragraphs": [
             {
-              "text": "Genomic analyses of Aboriginal Australian diversity harmonize with deep OSL dates at Madjedbebe, coastal Barrow Island, and Kimberley rock shelters to support Sahul colonization before 50–65 ka. From the start, inhabitants processed Pandanus nuts, ground silica-rich grass seeds, shaped edge-ground axes, and processed mineral pigments.",
+              "text": "In 2017, excavators at Madjedbebe dated mineral grains in the earliest dense band of artifacts with optically stimulated luminescence. They estimated the band began to accumulate about 65,000 years ago. Ground-edge implements and ochre occur among the early finds. A 2026 study examined ochre through the same sequence.",
               "sources": [
-                "https://doi.org/10.1126/sciadv.ady9493",
-                "https://doi.org/10.1038/s41467-020-14723-0",
-                "https://doi.org/10.1038/s41598-022-15174-x",
-                "https://doi.org/10.1016/j.quascirev.2022.107577"
+                "https://doi.org/10.1038/nature22968",
+                "https://www.nature.com/articles/s41599-026-09364-5"
               ]
             },
             {
-              "text": "During the Last Glacial Maximum (~24–18 ka), families adapted simultaneously to hyper-arid dunes around Willandra (leaving claypan footprints), pitch-black Nullarbor flint shafts (Koonalda), and snow-dusted Blue Mountains overhangs (Dargan Shelter).",
+              "text": "O’Connell and colleagues argued that younger objects could have moved down into older sand. The excavators responded that the pattern of finds and dates across adjoining squares supports their interpretation. A 2025 mitochondrial DNA model placed the settlement of Sahul around 60,000 years ago. That estimate concerns population history, while the dispute at Madjedbebe concerns the relationship of particular objects to dated sediments.",
               "sources": [
+                "https://doi.org/10.1073/pnas.1808385115",
+                "https://faculty.washington.edu/bmarwick/PDFs/Clarkson-Roberts-Jacobs-Marwick-et-al-2018-AA-reply.pdf",
+                "https://doi.org/10.1126/sciadv.ady9493"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Barrow Island and Kimberley art",
+          "paragraphs": [
+            {
+              "text": "Boodie Cave began to be used between about 51,100 and 46,200 years ago in the published chronology. Shell and fish remains help show how people drew on marine resources while Barrow Island still lay on the much wider mainland shelf. Rising seas cut it off thousands of years later.",
+              "sources": [
+                "https://doi.org/10.1016/j.quascirev.2017.05.002"
+              ]
+            },
+            {
+              "text": "In the Kimberley, archaeologists dated charcoal in wasp nests built before or after individual paintings. Those nests place a painted kangaroo at about 17,300 years ago. Most dates in a separate Gwion sample cluster around 12,000 years ago, with one older result. Each study dates selected paintings.",
+              "sources": [
+                "https://doi.org/10.1038/s41562-020-01041-0",
+                "https://doi.org/10.1126/sciadv.aay3922"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Warratyi and the Nullarbor",
+          "paragraphs": [
+            {
+              "text": "The dated layers of Warratyi preserve evidence of people in the Flinders Ranges about 49,000 years ago. Archaeologists recovered stone tools, pigments and animal remains. On the Nullarbor, the deposits and markings at Koonalda Cave record visits underground. Dating studies there report differences between optical and radiocarbon ages.",
+              "sources": [
+                "https://doi.org/10.1038/nature20125",
+                "https://www.geochronometria.com/Koonalda-Cave-Nullarbor-Plain-South-Australia-issues-in-optical-and-radiometric-dating%2C184534%2C0%2C2.html",
+                "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/koonalda"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Lake Mungo and the Willandra trackways",
+          "paragraphs": [
+            {
+              "text": "The crescent dune beside Lake Mungo preserves sediment from changing lake levels. Optical dating places people there by about 50,000–46,000 years ago. It places the two well-known burials at 40,000 ± 2,000 years ago. At a separate locality in the Willandra Lakes, people left footprints in wet clay about 20,000 years ago.",
+              "sources": [
+                "https://doi.org/10.1038/nature01383",
                 "https://doi.org/10.1016/j.jhevol.2005.10.002",
-                "https://doi.org/10.1515/geochr-2015-0081",
-                "https://doi.org/10.1038/s41562-025-02180-y",
-                "https://doi.org/10.1080/03122417.2001.11681717"
-              ]
-            }
-          ],
-          "columns": [
-            "Region / Site",
-            "Age Window",
-            "Significance"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Madjedbebe (Arnhem Land)",
-                "65–53 ka",
-                "Pandanus macrobotanicals, grinding stones, pigments"
-              ],
-              "sources": [
-                "https://doi.org/10.1038/s41467-020-14723-0",
-                "https://doi.org/10.1038/s41598-022-15174-x"
-              ]
-            },
-            {
-              "cells": [
-                "Boodie Cave & Kimberley",
-                "51–12 ka",
-                "Marine shelf beads & mud-wasp-dated Gwion rock art"
-              ],
-              "sources": [
-                "https://doi.org/10.1016/j.quascirev.2022.107577",
-                "https://doi.org/10.1038/s41562-020-01041-0"
-              ]
-            },
-            {
-              "cells": [
-                "Willandra Lakes & Kow Swamp",
-                "42–9.5 ka",
-                "WLH 1 cremation, trackways, terminal burials"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/00438243.1970.9979463",
-                "https://doi.org/10.1017/s0003598x00079266"
-              ]
-            },
-            {
-              "cells": [
-                "Cloggs Cave & Dargan Shelter",
-                "25–13 ka",
-                "Cold alpine and upland SE Australian camps"
-              ],
-              "sources": [
-                "https://doi.org/10.1038/s41562-025-02180-y",
-                "https://doi.org/10.1002/pan3.10410"
+                "https://www.dcceew.gov.au/parks-heritage/heritage/places/world/willandra"
               ]
             }
           ]
         },
         {
-          "heading": "Arid-zone resilience, nullarbor flint & coastal shelves",
+          "heading": "The Blue Mountains and GunaiKurnai Country",
           "paragraphs": [
             {
-              "text": "Long before postglacial seas rose, Aboriginal people harvested marine shellfish along Barrow Island (50 ka), mined subterranean chalky flint deep inside Koonalda Cave on the Nullarbor Plain, and painted mud-wasp-dated Gwion and Wandjina panels across the Kimberley.",
+              "text": "Dargan Shelter, more than 1,000 metres above sea level, preserves activity around 21,000–19,000 years ago. At Cloggs Cave in East Gippsland, artifacts extend back about 25,000 years. GunaiKurnai Traditional Owners and archaeologists studied much later fireplaces containing modified wooden sticks, dated to about 12,000 and 11,000 years ago.",
               "sources": [
-                "https://doi.org/10.1016/j.quascirev.2022.107706",
-                "https://doi.org/10.1515/geochr-2015-0081",
-                "https://doi.org/10.1038/s41562-020-01041-0"
+                "https://doi.org/10.1038/s41562-025-02180-y",
+                "https://doi.org/10.1038/s41562-024-01912-w"
               ]
             }
           ]
         },
         {
-          "heading": "Chronology debates & megafauna coexistence",
+          "heading": "Cuddie Springs and the age of the animal bones",
           "paragraphs": [
             {
-              "text": "Archaeological research continues to refine single-grain OSL sand chronologies at Madjedbebe and Nauwalabila I while testing whether Pleistocene sites like Cuddie Springs reflect genuine megafauna hunting or claypan taphonomic reworking.",
+              "text": "At Cuddie Springs, Judith Field used the structure of the sediments and how the material was deposited to argue that stone artifacts and extinct animals accumulated in the same sequence. Grün and colleagues directly dated teeth and found results that raise the possibility of older bones being redeposited. Whether those tools and animal remains entered the deposit together remains unresolved.",
               "sources": [
-                "https://doi.org/10.1080/03122417.2017.1408543",
-                "https://doi.org/10.1002/j.1834-4453.2006.tb00600.x",
-                "https://doi.org/10.1098/rsos.250078"
+                "https://doi.org/10.1080/03122417.2006.11681834",
+                "https://www.sciencedirect.com/science/article/pii/S0277379109003679"
               ]
             }
           ]
@@ -554,128 +584,76 @@
       ],
       "sources": [
         {
-          "title": "Stephanie Anna Florin (2020) · The first Australian plant foods at Madjedbebe, 65,000–53,000 years ago",
-          "url": "https://doi.org/10.1038/s41467-020-14723-0"
+          "title": "Clarkson and colleagues, 2017 Madjedbebe excavations and sediment dating",
+          "url": "https://doi.org/10.1038/nature22968"
         },
         {
-          "title": "Elspeth H. Hayes (2022) · 65,000-years of continuous grinding stone use at Madjedbebe, Northern Australia",
-          "url": "https://doi.org/10.1038/s41598-022-15174-x"
+          "title": "O’Connell and colleagues, alternate chronology for initial settlement of Sahul",
+          "url": "https://doi.org/10.1073/pnas.1808385115"
         },
         {
-          "title": "Chris Clarkson (2015) · The archaeology, chronology and stratigraphy of Madjedbebe (Malakunanja II): A site in northern Australia with early occupation",
-          "url": "https://doi.org/10.1016/j.jhevol.2015.03.014"
+          "title": "Clarkson and colleagues, response to the criticism of Madjedbebe’s date",
+          "url": "https://faculty.washington.edu/bmarwick/PDFs/Clarkson-Roberts-Jacobs-Marwick-et-al-2018-AA-reply.pdf"
         },
         {
-          "title": "Martin A. J. Williams (2020) · Identifying disturbance in archaeological sites in tropical northern Australia: Implications for previously proposed 65,000‐year continental occupation date",
-          "url": "https://doi.org/10.1002/gea.21822"
+          "title": "Clarkson and colleagues, 2026 study of ochre use at Madjedbebe",
+          "url": "https://www.nature.com/articles/s41599-026-09364-5"
         },
         {
-          "title": "Kasih Norman (2022) · Human occupation of the Kimberley coast of northwest Australia 50,000 years ago",
-          "url": "https://doi.org/10.1016/j.quascirev.2022.107577"
-        },
-        {
-          "title": "Kane Ditchfield (2022) · Framing Australian Pleistocene coastal occupation and archaeology",
-          "url": "https://doi.org/10.1016/j.quascirev.2022.107706"
-        },
-        {
-          "title": "Damien Finch (2021) · Ages for Australia’s oldest rock paintings",
-          "url": "https://doi.org/10.1038/s41562-020-01041-0"
-        },
-        {
-          "title": "Sue O’Connor (2014) · Occupation at Carpenters Gap 3, Windjana Gorge, Kimberley, Western Australia",
-          "url": "https://doi.org/10.1080/03122417.2014.11681994"
-        },
-        {
-          "title": "Alan N. Williams (2015) · A continental narrative: Human settlement patterns and Australian climate change over the last 35,000 years",
-          "url": "https://doi.org/10.1016/j.quascirev.2015.06.018"
-        },
-        {
-          "title": "Keryn Walshe (2017) · Koonalda Cave, Nullarbor Plain, South Australia – issues in optical and radiometric dating of deep karst caves",
-          "url": "https://doi.org/10.1515/geochr-2015-0081"
-        },
-        {
-          "title": "Leslie Van Gelder (2015) · The Role of Children in the Creation of Finger Flutings in Koonalda Cave, South Australia",
-          "url": "https://doi.org/10.1179/1758571615z.00000000036"
-        },
-        {
-          "title": "James M. Bowler (1970) · Pleistocene human remains from Australia: A living site and human cremation from Lake Mungo, western New South Wales",
-          "url": "https://doi.org/10.1080/00438243.1970.9979463"
-        },
-        {
-          "title": "S. David Webb (2005) · Pleistocene human footprints from the Willandra Lakes, southeastern Australia",
-          "url": "https://doi.org/10.1016/j.jhevol.2005.10.002"
-        },
-        {
-          "title": "D. J. Mulvaney (1991) · Past regained, future lost: the Kow Swamp Pleistocene burials",
-          "url": "https://doi.org/10.1017/s0003598x00079266"
-        },
-        {
-          "title": "Harry Allen (2009) · The archaeology of Mungo and the Willandra Lakes: looking back, looking forward",
-          "url": "https://doi.org/10.1002/j.1834-4453.2009.tb00052.x"
-        },
-        {
-          "title": "Amy Mosig Way (2025) · The earliest evidence of high-elevation ice age occupation in Australia",
-          "url": "https://doi.org/10.1038/s41562-025-02180-y"
-        },
-        {
-          "title": "Shaun Adams (2024) · Early human occupation of Australia’s eastern seaboard",
-          "url": "https://doi.org/10.1038/s41598-024-52000-y"
-        },
-        {
-          "title": "Tim Owen (2024) · First Nations pre‐LGM ochre processing in Parramatta, NSW, Australia",
-          "url": "https://doi.org/10.1002/arco.5313"
-        },
-        {
-          "title": "Elle Grono (2024) · Cloggs Cave pollen sequences, GunaiKurnai Country, East Gippsland (SE Australia): 25,000 years of cultural plant use and changing environments",
-          "url": "https://doi.org/10.3389/fearc.2024.1488477"
-        },
-        {
-          "title": "John Dodson (1993) · Humans and megafauna in a late Pleistocene environment from Cuddie Springs, north western New South Wales",
-          "url": "https://doi.org/10.1002/j.1834-4453.1993.tb00320.x"
-        },
-        {
-          "title": "Richard Gillespie (2006) · Is there a Pleistocene archaeological site at Cuddie Springs?",
-          "url": "https://doi.org/10.1002/j.1834-4453.2006.tb00600.x"
-        },
-        {
-          "title": "Michael Archer (2025) · Australia’s First Peoples: hunters of extinct megafauna or Australia’s first fossil collectors",
-          "url": "https://doi.org/10.1098/rsos.250078"
-        },
-        {
-          "title": "Francesca Gandini (2025) · Genomic evidence supports the “long chronology” for the peopling of Sahul",
+          "title": "2025 mitochondrial DNA study of Sahul’s settlement",
           "url": "https://doi.org/10.1126/sciadv.ady9493"
         },
         {
-          "title": "Jacqui Duncan (2001) · Megafauna at Keilor and the timing of their extinction",
-          "url": "https://doi.org/10.1080/03122417.2001.11681717"
+          "title": "Veth and colleagues, Boodie Cave excavation and chronology",
+          "url": "https://doi.org/10.1016/j.quascirev.2017.05.002"
         },
         {
-          "title": "Matthew C. McDowell (2022) · Interpreting the mammal deposits of Cloggs Cave ( SE Australia), GunaiKurnai Aboriginal Country, through community‐led partnership research",
-          "url": "https://doi.org/10.1002/pan3.10410"
+          "title": "Finch and colleagues, dating Naturalistic rock art in the Kimberley",
+          "url": "https://doi.org/10.1038/s41562-020-01041-0"
         },
         {
-          "title": "Peter Veth (2017) · Breaking through the radiocarbon barrier: Madjedbebe and the new chronology for Aboriginal occupation of Australia",
-          "url": "https://doi.org/10.1080/03122417.2017.1408543"
+          "title": "Finch and colleagues, dating Gwion paintings from wasp nests",
+          "url": "https://doi.org/10.1126/sciadv.aay3922"
         },
         {
-          "title": "Joe Dortch (2017) · Madjedbebe and genomic histories of Aboriginal Australia",
-          "url": "https://doi.org/10.1080/03122417.2017.1408546"
+          "title": "Hamm and colleagues, Warratyi excavation and chronology",
+          "url": "https://doi.org/10.1038/nature20125"
         },
         {
-          "title": "Richard Gillespie (1998) · Alternative timescales: a critical review of Willandra Lakes dating",
-          "url": "https://doi.org/10.1002/j.1834-4453.1998.tb00416.x"
+          "title": "Walshe, dating problems in the Koonalda Cave sequence",
+          "url": "https://www.geochronometria.com/Koonalda-Cave-Nullarbor-Plain-South-Australia-issues-in-optical-and-radiometric-dating%2C184534%2C0%2C2.html"
         },
         {
-          "title": "S. David Webb (2007) · Further research of the Willandra Lakes fossil footprint site, southeastern Australia",
-          "url": "https://doi.org/10.1016/j.jhevol.2007.02.001"
+          "title": "Australian Government, National Heritage listing for Koonalda Cave",
+          "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/koonalda"
         },
         {
-          "title": "Joe Dortch (2019) · Late Quaternary Aboriginal hunter-gatherer occupation of the Greater Swan Region, south-western Australia",
-          "url": "https://doi.org/10.1080/03122417.2019.1594556"
+          "title": "Bowler and colleagues, Lake Mungo chronology",
+          "url": "https://doi.org/10.1038/nature01383"
         },
         {
-          "title": "Clive N. Trueman (2005) · Prolonged coexistence of humans and megafauna in Pleistocene Australia",
-          "url": "https://doi.org/10.1073/pnas.0408975102"
+          "title": "Webb and colleagues, Willandra Lakes trackways",
+          "url": "https://doi.org/10.1016/j.jhevol.2005.10.002"
+        },
+        {
+          "title": "Dargan Shelter excavations and the dating of occupation in the upper Blue Mountains",
+          "url": "https://doi.org/10.1038/s41562-025-02180-y"
+        },
+        {
+          "title": "David and colleagues, archaeological evidence at Cloggs Cave",
+          "url": "https://doi.org/10.1038/s41562-024-01912-w"
+        },
+        {
+          "title": "Judith Field, the case for intact deposits at Cuddie Springs",
+          "url": "https://doi.org/10.1080/03122417.2006.11681834"
+        },
+        {
+          "title": "Grün and colleagues, direct dating of animal teeth from Cuddie Springs",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0277379109003679"
+        },
+        {
+          "title": "Australian Government, Willandra Lakes landscape and First Nations heritage",
+          "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/world/willandra"
         }
       ],
       "relatedGuideIds": [

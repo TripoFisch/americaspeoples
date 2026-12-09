@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.103 — December 8, 2026
+
+Reviews Palau, Pleistocene Australia and Rapa Nui. Adds clear place maps, distinguishes competing dates at Madjedbebe and Cuddie Springs, and publishes the 1888 Rapa Nui proclamation beside the history of the agreement.
+
 ## 0.43.100 — December 8, 2026
 
 Reviews four Pacific guides. Adds the field plan of Nan Madol, the first crossings and later sea trade of New Guinea, the archival Rabaul waterfront photograph, and a clickable comparison of four Pacific monumental landscapes.

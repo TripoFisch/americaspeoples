@@ -1422,6 +1422,54 @@
       "projectLicenseApplies": false,
       "bytes": 479115,
       "sha256": "36e5e774556eeada1779ec0d2403b3152b99a0654dc8fa8f1d19ea9f4769844a"
+    },
+    {
+      "id": "palau-rock-islands-aerial",
+      "file": "palau-rock-islands-aerial.jpg",
+      "title": "Rock Islands in Palau from the air, about 1971",
+      "creator": "James P. McVey, NOAA Sea Grant Program",
+      "creatorUrl": "https://www.noaa.gov/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Aerial_view_limestone_islands_palau1971_cropped.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Aerial_view_limestone_islands_palau1971_cropped.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "licenseEvidence": "Commons identifies NOAA Small World Collection image mvey0036 as a U.S. federal government work by NOAA Sea Grant Program photographer James P. McVey.",
+      "width": 1136,
+      "height": 718,
+      "guideIds": [
+        "palau"
+      ],
+      "alt": "Forested limestone islands separated by narrow blue channels, seen from the air.",
+      "caption": "The Rock Islands and lagoon from the air. Limestone headlands and passages share a small area, with villages historically occupying some of the sheltered shores.",
+      "changes": "Uses the existing Wikimedia Commons crop of NOAA image mvey0036.",
+      "checkedAt": "2026-12-08",
+      "projectLicenseApplies": false,
+      "bytes": 1279569,
+      "sha256": "98d8ca8d7e3630f0eb3bd74a662077a640d6ff785c9e027d53b551573826fc06"
+    },
+    {
+      "id": "rapa-nui-1888-proclamation",
+      "file": "rapa-nui-1888-proclamation.jpg",
+      "title": "Policarpo Toro’s proclamation, 9 September 1888",
+      "creator": "Policarpo Toro, Biblioteca Nacional de Chile collection",
+      "creatorUrl": "https://www.memoriachilena.gob.cl/",
+      "sourcePage": "https://www.memoriachilena.gob.cl/602/w3-article-70701.html",
+      "sourceUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0012424.pdf",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "licenseEvidence": "Memoria Chilena labels manuscript MC0012424 Patrimonio cultural común and explicitly authorizes its free use and reproduction.",
+      "width": 1169,
+      "height": 1801,
+      "guideIds": [
+        "rapa-nui"
+      ],
+      "alt": "Two columns of handwritten text, in Spanish on the left and Tahitian and Rapanui on the right, in the National Library scan of Toro’s proclamation.",
+      "caption": "The National Library of Chile’s copy of Policarpo Toro’s proclamation, dated 9 September 1888. It records his acceptance and carries Spanish and Tahitian–Rapanui text side by side.",
+      "changes": "Rendered the complete one-page National Library of Chile scan as a JPEG including its stamp.",
+      "checkedAt": "2026-12-08",
+      "projectLicenseApplies": false,
+      "bytes": 470899,
+      "sha256": "1ae1e3a83ae74e3d1e02fa5ce309568c837b368791e8bd8bf6c29fa65bd27f56"
     }
   ]
 }
