@@ -970,10 +970,10 @@
         "pacific"
       ],
       "category": "subjects",
-      "title": "Continental Trade Routes of Aboriginal Australia: Ochre, Pituri, Greenstone & Pearl Shell",
-      "description": "Transcontinental kinship exchange highways carrying red ochre, narcotic pituri, Kulin greenstone hatchets, Kimberley pearl shell, and Arnhem–Makassar trade.",
-      "intro": "Far from isolated bands, Aboriginal Australia was crisscrossed by thousands of kilometres of ceremonial Songline trade corridors moving prized ochres, stone blades, baler shells, and narcotics across arid deserts and river basins.",
-      "scope": "Geochemically sourced ochre (Wilgie Mia, Parachilna), Mulligan *pituri*, Mount William greenstone axes, Kimberley *riji* shell, Torres Strait, and Macassan maritime trade.",
+      "title": "Aboriginal Australian trade in ochre, stone and shell",
+      "description": "Find the sources of ochre, greenstone, pituri and pearl shell, and follow the evidence for exchange across the Torres Strait and Arnhem Land coast.",
+      "intro": "Ochre, greenstone, pearl shell and pituri moved between Aboriginal communities through relationships that carried knowledge and obligations as well as goods. The map identifies sources and findspots. Open the Channel Country map to see how historical accounts describe movement between inland exchange centres.",
+      "scope": "Selected sources, destinations and maritime exchange settings in mainland Aboriginal Australia and the Torres Strait.",
       "map": {
         "bounds": [
           114,
@@ -981,196 +981,185 @@
           150,
           -4
         ],
-        "scope": "Primary quarry origins, exchange villages, and Arafura/Torres maritime gateways across Australia.",
+        "scope": "Markers show regions where materials were obtained, exchanged or recovered by researchers. The study of Mithaka Country maps one inland network in more detail.",
         "points": [
           {
             "id": "wilgie-mia",
-            "label": "Wilgie Mia Ochre Mine (WA)",
+            "label": "Wilgie Mia, Weld Range",
             "coordinates": [
               117.7,
               -26.94
             ],
-            "date": "Mid–Late Holocene–1900 CE",
-            "description": "Deep subterranean hematite mine whose trace-element signatures travel across Western Desert corridors.",
+            "date": "Ochre quarry with a long Aboriginal history",
+            "description": "Trace-element measurements distinguish Wilgie Mia ochre from Little Wilgie and help test local finds against the two sources.",
             "sources": [
-              "https://doi.org/10.1016/j.jas.2014.11.017",
-              "https://doi.org/10.1093/oxfordhb/9780190095611.013.21",
-              "https://doi.org/10.1080/03122417.2014.11682037"
+              "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/wilgie-mia",
+              "https://www.sciencedirect.com/science/article/abs/pii/S0305440314004245"
             ]
           },
           {
             "id": "broome-desert-shell",
-            "label": "Kimberley Pearl & Baler Shell Coast (WA)",
+            "label": "Dampier Peninsula, western Kimberley",
             "coordinates": [
-              122.24,
-              -17.96
+              122.53,
+              -16.61
             ],
-            "date": "c. 2,000 BP–1900 CE",
-            "description": "Incised *Pinctada* pearl shells (*riji*) and baler shells traded over 1,500 km into the Great Sandy Desert and Central Australia.",
+            "date": "Long-running and continuing pearl-shell traditions",
+            "description": "Artists engraved some pearl shells as riji. Shell circulated far beyond the coast through Aboriginal networks.",
             "sources": [
-              "https://doi.org/10.1080/03122417.2004.11681779",
-              "https://doi.org/10.1002/j.1834-4461.1939.tb00247.x"
+              "https://museum.wa.gov.au/explore/lustre-online-text-panels/guwan/index.html",
+              "https://www.metmuseum.org/art/collection/search/313729"
             ]
           },
           {
             "id": "mulligan-pituri-mithaka",
-            "label": "Mulligan River & Mithaka Pituri Corridor (Qld)",
+            "label": "Mulligan and Georgina river region",
             "coordinates": [
-              140.4,
-              -25.15
+              139.32,
+              -23.88
             ],
-            "date": "c. 1,000 BCE–1900 CE",
-            "description": "Cured *Duboisia hopwoodii* pituri narcotic, grinding stones, and Channel Country stone villages anchoring continental gatherings.",
+            "date": "Historically recorded pituri source",
+            "description": "Plant survey mapped a more restricted range for the Mulligan groves than earlier accounts suggested.",
             "sources": [
-              "https://doi.org/10.17348/era.10.0.037-044",
-              "https://doi.org/10.15184/aqy.2021.31",
-              "https://doi.org/10.1186/1746-4269-6-26"
+              "https://doi.org/10.15184/aqy.2021.31"
+            ]
+          },
+          {
+            "id": "mithaka",
+            "label": "Mithaka Country, Channel Country",
+            "coordinates": [
+              140.24,
+              -25.32
+            ],
+            "date": "Trade described in historical accounts",
+            "description": "Accounts of gatherings and exchange complement surveys of sandstone grindstone quarries and other sites. A single starting date for the network is unknown.",
+            "sources": [
+              "https://doi.org/10.15184/aqy.2021.31"
             ]
           },
           {
             "id": "parachilna-ochre",
-            "label": "Parachilna Ochre Quarry (Flinders Ranges, SA)",
+            "label": "Bookartoo, northern Flinders Ranges",
             "coordinates": [
               138.49,
               -31.14
             ],
-            "date": "Late Holocene–1900 CE",
-            "description": "Pukardu ceremonial red ochre sought by multi-day expeditions across the Lake Eyre Basin.",
+            "date": "Historically recorded red ochre exchange",
+            "description": "Bookartoo ochre from Adnyamathanha Country circulated across much of central Australia.",
             "sources": [
-              "https://doi.org/10.3853/j.0067-1975.37.1985.333",
-              "https://doi.org/10.22459/ah.24.2011.10"
+              "https://www.sea.museum/en/page/first-nations-songlines-what-did-they-trade",
+              "https://journals.australian.museum/media/Uploads/Journals/17646/333_complete.pdf"
             ]
           },
           {
             "id": "mt-william-greenstone",
-            "label": "Wil-im-ee Moor-ring / Mount William (Vic)",
+            "label": "Wil-im-ee Moor-ring, near Lancefield",
             "coordinates": [
               144.81,
-              -37.21
+              -37.22
             ],
-            "date": "c. 1,500 BCE–1850 CE",
-            "description": "Premier Wurundjeri greenstone hatchet quarry distributing prized axe heads >700 km down the Murray–Darling.",
+            "date": "Aboriginal greenstone quarry",
+            "description": "Axes and blanks made from greenstone reached southern New South Wales and southeastern South Australia. The quarry is cared for by Wurundjeri Woi Wurrung people.",
             "sources": [
-              "https://doi.org/10.1080/00438243.1984.9979932",
-              "https://doi.org/10.1017/s0959774310000223",
-              "https://doi.org/10.1080/03122417.2017.1351743"
+              "https://www.wurundjeri.com.au/services/cultural-heritage/management-of-cultural-heritage-places/",
+              "https://www.wurundjeri.com.au/wp-content/uploads/2016/12/Kooyong-Project-for-Narrap-Projects.pdf#page=2"
             ]
           },
           {
             "id": "arnhem-makassar",
-            "label": "Arnhem Coast & Torres Strait Gateways",
+            "label": "Arnhem Land coast, Yolŋu Country",
             "coordinates": [
               136.89,
               -12.25
             ],
-            "date": "1650–1900 CE (Torres >2,600 BP)",
-            "description": "Yolŋu trepang exchange with Makassar perahu fleets and Torres Strait outrigger canoe, shell, and ochre trade.",
+            "date": "Documented by the eighteenth century to 1907",
+            "description": "Visitors from Makassar harvested trepang and exchanged goods with Yolŋu people. The earliest visits remain debated.",
             "sources": [
-              "https://doi.org/10.22459/mhh.06.2013",
-              "https://doi.org/10.1002/arco.5301",
-              "https://doi.org/10.25120/qar.25.2022.3885",
-              "https://doi.org/10.1093/oxfordhb/9780190095611.013.51"
+              "https://www.nma.gov.au/defining-moments/resources/trade-with-the-makasar",
+              "https://onlinelibrary.wiley.com/doi/10.1002/arco.5301"
+            ]
+          },
+          {
+            "id": "ormi",
+            "label": "Ormi, Dauar Island, eastern Torres Strait",
+            "coordinates": [
+              144.03,
+              -9.93
+            ],
+            "date": "Dated stone assemblage about 2600–1700 cal BP",
+            "description": "A 2026 study links some stone at Ormi to the southwestern Torres Strait or Cape York. Earlier ceramic work also found links to southern New Guinea.",
+            "sources": [
+              "https://doi.org/10.1016/j.jasrep.2026.105959",
+              "https://www.sciencedirect.com/science/article/pii/S2352409X24003559"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Sourced materials across desert & river networks",
+          "heading": "Two ochre sources and how to tell them apart",
           "paragraphs": [
             {
-              "text": "Scientific provenance methods (LA-ICP-MS, portable XRF, XRD, and direct AMS radiocarbon on shells and wooden artifacts) now trace Aboriginal Australian exchange objects far beyond 19th-century ethnographic maps. Shimmering specular ochre from Wilgie Mia (WA) and Pukardu (SA) moved along structured Dreaming tracks carrying pituri (*Duboisia*) south from the Georgina–Mulligan basin.",
+              "text": "People used ochre to colour objects, bodies and rock surfaces. At Wilgie Mia, comparing trace elements can distinguish ochre samples from similar deposits nearby. At Bookartoo in the Flinders Ranges, historical accounts describe people carrying prized red ochre across inland networks. A mineral match can identify a likely source, while the route depends on other evidence.",
               "sources": [
-                "https://doi.org/10.1016/j.jas.2014.11.017",
-                "https://doi.org/10.1093/oxfordhb/9780190095611.013.21",
-                "https://doi.org/10.17348/era.10.0.037-044",
-                "https://doi.org/10.3853/j.0067-1975.37.1985.333"
-              ]
-            },
-            {
-              "text": "Across southeastern waterways, greenstone blanks from Mount William (*Wil-im-ee Moor-ring*) traveled >700 km along Murray–Darling kinship ties, mirrored in Northern Australia's *leilira* blades and maritime exchange across Torres Strait and Arnhem Land's trepang coasts.",
-              "sources": [
-                "https://doi.org/10.1080/00438243.1984.9979932",
-                "https://doi.org/10.1080/00934690.2017.1324354",
-                "https://doi.org/10.1080/00438243.1994.9980271",
-                "https://doi.org/10.22459/mhh.06.2013.01"
-              ]
-            }
-          ],
-          "columns": [
-            "Good / Quarry",
-            "Corridor Span",
-            "Provenance Method"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Pituri (*Duboisia hopwoodii*)",
-                "Mulligan River → Lake Eyre (>1,000 km)",
-                "Ethnohistorical quantification & Mithaka survey"
-              ],
-              "sources": [
-                "https://doi.org/10.17348/era.10.0.037-044",
-                "https://doi.org/10.15184/aqy.2021.31"
-              ]
-            },
-            {
-              "cells": [
-                "Wilgie Mia & Pukardu Ochre",
-                "Murchison/Flinders → Desert (>500 km)",
-                "LA-ICP-MS & XRD trace chemistry"
-              ],
-              "sources": [
-                "https://doi.org/10.1016/j.jas.2014.11.017",
-                "https://doi.org/10.1111/j.1475-4754.1998.tb00845.x"
-              ]
-            },
-            {
-              "cells": [
-                "Mount William Greenstone",
-                "Central Vic → Lower Murray (>700 km)",
-                "Thin-section & geochemical petrology"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/00438243.1984.9979932",
-                "https://doi.org/10.1080/03122417.2017.1351743"
-              ]
-            },
-            {
-              "cells": [
-                "Macassan Trepang & Trade",
-                "Makassar ↔ Arnhem & Kimberley",
-                "Pottery/bead archaeology & rock art"
-              ],
-              "sources": [
-                "https://doi.org/10.1080/03122417.2014.11682015",
-                "https://doi.org/10.1080/03122417.2015.11682040"
+                "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/wilgie-mia",
+                "https://www.sciencedirect.com/science/article/abs/pii/S0305440314004245",
+                "https://www.sea.museum/en/page/first-nations-songlines-what-did-they-trade",
+                "https://journals.australian.museum/media/Uploads/Journals/17646/333_complete.pdf"
               ]
             }
           ]
         },
         {
-          "heading": "Kimberley pearl shell, desert balers & sandstone grindstones",
+          "heading": "Pituri and gatherings in Channel Country",
           "paragraphs": [
             {
-              "text": "Directly radiocarbon-dated marine baler shells (*Melo*) and incised *riji* pearl-shell pendants found over 1,500 km inland across the Great Sandy and Gibson Deserts demonstrate continental social webs tying northwestern reef harvesters to Central Australian groups.",
+              "text": "The published reconstruction brings historical accounts of pituri, pigments and stone together with fieldwork in Mithaka Country. The study places the known Mulligan pituri groves in a smaller area than earlier accounts suggested. Archaeologists working with Mithaka Elders also documented sandstone grindstone quarries. Distinct commodities could pass through the same gatherings.",
               "sources": [
-                "https://doi.org/10.1080/03122417.2004.11681779",
-                "https://doi.org/10.1002/j.1834-4461.1939.tb00247.x",
                 "https://doi.org/10.15184/aqy.2021.31"
               ]
             }
           ]
         },
         {
-          "heading": "Arnhem Land–Makassar *trepang* fleets & Torres Strait mariners",
+          "heading": "Greenstone on Wurundjeri Woi Wurrung Country",
           "paragraphs": [
             {
-              "text": "Across Australia's northern seas, Yolŋu communities harvested sea cucumbers alongside monsoon fleets from Makassar (leaving rock-art paintings, tamarinds, and loanwords), while Torres Strait islanders mediated Papuan outriggers with Cape York ochre.",
+              "text": "At Wil-im-ee Moor-ring near Lancefield, quarry workers extracted diorite for axes. The Wurundjeri Woi Wurrung account records greenstone blanks reaching southern New South Wales and southeastern South Australia. It identifies other proposed destinations as unconfirmed and describes how the site is cared for today.",
               "sources": [
-                "https://doi.org/10.22459/mhh.06.2013",
-                "https://doi.org/10.1002/arco.5301",
-                "https://doi.org/10.25120/qar.25.2022.3885"
+                "https://www.wurundjeri.com.au/services/cultural-heritage/management-of-cultural-heritage-places/",
+                "https://www.wurundjeri.com.au/wp-content/uploads/2016/12/Kooyong-Project-for-Narrap-Projects.pdf#page=2"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Pearl shell from the western Kimberley",
+          "paragraphs": [
+            {
+              "text": "In the Bardi language, engraved pearl shell is known as riji or jakuli. Unengraved shell and engraved pieces both circulated and remain important in dance, ceremony and exchange. Museum records describe shell reaching communities far into the interior and as far as the southern coast.",
+              "sources": [
+                "https://museum.wa.gov.au/explore/lustre-online-text-panels/guwan/index.html",
+                "https://www.metmuseum.org/art/collection/search/313729"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Across the Torres Strait and the Arafura Sea",
+          "paragraphs": [
+            {
+              "text": "At Ormi on Dauar Island, a 2026 study linked some stone from layers dated to about 2600–1700 calibrated years ago to the southwestern Torres Strait or Cape York. Earlier work found pottery fabrics consistent with links to southern New Guinea and the western Torres Strait. Together the objects support movement in several directions.",
+              "sources": [
+                "https://doi.org/10.1016/j.jasrep.2026.105959",
+                "https://www.sciencedirect.com/science/article/pii/S2352409X24003559"
+              ]
+            },
+            {
+              "text": "Much later, crews from Makassar came seasonally to the Arnhem Land coast to collect trepang, or sea cucumber. Trading and working relationships with Yolŋu communities are well documented by the eighteenth century. Archaeological studies still differ over the earliest contacts. The last season was 1906–07.",
+              "sources": [
+                "https://www.nma.gov.au/defining-moments/resources/trade-with-the-makasar",
+                "https://onlinelibrary.wiley.com/doi/10.1002/arco.5301"
               ]
             }
           ]
@@ -1178,108 +1167,56 @@
       ],
       "sources": [
         {
-          "title": "Rachel Scadding (2014) · An LA-ICP-MS trace element classification of ochres in the Weld Range environ, Mid West region, Western Australia",
-          "url": "https://doi.org/10.1016/j.jas.2014.11.017"
+          "title": "Australian National Heritage listing, Wilgie Mia Aboriginal Ochre Mine",
+          "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/wilgie-mia"
         },
         {
-          "title": "Jillian Huntley (2021) · Australian Indigenous Ochres: Use, Sourcing, and Exchange",
-          "url": "https://doi.org/10.1093/oxfordhb/9780190095611.013.21"
+          "title": "The Weld Range study distinguishing Wilgie Mia and Little Wilgie ochres",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0305440314004245"
         },
         {
-          "title": "Vicky Winton (2014) · A mid- to late Holocene sequence from Weld Range, Mid West Western Australia, in local, regional and inter-regional context",
-          "url": "https://doi.org/10.1080/03122417.2014.11682037"
+          "title": "Australian National Maritime Museum, stories of First Nations goods and exchange",
+          "url": "https://www.sea.museum/en/page/first-nations-songlines-what-did-they-trade"
         },
         {
-          "title": "Mike A. Smith (2004) · Radiocarbon Dates For Baler Shell In The Great Sandy Desert",
-          "url": "https://doi.org/10.1080/03122417.2004.11681779"
+          "title": "Australian Museum, excavation and description of an ochre mine",
+          "url": "https://journals.australian.museum/media/Uploads/Journals/17646/333_complete.pdf"
         },
         {
-          "title": "F. D. McCarthy (1939) · “TRADE” IN ABORIGINAL AUSTRALIA, AND “TRADE” RELATIONSHIPS WITH TORRES STRAIT, NEW GUINEA AND MALAYA",
-          "url": "https://doi.org/10.1002/j.1834-4461.1939.tb00247.x"
-        },
-        {
-          "title": "Jennifer Lesley Silcock (2012) · Quantifying the Mulligan River Pituri Trade of Central Australia",
-          "url": "https://doi.org/10.17348/era.10.0.037-044"
-        },
-        {
-          "title": "Michael Westaway (2021) · Hidden in plain sight: the archaeological landscape of Mithaka Country, south-west Queensland",
+          "title": "Westaway and colleagues with Mithaka researchers, archaeological survey of Mithaka Country",
           "url": "https://doi.org/10.15184/aqy.2021.31"
         },
         {
-          "title": "Angela Ratsch (2010) · The pituri story: a review of the historical literature surrounding traditional Australian Aboriginal use of nicotine in Central Australia",
-          "url": "https://doi.org/10.1186/1746-4269-6-26"
+          "title": "Wurundjeri Woi Wurrung Cultural Heritage Aboriginal Corporation, Wil-im-ee Moor-ring",
+          "url": "https://www.wurundjeri.com.au/services/cultural-heritage/management-of-cultural-heritage-places/"
         },
         {
-          "title": "Nicolas Paterson (1985) · A Central Australian ochre mine",
-          "url": "https://doi.org/10.3853/j.0067-1975.37.1985.333"
+          "title": "Wurundjeri Woi Wurrung project account of the greenstone quarry and the distribution of axe blanks",
+          "url": "https://www.wurundjeri.com.au/wp-content/uploads/2016/12/Kooyong-Project-for-Narrap-Projects.pdf#page=2"
         },
         {
-          "title": "Isabel McBryde (2011) · Travellers in storied landscapes: a case study in exchanges and heritage",
-          "url": "https://doi.org/10.22459/ah.24.2011.10"
+          "title": "Western Australian Museum, Bardi-Jawi shell use and exchange",
+          "url": "https://museum.wa.gov.au/explore/lustre-online-text-panels/guwan/index.html"
         },
         {
-          "title": "Isabel McBryde (1984) · Kulin greenstone quarries: The social contexts of production and distribution for the Mt William site",
-          "url": "https://doi.org/10.1080/00438243.1984.9979932"
+          "title": "Metropolitan Museum of Art, documented western Kimberley engraved pearl shell",
+          "url": "https://www.metmuseum.org/art/collection/search/313729"
         },
         {
-          "title": "Adam Brumm (2010) · ‘The Falling Sky’: Symbolic and Cosmological Associations of the Mt William Greenstone Axe Quarry, Central Victoria, Australia",
-          "url": "https://doi.org/10.1017/s0959774310000223"
+          "title": "National Museum of Australia, Makasar trade and its Yolŋu history",
+          "url": "https://www.nma.gov.au/defining-moments/resources/trade-with-the-makasar"
         },
         {
-          "title": "Adam Brumm (2017) · The Alps, high gods, and the great flood: stone axe exchange and cosmology in Aboriginal south-eastern Australia – a response to Hiscock’s ‘Beyond the Dreamtime’",
-          "url": "https://doi.org/10.1080/03122417.2017.1351743"
+          "title": "Reassessment of early Southeast Asian voyaging dates in northern Australia",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/arco.5301"
         },
         {
-          "title": "Marshall Clark (2013) · Macassan History and Heritage: Journeys, Encounters and Influences",
-          "url": "https://doi.org/10.22459/mhh.06.2013"
+          "title": "Nutman and colleagues, October 2026 study of stone from Ormi",
+          "url": "https://doi.org/10.1016/j.jasrep.2026.105959"
         },
         {
-          "title": "Chris Urwin (2023) · Re‐assessing regional chronologies for island southeast Asian voyaging to Aboriginal Australia",
-          "url": "https://doi.org/10.1002/arco.5301"
-        },
-        {
-          "title": "Ian J. McNiven (2022) · Beyond bridge and barrier: Reconceptualising Torres Strait as a co-constructed border zone in ethnographic object distributions between Queensland and New Guinea",
-          "url": "https://doi.org/10.25120/qar.25.2022.3885"
-        },
-        {
-          "title": "Chris Urwin (2023) · Cross-Cultural Interaction across the Arafura and Timor Seas: Aboriginal People and Macassans in Northern Australia",
-          "url": "https://doi.org/10.1093/oxfordhb/9780190095611.013.51"
-        },
-        {
-          "title": "Val J. Attenbrow (2017) · Non-destructive Provenancing of Ground-Edged Mafic Artifacts: A Holocene Case Study from the Sydney Basin, Australia",
-          "url": "https://doi.org/10.1080/00934690.2017.1324354"
-        },
-        {
-          "title": "Robert Paton (1994) · Speaking through stones: A study from northern Australia",
-          "url": "https://doi.org/10.1080/00438243.1994.9980271"
-        },
-        {
-          "title": "Marshall Clark (2013) · Understanding the Macassans: A regional approach",
-          "url": "https://doi.org/10.22459/mhh.06.2013.01"
-        },
-        {
-          "title": "M. Jercher (1998) · RIETVELD X‐RAY DIFFRACTION AND X‐RAY FLUORESCENCE ANALYSIS OF AUSTRALIAN ABORIGINAL OCHRES*",
-          "url": "https://doi.org/10.1111/j.1475-4754.1998.tb00845.x"
-        },
-        {
-          "title": "Daryl Wesley (2014) · Earthenware of Malara, Anuru Bay:A reassessment of potsherds from a Macassan trepang processing site, Arnhem Land, Australia, and implications for Macassan trade and the trepang industry",
-          "url": "https://doi.org/10.1080/03122417.2014.11682015"
-        },
-        {
-          "title": "Daryl Wesley (2015) · ‘Small, individually nondescript and easily overlooked’1: Contact beads from northwest Arnhem Land in an Indigenous–Macassan–European hybrid economy",
-          "url": "https://doi.org/10.1080/03122417.2015.11682040"
-        },
-        {
-          "title": "Ingrid A. K. Ward (2019) · Insights into the procurement and distribution of fossiliferous chert artefacts across southern Australia from the archival record",
-          "url": "https://doi.org/10.1080/03122417.2019.1657320"
-        },
-        {
-          "title": "Marcia Langton (2014) · Trepang: China and the story of Macassan- Aboriginal Trade – Examining historical accounts as research tools for cultural materials conservation",
-          "url": "https://doi.org/10.1179/bac.2014.35.1.001"
-        },
-        {
-          "title": "Alexander Lee (2024) · The Macassan–Aboriginal relationship and the Commonwealth of Australia 1901–1906",
-          "url": "https://doi.org/10.1080/14490854.2024.2401562"
+          "title": "Petrographic evidence for pottery brought to the eastern Torres Strait",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2352409X24003559"
         }
       ],
       "relatedGuideIds": [
@@ -1979,10 +1916,10 @@
         "pacific"
       ],
       "category": "subjects",
-      "title": "Island Melanesia & Lapita: Obsidian Corridors, Villages & Chiefdoms",
-      "description": "Pleistocene crossings across the Bismarcks and Solomons, ~1200 BCE Lapita expansion to Vanuatu and New Caledonia, and Roviana war-canoe hillforts.",
-      "intro": "Inhabitants of New Ireland and Manus crossed open waters 45,000–21,000 years ago; millennia later, Lapita outrigger fleets fused local obsidian networks with Austronesian pottery to reach Vanuatu and New Caledonia in a historical blink.",
-      "scope": "Bismarcks (Talasea, Watom, Lou, Anir), Kilu/Solomons (Roviana hillforts), Teouma (Vanuatu), and Koné (New Caledonia).",
+      "title": "Island Melanesia and Lapita: settlements, obsidian and exchange",
+      "description": "Explore early sea crossings, excavated Lapita settlements and the movement of obsidian from New Britain to Vanuatu and New Caledonia.",
+      "intro": "Stone from New Britain reached Lapita communities thousands of kilometres away. That movement can be traced through the chemistry of individual flakes. The map puts those finds alongside a much earlier sea crossing to Buka and the much later fortifications of Roviana Lagoon.",
+      "scope": "Selected sites and sources in the Bismarcks, the Solomon Islands chain, Vanuatu and New Caledonia.",
       "map": {
         "bounds": [
           145,
@@ -1990,172 +1927,182 @@
           172,
           -1
         ],
-        "scope": "Major obsidian quarries, Lapita villages, cemeteries, and fortified lagoons across Island Melanesia.",
+        "scope": "Open a marker to see whether it represents an obsidian source, an excavated findspot or a different period of settlement.",
         "points": [
           {
-            "id": "talasea-watom",
-            "label": "Talasea, Makekur & Watom (New Britain)",
+            "id": "lou-anir",
+            "label": "Lou, Admiralty Islands",
             "coordinates": [
-              150.03,
-              -5.29
+              147.35,
+              -2.4
             ],
-            "date": "40,000 BP; 1200 BCE–100 CE",
-            "description": "Volcanic glass quarry and early Lapita stilt villages anchoring Near Oceania long-distance canoe voyages.",
+            "date": "Obsidian source",
+            "description": "Lou is a source of volcanic glass identified at sites across the region.",
             "sources": [
-              "https://doi.org/10.1080/03122417.1988.12093158",
-              "https://doi.org/10.22459/ta52.2019.09",
-              "https://doi.org/10.1002/arco.5188",
-              "https://doi.org/10.1080/00223344.2018.1561254"
+              "https://doi.org/10.3853/j.1835-4211.34.2021.1748"
             ]
           },
           {
-            "id": "lou-anir",
-            "label": "Lou (Manus) & Anir (New Ireland)",
+            "id": "talasea-watom",
+            "label": "Willaumez Peninsula, New Britain",
             "coordinates": [
-              147.34,
-              -2.39
+              150.02,
+              -5.32
             ],
-            "date": "21,000 BP; 1200 BCE–1000 CE",
-            "description": "Admiralty Islands obsidian that displaced New Britain sources across late Lapita and post-Lapita reefs.",
+            "date": "Obsidian source",
+            "description": "Researchers can distinguish geochemical groups within the Talasea area and match archaeological flakes to some of them.",
             "sources": [
-              "https://doi.org/10.1080/03122417.2003.11681772",
-              "https://doi.org/10.3853/j.0812-7387.29.2004.1411"
+              "https://doi.org/10.3853/j.1835-4211.34.2021.1748",
+              "https://doi.org/10.1016/S1251-8050(00)01411-7"
+            ]
+          },
+          {
+            "id": "talepakemalai",
+            "label": "Talepakemalai, Eloaua, Mussau",
+            "coordinates": [
+              149.64,
+              -1.58
+            ],
+            "date": "Early Lapita settlement",
+            "description": "Excavation found preserved posts, animal and plant remains, pottery and obsidian.",
+            "sources": [
+              "https://www.ioa.ucla.edu/talepakemalai"
+            ]
+          },
+          {
+            "id": "reber-rakival",
+            "label": "Reber–Rakival, Watom",
+            "coordinates": [
+              151.99,
+              -4.11
+            ],
+            "date": "SAC sequence about 2,800–2,350 years ago",
+            "description": "At this locality, cemetery and settlement deposits document the middle and late Lapita phases. Other Watom localities have older pottery.",
+            "sources": [
+              "https://doi.org/10.1038/s41559-025-02710-x"
+            ]
+          },
+          {
+            "id": "kilu",
+            "label": "Kilu, Buka Island",
+            "coordinates": [
+              154.64,
+              -5.4
+            ],
+            "date": "Occupied by around 33,000 calibrated years ago",
+            "description": "An early radiocarbon date of about 28,000 radiocarbon years calibrates to roughly 33,000 calendar years.",
+            "sources": [
+              "https://doi.org/10.1017/S0003598X00075104",
+              "https://doi.org/10.1007/s10814-020-09149-7"
             ]
           },
           {
             "id": "roviana-solomons",
-            "label": "Nusa Roviana & New Georgia (Solomon Islands)",
+            "label": "Nusa Roviana, western Solomon Islands",
             "coordinates": [
-              157.26,
-              -8.33
+              157.29,
+              -8.36
             ],
-            "date": "c. 1300–1900 CE",
-            "description": "Fortified coral hillforts, coastal *hope* shrines, and shell-ring economics fueling *tomoko* headhunting networks.",
+            "date": "Fortification after 1500 CE",
+            "description": "A ridge above the lagoon holds walls, a rock-cut ditch and shrines. Earlier evidence at the site predates the walls.",
             "sources": [
-              "https://doi.org/10.22459/ta51.2019.07",
-              "https://doi.org/10.1002/arco.5170",
-              "https://doi.org/10.1080/00438243.2024.2426704"
+              "https://press-files.anu.edu.au/downloads/press/n5484/html/ch08.xhtml"
             ]
           },
           {
             "id": "teouma-efate",
-            "label": "Teouma Cemetery (Efate, Vanuatu)",
+            "label": "Teouma, Efate, Vanuatu",
             "coordinates": [
-              168.39,
-              -17.78
+              168.4,
+              -17.77
             ],
-            "date": "c. 1050 BCE–200 CE",
-            "description": "Pioneering Remote Oceania necropolis preserving Talasea obsidian, Lapita cylinder urns, and genomic admixture transitions.",
+            "date": "Regular burials by 2940–2880 cal BP",
+            "description": "At this former shoreline, excavators found a cemetery and food refuse containing imported obsidian.",
             "sources": [
               "https://doi.org/10.1016/j.jas.2014.07.002",
-              "https://doi.org/10.1073/pnas.1516186113",
-              "https://doi.org/10.1353/asi.2010.0004",
-              "https://doi.org/10.1080/15564894.2014.921958"
+              "https://doi.org/10.1371/journal.pone.0090376",
+              "https://doi.org/10.3853/j.1835-4211.34.2021.1748"
             ]
           },
           {
             "id": "kone-new-caledonia",
-            "label": "Koné / Lapita Beach (New Caledonia)",
+            "label": "Xapetaʻa (Lapita), Foué near Koné",
             "coordinates": [
-              164.78,
-              -21.08
+              164.79,
+              -21.05
             ],
-            "date": "c. 1050 BCE–1878 CE",
-            "description": "Name-site Lapita settlement importing Bismarck volcanic glass prior to complex Kanak irrigated terraces.",
+            "date": "Lapita deposits about 3,000 years old",
+            "description": "The place that gave Lapita its archaeological name yielded decorated vessels and a small number of imported obsidian flakes.",
             "sources": [
-              "https://doi.org/10.1016/s1251-8050(00)01411-7",
-              "https://doi.org/10.1080/15564894.2023.2251115",
-              "https://doi.org/10.22459/ta52.2019.07"
+              "https://doi.org/10.1016/S1251-8050(00)01411-7",
+              "https://museenouvellecaledonie.gouv.nc/editions-publications/archeologie/lapita-collection-de-poteries-du-site-de-foue"
             ]
           }
         ]
       },
       "sections": [
         {
-          "heading": "Obsidian fingerprints & Remote Oceanic leapfrogs",
+          "heading": "Before Lapita: reaching Buka across open water",
           "paragraphs": [
             {
-              "text": "Pleistocene explorers first carried Talasea and Lou obsidian between New Ireland and Manus more than 20,000 years ago. From ~1200–1000 BCE, Lapita canoes pushed these standardized volcanic-glass blades over 3,000 km southeast into Vanuatu (Teouma), New Caledonia (Koné), and Fiji.",
+              "text": "The earliest excavated occupation at Kilu on Buka yielded ages around 28,000 radiocarbon years ago. Calibrated estimates place the early settlement around 33,000 calendar years ago. Even with lower sea levels, reaching the northern Solomon Islands chain from the Bismarcks required crossing open water.",
               "sources": [
-                "https://doi.org/10.1002/j.1834-4453.1997.tb00375.x",
-                "https://doi.org/10.1080/03122417.1988.12093158",
+                "https://doi.org/10.1017/S0003598X00075104",
+                "https://doi.org/10.1007/s10814-020-09149-7"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "A village at Talepakemalai and a cemetery on Watom",
+          "paragraphs": [
+            {
+              "text": "At Talepakemalai, wet conditions preserved wooden posts and stakes. Excavators also recovered food remains, obsidian flakes and pottery, giving a view of how people lived near the water. At Reber–Rakival on Watom, buried deposits include a later cemetery and pottery from multiple phases. Reber–Rakival and Talepakemalai are separate excavations with separate chronologies.",
+              "sources": [
+                "https://www.ioa.ucla.edu/talepakemalai",
+                "https://doi.org/10.1038/s41559-025-02710-x"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Teouma: burial dates, food and imported stone",
+          "paragraphs": [
+            {
+              "text": "A radiocarbon model places regular cemetery use by 2940–2880 calibrated years before present, with final burials around 2770–2710 cal BP. A few date ranges allow earlier use. Marine food affects radiocarbon measurements on human bone. The researchers compared associated shell rings against bone dates to test different corrections.",
+              "sources": [
+                "https://doi.org/10.1016/j.jas.2014.07.002"
+              ]
+            },
+            {
+              "text": "People buried their dead near what was then the edge of the bay. Isotopes indicate protein from reefs, inshore waters and land animals. Obsidian recovered from deposits at the site includes glass matched to the Willaumez Peninsula in New Britain.",
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0090376",
                 "https://doi.org/10.3853/j.1835-4211.34.2021.1748",
-                "https://doi.org/10.1002/arco.5322"
-              ]
-            },
-            {
-              "text": "Subsequent genetic and archaeological turnovers in Vanuatu and the Solomon Islands generated culturally rich, defended Melanesian polities—exemplified by Roviana Lagoon coral hillforts and long-distance war-canoe networks.",
-              "sources": [
-                "https://doi.org/10.1073/pnas.1516186113",
-                "https://doi.org/10.1080/15564894.2014.921958",
-                "https://doi.org/10.22459/ta51.2019.07",
-                "https://doi.org/10.1002/j.1834-4453.2010.tb00075.x"
-              ]
-            }
-          ],
-          "columns": [
-            "Site / Archipelago",
-            "Chronology",
-            "Key Evidence"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Bismarcks (Makekur, Watom)",
-                "1200 BCE–100 CE",
-                "Lapita stilt villages & Talasea/Lou quarries"
-              ],
-              "sources": [
-                "https://doi.org/10.22459/ta52.2019.09",
-                "https://doi.org/10.1080/00223344.2018.1561254"
-              ]
-            },
-            {
-              "cells": [
-                "Teouma (Vanuatu)",
-                "1050 BCE–200 CE",
-                "Founding cemetery, dentate pottery & ancient DNA"
-              ],
-              "sources": [
-                "https://doi.org/10.1016/j.jas.2014.07.002",
-                "https://doi.org/10.1073/pnas.1516186113"
-              ]
-            },
-            {
-              "cells": [
-                "Roviana (Solomon Islands)",
-                "1300–1900 CE",
-                "Coral hillforts & *tomoko* maritime raiding"
-              ],
-              "sources": [
-                "https://doi.org/10.22459/ta51.2019.07",
-                "https://doi.org/10.1002/arco.5170"
+                "https://doi.org/10.1016/j.jas.2014.07.002"
               ]
             }
           ]
         },
         {
-          "heading": "Bismarck origins: from 40 ka reefs to Makekur & Watom",
+          "heading": "Foué: how far can a flake take us?",
           "paragraphs": [
             {
-              "text": "Deep limestone caves on New Ireland and Manus establish over 40,000 years of open-water adaptation before Lapita stilt villages crystallized at Makekur (Arawe) and Watom Island around 3,300–2,700 BP.",
+              "text": "The almost complete decorated vessels found at Foué give a clearer view of Lapita designs than isolated sherds. Chemical analysis also traces some of the rare New Caledonian obsidian to New Britain. Sand and Sheppard proposed that small quantities moved in stages. A source match identifies where the glass formed. Each intermediate stop has to be established from other finds.",
               "sources": [
-                "https://doi.org/10.22459/ta26.2007.03",
-                "https://doi.org/10.22459/ta52.2019.09",
-                "https://doi.org/10.1080/00223344.2018.1561254"
+                "https://museenouvellecaledonie.gouv.nc/editions-publications/archeologie/lapita-collection-de-poteries-du-site-de-foue",
+                "https://doi.org/10.1016/S1251-8050(00)01411-7"
               ]
             }
           ]
         },
         {
-          "heading": "Post-Lapita transformations & Solomon hillfort chiefdoms",
+          "heading": "Roviana Lagoon: walls and shrines in a later landscape",
           "paragraphs": [
             {
-              "text": "Genetic sampling at Teouma combined with chemical pottery sourcing charts rapid post-Lapita Papuan admixture across Vanuatu, culminating millennia later in fortified New Georgia lagoons and *tomoko* war-canoe chiefdoms in the Solomons.",
+              "text": "On Nusa Roviana, the main fortification runs along about 700 metres of ridge. A shrine outside a wall has a thirteenth- to fourteenth-century date, while shell beneath the walls places construction after 1500 CE. Roviana oral histories identify named leaders and sacred places associated with the lagoon. The published fieldwork sets these accounts alongside the archaeological sequence.",
               "sources": [
-                "https://doi.org/10.1073/pnas.1516186113",
-                "https://doi.org/10.22459/ta52.2019.17",
-                "https://doi.org/10.22459/ta51.2019.07"
+                "https://press-files.anu.edu.au/downloads/press/n5484/html/ch08.xhtml"
               ]
             }
           ]
@@ -2163,112 +2110,44 @@
       ],
       "sources": [
         {
-          "title": "Jim Specht (1988) · Prehistoric Obsidian Exchange in Melanesia: A Perspective from the Talasea Sources",
-          "url": "https://doi.org/10.1080/03122417.1988.12093158"
+          "title": "Wickler and Spriggs, original Kilu excavation",
+          "url": "https://doi.org/10.1017/S0003598X00075104"
         },
         {
-          "title": "Jim Specht (2019) · New dates for the Makekur (FOH) Lapita pottery site, Arawe Islands, New Britain, Papua New Guinea",
-          "url": "https://doi.org/10.22459/ta52.2019.09"
+          "title": "Review of Pleistocene crossings and calibrated dates for Kilu",
+          "url": "https://doi.org/10.1007/s10814-020-09149-7"
         },
         {
-          "title": "Alana Pengilley (2019) · Detecting exchange networks in New Britain, Papua New Guinea: geochemical comparisons between axe‐adze blades and in situ volcanic rock sources",
-          "url": "https://doi.org/10.1002/arco.5188"
+          "title": "Kirch and colleagues, final Mussau excavation report",
+          "url": "https://www.ioa.ucla.edu/talepakemalai"
         },
         {
-          "title": "Émilie Dotte-Sarout (2019) · Lapita before Lapita: The Early Story of the Meyer/O’Reilly Watom Island Archaeological Collection",
-          "url": "https://doi.org/10.1080/00223344.2018.1561254"
+          "title": "2025 study of coastal Papua New Guinea, including the Reber–Rakival sequence",
+          "url": "https://doi.org/10.1038/s41559-025-02710-x"
         },
         {
-          "title": "Glenn R. Summerhayes (2003) · The rocky road: the selection and transport of Admiralties obsidian to Lapita communities",
-          "url": "https://doi.org/10.1080/03122417.2003.11681772"
-        },
-        {
-          "title": "Glenn R. Summerhayes (2004) · The nature of prehistoric obsidian importation to Anir and the development of a 3,000 year old regional picture of obsidian exchange within the Bismarck Archipelago, Papua New Guinea. In A Pacific Odyssey: Archaeology and Anthropology in the Western Pacific. Papers in Honour of Jim Specht",
-          "url": "https://doi.org/10.3853/j.0812-7387.29.2004.1411"
-        },
-        {
-          "title": "Tim Thomas (2019) · Axes of entanglement in the New Georgia group, Solomon Islands",
-          "url": "https://doi.org/10.22459/ta51.2019.07"
-        },
-        {
-          "title": "Martin Gibbs (2018) · Archaeology of the Solomon Islands By Richard Walter and Peter Sheppard Otago University Press, Dunedin, NZ, 2017 ISBN: 9780947522537. Pp. 200. NZD 50",
-          "url": "https://doi.org/10.1002/arco.5170"
-        },
-        {
-          "title": "Mark Golitko (2023) · Altered logics of production and exchange during the colonial encounter: historical changes in obsidian source acquisition in the Admiralty Islands",
-          "url": "https://doi.org/10.1080/00438243.2024.2426704"
-        },
-        {
-          "title": "Fiona Petchey (2014) · Radiocarbon dating of burials from the Teouma Lapita cemetery, Efate, Vanuatu",
-          "url": "https://doi.org/10.1016/j.jas.2014.07.002"
-        },
-        {
-          "title": "Frédérique Valentin (2015) · Early Lapita skeletons from Vanuatu show Polynesian craniofacial shape: Implications for Remote Oceanic settlement and Lapita origins",
-          "url": "https://doi.org/10.1073/pnas.1516186113"
-        },
-        {
-          "title": "Christian Reepmeyer (2010) · Provenance and Technology of Lithic Artifacts from the Teouma Lapita Site, Vanuatu",
-          "url": "https://doi.org/10.1353/asi.2010.0004"
-        },
-        {
-          "title": "Frédérique Valentin (2014) · Evidence for Social and Cultural Change in Central Vanuatu Between 3000 and 2000 BP: Comparing Funerary and Dietary Patterns of the First and Later Generations at Teouma, Efate",
-          "url": "https://doi.org/10.1080/15564894.2014.921958"
-        },
-        {
-          "title": "Christophe Sand (2000) · Long distance prehistoric obsidian imports in New Caledonia: characteristics and meaning",
-          "url": "https://doi.org/10.1016/s1251-8050(00)01411-7"
-        },
-        {
-          "title": "Mathieu Leclerc (2023) · The intentional variability of Lapita pottery fabrics",
-          "url": "https://doi.org/10.1080/15564894.2023.2251115"
-        },
-        {
-          "title": "Peter J Sheppard (2019) · Early Lapita colonisation of Remote Oceania: An update on the leapfrog hypothesis",
-          "url": "https://doi.org/10.22459/ta52.2019.07"
-        },
-        {
-          "title": "J. Peter White (1997) · Changing sources: early Lapita period obsidian in the Bismarck Archipelago",
-          "url": "https://doi.org/10.1002/j.1834-4453.1997.tb00375.x"
-        },
-        {
-          "title": "Christian Reepmeyer (2021) · Modelling prehistoric social interaction in the south-western Pacific: a view from the obsidian sources in northern Vanuatu. In From Field to Museum—Studies from Melanesia in Honour of Robin Torrence, ed. Jim Specht, Val Attenbrow, and Jim Allen",
+          "title": "Reepmeyer, obsidian sources and archaeological finds in the southwest Pacific",
           "url": "https://doi.org/10.3853/j.1835-4211.34.2021.1748"
         },
         {
-          "title": "Nicholas W. S. Hogg (2024) · A network of designs: studying Early Lapita exchange networks in the Bismarck Archipelago, Papua New Guinea through Social Network Analysis",
-          "url": "https://doi.org/10.1002/arco.5322"
+          "title": "Petchey and colleagues, radiocarbon dating at Teouma",
+          "url": "https://doi.org/10.1016/j.jas.2014.07.002"
         },
         {
-          "title": "Matthew Spriggs (2010) · A reanalysis of the Tikopia obsidians",
-          "url": "https://doi.org/10.1002/j.1834-4453.2010.tb00075.x"
+          "title": "Kinaston and colleagues, Teouma site and diet",
+          "url": "https://doi.org/10.1371/journal.pone.0090376"
         },
         {
-          "title": "William R. Dickinson (2013) · Petrography of Temper Sands in 112 Reconstructed Lapita Pottery Vessels from Teouma (Efate): Archaeological Implications and Relations to Other Vanuatu Tempers",
-          "url": "https://doi.org/10.70460/jpa.v4i2.113"
+          "title": "Sand and Sheppard, geology of obsidian found in New Caledonia",
+          "url": "https://doi.org/10.1016/S1251-8050(00)01411-7"
         },
         {
-          "title": "D. S. Sokolova (2026) · A History of Research of the Neolithic Necropolis at Teouma (Efate, Vanuatu)",
-          "url": "https://doi.org/10.17746/2658-6193.2026.32.1.459-466"
+          "title": "Museum of New Caledonia, excavated vessels from Foué",
+          "url": "https://museenouvellecaledonie.gouv.nc/editions-publications/archeologie/lapita-collection-de-poteries-du-site-de-foue"
         },
         {
-          "title": "Robin Torrence (1997) · Sociality and the short distance trader: intra‐regional obsidian exchange in the Willaumez region, Papua New Guinea",
-          "url": "https://doi.org/10.1002/j.1834-4453.1997.tb00373.x"
-        },
-        {
-          "title": "Patrick Vinton Kirch (1988) · Long‐distance exchange and Island colonization: The Lapita case",
-          "url": "https://doi.org/10.1080/00293652.1988.9965475"
-        },
-        {
-          "title": "Paul Dickinson (2021) · Narrow margins: standardised manufacturing of obsidian stemmed tools as evidence for craft specialisation and social networks in mid-Holocene New Britain. In From Field to Museum—Studies from Melanesia in Honour of Robin Torrence, ed. Jim Specht, Val Attenbrow, and Jim Allen",
-          "url": "https://doi.org/10.3853/j.1835-4211.34.2021.1747"
-        },
-        {
-          "title": "Jim Specht (2007) · Small islands in the big picture: the formative period of Lapita in the Bismarck Archipelago",
-          "url": "https://doi.org/10.22459/ta26.2007.03"
-        },
-        {
-          "title": "Mathieu Leclerc (2019) · Lapita to Post-Lapita transition: Insights from the chemical analysis of pottery from the sites of Teouma, Mangaasi, Vao and Chachara, Vanuatu",
-          "url": "https://doi.org/10.22459/ta52.2019.17"
+          "title": "Roviana landscape fieldwork and oral histories, with fort plans and photographs",
+          "url": "https://press-files.anu.edu.au/downloads/press/n5484/html/ch08.xhtml"
         }
       ],
       "relatedGuideIds": [

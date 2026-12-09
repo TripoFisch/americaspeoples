@@ -388,6 +388,29 @@ const openings: Partial<Record<string,Opening>> = {
       {label:'Maʻu Henua and Rapa Nui National Park',href:'https://www.rapanuinationalpark.com/en/'},
     ],
   },
+  'yap-rai': {
+    title:'From Palau’s quarries to Yap’s ceremonial grounds',
+    terrainAlt:'Relief of the western Caroline Islands showing Palau to the southwest and Yap to the northeast',
+    caption:'The islands are roughly 400 kilometres apart. Choose a quarry, gathering place or port to read about it. The Palau guide has a larger map of the area around Koror and Airai.',
+    labels:[{name:'PALAU',coordinates:[134.3,7.02]},{name:'YAP',coordinates:[138.24,9.80]}],
+    groups:[
+      {heading:'Quarries in Palau',tone:'green',places:[
+        {id:'omis',name:'Omis Cave · a tidal landing',record:'ym-omis-early-use',section:3,row:null,offset:[-38,-9]},
+        {id:'metuker',name:'Metuker ra Bisech · stone-moving works',record:'ym-metuker-quarry-onset',section:2,row:null,offset:[-8,-29]},
+        {id:'orrak',name:'Chelechol ra Orrak · cemetery and quarry',record:'ym-orrak-quarry',section:1,row:null,offset:[26,-26]},
+        {id:'uet',name:'Uet el Daob ma Uet el Beluu · inland quarry',record:'ym-uet-inland-quarry',section:0,row:null,offset:[39,4]},
+      ]},
+      {heading:'Ceremonial and trading places on Yap',tone:'blue',places:[
+        {id:'mangyol',name:'Mangyol and Baleyrach · gathering grounds',record:'ym-mangyol-ground',section:4,row:null,offset:[26,-8]},
+        {id:'taraang',name:'Taraang · O’Keefe’s trading base',record:'ym-taraang-trading-base',section:5,row:null,offset:[-23,16]},
+      ]},
+    ],
+    links:[
+      {label:'Close-up map of Palau',href:'palau.html#place-map'},
+      {label:'Quarry survey and radiocarbon results',href:'https://micronesica.org/sites/default/files/20_fitzpatrick_227-242.pdf'},
+      {label:'Historic sites on Yap',href:'https://whc.unesco.org/en/tentativelists/1994/'},
+    ],
+  },
   'palau': {
     title:'From Babeldaob’s terraces to Ulong and the Rock Islands',
     terrainAlt:'Relief map of Babeldaob, the Koror islands, Ulong and the Rock Islands Southern Lagoon',

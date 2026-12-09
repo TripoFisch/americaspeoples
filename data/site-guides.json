@@ -1184,7 +1184,7 @@
       "title": "Yap rai: stone, sea crossings and social value",
       "href": "sites/yap-rai.html",
       "region": "Yap · Palau · western Caroline Islands",
-      "description": "Follow the full undertaking: negotiated quarry access in Palau, skilled manufacture, provisioning and ocean transport, then the relationships through which a stone mattered on Yap. The evidence distinguishes a quarry, a voyage and a transfer of ownership.",
+      "description": "How did a stone cut in Palau become a valued object on Yap? Follow the quarries, the roughly 400-kilometre sea crossing and the ceremonial grounds where some finished disks still stand.",
       "recordIds": [
         "ym-metuker-quarry-onset",
         "ym-orrak-quarry",
@@ -1213,7 +1213,18 @@
       ],
       "parentGuideId": "micronesian-island-networks",
       "level": "complex",
-      "topicId": "rai-stone-money"
+      "topicId": "rai-stone-money",
+      "referenceRecordIds": [
+        "ym-omis-early-use"
+      ],
+      "mapRecordIds": [
+        "ym-omis-early-use",
+        "ym-metuker-quarry-onset",
+        "ym-orrak-quarry",
+        "ym-uet-inland-quarry",
+        "ym-mangyol-ground",
+        "ym-taraang-trading-base"
+      ]
     },
     {
       "id": "palau",

@@ -3669,6 +3669,42 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/1844_-_Myall_Creek_Massacre_and_Memorial_Site_-_The_Myall_Creek_Massacre_Memorial_%285056626b5%29.jpg",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "australian-exchange-mithaka-pituri-map",
+      "guideIds": [
+        "world-australian-trade-routes"
+      ],
+      "file": "mithaka-pituri-map.png",
+      "width": 1583,
+      "height": 1738,
+      "sha256": "e8b746c56381c0e6e95196e5e4ce186751eff0582f46350cc4cbdac53c9e5e6b",
+      "title": "Mithaka Country and the Channel Country exchange network",
+      "alt": "Historical reconstruction with arrows between inland exchange centres and symbols for sources of pituri, grinding stones, pigments and tools.",
+      "caption": "Figure 4 in Westaway and colleagues. N. J. Wright drew the reconstruction from historical accounts and field survey. The red outline on the map shows the smaller range of Mulligan pituri recorded by the ecological survey.",
+      "credit": "N. J. Wright / Michael C. Westaway and colleagues",
+      "sourceUrl": "https://www.cambridge.org/core/journals/antiquity/article/hidden-in-plain-sight-the-archaeological-landscape-of-mithaka-country-southwest-queensland/9661E7F90EB7ED535012484DC35FB01A",
+      "imageUrl": "https://static.cambridge.org/binary/version/id/urn%3Acambridge.org%3Aid%3Abinary%3A20210917145013927-0626%3AS0003598X21000314%3AS0003598X21000314_fig4.png?pub-status=live",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "lapita-teouma-efate-map",
+      "guideIds": [
+        "world-lapita-melanesia-obsidian"
+      ],
+      "file": "teouma-efate-map.png",
+      "width": 1572,
+      "height": 2012,
+      "sha256": "84d51b56e319d490dd40c9edec6c15efa025ddf7cba342434a081faccb74a34a",
+      "title": "Teouma on Efate",
+      "alt": "Research map locating Teouma beside the bay on Efate, Vanuatu.",
+      "caption": "Figure 2 in Kinaston and colleagues, showing Teouma on Efate. The cemetery stood at the edge of the bay when burials began. The site now lies inland on an uplifted reef terrace.",
+      "credit": "Rebecca Kinaston and colleagues / PLOS ONE",
+      "sourceUrl": "https://doi.org/10.1371/journal.pone.0090376.g002",
+      "imageUrl": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0090376.g002",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }

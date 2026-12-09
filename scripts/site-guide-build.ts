@@ -144,7 +144,7 @@ export async function buildSiteGuides():Promise<void> {
     const review = reports.get(guide.report);if(!review) throw Error('Missing research source status '+guide.report);
     const includedIds=new Set([...guide.recordIds,...guide.referenceRecordIds??[]]);
     const rows = records.filter(r => includedIds.has(r.id));
-    const maps=guide.kind==='culture'?[]:createGuideMaps(guide,records,guides);
+    const maps=guide.kind==='culture'&&!guide.mapRecordIds?[]:createGuideMaps(guide,records,guides).filter(map=>guide.kind!=='culture'||map.id===guide.id);
     const opening=guide.id==='teotihuacan' ? teotihuacanOpening() :
       guide.id==='calakmul' ? calakmulOpening() :
       guide.id==='chan-chan' ? chanChanOpening() :

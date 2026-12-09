@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.110 — December 8, 2026
+
+Reviews Aboriginal Australian exchange, Island Melanesia and Lapita, and Yap rai. Adds the original Mithaka and Teouma study maps and a navigable Yap and Palau relief.
+
 ## 0.43.107 — December 8, 2026
 
 Reviews eastern Polynesian voyages and Australian frontier histories. Separates dated quarry, village and exchange evidence in Polynesia and links individual frontier events to First Nations histories, archives and memorials.

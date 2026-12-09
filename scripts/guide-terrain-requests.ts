@@ -5,8 +5,8 @@ import {createGuideMaps} from '../src/site-overview-map';
 import {readWorldGuides} from './world-guide-data';
 import {worldMapLayout} from '../src/world-guide-model';
 
-const requests=siteGuides.filter(g=>g.kind!=='culture').flatMap(g=>{
- return createGuideMaps(g,dataset.records,siteGuides).map(map=>{const width=/^(chaco|machu-picchu)/.test(map.id)?4800:3600;
+const requests=siteGuides.filter(g=>g.kind!=='culture'||g.mapRecordIds).flatMap(g=>{
+ return createGuideMaps(g,dataset.records,siteGuides).filter(map=>g.kind!=='culture'||map.id===g.id).map(map=>{const width=/^(chaco|machu-picchu)/.test(map.id)?4800:3600;
   return {...map,outputPixels:[width,Math.round(width*(map.pixels?.[1]??600)/1200)]};});
 });
 mkdirSync('work',{recursive:true});
