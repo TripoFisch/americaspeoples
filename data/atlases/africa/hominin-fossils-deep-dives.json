@@ -8,24 +8,24 @@
       ],
       "category": "subjects",
       "title": "Australopithecus fossils and footprints across Africa",
-      "description": "Explore fossils and footprints from Ethiopia, Kenya, Tanzania, Chad and South Africa.",
-      "intro": "A jaw, a trail of footprints and a skeleton preserved in a cave give different clues to how early human relatives lived. This guide follows Australopithecus across eastern, central and southern Africa and explains how researchers date finds and identify species.",
-      "scope": "The map has 15 regional markers. The catalogue has 39 entries for fossil localities, footprint sites and individual layers.",
+      "description": "Compare Australopithecus fossils and foot trails across Africa, with separate pins for key discoveries and a sourced specimen catalogue.",
+      "intro": "Choose a site to compare the jaws and teeth of early australopiths, the tracks at Laetoli and later discoveries in southern African caves. The catalogue gives the fossil, its published age and which identifications are still debated.",
+      "scope": "Mapped localities and a detailed specimen catalogue from Chad, Ethiopia, Kenya, Tanzania and South Africa. Wider site markers approximate research areas. Individual ages and attributions are in the catalogue.",
       "map": {
         "bounds": [
-          14.0,
-          -31.0,
-          44.0,
-          19.0
+          14,
+          -31,
+          44,
+          19
         ],
-        "scope": "Continental African distribution linking Bahr el Ghazal (Chad), the Afar and Turkana rifts, high Rift shoulders near Nairobi, Laetoli, Makapansgat, Sterkfontein/Malapa, and Taung.",
+        "scope": "Choose a number to see the local evidence. Closely spaced sites have separate labels. Published site plans give finer detail where available.",
         "points": [
           {
             "id": "koro-toro",
             "label": "Koro Toro, Chad",
             "coordinates": [
               18.88,
-              16.0
+              16
             ],
             "date": "3.58 ± 0.27 Ma at KT 12",
             "description": "Cosmogenic dating of sediment at KT 12 gives the age estimate for the site that yielded the Abel jaw.",
@@ -63,29 +63,55 @@
           },
           {
             "id": "hadar",
-            "label": "Hadar (Lucy, AL 333, AL 129) & Dikika, Ethiopia",
+            "label": "Hadar",
             "coordinates": [
               40.61,
               11.15
             ],
-            "date": "3.42–2.95 Ma",
-            "description": "Richest East African A. afarensis assemblage including Lucy, Selam (DIK-1-1), AL 333 First Family, and AL 444-2.",
+            "date": "About 3.4–3.0 Ma",
+            "description": "The local fossils include Lucy, the A.L. 129-1 knee and the remains from A.L. 333. The Dikika juvenile is a separate discovery.",
             "sources": [
               "https://doi.org/10.1002/ajpa.21183"
             ]
           },
           {
+            "id": "dikika-juvenile",
+            "label": "Dikika",
+            "coordinates": [
+              40.63,
+              11.1
+            ],
+            "date": "About 3.3 Ma",
+            "description": "The juvenile skeleton DIK-1-1 was assigned to Australopithecus afarensis. The controversial marked bones at Dikika came from a separate locality.",
+            "sources": [
+              "https://doi.org/10.1038/nature05047"
+            ]
+          },
+          {
             "id": "middle-awash",
-            "label": "Middle Awash (Asa Issie, Belohdelie, Maka, Bouri), Ethiopia",
+            "label": "Asa Issie, Belohdelie and Maka",
             "coordinates": [
               40.53,
               10.27
             ],
-            "date": "4.2–2.5 Ma",
-            "description": "Asa Issie A. anamensis (4.2 Ma), Belohdelie (3.89 Ma), Maka (3.4 Ma), and Bouri A. garhi (2.5 Ma).",
+            "date": "Selected deposits c. 4.2–3.4 Ma",
+            "description": "Several Middle Awash localities preserve different australopiths. Hata at Bouri is younger and mapped separately.",
             "sources": [
               "https://doi.org/10.1038/nature04629",
               "https://doi.org/10.1038/366261a0"
+            ]
+          },
+          {
+            "id": "bouri-hata",
+            "label": "Bouri, Hata Member",
+            "coordinates": [
+              40.49,
+              10.25
+            ],
+            "date": "About 2.5 Ma",
+            "description": "The Hata Member yielded the fossil used to define Australopithecus garhi. Nearby bones with reported marks are separate finds.",
+            "sources": [
+              "https://doi.org/10.1126/science.284.5414.629"
             ]
           },
           {
@@ -119,27 +145,40 @@
           },
           {
             "id": "turkana-east",
-            "label": "Ileret, Allia Bay & Koobi Fora, Kenya",
+            "label": "Allia Bay and Koobi Fora",
             "coordinates": [
               36.28,
               4.1
             ],
-            "date": "4.3–3.0 Ma",
-            "description": "Oldest 4.3 Ma A. anamensis jaw at Ileret, 3.97 Ma Allia Bay, and Tulu Bor A. afarensis.",
+            "date": "Selected East Turkana finds c. 4.0–3.0 Ma",
+            "description": "The Allia Bay fossils helped define Australopithecus anamensis. The older Ileret jaw has its own marker.",
             "sources": [
               "https://doi.org/10.1016/j.jhevol.2024.103579",
               "https://doi.org/10.1038/376565a0"
             ]
           },
           {
+            "id": "ileret-area-40",
+            "label": "Ileret, East Turkana",
+            "coordinates": [
+              36.24,
+              4.3
+            ],
+            "date": "About 4.3 Ma",
+            "description": "The partial lower jaw KNM-ER 63000 came from Area 40 and was assigned to Australopithecus anamensis. The map marks the Ileret research locality.",
+            "sources": [
+              "https://pubmed.ncbi.nlm.nih.gov/39173445/"
+            ]
+          },
+          {
             "id": "kanapoi-lothagam",
-            "label": "Kanapoi, Lomekwi & Lothagam, West Turkana, Kenya",
+            "label": "Kanapoi and western Turkana",
             "coordinates": [
               35.85,
               2.35
             ],
-            "date": "5.0–3.5 Ma",
-            "description": "Type site of A. anamensis (Kanapoi), earlier Lothagam mandible, and Lomekwi Kenyanthropus platyops.",
+            "date": "Kanapoi fossils about 4.2–4.1 Ma",
+            "description": "Jaws, teeth and a tibia at Kanapoi helped define Australopithecus anamensis. The partial Lothagam jaw and the fossil cranium from Lomekwi are different finds.",
             "sources": [
               "https://doi.org/10.1038/376565a0",
               "https://doi.org/10.1002/ajpa.1330700406"
@@ -202,100 +241,98 @@
           },
           {
             "id": "cradle-humankind",
-            "label": "Sterkfontein, Gladysvale & Malapa, South Africa",
+            "label": "Sterkfontein Caves",
             "coordinates": [
               27.74,
-              -26.0
+              -26
             ],
-            "date": "About 3.7–2.0 Ma across dated contexts",
-            "description": "Sterkfontein, Gladysvale and Malapa preserve different australopith assemblages. Published dates for some Sterkfontein deposits disagree.",
+            "date": "Several cave fills with disputed ages",
+            "description": "Little Foot, the Member 4 assemblage and Jacovec come from different contexts. Researchers disagree over which geological samples date the fossils.",
             "sources": [
-              "https://doi.org/10.1016/j.jhevol.2018.04.004",
               "https://doi.org/10.1073/pnas.2123516119",
-              "https://doi.org/10.1038/nature14268",
-              "https://doi.org/10.17159/sajs.2017/20160085",
-              "https://doi.org/10.1002/evan.22049",
-              "https://doi.org/10.1073/pnas.2210627119",
-              "https://doi.org/10.1002/evan.21972",
-              "https://doi.org/10.1002/ajpa.1330920109",
-              "https://wiredspace.wits.ac.za/server/api/core/bitstreams/ee0b26ff-47e9-40fd-9cbd-c7ccffbdafc6/content"
+              "https://digitalcommons.usf.edu/kip_articles/4974/"
+            ]
+          },
+          {
+            "id": "malapa",
+            "label": "Malapa",
+            "coordinates": [
+              27.8,
+              -25.9
+            ],
+            "date": "1.977 Ma",
+            "description": "Two partial skeletons assigned to Australopithecus sediba, from a cave deposit capped by flowstone.",
+            "sources": [
+              "https://pubmed.ncbi.nlm.nih.gov/21903808/",
+              "https://doi.org/10.1371/journal.pone.0126904"
             ]
           },
           {
             "id": "taung",
-            "label": "Taung, North West, South Africa",
+            "label": "Taung, Buxton Limeworks",
             "coordinates": [
-              24.63,
-              -27.62
+              24.6332,
+              -27.6195
             ],
-            "date": "~3.03–2.58 Ma",
-            "description": "1924 discovery site of the Taung Child, type specimen of Australopithecus africanus.",
+            "date": "2.96–3.03 Ma in one 2026 model",
+            "description": "The Taung Child is the type of Australopithecus africanus. The new bracket uses geological samples. The fossil’s exact find layer is uncertain.",
             "sources": [
-              "https://doi.org/10.1098/rsbl.2024.0185"
+              "https://doi.org/10.1038/s44513-026-00008-2",
+              "https://taungskull.org/map.html"
             ]
           }
-        ]
+        ],
+        "heading": "Australopith finds from the Chad Basin to South Africa"
       },
       "sections": [
         {
-          "heading": "Early jaws and Australopithecus anamensis",
+          "heading": "East Turkana and the earliest jaws",
           "paragraphs": [
             {
-              "text": "The partial jaws from Lothagam and Tabarin are hard to classify. The earliest securely assigned A. anamensis specimen in this catalogue is the 4.3-million-year-old Ileret jaw. Kanapoi, Allia Bay and Asa Issie add jaws, teeth and limb bones. The Kanapoi tibia supports habitual upright walking.",
+              "text": "The partial Ileret jaw KNM-ER 63000, from Area 40, was assigned to *Australopithecus anamensis* and dated to about 4.3 million years ago. The slightly younger Kanapoi and Allia Bay finds include jaws, teeth and limbs. At Kanapoi, a shin bone provides evidence of walking upright.",
               "sources": [
-                "https://doi.org/10.1002/ajpa.1330700406",
-                "https://doi.org/10.4207/PA.2015.ART94",
-                "https://doi.org/10.1002/ajpa.1330720104",
-                "https://doi.org/10.1016/j.jhevol.2024.103579",
-                "https://doi.org/10.1007/978-94-007-5919-0_2",
-                "https://doi.org/10.1038/nature04629",
-                "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-anamensis",
-                "https://doi.org/10.1038/376565a0",
-                "https://doi.org/10.1038/29972"
+                "https://pubmed.ncbi.nlm.nih.gov/39173445/",
+                "https://www.nature.com/articles/29972"
               ]
             }
           ]
         },
         {
-          "heading": "Australopiths across eastern and central Africa",
+          "heading": "Fossils and foot trails in eastern and central Africa",
           "paragraphs": [
             {
-              "text": "A. afarensis is known from Laetoli, Woranso-Mille, Maka, Dikika and Hadar, with additional specimens from Kenya. A. deyiremeda overlaps it in time at Woranso-Mille. A later study linked the Burtele foot to A. deyiremeda based on teeth and jaws found at Burtele.",
+              "text": "At Woranso-Mille, the MRD cranium was assigned to *A. anamensis* at about 3.8 million years. Its describers proposed that it overlapped with *A. afarensis*. The 2025 Burtele study attributes a 3.4-million-year-old partial foot to *A. deyiremeda* on evidence from nearby jaws and teeth. At Laetoli, the trails record bipedal steps, and the species attribution is inferred.",
               "sources": [
-                "https://doi.org/10.1002/ajpa.21183",
-                "https://doi.org/10.1016/j.jhevol.2016.01.006",
-                "https://doi.org/10.1038/s41586-025-09714-4"
+                "https://doi.org/10.1038/s41586-019-1513-8",
+                "https://doi.org/10.1038/s41586-025-09714-4",
+                "https://www.nature.com/articles/s41586-021-04187-7"
               ]
             },
             {
-              "text": "The Abel jaw from KT 12 documents Australopithecus in the Chad Basin. In Ethiopia, Bouri preserves A. garhi. Teeth from Ledi-Geraru show that Australopithecus and early Homo were both present in the Afar region before 2.5 million years ago.",
+              "text": "The Abel jaw at Koro Toro extends the known distribution across the Chad Basin. In Ethiopia, Bouri yielded *A. garhi*. The 2026 Ledi-Geraru paper describes teeth that suggest another australopith alongside early *Homo* in the Afar before 2.5 million years ago.",
               "sources": [
-                "https://doi.org/10.1073/pnas.0708015105",
+                "https://doi.org/10.1126/science.284.5414.629",
                 "https://doi.org/10.1038/s41586-025-09390-4"
               ]
             }
           ]
         },
         {
-          "heading": "Southern African cave fossils and their dates",
+          "heading": "Southern African cave fossils and their ages",
           "paragraphs": [
             {
-              "text": "Caves at Sterkfontein, Gladysvale and Malapa preserve several australopith assemblages. Cosmogenic burial estimates put sampled sediment at Jacovec at about 3.61 million years and parts of Sterkfontein Member 4 at about 3.5–3.4 million. Comparisons with fossil animals and dates from cave flowstone have been used to argue for younger ages at Member 4. Researchers disagree over how the dated material relates to the fossils.",
+              "text": "At Sterkfontein, cosmogenic measurements on sediment give a date around 3.6 million years at Jacovec and about 3.5–3.4 million for sampled parts of Member 4. Other researchers used flowstones to argue for a younger Member 4. The dispute concerns which deposits date the fossils. The species assignment of Little Foot is a separate question.",
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2018.04.004",
                 "https://doi.org/10.1073/pnas.2123516119",
-                "https://doi.org/10.1038/nature14268",
-                "https://doi.org/10.17159/sajs.2017/20160085",
-                "https://doi.org/10.1002/evan.22049",
-                "https://doi.org/10.1073/pnas.2210627119",
-                "https://doi.org/10.1002/evan.21972"
+                "https://digitalcommons.usf.edu/kip_articles/4974/"
               ]
             },
             {
-              "text": "Researchers also disagree about species. Some assign Little Foot to A. prometheus. Other analyses treat much of the Sterkfontein material as variation within A. africanus. Dating the deposits and identifying the fossils are separate questions.",
+              "text": "The Taung Child was recovered during quarrying. A 2026 study proposes about 2.96–3.03 million years from the geological evidence. Its original find layer remains uncertain. At Malapa, the *A. sediba* skeletons come from a separate cave deposit dated to about 1.98 million years.",
               "sources": [
-                "https://doi.org/10.1002/evan.21972",
-                "https://doi.org/10.17159/sajs.2025/18571"
+                "https://doi.org/10.1038/s44513-026-00008-2",
+                "https://taungskull.org/map.html",
+                "https://pubmed.ncbi.nlm.nih.gov/21903808/"
               ]
             }
           ]
@@ -304,11 +341,11 @@
           "heading": "Catalogue of fossils and footprints",
           "paragraphs": [
             {
-              "text": "Entries are ordered by age. Each lists the evidence used to estimate its age and identify the species, with uncertainties noted where relevant.",
+              "text": "The catalogue gives published dates and proposed species for individual specimens and findspots. Ages based on surrounding rock or sediment are listed with their context.",
               "sources": [
-                "https://doi.org/10.1007/978-94-007-5919-0_2",
-                "https://doi.org/10.1007/978-94-007-5919-0_3",
-                "https://doi.org/10.5852/cr-palevol2024v23a29"
+                "https://pubmed.ncbi.nlm.nih.gov/39173445/",
+                "https://doi.org/10.1073/pnas.2123516119",
+                "https://doi.org/10.1038/s44513-026-00008-2"
               ]
             }
           ],
@@ -345,14 +382,14 @@
             },
             {
               "cells": [
-                "Ileret Area 8 (East Turkana, Kenya)",
-                "Australopithecus Anamensis",
-                "~4.3 million years ago (Tephrostratigraphy beneath the 4.2 Ma Moiti / Lonyumun Member horizons at Ileret)",
-                "A 4.3-million-year-old lower jaw from Ileret is the oldest known specimen assigned to Australopithecus anamensis."
+                "Ileret Area 40 (East Turkana, Kenya)",
+                "Australopithecus anamensis",
+                "About 4.3 million years ago",
+                "KNM-ER 63000 preserves diagnostic lower-jaw and tooth anatomy. It comes from Area 40 and predates the better-known Kanapoi assemblage."
               ],
               "sources": [
-                "https://doi.org/10.1016/j.jhevol.2024.103579",
-                "https://doi.org/10.1007/978-94-007-5919-0_2"
+                "https://pubmed.ncbi.nlm.nih.gov/39173445/",
+                "https://www.nature.com/articles/29972"
               ]
             },
             {
@@ -685,12 +722,13 @@
               "cells": [
                 "Taung child — revised Pliocene chronology",
                 "Australopithecus Africanus",
-                "2.96–3.03 million years ago · 2026 interpretation (Published approximate age or dating interval; the display uses 1950 minus calendar age for placement. This is not a continuous occupation interval.)",
-                "The juvenile type specimen of Australopithecus africanus documents an early southern African branch. A new flowstone and palaeomagnetic analysis proposes this age interval."
+                "2.96–3.03 Ma in the 2026 age model • original find layer remains uncertain",
+                "The juvenile skull is the type for A. africanus. A 2026 study combined uranium–lead dating on nearby flowstone and earlier palaeomagnetic evidence. The original excavation context prevents a direct fossil date."
               ],
               "sources": [
                 "https://www.nature.com/articles/s44513-026-00008-2",
-                "https://taungskull.org/map.html"
+                "https://taungskull.org/map.html",
+                "https://doi.org/10.1038/s44513-026-00008-2"
               ]
             },
             {
@@ -1058,13 +1096,68 @@
         {
           "url": "https://doi.org/10.1016/j.jhevol.2014.05.008",
           "title": "Ward et al. (2014) · Taxonomic affinity of the Pliocene hominin fossils from Fejej, Ethiopia"
+        },
+        {
+          "title": "Lewis and colleagues, KNM-ER 63000 from Ileret Area 40",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39173445/"
+        },
+        {
+          "title": "Leakey and colleagues, Kanapoi and Allia Bay dating and field context",
+          "url": "https://www.nature.com/articles/29972"
+        },
+        {
+          "title": "Alemseged and colleagues, the juvenile skeleton from Dikika",
+          "url": "https://doi.org/10.1038/nature05047"
+        },
+        {
+          "title": "Asfaw and colleagues, the description of Australopithecus garhi",
+          "url": "https://doi.org/10.1126/science.284.5414.629"
+        },
+        {
+          "title": "McNutt and colleagues, the Laetoli footprint comparison",
+          "url": "https://www.nature.com/articles/s41586-021-04187-7"
+        },
+        {
+          "title": "Pickering and Kramers, revised Sterkfontein flowstone chronology",
+          "url": "https://digitalcommons.usf.edu/kip_articles/4974/"
+        },
+        {
+          "title": "Macho and colleagues, Taung geological reassessment (2026)",
+          "url": "https://doi.org/10.1038/s44513-026-00008-2"
+        },
+        {
+          "title": "Pickering and colleagues, the age of the Malapa fossils",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21903808/"
+        },
+        {
+          "title": "Taphonomic study and location of the Malapa cave deposits",
+          "url": "https://doi.org/10.1371/journal.pone.0126904"
         }
       ],
       "relatedGuideIds": [
         "world-lucy",
         "world-pre-1ma-world",
         "world-human-family",
-        "world-neanderthal-fossils"
+        "world-neanderthal-fossils",
+        "world-bouri-hata",
+        "world-dikika-tools"
+      ],
+      "referenceMaps": [
+        {
+          "title": "Taung quarry and Dart deposits",
+          "url": "https://taungskull.org/map.html",
+          "description": "The survey distinguishes parts of the quarry associated with the Taung discovery."
+        },
+        {
+          "title": "Sterkfontein cave sections and dated samples",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9271183/",
+          "description": "Open the geological sections in Granger and colleagues’ study for the positions of Member 4 and Jacovec samples."
+        },
+        {
+          "title": "Laetoli trackways and footprint figures",
+          "url": "https://www.nature.com/articles/s41586-021-04187-7/figures/1",
+          "description": "The original study locates and compares the trackways at Sites A, G and S."
+        }
       ]
     },
     {
@@ -1081,10 +1174,10 @@
       "scope": "The map has 18 regional markers. The catalogue has 164 entries, including well-supported finds and disputed claims.",
       "map": {
         "bounds": [
-          -12.0,
-          -32.0,
-          126.0,
-          52.0
+          -12,
+          -32,
+          126,
+          52
         ],
         "scope": "Global >1.0 Ma Old World footprint spanning West Turkana, Afar, Chad, North Africa, South Africa, Zarqa/ʿUbeidiya, Dmanisi, Grăunceanu, Korolevo, Orce/Atapuerca, Pakistan/India, Shangchen/Xihoudu/Nihewan/Yunxian, Java, Flores, and Sulawesi.",
         "points": [
@@ -1134,7 +1227,7 @@
             "label": "Cradle of Humankind, Taung & Rietputs, South Africa (3.7–1.0 Ma)",
             "coordinates": [
               27.7,
-              -26.0
+              -26
             ],
             "date": "3.7–1.0 Ma",
             "description": "A. africanus/Little Foot/sediba, Paranthropus, early H. erectus (Drimolen), and 1.55 Ma Rietputs 15 Acheulean.",
@@ -1203,7 +1296,7 @@
             "label": "Pirro Nord, Monte Poggiolo and Vallonnet",
             "coordinates": [
               11.9,
-              44.0
+              44
             ],
             "date": "Early Pleistocene • site ages differ",
             "description": "Stone artifacts were found in Italy and southeastern France. At Pirro Nord, fossil-based estimates and numerical dating have yielded different ages.",
@@ -1221,8 +1314,8 @@
             "id": "iberia-pre1m",
             "label": "Orce, Atapuerca TE7–9 & Barranc de la Boella (1.4–1.0 Ma)",
             "coordinates": [
-              -3.0,
-              40.0
+              -3,
+              40
             ],
             "date": "1.4–1.0 Ma",
             "description": "Orce BL-0/FN3 (1.4 Ma), 1.4–1.1 Ma ATE7-1 ('Pink') face at Sima del Elefante, and ~1.0 Ma Acheulean at Boella.",
@@ -1306,7 +1399,7 @@
             "id": "yunxian-yuanmou",
             "label": "Yunxian, Longgupo & Yuanmou, S./Central China (2.4–1.6 Ma)",
             "coordinates": [
-              108.0,
+              108,
               29.5
             ],
             "date": "2.4–1.6 Ma",

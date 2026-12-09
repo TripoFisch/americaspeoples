@@ -846,13 +846,15 @@
       ],
       "category": "subjects",
       "title": "Australopithecus fossils and footprints across Africa",
-      "description": "Explore fossils and footprints from Ethiopia, Kenya, Tanzania, Chad and South Africa.",
+      "description": "Compare Australopithecus fossils and foot trails across Africa, with separate pins for key discoveries and a sourced specimen catalogue.",
       "href": "sites/world-australopithecus-fossils.html",
       "relatedGuideIds": [
         "world-lucy",
         "world-pre-1ma-world",
         "world-human-family",
-        "world-neanderthal-fossils"
+        "world-neanderthal-fossils",
+        "world-bouri-hata",
+        "world-dikika-tools"
       ]
     },
     {

@@ -720,6 +720,13 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-australopithecus-fossils.html");
+  assert.equal(await page.locator("#area-map svg a").count(),19);
+  await page.locator("#area-map svg a").last().click();
+  await page.waitForURL(/#find-taung$/);
+  assert.match(await page.locator(".guide-map-popup:not([hidden])").textContent(),/2.96–3.03/);
+  await page.getByText("Open the full specimen catalogue",{exact:true}).click();
+  await page.getByRole("row",{name:/Ileret Area 40/}).waitFor();
   await page.goto(url + "sites/world-earliest-activity.html");
   await page.getByRole("link",{name:"Compare the ten oldest sites"}).click();
   await page.waitForURL(/#oldest-tool-sites$/);

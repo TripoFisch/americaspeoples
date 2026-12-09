@@ -2567,9 +2567,9 @@
       "width": 1200,
       "height": 800,
       "sha256": "f43c9397024337683e77711bdee7b7b030e82455f7a98bc960070fcb1091c82c",
-      "title": "Australopithecus: Every Published Fossil Locality Across Africa",
+      "title": "Inside Sterkfontein Caves",
       "alt": "In the Sterkfontein caves.",
-      "caption": "In the Sterkfontein caves.",
+      "caption": "Sterkfontein’s cave system. The original geological sections locate the different deposits and dating samples.",
       "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sterkfontein_Caves_37.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sterkfontein_Caves_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -4101,6 +4101,24 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/HMS_Beagle_by_Conrad_Martens.jpg",
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "taung-child-three-part-cast",
+      "guideIds": [
+        "world-australopithecus-fossils"
+      ],
+      "file": "taung-child-three-part-cast.jpg",
+      "width": 1550,
+      "height": 1284,
+      "sha256": "4da9e038f48c5b153563695c1484b16d2b8456354730dd08c65c1648d33225d6",
+      "title": "Cast of the Taung Child skull",
+      "alt": "Three casts showing the Taung Child’s braincase impression, face and lower jaw.",
+      "caption": "A three-part cast of the Taung Child, the specimen that defines Australopithecus africanus. Photograph resized.",
+      "credit": "Didier Descouens / Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australopithecus_africanus_-_Cast_of_taung_child.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Australopithecus_africanus_-_Cast_of_taung_child.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
   ]
 }
