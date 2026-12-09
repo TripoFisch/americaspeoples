@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.136 — December 8, 2026
+
+Highlights the Congo and Lualaba on the opening map, adds the major rapids and the Iyonda-Centre finds, and shows a NASA photograph of Malebo Pool.
+
 ## 0.43.135 — December 8, 2026
 
 Compares four expansion hypotheses in the opening figure and locates the archaeological evidence separately.

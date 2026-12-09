@@ -166,7 +166,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Lucy and her world](../../../sites/world-lucy.html)
 - [x] [Ten early traces of hominin activity](../../../sites/world-earliest-activity.html)
 - [x] [The Bantu Expansion Across Sub-Saharan Africa](../../../sites/world-bantu-dispersal.html)
-- [ ] [The Congo River: connections, rapids and rainforest histories](../../../sites/world-congo-river.html)
+- [x] [The Congo River: connections, rapids and rainforest histories](../../../sites/world-congo-river.html)
 - [ ] [The Rosetta Stone](../../../sites/world-rosetta-stone.html)
 - [ ] [Ethiopian & Eritrean Highland Traditions: Aksum, Lalibela & Gondar](../../../sites/world-ethiopian-highland-tradition.html)
 - [ ] [The Swahili Coast: Coral-Stone Towns of Africa’s Monsoon Shore](../../../sites/world-swahili-coast-world.html)

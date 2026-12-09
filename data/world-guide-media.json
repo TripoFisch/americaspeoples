@@ -4228,6 +4228,24 @@
       "imageUrl": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/725a/9372543/c019fdca936d/pnas.2112853119fig01.jpg",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "pool-malebo-nasa",
+      "guideIds": [
+        "world-congo-river"
+      ],
+      "file": "pool-malebo-nasa.jpg",
+      "width": 1000,
+      "height": 659,
+      "sha256": "da1f7e89cb9dbf6fec2fd6e61cd240f6f209225388d17e273aca1b4c0c8514f5",
+      "title": "Malebo Pool from the International Space Station",
+      "alt": "The Congo River widens around islands and sandbars and narrows again beside Kinshasa and Brazzaville.",
+      "caption": "Image ISS007-E-6305, taken June 6, 2003. The river narrows at the downstream end of the pool, where the first lower Congo rapids begin.",
+      "credit": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+      "sourceUrl": "https://esrs.jsc.nasa.gov/SearchPhotos/photo.pl?frame=6305&mission=ISS007&roll=E",
+      "imageUrl": "https://esrs.jsc.nasa.gov/DatabaseImages/EO/highres/ISS007/ISS007-E-6305.JPG",
+      "license": "Public domain",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     }
   ]
 }

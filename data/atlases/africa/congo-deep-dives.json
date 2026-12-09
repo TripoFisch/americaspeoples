@@ -8,9 +8,9 @@
       ],
       "category": "subjects",
       "title": "The Congo River: connections, rapids and rainforest histories",
-      "description": "How a river basin connected communities, divided journeys and shaped settlement, exchange and colonial extraction.",
-      "intro": "The Congo is a network of rivers, wetlands and demanding transitions between navigable reaches. Its history belongs to the people who fished, farmed, made pots, carried goods and negotiated crossings along it, long before European survey maps.",
-      "scope": "A basin-wide reading from early riverbank archaeology to colonial transport through 1934. Modern ecological studies explain the landscape; their publication dates are not dates for ancient settlement.",
+      "description": "Follow the Congo from the Atlantic to the upper Lualaba. See where rapids interrupted navigation and where settlements, fishing and trade took shape.",
+      "intro": "From Kisangani to Malebo Pool the Congo carries boats through the heart of Central Africa. At both ends, rapids interrupt the journey. Follow the river to see how those breaks shaped trade and how excavated pottery and food remains reveal older settlements.",
+      "scope": "The map follows the main river from the Atlantic through the forest basin to the upper Lualaba. It marks major transfers, archaeological localities and the Kongo capital.",
       "map": {
         "bounds": [
           10,
@@ -18,7 +18,7 @@
           33,
           6
         ],
-        "scope": "The full basin setting, from the Atlantic outlet and lower rapids to the central forest and eastern tributaries. Numbered reference areas are deliberately broad. Modern river lines are generalized geographic context, not reconstructed ancient channels or proven trade tracks.",
+        "scope": "Dark blue follows the Congo and upper Lualaba. Light blue marks other waterways. Select a numbered place to see the evidence.",
         "points": [
           {
             "id": "mouth",
@@ -28,64 +28,55 @@
               -6
             ],
             "date": "Geographic reference; historical navigation",
-            "description": "The river mouth and lower river open toward the Atlantic, but the reach inland includes major barriers to continuous navigation.",
+            "description": "The estuary opens the lower river to the Atlantic. Ocean-going traffic can reach Matadi, downstream of the main cataracts.",
             "sources": [
               "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_8876827_000/pages/ldpd_8876827_000_00000013.html",
-              "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+              "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310709/",
+              "https://documents1.worldbank.org/curated/en/382491468243905682/pdf/multi-page.pdf"
             ]
           },
           {
             "id": "matadi",
-            "label": "Matadi and the lower-river transition",
+            "label": "Matadi, downstream railway terminus",
             "coordinates": [
               13.45,
               -5.82
             ],
             "date": "Railway inaugurated in 1898",
-            "description": "A downstream port linked by railway to the Pool. The line bypassed the difficult lower-river reach.",
+            "description": "The railway to the Pool opened in 1898. It carried passengers and cargo around the rapids that separated the river port from inland navigation.",
             "sources": [
               "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_8876827_000/pages/ldpd_8876827_000_00000013.html",
               "https://consciencebibliotheek.be/nl/congo-in-de-erfgoedbibliotheek"
             ]
           },
           {
-            "id": "pool",
-            "label": "Malebo Pool: Kinshasa and Brazzaville",
+            "id": "inga",
+            "label": "Inga, lower Congo rapids",
             "coordinates": [
-              15.4,
-              -4.25
+              13.62,
+              -5.52
             ],
-            "date": "Geographic reference; later colonial transport hub",
-            "description": "The Pool marks a major transition between lower-river rapids and the long middle-river navigation system; this marker is a regional reference, not an ancient town founding.",
+            "date": "Barrier on the lower river",
+            "description": "The steep lower reach forced through traffic to transfer around the rapids. Inga now uses part of this fall for hydropower.",
+            "sources": [
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310709/",
+              "https://documents1.worldbank.org/curated/en/382491468243905682/pdf/multi-page.pdf"
+            ]
+          },
+          {
+            "id": "pool",
+            "label": "Malebo Pool, Kinshasa and Brazzaville",
+            "coordinates": [
+              15.49,
+              -4.28
+            ],
+            "date": "Middle-river transfer point",
+            "description": "The Congo widens into a pool before it narrows into a rapid-filled channel. Kinshasa and Brazzaville stand on opposite banks near its downstream end.",
             "sources": [
               "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_8876827_000/pages/ldpd_8876827_000_00000013.html",
-              "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
-            ]
-          },
-          {
-            "id": "tumba",
-            "label": "Lake Tumba and inner-basin survey region",
-            "coordinates": [
-              18,
-              -0.75
-            ],
-            "date": "Archaeological sequences over roughly the last 2,500 years",
-            "description": "River-focused surveys record pottery and occupation around the lake and neighboring waterways. A regional sequence does not date every bank.",
-            "sources": [
-              "https://banturivers.eu/en/archaeology/"
-            ]
-          },
-          {
-            "id": "kisangani",
-            "label": "Kisangani and northeastern tributaries",
-            "coordinates": [
-              25.2,
-              0.52
-            ],
-            "date": "Surveyed occupations about 2,200–1,900 BP",
-            "description": "The project reports dated settlement evidence on the Aruwimi, Lomami and Lindi. This point locates the study region, not a single excavation or calibrated calendar date.",
-            "sources": [
-              "https://banturivers.eu/en/archaeology/"
+              "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310709/"
             ]
           },
           {
@@ -96,15 +87,41 @@
               -6.27
             ],
             "date": "Kingdom active from the 14th to 19th centuries",
-            "description": "The capital lay south of the river. Its location helps distinguish the Kongo kingdom from the much larger drainage basin and from modern states.",
+            "description": "Kongo’s political and spiritual capital stood on a plateau south of the river. Portuguese buildings and Christian monuments were added to the existing capital after contact in the fifteenth century.",
             "sources": [
               "https://whc.unesco.org/en/list/1511/",
               "https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom"
             ]
           },
           {
+            "id": "tumba",
+            "label": "Lake Tumba and the early river surveys",
+            "coordinates": [
+              18,
+              -0.75
+            ],
+            "date": "Archaeological sequences over roughly the last 2,500 years",
+            "description": "Archaeologists explored locations from Lake Tumba northward toward the Lulonga, recording separate pottery traditions along the waterways.",
+            "sources": [
+              "https://banturivers.eu/en/archaeology/"
+            ]
+          },
+          {
+            "id": "iyonda",
+            "label": "Iyonda-Centre, inner Congo Basin",
+            "coordinates": [
+              18.26,
+              -0.16
+            ],
+            "date": "Early Iron Age and later occupations",
+            "description": "Excavations found Imbonga Phase pottery and plant remains. The finds help date the ways people used forest resources.",
+            "sources": [
+              "https://doi.org/10.1007/s00334-021-00865-8"
+            ]
+          },
+          {
             "id": "sangha",
-            "label": "Sangha forest region",
+            "label": "Sangha forest, northern tributary region",
             "coordinates": [
               16.55,
               2.61
@@ -116,116 +133,120 @@
             ]
           },
           {
+            "id": "kisangani",
+            "label": "Kisangani, head of middle-river navigation",
+            "coordinates": [
+              25.2,
+              0.52
+            ],
+            "date": "Middle-river port below Boyoma Falls",
+            "description": "Routes downriver lead into the forest basin. Separate archaeological surveys have dated settlements along the Aruwimi, the Lomami and the Lindi.",
+            "sources": [
+              "https://banturivers.eu/en/archaeology/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310709/",
+              "https://doi.org/10.1177/00020397241272221"
+            ]
+          },
+          {
+            "id": "boyoma",
+            "label": "Wagenia Falls, lowest Boyoma cataract",
+            "coordinates": [
+              25.22,
+              0.5
+            ],
+            "date": "Boundary between upper and middle reaches",
+            "description": "The falls interrupt through navigation. The Wagenia fishing tradition uses the rapids to set traps in the current.",
+            "sources": [
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310709/",
+              "https://doi.org/10.1177/00020397241272221"
+            ]
+          },
+          {
             "id": "lualaba",
-            "label": "Upper Lualaba reference",
+            "label": "Upper Lualaba, west of the Katanga highlands",
             "coordinates": [
               25.55,
               -8.6
             ],
             "date": "Geographic reference",
-            "description": "An upstream branch of the Congo system. This reference point supplies whole-basin orientation and makes no claim about an ancient settlement date.",
+            "description": "The upper Congo is called the Lualaba. Its waters run north toward the Boyoma Falls and Kisangani.",
             "sources": [
-              "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+              "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310709/"
             ]
           }
-        ]
+        ],
+        "heading": "The Congo River from the Atlantic to the Lualaba"
       },
       "sections": [
         {
-          "heading": "Water connects places, but not without interruptions",
+          "heading": "Where the river journey breaks",
           "paragraphs": [
             {
-              "text": "A river line can make movement look effortless. The Congo’s lower rapids and deeply cut channels complicate that picture. Research on lower-river fish populations shows how strong currents and isolated hydraulic environments can divide even organisms living in the same river. For people, a regional transport history must distinguish navigable reaches, crossings and the work of carrying goods around obstacles.",
+              "text": "On the lower Congo the long reach of cataracts between Malebo Pool and Matadi interrupts river traffic to the Atlantic. Above the Pool, the middle reach runs about 1,740 km to Kisangani. At the Boyoma Falls, goods and travelers must transfer again to reach the upper Lualaba.",
               "sources": [
-                "https://www.amnh.org/explore/news-blogs/congo-fish-diversity"
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310709/",
+                "https://documents1.worldbank.org/curated/en/382491468243905682/pdf/multi-page.pdf"
               ]
             },
             {
-              "text": "The nineteenth-century railway proposal explicitly linked Matadi with the Pool. Read beside the terrain, it explains why the railway and steam navigation formed a combined system rather than a single uninterrupted boat route from the ocean. The project’s promotional language should not be taken as a neutral account of the people, labor or land it affected.",
+              "text": "At the lowest Boyoma cataract, Wagenia fishers set traps in fast water. The conditions that stop a through journey support a fishery and a different way of using the river.",
               "sources": [
-                "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_8876827_000/pages/ldpd_8876827_000_00000013.html"
+                "https://doi.org/10.1177/00020397241272221"
               ]
             }
           ]
         },
         {
-          "heading": "Archaeology follows pottery, settlements and survey limits",
+          "heading": "Pottery and food on the riverbanks",
           "paragraphs": [
             {
-              "text": "The BANTURIVERS project reports settlements along northeastern tributaries dating to about 2,200–1,900 BP. Pottery, stone artifacts and manufacturing debris survive better than many organic materials in acidic forest soils. Their distributions can reveal contact and changing practices, but a shared pottery style is not by itself the track of a migrating people.",
+              "text": "Excavations at Iyonda-Centre tie Imbonga Phase pottery to early occupation in the Inner Congo Basin. The plant evidence records people using forest resources, though early staple crops remain unevenly documented.",
+              "sources": [
+                "https://doi.org/10.1007/s00334-021-00865-8"
+              ]
+            },
+            {
+              "text": "Surveys farther east found settlements along the Aruwimi, Lomami and Lindi dating to about 2,200–1,900 years ago. The nearby stretches between surveyed places still hold gaps in the evidence.",
               "sources": [
                 "https://banturivers.eu/en/archaeology/"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "heading": "Forest and wetland histories",
+          "paragraphs": [
             {
-              "text": "Survey by river is productive in dense forest, and also creates a bias: evidence near accessible banks is easier to find. Thin inland coverage must not become an empty interior on our historical map. The guide therefore treats its archaeological markers as surveyed regions and keeps the reported BP dates separate from precise calendar-year claims.",
+              "text": "Cores from the central basin place the start of peat accumulation at about 10,600 years ago. These wetland deposits preserve the history of water and vegetation. Archaeological excavation supplies separate evidence for when people lived along particular waterways.",
               "sources": [
-                "https://banturivers.eu/en/archaeology/"
+                "https://www.nature.com/articles/nature21048",
+                "https://doi.org/10.1007/s00334-021-00865-8"
               ]
             }
           ]
         },
         {
-          "heading": "A forest landscape with a long environmental history",
+          "heading": "The Kongo kingdom and the Atlantic",
           "paragraphs": [
             {
-              "text": "Peat research in the Cuvette Centrale records long-term accumulation of plant material in waterlogged conditions. These archives reveal environmental change on a different timescale from a king’s reign or a voyage. Wetlands store carbon and shape where travel and cultivation are practical; their present extent should not be projected unchanged into every prehistoric period.",
+              "text": "Mbanza Kongo was the kingdom’s political and spiritual capital from the fourteenth century. After contact with Portugal in the fifteenth century, diplomacy, Christianity and Atlantic commerce reshaped the capital. The trade also included the trafficking of enslaved people.",
               "sources": [
-                "https://www.nature.com/articles/nature21048"
-              ]
-            },
-            {
-              "text": "The Sangha landscape makes the tributary network visible. The UNESCO property crosses three modern states, while the forest and waterways continue across those lines. Conservation descriptions are useful for landscape context but are not substitutes for the histories and land relationships of the people living in the basin.",
-              "sources": [
-                "https://whc.unesco.org/en/list/1380/"
+                "https://whc.unesco.org/en/list/1511/",
+                "https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom"
               ]
             }
           ]
         },
         {
-          "heading": "Kongo, the Atlantic and overlapping political geographies",
+          "heading": "The railway around the rapids",
           "paragraphs": [
             {
-              "text": "Mbanza Kongo was a political and spiritual capital of the kingdom whose history extends from the fourteenth to nineteenth centuries. The kingdom, the Congo drainage basin and the modern countries named Congo are different geographical entities. Plotting the capital south of the main river makes that distinction tangible.",
+              "text": "Stanley’s 1877 journals record places, payments and ivory carriers along an already inhabited river. Two decades later the railway from Matadi to the Pool bypassed the lower rapids. The 1898 inauguration album documents the opening, while other records in the same library describe rubber quotas imposed on villages under colonial rule.",
               "sources": [
-                "https://whc.unesco.org/en/list/1511/"
-              ]
-            },
-            {
-              "text": "Museum accounts document diplomacy, Christianity and trade connecting Kongo with Europe. Those connections also intersected the trafficking of enslaved people. A later political layer must represent particular rulers, periods and regions of influence rather than coloring the entire river basin as a single kingdom.",
-              "sources": [
-                "https://www.afrikamuseum.be/en/discover/history_articles/kongo-kingdom",
-                "https://whc.unesco.org/en/list/1511/"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Survey maps and colonial extraction",
-          "paragraphs": [
-            {
-              "text": "Stanley’s 1877 journals preserve place names, route sketches, payments and lists concerning ivory carriers. They record a European expedition moving through an already inhabited and connected world. The maps are historical evidence with an author and purpose, not the moment the river began to have a human history.",
-              "sources": [
-                "https://www.africamuseum.be/nl/research/collections_libraries/human_sciences/archives/stanley/journal?g=03&p=01"
-              ]
-            },
-            {
-              "text": "The 1898 railway inauguration album marks a transport change that helped connect river reaches to export channels. The same library account describes village rubber quotas under colonial rule. Connections on a map can represent coercion and extraction as well as voluntary exchange; their historical meaning belongs in the accompanying evidence.",
-              "sources": [
-                "https://consciencebibliotheek.be/nl/congo-in-de-erfgoedbibliotheek"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "What a later moving map should distinguish",
-          "paragraphs": [
-            {
-              "text": "The present guide supports a layered approach: geographic river reference; dated archaeological observations; specific political centers; and separately documented transport infrastructure. Broad blue river lines are not dated trade routes. A later route needs evidence for its cargo, participants, direction or termini, and period before it becomes an animated connection.",
-              "sources": [
-                "https://banturivers.eu/en/archaeology/",
-                "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_8876827_000/pages/ldpd_8876827_000_00000013.html",
-                "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+                "https://www.africamuseum.be/nl/research/collections_libraries/human_sciences/archives/stanley/journal?g=03&p=01",
+                "https://consciencebibliotheek.be/nl/congo-in-de-erfgoedbibliotheek",
+                "https://documents1.worldbank.org/curated/en/382491468243905682/pdf/multi-page.pdf"
               ]
             }
           ]
@@ -271,6 +292,22 @@
         {
           "title": "Natural Earth: modern river and lake centerline data",
           "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Bates et al. (2024) · River science in the Congo basin",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11310709/"
+        },
+        {
+          "title": "World Bank · Congo river transport and transfers between reaches",
+          "url": "https://documents1.worldbank.org/curated/en/382491468243905682/pdf/multi-page.pdf"
+        },
+        {
+          "title": "Neumann et al. · Iyonda-Centre and Iron Age plant use",
+          "url": "https://doi.org/10.1007/s00334-021-00865-8"
+        },
+        {
+          "title": "Congo river transport and the Wagenia Falls",
+          "url": "https://doi.org/10.1177/00020397241272221"
         }
       ],
       "referenceMaps": [
@@ -286,6 +323,7 @@
         }
       ],
       "relatedGuideIds": [
+        "world-bantu-dispersal",
         "world-great-zimbabwe",
         "world-kilwa-kisiwani",
         "world-voyages-africa"
