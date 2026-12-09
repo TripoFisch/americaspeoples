@@ -9,9 +9,9 @@
       ],
       "category": "subjects",
       "title": "Early Art & First Settlements of Africa and the Middle East (to 100 BCE)",
-      "description": "From Middle Stone Age Blombos ochre and Qurta Pleistocene cliffs through Natufian hamlets, Göbekli Tepe, ʿAin Ghazal, Green Sahara pastoralists, Nubian kingdoms, Nok furnaces and Carthage up to 100 BCE.",
-      "intro": "Symbolic rock art and sedentary human architecture co-evolved across Africa and Southwest Asia long before conventional classical histories begin. This synthesis tracks the full dual arc through 100 BCE: Pleistocene cave and cliff art from Blombos to Qurta alongside early stone-built villages, temples, Sahara cattle sanctuaries, Dilmun seaports, early West and East African metallurgy centers and Phoenician-Amazigh harbors.",
-      "scope": "Synthesizes 65 newly expanded Africa & Middle East records alongside the broader Holocene–Pleistocene world catalogue through 100 BCE.",
+      "description": "Compare dated drawings and rock art with early houses, monuments and ports in Africa and the Middle East.",
+      "intro": "A painted flake, a rock shelter and a group of houses preserve different parts of past lives. Use the map to compare selected sites in Africa and the Middle East, then open the photographs and surveys to see what was actually found.",
+      "scope": "Representative finds of art, settlement and urban life through 100 BCE. Several rock-art landscapes continued in use later. Dates for an entire landscape seldom fix the age of an individual panel.",
       "map": {
         "bounds": [
           -18,
@@ -19,309 +19,377 @@
           62,
           43
         ],
-        "scope": "Africa, Levant, Anatolia, Arabia & Iranian Plateau projection mapping 22 foundational early-art and pre-100 BCE habitation landmarks.",
+        "scope": "Choose a number for a dated object, settlement or rock-art area. Some marks represent wider survey landscapes.",
         "points": [
           {
             "id": "afme-blombos",
-            "label": "Blombos & Elands Bay (SA)",
+            "label": "Blombos Cave",
             "coordinates": [
               21.22,
               -34.41
             ],
-            "date": "c. 75,000–100 BCE",
-            "description": "MSA ochre engraving workshops & Holocene coastal shell middens.",
+            "date": "About 100,000 and 73,000 years ago",
+            "description": "The ochre workshop and the drawn lines come from different levels. The drawing is on a small stone flake.",
             "sources": [
-              "https://whc.unesco.org/en/list/985/"
+              "https://doi.org/10.1038/s41586-018-0514-3",
+              "https://doi.org/10.1126/science.1211535"
+            ]
+          },
+          {
+            "id": "afme-apollo",
+            "label": "Apollo 11 rock shelter, southern Namibia",
+            "coordinates": [
+              16.27,
+              -27.34
+            ],
+            "date": "Roughly 30,000 calendar years ago",
+            "description": "Painted stones were recovered from deposits dated with associated material. The point marks the wider research area.",
+            "sources": [
+              "https://ufg.phil-fak.uni-koeln.de/fileadmin/ufg/pdf/Mitarbeiter/Richter/Sonderdrucke/2008/Richter2008b.pdf#page=7"
             ]
           },
           {
             "id": "afme-drakensberg",
-            "label": "Drakensberg Game Pass & Cederberg (SA)",
+            "label": "Maloti-Drakensberg",
             "coordinates": [
               29.63,
               -29.36
             ],
-            "date": "c. 4000 BCE–1850 CE",
-            "description": "San polychrome eland overhangs & Karoo dolerite art.",
+            "date": "Multiple generations of paintings",
+            "description": "Shelters preserve images made by San communities. Many panels have no secure individual dates.",
             "sources": [
               "https://whc.unesco.org/en/list/985/"
             ]
           },
           {
             "id": "afme-twyfel",
-            "label": "Twyfelfontein & Spitzkoppe (Namibia)",
+            "label": "ǀUi-ǁAes (Twyfelfontein)",
             "coordinates": [
               14.37,
               -20.59
             ],
-            "date": "c. 4000 BCE–1500 CE",
-            "description": "Desert sandstone spring engravings & granite paintings.",
+            "date": "Mainly within the past several thousand years",
+            "description": "Sandstone engravings include animals, varied tracks and other marks.",
             "sources": [
-              "https://whc.unesco.org/en/list/985/"
+              "https://whc.unesco.org/en/list/1255/"
             ]
           },
           {
             "id": "afme-chongoni",
-            "label": "Chongoni & Mwela Rocks (Malawi/Zambia)",
+            "label": "Chongoni, Malawi",
             "coordinates": [
               34.28,
               -14.23
             ],
-            "date": "c. 2000 BCE–1900 CE",
-            "description": "UNESCO BaTwa red geometrics & Chewa Nyau murals.",
+            "date": "Multiple rock-art traditions",
+            "description": "Shelters preserve paintings by hunter-gatherers and later farming communities.",
             "sources": [
               "https://whc.unesco.org/en/list/476/"
             ]
           },
           {
             "id": "afme-kondoa",
-            "label": "Kondoa & Katuruka (Tanzania)",
+            "label": "Kondoa, Tanzania",
             "coordinates": [
               35.83,
               -4.72
             ],
-            "date": "c. 4000 BCE–100 BCE",
-            "description": "Kolo gneiss rock paintings & Urewe early steel furnaces.",
+            "date": "Multiple phases",
+            "description": "An area of painted rock shelters with hunting, herding and farming traditions represented.",
             "sources": [
-              "https://whc.unesco.org/en/list/476/"
+              "https://whc.unesco.org/en/list/1183/"
             ]
           },
           {
             "id": "afme-laasgeel",
-            "label": "Laas Geel & Dhambalin (Horn)",
+            "label": "Laas Geel, Somaliland",
             "coordinates": [
               44.45,
               9.78
             ],
-            "date": "c. 5000–350 BCE",
-            "description": "Somaliland decorated cattle alcoves & Eritrea Ona villages.",
+            "date": "Age of individual panels uncertain",
+            "description": "Shelters preserve paintings of cattle and people. The style offers clues for comparison.",
             "sources": [
-              "https://whc.unesco.org/en/list/476/"
+              "https://africanrockart.britishmuseum.org/country/somaliland/laas-geel/"
             ]
           },
           {
             "id": "afme-qurta",
-            "label": "Qurta & Badari–Naqada (Upper Egypt)",
+            "label": "Qurta, Upper Egypt",
             "coordinates": [
-              32.95,
-              24.47
+              32.94,
+              24.55
             ],
-            "date": "c. 15,000–3100 BCE",
-            "description": "OSL-dated Pleistocene aurochs art & Predynastic Nile towns.",
+            "date": "At least about 15,000 years old at a sampled panel",
+            "description": "Luminescence dating of sediment over an engraved surface gives a minimum age for the covered marks.",
             "sources": [
               "https://doi.org/10.1017/S0003598X00061998"
             ]
           },
           {
             "id": "afme-sura",
-            "label": "Wadi Sura Cave of Beasts (SW Egypt)",
+            "label": "Wadi Sura, Gilf Kebir",
             "coordinates": [
               25.23,
               23.62
             ],
-            "date": "c. 6500–4500 BCE",
-            "description": "Mid-Holocene Gilf Kebir floating figures & hand stencils.",
+            "date": "Early to middle Holocene by comparison",
+            "description": "The Cave of Swimmers and Cave of Beasts are separate painted shelters in the same area.",
             "sources": [
-              "https://doi.org/10.1017/S0003598X00101334"
+              "https://hbi.uni-koeln.de/files/media/PDF/Buecher/Wadi_Sura/AP26_24-27_f%C3%B6rster_kuper_catching.pdf"
             ]
           },
           {
             "id": "afme-tassili",
-            "label": "Tassili & Tadrart Acacus (Sahara)",
+            "label": "Tassili n’Ajjer, Algeria",
             "coordinates": [
-              9.45,
-              24.55
+              8.8,
+              24.6
             ],
-            "date": "c. 9000–1500 BCE",
-            "description": "Green Sahara pastoral shelters & early Saharan dairying.",
+            "date": "Multiple periods",
+            "description": "Rock-art landscapes preserve depictions of people, wild animals and herds.",
             "sources": [
               "https://whc.unesco.org/en/list/179/"
             ]
           },
           {
-            "id": "afme-dabous",
-            "label": "Dabous Giraffes (Niger)",
+            "id": "afme-acacus",
+            "label": "Tadrart Acacus, Libya",
             "coordinates": [
-              7.58,
-              18.02
+              10.1,
+              24.83
             ],
-            "date": "c. 6500–4000 BCE",
-            "description": "World's largest monumental engraved sandstone giraffes.",
+            "date": "Multiple periods",
+            "description": "Surviving paintings and engravings come from different styles and phases of use.",
             "sources": [
-              "https://whc.unesco.org/en/list/179/"
+              "https://whc.unesco.org/en/list/287/"
             ]
           },
           {
             "id": "afme-taruga",
-            "label": "Taruga / Nok & Dhar Oualata (W. Africa)",
+            "label": "Taruga, Nigeria",
             "coordinates": [
               7.22,
               8.98
             ],
-            "date": "c. 1900–100 BCE",
-            "description": "Mauritanian stone towns, Akjoujt copper & Nok iron-terracotta villages.",
+            "date": "First millennium BCE",
+            "description": "Excavated furnaces document one phase of West African ironworking.",
             "sources": [
               "https://doi.org/10.1007/s10437-009-9051-7"
             ]
           },
           {
             "id": "afme-kerk",
-            "label": "Kerkouane, Utica & Lixus (Maghreb)",
+            "label": "Kerkouane, Tunisia",
             "coordinates": [
-              11.09,
-              36.94
+              11.1,
+              36.95
             ],
-            "date": "c. 900–100 BCE",
-            "description": "Punic-Amazigh harbor towns & High Atlas Oukaïmeden carvings.",
+            "date": "Punic occupation",
+            "description": "An excavated town with streets, dwellings and associated cemeteries.",
             "sources": [
               "https://whc.unesco.org/en/list/332/"
             ]
           },
           {
             "id": "afme-mallaha",
-            "label": "Ain Mallaha & ʿAin Ghazal (Levant)",
+            "label": "Eynan / Ain Mallaha",
             "coordinates": [
-              35.98,
-              31.99
+              35.57,
+              33.08
             ],
-            "date": "c. 12,500–5500 BCE",
-            "description": "Natufian stone hamlets & PPNB lime-plaster human statues.",
+            "date": "Natufian, before farming",
+            "description": "Excavated stone-founded buildings document repeated settlement in the Upper Jordan Valley.",
             "sources": [
-              "https://doi.org/10.1017/CBO9780511978807.010",
-              "https://doi.org/10.1016/j.jaa.2007.01.003"
+              "https://archeologie.culture.gouv.fr/fr/eynan-mallaha",
+              "https://doi.org/10.1017/9781316106754.034"
+            ]
+          },
+          {
+            "id": "afme-ain-ghazal",
+            "label": "ʿAin Ghazal, Jordan",
+            "coordinates": [
+              35.976,
+              31.995
+            ],
+            "date": "Neolithic",
+            "description": "A village with lime-plaster figures deposited in caches.",
+            "sources": [
+              "https://doi.org/10.1017/CBO9780511978807.010"
             ]
           },
           {
             "id": "afme-gobekli",
-            "label": "Göbekli Tepe & Çayönü (SE Anatolia)",
+            "label": "Göbekli Tepe",
             "coordinates": [
               38.92,
               37.22
             ],
-            "date": "c. 9600–7000 BCE",
-            "description": "T-pillar sanctuaries, earliest terrazzo floors & native copper.",
+            "date": "From the tenth millennium BCE",
+            "description": "Stone enclosures with carved T-shaped pillars, built before pottery appeared at the site.",
             "sources": [
-              "https://doi.org/10.1017/CBO9780511978807.010"
+              "https://whc.unesco.org/en/list/1572/"
             ]
           },
           {
             "id": "afme-catalhoyuk",
-            "label": "Çatalhöyük & Gordion (Anatolia)",
+            "label": "Çatalhöyük",
             "coordinates": [
               32.83,
               37.67
             ],
-            "date": "c. 7400–189 BCE",
-            "description": "Roof-entry Neolithic town murals to Phrygian citadels.",
+            "date": "Seventh to sixth millennia BCE, eastern mound",
+            "description": "Adjoining houses preserve murals, plaster reliefs and burials beneath floors.",
             "sources": [
-              "https://doi.org/10.1017/CBO9780511978807.010"
+              "https://whc.unesco.org/en/list/1405/"
             ]
           },
           {
             "id": "afme-ebla",
-            "label": "Abu Hureyra, Ebla & Mari (Syria)",
+            "label": "Ebla (Tell Mardikh)",
             "coordinates": [
-              40.89,
-              34.55
+              36.798,
+              35.8
             ],
-            "date": "c. 11,000–1600 BCE",
-            "description": "PPNA communal silos to Ebla tablets & Mari Palace frescoes.",
+            "date": "Bronze Age",
+            "description": "The royal archives include cuneiform tablets from the third millennium BCE.",
             "sources": [
-              "https://doi.org/10.1016/j.jaa.2007.01.003"
+              "https://orienteantico.unimi.it/en/ebla-landscape/ebla-mardikh/"
             ]
           },
           {
             "id": "afme-jarmo",
-            "label": "Jarmo, Nippur & Susa (Zagros–Iran)",
+            "label": "Jarmo, Iraqi Kurdistan",
             "coordinates": [
-              48.24,
-              32.19
+              44.93,
+              35.556
             ],
-            "date": "c. 7500–100 BCE",
-            "description": "Early Zagros farming villages to Elamite Susa & Sumer.",
+            "date": "Neolithic",
+            "description": "The settlement has early agricultural evidence, with a dated pre-pottery layer around 7470–7070 BCE.",
             "sources": [
-              "https://whc.unesco.org/en/list/1192/"
+              "https://discovery.ucl.ac.uk/id/eprint/10180863/"
             ]
           },
           {
             "id": "afme-camel",
-            "label": "The Camel Site & Ḥimā (Arabia)",
+            "label": "Camel Site, northern Arabia",
             "coordinates": [
               39.96,
               29.88
             ],
-            "date": "c. 5600–100 BCE",
-            "description": "Neolithic Al-Jawf camel reliefs & Southern Arabian cliff archives.",
+            "date": "About 5600–5000 BCE in the study’s model",
+            "description": "Life-sized camel and equid reliefs. The chronology draws on several lines of evidence.",
             "sources": [
               "https://doi.org/10.1016/j.jasrep.2021.103165"
             ]
           },
           {
+            "id": "afme-nefud",
+            "label": "Southern Nefud survey region",
+            "coordinates": [
+              40.55,
+              27.7
+            ],
+            "date": "About 12,000 years ago for dated contexts",
+            "description": "Engravings and archaeological evidence from three survey areas. The map shows the region rather than individual panels.",
+            "sources": [
+              "https://doi.org/10.1038/s41467-025-63417-y"
+            ]
+          },
+          {
             "id": "afme-dilmun",
-            "label": "Qalʿat al-Bahrain & Bat (Arabian Gulf)",
+            "label": "Qalʿat al-Bahrain",
             "coordinates": [
               50.52,
               26.23
             ],
-            "date": "c. 3000–100 BCE",
-            "description": "Dilmun harbor & Omani Magan copper-smelting towers.",
+            "date": "Multiple urban phases",
+            "description": "Excavations trace the harbor town of Dilmun and its later history.",
             "sources": [
               "https://whc.unesco.org/en/list/1192/"
             ]
           },
           {
             "id": "afme-gobustan",
-            "label": "Gobustan & Teymareh (Caucasus–Iran)",
+            "label": "Gobustan, Azerbaijan",
             "coordinates": [
               49.38,
               40.1
             ],
-            "date": "c. 12,000–100 BCE",
-            "description": "Epipaleolithic Caspian cliff engravings & Zagros ibex valleys.",
+            "date": "Multiple periods",
+            "description": "A landscape of rock engravings, settlement traces and burials.",
             "sources": [
-              "https://doi.org/10.1017/S0003598X00061998"
+              "https://whc.unesco.org/en/list/1076/"
             ]
           }
-        ]
+        ],
+        "heading": "Rock art, early houses and ports"
       },
       "sections": [
         {
-          "heading": "Before Agriculture: Late Pleistocene Art & Sedentary Hamlets",
+          "heading": "Drawings, painted stones and engraved walls",
           "paragraphs": [
             {
-              "text": "Rock art in Africa and Southwest Asia extends deep into the Pleistocene—from geometric engraved ochre at Blombos (~73 ka) and painted stone plaques at Apollo 11 (~27 ka) to the OSL-dated naturalistic aurochs panels overlooking the Upper Egyptian Nile at Qurta (>15 ka) and Antalya cave engravings at Öküzini. By 12,500–9600 BCE, Natufian communities at Ain Mallaha and Epipaleolithic Villagers at Abu Hureyra built circular stone-founded hamlets before full cereal domestication.",
+              "text": "At Blombos, researchers found an ochre-processing kit in deposits roughly 100,000 years old and a small flake with drawn red lines in a younger layer, around 73,000 years old. At the Apollo 11 shelter in Namibia, excavated slabs bear painted figures. Dates come from their archaeological layers.",
               "sources": [
-                "https://doi.org/10.1017/S0003598X00061998",
-                "https://doi.org/10.1016/j.jaa.2007.01.003"
+                "https://doi.org/10.1038/s41586-018-0514-3",
+                "https://doi.org/10.1126/science.1211535",
+                "https://ufg.phil-fak.uni-koeln.de/fileadmin/ufg/pdf/Mitarbeiter/Richter/Sonderdrucke/2008/Richter2008b.pdf#page=7"
+              ]
+            },
+            {
+              "text": "The engravings at Qurta are on a rock face. Sediment later covered part of one panel. Dating that sediment sets a minimum age for the covered marks without dating the moment they were made.",
+              "sources": [
+                "https://doi.org/10.1017/S0003598X00061998"
               ]
             }
           ]
         },
         {
-          "heading": "Neolithic Sanctuaries, Green Sahara Galleries & Bronze Age Worlds",
+          "heading": "Reading the painted landscapes",
           "paragraphs": [
             {
-              "text": "Across the Early and Middle Holocene, stone sanctuaries at Göbekli Tepe and Karahan Tepe, ʿAin Ghazal's plaster statues, Çatalhöyük's domestic wall murals, and Arabia's life-sized Camel Site sculptures coincided with the wet African Humid Period that turned Tassili n'Ajjer, Tadrart Acacus, Wadi Sura and Niger's Dabous into fertile grazing savannas. By the Bronze and Early Iron Ages, urban archives at Ebla, Mari, Susa and Dilmun stood contemporary with Kushite Kawa/Musawwarat, Eritrean Ona stone towns, Mauritanian Dhar Oualata and Akjoujt copper mines, Nigerian Nok terracotta-and-iron furnaces, Buhaya steel smelters and Punic harbors through 100 BCE.",
+              "text": "Tassili n’Ajjer, Tadrart Acacus and Wadi Sura contain many panels accumulated over time. At Wadi Sura, the Cave of Swimmers and Cave of Beasts are separate shelters. Overlapping figures can reveal the order in which some marks were made.",
               "sources": [
-                "https://doi.org/10.1016/j.jasrep.2021.103165",
-                "https://doi.org/10.1017/S0003598X00101334",
-                "https://doi.org/10.1017/CBO9780511978807.010",
-                "https://doi.org/10.1007/s10437-009-9051-7",
                 "https://whc.unesco.org/en/list/179/",
-                "https://whc.unesco.org/en/list/1192/",
-                "https://whc.unesco.org/en/list/332/"
+                "https://whc.unesco.org/en/list/287/",
+                "https://hbi.uni-koeln.de/files/media/PDF/Buecher/Wadi_Sura/AP26_24-27_f%C3%B6rster_kuper_catching.pdf"
+              ]
+            },
+            {
+              "text": "In northern Arabia, a 2025 study associated large engravings with evidence of activity around 12,000 years ago in parts of the southern Nefud. The separately studied Camel Site has a younger proposed date. The field photograph and outlines show how researchers read the carvings at Jebel Misma.",
+              "sources": [
+                "https://doi.org/10.1038/s41467-025-63417-y",
+                "https://doi.org/10.1016/j.jasrep.2021.103165"
               ]
             }
           ]
         },
         {
-          "heading": "Timeline Density Through 100 BCE",
+          "heading": "Early settlements in Southwest Asia",
           "paragraphs": [
             {
-              "text": "Every added habitation site (`amea-hab-*`) closes cleanly at or before 100 BCE (or marks clear pre-100 BCE primary layers), while rock-art traditions extending through the second millennium retain their documented multi-period span.",
+              "text": "At Eynan, stone-founded buildings document settled life among hunter-gatherers before farming. Later villages such as ʿAin Ghazal and Çatalhöyük preserve plaster figures, murals or other works within the built settlement. At Göbekli Tepe, carved pillars form part of monumental enclosures.",
               "sources": [
-                "https://whc.unesco.org/en/list/985/",
-                "https://whc.unesco.org/en/list/476/"
+                "https://archeologie.culture.gouv.fr/fr/eynan-mallaha",
+                "https://doi.org/10.1017/9781316106754.034",
+                "https://doi.org/10.1017/CBO9780511978807.010",
+                "https://whc.unesco.org/en/list/1405/",
+                "https://whc.unesco.org/en/list/1572/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Towns, archives and workshops",
+          "paragraphs": [
+            {
+              "text": "The tablet archive at Ebla preserves records from a Bronze Age palace. Ports such as Qalʿat al-Bahrain and the coastal town of Kerkouane illuminate different trade and settlement networks. Farther west and south, furnaces at Taruga document a separate history of ironworking.",
+              "sources": [
+                "https://orienteantico.unimi.it/en/ebla-landscape/ebla-mardikh/",
+                "https://whc.unesco.org/en/list/1192/",
+                "https://whc.unesco.org/en/list/332/",
+                "https://doi.org/10.1007/s10437-009-9051-7"
               ]
             }
           ]
@@ -336,48 +404,126 @@
       ],
       "sources": [
         {
-          "url": "https://doi.org/10.1017/S0003598X00061998",
-          "title": "Huyge et al. (2011) · OSL Dating of Late Pleistocene Petroglyphs at Qurta, Egypt (Antiquity)"
+          "title": "Henshilwood and colleagues, the Blombos drawing",
+          "url": "https://doi.org/10.1038/s41586-018-0514-3"
         },
         {
-          "url": "https://doi.org/10.1016/j.jasrep.2021.103165",
-          "title": "Guagnin et al. (2021) · Life-Sized Neolithic Camel Reliefs in Arabia (JAS: Reports)"
+          "title": "Henshilwood and colleagues, the Blombos ochre workshop",
+          "url": "https://doi.org/10.1126/science.1211535"
         },
         {
-          "url": "https://doi.org/10.1017/S0003598X00101334",
-          "title": "Kuper / Bahn (2013–2014) · Wadi Sura: The Cave of Beasts, Gilf Kebir (Antiquity)"
+          "title": "Richter and Vogelsang, the Apollo 11 painted stones",
+          "url": "https://ufg.phil-fak.uni-koeln.de/fileadmin/ufg/pdf/Mitarbeiter/Richter/Sonderdrucke/2008/Richter2008b.pdf#page=7"
         },
         {
-          "url": "https://doi.org/10.1017/CBO9780511978807.010",
-          "title": "Rollefson (2015) · ʿAin Ghazal Neolithic Mega-Site & Plaster Statues (Cambridge World History)"
+          "title": "Huyge and colleagues, sediment dating at Qurta",
+          "url": "https://doi.org/10.1017/S0003598X00061998"
         },
         {
-          "url": "https://doi.org/10.1016/j.jaa.2007.01.003",
-          "title": "Hardy-Smith & Edwards (2004) / Valla · Natufian Sedentism at Eynan / Ain Mallaha"
+          "title": "Förster and Kuper, Wadi Sura paintings and their survey",
+          "url": "https://hbi.uni-koeln.de/files/media/PDF/Buecher/Wadi_Sura/AP26_24-27_f%C3%B6rster_kuper_catching.pdf"
         },
         {
-          "url": "https://doi.org/10.1007/s10437-009-9051-7",
-          "title": "Holl (2009) · Early West African Metallurgy & Stone-Town Complexities (AAR)"
+          "title": "UNESCO, Tassili n’Ajjer rock-art landscape",
+          "url": "https://whc.unesco.org/en/list/179/"
         },
         {
-          "url": "https://whc.unesco.org/en/list/179/",
-          "title": "UNESCO WHC #179 · Tassili n'Ajjer & Saharan Pastoral Galleries"
+          "title": "UNESCO, Tadrart Acacus",
+          "url": "https://whc.unesco.org/en/list/287/"
         },
         {
-          "url": "https://whc.unesco.org/en/list/985/",
-          "title": "UNESCO WHC #985bis · Maloti-Drakensberg San Rock Art"
+          "title": "UNESCO, Maloti-Drakensberg rock-art landscape",
+          "url": "https://whc.unesco.org/en/list/985/"
         },
         {
-          "url": "https://whc.unesco.org/en/list/476/",
-          "title": "UNESCO WHC #476 · Chongoni Rock-Art Area, Malawi"
+          "title": "UNESCO, ǀUi-ǁAes or Twyfelfontein",
+          "url": "https://whc.unesco.org/en/list/1255/"
         },
         {
-          "url": "https://whc.unesco.org/en/list/1192/",
-          "title": "UNESCO WHC #1192 · Qalʿat al-Bahrain, Ancient Harbour and Capital of Dilmun"
+          "title": "UNESCO, Chongoni Rock-Art Area",
+          "url": "https://whc.unesco.org/en/list/476/"
         },
         {
-          "url": "https://whc.unesco.org/en/list/332/",
-          "title": "UNESCO WHC #332 · Punic Town of Kerkuane, Utica & North African Harbors"
+          "title": "UNESCO, Kondoa Rock-Art Sites",
+          "url": "https://whc.unesco.org/en/list/1183/"
+        },
+        {
+          "title": "British Museum African Rock Art collection, Laas Geel",
+          "url": "https://africanrockart.britishmuseum.org/country/somaliland/laas-geel/"
+        },
+        {
+          "title": "Excavation project, Natufian Eynan/Ain Mallaha",
+          "url": "https://archeologie.culture.gouv.fr/fr/eynan-mallaha"
+        },
+        {
+          "title": "Valla and colleagues, settlement phases at Eynan",
+          "url": "https://doi.org/10.1017/9781316106754.034"
+        },
+        {
+          "title": "Rollefson, ʿAin Ghazal and its plaster figures",
+          "url": "https://doi.org/10.1017/CBO9780511978807.010"
+        },
+        {
+          "title": "UNESCO, Göbekli Tepe enclosures",
+          "url": "https://whc.unesco.org/en/list/1572/"
+        },
+        {
+          "title": "UNESCO, Çatalhöyük settlement and houses",
+          "url": "https://whc.unesco.org/en/list/1405/"
+        },
+        {
+          "title": "UCL research team, renewed excavations at Jarmo",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10180863/"
+        },
+        {
+          "title": "Guagnin and colleagues, dates for the life-sized Camel Site reliefs",
+          "url": "https://doi.org/10.1016/j.jasrep.2021.103165"
+        },
+        {
+          "title": "Guagnin and colleagues, engravings and dated deposits on the Nefud margin",
+          "url": "https://doi.org/10.1038/s41467-025-63417-y"
+        },
+        {
+          "title": "University of Milan project, Ebla and its tablet archive",
+          "url": "https://orienteantico.unimi.it/en/ebla-landscape/ebla-mardikh/"
+        },
+        {
+          "title": "UNESCO, Qalʿat al-Bahrain",
+          "url": "https://whc.unesco.org/en/list/1192/"
+        },
+        {
+          "title": "Holl, early West African metallurgy and dating",
+          "url": "https://doi.org/10.1007/s10437-009-9051-7"
+        },
+        {
+          "title": "UNESCO, the Punic town of Kerkouane",
+          "url": "https://whc.unesco.org/en/list/332/"
+        },
+        {
+          "title": "UNESCO, Gobustan Rock Art Cultural Landscape",
+          "url": "https://whc.unesco.org/en/list/1076/"
+        }
+      ],
+      "referenceMaps": [
+        {
+          "title": "Wadi Sura field documentation",
+          "url": "https://hbi.uni-koeln.de/files/media/PDF/Buecher/Wadi_Sura/AP26_24-27_f%C3%B6rster_kuper_catching.pdf",
+          "description": "Compare photographs and drawings from the Cave of Swimmers and the Cave of Beasts."
+        },
+        {
+          "title": "The southern Nefud study maps and panel surveys",
+          "url": "https://doi.org/10.1038/s41467-025-63417-y",
+          "description": "The research plots the survey areas and records engravings on the rock faces."
+        },
+        {
+          "title": "Eynan excavation project",
+          "url": "https://archeologie.culture.gouv.fr/fr/eynan-mallaha",
+          "description": "The archaeological project presents photos and plans of the excavated buildings."
+        },
+        {
+          "title": "Çatalhöyük settlement map and heritage plans",
+          "url": "https://whc.unesco.org/en/list/1405/maps/",
+          "description": "Locate the eastern and western mounds of the Neolithic settlement."
         }
       ]
     }

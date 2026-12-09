@@ -110,6 +110,7 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  const atlasHref=`../${atlasHashes[primaryAtlas]}`;
  const interactiveLinks=`<section class="atlas-crosslinks" aria-label="Explore in interactive views"><h2>Explore in the interactive atlas</h2><p><a class="crosslink-btn" href="${exploreHref}">${bounds?'Open this period in Explore':'Open the global map'} ↗</a> <a class="crosslink-btn" href="${atlasHref}">Open ${esc(atlasNames[primaryAtlas])} atlas ↗</a> <a class="crosslink-btn" href="../#physical">Climate, sea level &amp; ice-sheet context ↗</a></p></section>`;
  const related=g.relatedGuideIds?.map(id=>guides.find(item=>item.id===id)!).filter(Boolean)??[];
+ const galleryAfterReading=g.id==="world-africa-middle-east-art-habitations";
  const voyageDirectory=g.id==="world-voyages-africa"&&Boolean(voyagesHTML);
  const voyageChapter={href:"connected-voyages",label:"Browse the 15 voyages"};
  const earlySiteIndex=g.id==="world-earliest-activity"?oldestToolSitesHTML(guides):"";
@@ -145,8 +146,8 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  const relatedHTML=related.length?`<section><h2>Continue exploring</h2><ul>${related.map(r=>`<li><a href="${r.id}.html">${esc(r.title)}</a> — ${esc(r.description)}</li>`).join('')}</ul></section>`:'';
  return `<p class="guide-crumb"><a href="../#dives">Deep Dives</a> / <span>${esc(g.atlasIds.map(a=>atlasNames[a]).join(' · '))}</span></p><h1>${esc(g.title)}</h1><p class="lead">${esc(g.intro)}</p>
  <div class="world-guide-opening">${chapterMenu(chapters,g.scope,openingAction)}<div class="world-guide-visual">${featureHTML||map}</div></div>
-${voyageDirectory?voyagesHTML:''}${earlySiteIndex}${primaryWriting}${familyTreeHTML}${featureHTML?map:''}${mediaHTML}${galleryHTML}
- <div class="world-guide-reading">${sections}</div>${references}${voyageDirectory?'':voyagesHTML}${primaryWriting?'':writingHTML}${interactiveLinks}${relatedHTML}
+${voyageDirectory?voyagesHTML:''}${earlySiteIndex}${primaryWriting}${familyTreeHTML}${featureHTML?map:''}${galleryAfterReading?"":mediaHTML+galleryHTML}
+ <div class="world-guide-reading">${sections}</div>${galleryAfterReading?mediaHTML+galleryHTML:""}${references}${voyageDirectory?'':voyagesHTML}${primaryWriting?'':writingHTML}${interactiveLinks}${relatedHTML}
  <section id="sources"><h2>Sources</h2><ol>${g.sources.map((s,i)=>`<li id="source-${i+1}"><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ol></section>`;
 }
 
@@ -234,7 +235,7 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
     {href:'#reading-2',label:'A.L. 894, the tool assemblage',x:86,y:57},
   ]:[])}</div>`:'';
   const excludedMediaId=familyTreeHTML?'media-human-family':featuredImage?.id;
-  const flatMedia=galleryHTML?'':worldGuideMediaHTML(guide.id,media,excludedMediaId);
+  const flatMedia=guide.id==='world-africa-middle-east-art-habitations'?worldGuideMediaHTML(guide.id,media.filter(image=>image.id==='nefud-jebel-misma-engravings')):galleryHTML?'':worldGuideMediaHTML(guide.id,media,excludedMediaId);
   await writeFile(`sites/${guide.id}.html`,shell(guide.title,worldGuideHTML(guide,guides,land,map,connectionsHTML,rivers,writingHTML,flatMedia,galleryHTML,familyTreeHTML,feature),'../',worldGuideCSS+worldGuideOpeningCSS+worldGuideMediaCSS+(pairs.length?writingCollectionCSS:'')+(galleryHTML?rockArtGalleryCSS:'')+(familyTreeHTML?humanFamilyTreeCSS+humanFamilyOverviewCSS:'')));
  }
  await buildSpeciesPages(shell,world,guides,land,speciesMedia,worldGuideCSS);

@@ -4119,6 +4119,24 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Australopithecus_africanus_-_Cast_of_taung_child.jpg",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "nefud-jebel-misma-engravings",
+      "guideIds": [
+        "world-africa-middle-east-art-habitations"
+      ],
+      "file": "nefud-jebel-misma-engravings.png",
+      "width": 1750,
+      "height": 1376,
+      "sha256": "ddbbda34653aeabc9c1c41173f773c6150941c87f428851fe648c320502a7b45",
+      "title": "Jebel Misma rock art and field recording",
+      "alt": "Rock face at Jebel Misma, photographed from a distance and close up with line tracings of carved animals.",
+      "caption": "Figure 3 from Guagnin and colleagues. The upper panels show the rock face and ledge. Colored outlines in the lower panel trace the engraved animals.",
+      "credit": "Maria Guagnin and colleagues / Sahout Rock Art and Archaeology Project",
+      "sourceUrl": "https://www.nature.com/articles/s41467-025-63417-y/figures/3",
+      "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-025-63417-y/MediaObjects/41467_2025_63417_Fig3_HTML.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }

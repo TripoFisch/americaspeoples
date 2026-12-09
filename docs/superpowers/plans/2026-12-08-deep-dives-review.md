@@ -159,7 +159,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Timbuktu, Gao & Inland Niger Delta](../../../sites/world-timbuktu-gao-mali.html)
 - [x] [Africa and the Atlantic islands: linked voyages](../../../sites/world-voyages-africa.html)
 - [x] [Australopithecus fossils and footprints across Africa](../../../sites/world-australopithecus-fossils.html)
-- [ ] [Early Art & First Settlements of Africa and the Middle East (to 100 BCE)](../../../sites/world-africa-middle-east-art-habitations.html)
+- [x] [Early Art & First Settlements of Africa and the Middle East (to 100 BCE)](../../../sites/world-africa-middle-east-art-habitations.html)
 - [ ] [Egyptian writing, from hieroglyphs to household letters](../../../sites/world-egyptian-writing.html)
 - [ ] [Ibn Battuta’s Twenty-Nine Years Across the Afro-Eurasian World](../../../sites/world-ibn-battuta.html)
 - [ ] [Indian Ocean Monsoon Trade Before European Sails](../../../sites/world-indian-ocean-monsoon.html)
