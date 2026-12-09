@@ -3111,9 +3111,9 @@
       ],
       "category": "places",
       "title": "Memphis, Giza & Ancient Thebes",
-      "description": "Trace Old, Middle and New Kingdom Egypt across the northern Memphite pyramid plateau from Giza to Dahshur and southern temple complexes around Karnak, Luxor and Abu Simbel.",
-      "intro": "For three millennia Pharaonic Egypt organized labor, stone architecture, flood-basin grain taxation and royal funerary rituals along twin monumental poles: northern Memphis, anchored by the Western Desert pyramid ridge, and southern Thebes (Waset), spanning Karnak, Luxor and the Valley of the Kings.",
-      "scope": "UNESCO properties 86 (Memphis–Giza–Dahshur), 87 (Ancient Thebes) and 88 (Nubian Monuments) paired with geomorphological channel coring, temple-orientation studies and worker-town excavations.",
+      "description": "Locate the pyramid fields near Memphis, the Giza workers’ settlement and the temples, tombs and villages on both banks at Thebes.",
+      "intro": "Follow the Nile from the pyramid fields near Memphis to the temples, tombs and settlements of ancient Thebes. Choose an individual site on the opening map. Detailed plans below show how the monuments relate to one another and to former river channels.",
+      "scope": "Selected monuments and settlements from the Memphite pyramid fields to Thebes and farther south. Modern points locate the sites. The published Giza figure models part of the ancient landscape.",
       "map": {
         "bounds": [
           28,
@@ -3121,160 +3121,279 @@
           35,
           31.8
         ],
-        "scope": "Coordinates follow Giza–Saqqara–Dahshur along the relict Ahramat Nile branch south to Abydos, Thebes/Luxor and Lower Nubian Abu Simbel.",
+        "scope": "Choose a numbered site. Use the original survey maps below to locate individual pyramids, temples and excavation areas within each cluster.",
         "points": [
           {
             "id": "pyramids-giza",
-            "label": "Giza Plateau & Heit el-Ghurab",
+            "label": "Giza pyramid plateau",
             "coordinates": [
-              31.13,
-              29.97
+              31.134,
+              29.977
             ],
-            "date": "c. 2600–2450 BCE",
-            "description": "Fourth Dynasty royal pyramids paired with the Heit el-Ghurab bakery–barracks worker city and Levantine timber/vessel imports.",
+            "date": "Fourth Dynasty",
+            "description": "Royal pyramids of Khufu, Khafre and Menkaure, with causeways and valley temples.",
             "sources": [
               "https://whc.unesco.org/en/list/86/",
-              "https://giza.fas.harvard.edu/",
-              "https://doi.org/10.1080/00758914.2019.1664197"
+              "https://giza.fas.harvard.edu/"
+            ]
+          },
+          {
+            "id": "heit-el-ghurab",
+            "label": "Heit el-Ghurab, Giza",
+            "coordinates": [
+              31.143,
+              29.969
+            ],
+            "date": "Late Fourth Dynasty and later activity",
+            "description": "A settlement south of the Sphinx with streets, galleries and areas used for administration and production.",
+            "sources": [
+              "https://aeraweb.org/projects/lost-city/",
+              "https://aeraweb.org/wp-content/uploads/2025/03/AERA_2023.pdf#page=6"
+            ]
+          },
+          {
+            "id": "abusir",
+            "label": "Abusir",
+            "coordinates": [
+              31.203,
+              29.898
+            ],
+            "date": "Fifth Dynasty",
+            "description": "Royal pyramid complexes south of Giza, near the separate sun-temple site of Abu Ghurab.",
+            "sources": [
+              "https://whc.unesco.org/en/list/86/",
+              "https://whc.unesco.org/en/list/86/maps/"
             ]
           },
           {
             "id": "pyramids-saqqara",
-            "label": "Saqqara, Abusir & Dahshur",
+            "label": "Saqqara",
             "coordinates": [
-              31.22,
-              29.87
+              31.216,
+              29.871
             ],
-            "date": "c. 2680–1800 BCE",
-            "description": "Djoser’s Step Pyramid ashlar limestone masonry, Abusir solar sanctuaries and Sneferu’s Dahshur true-pyramid prototypes.",
+            "date": "From the Early Dynastic period",
+            "description": "Known for Djoser’s Step Pyramid and the associated courts, as well as tombs and temples of much later periods.",
             "sources": [
-              "https://doi.org/10.3390/heritage5030136",
-              "https://doi.org/10.3390/heritage9010005",
-              "https://whc.unesco.org/en/list/86/"
+              "https://whc.unesco.org/en/list/86/",
+              "https://doi.org/10.3390/heritage5030136"
+            ]
+          },
+          {
+            "id": "memphis-mit-rahina",
+            "label": "Memphis at Mit Rahina",
+            "coordinates": [
+              31.251,
+              29.845
+            ],
+            "date": "Pharaonic to later periods",
+            "description": "The ancient city lay nearer the floodplain than the funerary complexes on the desert edge.",
+            "sources": [
+              "https://whc.unesco.org/en/list/86/",
+              "https://whc.unesco.org/en/list/86/maps/"
+            ]
+          },
+          {
+            "id": "dahshur",
+            "label": "Dahshur",
+            "coordinates": [
+              31.208,
+              29.799
+            ],
+            "date": "Fourth and Twelfth Dynasties",
+            "description": "Sneferu’s Bent and Red pyramids and separate Middle Kingdom pyramids.",
+            "sources": [
+              "https://whc.unesco.org/en/list/86/",
+              "https://doi.org/10.1038/s43247-024-01379-7"
             ]
           },
           {
             "id": "pyramids-abydos",
-            "label": "Abydos (Umm el-Qaʿab)",
+            "label": "Umm el-Qaʿab, Abydos",
             "coordinates": [
-              31.91,
-              26.18
+              31.904,
+              26.179
             ],
-            "date": "c. 3300–2900 BCE",
-            "description": "Predynastic–Early Dynastic royal necropolis yielding early phonetic bone/ivory writing tags alongside cedar funerary boats.",
+            "date": "Late Predynastic and Early Dynastic",
+            "description": "Early royal cemetery where small inscribed labels were excavated.",
             "sources": [
-              "https://discovery.ucl.ac.uk/id/eprint/1445014/",
-              "https://doi.org/10.1007/s10814-016-9094-7"
+              "https://discovery.ucl.ac.uk/id/eprint/1445014/"
             ]
           },
           {
             "id": "pyramids-thebes",
-            "label": "Ancient Thebes (Karnak & Valley of the Kings)",
+            "label": "Karnak, east bank",
+            "coordinates": [
+              32.658,
+              25.719
+            ],
+            "date": "Middle Kingdom onward",
+            "description": "The temple of Amun grew over many reigns. The Great Hypostyle Hall belongs to a later New Kingdom phase.",
+            "sources": [
+              "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis",
+              "https://whc.unesco.org/en/list/87/maps/"
+            ]
+          },
+          {
+            "id": "luxor-temple",
+            "label": "Luxor Temple, east bank",
+            "coordinates": [
+              32.639,
+              25.7
+            ],
+            "date": "New Kingdom onward",
+            "description": "Destination of the Opet procession from Karnak. Buildings and additions survive from several periods.",
+            "sources": [
+              "https://egymonuments.gov.eg/en/monuments/luxor-temple",
+              "https://whc.unesco.org/en/list/87/maps/"
+            ]
+          },
+          {
+            "id": "valley-of-the-kings",
+            "label": "Valley of the Kings, west bank",
             "coordinates": [
               32.6,
-              25.74
+              25.741
             ],
-            "date": "c. 2100–300 BCE",
-            "description": "East-bank Amun temple processional axes facing West-bank rock-cut royal hypogea, memorial temples and artisans’ Deir el-Medina.",
+            "date": "New Kingdom",
+            "description": "Rock-cut tombs of rulers of the Eighteenth through Twentieth Dynasties.",
             "sources": [
-              "https://whc.unesco.org/en/list/87/",
-              "https://doi.org/10.1002/gea.21631",
-              "https://doi.org/10.1556/096.2024.00122"
+              "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings/",
+              "https://whc.unesco.org/en/list/87/maps/"
+            ]
+          },
+          {
+            "id": "deir-el-bahari",
+            "label": "Deir el-Bahari, west bank",
+            "coordinates": [
+              32.607,
+              25.738
+            ],
+            "date": "Middle and New Kingdoms",
+            "description": "Cliffside temples include the monuments of Mentuhotep II and Hatshepsut.",
+            "sources": [
+              "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis",
+              "https://whc.unesco.org/en/list/87/maps/"
+            ]
+          },
+          {
+            "id": "deir-el-medina",
+            "label": "Deir el-Medina, west bank",
+            "coordinates": [
+              32.601,
+              25.728
+            ],
+            "date": "New Kingdom",
+            "description": "Village and tombs of people who worked on the royal tombs.",
+            "sources": [
+              "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis",
+              "https://whc.unesco.org/en/list/87/maps/"
+            ]
+          },
+          {
+            "id": "philae",
+            "label": "Philae temples, now on Agilkia",
+            "coordinates": [
+              32.884,
+              24.025
+            ],
+            "date": "Mainly Ptolemaic and Roman phases",
+            "description": "Temples near Aswan relocated to nearby Agilkia during the Nubia salvage campaign. The marker shows the present location.",
+            "sources": [
+              "https://whc.unesco.org/en/list/88/"
             ]
           },
           {
             "id": "pyramids-abu-simbel",
-            "label": "Abu Simbel & Philae (Nubia)",
+            "label": "Abu Simbel, present location",
             "coordinates": [
-              31.63,
-              22.34
+              31.626,
+              22.337
             ],
-            "date": "c. 1300 BCE–550 CE",
-            "description": "Ramesside cliff sanctuaries and Philae’s Isis temple complex relocated during UNESCO’s international Nubian salvage effort.",
+            "date": "Reign of Ramesses II",
+            "description": "Two rock temples in Lower Nubia, moved to higher ground in the twentieth century.",
             "sources": [
-              "https://whc.unesco.org/en/list/88/",
-              "https://doi.org/10.14795/j.v2i2.106",
-              "https://doi.org/10.1073/pnas.2529986123"
+              "https://whc.unesco.org/en/list/88/"
             ]
           }
-        ]
+        ],
+        "heading": "Pyramid fields, towns and temples along the Nile"
       },
       "sections": [
         {
-          "heading": "From Memphite pyramid engineering to Theban imperial temple axes",
+          "heading": "Memphis and the northern pyramid fields",
           "paragraphs": [
             {
-              "text": "Egypt’s stone monuments began as mudbrick mastabas at Abydos before Third Dynasty builders at Saqqara translated bundled reed, timber and mudbrick forms into stacked limestone blocks around Djoser’s Step Pyramid. Fourth Dynasty architects at Dahshur and Giza refined true square-based pyramid geometry backed by disciplined state provisioning: at Heit el-Ghurab, bakeries, fish-curing dumps and cattle bones fed rotating seasonal work crews supplied via the western Ahramat Nile branch and Byblos cedar convoys.",
-              "sources": [
-                "https://doi.org/10.3390/heritage5030136",
-                "https://doi.org/10.1080/00758914.2019.1664197",
-                "https://giza.fas.harvard.edu/",
-                "https://whc.unesco.org/en/list/86/"
-              ]
-            },
-            {
-              "text": "As political gravity shifted south under Middle and New Kingdom rulers, royal burial moved from visible pyramids into hidden rock-cut tombs across western Thebes while monumental limestone–sandstone construction expanded inside the Amun temple estates at Karnak and Luxor. Borehole fluvial cores along Luxor’s West Bank show planners timed temple causeways directly alongside migrating Nile point bars and winter-solstice axial alignments.",
-              "sources": [
-                "https://doi.org/10.1002/gea.21631",
-                "https://doi.org/10.1556/096.2024.00122",
-                "https://doi.org/10.1080/1751696x.2013.876291",
-                "https://whc.unesco.org/en/list/87/"
-              ]
-            }
-          ],
-          "columns": [
-            "Monumental Horizon",
-            "Chronology",
-            "Core Architectural & Environmental Record"
-          ],
-          "rows": [
-            {
-              "cells": [
-                "Abydos & Memphite Old Kingdom",
-                "c. 3100–2180 BCE",
-                "Umm el-Qaʿab bone tags, Saqqara Step Pyramid, Giza causeways, Heit el-Ghurab barracks & Levantine jars"
-              ],
+              "text": "The city of Memphis stood on the floodplain. Its cemeteries occupied the desert edge. Djoser’s Step Pyramid at Saqqara, the later royal complexes at Abusir and Sneferu’s Bent and Red pyramids at Dahshur belong to different projects and phases of construction.",
               "sources": [
                 "https://whc.unesco.org/en/list/86/",
-                "https://giza.fas.harvard.edu/",
+                "https://whc.unesco.org/en/list/86/maps/",
                 "https://doi.org/10.3390/heritage5030136"
               ]
             },
             {
-              "cells": [
-                "Middle–New Kingdom Thebes",
-                "c. 2050–1070 BCE",
-                "Karnak Hypostyle Hall, Luxor Opet axis, Valley of the Kings rock-cut hypogea & Deir el-Medina ostraca"
-              ],
+              "text": "At Giza the pyramid complexes include causeways and valley temples. A separate settlement at Heit el-Ghurab preserves streets, buildings and material from the people who supplied and administered work on the plateau. The published excavation plan distinguishes the galleries, silos and town areas.",
               "sources": [
-                "https://whc.unesco.org/en/list/87/",
-                "https://doi.org/10.1002/gea.21631",
-                "https://doi.org/10.1556/096.2024.00122"
-              ]
-            },
-            {
-              "cells": [
-                "Ramesside & Greco-Roman Nubia",
-                "c. 1300 BCE–550 CE",
-                "Abu Simbel solar cliff sanctuary, Philae Isis reliefs & international UNESCO flood salvage (1960s)"
-              ],
-              "sources": [
-                "https://whc.unesco.org/en/list/88/",
-                "https://doi.org/10.14795/j.v2i2.106",
-                "https://doi.org/10.1073/pnas.2529986123"
+                "https://giza.fas.harvard.edu/",
+                "https://aeraweb.org/projects/lost-city/",
+                "https://aeraweb.org/wp-content/uploads/2025/03/AERA_2023.pdf#page=6"
               ]
             }
           ]
         },
         {
-          "heading": "Cataract frontiers and conservation from antiquity to satellite sensing",
+          "heading": "Waterways and how stone reached Giza",
           "paragraphs": [
             {
-              "text": "Beyond the First Cataract at Aswan, Egyptian and Nubian rulers built rock-cut cliff sanctuaries such as Ramesses II’s Abu Simbel—carved so rising February and October sunlight illuminated inner sanctuary statues—before Philae safeguarded traditional hieroglyphic worship into the late fourth century CE. Modern satellite SAR and landscape monitoring across Abu Ghurab, Abusir and Thebes help track groundwater salinity, urban encroachment and alluvial erosion.",
+              "text": "The Journal of Merer records a crew carrying limestone from Tura to Khufu’s pyramid project by boat. Sediment cores provide independent evidence that a Nile channel near Giza held water during the pyramid-building period.",
               "sources": [
-                "https://doi.org/10.3390/heritage9010005",
-                "https://doi.org/10.14795/j.v2i2.106",
-                "https://doi.org/10.1073/pnas.2529986123",
+                "https://www.ifao.egnet.net/publications/catalogue/9782724707069/",
+                "https://doi.org/10.1073/pnas.2202530119"
+              ]
+            },
+            {
+              "text": "Ghoneim’s team traced buried channel segments south of Giza and proposed the course of the Ahramat branch. The published reconstruction shows one possible connection among the river, inlets and temples. Mark Lehner’s response compares the reconstruction with earlier Giza fieldwork. The exact layout of the Giza basins and approaches remains open.",
+              "sources": [
+                "https://doi.org/10.1038/s43247-024-01379-7",
+                "https://english.ahram.org.eg/NewsContentP/50/530833/AlAhram-Weekly/A-response-to-Ghoneim-et-al.aspx",
+                "https://doi.org/10.1073/pnas.2202530119"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Thebes · temples on the east bank",
+          "paragraphs": [
+            {
+              "text": "Karnak’s temples expanded over many reigns. Farther south at Luxor Temple, the Opet festival marked a passage between the two sanctuaries. The east-bank plan shows both sites and the avenue that links them.",
+              "sources": [
+                "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis",
+                "https://egymonuments.gov.eg/en/monuments/luxor-temple",
+                "https://whc.unesco.org/en/list/87/maps/"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Thebes · tombs, temples and homes on the west bank",
+          "paragraphs": [
+            {
+              "text": "Rock-cut royal tombs occupy the Valley of the Kings. The cliff-front temples at Deir el-Bahari and the village of the tomb workers at Deir el-Medina lie in separate settings. Geological research shows how the river and floodplain changed around these places.",
+              "sources": [
+                "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings/",
+                "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis",
+                "https://whc.unesco.org/en/list/87/maps/",
+                "https://doi.org/10.1002/gea.21631"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Farther south · the Nubian monuments",
+          "paragraphs": [
+            {
+              "text": "Philae and Abu Simbel came from different periods and stand far apart. The international salvage campaign relocated their temples when dam construction threatened the monuments. The map uses their current positions.",
+              "sources": [
                 "https://whc.unesco.org/en/list/88/"
               ]
             }
@@ -3283,60 +3402,72 @@
       ],
       "sources": [
         {
-          "title": "Kuraszkiewicz (2022) · Long Live the Step Pyramid! (Heritage)",
-          "url": "https://doi.org/10.3390/heritage5030136"
-        },
-        {
-          "title": "Fahmy (2025) · Landscape Change Detection and Its Impact on Ancient Egyptian UNESCO Built Heritage in Abu Ghurab, Abusir, and Saqqara World Heritage Sites, Badrashin, Giza, Egypt (Heritage)",
-          "url": "https://doi.org/10.3390/heritage9010005"
-        },
-        {
-          "title": "Toonen et al. (2017) · Holocene fluvial history of the Nile's west bank at ancient Thebes, Luxor, Egypt, and its relation with cultural dynamics and basin‐wide hydroclimatic variability (Geoarchaeology)",
-          "url": "https://doi.org/10.1002/gea.21631"
-        },
-        {
-          "title": "Zomborácz et al. (2024) · Geology, Architecture and Archaeological Overview of Four Ancient Rock-Cut Tombs in the Theban Necropolis at el-Khokha (Egypt) (Építés - Építészettudomány)",
-          "url": "https://doi.org/10.1556/096.2024.00122"
-        },
-        {
-          "title": "Magli (2014) · Some Cognitive Aspects of the Luxor-Karnak Relationship (Time and Mind)",
-          "url": "https://doi.org/10.1080/1751696x.2013.876291"
-        },
-        {
-          "title": "Ramzy (2015) · THE GENIUS LOCI AT THE GREAT TEMPLE OF ABU SIMBEL: HERMENEUTIC READING IN THE ARCHITECTURAL LANGUAGE OF ANCIENT EGYPTIAN TEMPLES OF RAMSES II IN NUBIA (Journal of Ancient History and Archeology)",
-          "url": "https://doi.org/10.14795/j.v2i2.106"
-        },
-        {
-          "title": "Peeters et al. (2026) · Holocene Nile dynamics shaped the physical and cultural landscape of ancient Nubia (Proceedings of the National Academy of Sciences)",
-          "url": "https://doi.org/10.1073/pnas.2529986123"
-        },
-        {
-          "title": "Sowada et al. (2019) · The petrography of imported Levantine Combed vessels from early Old Kingdom Giza (Levant)",
-          "url": "https://doi.org/10.1080/00758914.2019.1664197"
-        },
-        {
-          "title": "Stevenson (2016) · The Egyptian Predynastic and State Formation (Journal of Archaeological Research)",
-          "url": "https://doi.org/10.1007/s10814-016-9094-7"
-        },
-        {
-          "title": "UNESCO World Heritage Centre — Memphis and its Necropolis (86)",
+          "title": "UNESCO, Memphis and its necropolis",
           "url": "https://whc.unesco.org/en/list/86/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Ancient Thebes with its Necropolis (87)",
-          "url": "https://whc.unesco.org/en/list/87/"
+          "title": "UNESCO cadastral maps of Memphis and the pyramid fields",
+          "url": "https://whc.unesco.org/en/list/86/maps/"
         },
         {
-          "title": "UNESCO World Heritage Centre — Nubian Monuments from Abu Simbel to Philae (88)",
-          "url": "https://whc.unesco.org/en/list/88/"
-        },
-        {
-          "title": "Harvard University — Digital Giza Archaeological Archive",
+          "title": "Harvard University, Digital Giza archive and map",
           "url": "https://giza.fas.harvard.edu/"
         },
         {
-          "title": "UCL Discovery — Piquette, Early Egyptian Inscribed Labels",
+          "title": "Ancient Egypt Research Associates, Heit el-Ghurab excavation and map",
+          "url": "https://aeraweb.org/projects/lost-city/"
+        },
+        {
+          "title": "AERA report, excavation plan of Heit el-Ghurab",
+          "url": "https://aeraweb.org/wp-content/uploads/2025/03/AERA_2023.pdf#page=6"
+        },
+        {
+          "title": "Kuraszkiewicz, the Step Pyramid and its continued use",
+          "url": "https://doi.org/10.3390/heritage5030136"
+        },
+        {
+          "title": "Ghoneim and colleagues, the proposed Ahramat Nile branch",
+          "url": "https://doi.org/10.1038/s43247-024-01379-7"
+        },
+        {
+          "title": "Sheisha and colleagues, sediment cores and changing water levels at Giza",
+          "url": "https://doi.org/10.1073/pnas.2202530119"
+        },
+        {
+          "title": "Lehner, response on the Giza waterways and their archaeological interpretation",
+          "url": "https://english.ahram.org.eg/NewsContentP/50/530833/AlAhram-Weekly/A-response-to-Ghoneim-et-al.aspx"
+        },
+        {
+          "title": "Pierre Tallet and IFAO, the Journal of Merer",
+          "url": "https://www.ifao.egnet.net/publications/catalogue/9782724707069/"
+        },
+        {
+          "title": "Piquette, early inscribed labels at Abydos",
           "url": "https://discovery.ucl.ac.uk/id/eprint/1445014/"
+        },
+        {
+          "title": "Egyptian Ministry of Tourism and Antiquities, Thebes and its necropolis",
+          "url": "https://egymonuments.gov.eg/en/world-heritage/ancient-thebes-and-its-necropolis"
+        },
+        {
+          "title": "UNESCO maps of both banks at ancient Thebes",
+          "url": "https://whc.unesco.org/en/list/87/maps/"
+        },
+        {
+          "title": "Egyptian Ministry of Tourism and Antiquities, Luxor Temple",
+          "url": "https://egymonuments.gov.eg/en/monuments/luxor-temple"
+        },
+        {
+          "title": "Egyptian Ministry of Tourism and Antiquities, Valley of the Kings",
+          "url": "https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings/"
+        },
+        {
+          "title": "UNESCO, Nubian monuments from Abu Simbel to Philae",
+          "url": "https://whc.unesco.org/en/list/88/"
+        },
+        {
+          "title": "Toonen and colleagues, changing Nile channels at Thebes",
+          "url": "https://doi.org/10.1002/gea.21631"
         }
       ],
       "relatedGuideIds": [
@@ -3347,15 +3478,26 @@
       ],
       "referenceMaps": [
         {
-          "title": "Official Site Dossier & Maps · Memphis, Giza & Ancient Thebes",
-          "url": "https://whc.unesco.org/en/list/86/",
-          "description": "Primary institutional boundary map, conservation reporting, and site gazetteer for Memphis, Giza & Ancient Thebes."
+          "title": "Giza Plateau and local excavation records",
+          "url": "https://giza.fas.harvard.edu/",
+          "description": "Explore the pyramids, cemeteries and archaeological archives in the Harvard project."
+        },
+        {
+          "title": "Heit el-Ghurab settlement plan",
+          "url": "https://aeraweb.org/wp-content/uploads/2025/03/AERA_2023.pdf#page=6",
+          "description": "Find the streets, buildings, galleries and excavation areas south of the Sphinx."
+        },
+        {
+          "title": "Memphis and the pyramid ridge",
+          "url": "https://whc.unesco.org/en/list/86/maps/",
+          "description": "Open the cadastral maps of Mit Rahina, Giza, Abusir, Saqqara and Dahshur."
+        },
+        {
+          "title": "Ancient Thebes, both banks",
+          "url": "https://whc.unesco.org/en/list/87/maps/",
+          "description": "Separate Karnak and Luxor Temple from the west-bank tombs, temples and village."
         }
-      ],
-      "sectionAliases": {
-        "reading-2": "reading-0",
-        "reading-3": "area-map"
-      }
+      ]
     },
     {
       "id": "world-timbuktu-gao-mali",

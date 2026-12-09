@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.43.125 — December 8, 2026
+
+Maps fourteen Nile sites, links to original excavation plans and distinguishes proposed waterways from written evidence at Giza.
+
 ## 0.43.124 — December 8, 2026
 
 Adds a clickable Hajj route diagram and a nineteenth-century photograph of Mecca. Separates the ritual stops and the historic routes to the Hijaz.

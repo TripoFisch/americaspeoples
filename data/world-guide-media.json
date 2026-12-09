@@ -567,7 +567,7 @@
       "sha256": "38edc6db875bb5ee8dd50f8b28fc6b1a75ff297750e00221828395f9d12e12be",
       "title": "Great Hypostyle Hall sandstone columns at Karnak, Luxor",
       "alt": "Towering papyriform sandstone capitals carved with sunken hieroglyphic registers at Karnak.",
-      "caption": "New Kingdom state temple complex anchoring Theban astronomy, Nile flood festivals, and royal relief annals.",
+      "caption": "Stone columns carved with inscriptions in the Great Hypostyle Hall, a New Kingdom phase of the Karnak temple complex.",
       "credit": "Diego Delso",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_146.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Templo_de_Karnak%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_146.jpg/1280px-Templo_de_Karnak%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_146.jpg",
@@ -776,8 +776,8 @@
       "height": 849,
       "sha256": "e0a5d3765e8746c18e204628532dde7c3c96c005529218dafb67c77e3bd3e6b8",
       "title": "Great Sphinx and Old Kingdom pyramid plateau at Giza",
-      "alt": "Carved limestone Great Sphinx framed against Old Kingdom stepped-and-smooth Giza pyramids.",
-      "caption": "Old Kingdom Fourth Dynasty limestone quarrying and royal mortuary cosmology centered adjacent to Heliopolis and Memphis.",
+      "alt": "The Great Sphinx with pyramid masonry on the Giza plateau behind it.",
+      "caption": "The Great Sphinx on the Giza plateau. The royal pyramid complexes and the settlement at Heit el-Ghurab occupy separate areas.",
       "credit": "Mstyslav Chernov",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza._Cairo,_Egypt,_North_Africa.jpg",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Great_Sphinx_of_Giza._Cairo%2C_Egypt%2C_North_Africa.jpg/1280px-Great_Sphinx_of_Giza._Cairo%2C_Egypt%2C_North_Africa.jpg",
@@ -4047,6 +4047,24 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mecca1880s.jpg",
       "license": "Public domain",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing"
+    },
+    {
+      "id": "giza-ahramat-reconstruction",
+      "guideIds": [
+        "world-pyramids-memphis-thebes"
+      ],
+      "file": "giza-ahramat-reconstruction.png",
+      "width": 2000,
+      "height": 971,
+      "sha256": "f1e5073a7c7129de4ac13b23b97d72c4e31eead24bf7c4eb903c02b5ca0d30bc",
+      "title": "A published reconstruction of Giza’s ancient waterways",
+      "alt": "Research model showing Giza pyramids, proposed inlets and the Ahramat branch, with a photograph of Khafre’s valley temple.",
+      "caption": "Figure 7 from Ghoneim and colleagues. The layout models possible connections between the river, valley temples and causeways. The photograph shows Khafre’s valley temple.",
+      "credit": "Eman Ghoneim and colleagues",
+      "sourceUrl": "https://www.nature.com/articles/s43247-024-01379-7/figures/7",
+      "imageUrl": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43247-024-01379-7/MediaObjects/43247_2024_1379_Fig7_HTML.png",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     }
   ]
 }
