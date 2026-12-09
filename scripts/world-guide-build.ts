@@ -46,6 +46,25 @@ function chapterMenu(chapters:GuideChapter[],scope:string,play:string){
  const shown=chapters.length>6?[...chapters.slice(0,5),chapters[chapters.length-1]]:chapters;
  return `<aside class="world-guide-sidebar"><nav aria-label="Page sections"><h2>On this page</h2><ul>${links(shown)}</ul>${chapters.length>6?`<details><summary>More sections</summary><ul>${links(chapters.slice(5,-1))}</ul></details>`:''}</nav>${play}<details class="world-guide-scope"><summary>Scope of this guide</summary><p>${esc(scope)}</p></details></aside>`;
 }
+const oldestToolSites = [
+ ["world-dikika-tools", "Dikika, Ethiopia", "Older than about 3.39 Ma in the original model", "Proposed butchery marks. Other researchers suggest trampling or animal damage."],
+ ["world-lomekwi", "Lomekwi 3, Kenya", "About 3.3 Ma", "Worked stone. The context of some pieces is debated."],
+ ["world-nyayanga", "Nyayanga, Kenya", "About 2.9 Ma within 3.03–2.58 Ma", "Oldowan tools and modified bone. The toolmaker is unknown."],
+ ["world-namorotukunan", "Namorotukunan, Kenya", "About 2.75, 2.58 and 2.44 Ma", "Tools from three separate deposits."],
+ ["world-masol", "Masol, India", "Proposed age older than about 2.6 Ma", "The association of the reported stones, bone marks and dated deposits is disputed."],
+ ["world-bokol-dora", "Bokol Dora 1, Ethiopia", "About 2.61–2.58 Ma", "Excavated Oldowan tools from a dated deposit."],
+ ["world-gona", "Gona, Ethiopia", "Earliest assemblages about 2.6 Ma", "Stone tools at East Gona and separate bone and tool contexts farther south."],
+ ["world-bouri-hata", "Bouri, Ethiopia", "About 2.5 Ma", "Marked bones and separate hominin fossils. How the marks formed remains debated."],
+ ["world-longgupo", "Longgupo, China", "Faunal estimates about 2.5–2.0 Ma", "The identification of the jaw and whether the stones are tools are both disputed."],
+ ["world-ain-boucherit", "Aïn Boucherit, Algeria", "About 2.44 and 1.92 Ma", "Stone tools and modified bones from two layers."],
+] as const;
+function oldestToolSitesHTML(guides:WorldGuide[]){
+ const rows=oldestToolSites.map(([id,site,age,evidence])=>{
+  if(!guides.some(guide=>guide.id===id))throw Error("Missing oldest-site guide "+id);
+  return `<tr><th scope="row"><a href="${esc(id)}.html">${esc(site)}</a></th><td>${esc(age)}</td><td>${esc(evidence)}</td></tr>`;
+ }).join("");
+ return `<section id="oldest-tool-sites"><h2>Ten of the oldest tool and tool-mark sites</h2><p>Published ages overlap. Each site complex appears once. Ma means million years ago. The individual guides show what was dated, where the material was found and which interpretations are disputed.</p><div class="table-scroll"><table><thead><tr><th scope="col">Site</th><th scope="col">Published age</th><th scope="col">Evidence</th></tr></thead><tbody>${rows}</tbody></table></div><p>The <a href="world-laetoli.html">Laetoli footprint trails</a> preserve another kind of evidence, dated to about 3.66 million years ago.</p></section>`;
+}
 export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissibleObjects,terrain?:Terrain,voyagesHTML='',rivers?:GeoPermissibleObjects,writingHTML='',mediaHTML='',galleryHTML='',familyTreeHTML='',featureHTML=''):string{
  const layout=worldMapLayout(g),[w,,e,n]=layout.bounds;
  const north=Math.log(Math.tan(Math.PI/4+n*Math.PI/360));
@@ -92,11 +111,13 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  const related=g.relatedGuideIds?.map(id=>guides.find(item=>item.id===id)!).filter(Boolean)??[];
  const voyageDirectory=g.id==="world-voyages-africa"&&Boolean(voyagesHTML);
  const voyageChapter={href:"connected-voyages",label:"Browse the 15 voyages"};
+ const earlySiteIndex=g.id==="world-earliest-activity"?oldestToolSitesHTML(guides):"";
  const chapters:GuideChapter[]=[
   ...(familyTreeHTML?[{href:'family-tree',label:'Branching family tree'},{href:'species-directory',label:'All 28 species'}]:[]),
   ...(g.id==='world-everyday-writing'&&writingHTML?[{href:'everyday-texts',label:'Browse originals and translations'}]:[]),
   {href:'area-map',label:mapHeading},
   ...(voyageDirectory?[voyageChapter]:[]),
+  ...(earlySiteIndex?[{href:"oldest-tool-sites",label:"Ten oldest tool and tool-mark sites"}]:[]),
   ...(galleryHTML?[{href:'rock-art-gallery',label:'Specimen archive'}]:[]),
   ...g.sections.map((section,i)=>({href:'reading-'+i,label:section.heading})),
   ...(mediaHTML?[{href:'guide-media',label:'Landscape and objects'}]:[]),
@@ -107,7 +128,7 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  ];
  const play=studyId?`<a class="world-study-play" href="../#study/${studyId}">Play the dated map →</a>`:familyTreeHTML?'<a class="world-study-play" href="../#origins">Play the human-family map →</a>':'';
  const primaryWriting=g.id==='world-everyday-writing'?writingHTML:'';
- const openingAction=voyageDirectory?'<a class="world-study-play" href="#connected-voyages">Browse dated voyages →</a>':g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':
+ const openingAction=earlySiteIndex?'<a class="world-study-play" href="#oldest-tool-sites">Compare the ten oldest sites →</a>':voyageDirectory?'<a class="world-study-play" href="#connected-voyages">Browse dated voyages →</a>':g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':
   g.id==='world-north-america-rock-art'&&galleryHTML?'<a class="world-study-play" href="#rock-art-gallery">Open the specimen archive →</a>':
   g.id==='world-andean-summit-children'?'<a class="world-study-play" href="#reading-13">Compare six mountain sites →</a>':
   g.id==='world-dikika-tools'?'<a class="world-study-play" href="#reading-2">Read the cut-mark debate →</a>':
@@ -123,7 +144,7 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  const relatedHTML=related.length?`<section><h2>Continue exploring</h2><ul>${related.map(r=>`<li><a href="${r.id}.html">${esc(r.title)}</a> — ${esc(r.description)}</li>`).join('')}</ul></section>`:'';
  return `<p class="guide-crumb"><a href="../#dives">Deep Dives</a> / <span>${esc(g.atlasIds.map(a=>atlasNames[a]).join(' · '))}</span></p><h1>${esc(g.title)}</h1><p class="lead">${esc(g.intro)}</p>
  <div class="world-guide-opening">${chapterMenu(chapters,g.scope,openingAction)}<div class="world-guide-visual">${featureHTML||map}</div></div>
-${voyageDirectory?voyagesHTML:''}${primaryWriting}${familyTreeHTML}${featureHTML?map:''}${mediaHTML}${galleryHTML}
+${voyageDirectory?voyagesHTML:''}${earlySiteIndex}${primaryWriting}${familyTreeHTML}${featureHTML?map:''}${mediaHTML}${galleryHTML}
  <div class="world-guide-reading">${sections}</div>${references}${voyageDirectory?'':voyagesHTML}${primaryWriting?'':writingHTML}${interactiveLinks}${relatedHTML}
  <section id="sources"><h2>Sources</h2><ol>${g.sources.map((s,i)=>`<li id="source-${i+1}"><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ol></section>`;
 }

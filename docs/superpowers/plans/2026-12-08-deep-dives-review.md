@@ -164,7 +164,7 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [ ] [Ibn Battuta’s Twenty-Nine Years Across the Afro-Eurasian World](../../../sites/world-ibn-battuta.html)
 - [ ] [Indian Ocean Monsoon Trade Before European Sails](../../../sites/world-indian-ocean-monsoon.html)
 - [ ] [Lucy and her world](../../../sites/world-lucy.html)
-- [ ] [Ten early traces of hominin activity](../../../sites/world-earliest-activity.html)
+- [x] [Ten early traces of hominin activity](../../../sites/world-earliest-activity.html)
 - [ ] [The Bantu Expansion Across Sub-Saharan Africa](../../../sites/world-bantu-dispersal.html)
 - [ ] [The Congo River: connections, rapids and rainforest histories](../../../sites/world-congo-river.html)
 - [ ] [The Rosetta Stone](../../../sites/world-rosetta-stone.html)

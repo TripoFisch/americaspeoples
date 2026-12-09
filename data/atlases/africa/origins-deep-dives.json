@@ -2471,9 +2471,9 @@
       ],
       "category": "subjects",
       "title": "Ten early traces of hominin activity",
-      "description": "Trackways and stoneworking localities from the African Pliocene to the early occupation of the Chinese Loess Plateau.",
-      "intro": "A line of footprints, a struck flake and a sliced animal bone each preserve a different kind of action. Ten localities show how archaeologists read those traces, estimate their ages and ask which hominins left them.",
-      "scope": "Ten selected very early activity localities in Africa and Asia. The sequence compares evidence types and approximate ages. Overlapping age brackets preclude a definitive global ranking, and the finds record activity ranging from a brief crossing to repeated use of a landscape.",
+      "description": "Compare footprints, stoneworking and modified bone across Africa and Asia, then open ten individual guides to the oldest tool and tool-mark claims.",
+      "intro": "A footprint, a struck flake and a marked bone each preserve a different kind of action. Use the map for selected early evidence or open the ten-site index for the oldest published tools and proposed tool marks.",
+      "scope": "The map compares selected early traces, including footprints. Below it, ten separate tool and tool-mark site guides give their own dates, source maps and evidence.",
       "map": {
         "bounds": [
           0,
@@ -2621,7 +2621,8 @@
               "https://english.gig.cas.cn/news/rp/202411/t20241127_892508.html"
             ]
           }
-        ]
+        ],
+        "heading": "Footprints, stoneworking and early occupation"
       },
       "sections": [
         {

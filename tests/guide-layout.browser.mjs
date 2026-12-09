@@ -720,6 +720,14 @@ try {
   assert.match(await page.locator("#reading-0").textContent(),/1320 to 1440/);
   assert.equal(await page.locator("#guide-media img").count(),2);
   await page.locator("#guide-media img").evaluateAll(images=>Promise.all(images.map(img=>img.decode())));
+  await page.goto(url + "sites/world-earliest-activity.html");
+  await page.getByRole("link",{name:"Compare the ten oldest sites"}).click();
+  await page.waitForURL(/#oldest-tool-sites$/);
+  const oldestSites=page.locator("#oldest-tool-sites");
+  assert.equal(await oldestSites.locator("tbody tr").count(),10);
+  assert.match(await oldestSites.getByRole("row",{name:/Longgupo/}).innerText(),/both disputed/);
+  await oldestSites.getByRole("link",{name:"Dikika, Ethiopia"}).click();
+  await page.waitForURL(/world-dikika-tools[.]html$/);
   await page.goto(url + "sites/world-voyages-africa.html");
   const africanVoyages=page.locator("#connected-voyages");
   assert.equal(await africanVoyages.locator("details").count(),15);
