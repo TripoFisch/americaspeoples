@@ -27,6 +27,7 @@
       "description": "Follow maize from early Mexican microfossils to coastal Peru, Maya diets and the later fields, storage and water systems of ancestral Pueblo communities.",
       "href": "sites/world-maize-four-corners.html",
       "relatedGuideIds": [
+        "world-animal-domestication",
         "world-farming-origins",
         "world-early-technology",
         "world-mediterranean-trade"
@@ -863,6 +864,7 @@
       "description": "Compare the earliest signs of cultivation, regional domestication histories, shared crops, water control and terraces through about 1700 CE.",
       "href": "sites/world-farming-origins.html",
       "relatedGuideIds": [
+        "world-animal-domestication",
         "world-maize-four-corners",
         "world-early-technology",
         "world-early-watercraft",
@@ -2119,6 +2121,28 @@
         "schouten-le-maire-eendracht-1615-1616",
         "schouten-amsterdam-return-1616-1617",
         "slocum-spray-circumnavigation-1895-1898"
+      ]
+    },
+    {
+      "id": "world-animal-domestication",
+      "atlasIds": [
+        "asia-pacific",
+        "africa",
+        "europe",
+        "pacific",
+        "americas"
+      ],
+      "category": "subjects",
+      "title": "How People Domesticated Animals",
+      "description": "Compare the first herds and flocks, the traits that changed, and the paths animals took with farmers, herders, traders and voyagers.",
+      "href": "sites/world-animal-domestication.html",
+      "relatedGuideIds": [
+        "world-farming-origins",
+        "world-maize-four-corners",
+        "world-early-watercraft",
+        "world-babylonia",
+        "world-mesopotamian-writing",
+        "world-sahul-wallacea-hominins"
       ]
     },
     {

@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 1,
+  "guides": [
+    {
+      "id": "world-animal-domestication",
+      "atlasIds": [
+        "asia-pacific",
+        "africa",
+        "europe",
+        "pacific",
+        "americas"
+      ],
+      "category": "subjects",
+      "title": "How People Domesticated Animals",
+      "description": "Compare the first herds and flocks, the traits that changed, and the paths animals took with farmers, herders, traders and voyagers.",
+      "intro": "A goat bone in a village can look much like a hunted goat’s bone. A pen floor, the ages of the animals, and ancient DNA can show how people began keeping herds. Follow sheep, goats, cattle, pigs, chickens and other domestic animals from those first clues to the places they reached.",
+      "scope": "Selected evidence from late Ice Age dogs through regional herding, bird keeping, and livestock transfers to about 1700 CE. First management, inherited changes, first local finds, and later spread can each have different dates.",
+      "map": {
+        "bounds": [
+          -168,
+          -55,
+          172,
+          72
+        ],
+        "terrainId": "world-global-genetic-drift-divergence",
+        "heading": "Map of early management and later animal movements",
+        "scope": "Pins identify sites or explicitly regional anchors on modern relief. They compare separate evidence, without tracing exact migration routes.",
+        "points": [
+          {
+            "id": "bonn",
+            "label": "Bonn-Oberkassel, Germany",
+            "coordinates": [
+              7.17,
+              50.7
+            ],
+            "date": "About 12,250 BCE",
+            "description": "A dog buried with people gives secure late Ice Age evidence of a relationship that predates farming.",
+            "sources": [
+              "https://doi.org/10.1016/j.jas.2018.01.004",
+              "https://doi.org/10.1126/science.aba9572"
+            ]
+          },
+          {
+            "id": "asikli",
+            "label": "Aşıklı Höyük, central Anatolia",
+            "coordinates": [
+              34.23,
+              38.35
+            ],
+            "date": "About 8400–7300 BCE",
+            "description": "Bones, dung and urine salts document early caprine keeping. They illuminate a transition across several settlement phases.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.1322723111",
+              "https://doi.org/10.1126/sciadv.aaw0038"
+            ]
+          },
+          {
+            "id": "ganj",
+            "label": "Ganj Dareh, Zagros",
+            "coordinates": [
+              47.48,
+              34.27
+            ],
+            "date": "About 8200 BCE",
+            "description": "Age and sex profiles and ancient DNA support goat management before clear changes in skeletal form.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.2100901118",
+              "https://doi.org/10.1126/science.aas9411"
+            ]
+          },
+          {
+            "id": "upper-euphrates",
+            "label": "Upper Euphrates and Taurus foothills",
+            "coordinates": [
+              38.6,
+              37.2
+            ],
+            "date": "Ninth millennium BCE",
+            "description": "A regional locator for early taurine cattle in Southwest Asia. The marker does not pinpoint a single domestication event.",
+            "sources": [
+              "https://doi.org/10.1093/molbev/mss092",
+              "https://doi.org/10.1073/pnas.0801317105"
+            ]
+          },
+          {
+            "id": "upper-tigris",
+            "label": "Upper Tigris, Southwest Asia",
+            "coordinates": [
+              39.7,
+              38.2
+            ],
+            "date": "Early Neolithic",
+            "description": "Wild boar contributed to the domestic pig histories of Southwest Asia. This point indicates a broad study region.",
+            "sources": [
+              "https://doi.org/10.1126/science.1106927"
+            ]
+          },
+          {
+            "id": "north-china",
+            "label": "Northern China, Yellow River region",
+            "coordinates": [
+              113.6,
+              34.1
+            ],
+            "date": "Seventh millennium BCE and later",
+            "description": "Independent East Asian pig management and domestication are supported by regional archaeological and genetic evidence.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.0912266107"
+            ]
+          },
+          {
+            "id": "mehrgarh",
+            "label": "Mehrgarh, Balochistan",
+            "coordinates": [
+              67.62,
+              29.38
+            ],
+            "date": "From the seventh millennium BCE",
+            "description": "Early livestock and food production in the western piedmont of South Asia. Zebu history is inferred from a wider set of evidence.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139020633",
+              "https://doi.org/10.1126/science.aav1002"
+            ]
+          },
+          {
+            "id": "nabta",
+            "label": "Nabta Playa and Bir Kiseiba, Egypt",
+            "coordinates": [
+              30.72,
+              22.51
+            ],
+            "date": "Early to middle Holocene",
+            "description": "Researchers disagree over whether the earliest cattle bones represent domestic herds. Later pastoral activity is documented separately.",
+            "sources": [
+              "https://doi.org/10.1007/s10963-017-9112-9"
+            ]
+          },
+          {
+            "id": "messak",
+            "label": "Messak Settafet, Libya",
+            "coordinates": [
+              12.2,
+              25.4
+            ],
+            "date": "About 5000–3500 BCE",
+            "description": "Animal burials document the social importance of cattle in the central Sahara. Broad regional marker.",
+            "sources": [
+              "https://doi.org/10.1371/journal.pone.0056879"
+            ]
+          },
+          {
+            "id": "laas-geel",
+            "label": "Laas Geel, Somaliland",
+            "coordinates": [
+              44.47,
+              9.78
+            ],
+            "date": "Mid-Holocene attribution; exact painting dates remain uncertain",
+            "description": "Painted cattle and nearby human figures show how artists depicted herds. The rock art gives a different sort of evidence from dated cattle bones.",
+            "sources": [
+              "https://doi.org/10.5194/isprsarchives-xl-5-w2-283-2013"
+            ]
+          },
+          {
+            "id": "east-africa",
+            "label": "Lake Turkana and the eastern African Rift",
+            "coordinates": [
+              36.12,
+              3.5
+            ],
+            "date": "About 3000–1500 BCE and onward",
+            "description": "Archaeology and ancient human genomes from regional sites trace a multistep expansion and mixing among herders and other communities. The marker is regional.",
+            "sources": [
+              "https://doi.org/10.1126/science.aaw6275"
+            ]
+          },
+          {
+            "id": "tianluoshan",
+            "label": "Tianluoshan, lower Yangtze",
+            "coordinates": [
+              121.33,
+              30.03
+            ],
+            "date": "About 5000 BCE",
+            "description": "Bird bones and their chemistry have been interpreted as evidence of early goose management at a rice-growing settlement.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.2117064119"
+            ]
+          },
+          {
+            "id": "donkey-africa",
+            "label": "Northeast Africa, regional donkey evidence",
+            "coordinates": [
+              33.9,
+              20.8
+            ],
+            "date": "Around 5000 BCE in genomic models",
+            "description": "The donkey’s domestication history is rooted in Africa. A modeled time and broad region are different from a dated dig site.",
+            "sources": [
+              "https://doi.org/10.1126/science.abo3503"
+            ]
+          },
+          {
+            "id": "andes",
+            "label": "Central Andes, camelid herding region",
+            "coordinates": [
+              -74.5,
+              -13.1
+            ],
+            "date": "Fourth to third millennia BCE, approximate",
+            "description": "Herding developed over time in the highlands. Llama and alpaca histories include distinct wild ancestry and subsequent mixing.",
+            "sources": [
+              "https://doi.org/10.1098/rspb.2001.1774",
+              "https://doi.org/10.1073/pnas.1323964111"
+            ]
+          },
+          {
+            "id": "botai",
+            "label": "Botai, Kazakhstan",
+            "coordinates": [
+              67.64,
+              53.3
+            ],
+            "date": "About 3500 BCE",
+            "description": "A major early horse site with debated evidence for management. It is distinct from the main lineage of later domestic horses.",
+            "sources": [
+              "https://doi.org/10.3389/fearc.2023.1134068",
+              "https://doi.org/10.1038/s41586-021-04018-9"
+            ]
+          },
+          {
+            "id": "volga-don",
+            "label": "Lower Volga–Don, horse genomic evidence",
+            "coordinates": [
+              43.6,
+              48.4
+            ],
+            "date": "Expansion after about 2200 BCE",
+            "description": "Ancient genomes track the spread of the lineage that dominates later domestic horses. Regional marker.",
+            "sources": [
+              "https://doi.org/10.1038/s41586-021-04018-9"
+            ]
+          },
+          {
+            "id": "ban-non-wat",
+            "label": "Ban Non Wat, Thailand",
+            "coordinates": [
+              102.26,
+              15.26
+            ],
+            "date": "About 1650–1250 BCE",
+            "description": "Among the earliest securely identified domestic chicken remains, from a farming settlement in mainland Southeast Asia.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.2121978119"
+            ]
+          },
+          {
+            "id": "arabia",
+            "label": "Arabian Peninsula, dromedary region",
+            "coordinates": [
+              52.7,
+              21.0
+            ],
+            "date": "Later second millennium BCE",
+            "description": "Archaeology and DNA constrain domestication and later movement. The broad marker does not designate a specific site.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.1519508113"
+            ]
+          },
+          {
+            "id": "central-andes-guinea",
+            "label": "Andean guinea pig history",
+            "coordinates": [
+              -75.6,
+              -10.2
+            ],
+            "date": "Precontact Andean sequences",
+            "description": "Ancient DNA and archaeological contexts identify different regional histories of guinea pig keeping and dispersal.",
+            "sources": [
+              "https://doi.org/10.1038/s41598-020-65784-6"
+            ]
+          },
+          {
+            "id": "southwest-turkey",
+            "label": "Northern Southwest, turkey management",
+            "coordinates": [
+              -108.7,
+              36.7
+            ],
+            "date": "First millennium BCE and later",
+            "description": "Isotopes and ancient DNA illuminate turkey keeping and maize-feeding. The marker locates a broad area, not a specific village.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.0909724107",
+              "https://doi.org/10.7183/0002-7316.81.1.97"
+            ]
+          },
+          {
+            "id": "southern-africa",
+            "label": "Southern Africa, early sheep record",
+            "coordinates": [
+              18.5,
+              -30.0
+            ],
+            "date": "Around the turn of the Common Era",
+            "description": "Protein identification and direct dating distinguish sheep from local wild animals in fragmentary remains. Regional marker.",
+            "sources": [
+              "https://doi.org/10.1038/s41598-021-85756-8"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "period": "Before farming to about 8000 BCE",
+          "heading": "What counts as an early domestic animal?",
+          "paragraphs": [
+            {
+              "text": "A bone shows that an animal was present. People may have hunted it, brought in part of a carcass, kept an individual alive, or managed the reproduction of a population over generations. To tell those possibilities apart, archaeologists compare the ages and sexes of animals in an assemblage, how bones and teeth change over time, and where people kept animals or deposited their dung.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.1323964111",
+                "https://doi.org/10.1016/j.crvi.2010.12.009",
+                "https://doi.org/10.1073/pnas.1322723111",
+                "https://doi.org/10.1126/sciadv.aaw0038"
+              ]
+            },
+            {
+              "text": "At Aşıklı Höyük, bones, dung and salts left by urine help reconstruct repeated animal keeping. At Ganj Dareh, early goats still looked much like wild goats. Their age and sex profiles, and the genetic history of the sampled animals, support herd management before some changes in the skeleton became widespread.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.1322723111",
+                "https://doi.org/10.1126/sciadv.aaw0038",
+                "https://doi.org/10.1073/pnas.2100901118",
+                "https://doi.org/10.1126/science.aas9411"
+              ]
+            },
+            {
+              "text": "Dogs give an earlier comparison. The Bonn-Oberkassel dog was buried with people around 14,200 years ago, well before widespread farming. Ancient dog genomes show that distinct dog populations already existed by about 11,000 years ago. The burial supplies a dated example of a relationship. Where the first sustained relationships with wolves developed remains under study.",
+              "sources": [
+                "https://doi.org/10.1016/j.jas.2018.01.004",
+                "https://doi.org/10.1126/science.aba9572"
+              ]
+            }
+          ],
+          "columns": [
+            "Clue",
+            "What it can show",
+            "What researchers check against it"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Ages and sexes in the bones",
+                "Repeated retention of breeding females and the removal of many young males can point to managed herds.",
+                "Hunting choices, preservation and butchery can also change which bones reach a deposit."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.1322723111",
+                "https://doi.org/10.1073/pnas.2100901118"
+              ]
+            },
+            {
+              "cells": [
+                "Dung, urine salts and enclosure floors",
+                "Animals stayed in repeatedly used spaces.",
+                "Place, date and species still require sediment, plant or bone evidence."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/sciadv.aaw0038"
+              ]
+            },
+            {
+              "cells": [
+                "Bones, teeth and ancient DNA",
+                "Changes in body size, ancestry, interbreeding and herd movement.",
+                "A smaller bone alone is ambiguous. Climate, sex and diet also affect size."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.1323964111",
+                "https://doi.org/10.1073/pnas.2100901118",
+                "https://doi.org/10.1126/science.aav1002",
+                "https://doi.org/10.1073/pnas.1901169116"
+              ]
+            },
+            {
+              "cells": [
+                "Fats in pots and fibers in textiles",
+                "Use of milk or animal fibers by the people who left the vessel or cloth.",
+                "An early domestic bone does not date the first milking or prove that a flock had a woolly fleece."
+              ],
+              "sources": [
+                "https://doi.org/10.1038/nature07180",
+                "https://doi.org/10.1016/j.crvi.2010.12.009"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 8500–6000 BCE",
+          "heading": "Sheep, goats, cattle and pigs in early farming communities",
+          "paragraphs": [
+            {
+              "text": "Across Southwest Asia, people brought animals and crops into managed landscapes over many generations. Early herders could keep breeding animals close at hand while still hunting. Sheep and goats were initially useful for meat, hides and materials such as horn. Milk and wool later became important in many places, and local communities adopted these uses at different times.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.1322723111",
+                "https://doi.org/10.1073/pnas.2100901118",
+                "https://doi.org/10.1073/pnas.0801317105",
+                "https://doi.org/10.1038/nature07180",
+                "https://doi.org/10.1016/j.crvi.2010.12.009"
+              ]
+            },
+            {
+              "text": "Taurine cattle arose from aurochs in Southwest Asia. In South Asia, humped zebu developed a distinct domestication history, with early herding evidence in the region around Mehrgarh. Later cattle genomes show zebu ancestry reaching Near Eastern herds about 4,000 years ago. The first managed cattle and the later movement of a successful cattle lineage are two different dates.",
+              "sources": [
+                "https://doi.org/10.1093/molbev/mss092",
+                "https://doi.org/10.1017/cbo9781139020633",
+                "https://doi.org/10.1126/science.aav1002"
+              ]
+            },
+            {
+              "text": "Wild boar populations contributed to independent pig domestication histories in Southwest and East Asia. Pigs accompanied farmers west into Europe. Over time, extensive mixing with European wild boar changed much of the pigs’ ancestry, although the populations continued to be kept by people. Herds and flocks can change through contact with wild relatives as well as through human preferences about which animals to breed.",
+              "sources": [
+                "https://doi.org/10.1126/science.1106927",
+                "https://doi.org/10.1073/pnas.0912266107",
+                "https://doi.org/10.1073/pnas.1901169116"
+              ]
+            }
+          ],
+          "columns": [
+            "Animal",
+            "Ancestry and early evidence",
+            "What changed under human care",
+            "Subsequent movement"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Sheep",
+                "Asian mouflon relatives. Early managed caprines at Aşıklı Höyük in central Anatolia, about 8400–7300 BCE.",
+                "Young males and breeding females were managed differently. Fleece and horn forms later diversified, alongside continued use for food.",
+                "Moved with herders through Southwest Asia, into Europe and across parts of Africa."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.1322723111",
+                "https://doi.org/10.1126/sciadv.aaw0038",
+                "https://doi.org/10.1073/pnas.0801317105",
+                "https://doi.org/10.1038/s41598-021-85756-8",
+                "https://doi.org/10.1016/j.crvi.2010.12.009"
+              ]
+            },
+            {
+              "cells": [
+                "Goats",
+                "Wild bezoar goats. Managed herds in the Zagros by about 8200 BCE, with other populations contributing across Southwest Asia.",
+                "Changes in breeding, horn and body forms developed gradually. Different communities kept goats for milk, meat or hair.",
+                "Herders took goats across Mediterranean waters and into dry and upland settings in Africa and Asia."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.2100901118",
+                "https://doi.org/10.1126/science.aas9411",
+                "https://doi.org/10.1073/pnas.0801317105",
+                "https://doi.org/10.1038/nature07180"
+              ]
+            },
+            {
+              "cells": [
+                "Taurine cattle",
+                "Aurochs of Southwest Asia. Early domestic lineages date to the ninth millennium BCE.",
+                "Many domestic populations became smaller than their wild ancestors. People developed herds for meat, milk and work at different times.",
+                "Spread into Europe and Africa. Herd histories include mixing with local or incoming cattle."
+              ],
+              "sources": [
+                "https://doi.org/10.1093/molbev/mss092",
+                "https://doi.org/10.1126/science.aav1002",
+                "https://doi.org/10.1007/s10963-017-9112-9",
+                "https://doi.org/10.1016/j.crvi.2010.12.009"
+              ]
+            },
+            {
+              "cells": [
+                "Zebu cattle",
+                "South Asian aurochs ancestry. Early cattle keeping in the western Indus piedmont, with the precise origin sequence still under study.",
+                "Humped cattle became important in warm climates. Later interbreeding transferred zebu ancestry into other herds.",
+                "Movement into Southwest Asia and Africa gave many later herds mixed ancestry."
+              ],
+              "sources": [
+                "https://doi.org/10.1017/cbo9781139020633",
+                "https://doi.org/10.1126/science.aav1002",
+                "https://doi.org/10.1007/s10963-017-9112-9"
+              ]
+            },
+            {
+              "cells": [
+                "Pigs",
+                "Wild boar. Early management in Southwest Asia and a separate domestication history in East Asia.",
+                "Changes in tooth size, skull form and diets took place alongside repeated mating with wild populations.",
+                "Early farmers carried pigs into Europe. Other pig lineages traveled across island Southeast Asia and the Pacific."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.1106927",
+                "https://doi.org/10.1073/pnas.0912266107",
+                "https://doi.org/10.1073/pnas.1901169116",
+                "https://doi.org/10.1073/pnas.0607753104"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 7000 BCE onward",
+          "heading": "Herds spread with farming, and pastoralists made their own choices",
+          "paragraphs": [
+            {
+              "text": "Livestock moved with families along coastlines and through inland valleys. To cross to an island, people had to carry living animals by boat. A settlement on the receiving shore could produce a new herd from a relatively small number of animals. Its bones and genetics can preserve the result, while the exact landing site or voyage often remains unknown.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.0801317105",
+                "https://doi.org/10.1126/science.aas9411",
+                "https://doi.org/10.1073/pnas.0607753104"
+              ]
+            },
+            {
+              "text": "African pastoral communities developed ways to keep stock in very different landscapes, from the wetter early Sahara to seasonal drylands. At Nabta Playa and Bir Kiseiba, researchers still debate the status of the earliest cattle bones. Later cattle burials in the central Sahara show well-established cattle keeping and the animals’ importance in community life. Sheep reached southern Africa much later. Proteins in bones help identify their species when fragment shapes are ambiguous.",
+              "sources": [
+                "https://doi.org/10.1007/s10963-017-9112-9",
+                "https://doi.org/10.1371/journal.pone.0056879",
+                "https://doi.org/10.1038/s41598-021-85756-8"
+              ]
+            },
+            {
+              "text": "Eastern Africa preserves a separate chapter of herd movement. Archaeology and ancient human genomes trace interactions among herding and foraging communities along multiple stages of expansion. At Laas Geel in the Horn, cattle and nearby human figures offer another kind of evidence for the place of cattle in people’s lives. The art and the dated animal remains answer different questions.",
+              "sources": [
+                "https://doi.org/10.1126/science.aaw6275",
+                "https://doi.org/10.5194/isprsarchives-xl-5-w2-283-2013"
+              ]
+            },
+            {
+              "text": "Milk residues give a separate view of how farmers used their animals. Fats preserved in early pottery show dairying in some early farming settings around the Near East and southeastern Europe. Other places adopted milking at different times, and archaeological pottery rarely identifies the exact animal that produced a particular batch.",
+              "sources": [
+                "https://doi.org/10.1038/nature07180",
+                "https://doi.org/10.1073/pnas.0801317105"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 5000–800 BCE and later",
+          "heading": "Chickens and other birds followed different paths",
+          "paragraphs": [
+            {
+              "text": "Chicken ancestry points mainly to red junglefowl in mainland Southeast Asia and adjoining regions. An archaeological review places the earliest unambiguous domestic chicken remains at Ban Non Wat in present-day Thailand, about 1650–1250 BCE. It links the early spread to farming environments, where grain and disturbed ground could attract junglefowl. Older claims are disputed, in part because identification and dating of small bird bones are difficult.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.2121978119",
+                "https://doi.org/10.1038/s41422-020-0349-y"
+              ]
+            },
+            {
+              "text": "Early chickens reached western regions long after the first Southwest Asian sheep and goats. Direct dates in Europe and northwestern Africa often place bones later than the deposits they were once assigned to. Some early European birds were buried or kept alive before chickens became routine food there. Chickens also traveled with people into the Pacific, where ancient DNA and individual island chronologies help test movement over water.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.2121978119",
+                "https://doi.org/10.15184/aqy.2021.90",
+                "https://doi.org/10.1073/pnas.1320412111"
+              ]
+            },
+            {
+              "text": "The chicken chronology does not set the date for all domesticated birds. At Tianluoshan in the lower Yangtze region, researchers report evidence consistent with the keeping and breeding of geese about 7,000 years ago. It is a different species, archaeological argument and rice-farming setting from the later chicken evidence.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.2117064119",
+                "https://doi.org/10.1073/pnas.2121978119"
+              ]
+            }
+          ],
+          "columns": [
+            "Animal",
+            "Ancestry and early evidence",
+            "What changed under human care",
+            "Subsequent movement"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Chickens",
+                "Red junglefowl relatives. Ban Non Wat, about 1650–1250 BCE, is a well-supported early domestic find.",
+                "Egg laying, body size and plumage diversified as people kept and selected birds. Modern specialist breeds belong to much later histories.",
+                "Birds moved through Asian farming and trade networks, then farther west and across the Pacific."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.2121978119",
+                "https://doi.org/10.1038/s41422-020-0349-y",
+                "https://doi.org/10.15184/aqy.2021.90",
+                "https://doi.org/10.1073/pnas.1320412111"
+              ]
+            },
+            {
+              "cells": [
+                "Geese",
+                "Wild geese. Tianluoshan provides proposed early management evidence around 5000 BCE.",
+                "Keeping and local breeding are the early claims. Later histories of domesticated geese and traits need separate evidence.",
+                "Local evidence at this wetland village does not date later expansion elsewhere."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.2117064119"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 4000–1000 BCE and later",
+          "heading": "Pack animals and horses changed what people could move",
+          "paragraphs": [
+            {
+              "text": "At Botai in Kazakhstan, traces associated with horses prompted proposals about milking and keeping horses around 3500 BCE. The ancestry of most later domestic horses points instead to a different population from the lower Volga–Don region. Its rapid spread around and after 2200 BCE is an identifiable later change. The presence of horse bones alone cannot date the first riding.",
+              "sources": [
+                "https://doi.org/10.3389/fearc.2023.1134068",
+                "https://doi.org/10.1038/s41586-021-04018-9"
+              ]
+            },
+            {
+              "text": "Donkeys have a domestication history in Africa. Their transport of people and goods fits desert and agricultural economies in parts of Africa and Southwest Asia. Dromedary camels were domesticated later in or near Arabia, and expanded with trade and pastoral networks. The expansions of animal lineages did not occur on the same schedules as the first farms.",
+              "sources": [
+                "https://doi.org/10.1126/science.abo3503",
+                "https://doi.org/10.1073/pnas.1519508113"
+              ]
+            }
+          ],
+          "columns": [
+            "Animal",
+            "Ancestry and early evidence",
+            "What changed under human care",
+            "Subsequent movement"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Horses",
+                "Several past wild populations. Evidence of management at Botai is debated. Most later domestic horses trace primarily to the lower Volga–Don lineage.",
+                "People selected temperament and working traits over long periods for riding, traction and transport.",
+                "The lineage spread rapidly across Eurasia after about 2200 BCE. Horses entered Indigenous American trade and herding networks after the Atlantic crossing."
+              ],
+              "sources": [
+                "https://doi.org/10.3389/fearc.2023.1134068",
+                "https://doi.org/10.1038/s41586-021-04018-9",
+                "https://doi.org/10.1257/jep.24.2.163"
+              ]
+            },
+            {
+              "cells": [
+                "Donkeys",
+                "African wild ass ancestry. Genomes place the principal domestication history in Africa around 5000 BCE.",
+                "Animals were kept for hardiness and carrying loads. Skeletons can preserve evidence of work.",
+                "Pack animals moved into Egypt, Southwest Asia and later wider trading networks."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.abo3503"
+              ]
+            },
+            {
+              "cells": [
+                "Dromedary camels",
+                "Wild one-humped Arabian camel populations. Domestication lies broadly in the later second millennium BCE.",
+                "Pastoralists kept and selected animals for transport and for milk or meat in dry environments.",
+                "Expanded with caravans and herding through Arabia, Southwest Asia and northern Africa."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.1519508113"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 4000 BCE to 1700 CE",
+          "heading": "The Americas developed their own domestic animals",
+          "paragraphs": [
+            {
+              "text": "In the Andes, people managed camelids and guinea pigs. Genetic work connects the llama mainly with guanaco ancestry and alpaca mainly with vicuña ancestry, with later mixing. A single bone may be hard to assign to a domestic form. Herds supplied meat and fiber, while llamas could also carry loads. Crops and herds mattered together in highland food and transport systems.",
+              "sources": [
+                "https://doi.org/10.1098/rspb.2001.1774",
+                "https://doi.org/10.1038/s41598-020-65784-6",
+                "https://doi.org/10.1073/pnas.1323964111"
+              ]
+            },
+            {
+              "text": "In Mesoamerica and the northern Southwest, turkey keeping followed its own history. Ancient DNA distinguishes lineages, and diets inferred from turkey bones can show a substantial contribution from maize. Maize feeding, penned or buried birds, feathers and consumption enter the record in different combinations. The evidence is regional and belongs beside the variable farming landscapes of ancestral Pueblo communities.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.0909724107",
+                "https://doi.org/10.7183/0002-7316.81.1.97"
+              ]
+            },
+            {
+              "text": "After 1492, cattle, pigs, sheep, goats and chickens crossed the Atlantic and reorganized parts of American farming, land use and food supply. Indigenous communities shaped their own responses, including the adoption and adaptation of some animals. The guide closes around 1700, before later industrial breeding systems.",
+              "sources": [
+                "https://doi.org/10.1257/jep.24.2.163"
+              ]
+            }
+          ],
+          "columns": [
+            "Animal",
+            "Ancestry and early evidence",
+            "What changed under human care",
+            "Subsequent movement"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Llamas and alpacas",
+                "Wild guanaco and vicuña ancestry in the Andes. Managed forms developed over millennia, with later hybridization.",
+                "Different animals supplied fiber, meat or transport. Herd and fleece characters changed with breeding and local conditions.",
+                "Moved between Andean valleys and highland pastures, including long-distance llama caravans."
+              ],
+              "sources": [
+                "https://doi.org/10.1098/rspb.2001.1774",
+                "https://doi.org/10.1073/pnas.1323964111"
+              ]
+            },
+            {
+              "cells": [
+                "Guinea pigs",
+                "Wild Andean cavies. Ancient DNA supports regional domestication histories including the central Andes and a possible separate Colombian origin.",
+                "People kept animals in and around households for food and also used them in ritual. Their remains occur in different domestic and burial settings.",
+                "Travelled from mainland South America into the Caribbean before European contact, and later to Europe."
+              ],
+              "sources": [
+                "https://doi.org/10.1038/s41598-020-65784-6"
+              ]
+            },
+            {
+              "cells": [
+                "Turkeys",
+                "Wild turkey populations of North America. Early domestic histories include central Mexico and the northern Southwest.",
+                "People managed diet and reproduction, and used birds for feathers or food. Isotopes can support early feeding with maize.",
+                "Distinct lineages and new breeding traditions moved through regional networks and later across oceans."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.0909724107",
+                "https://doi.org/10.7183/0002-7316.81.1.97",
+                "https://doi.org/10.1257/jep.24.2.163"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Larson and colleagues, current perspectives on domestication",
+          "url": "https://doi.org/10.1073/pnas.1323964111"
+        },
+        {
+          "title": "Zeder, domestication and early agriculture in the Mediterranean",
+          "url": "https://doi.org/10.1073/pnas.0801317105"
+        },
+        {
+          "title": "Vigne, origins of animal domestication and husbandry",
+          "url": "https://doi.org/10.1016/j.crvi.2010.12.009"
+        },
+        {
+          "title": "Stiner and colleagues, early sheep and goat management at Aşıklı Höyük",
+          "url": "https://doi.org/10.1073/pnas.1322723111"
+        },
+        {
+          "title": "Abell and colleagues, urine salts and early herding at Aşıklı Höyük",
+          "url": "https://doi.org/10.1126/sciadv.aaw0038"
+        },
+        {
+          "title": "Daly and colleagues, managed goats in the Neolithic Zagros",
+          "url": "https://doi.org/10.1073/pnas.2100901118"
+        },
+        {
+          "title": "Daly and colleagues, ancient goat genomes and the mosaic of domestication",
+          "url": "https://doi.org/10.1126/science.aas9411"
+        },
+        {
+          "title": "Bollongino and colleagues, taurine cattle origins and early herd history",
+          "url": "https://doi.org/10.1093/molbev/mss092"
+        },
+        {
+          "title": "Verdugo and colleagues, ancient cattle genomics and zebu ancestry in the Near East",
+          "url": "https://doi.org/10.1126/science.aav1002"
+        },
+        {
+          "title": "Coningham and Young, The Archaeology of South Asia, including Mehrgarh",
+          "url": "https://doi.org/10.1017/cbo9781139020633"
+        },
+        {
+          "title": "Brass, reassessment of early cattle evidence in North Africa",
+          "url": "https://doi.org/10.1007/s10963-017-9112-9"
+        },
+        {
+          "title": "di Lernia and colleagues, Saharan animal burials at Messak Settafet",
+          "url": "https://doi.org/10.1371/journal.pone.0056879"
+        },
+        {
+          "title": "Coutu and colleagues, palaeoproteomics and early sheep in southern Africa",
+          "url": "https://doi.org/10.1038/s41598-021-85756-8"
+        },
+        {
+          "title": "Evershed and colleagues, milk fats in Near Eastern and southeastern European pottery",
+          "url": "https://doi.org/10.1038/nature07180"
+        },
+        {
+          "title": "Larson and colleagues, worldwide wild-boar phylogeography and pig domestication",
+          "url": "https://doi.org/10.1126/science.1106927"
+        },
+        {
+          "title": "Larson and colleagues, archaeological and genetic evidence for East Asian pigs",
+          "url": "https://doi.org/10.1073/pnas.0912266107"
+        },
+        {
+          "title": "Frantz and colleagues, ancient genomes and the changing ancestry of European pigs",
+          "url": "https://doi.org/10.1073/pnas.1901169116"
+        },
+        {
+          "title": "Larson and colleagues, pig ancestry and human dispersal in East Asia and the Pacific",
+          "url": "https://doi.org/10.1073/pnas.0607753104"
+        },
+        {
+          "title": "Peters and colleagues, archaeological evidence for chicken domestication and dispersal",
+          "url": "https://doi.org/10.1073/pnas.2121978119"
+        },
+        {
+          "title": "Wang and colleagues, chicken genomes and red junglefowl ancestry",
+          "url": "https://doi.org/10.1038/s41422-020-0349-y"
+        },
+        {
+          "title": "Best and colleagues, directly dated chickens in Europe and northwestern Africa",
+          "url": "https://doi.org/10.15184/aqy.2021.90"
+        },
+        {
+          "title": "Thomson and colleagues, ancient chicken DNA and Pacific dispersals",
+          "url": "https://doi.org/10.1073/pnas.1320412111"
+        },
+        {
+          "title": "Eda and colleagues, evidence for early goose management at Tianluoshan",
+          "url": "https://doi.org/10.1073/pnas.2117064119"
+        },
+        {
+          "title": "Bergström and colleagues, prehistoric dog genomes and population history",
+          "url": "https://doi.org/10.1126/science.aba9572"
+        },
+        {
+          "title": "Janssens and colleagues, reassessment of the Bonn-Oberkassel dog burial",
+          "url": "https://doi.org/10.1016/j.jas.2018.01.004"
+        },
+        {
+          "title": "Outram, evidence and disagreement about early horse management at Botai",
+          "url": "https://doi.org/10.3389/fearc.2023.1134068"
+        },
+        {
+          "title": "Librado and colleagues, origins and dispersal of modern domestic horse lineages",
+          "url": "https://doi.org/10.1038/s41586-021-04018-9"
+        },
+        {
+          "title": "Todd and colleagues, genomic history of donkey domestication in Africa",
+          "url": "https://doi.org/10.1126/science.abo3503"
+        },
+        {
+          "title": "Almathen and colleagues, ancient and modern DNA of dromedary camels",
+          "url": "https://doi.org/10.1073/pnas.1519508113"
+        },
+        {
+          "title": "Kadwell and colleagues, llama and alpaca ancestry and hybridization",
+          "url": "https://doi.org/10.1098/rspb.2001.1774"
+        },
+        {
+          "title": "Lord and colleagues, ancient guinea pig DNA and dispersal",
+          "url": "https://doi.org/10.1038/s41598-020-65784-6"
+        },
+        {
+          "title": "Speller and colleagues, ancient DNA from Southwest turkeys",
+          "url": "https://doi.org/10.1073/pnas.0909724107"
+        },
+        {
+          "title": "Lipe and colleagues, cultural and genetic contexts for early turkey domestication in the northern Southwest",
+          "url": "https://doi.org/10.7183/0002-7316.81.1.97"
+        },
+        {
+          "title": "Nunn and Qian, crops, animals and the Columbian Exchange",
+          "url": "https://doi.org/10.1257/jep.24.2.163"
+        },
+        {
+          "title": "ISPRS Archives, 3D documentation of the Laas Geel cattle paintings",
+          "url": "https://doi.org/10.5194/isprsarchives-xl-5-w2-283-2013"
+        },
+        {
+          "title": "Prendergast and colleagues, genetic evidence for the spread of herding into eastern Africa",
+          "url": "https://doi.org/10.1126/science.aaw6275"
+        }
+      ],
+      "relatedGuideIds": [
+        "world-farming-origins",
+        "world-maize-four-corners",
+        "world-early-watercraft",
+        "world-babylonia",
+        "world-mesopotamian-writing",
+        "world-sahul-wallacea-hominins"
+      ]
+    }
+  ]
+}

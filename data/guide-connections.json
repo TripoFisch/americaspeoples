@@ -522,6 +522,11 @@
         "id": "world-farming-origins",
         "kind": "guide",
         "reason": "Compare farming evidence, crop domestication, and field engineering across regions."
+      },
+      {
+        "id": "world-animal-domestication",
+        "kind": "guide",
+        "reason": "Compare pig keeping and the spread of domestic animals with other farming landscapes."
       }
     ],
     "tierradentro": [
@@ -843,6 +848,11 @@
         "id": "solomons-vanuatu",
         "kind": "guide",
         "reason": "Follow earlier Lapita settlements and neighboring island histories alongside later village and exchange evidence."
+      },
+      {
+        "id": "world-animal-domestication",
+        "kind": "guide",
+        "reason": "Compare pigs and chickens that traveled with people through Island Southeast Asia and the Pacific."
       }
     ],
     "micronesian-island-networks": [
@@ -878,6 +888,11 @@
         "id": "world-maize-four-corners",
         "kind": "guide",
         "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      },
+      {
+        "id": "world-animal-domestication",
+        "kind": "guide",
+        "reason": "Read the early turkey evidence and how archaeologists use maize in birds’ diets to study keeping and feeding."
       }
     ],
     "hovenweep-castle": [
@@ -920,6 +935,11 @@
         "id": "world-farming-origins",
         "kind": "guide",
         "reason": "Compare farming evidence, crop domestication, and field engineering across regions."
+      },
+      {
+        "id": "world-animal-domestication",
+        "kind": "guide",
+        "reason": "Read how people developed herds of llamas and alpacas, and compare those animals with other domestications."
       }
     ],
     "tiwanaku": [
@@ -927,6 +947,11 @@
         "id": "world-farming-origins",
         "kind": "guide",
         "reason": "Compare farming evidence, crop domestication, and field engineering across regions."
+      },
+      {
+        "id": "world-animal-domestication",
+        "kind": "guide",
+        "reason": "Compare the Andean camelid herding story with early herds, flocks and transport animals worldwide."
       }
     ],
     "chan-chan": [
@@ -1003,6 +1028,33 @@
         "id": "kuk",
         "kind": "guide",
         "reason": "Read the highland wetland cultivation and drainage sequence."
+      }
+    ],
+    "world-animal-domestication": [
+      {
+        "id": "dogs",
+        "kind": "topic",
+        "reason": "Follow dated dog burials and journeys alongside people in the Americas and Pacific."
+      },
+      {
+        "id": "horses",
+        "kind": "topic",
+        "reason": "Continue into Indigenous horse keeping in the Americas."
+      },
+      {
+        "id": "kuk",
+        "kind": "guide",
+        "reason": "Read how gardens, pig keeping and later crop changes shared a highland landscape."
+      },
+      {
+        "id": "tiwanaku",
+        "kind": "guide",
+        "reason": "Read the settlement history of the Lake Titicaca highlands where camelid herding mattered."
+      },
+      {
+        "id": "inca-civilization",
+        "kind": "guide",
+        "reason": "Follow Andean settlements, transport and storage across the highlands."
       }
     ]
   }

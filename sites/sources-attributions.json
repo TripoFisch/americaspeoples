@@ -4623,6 +4623,21 @@
       ]
     },
     {
+      "title": "Abell and colleagues, urine salts and early herding at Aşıklı Höyük",
+      "urls": [
+        "https://doi.org/10.1126/sciadv.aaw0038"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
       "title": "Abemama Island Tourism Scoping Survey",
       "urls": [
         "https://www.adaptation-undp.org/sites/default/files/resources/kiribati_survey_report_abemama_island_tourism_scoping_by_tourism_division_ministry_of_information_communications_transport_tourism_development_mcttd_oct_to_nov_2017-compressed.pdf"
@@ -7929,6 +7944,21 @@
         "Guide: canada",
         "data/canada-expansion-records.json",
         "data/world/americas-pacific-parity.json"
+      ]
+    },
+    {
+      "title": "Almathen and colleagues, ancient and modern DNA of dromedary camels",
+      "urls": [
+        "https://doi.org/10.1073/pnas.1519508113"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -22041,6 +22071,21 @@
       ]
     },
     {
+      "title": "Bergström and colleagues, prehistoric dog genomes and population history",
+      "urls": [
+        "https://doi.org/10.1126/science.aba9572"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
       "title": "Bering’s Voyages, volume I: The Log Books and Official Reports",
       "urls": [
         "https://www.fadedpage.com/link.php?file=20210337.html"
@@ -22203,6 +22248,21 @@
       "notes": [],
       "usedIn": [
         "data/hazard-events.json"
+      ]
+    },
+    {
+      "title": "Best and colleagues, directly dated chickens in Europe and northwestern Africa",
+      "urls": [
+        "https://doi.org/10.15184/aqy.2021.90"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -24272,6 +24332,21 @@
       ]
     },
     {
+      "title": "Bollongino and colleagues, taurine cattle origins and early herd history",
+      "urls": [
+        "https://doi.org/10.1093/molbev/mss092"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
       "title": "Bolshoi Semiachik",
       "urls": [
         "https://volcano.si.edu/volcano.cfm?vn=300150"
@@ -25001,7 +25076,9 @@
       "notes": [],
       "usedIn": [
         "Guide: world-farming-origins",
+        "Guide: world-animal-domestication",
         "data/atlases/africa/farming-deep-dives.json",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json",
         "data/world/holocene-africa-north-nile-sahara.json"
       ]
     },
@@ -41394,9 +41471,11 @@
       "usedIn": [
         "Guide: world-mohenjo-daro-harappa-indus",
         "Guide: world-farming-origins",
+        "Guide: world-animal-domestication",
         "Guide: world-india-empires-cities-networks",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
         "data/atlases/africa/farming-deep-dives.json",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json",
         "data/atlases/asia-pacific/deep-dives.json",
         "data/world/arabia-india-history.json",
         "data/world/asia-systematic-expansion.json",
@@ -43204,7 +43283,7 @@
       ]
     },
     {
-      "title": "Coutu et al. (2021) · Palaeoproteomics confirm earliest domesticated sheep in southern Africa ca. 2000 BP (Scientific Reports)",
+      "title": "Coutu and colleagues, palaeoproteomics and early sheep in southern Africa",
       "urls": [
         "https://doi.org/10.1038/s41598-021-85756-8"
       ],
@@ -43214,6 +43293,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json",
         "data/world/holocene-africa-east-south-madagascar.json"
       ]
     },
@@ -45835,6 +45916,36 @@
       "usedIn": [
         "Record: battle-cwsac-ga020",
         "data/conflict-expansion-records.json"
+      ]
+    },
+    {
+      "title": "Daly and colleagues, ancient goat genomes and the mosaic of domestication",
+      "urls": [
+        "https://doi.org/10.1126/science.aas9411"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Daly and colleagues, managed goats in the Neolithic Zagros",
+      "urls": [
+        "https://doi.org/10.1073/pnas.2100901118"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -49056,6 +49167,22 @@
         "Guide: world-central-asia-oases-steppes",
         "data/atlases/asia-pacific/asia-systematic-deep-dives.json",
         "data/world/asia-systematic-expansion.json"
+      ]
+    },
+    {
+      "title": "di Lernia and colleagues, Saharan animal burials at Messak Settafet",
+      "urls": [
+        "https://doi.org/10.1371/journal.pone.0056879"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json",
+        "data/world/holocene-africa-north-nile-sahara.json"
       ]
     },
     {
@@ -54681,6 +54808,21 @@
       ]
     },
     {
+      "title": "Eda and colleagues, evidence for early goose management at Tianluoshan",
+      "urls": [
+        "https://doi.org/10.1073/pnas.2117064119"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
       "title": "Eddisford et al. (2022) · Exchange networks of the Early Bronze Age Gulf: The imported ceramics from Kalba 4, UAE (Arabian Archaeology and Epigraphy)",
       "urls": [
         "https://doi.org/10.1111/aae.12208"
@@ -58344,6 +58486,21 @@
       "notes": [],
       "usedIn": [
         "data/world/holocene-africa-west-central.json"
+      ]
+    },
+    {
+      "title": "Evershed and colleagues, milk fats in Near Eastern and southeastern European pottery",
+      "urls": [
+        "https://doi.org/10.1038/nature07180"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -63883,6 +64040,21 @@
         "data/voyage-expansion-records.json",
         "Voyage source: voy-franklin-parks",
         "data/voyages.json"
+      ]
+    },
+    {
+      "title": "Frantz and colleagues, ancient genomes and the changing ancestry of European pigs",
+      "urls": [
+        "https://doi.org/10.1073/pnas.1901169116"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -75344,7 +75516,8 @@
       "usedIn": [
         "World guide image: tassili-najjer-paintings",
         "Guide: world-rock-art-in-toto",
-        "Guide: world-africa-middle-east-art-habitations"
+        "Guide: world-africa-middle-east-art-habitations",
+        "Guide: world-animal-domestication"
       ]
     },
     {
@@ -75580,21 +75753,6 @@
       "notes": [],
       "usedIn": [
         "data/writing-examples/greek.json"
-      ]
-    },
-    {
-      "title": "Grenier et al. (2013) · LAAS GEEL (SOMALILAND): 5000 YEAR-OLD PAINTINGS CAPTURED IN 3D (The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences)",
-      "urls": [
-        "https://doi.org/10.5194/isprsarchives-xl-5-w2-283-2013"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "data/world/holocene-africa-east-south-madagascar.json",
-        "data/world/regional-thin-spots-coverage.json"
       ]
     },
     {
@@ -449541,6 +449699,23 @@
       ]
     },
     {
+      "title": "ISPRS Archives, 3D documentation of the Laas Geel cattle paintings",
+      "urls": [
+        "https://doi.org/10.5194/isprsarchives-xl-5-w2-283-2013"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json",
+        "data/world/holocene-africa-east-south-madagascar.json",
+        "data/world/regional-thin-spots-coverage.json"
+      ]
+    },
+    {
       "title": "Israel Antiquities Authority: digital fragment archive",
       "urls": [
         "https://www.deadseascrolls.org.il/explore-the-archive/search?locale=en_US"
@@ -450811,6 +450986,21 @@
         "Guide: world-ibn-fadlan",
         "data/atlases/europe/deep-dives.json",
         "data/world/ibn-fadlan-chinese-explorers.json"
+      ]
+    },
+    {
+      "title": "Janssens and colleagues, reassessment of the Bonn-Oberkassel dog burial",
+      "urls": [
+        "https://doi.org/10.1016/j.jas.2018.01.004"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -455028,6 +455218,21 @@
       "notes": [],
       "usedIn": [
         "data/hazard-events.json"
+      ]
+    },
+    {
+      "title": "Kadwell and colleagues, llama and alpaca ancestry and hybridization",
+      "urls": [
+        "https://doi.org/10.1098/rspb.2001.1774"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -460893,6 +461098,21 @@
       ]
     },
     {
+      "title": "Larson and colleagues, archaeological and genetic evidence for East Asian pigs",
+      "urls": [
+        "https://doi.org/10.1073/pnas.0912266107"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
       "title": "Larson and colleagues, different pathways of domestication",
       "urls": [
         "https://doi.org/10.1073/pnas.1323964111"
@@ -460904,7 +461124,39 @@
       "notes": [],
       "usedIn": [
         "Guide: world-farming-origins",
-        "data/atlases/africa/farming-deep-dives.json"
+        "Guide: world-animal-domestication",
+        "data/atlases/africa/farming-deep-dives.json",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Larson and colleagues, pig ancestry and human dispersal in East Asia and the Pacific",
+      "urls": [
+        "https://doi.org/10.1073/pnas.0607753104"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Larson and colleagues, worldwide wild-boar phylogeography and pig domestication",
+      "urls": [
+        "https://doi.org/10.1126/science.1106927"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -462909,20 +463161,6 @@
       ]
     },
     {
-      "title": "Lernia et al. (2013) · Inside the “African Cattle Complex”: Animal Burials in the Holocene Central Sahara (PLoS ONE)",
-      "urls": [
-        "https://doi.org/10.1371/journal.pone.0056879"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "data/world/holocene-africa-north-nile-sahara.json"
-      ]
-    },
-    {
       "title": "Lernia et al. (2024) · Spatial analyses of archaeobotanical record reveal site uses and activities at Early to Middle Holocene Takarkori (Libya, Central Sahara) (PLoS ONE)",
       "urls": [
         "https://doi.org/10.1371/journal.pone.0310739"
@@ -463427,7 +463665,7 @@
       ]
     },
     {
-      "title": "Librado et al. (2021) · The origins and spread of domestic horses from the Western Eurasian steppes (Nature)",
+      "title": "Librado and colleagues, origins and dispersal of modern domestic horse lineages",
       "urls": [
         "https://doi.org/10.1038/s41586-021-04018-9"
       ],
@@ -463437,6 +463675,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json",
         "data/world/holocene-asia-pacific.json"
       ]
     },
@@ -464381,6 +464621,21 @@
       "usedIn": [
         "Guide: world-orkney",
         "data/atlases/europe/scotland-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Lipe and colleagues, cultural and genetic contexts for early turkey domestication in the northern Southwest",
+      "urls": [
+        "https://doi.org/10.7183/0002-7316.81.1.97"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -465468,6 +465723,21 @@
         "Guide: world-neanderthal-fossils",
         "data/atlases/europe/neanderthal-fossils-deep-dives.json",
         "data/world/neanderthal-fossils.json"
+      ]
+    },
+    {
+      "title": "Lord and colleagues, ancient guinea pig DNA and dispersal",
+      "urls": [
+        "https://doi.org/10.1038/s41598-020-65784-6"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -489869,7 +490139,9 @@
       "notes": [],
       "usedIn": [
         "Guide: world-farming-origins",
-        "data/atlases/africa/farming-deep-dives.json"
+        "Guide: world-animal-domestication",
+        "data/atlases/africa/farming-deep-dives.json",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -494323,20 +494595,6 @@
       ]
     },
     {
-      "title": "Outram (2023) · Horse domestication as a multi-centered, multi-stage process: Botai and the role of specialized Eneolithic horse pastoralism in the development of human-equine relationships (Frontiers in Environmental Archaeology)",
-      "urls": [
-        "https://doi.org/10.3389/fearc.2023.1134068"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "data/world/holocene-asia-pacific.json"
-      ]
-    },
-    {
       "title": "Outram et al. (2012) · Patterns of pastoralism in later Bronze Age Kazakhstan (Journal of Archaeological Science)",
       "urls": [
         "https://doi.org/10.1016/j.jas.2012.02.009"
@@ -494348,6 +494606,22 @@
       "notes": [],
       "usedIn": [
         "data/world/eurasian-steppe-interior-siberia.json"
+      ]
+    },
+    {
+      "title": "Outram, evidence and disagreement about early horse management at Botai",
+      "urls": [
+        "https://doi.org/10.3389/fearc.2023.1134068"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json",
+        "data/world/holocene-asia-pacific.json"
       ]
     },
     {
@@ -494882,6 +495156,30 @@
       "usedIn": [
         "Guide: world-finland",
         "data/atlases/europe/nordic-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Painted cattle and human figures at Laas Geel, Somaliland",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Laas_Geel_alcove.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/85/Laas_Geel_alcove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      ],
+      "creators": [
+        "najeeb"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY-SA 2.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-sa/2.0"
+      ],
+      "notes": [
+        "The image file is reproduced unchanged under its own terms."
+      ],
+      "usedIn": [
+        "World guide image: laas-geel-cattle-alcove",
+        "Guide: world-rock-art-in-toto",
+        "Guide: world-africa-middle-east-art-habitations",
+        "Guide: world-animal-domestication"
       ]
     },
     {
@@ -500271,6 +500569,21 @@
       "notes": [],
       "usedIn": [
         "data/world/russia-arctic-continental.json"
+      ]
+    },
+    {
+      "title": "Peters and colleagues, archaeological evidence for chicken domestication and dispersal",
+      "urls": [
+        "https://doi.org/10.1073/pnas.2121978119"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -507317,7 +507630,7 @@
       ]
     },
     {
-      "title": "Prendergast et al. (2019) · Ancient DNA reveals a multistep spread of the first herders into sub-Saharan Africa (Science)",
+      "title": "Prendergast and colleagues, genetic evidence for the spread of herding into eastern Africa",
       "urls": [
         "https://doi.org/10.1126/science.aaw6275"
       ],
@@ -507327,6 +507640,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json",
         "data/world/holocene-africa-east-south-madagascar.json"
       ]
     },
@@ -531538,6 +531853,21 @@
       ]
     },
     {
+      "title": "Speller and colleagues, ancient DNA from Southwest turkeys",
+      "urls": [
+        "https://doi.org/10.1073/pnas.0909724107"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
       "title": "Spice and rice: pepper, cloves and everyday cereal foods at the ancient port of Mantai, Sri Lanka",
       "urls": [
         "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/57A710C9438E73D78C21494A9E99A1E7/S0003598X18001680a.pdf/spice_and_rice_pepper_cloves_and_everyday_cereal_foods_at_the_ancient_port_of_mantai_sri_lanka.pdf",
@@ -533414,6 +533744,21 @@
       "notes": [],
       "usedIn": [
         "data/world/africa-south.json"
+      ]
+    },
+    {
+      "title": "Stiner and colleagues, early sheep and goat management at Aşıklı Höyük",
+      "urls": [
+        "https://doi.org/10.1073/pnas.1322723111"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -537620,7 +537965,8 @@
       "usedIn": [
         "World guide image: tang-sancai-ceramic-camel",
         "Guide: world-chinese-ceramics",
-        "Guide: world-silk-roads"
+        "Guide: world-silk-roads",
+        "Guide: world-animal-domestication"
       ]
     },
     {
@@ -550904,6 +551250,21 @@
       ]
     },
     {
+      "title": "Thomson and colleagues, ancient chicken DNA and Pacific dispersals",
+      "urls": [
+        "https://doi.org/10.1073/pnas.1320412111"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
       "title": "Thornton (2025) · The Emergence of Social and Political Complexity in West Central Africa (The Journal of African History)",
       "urls": [
         "https://doi.org/10.1017/s0021853725100662"
@@ -550935,6 +551296,28 @@
       "usedIn": [
         "Record: battle-cwsac-va025",
         "data/conflict-expansion-records.json"
+      ]
+    },
+    {
+      "title": "Three clues to early herding",
+      "urls": [
+        "https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/early-herd-evidence.png",
+        "https://raw.githubusercontent.com/TripoFisch/americaspeoples/main/data/world-guide-media/early-herd-evidence.png"
+      ],
+      "creators": [
+        "TripoFisch Atlas illustration"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      ],
+      "notes": [
+        "The image file is reproduced unchanged under its own terms."
+      ],
+      "usedIn": [
+        "World guide image: early-herd-evidence",
+        "Guide: world-animal-domestication"
       ]
     },
     {
@@ -551825,6 +552208,21 @@
       "notes": [],
       "usedIn": [
         "data/expedition-activity.json"
+      ]
+    },
+    {
+      "title": "Todd and colleagues, genomic history of donkey domestication in Africa",
+      "urls": [
+        "https://doi.org/10.1126/science.abo3503"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -563417,6 +563815,21 @@
       ]
     },
     {
+      "title": "Verdugo and colleagues, ancient cattle genomics and zebu ancestry in the Near East",
+      "urls": [
+        "https://doi.org/10.1126/science.aav1002"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
+      ]
+    },
+    {
       "title": "Verification of an Archaic Age Occupation on Barbados, Southern Lesser Antilles",
       "urls": [
         "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C28B75878B7BAD772ADBC91A966BCDB3/S0033822200039072a.pdf/verification-of-an-archaic-age-occupation-on-barbados-southern-lesser-antilles.pdf",
@@ -563634,29 +564047,6 @@
       ]
     },
     {
-      "title": "Vibrant polychrome cattle & worshippers at Laas Geel (Somaliland)",
-      "urls": [
-        "https://commons.wikimedia.org/wiki/File:Laas_Geel_alcove.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/8/85/Laas_Geel_alcove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-      ],
-      "creators": [
-        "najeeb"
-      ],
-      "kind": "Reused photograph",
-      "license": "CC BY-SA 2.0",
-      "licenseUrls": [
-        "https://creativecommons.org/licenses/by-sa/2.0"
-      ],
-      "notes": [
-        "The image file is reproduced unchanged under its own terms."
-      ],
-      "usedIn": [
-        "World guide image: laas-geel-cattle-alcove",
-        "Guide: world-rock-art-in-toto",
-        "Guide: world-africa-middle-east-art-habitations"
-      ]
-    },
-    {
       "title": "Vicente Yáñez Pinzón",
       "urls": [
         "https://www.cervantesvirtual.com/portales/exploradores_y_viajeros_espana_y_nuevo_mundo/vicente_yanez_pinzon/"
@@ -563853,6 +564243,21 @@
       ],
       "usedIn": [
         "Photograph: hovenweep-castle-habs-tower.jpg"
+      ]
+    },
+    {
+      "title": "Vigne, origins of animal domestication and husbandry",
+      "urls": [
+        "https://doi.org/10.1016/j.crvi.2010.12.009"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -565607,6 +566012,21 @@
         "World guide image: kimberley-wandjina-rock-art",
         "Guide: world-rock-art-in-toto",
         "Guide: world-pleistocene-australia"
+      ]
+    },
+    {
+      "title": "Wang and colleagues, chicken genomes and red junglefowl ancestry",
+      "urls": [
+        "https://doi.org/10.1038/s41422-020-0349-y"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {
@@ -572995,6 +573415,21 @@
         "Guide: world-aksum",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
         "data/world/holocene-africa-east-south-madagascar.json"
+      ]
+    },
+    {
+      "title": "Zeder, domestication and early agriculture in the Mediterranean",
+      "urls": [
+        "https://doi.org/10.1073/pnas.0801317105"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-animal-domestication",
+        "data/atlases/asia-pacific/animal-domestication-deep-dives.json"
       ]
     },
     {

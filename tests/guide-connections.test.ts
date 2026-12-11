@@ -37,3 +37,10 @@ test('farming connects the stand-alone guides, site reading and maize movie',asy
  assert.equal(topicOnlyIds.has('g20-chaco-bonito-residence'),false);
  assert.match(relatedDivesHTML('maize'),/href="sites\/world-maize-four-corners\.html"/);
 });
+
+test('animal domestication is discoverable from the horse and dog movies',async()=>{
+ const {relatedDivesHTML}=await import('../src/topic-context');
+ for(const topic of ['dogs','horses']){
+  assert.match(relatedDivesHTML(topic),/href="sites\/world-animal-domestication\.html"/);
+ }
+});

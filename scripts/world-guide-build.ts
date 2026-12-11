@@ -158,7 +158,7 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  ];
  const play=studyId?`<a class="world-study-play" href="../#study/${studyId}">Play the dated map →</a>`:familyTreeHTML?'<a class="world-study-play" href="../#origins">Play the human-family map →</a>':'';
  const primaryWriting=g.id==='world-everyday-writing'||rosettaReading?writingHTML:'';
- const openingAction=g.id==='world-farming-origins'?'<a class="world-study-play" href="world-maize-four-corners.html">Follow maize into the Four Corners →</a>':g.id==='world-maize-four-corners'?'<a class="world-study-play" href="../#topic/maize">Play the dated maize evidence →</a>':earlyTechnology?'<a class="world-study-play" href="world-early-watercraft.html">Follow the first water crossings →</a>':g.id==='world-early-watercraft'?'<a class="world-study-play" href="world-early-technology.html">Follow tools from stone to iron →</a>':egyptianWriting?'<a class="world-study-play" href="#everyday-texts">Read the original texts →</a>':earlySiteIndex?'<a class="world-study-play" href="#oldest-tool-sites">Compare the ten oldest sites →</a>':voyageDirectory?'<a class="world-study-play" href="#connected-voyages">Browse dated voyages →</a>':g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':
+ const openingAction=g.id==='world-animal-domestication'?'<a class="world-study-play" href="world-farming-origins.html">Compare how farming began →</a>':g.id==='world-farming-origins'?'<a class="world-study-play" href="world-maize-four-corners.html">Follow maize into the Four Corners →</a>':g.id==='world-maize-four-corners'?'<a class="world-study-play" href="../#topic/maize">Play the dated maize evidence →</a>':earlyTechnology?'<a class="world-study-play" href="world-early-watercraft.html">Follow the first water crossings →</a>':g.id==='world-early-watercraft'?'<a class="world-study-play" href="world-early-technology.html">Follow tools from stone to iron →</a>':egyptianWriting?'<a class="world-study-play" href="#everyday-texts">Read the original texts →</a>':earlySiteIndex?'<a class="world-study-play" href="#oldest-tool-sites">Compare the ten oldest sites →</a>':voyageDirectory?'<a class="world-study-play" href="#connected-voyages">Browse dated voyages →</a>':g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':
   g.id==='world-north-america-rock-art'&&galleryHTML?'<a class="world-study-play" href="#rock-art-gallery">Open the specimen archive →</a>':
   g.id==='world-andean-summit-children'?'<a class="world-study-play" href="#reading-13">Compare six mountain sites →</a>':
   g.id==='world-dikika-tools'?'<a class="world-study-play" href="#reading-2">Read the cut-mark debate →</a>':
@@ -230,6 +230,7 @@ const featureMediaIds:Partial<Record<string,string>>={
  'world-indian-ocean-monsoon':'maury-monsoon-chart',
  'world-early-technology':'media-nyayanga',
  'world-farming-origins':'taj-babeldaob-machu-viracocha',
+ 'world-animal-domestication':'laas-geel-cattle-alcove',
  'world-maize-four-corners':'hovenweep-canyon',
  'world-early-watercraft':'early-boat-hull-clues',
  'world-lucy':'lucy-skeleton-cast-paris',
@@ -256,8 +257,8 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
  await mkdir('sites',{recursive:true});
  for(const guide of guides){
   // At this scale the relief supplies the local detail. Use a simplified
-  // outline so the global technology maps stay usable on slower connections.
-  const overviewMap=['world-early-technology','world-early-watercraft','world-farming-origins','world-maize-four-corners'].includes(guide.id);
+  // outline so these global overview maps stay usable on slower connections.
+  const overviewMap=['world-early-technology','world-early-watercraft','world-farming-origins','world-maize-four-corners','world-animal-domestication'].includes(guide.id);
   const terrainId=guide.map.terrainId??guide.id;
   const map=terrain.maps.find(m=>m.id===terrainId),layout=worldMapLayout(guide);
   if(!map||map.bounds.some((v,i)=>Math.abs(v-layout.bounds[i])>1e-8))throw Error('Missing or stale world terrain '+guide.id);

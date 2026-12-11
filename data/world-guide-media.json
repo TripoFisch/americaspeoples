@@ -1334,7 +1334,8 @@
       "id": "tang-sancai-ceramic-camel",
       "guideIds": [
         "world-chinese-ceramics",
-        "world-silk-roads"
+        "world-silk-roads",
+        "world-animal-domestication"
       ],
       "file": "tang-sancai-glazed-camel.jpg",
       "width": 1280,
@@ -1762,7 +1763,8 @@
       "id": "tassili-najjer-paintings",
       "guideIds": [
         "world-rock-art-in-toto",
-        "world-africa-middle-east-art-habitations"
+        "world-africa-middle-east-art-habitations",
+        "world-animal-domestication"
       ],
       "file": "tassili-najjer-paintings.jpg",
       "width": 1080,
@@ -1838,15 +1840,16 @@
       "id": "laas-geel-cattle-alcove",
       "guideIds": [
         "world-rock-art-in-toto",
-        "world-africa-middle-east-art-habitations"
+        "world-africa-middle-east-art-habitations",
+        "world-animal-domestication"
       ],
       "file": "laas-geel-cattle-alcove.jpg",
       "width": 800,
       "height": 600,
       "sha256": "93df0530dea92ce6f0f3f819b7169e9682cc3f50817158f1b1aba62aef59c890",
-      "title": "Vibrant polychrome cattle & worshippers at Laas Geel (Somaliland)",
+      "title": "Painted cattle and human figures at Laas Geel, Somaliland",
       "alt": "Bright red, white and black granite overhang ceiling covered with ceremonial decorated cattle and human figures",
-      "caption": "Protected beneath granite overhangs near Hargeisa, Laas Geel preserves gleaming Ethiopian-Arabian style cattle robes and herdsmen.",
+      "caption": "Cattle and human figures survive under rock overhangs near Hargeisa. The paintings give evidence of cattle in the region’s visual culture. Herd origins require separately dated animal remains.",
       "credit": "najeeb",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laas_Geel_alcove.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Laas_Geel_alcove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -4385,6 +4388,24 @@
       "credit": "TripoFisch Atlas illustration",
       "sourceUrl": "https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/maize-ear-comparison.png",
       "imageUrl": "https://raw.githubusercontent.com/TripoFisch/americaspeoples/main/data/world-guide-media/maize-ear-comparison.png",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "early-herd-evidence",
+      "guideIds": [
+        "world-animal-domestication"
+      ],
+      "file": "early-herd-evidence.png",
+      "width": 1120,
+      "height": 500,
+      "sha256": "e63e9d4051f252a54b2724033e930dafa2163c7e84fd5c07c01b17dc08cce88e",
+      "title": "Three clues to early herding",
+      "alt": "Three schematic panels show bones and teeth for ages and sexes, pen deposits with dung and salts, and ancient DNA for population ancestry.",
+      "caption": "Compare separate kinds of evidence from the same community. Bone assemblages, deposits where animals stood, and recovered genomes each help reconstruct a different part of herd management.",
+      "credit": "TripoFisch Atlas illustration",
+      "sourceUrl": "https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/early-herd-evidence.png",
+      "imageUrl": "https://raw.githubusercontent.com/TripoFisch/americaspeoples/main/data/world-guide-media/early-herd-evidence.png",
       "license": "CC BY-NC-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }

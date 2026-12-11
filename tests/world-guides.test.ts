@@ -169,3 +169,21 @@ test('farming guide compares early regions, selected food traits and varied fiel
  assert.match(html,/href="world-maize-four-corners.html"/);
  assert.ok(maize.map.points.some(point=>point.id==='chaco'));
 });
+
+test('animal domestication compares dated evidence, ancestry and spread alongside farming',async()=>{
+ const guides=await readWorldGuides();
+ const animals=guides.find(g=>g.id==='world-animal-domestication');
+ const farming=guides.find(g=>g.id==='world-farming-origins');
+ const maize=guides.find(g=>g.id==='world-maize-four-corners');
+ assert.ok(animals&&farming&&maize);
+ for(const crops of [farming,maize]){
+  assert.ok(crops.relatedGuideIds?.includes(animals.id));
+  assert.ok(animals.relatedGuideIds?.includes(crops.id));
+ }
+ const taxa=new Set(animals.sections.flatMap(section=>(section.rows??[]).map(row=>row.cells[0])));
+ for(const name of ['Sheep','Goats','Taurine cattle','Zebu cattle','Pigs','Chickens','Turkeys','Llamas and alpacas'])assert.ok(taxa.has(name),name);
+ assert.match(animals.map.points.find(p=>p.id==='ban-non-wat')?.date??'',/1650–1250 BCE/);
+ const html=worldGuideHTML(animals,guides,{type:'FeatureCollection',features:[]});
+ assert.match(html,/Compare how farming began/);
+ assert.match(html,/href="#find-ganj"/);
+});
