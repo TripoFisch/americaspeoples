@@ -150,7 +150,8 @@
     {
       "id": "otzi-axe-reconstruction",
       "guideIds": [
-        "world-otzi"
+        "world-otzi",
+        "world-early-technology"
       ],
       "file": "otzi-axe-reconstruction.jpg",
       "width": 1980,
@@ -960,7 +961,8 @@
       "guideIds": [
         "world-mediterranean-trade",
         "world-ancient-shipwrecks",
-        "world-superlative-shipwrecks"
+        "world-superlative-shipwrecks",
+        "world-early-watercraft"
       ],
       "file": "uluburun-copper-oxhide-ingot.jpg",
       "width": 1280,
@@ -1535,7 +1537,8 @@
       "id": "gobustan-reed-boats-rockart",
       "guideIds": [
         "world-rock-art-in-toto",
-        "world-africa-middle-east-art-habitations"
+        "world-africa-middle-east-art-habitations",
+        "world-early-watercraft"
       ],
       "file": "gobustan-reed-boats-rockart.jpg",
       "width": 1080,
@@ -2692,7 +2695,8 @@
     {
       "id": "media-nyayanga",
       "guideIds": [
-        "world-nyayanga"
+        "world-nyayanga",
+        "world-early-technology"
       ],
       "file": "nyayanga.jpg",
       "width": 785,
@@ -4309,6 +4313,42 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Plan_of_the_Callanish_Stones.png",
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "early-stone-clues",
+      "guideIds": [
+        "world-early-technology"
+      ],
+      "file": "early-stone-clues.png",
+      "width": 1000,
+      "height": 550,
+      "sha256": "ab45bfb23928a39453d77dd55e5012739d549f192198afc670c194f8f561a033",
+      "title": "Clues on a broken stone",
+      "alt": "Diagram of a stone core with a flake scar and a detached flake with a platform, bulge and sharp margin.",
+      "caption": "Look for the platform and bulge together with scars elsewhere in the collection. A single clue can occur in natural breakage.",
+      "credit": "TripoFisch Atlas illustration",
+      "sourceUrl": "https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/early-stone-clues.png",
+      "imageUrl": "https://raw.githubusercontent.com/TripoFisch/americaspeoples/main/data/world-guide-media/early-stone-clues.png",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "early-boat-hull-clues",
+      "guideIds": [
+        "world-early-watercraft"
+      ],
+      "file": "early-boat-hull-clues.png",
+      "width": 1000,
+      "height": 550,
+      "sha256": "19d89274b6ce96c3564ef2f7f3a8186837346e771759cd72dd51d12764518324",
+      "title": "Clues in a surviving hull",
+      "alt": "Schematic view of a hollow in one timber and a plank-built hull with separate boards and fastening traces.",
+      "caption": "A dugout can preserve the hollow in one timber. A plank boat can preserve separate boards, their joints and traces of their fastenings.",
+      "credit": "TripoFisch Atlas illustration",
+      "sourceUrl": "https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/early-boat-hull-clues.png",
+      "imageUrl": "https://raw.githubusercontent.com/TripoFisch/americaspeoples/main/data/world-guide-media/early-boat-hull-clues.png",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }
   ]
 }

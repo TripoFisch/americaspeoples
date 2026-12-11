@@ -69,7 +69,8 @@ test('all published guide connections resolve and early activity comprises ten s
  const guides=await readWorldGuides();
  for(const id of ['world-lucy','world-human-family','world-lascaux','world-terracotta-army','world-angkor-wat','world-taj-mahal','world-congo-river','world-roman-empire','world-hadrians-wall','world-stonehenge'])assert.ok(guides.some(g=>g.id===id),id);
  const early=guides.find(g=>g.id==='world-earliest-activity')!;
- assert.equal(early.relatedGuideIds?.filter(id=>!['world-human-family','world-lucy','world-australopithecus-fossils','world-pre-1ma-world'].includes(id)).length,10);
+ assert.equal(early.map.points.length,10);
+ for (const point of early.map.points) assert.ok(early.relatedGuideIds?.includes('world-'+point.id),point.id);
  assert.ok(early.relatedGuideIds?.includes('world-pre-1ma-world')&&early.relatedGuideIds?.includes('world-australopithecus-fossils'));
  for(const g of guides){const m=worldMapLayout(g);assert.ok(m.height>=599&&m.height<=1201,g.id);}
 });
@@ -130,5 +131,24 @@ test('voyage directory membership exactly matches reverse links, and anchors sta
  assert.throws(()=>validateAtlasVoyageLinks(bad,catalog.voyages),/stop/i);
  for(const ids of [africa.slice(1),[...africa,'invented'],[...africa,africa[0]]]){
   assert.throws(()=>worldVoyagesHTML('africa',links,catalog.voyages,catalog.sources,ids),/membership/i);
+ }
+});
+
+test('early technology and watercraft are reciprocal guides with a dated evidence map',async()=>{
+ const guides=await readWorldGuides();
+ const technology=guides.find(g=>g.id==='world-early-technology');
+ const boats=guides.find(g=>g.id==='world-early-watercraft');
+ assert.ok(technology&&boats);
+ assert.ok(technology.relatedGuideIds?.includes(boats.id));
+ assert.ok(boats.relatedGuideIds?.includes(technology.id));
+ assert.ok(guides.find(g=>g.id==='world-human-family')?.relatedGuideIds?.includes(technology.id));
+ assert.ok(guides.find(g=>g.id==='world-ancient-shipwrecks')?.relatedGuideIds?.includes(boats.id));
+ assert.ok(technology.map.points.some(p=>p.id==='lomekwi'&&p.date.includes('3.3 million')));
+ assert.ok(technology.map.points.some(p=>p.id==='nok'));
+ const land={type:'FeatureCollection' as const,features:[]};
+ for (const [from,to] of [[technology,boats],[boats,technology]]) {
+  const html=worldGuideHTML(from,guides,land);
+  assert.match(html,new RegExp('href="'+to.id+'\\.html"'));
+  assert.match(html,/aria-label="Jump to a period"/);
  }
 });

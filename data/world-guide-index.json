@@ -109,6 +109,7 @@
       "description": "Where researchers found million-year-old stone tools, small-bodied hominin fossils, early rock art, marine food and evidence for crossings toward Sahul.",
       "href": "sites/world-sahul-wallacea-hominins.html",
       "relatedGuideIds": [
+        "world-early-watercraft",
         "world-pleistocene-australia",
         "world-new-guinea-highlands-exchange",
         "world-human-family"
@@ -260,6 +261,7 @@
       "description": "Trace stone from Eiao to Rarotonga, inspect the imports found on Tetiʻaroa, and compare the local histories of Rapa Iti and Rapa Nui.",
       "href": "sites/world-polynesian-voyaging-east.html",
       "relatedGuideIds": [
+        "world-early-watercraft",
         "world-aotearoa-maori-moriori",
         "world-hawaii-ahupuaa-unification",
         "world-west-polynesia-tonga-fiji-samoa"
@@ -1040,6 +1042,8 @@
       "description": "From late Miocene candidates to Homo sapiens, Neanderthals and Denisovans, with the places where the earliest evidence was found.",
       "href": "sites/world-human-family.html",
       "relatedGuideIds": [
+        "world-early-technology",
+        "world-early-watercraft",
         "world-lucy",
         "world-earliest-activity",
         "world-laetoli",
@@ -1065,6 +1069,7 @@
       "description": "Compare footprints, stoneworking and modified bone across Africa and Asia, then open ten individual guides to the oldest tool and tool-mark claims.",
       "href": "sites/world-earliest-activity.html",
       "relatedGuideIds": [
+        "world-early-technology",
         "world-lucy",
         "world-human-family",
         "world-laetoli",
@@ -1233,6 +1238,58 @@
         "world-earliest-activity",
         "world-ain-boucherit",
         "world-human-family"
+      ]
+    },
+    {
+      "id": "world-early-technology",
+      "atlasIds": [
+        "africa",
+        "europe",
+        "asia-pacific",
+        "pacific",
+        "americas"
+      ],
+      "category": "subjects",
+      "title": "From the First Stone Tools to Iron",
+      "description": "Read the marks on flakes, bones and worked wood. Follow early toolmakers, fire, composite tools, grinding, copper, bronze and iron at different times across the world.",
+      "href": "sites/world-early-technology.html",
+      "relatedGuideIds": [
+        "world-early-watercraft",
+        "world-human-family",
+        "world-earliest-activity",
+        "world-lomekwi",
+        "world-nyayanga",
+        "world-dikika-tools",
+        "world-namorotukunan",
+        "world-otzi",
+        "world-pleistocene-australia",
+        "world-bantu-dispersal",
+        "world-mediterranean-trade"
+      ]
+    },
+    {
+      "id": "world-early-watercraft",
+      "atlasIds": [
+        "africa",
+        "europe",
+        "asia-pacific",
+        "pacific",
+        "americas"
+      ],
+      "category": "subjects",
+      "title": "The First Water Crossings and Surviving Boats",
+      "description": "Compare crossings inferred from island occupation with waterlogged dugouts, fitted planks and cargoes from the earliest surviving boats.",
+      "href": "sites/world-early-watercraft.html",
+      "relatedGuideIds": [
+        "world-early-technology",
+        "world-human-family",
+        "world-sahul-wallacea-hominins",
+        "world-pleistocene-australia",
+        "world-polynesian-voyaging-east",
+        "world-austronesian-languages",
+        "world-ancient-shipwrecks",
+        "world-superlative-shipwrecks",
+        "world-mediterranean-trade"
       ]
     },
     {
@@ -1579,6 +1636,7 @@
       "description": "How ancient and medieval shipwrecks across the Mediterranean, Nile, Red Sea, North Atlantic, Indian Ocean, and East China Sea preserve exact sinking dates, hull engineering, and lost cargoes.",
       "href": "sites/world-ancient-shipwrecks.html",
       "relatedGuideIds": [
+        "world-early-watercraft",
         "world-shipwreck-graveyards",
         "world-endurance-and-vasa",
         "world-superlative-shipwrecks",
@@ -1603,6 +1661,7 @@
       "description": "Earth's extraordinary benchmark shipwrecks—from the oldest planked boats and Uluburun to the 6,895 m deep USS Samuel B. Roberts, Shackleton's Endurance, Sweden's raised Vasa, and one-of-a-kind archaeological time capsules.",
       "href": "sites/world-superlative-shipwrecks.html",
       "relatedGuideIds": [
+        "world-early-watercraft",
         "world-endurance-and-vasa",
         "world-shipwreck-graveyards",
         "world-ancient-shipwrecks",

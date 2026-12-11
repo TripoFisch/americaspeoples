@@ -1287,6 +1287,8 @@
       "notes": [],
       "usedIn": [
         "Record: ausx-madjedbebe-grinding-plant",
+        "Guide: world-early-technology",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/australia-deep-history-expansion-records.json",
         "data/world/australia-pacific-comprehensive.json"
       ]
@@ -3910,7 +3912,8 @@
       ],
       "usedIn": [
         "World guide image: otzi-axe-reconstruction",
-        "Guide: world-otzi"
+        "Guide: world-otzi",
+        "Guide: world-early-technology"
       ]
     },
     {
@@ -7375,8 +7378,10 @@
       "usedIn": [
         "Guide: world-dikika-tools",
         "Guide: world-lucy",
+        "Guide: world-early-technology",
         "data/atlases/africa/oldest-sites-deep-dives.json",
-        "data/atlases/africa/origins-deep-dives.json"
+        "data/atlases/africa/origins-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json"
       ]
     },
     {
@@ -10081,6 +10086,8 @@
       "usedIn": [
         "Record: vanuatu-teouma-dated-individuals",
         "Record: tonga-talasiu-sampled-individual",
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/intake-lapita-followup-reviewed.json",
         "data/intake-polynesian-origins-reviewed.json",
         "data/literature-intake-2026-10-28.json",
@@ -14082,6 +14089,21 @@
       ]
     },
     {
+      "title": "Artioli and colleagues, lead-isotope evidence for Ötzi’s copper axe",
+      "urls": [
+        "https://doi.org/10.1371/journal.pone.0179263"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-early-technology",
+        "data/atlases/africa/technology-deep-dives.json"
+      ]
+    },
+    {
       "title": "Arturo Galindo García (2026): Tools and regalia: a short survey of the presence of firearms in Edo Japan — International Journal of Asian Studies",
       "urls": [
         "https://doi.org/10.1017/s1479591426100667"
@@ -18007,6 +18029,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-early-technology",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/africa-south.json"
       ]
     },
@@ -22034,7 +22058,9 @@
       "notes": [],
       "usedIn": [
         "Guide: world-pre-1ma-world",
+        "Guide: world-early-technology",
         "data/atlases/africa/hominin-fossils-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/africa-south.json"
       ]
     },
@@ -24859,7 +24885,7 @@
       ]
     },
     {
-      "title": "Bram, M. et al. (2024). Ancient Khufu-1 timber ship construction.",
+      "title": "Bram and colleagues, reading the timbers of the Khufu vessel",
       "urls": [
         "https://doi.org/10.1080/17480272.2024.2411548"
       ],
@@ -24869,10 +24895,12 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-early-watercraft",
         "Guide: world-ancient-shipwrecks",
         "Guide: world-superlative-shipwrecks",
         "Guide: world-endurance-and-vasa",
         "Guide: world-shipwreck-graveyards",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/atlases/europe/deep-dives.json",
         "data/world/ancient-shipwrecks-world.json"
       ]
@@ -25044,8 +25072,10 @@
         "Guide: world-pre-1ma-world",
         "Guide: world-earliest-activity",
         "Guide: world-namorotukunan",
+        "Guide: world-early-technology",
         "data/atlases/africa/hominin-fossils-deep-dives.json",
         "data/atlases/africa/origins-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/africa-east.json"
       ]
     },
@@ -25194,6 +25224,9 @@
       "notes": [],
       "usedIn": [
         "Record: ausx-madjedbebe-grinding-plant",
+        "Guide: world-early-technology",
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/australia-deep-history-expansion-records.json",
         "data/world/australia-pacific-comprehensive.json"
       ]
@@ -26096,6 +26129,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-early-technology",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/africa-east.json"
       ]
     },
@@ -26255,7 +26290,9 @@
       "usedIn": [
         "Guide: world-sahul-wallacea-hominins",
         "Guide: world-pre-1ma-world",
+        "Guide: world-early-watercraft",
         "data/atlases/africa/hominin-fossils-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/atlases/pacific/pacific-australia-deep-dives.json",
         "data/world/pre30k-global-hominins.json"
       ]
@@ -28848,6 +28885,8 @@
       "notes": [],
       "usedIn": [
         "Guide: world-sahul-wallacea-hominins",
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/atlases/pacific/pacific-australia-deep-dives.json"
       ]
     },
@@ -39066,6 +39105,50 @@
       ]
     },
     {
+      "title": "Clues in a surviving hull",
+      "urls": [
+        "https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/early-boat-hull-clues.png",
+        "https://raw.githubusercontent.com/TripoFisch/americaspeoples/main/data/world-guide-media/early-boat-hull-clues.png"
+      ],
+      "creators": [
+        "TripoFisch Atlas illustration"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "notes": [
+        "The image file is reproduced unchanged under its own terms."
+      ],
+      "usedIn": [
+        "World guide image: early-boat-hull-clues",
+        "Guide: world-early-watercraft"
+      ]
+    },
+    {
+      "title": "Clues on a broken stone",
+      "urls": [
+        "https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/early-stone-clues.png",
+        "https://raw.githubusercontent.com/TripoFisch/americaspeoples/main/data/world-guide-media/early-stone-clues.png"
+      ],
+      "creators": [
+        "TripoFisch Atlas illustration"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "notes": [
+        "The image file is reproduced unchanged under its own terms."
+      ],
+      "usedIn": [
+        "World guide image: early-stone-clues",
+        "Guide: world-early-technology"
+      ]
+    },
+    {
       "title": "Clues to Lower Mississippi Valley Histories: Language, Archaeology, and Ethnography by David V. Kaufman (review)",
       "urls": [
         "https://consensus.app/papers/clues-to-lower-mississippi-valley-histories-language-kassabaum/838dd5b0c3255c539e5712bcd7335f71/"
@@ -43627,7 +43710,7 @@
       ]
     },
     {
-      "title": "Crumlin-Pedersen, O. (2006). The Dover Bronze Age Boat. IJNA.",
+      "title": "Crumlin-Pedersen, the Dover Bronze Age boat and its interpretation",
       "urls": [
         "https://doi.org/10.1111/j.1095-9270.2006.00084.x"
       ],
@@ -43637,7 +43720,9 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-early-watercraft",
         "Guide: world-ancient-shipwrecks",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/atlases/europe/deep-dives.json",
         "data/world/ancient-shipwrecks-world.json"
       ]
@@ -50229,7 +50314,9 @@
       "notes": [],
       "usedIn": [
         "Guide: world-pre-1ma-world",
-        "data/atlases/africa/hominin-fossils-deep-dives.json"
+        "Guide: world-early-technology",
+        "data/atlases/africa/hominin-fossils-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json"
       ]
     },
     {
@@ -50869,6 +50956,21 @@
       "usedIn": [
         "World guide image: media-dravidian-austroasiatic-languages",
         "Guide: world-dravidian-austroasiatic-languages"
+      ]
+    },
+    {
+      "title": "Drents Museum, Pesse canoe collection holder",
+      "urls": [
+        "https://drentsmuseum.nl/"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json"
       ]
     },
     {
@@ -53073,7 +53175,9 @@
         "Record: amtr-old-copper-isle-royale-great-lakes",
         "Record: amtr-poverty-point-gulf-shell-claiborne",
         "Record: amtr-st-johns-southeast-copper-archaic",
+        "Guide: world-early-technology",
         "data/americas-pre100ce-trade-expansion-records.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/americas-pacific-parity.json"
       ]
     },
@@ -60731,7 +60835,9 @@
       ],
       "usedIn": [
         "Guide: world-nyayanga",
+        "Guide: world-early-technology",
         "data/atlases/africa/origins-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "World guide image: media-nyayanga"
       ]
     },
@@ -63547,6 +63653,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-early-technology",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/holocene-africa-west-central.json"
       ]
     },
@@ -74074,7 +74182,8 @@
       "usedIn": [
         "World guide image: gobustan-reed-boats-rockart",
         "Guide: world-rock-art-in-toto",
-        "Guide: world-africa-middle-east-art-habitations"
+        "Guide: world-africa-middle-east-art-habitations",
+        "Guide: world-early-watercraft"
       ]
     },
     {
@@ -78137,6 +78246,21 @@
       ]
     },
     {
+      "title": "Hangzhou municipal information portal, Kuahuqiao site museum",
+      "urls": [
+        "https://www.ehangzhou.gov.cn/"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json"
+      ]
+    },
+    {
       "title": "Hannibal: the campaign and the elephants",
       "urls": [
         "https://commons.wikimedia.org/wiki/File:Carthage,_Byrsa_hill_(13585102703).jpg",
@@ -78404,8 +78528,10 @@
         "Guide: world-pre-1ma-world",
         "Guide: world-earliest-activity",
         "Guide: world-lomekwi",
+        "Guide: world-early-technology",
         "data/atlases/africa/hominin-fossils-deep-dives.json",
         "data/atlases/africa/origins-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/africa-east.json"
       ]
     },
@@ -442365,6 +442491,8 @@
         "Record: pacx-mololo-raja-ampat-55ka",
         "Guide: new-guinea-islands",
         "Guide: world-sahul-wallacea-hominins",
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/atlases/pacific/pacific-australia-deep-dives.json",
         "data/intake-round6-reviewed.json",
         "data/literature-intake-2026-10-28.json",
@@ -442492,6 +442620,8 @@
       "usedIn": [
         "Record: px-madjedbebe-onset",
         "Guide: world-pleistocene-australia",
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/atlases/pacific/pacific-australia-deep-dives.json",
         "data/pacific-expansion-records.json",
         "data/world/pleistocene-asia-pacific.json"
@@ -460830,7 +460960,8 @@
         "World guide image: uluburun-copper-oxhide",
         "Guide: world-mediterranean-trade",
         "Guide: world-ancient-shipwrecks",
-        "Guide: world-superlative-shipwrecks"
+        "Guide: world-superlative-shipwrecks",
+        "Guide: world-early-watercraft"
       ]
     },
     {
@@ -462564,7 +462695,9 @@
       "notes": [],
       "usedIn": [
         "Guide: world-pre-1ma-world",
+        "Guide: world-early-technology",
         "data/atlases/africa/hominin-fossils-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/africa-east.json"
       ]
     },
@@ -471104,8 +471237,10 @@
       "usedIn": [
         "Guide: world-dikika-tools",
         "Guide: world-earliest-activity",
+        "Guide: world-early-technology",
         "data/atlases/africa/oldest-sites-deep-dives.json",
-        "data/atlases/africa/origins-deep-dives.json"
+        "data/atlases/africa/origins-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json"
       ]
     },
     {
@@ -495164,6 +495299,8 @@
       "notes": [],
       "usedIn": [
         "Record: channel-islands-maritime-sites2011",
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/intake-northeast-dump2-reviewed.json",
         "data/literature-intake-2026-10-28.json",
         "data/research-proposals.json"
@@ -497693,6 +497830,8 @@
         "Record: island-jerimalai-hook",
         "Guide: timor",
         "Guide: world-sahul-wallacea-hominins",
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/atlases/pacific/pacific-australia-deep-dives.json",
         "data/island-chain-expansion-records.json"
       ]
@@ -504115,7 +504254,9 @@
       "notes": [],
       "usedIn": [
         "Guide: world-lomekwi",
-        "data/atlases/africa/origins-deep-dives.json"
+        "Guide: world-early-technology",
+        "data/atlases/africa/origins-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json"
       ]
     },
     {
@@ -504133,8 +504274,10 @@
         "Guide: world-human-family",
         "Guide: world-earliest-activity",
         "Guide: world-nyayanga",
+        "Guide: world-early-technology",
         "data/atlases/africa/hominin-fossils-deep-dives.json",
         "data/atlases/africa/origins-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/ancestors.json"
       ]
     },
@@ -504359,6 +504502,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/holocene-africa-west-central.json"
       ]
     },
@@ -512767,7 +512912,9 @@
         "Record: topic-copper-greatlakes-peak",
         "Record: amtr-old-copper-isle-royale-great-lakes",
         "Guide: world-americas-trade-before-100ce",
+        "Guide: world-early-technology",
         "data/americas-pre100ce-trade-expansion-records.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/atlases/americas/americas-trade-deep-dives.json",
         "data/remaining-topic-evidence-records.json",
         "data/world/americas-pre100ce-trade-and-genetics.json"
@@ -512977,6 +513124,21 @@
         "Record: pacx-trade-aotearoa-pounamu-jade",
         "data/pacific-islands-systematic-expansion-records.json",
         "data/world/americas-pacific-parity.json"
+      ]
+    },
+    {
+      "title": "Rehren and colleagues, meteoritic iron beads from Gerzeh",
+      "urls": [
+        "https://doi.org/10.1016/j.jas.2013.06.002"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-early-technology",
+        "data/atlases/africa/technology-deep-dives.json"
       ]
     },
     {
@@ -514290,6 +514452,8 @@
       "usedIn": [
         "Record: eu-de-schoningen-spears",
         "Europe source: ce-hutson-2025",
+        "Guide: world-early-technology",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/pleistocene-europe.json"
       ]
     },
@@ -529352,22 +529516,6 @@
       ]
     },
     {
-      "title": "Sören Stark, Lynne М. Rouse, Sirojiddin J. Mirzaakhmedov (2024): The Final Bronze/Early Iron Age in the Old Zerafshan Delta, Uzbekistan: Pilot Investigations at Kimirek-kum-1 — Journal of Field Archaeology",
-      "urls": [
-        "https://doi.org/10.1080/00934690.2024.2330201"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "Guide: world-central-asia-oases-steppes",
-        "data/atlases/asia-pacific/asia-systematic-deep-dives.json",
-        "data/world/asia-systematic-expansion.json"
-      ]
-    },
-    {
       "title": "Soressi, M. et al. (2007). The Pech-de-l'Azé I Neandertal child: ESR, uranium-series, and AMS 14C dating of its MTA type B context. JHE 52: 455–466.",
       "urls": [
         "https://doi.org/10.1016/j.jhevol.2006.11.006"
@@ -531991,6 +532139,24 @@
         "Record: topic-maize-balsas",
         "data/topic-evidence-records.json",
         "data/world/americas-pacific-parity.json"
+      ]
+    },
+    {
+      "title": "Stark, Rouse and Mirzaakhmedov, the Bronze to Early Iron Age at Kimirek-kum-1 in the Zerafshan Delta",
+      "urls": [
+        "https://doi.org/10.1080/00934690.2024.2330201"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-early-technology",
+        "Guide: world-central-asia-oases-steppes",
+        "data/atlases/africa/technology-deep-dives.json",
+        "data/atlases/asia-pacific/asia-systematic-deep-dives.json",
+        "data/world/asia-systematic-expansion.json"
       ]
     },
     {
@@ -549551,11 +549717,14 @@
         "Record: eu-ee-uluburun-shipwreck",
         "Europe source: be-pulak-1998",
         "Guide: world-mediterranean-trade",
+        "Guide: world-early-technology",
+        "Guide: world-early-watercraft",
         "Guide: world-ancient-shipwrecks",
         "Guide: world-superlative-shipwrecks",
         "Guide: world-endurance-and-vasa",
         "Guide: world-shipwreck-graveyards",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/atlases/europe/deep-dives.json",
         "data/world/ancient-shipwrecks-world.json",
         "data/world/holocene-mediterranean-trade.json"
@@ -553457,6 +553626,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-early-technology",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/africa-north-west.json"
       ]
     },
@@ -555760,7 +555931,9 @@
       "notes": [],
       "usedIn": [
         "Guide: world-bantu-dispersal",
-        "data/atlases/africa/africa-indian-ocean-studies-deep-dives.json"
+        "Guide: world-early-technology",
+        "data/atlases/africa/africa-indian-ocean-studies-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json"
       ]
     },
     {
@@ -559374,7 +559547,9 @@
       "notes": [],
       "usedIn": [
         "Guide: world-africa-middle-east-art-habitations",
+        "Guide: world-early-watercraft",
         "data/atlases/africa/art-habitations-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/early-art-africa-middle-east.json"
       ]
     },
@@ -561556,7 +561731,7 @@
       ]
     },
     {
-      "title": "Van de Noort, R. et al. (2014). Morgawr: an experimental Bronze Age-type sewn-plank craft based on the Ferriby boats. IJNA.",
+      "title": "Van de Noort and colleagues, Ferriby and the experimental Morgawr reconstruction",
       "urls": [
         "https://doi.org/10.1111/1095-9270.12058"
       ],
@@ -561566,6 +561741,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json",
         "data/world/ancient-shipwrecks-world.json"
       ]
     },
@@ -564716,6 +564893,21 @@
       ]
     },
     {
+      "title": "Wadley and colleagues, evidence of compound adhesives at Sibudu",
+      "urls": [
+        "https://doi.org/10.1073/pnas.0900957106"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-early-technology",
+        "data/atlases/africa/technology-deep-dives.json"
+      ]
+    },
+    {
       "title": "Wadley et al. (2011) · Middle Stone Age bedding construction and settlement patterns at Sibudu, South Africa",
       "urls": [
         "https://doi.org/10.1126/science.1213317"
@@ -565169,6 +565361,24 @@
       ]
     },
     {
+      "title": "Ward and Zazzaro, Red Sea seagoing ship timbers from Mersa/Wadi Gawasis",
+      "urls": [
+        "https://doi.org/10.1111/j.1095-9270.2009.00229.x"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-early-watercraft",
+        "Guide: world-ancient-shipwrecks",
+        "data/atlases/africa/technology-deep-dives.json",
+        "data/atlases/europe/deep-dives.json",
+        "data/world/ancient-shipwrecks-world.json"
+      ]
+    },
+    {
       "title": "Ward et al. (2014) · Taxonomic affinity of the Pliocene hominin fossils from Fejej, Ethiopia",
       "urls": [
         "https://doi.org/10.1016/j.jhevol.2014.05.008"
@@ -565196,22 +565406,6 @@
       "notes": [],
       "usedIn": [
         "data/world/holocene-africa-north-nile-sahara.json"
-      ]
-    },
-    {
-      "title": "Ward, C. & Zazzaro, C. (2009). Pharaonic Seagoing Ships at Mersa/Wadi Gawasis, Egypt.",
-      "urls": [
-        "https://doi.org/10.1111/j.1095-9270.2009.00229.x"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "Guide: world-ancient-shipwrecks",
-        "data/atlases/europe/deep-dives.json",
-        "data/world/ancient-shipwrecks-world.json"
       ]
     },
     {
@@ -572561,7 +572755,9 @@
         "Guide: world-human-family",
         "Guide: world-earliest-activity",
         "Guide: world-shangchen",
-        "data/atlases/africa/origins-deep-dives.json"
+        "Guide: world-early-technology",
+        "data/atlases/africa/origins-deep-dives.json",
+        "data/atlases/africa/technology-deep-dives.json"
       ]
     },
     {
@@ -572829,6 +573025,21 @@
         "Record: nara-la-proveedora-sonora",
         "data/north-america-rock-art-expansion-records.json",
         "data/world/americas-pacific-parity.json"
+      ]
+    },
+    {
+      "title": "Zong and colleagues, the dated Kuahuqiao wetland settlement",
+      "urls": [
+        "https://doi.org/10.1038/nature06135"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-early-watercraft",
+        "data/atlases/africa/technology-deep-dives.json"
       ]
     },
     {

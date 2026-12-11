@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "guides": [
+    {
+      "id": "world-early-technology",
+      "atlasIds": [
+        "africa",
+        "europe",
+        "asia-pacific",
+        "pacific",
+        "americas"
+      ],
+      "category": "subjects",
+      "title": "From the First Stone Tools to Iron",
+      "description": "Read the marks on flakes, bones and worked wood. Follow early toolmakers, fire, composite tools, grinding, copper, bronze and iron at different times across the world.",
+      "intro": "A chipped stone is the start of a question. A flake that fits back onto a core can show what was struck off. Marks on an animal bone may tell us why someone wanted a sharp edge. Follow those clues from the earliest reported stone tools through the regional beginnings of ironworking.",
+      "scope": "Selected archaeological evidence begins about 3.3 million years ago and ends with early ironworking. Stone, wood, shell and metal traditions overlap. Ages are approximate and refer to specific finds or archaeological layers.",
+      "map": {
+        "bounds": [
+          -168,
+          -55,
+          172,
+          72
+        ],
+        "terrainId": "world-global-genetic-drift-divergence",
+        "heading": "Map of dated tools and workshop evidence",
+        "scope": "Markers locate finds or study areas. Nearby points may be millions of years apart. The modern relief shows geography without reconstructing ancient shorelines.",
+        "points": [
+          {
+            "id": "lomekwi",
+            "label": "Lomekwi 3, Kenya",
+            "coordinates": [
+              35.86,
+              3.93
+            ],
+            "date": "About 3.3 million years ago",
+            "description": "Large cores, detached pieces and battered stones. The maker is unidentified.",
+            "sources": [
+              "https://www.nature.com/articles/nature14464",
+              "https://doi.org/10.1146/annurev-anthro-071923-112250"
+            ]
+          },
+          {
+            "id": "dikika",
+            "label": "Dikika, Ethiopia",
+            "coordinates": [
+              40.62,
+              11.08
+            ],
+            "date": "Deposits about 3.42–3.24 million years old",
+            "description": "Two marked bones prompted a debate about stone-tool use. The marks are disputed and the site yielded no tool alongside them.",
+            "sources": [
+              "https://www.nature.com/articles/nature09248",
+              "https://doi.org/10.1073/pnas.1013711107"
+            ]
+          },
+          {
+            "id": "nyayanga",
+            "label": "Nyayanga, Kenya",
+            "coordinates": [
+              34.45,
+              -0.4
+            ],
+            "date": "About 2.9 million years ago",
+            "description": "Oldowan tools, animal bones with marks, and Paranthropus teeth. The teeth show presence in the locality.",
+            "sources": [
+              "https://pubmed.ncbi.nlm.nih.gov/36758076/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/#F3"
+            ]
+          },
+          {
+            "id": "namorotukunan",
+            "label": "Namorotukunan, Kenya",
+            "coordinates": [
+              36.33,
+              4.4
+            ],
+            "date": "About 2.75, 2.58 and 2.44 million years ago",
+            "description": "Three horizons let researchers compare repeated Oldowan tool production.",
+            "sources": [
+              "https://www.nature.com/articles/s41467-025-64244-x"
+            ]
+          },
+          {
+            "id": "shangchen",
+            "label": "Shangchen, China",
+            "coordinates": [
+              109.49,
+              34.23
+            ],
+            "date": "Oldest reported layer about 2.12 million years ago",
+            "description": "Stone artifacts trace an early presence in East Asia. No maker is identified from the tool layers.",
+            "sources": [
+              "https://www.nature.com/articles/s41586-018-0299-4"
+            ]
+          },
+          {
+            "id": "kokiselei",
+            "label": "Kokiselei 4, Kenya",
+            "coordinates": [
+              35.772,
+              4.015
+            ],
+            "date": "About 1.76 million years ago",
+            "description": "An early Acheulean assemblage preserves large cutting tools. Older core-and-flake traditions continued alongside innovations like these.",
+            "sources": [
+              "https://pubmed.ncbi.nlm.nih.gov/21886161/"
+            ]
+          },
+          {
+            "id": "wonderwerk",
+            "label": "Wonderwerk Cave, South Africa",
+            "coordinates": [
+              23.56,
+              -27.85
+            ],
+            "date": "About 1 million years ago",
+            "description": "Microscopic burned bone and plant ash establish fire inside the cave. Its ignition method is unknown.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.1117620109"
+            ]
+          },
+          {
+            "id": "kalambo",
+            "label": "Kalambo Falls, Zambia",
+            "coordinates": [
+              31.24,
+              -8.59
+            ],
+            "date": "At least about 476,000 years ago",
+            "description": "Two worked logs meet at an intentional notch. The original structure’s purpose is uncertain.",
+            "sources": [
+              "https://doi.org/10.1038/s41586-023-06557-9"
+            ]
+          },
+          {
+            "id": "olorgesailie",
+            "label": "Olorgesailie, Kenya",
+            "coordinates": [
+              36.45,
+              -1.58
+            ],
+            "date": "About 320,000–295,000 years ago",
+            "description": "Obsidian from outside the basin and pigments broaden the evidence beyond local tools.",
+            "sources": [
+              "https://pubmed.ncbi.nlm.nih.gov/29545508/"
+            ]
+          },
+          {
+            "id": "schoningen",
+            "label": "Schöningen, Germany",
+            "coordinates": [
+              10.98,
+              52.14
+            ],
+            "date": "About 300,000 or 200,000 years ago",
+            "description": "Waterlogged wood preserved hunting implements with animal remains. A 2025 study proposed the younger age.",
+            "sources": [
+              "https://doi.org/10.1126/sciadv.adv0752"
+            ]
+          },
+          {
+            "id": "madjedbebe",
+            "label": "Madjedbebe, northern Australia",
+            "coordinates": [
+              132.9,
+              -12.5
+            ],
+            "date": "Published early range about 65,000–53,000 years ago",
+            "description": "Grinding stones and ground-edge fragments document long-lived traditions. The earliest occupation age is debated.",
+            "sources": [
+              "https://doi.org/10.1038/s41598-022-15174-x",
+              "https://doi.org/10.1080/03122417.2017.1408543"
+            ]
+          },
+          {
+            "id": "great-lakes",
+            "label": "Lake Superior copper country",
+            "coordinates": [
+              -88.57,
+              47.99
+            ],
+            "date": "Archaic period, several millennia BCE",
+            "description": "Native copper circulated through Indigenous exchange networks. The pin marks the wider copper region.",
+            "sources": [
+              "https://doi.org/10.1371/journal.pone.0266908",
+              "https://doi.org/10.1073/pnas.1808819115"
+            ]
+          },
+          {
+            "id": "gerzeh",
+            "label": "Gerzeh, Egypt",
+            "coordinates": [
+              31.21,
+              29.49
+            ],
+            "date": "About 3300–3000 BCE",
+            "description": "Early beads were worked from meteoritic iron. They give evidence of metalworking before widespread ore smelting.",
+            "sources": [
+              "https://doi.org/10.1016/j.jas.2013.06.002"
+            ]
+          },
+          {
+            "id": "otzi",
+            "label": "Tisenjoch, Alps",
+            "coordinates": [
+              10.84,
+              46.78
+            ],
+            "date": "About 3350–3120 BCE",
+            "description": "Ötzi’s preserved toolkit includes a copper axe with its wooden haft.",
+            "sources": [
+              "https://doi.org/10.1371/journal.pone.0179263"
+            ]
+          },
+          {
+            "id": "uluburun",
+            "label": "Uluburun, Türkiye",
+            "coordinates": [
+              29.4,
+              36.13
+            ],
+            "date": "Late fourteenth century BCE",
+            "description": "Copper and tin ingots in a shipwreck show that the materials of bronze could travel together.",
+            "sources": [
+              "https://doi.org/10.1111/j.1095-9270.1998.tb00803.x"
+            ]
+          },
+          {
+            "id": "nok",
+            "label": "Nok region, central Nigeria",
+            "coordinates": [
+              7.95,
+              9.52
+            ],
+            "date": "First millennium BCE ironworking",
+            "description": "Excavated ironworking remains belong to a regional chronology built from dated sites.",
+            "sources": [
+              "https://doi.org/10.3213/2191-5784-10297"
+            ]
+          },
+          {
+            "id": "lope",
+            "label": "Lopé and middle Ogooué, Gabon",
+            "coordinates": [
+              11.59,
+              -0.18
+            ],
+            "date": "First millennium BCE onward",
+            "description": "Regional sites preserve ironworking evidence alongside distinct ceramic traditions.",
+            "sources": [
+              "https://whc.unesco.org/document/9006"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "period": "3.42–2.44 million years ago",
+          "heading": "What an archaeologist sees in the first tools",
+          "paragraphs": [
+            {
+              "text": "**Look at the broken surface.** A flake may preserve a small platform where force entered, a bulge beneath it and a sharp margin. The core may keep a negative scar where that flake came off. A battered stone has a different kind of wear: pits or crushed grains can record repeated impacts. One pointed rock, by itself, is weak evidence. A collection with recurring scars, possible refits, and flakes and battered stones from the same secure layer makes a much stronger case. Local rock matters: many early artifacts are made of volcanic or other rocks; flint is only one material people used.",
+              "sources": [
+                "https://www.nature.com/articles/nature14464",
+                "https://doi.org/10.1146/annurev-anthro-071923-112250",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/#F3"
+              ]
+            },
+            {
+              "text": "**What action could make that pattern?** At Lomekwi 3, some marks fit heavy percussion against a stone resting on a support, while others are consistent with striking stone with stone. The blows could leave both a sharp detached edge and a battered working surface. Archaeologists compare those patterns with experimental breakage and natural fractures. The collection gives better evidence of repeated actions than of the task the maker had in mind.",
+              "sources": [
+                "https://www.nature.com/articles/nature14464",
+                "https://doi.org/10.1146/annurev-anthro-071923-112250"
+              ]
+            },
+            {
+              "text": "**Why might someone want it?** At Nyayanga, sharp edges occur with animal bones bearing cuts, and battered stones show repeated pounding. The marks support actions such as separating tissue from bone and processing plant or animal material. They give us a person-sized scene: someone handling food beside a worked stone and leaving fragments behind. Whether the animals were hunted or scavenged, and exactly which plant foods were prepared, remain open.",
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/36758076/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/#F3"
+              ]
+            }
+          ],
+          "columns": [
+            "Find",
+            "What survives",
+            "What it supports",
+            "What remains open"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Dikika",
+                "Two marked animal bones",
+                "A testable claim of cutting or pounding",
+                "Trampling and other damage can mimic some marks. The tool itself is absent."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/nature09248",
+                "https://doi.org/10.1073/pnas.1013711107"
+              ]
+            },
+            {
+              "cells": [
+                "Lomekwi 3",
+                "Heavy cores, flakes and battered pieces",
+                "Repeated stone percussion and flake removal",
+                "Which activities used the pieces, and who did them."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/nature14464",
+                "https://doi.org/10.1146/annurev-anthro-071923-112250"
+              ]
+            },
+            {
+              "cells": [
+                "Nyayanga",
+                "Cores, flakes, battered stones and marked bones",
+                "Cutting and pounding in a food-processing setting",
+                "Whether the same individual left particular tools, marks or teeth."
+              ],
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/36758076/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/#F3"
+              ]
+            },
+            {
+              "cells": [
+                "Namorotukunan",
+                "Flakes and cores across three dated layers",
+                "A recurring way to obtain sharp edges over long spans",
+                "Continuity in technique across layers does not identify a continuous population."
+              ],
+              "sources": [
+                "https://www.nature.com/articles/s41467-025-64244-x"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "The makers",
+          "heading": "What might the maker have looked like?",
+          "paragraphs": [
+            {
+              "text": "At about 3.3 million years ago, the Lomekwi finds sit in a world of early hominins with several possible branches. Kenyanthropus is known from the wider West Turkana region, and australopiths lived elsewhere in East Africa. Fossils can show teeth, jaws or parts of a body. The stone scars carry the record of an action, but no species signature. Imagine a maker handling a stone and choosing an edge, while leaving face, stature and species open.",
+              "sources": [
+                "https://www.nature.com/articles/nature14464",
+                "https://doi.org/10.1146/annurev-anthro-071923-112250",
+                "https://www.nature.com/articles/nature05047"
+              ]
+            },
+            {
+              "text": "At Nyayanga, two teeth attributed to Paranthropus put that genus in the area. A broad-jawed Paranthropus reconstruction elsewhere on the human-family timeline is a comparison, and a reconstruction of early Homo is another. The excavated teeth do not tell us whose hands held the tools. Dikika makes the same problem visible in reverse: a famous juvenile Australopithecus skeleton and the debated bone marks come from separate localities.",
+              "sources": [
+                "https://pubmed.ncbi.nlm.nih.gov/36758076/",
+                "https://doi.org/10.1146/annurev-anthro-071923-112250",
+                "https://www.nature.com/articles/nature05047",
+                "https://www.nature.com/articles/nature09248"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "2.12 million to about 200,000 years ago",
+          "heading": "Bigger cutting tools, fire and work in wood",
+          "paragraphs": [
+            {
+              "text": "At Shangchen, repeated layers yield stone artifacts far outside Africa. At Kokiselei, large Acheulean cutting tools show that some makers shaped larger working edges while simpler edge-making remained useful. A large edge could help in heavy cutting tasks. The shape alone cannot tell which material a particular tool cut.",
+              "sources": [
+                "https://www.nature.com/articles/s41586-018-0299-4",
+                "https://pubmed.ncbi.nlm.nih.gov/21886161/"
+              ]
+            },
+            {
+              "text": "Wonderwerk preserves microscopic ash and burned bone, a rare glimpse of fire in a cave. Kalambo Falls preserves an even less common material: two worked logs fitted together. A cut or scraped patch on the wood records work that an isolated stone edge cannot reveal. The logs show construction, while the vanished structure could have served several purposes.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.1117620109",
+                "https://doi.org/10.1038/s41586-023-06557-9"
+              ]
+            },
+            {
+              "text": "Schöningen preserves wooden hunting implements and horse remains because wet sediments slowed decay. The find lets archaeologists see a material that is usually missing and compare objects with the animal record. The layer’s debated age affects which populations were likely present, and the exact sequence of the hunt remains an interpretation.",
+              "sources": [
+                "https://doi.org/10.1126/sciadv.adv0752"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 320,000 years ago onward",
+          "heading": "Prepared stone, handles and everyday work",
+          "paragraphs": [
+            {
+              "text": "At Ounjougou in Mali, characteristic flakes and core scars mark prepared-core working, often called Levallois. The scar pattern can show that the maker shaped part of the core in anticipation of the flake they wanted. At Olorgesailie, the geology of obsidian shows that stone came from beyond the local basin. The source of the rock can be traced even when the path it took, or whether it moved through exchange, remains uncertain.",
+              "sources": [
+                "https://www.sciencedirect.com/science/article/pii/S1871101415300261",
+                "https://pubmed.ncbi.nlm.nih.gov/29545508/"
+              ]
+            },
+            {
+              "text": "A stone blade and its handle may be made of materials with very different survival rates. At Sibudu, residues support the interpretation that some pieces were attached to handles or shafts with compound adhesives. Wear and residues can suggest scraping, cutting, or other work, while burial contaminants and different activities sometimes leave similar traces. A pointed stone without its shaft or context cannot establish hunting or fighting on its own.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.0900957106"
+              ]
+            },
+            {
+              "text": "Grinding offers different clues. Broad worn surfaces and surviving residues can connect a tool with plant processing. The long grinding record at Madjedbebe illustrates why an Australian technology timeline needs its own dates and questions, including debate over the oldest part of the site.",
+              "sources": [
+                "https://doi.org/10.1038/s41598-022-15174-x",
+                "https://doi.org/10.1080/03122417.2017.1408543"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Several millennia BCE",
+          "heading": "Native copper, bronze and their supply networks",
+          "paragraphs": [
+            {
+              "text": "Around Lake Superior, Indigenous communities used native copper and moved it through exchange networks. Worked native copper is evidence of metal use even in the absence of ore smelting. Ötzi’s axe offers a separate case several thousand kilometres away: blade and wooden handle survive together, and isotope analysis connects the metal with southern Tuscany.",
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0266908",
+                "https://doi.org/10.1073/pnas.1808819115",
+                "https://doi.org/10.1371/journal.pone.0179263"
+              ]
+            },
+            {
+              "text": "Bronze combines copper with another element, commonly tin. At Uluburun, a wreck preserved both copper and tin ingots. The cargo shows the movement of ingredients; finished bronze pieces, workshop debris and chemical analyses answer different questions about where and how people used them. Stone tools and wood remained useful alongside metal.",
+              "sources": [
+                "https://doi.org/10.1111/j.1095-9270.1998.tb00803.x",
+                "https://doi.org/10.1371/journal.pone.0179263"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Third to first millennia BCE",
+          "heading": "When iron appears and when people make it from ore",
+          "paragraphs": [
+            {
+              "text": "Iron beads from Gerzeh in Egypt contain meteoritic metal. Working material from a meteorite leaves a very different archaeological record from extracting iron from ore. For the latter, dated furnace remains, slag and metal fragments can connect an object to local production. Individual iron objects, by themselves, could have travelled.",
+              "sources": [
+                "https://doi.org/10.1016/j.jas.2013.06.002",
+                "https://doi.org/10.3213/2191-5784-10297",
+                "https://whc.unesco.org/document/9006"
+              ]
+            },
+            {
+              "text": "The bronze-to-iron record at Kimirek-kum-1 in present-day Uzbekistan and the ironworking sequences of Nok communities and the middle Ogooué have separate timelines. Compare sites within their own settlement and craft histories. Bronze, stone and iron could coexist, and regions with longstanding stone, shell, or native-metal technologies followed their own paths.",
+              "sources": [
+                "https://doi.org/10.1080/00934690.2024.2330201",
+                "https://doi.org/10.3213/2191-5784-10297",
+                "https://whc.unesco.org/document/9006",
+                "https://doi.org/10.1371/journal.pone.0266908"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Harmand and colleagues, 3.3-million-year-old stone tools from Lomekwi 3",
+          "url": "https://www.nature.com/articles/nature14464"
+        },
+        {
+          "title": "Plummer and colleagues, review of the Lomekwian and early Oldowan",
+          "url": "https://doi.org/10.1146/annurev-anthro-071923-112250"
+        },
+        {
+          "title": "McPherron and colleagues, the proposed Dikika stone-tool marks",
+          "url": "https://www.nature.com/articles/nature09248"
+        },
+        {
+          "title": "Domínguez-Rodrigo and colleagues, competing explanations for the Dikika marks",
+          "url": "https://doi.org/10.1073/pnas.1013711107"
+        },
+        {
+          "title": "Alemseged and colleagues, the juvenile Australopithecus afarensis skeleton from Dikika",
+          "url": "https://www.nature.com/articles/nature05047"
+        },
+        {
+          "title": "Plummer and colleagues, Oldowan tool use and Paranthropus at Nyayanga",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36758076/"
+        },
+        {
+          "title": "Finestone and colleagues, stone selection and transport at Nyayanga",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12356259/#F3"
+        },
+        {
+          "title": "Braun and colleagues, repeated Oldowan tool production at Namorotukunan",
+          "url": "https://www.nature.com/articles/s41467-025-64244-x"
+        },
+        {
+          "title": "Zhu and colleagues, early hominin occupation at Shangchen in China",
+          "url": "https://www.nature.com/articles/s41586-018-0299-4"
+        },
+        {
+          "title": "Lepre et al. (2011) · An earlier origin for the Acheulian",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21886161/"
+        },
+        {
+          "title": "Berna et al. (2012) · Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave, Northern Cape province, South Africa",
+          "url": "https://doi.org/10.1073/pnas.1117620109"
+        },
+        {
+          "title": "Barham et al. (2023) · Evidence for the earliest structural use of wood at least 476,000 years ago",
+          "url": "https://doi.org/10.1038/s41586-023-06557-9"
+        },
+        {
+          "title": "Brooks et al. (2018) · Long-distance stone transport and pigment use in the earliest Middle Stone Age",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29545508/"
+        },
+        {
+          "title": "Tribolo et al. (2015) · Chronological framework for the Middle Stone Age at Ounjougou",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1871101415300261"
+        },
+        {
+          "title": "Hutson et al. (2025) · Revised age for Schöningen hunting spears indicates intensification of Neanderthal cooperative behavior around 200,000 years ago (Science Advances)",
+          "url": "https://doi.org/10.1126/sciadv.adv0752"
+        },
+        {
+          "title": "Wadley and colleagues, evidence of compound adhesives at Sibudu",
+          "url": "https://doi.org/10.1073/pnas.0900957106"
+        },
+        {
+          "title": "Elspeth H. Hayes (2022) · 65,000-years of continuous grinding stone use at Madjedbebe, Northern Australia",
+          "url": "https://doi.org/10.1038/s41598-022-15174-x"
+        },
+        {
+          "title": "Peter Veth (2017) · Breaking through the radiocarbon barrier: Madjedbebe and the new chronology for Aboriginal occupation of Australia",
+          "url": "https://doi.org/10.1080/03122417.2017.1408543"
+        },
+        {
+          "title": "Artioli and colleagues, lead-isotope evidence for Ötzi’s copper axe",
+          "url": "https://doi.org/10.1371/journal.pone.0179263"
+        },
+        {
+          "title": "Early metal use and crematory practices in the American Southeast",
+          "url": "https://doi.org/10.1073/pnas.1808819115"
+        },
+        {
+          "title": "Early copper objects and mining chronology around Lake Superior",
+          "url": "https://doi.org/10.1371/journal.pone.0266908"
+        },
+        {
+          "title": "Cemal Pulak, the Uluburun shipwreck and its cargo",
+          "url": "https://doi.org/10.1111/j.1095-9270.1998.tb00803.x"
+        },
+        {
+          "title": "Rehren and colleagues, meteoritic iron beads from Gerzeh",
+          "url": "https://doi.org/10.1016/j.jas.2013.06.002"
+        },
+        {
+          "title": "Stark, Rouse and Mirzaakhmedov, the Bronze to Early Iron Age at Kimirek-kum-1 in the Zerafshan Delta",
+          "url": "https://doi.org/10.1080/00934690.2024.2330201"
+        },
+        {
+          "title": "Franke (2016) · A Chronology of the Central Nigerian Nok Culture 1500 BC to the Beginning of the Common Era (Journal of African Archaeology)",
+          "url": "https://doi.org/10.3213/2191-5784-10297"
+        },
+        {
+          "title": "UNESCO and ICOMOS, ironworking and archaeology in the Lopé–Okanda landscape",
+          "url": "https://whc.unesco.org/document/9006"
+        }
+      ],
+      "relatedGuideIds": [
+        "world-early-watercraft",
+        "world-human-family",
+        "world-earliest-activity",
+        "world-lomekwi",
+        "world-nyayanga",
+        "world-dikika-tools",
+        "world-namorotukunan",
+        "world-otzi",
+        "world-pleistocene-australia",
+        "world-bantu-dispersal",
+        "world-mediterranean-trade"
+      ]
+    },
+    {
+      "id": "world-early-watercraft",
+      "atlasIds": [
+        "africa",
+        "europe",
+        "asia-pacific",
+        "pacific",
+        "americas"
+      ],
+      "category": "subjects",
+      "title": "The First Water Crossings and Surviving Boats",
+      "description": "Compare crossings inferred from island occupation with waterlogged dugouts, fitted planks and cargoes from the earliest surviving boats.",
+      "intro": "People and earlier hominins reached islands long before any surviving hull tells us what they travelled in. Start with the clues on those islands, then compare them with the dugouts and plank-built boats that survived in rivers, wetlands, tombs and wrecks.",
+      "scope": "This guide distinguishes inferred water crossings, depictions, excavated craft and reconstructed uses. It follows selected cases from early Pleistocene island occupation to Bronze Age cargo, with links to later voyaging and shipwreck guides.",
+      "map": {
+        "bounds": [
+          -168,
+          -55,
+          172,
+          72
+        ],
+        "terrainId": "world-global-genetic-drift-divergence",
+        "heading": "Map of early crossings and surviving craft",
+        "scope": "Island sites, preserved hulls, and images are separate kinds of evidence. Pin locations do not trace ancient routes.",
+        "points": [
+          {
+            "id": "flores",
+            "label": "Wolo Sege, Flores",
+            "coordinates": [
+              121.1,
+              -8.69
+            ],
+            "date": "Tools by about 1.02 million years ago",
+            "description": "Tools on an island separated by water imply an earlier crossing. The craft and manner of travel are unknown.",
+            "sources": [
+              "https://doi.org/10.1038/nature08844"
+            ]
+          },
+          {
+            "id": "sulawesi",
+            "label": "Calio, Sulawesi",
+            "coordinates": [
+              119.87,
+              -4.39
+            ],
+            "date": "Tools at least about 1.04 million years old",
+            "description": "Tools and associated dating add a separate Wallacean island case. The marker indicates the Walanae study area.",
+            "sources": [
+              "https://www.nature.com/articles/s41586-025-09348-6"
+            ]
+          },
+          {
+            "id": "waigeo",
+            "label": "Mololo Cave, Waigeo",
+            "coordinates": [
+              130.9,
+              -0.22
+            ],
+            "date": "About 50,000 years ago or earlier",
+            "description": "Early occupation and worked resin give evidence for activity on the northern approach to Sahul.",
+            "sources": [
+              "https://doi.org/10.15184/aqy.2024.83"
+            ]
+          },
+          {
+            "id": "sahul",
+            "label": "Madjedbebe, northern Australia",
+            "coordinates": [
+              132.9,
+              -12.5
+            ],
+            "date": "Early occupation around 65,000 years ago proposed",
+            "description": "Even under younger readings of the occupation date, reaching Sahul required crossing water.",
+            "sources": [
+              "https://doi.org/10.1038/nature22968",
+              "https://doi.org/10.1080/03122417.2017.1408543"
+            ]
+          },
+          {
+            "id": "timor",
+            "label": "Jerimalai, Timor-Leste",
+            "coordinates": [
+              127.28,
+              -8.43
+            ],
+            "date": "Offshore fish remains about 42,000 years ago",
+            "description": "Fish bones give clues to maritime activity; younger layers preserve shell hooks.",
+            "sources": [
+              "https://doi.org/10.1126/science.1207703"
+            ]
+          },
+          {
+            "id": "channel",
+            "label": "Northern Channel Islands, California",
+            "coordinates": [
+              -120.03,
+              34.0
+            ],
+            "date": "About 12,000 years ago",
+            "description": "Island occupation and marine food remains point to early seafaring. This pin represents the island group.",
+            "sources": [
+              "https://doi.org/10.1126/science.1201477"
+            ]
+          },
+          {
+            "id": "pesse",
+            "label": "Pesse, Netherlands",
+            "coordinates": [
+              6.45,
+              52.77
+            ],
+            "date": "About 8040–7510 BCE",
+            "description": "A preserved wooden dugout housed by the Drents Museum.",
+            "sources": [
+              "https://drentsmuseum.nl/"
+            ]
+          },
+          {
+            "id": "dufuna",
+            "label": "Dufuna, Nigeria",
+            "coordinates": [
+              11.18,
+              12.26
+            ],
+            "date": "About 6500–6000 BCE",
+            "description": "A waterlogged wooden dugout found in the Yobe Basin.",
+            "sources": [
+              "https://doi.org/10.1093/acrefore/9780190277734.013.419"
+            ]
+          },
+          {
+            "id": "kuahuqiao",
+            "label": "Kuahuqiao, lower Yangtze",
+            "coordinates": [
+              120.23,
+              30.13
+            ],
+            "date": "About 6000 BCE",
+            "description": "A dugout from a waterlogged early settlement near Hangzhou Bay.",
+            "sources": [
+              "https://doi.org/10.1038/nature06135",
+              "https://www.ehangzhou.gov.cn/"
+            ]
+          },
+          {
+            "id": "giza",
+            "label": "Giza, Egypt",
+            "coordinates": [
+              31.13,
+              29.98
+            ],
+            "date": "About 2550 BCE",
+            "description": "A large vessel survives from Khufu’s pyramid complex. Its burial context differs from that of a wreck.",
+            "sources": [
+              "https://doi.org/10.1080/17480272.2024.2411548"
+            ]
+          },
+          {
+            "id": "gawasis",
+            "label": "Mersa/Wadi Gawasis, Egypt",
+            "coordinates": [
+              34.03,
+              26.56
+            ],
+            "date": "Early second millennium BCE",
+            "description": "Stored maritime equipment and reused ship timbers give evidence for Red Sea expeditions.",
+            "sources": [
+              "https://doi.org/10.1111/j.1095-9270.2009.00229.x"
+            ]
+          },
+          {
+            "id": "ferriby",
+            "label": "North Ferriby, England",
+            "coordinates": [
+              -0.51,
+              53.71
+            ],
+            "date": "Early Bronze Age",
+            "description": "Preserved sewn planks give evidence of the hull and its fastenings. A modern reconstruction tests practical questions.",
+            "sources": [
+              "https://doi.org/10.1111/1095-9270.12058"
+            ]
+          },
+          {
+            "id": "uluburun",
+            "label": "Uluburun, Türkiye",
+            "coordinates": [
+              29.4,
+              36.13
+            ],
+            "date": "Late fourteenth century BCE",
+            "description": "Wreck cargo includes copper and tin. Metalworking inputs can be studied as objects that travelled by sea.",
+            "sources": [
+              "https://doi.org/10.1111/j.1095-9270.1998.tb00803.x"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "period": "At least one million years ago",
+          "heading": "The earliest crossings leave tools on islands",
+          "paragraphs": [
+            {
+              "text": "Flores and Sulawesi preserve stone tools dated to around a million years ago or earlier. Deep water remained between major parts of Wallacea even at lower sea levels. A tool in an island deposit gives evidence that a toolmaker reached that island. It does not show a boat, and the direction, intention and method of crossing cannot be read from the stone. Plants or debris might have carried travellers on some crossings; other crossings could have used watercraft that have vanished.",
+              "sources": [
+                "https://doi.org/10.1038/nature08844",
+                "https://www.nature.com/articles/s41586-025-09348-6"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 65,000–12,000 years ago",
+          "heading": "Settlement and offshore food make different cases",
+          "paragraphs": [
+            {
+              "text": "Reaching Sahul, the ancient landmass that joined Australia and New Guinea, required water crossings from Southeast Asia. Early occupation dates differ by site, with the earliest Madjedbebe estimate debated. Worked resin at Waigeo provides a separate clue on the northern approach. At Jerimalai in Timor-Leste, offshore fish remains support a maritime interpretation around 42,000 years ago, while dated shell hooks belong to later deposits. Those clues tell us more about human activity than about hull shape.",
+              "sources": [
+                "https://doi.org/10.1038/nature22968",
+                "https://doi.org/10.1080/03122417.2017.1408543",
+                "https://doi.org/10.15184/aqy.2024.83",
+                "https://doi.org/10.1126/science.1207703"
+              ]
+            },
+            {
+              "text": "On California’s Channel Islands, terminal Pleistocene archaeological sites preserve marine food and tools. Settlement on islands separated from the mainland makes a strong case for crossings there as well. A particular hull type or a continuous route down the entire Pacific coast is a further proposition.",
+              "sources": [
+                "https://doi.org/10.1126/science.1201477"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 8000–6000 BCE",
+          "heading": "When the boat itself survives",
+          "paragraphs": [
+            {
+              "text": "The Pesse object in the Netherlands preserves a hollowed wooden hull. Dufuna in Nigeria preserves another early dugout, locally dated to the seventh millennium BCE. At Kuahuqiao near Hangzhou, waterlogged layers preserved a dugout within a wetland settlement. The dates describe surviving wooden finds in three regions, while older craft made of wood, bark or fibre could disappear completely.",
+              "sources": [
+                "https://drentsmuseum.nl/",
+                "https://doi.org/10.1093/acrefore/9780190277734.013.419",
+                "https://doi.org/10.1038/nature06135",
+                "https://www.ehangzhou.gov.cn/"
+              ]
+            },
+            {
+              "text": "Look for the difference between an object and a reconstruction. A surviving hollowed interior can show where timber was removed. Thickness and the part of the hull that survives limit estimates of capacity. A picture such as the boat imagery at Gobustan preserves a different kind of evidence: what artists chose to show. Material and use still need support from objects and context.",
+              "sources": [
+                "https://doi.org/10.1093/acrefore/9780190277734.013.419",
+                "https://doi.org/10.1080/17480272.2024.2411548",
+                "https://whc.unesco.org/en/list/1076/"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Third to second millennia BCE",
+          "heading": "Plank boats, shore facilities and cargo",
+          "paragraphs": [
+            {
+              "text": "Khufu’s vessel preserves assembled design through surviving timbers and joinery. It was placed beside a pyramid, so the context tells us about burial and royal practice as well as woodworking. The Red Sea setting at Mersa/Wadi Gawasis instead preserves reused ship timbers and maritime equipment in a shore facility associated with expeditions.",
+              "sources": [
+                "https://doi.org/10.1080/17480272.2024.2411548",
+                "https://doi.org/10.1111/j.1095-9270.2009.00229.x"
+              ]
+            },
+            {
+              "text": "At North Ferriby and Dover, surviving planks and fastening evidence tell us how parts of Bronze Age hulls joined. Experimental boats can test how a proposed reconstruction behaves, while the originals establish which parts and materials actually survived. At Uluburun, the wreck’s metal cargo links early boats directly to the bronze supply network.",
+              "sources": [
+                "https://doi.org/10.1111/1095-9270.12058",
+                "https://doi.org/10.1111/j.1095-9270.2006.00084.x",
+                "https://doi.org/10.1111/j.1095-9270.1998.tb00803.x"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Beyond the earliest hulls",
+          "heading": "Continue into Pacific voyaging and the wreck record",
+          "paragraphs": [
+            {
+              "text": "In Remote Oceania, dated Lapita sites and pottery trace settlement across sea gaps. They tell us where communities arrived and carried material culture. Exact canoe details come from other evidence, including later archaeological finds, voyaging traditions and recorded craft. A settlement map and a museum hull answer complementary questions.",
+              "sources": [
+                "https://doi.org/10.1038/nature19844"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Peter Veth (2017) · Breaking through the radiocarbon barrier: Madjedbebe and the new chronology for Aboriginal occupation of Australia",
+          "url": "https://doi.org/10.1080/03122417.2017.1408543"
+        },
+        {
+          "title": "Cemal Pulak, the Uluburun shipwreck and its cargo",
+          "url": "https://doi.org/10.1111/j.1095-9270.1998.tb00803.x"
+        },
+        {
+          "title": "Brumm and colleagues, stone tools on Flores about one million years ago",
+          "url": "https://doi.org/10.1038/nature08844"
+        },
+        {
+          "title": "Calio excavation and dating of early Pleistocene tools on Sulawesi",
+          "url": "https://www.nature.com/articles/s41586-025-09348-6"
+        },
+        {
+          "title": "Clarkson and colleagues, early occupation at Madjedbebe in northern Australia",
+          "url": "https://doi.org/10.1038/nature22968"
+        },
+        {
+          "title": "Gaffney and colleagues, early occupation and worked resin on Waigeo",
+          "url": "https://doi.org/10.15184/aqy.2024.83"
+        },
+        {
+          "title": "O’Connor, Ono and Clarkson, offshore fish remains and later shell hooks on Timor",
+          "url": "https://doi.org/10.1126/science.1207703"
+        },
+        {
+          "title": "Drents Museum, Pesse canoe collection holder",
+          "url": "https://drentsmuseum.nl/"
+        },
+        {
+          "title": "Pollard (2021) · African Maritime Archaeology (Oxford University Press eBooks)",
+          "url": "https://doi.org/10.1093/acrefore/9780190277734.013.419"
+        },
+        {
+          "title": "Zong and colleagues, the dated Kuahuqiao wetland settlement",
+          "url": "https://doi.org/10.1038/nature06135"
+        },
+        {
+          "title": "Hangzhou municipal information portal, Kuahuqiao site museum",
+          "url": "https://www.ehangzhou.gov.cn/"
+        },
+        {
+          "title": "Bram and colleagues, reading the timbers of the Khufu vessel",
+          "url": "https://doi.org/10.1080/17480272.2024.2411548"
+        },
+        {
+          "title": "Ward and Zazzaro, Red Sea seagoing ship timbers from Mersa/Wadi Gawasis",
+          "url": "https://doi.org/10.1111/j.1095-9270.2009.00229.x"
+        },
+        {
+          "title": "Crumlin-Pedersen, the Dover Bronze Age boat and its interpretation",
+          "url": "https://doi.org/10.1111/j.1095-9270.2006.00084.x"
+        },
+        {
+          "title": "Van de Noort and colleagues, Ferriby and the experimental Morgawr reconstruction",
+          "url": "https://doi.org/10.1111/1095-9270.12058"
+        },
+        {
+          "title": "UNESCO World Heritage Centre, Gobustan Rock Art Cultural Landscape",
+          "url": "https://whc.unesco.org/en/list/1076/"
+        },
+        {
+          "title": "Skoglund and colleagues, early Remote Oceania populations from Lapita contexts",
+          "url": "https://doi.org/10.1038/nature19844"
+        },
+        {
+          "title": "Erlandson and colleagues, Paleoindian seafaring, maritime technologies and coastal foraging on California’s Channel Islands",
+          "url": "https://doi.org/10.1126/science.1201477"
+        }
+      ],
+      "relatedGuideIds": [
+        "world-early-technology",
+        "world-human-family",
+        "world-sahul-wallacea-hominins",
+        "world-pleistocene-australia",
+        "world-polynesian-voyaging-east",
+        "world-austronesian-languages",
+        "world-ancient-shipwrecks",
+        "world-superlative-shipwrecks",
+        "world-mediterranean-trade"
+      ]
+    }
+  ]
+}

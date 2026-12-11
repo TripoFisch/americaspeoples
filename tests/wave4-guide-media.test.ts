@@ -36,12 +36,21 @@ test("every world deep dive guide has a verified open-licensed visual", async ()
     assert.ok(asset.licenseUrl.startsWith("https://"), `${asset.id} https licenseUrl`);
     assert.ok(asset.sourceUrl.startsWith("https://"), `${asset.id} https sourceUrl`);
     assert.ok(asset.imageUrl.startsWith("https://"), `${asset.id} https imageUrl`);
-    assert.doesNotMatch(asset.license, /\b(NC|ND|fair use|copyright)\b/i, `${asset.id} open license only`);
+    const authoredSource = `https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/${asset.file}`;
+    const projectIllustration = asset.sourceUrl === authoredSource &&
+      asset.license === "CC BY-NC-SA 4.0" &&
+      asset.licenseUrl === "https://creativecommons.org/licenses/by-nc-sa/4.0/";
+    if (!projectIllustration) {
+      assert.doesNotMatch(asset.license, /\b(NC|ND|fair use|copyright)\b/i, `${asset.id} open license only`);
+    }
     const filePath = path.join(ROOT, "data", "world-guide-media", asset.file);
     assert.ok(fs.existsSync(filePath), `Missing asset file ${asset.file}`);
     const actualSha = createHash("sha256").update(fs.readFileSync(filePath)).digest("hex");
     assert.equal(actualSha, asset.sha256, `SHA mismatch for ${asset.file}`);
-    for (const gid of asset.guideIds) covered.add(gid);
+    // Original project illustrations supplement open-licensed artifacts and photographs.
+    if (!projectIllustration) {
+      for (const gid of asset.guideIds) covered.add(gid);
+    }
   }
 
   if (!covered.has("world-masol")) {
