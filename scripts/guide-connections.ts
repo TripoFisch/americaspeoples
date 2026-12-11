@@ -1,7 +1,7 @@
 import {guideConnections,type GuideConnections} from '../src/guide-connections';
 import {htmlEscape as esc} from './guide-enrichment';
 
-type GuideTarget={id:string;title:string;href:string;description:string;relatedGuideIds?:string[]};
+export type GuideTarget={id:string;title:string;href:string;description:string;relatedGuideIds?:string[]};
 type TopicTarget={id:string;title:string};
 export function guideConnectionsHTML(id:string,guides:GuideTarget[],topics:TopicTarget[],connections:GuideConnections=guideConnections):string {
   const owner=guides.find(g=>g.id===id);

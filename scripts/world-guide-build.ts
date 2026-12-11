@@ -12,6 +12,8 @@ import {copyWorldGuideMedia,worldGuideMediaHTML,worldGuideMediaCSS,worldGuideMed
 import {copyRockArtGalleryAssets,rockArtGalleryHTML,rockArtGalleryCSS} from './rock-art-gallery';
 import {mergeWorldShards} from './world-build';
 import {earlyToolMakersHTML} from './early-tool-makers';
+import {guideConnectionsHTML,type GuideTarget} from './guide-connections';
+import {topics} from '../src/topic-dives';
 import {buildSpeciesPages,humanFamilyTreeCSS,humanFamilyOverviewCSS,loadSpeciesMedia,renderHumanFamilyOverview,renderHumanFamilyTreeSection} from './human-family-tree';
 
 type Terrain={id:string;bounds:number[];file:string;sha256:string;pixels:number[];sampleSpacingMeters:number;contourIntervalMeters:number};
@@ -66,7 +68,7 @@ function oldestToolSitesHTML(guides:WorldGuide[]){
  }).join("");
  return `<section id="oldest-tool-sites"><h2>Ten of the oldest tool and tool-mark sites</h2><p>Published ages overlap. Each site complex appears once. Ma means million years ago. The individual guides show what was dated, where the material was found and which interpretations are disputed.</p><div class="table-scroll"><table><thead><tr><th scope="col">Site</th><th scope="col">Published age</th><th scope="col">Evidence</th></tr></thead><tbody>${rows}</tbody></table></div><p>The <a href="world-laetoli.html">Laetoli footprint trails</a> preserve another kind of evidence, dated to about 3.66 million years ago.</p></section>`;
 }
-export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissibleObjects,terrain?:Terrain,voyagesHTML='',rivers?:GeoPermissibleObjects,writingHTML='',mediaHTML='',galleryHTML='',familyTreeHTML='',featureHTML=''):string{
+export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissibleObjects,terrain?:Terrain,voyagesHTML='',rivers?:GeoPermissibleObjects,writingHTML='',mediaHTML='',galleryHTML='',familyTreeHTML='',featureHTML='',siteConnectionsHTML=''):string{
  const layout=worldMapLayout(g),[w,,e,n]=layout.bounds;
  const north=Math.log(Math.tan(Math.PI/4+n*Math.PI/360));
  const scale=1200/((e-w)*Math.PI/180);
@@ -149,13 +151,14 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
   ...g.sections.flatMap((section,i)=>earlyTechnology&&i===0?[]:[{href:'reading-'+i,label:section.heading}]),
   ...(mediaHTML?[{href:'guide-media',label:'Landscape and objects'}]:[]),
   ...(writingHTML&&!egyptianWriting&&!rosettaReading&&g.id!=='world-everyday-writing'?[{href:'everyday-texts',label:'Originals and translations'}]:[]),
+  ...(siteConnectionsHTML?[{href:'related-dives',label:'Related places and movies'}]:[]),
   ...(references?[{href:'reference-maps',label:'Reference maps'}]:[]),
   ...(voyagesHTML&&!voyageDirectory?[{href:'connected-voyages',label:'Connected voyages'}]:[]),
   {href:'sources',label:'Sources'},
  ];
  const play=studyId?`<a class="world-study-play" href="../#study/${studyId}">Play the dated map →</a>`:familyTreeHTML?'<a class="world-study-play" href="../#origins">Play the human-family map →</a>':'';
  const primaryWriting=g.id==='world-everyday-writing'||rosettaReading?writingHTML:'';
- const openingAction=earlyTechnology?'<a class="world-study-play" href="world-early-watercraft.html">Follow the first water crossings →</a>':g.id==='world-early-watercraft'?'<a class="world-study-play" href="world-early-technology.html">Follow tools from stone to iron →</a>':egyptianWriting?'<a class="world-study-play" href="#everyday-texts">Read the original texts →</a>':earlySiteIndex?'<a class="world-study-play" href="#oldest-tool-sites">Compare the ten oldest sites →</a>':voyageDirectory?'<a class="world-study-play" href="#connected-voyages">Browse dated voyages →</a>':g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':
+ const openingAction=g.id==='world-farming-origins'?'<a class="world-study-play" href="world-maize-four-corners.html">Follow maize into the Four Corners →</a>':g.id==='world-maize-four-corners'?'<a class="world-study-play" href="../#topic/maize">Play the dated maize evidence →</a>':earlyTechnology?'<a class="world-study-play" href="world-early-watercraft.html">Follow the first water crossings →</a>':g.id==='world-early-watercraft'?'<a class="world-study-play" href="world-early-technology.html">Follow tools from stone to iron →</a>':egyptianWriting?'<a class="world-study-play" href="#everyday-texts">Read the original texts →</a>':earlySiteIndex?'<a class="world-study-play" href="#oldest-tool-sites">Compare the ten oldest sites →</a>':voyageDirectory?'<a class="world-study-play" href="#connected-voyages">Browse dated voyages →</a>':g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':
   g.id==='world-north-america-rock-art'&&galleryHTML?'<a class="world-study-play" href="#rock-art-gallery">Open the specimen archive →</a>':
   g.id==='world-andean-summit-children'?'<a class="world-study-play" href="#reading-13">Compare six mountain sites →</a>':
   g.id==='world-dikika-tools'?'<a class="world-study-play" href="#reading-2">Read the cut-mark debate →</a>':
@@ -173,7 +176,7 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
 ${chronology}
  <div class="world-guide-opening">${chapterMenu(chapters,g.scope,openingAction)}<div class="world-guide-visual">${featureHTML||map}</div></div>
 ${voyageDirectory?voyagesHTML:''}${earlySiteIndex}${primaryWriting}${familyTreeHTML}${featureHTML?map:''}${galleryAfterReading?"":mediaHTML+galleryHTML}
- <div class="world-guide-reading">${sections}</div>${galleryAfterReading?mediaHTML+galleryHTML:""}${references}${voyageDirectory?'':voyagesHTML}${primaryWriting?'':writingHTML}${interactiveLinks}${relatedHTML}
+ <div class="world-guide-reading">${sections}</div>${galleryAfterReading?mediaHTML+galleryHTML:""}${references}${voyageDirectory?'':voyagesHTML}${primaryWriting?'':writingHTML}${interactiveLinks}${siteConnectionsHTML}${relatedHTML}
  <section id="sources"><h2>Sources</h2><ol>${g.sources.map((s,i)=>`<li id="source-${i+1}"><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ol></section>`;
 }
 
@@ -226,6 +229,8 @@ const featureMediaIds:Partial<Record<string,string>>={
  'world-shungura':'omo-79-stratigraphy',
  'world-indian-ocean-monsoon':'maury-monsoon-chart',
  'world-early-technology':'media-nyayanga',
+ 'world-farming-origins':'taj-babeldaob-machu-viracocha',
+ 'world-maize-four-corners':'hovenweep-canyon',
  'world-early-watercraft':'early-boat-hull-clues',
  'world-lucy':'lucy-skeleton-cast-paris',
  'world-rosetta-stone':'rosetta-stone-tablet',
@@ -234,7 +239,7 @@ const featureMediaIds:Partial<Record<string,string>>={
  'world-roman-cities':'pont-du-gard-aqueduct',
  'world-roman-transformations':'theodosian-walls-constantinople',
 };
-export async function buildWorldGuides(shell:(title:string,body:string,up?:string,css?:string)=>string){
+export async function buildWorldGuides(shell:(title:string,body:string,up?:string,css?:string)=>string, connectionTargets:GuideTarget[]=[]){
  const guides=await readWorldGuides();
  const writing=await copyWritingAssets();
  const media=await copyWorldGuideMedia();
@@ -252,7 +257,7 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
  for(const guide of guides){
   // At this scale the relief supplies the local detail. Use a simplified
   // outline so the global technology maps stay usable on slower connections.
-  const overviewMap=guide.id==='world-early-technology'||guide.id==='world-early-watercraft';
+  const overviewMap=['world-early-technology','world-early-watercraft','world-farming-origins','world-maize-four-corners'].includes(guide.id);
   const terrainId=guide.map.terrainId??guide.id;
   const map=terrain.maps.find(m=>m.id===terrainId),layout=worldMapLayout(guide);
   if(!map||map.bounds.some((v,i)=>Math.abs(v-layout.bounds[i])>1e-8))throw Error('Missing or stale world terrain '+guide.id);
@@ -304,7 +309,8 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
   const excludedMediaId=familyTreeHTML?'media-human-family':featuredImage?.id;
   const toolMakers=guide.id==='world-early-technology'?earlyToolMakersHTML(speciesMedia):'';
   const flatMedia=guide.id==='world-africa-middle-east-art-habitations'?worldGuideMediaHTML(guide.id,media.filter(image=>image.id==='nefud-jebel-misma-engravings')):galleryHTML?'':worldGuideMediaHTML(guide.id,media,excludedMediaId);
-  await writeFile(`sites/${guide.id}.html`,shell(guide.title,worldGuideHTML(guide,guides,overviewMap?overviewLand:land,map,connectionsHTML,overviewMap?undefined:rivers,writingHTML,toolMakers+flatMedia,galleryHTML,familyTreeHTML,feature),'../',worldGuideCSS+worldGuideOpeningCSS+worldGuideMediaCSS+(pairs.length?writingCollectionCSS:'')+(galleryHTML?rockArtGalleryCSS:'')+(familyTreeHTML?humanFamilyTreeCSS+humanFamilyOverviewCSS:'')));
+  const siteConnections=connectionTargets.length?guideConnectionsHTML(guide.id,connectionTargets,topics):'';
+  await writeFile(`sites/${guide.id}.html`,shell(guide.title,worldGuideHTML(guide,guides,overviewMap?overviewLand:land,map,connectionsHTML,overviewMap?undefined:rivers,writingHTML,toolMakers+flatMedia,galleryHTML,familyTreeHTML,feature,siteConnections),'../',worldGuideCSS+worldGuideOpeningCSS+worldGuideMediaCSS+(pairs.length?writingCollectionCSS:'')+(galleryHTML?rockArtGalleryCSS:'')+(familyTreeHTML?humanFamilyTreeCSS+humanFamilyOverviewCSS:'')));
  }
  await buildSpeciesPages(shell,world,guides,land,speciesMedia,worldGuideCSS);
  return guides;

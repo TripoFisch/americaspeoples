@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "guides": [
+    {
+      "id": "world-maize-four-corners",
+      "atlasIds": [
+        "americas"
+      ],
+      "category": "subjects",
+      "title": "Maize Across the Americas and into the Four Corners",
+      "description": "Follow maize from early Mexican microfossils to coastal Peru, Maya diets and the later fields, storage and water systems of ancestral Pueblo communities.",
+      "intro": "Corn took different paths through the Americas. A trace on a tool in Mexico, a cob on Peru’s coast and a change in someone’s diet in Belize all answer different questions. Farther north, maize became part of ancestral Pueblo life in landscapes where the timing and location of water could determine a harvest.",
+      "scope": "The Four Corners chapter covers selected evidence from early Southwest cultivation through regional Pueblo continuity by about 1700. Early traces, staple dependence, field systems and trade are distinguished throughout.",
+      "map": {
+        "bounds": [
+          -168,
+          -55,
+          172,
+          72
+        ],
+        "terrainId": "world-global-genetic-drift-divergence",
+        "heading": "Map of dated evidence and farming landscapes",
+        "scope": "Pins locate selected study areas on modern relief. Dates describe separate finds or landscapes. They do not trace exact paths of crop movement.",
+        "points": [
+          {
+            "id": "balsas",
+            "label": "Central Balsas, Mexico",
+            "coordinates": [
+              -99.4,
+              18.3
+            ],
+            "date": "About 6750 BCE",
+            "description": "Evidence on stone tools and in the dated shelter deposits at Xihuatoxtla.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.0812525106"
+            ]
+          },
+          {
+            "id": "peru",
+            "label": "Paredones and Huaca Prieta, Peru",
+            "coordinates": [
+              -79.31,
+              -7.93
+            ],
+            "date": "Earliest specimens about 4750 BCE",
+            "description": "Directly dated cobs and other plant remains. The site sequence covers multiple harvests over time.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.1120270109"
+            ]
+          },
+          {
+            "id": "belize",
+            "label": "Maya Mountains, Belize",
+            "coordinates": [
+              -89,
+              17
+            ],
+            "date": "About 2750–2050 BCE",
+            "description": "Increasing maize contribution in sampled human diets. The pin represents the wider region, without exposing shelter locations.",
+            "sources": [
+              "https://doi.org/10.1126/sciadv.aba3245"
+            ]
+          },
+          {
+            "id": "southwest",
+            "label": "Southern Arizona, Southwest cultivation",
+            "coordinates": [
+              -110.9,
+              32.3
+            ],
+            "date": "By about 2100 BCE",
+            "description": "Regional evidence of early maize cultivation. No exact route or arrival year is implied.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.0906075106"
+            ]
+          },
+          {
+            "id": "northeast",
+            "label": "Northeastern North America",
+            "coordinates": [
+              -76.5,
+              43
+            ],
+            "date": "About 290 BCE",
+            "description": "Dated cooking residues document use. Maize-heavy diets at later settlements require their own evidence.",
+            "sources": [
+              "https://doi.org/10.1016/j.quascirev.2024.109049",
+              "https://doi.org/10.1073/pnas.0604335103"
+            ]
+          },
+          {
+            "id": "gilavalley",
+            "label": "Salt and Gila river valleys, Arizona",
+            "coordinates": [
+              -111.9,
+              33.4
+            ],
+            "date": "First and early second millennia CE",
+            "description": "Canal systems supplied fields near ancestral Sonoran Desert communities. The regional pin shows a comparison, separate from the Four Corners.",
+            "sources": [
+              "https://www.nps.gov/cagr/learn/historyculture/index.htm"
+            ]
+          },
+          {
+            "id": "chaco",
+            "label": "Chaco Canyon, New Mexico",
+            "coordinates": [
+              -107.96,
+              36.06
+            ],
+            "date": "Great-house era, about 850–1150 CE",
+            "description": "Macrobotanical remains and hydrological studies illuminate farming and supply. Much earlier reported pollen is a separate and indirect line of evidence.",
+            "sources": [
+              "https://doi.org/10.1371/journal.pone.0258369",
+              "https://doi.org/10.1073/pnas.022200099"
+            ]
+          },
+          {
+            "id": "mesaverde",
+            "label": "Mesa Verde, Colorado",
+            "coordinates": [
+              -108.46,
+              37.23
+            ],
+            "date": "First millennium to late thirteenth century CE",
+            "description": "Mesa-top settlements, fields and water features put cliff dwellings in a larger farming landscape.",
+            "sources": [
+              "https://www.nps.gov/meve/learn/historyculture/mt_cedar_tree_tower.htm",
+              "https://www.nps.gov/places/farviewsites.htm",
+              "https://www.npshistory.com/publications/meve/brochures/mesa-top-loop-2022.pdf"
+            ]
+          },
+          {
+            "id": "hovenweep",
+            "label": "Hovenweep, Utah–Colorado border",
+            "coordinates": [
+              -109.08,
+              37.38
+            ],
+            "date": "Especially twelfth–thirteenth centuries CE",
+            "description": "Canyon-head settlements with springs and water-control features. Individual structures had different uses.",
+            "sources": [
+              "https://www.nps.gov/im/ncpn/bpd-hove.htm"
+            ]
+          },
+          {
+            "id": "sandcanyon",
+            "label": "Sand Canyon Pueblo, Colorado",
+            "coordinates": [
+              -108.75,
+              37.39
+            ],
+            "date": "Mid-to-late thirteenth century CE",
+            "description": "Excavations connect houses, storage, plants and village history.",
+            "sources": [
+              "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "period": "About 6750–2050 BCE",
+          "heading": "From a Mexican shelter to distinct food histories",
+          "paragraphs": [
+            {
+              "text": "Maize comes from teosinte. Selection over many generations changed traits such as how kernels were carried on the ear. At Xihuatoxtla in the Central Balsas, starch grains and phytoliths support early maize use around 6750 BCE. Charcoal and other dated materials establish the age of the layer; individual microfossils were not radiocarbon dated.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.0812525106"
+              ]
+            },
+            {
+              "text": "By about 4750 BCE, cobs and other remains show maize was present on the Peruvian coast. In the Maya Mountains much later, measurements of human bone record an increasing role for maize in the diet of sampled people. An early cob and a later dietary shift describe different milestones, so they can both be true at places far apart or close together.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.1120270109",
+                "https://doi.org/10.1126/sciadv.aba3245",
+                "https://doi.org/10.1073/pnas.0812645106"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "From about 2100 BCE",
+          "heading": "Maize moves north and has to work in new seasons",
+          "paragraphs": [
+            {
+              "text": "Southwestern communities cultivated maize by about 2100 BCE. Seed selection, a suitable frost-free season, and when rain arrived shaped which crops could ripen. Families could share seed through exchange, marriage and migration, and experiment locally with the varieties they received. An early dated assemblage cannot choose a single route or language for the spread.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.0906075106",
+                "https://doi.org/10.1038/ncomms6618"
+              ]
+            },
+            {
+              "text": "In eastern North America, Indigenous gardeners already grew local domesticated plants. The early cooking residues from northeastern North America document maize use by about 290 BCE, while widespread dependence on maize in later villages took its own course.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.0604335103",
+                "https://doi.org/10.1016/j.quascirev.2024.109049"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 850–1300 CE",
+          "heading": "Farming supported Four Corners communities",
+          "paragraphs": [
+            {
+              "text": "Ancestral Pueblo households planted maize, beans and squash, processed crops, and stored harvests for lean months. Maize helped sustain villages, gatherings and regional exchange. Families had to manage the risk of dry years and uneven precipitation. Different fields could use direct rainfall, run-on water, or a combination, depending on slope, soil and where summer storms fell.",
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0258369",
+                "https://doi.org/10.1038/ncomms6618",
+                "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
+                "https://www.npshistory.com/publications/meve/brochures/mesa-top-loop-2022.pdf"
+              ]
+            },
+            {
+              "text": "At Chaco, pollen has been reported from much earlier deposits. Later cobs, seeds, sediment and water features provide different and often clearer evidence. Strontium measurements on cobs have been compared with possible growing areas. They point to potential supply from beyond the canyon as well as grounds for caution when candidate soils overlap or the sample is small. The great-house supply cannot be reduced to one growing area.",
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0258369",
+                "https://doi.org/10.1073/pnas.022200099"
+              ]
+            },
+            {
+              "text": "At Mesa Verde, mesa-top farms and villages belong in the same picture as the cliff dwellings. At Hovenweep, springs and check dams help explain why people clustered at canyon heads. A check dam slowed runoff and could trap sediment and water. A storage room shows that food could be kept close to where families lived. The canal-irrigated fields of the Salt and Gila valleys give a separate comparison for a different landscape.",
+              "sources": [
+                "https://www.nps.gov/meve/learn/historyculture/mt_cedar_tree_tower.htm",
+                "https://www.nps.gov/places/farviewsites.htm",
+                "https://www.nps.gov/im/ncpn/bpd-hove.htm",
+                "https://www.nps.gov/cagr/learn/historyculture/index.htm"
+              ]
+            }
+          ],
+          "columns": [
+            "Place",
+            "What to look for",
+            "What the finding can tell us"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Chaco Canyon",
+                "Cobs, charred plant remains, sediments and local water features.",
+                "Which crops were present, where some may have grown, and how water and supply could have worked."
+              ],
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0258369",
+                "https://doi.org/10.1073/pnas.022200099"
+              ]
+            },
+            {
+              "cells": [
+                "Mesa Verde",
+                "Mesa-top fields and terraces alongside several settlement types.",
+                "Farming and dwelling locations could differ. The later alcove villages occupied an already worked landscape."
+              ],
+              "sources": [
+                "https://www.nps.gov/meve/learn/historyculture/mt_cedar_tree_tower.htm",
+                "https://www.nps.gov/places/farviewsites.htm",
+                "https://www.npshistory.com/publications/meve/brochures/mesa-top-loop-2022.pdf"
+              ]
+            },
+            {
+              "cells": [
+                "Hovenweep",
+                "Spring settings, check dams and canyon-head masonry.",
+                "How people valued small water sources and created farming opportunities around uneven runoff."
+              ],
+              "sources": [
+                "https://www.nps.gov/im/ncpn/bpd-hove.htm"
+              ]
+            },
+            {
+              "cells": [
+                "Sand Canyon",
+                "Excavated plant remains, storage and room histories.",
+                "A household and village scale to compare with a great-house center."
+              ],
+              "sources": [
+                "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 1275–1700 CE",
+          "heading": "Moving farms and continuing Pueblo life",
+          "paragraphs": [
+            {
+              "text": "The late thirteenth century brought major changes in settlement on the northern Colorado Plateau. Tree-ring models suggest changing conditions for rain-fed maize in different parts of the region. They measure potential growing conditions. Decisions to stay or leave also involved social relationships, conflict, access to resources and knowledge of other places.",
+              "sources": [
+                "https://doi.org/10.1038/ncomms6618",
+                "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions",
+                "https://www.cambridge.org/core/journals/american-antiquity/article/landscapes-religion-and-social-change-in-pueblo-history/464F15A9CF67B1100F28D35723A62CE0"
+              ]
+            },
+            {
+              "text": "People moved among regions including the Rio Grande, and ancestral Pueblo farming continued in descendant communities. Picuris Pueblo’s collaboration on oral history and genomics gives one case of continuity grounded in a living community’s account. The Four Corners records a change in where and how people farmed, with Indigenous seed and farming knowledge carried forward.",
+              "sources": [
+                "https://www.nature.com/articles/s41586-025-08791-9",
+                "https://www.cambridge.org/core/journals/american-antiquity/article/landscapes-religion-and-social-change-in-pueblo-history/464F15A9CF67B1100F28D35723A62CE0"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Starch grain and phytolith evidence for early ninth millennium B.P. maize from the Central Balsas River Valley, Mexico",
+          "url": "https://doi.org/10.1073/pnas.0812525106"
+        },
+        {
+          "title": "Preceramic maize from Paredones and Huaca Prieta, Peru",
+          "url": "https://doi.org/10.1073/pnas.1120270109"
+        },
+        {
+          "title": "Early isotopic evidence for maize as a staple grain in the Americas",
+          "url": "https://doi.org/10.1126/sciadv.aba3245"
+        },
+        {
+          "title": "The diffusion of maize to the southwestern United States and its impact",
+          "url": "https://doi.org/10.1073/pnas.0906075106"
+        },
+        {
+          "title": "A rapid dispersal of maize from the Great Plains to northeastern North America",
+          "url": "https://doi.org/10.1016/j.quascirev.2024.109049"
+        },
+        {
+          "title": "Smith, eastern North America as an independent center of plant domestication",
+          "url": "https://doi.org/10.1073/pnas.0604335103"
+        },
+        {
+          "title": "Daniel H. Sandweiss et al. — Environmental change and economic development in coastal Peru between 5,800 and 3,600 years ago",
+          "url": "https://doi.org/10.1073/pnas.0812645106"
+        },
+        {
+          "title": "Lentz and colleagues, plant evidence and landscape use at Chaco Canyon",
+          "url": "https://doi.org/10.1371/journal.pone.0258369"
+        },
+        {
+          "title": "Benson and colleagues, strontium evidence and proposed maize sources for Chaco",
+          "url": "https://doi.org/10.1073/pnas.022200099"
+        },
+        {
+          "title": "Bocinsky and Kohler, 2,000 years of modeled potential for rain-fed maize in the US Southwest",
+          "url": "https://doi.org/10.1038/ncomms6618"
+        },
+        {
+          "title": "NPS — Cedar Tree Tower",
+          "url": "https://www.nps.gov/meve/learn/historyculture/mt_cedar_tree_tower.htm"
+        },
+        {
+          "title": "NPS — Far View Community Sites",
+          "url": "https://www.nps.gov/places/farviewsites.htm"
+        },
+        {
+          "title": "Mesa Top Loop (2022)",
+          "url": "https://www.npshistory.com/publications/meve/brochures/mesa-top-loop-2022.pdf"
+        },
+        {
+          "title": "NPS — Biophysical Description of Hovenweep National Monument",
+          "url": "https://www.nps.gov/im/ncpn/bpd-hove.htm"
+        },
+        {
+          "title": "Crow Canyon: Sand Canyon Pueblo, Chapter 9",
+          "url": "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions"
+        },
+        {
+          "title": "Picuris Pueblo and collaborators — Picuris Pueblo oral history and genomics reveal continuity in US Southwest",
+          "url": "https://www.nature.com/articles/s41586-025-08791-9"
+        },
+        {
+          "title": "Weiner and Ortman (2025): Landscapes, religion and social change",
+          "url": "https://www.cambridge.org/core/journals/american-antiquity/article/landscapes-religion-and-social-change-in-pueblo-history/464F15A9CF67B1100F28D35723A62CE0"
+        },
+        {
+          "title": "National Park Service, ancestral Sonoran Desert farming and canal landscapes",
+          "url": "https://www.nps.gov/cagr/learn/historyculture/index.htm"
+        }
+      ],
+      "relatedGuideIds": [
+        "world-farming-origins",
+        "world-early-technology",
+        "world-mediterranean-trade"
+      ]
+    }
+  ]
+}

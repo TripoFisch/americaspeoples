@@ -14,6 +14,7 @@ import { guideConnectionsHTML, guideConnectionsCSS } from './guide-connections';
 import { topics } from '../src/topic-dives';
 import { villagePlansHTML, villagePlanCSS, type VillagePlan } from './village-plan-build';
 import {buildWorldGuides} from './world-guide-build';
+import type {WorldGuideIndex} from '../src/world-guide-model';
 import { copySite3DModels, site3DCSS, site3DHTML, validateSite3DManifest, type Site3DManifest } from './site-3d-build';
 import { guideSectionNavigation, siteGuideLayoutCSS } from './site-guide-layout';
 import { siteMapOpening, siteMapOpeningCSS } from './site-map-opening';
@@ -96,6 +97,8 @@ export async function buildSiteGuides():Promise<void> {
   const enrichment = JSON.parse(await readFile('data/guide-enrichment.json','utf8')) as Enrichment;
   const media = JSON.parse(await readFile('data/guide-media/manifest.json','utf8')) as GuideMedia;
   const {guides} = JSON.parse(await readFile('data/site-guides.json','utf8')) as {guides:Guide[]};
+  const {guides:worldIndex} = JSON.parse(await readFile('data/world-guide-index.json','utf8')) as {guides:WorldGuideIndex[]};
+  const connectionTargets = [...guides, ...worldIndex.map(({relatedGuideIds: _regionalLinks, ...target})=>target)];
   const {pages} = JSON.parse(await readFile('data/site-guide-content.json','utf8')) as {pages:Content[]};
   const {reviews} = JSON.parse(await readFile('data/site-research-reviews.json','utf8')) as {reviews:ResearchStatus[]};
   const {records} = JSON.parse(await readFile('dist/dataset.json','utf8')) as {records:EvidenceRecord[]};
@@ -177,7 +180,7 @@ export async function buildSiteGuides():Promise<void> {
       const mapQuality=`<p class="map-quality">${esc(map.scopeNote??'Mapped study area; wider exchange connections remain in the shared atlas.')}${asset.sampleSpacingMeters?' Terrain sampling ~'+asset.sampleSpacingMeters+' m at centre.':''}</p>`;
       overviews.push({id:map.id,title:map.title,html:mapHTML+mapQuality});
     }
-    const related = guideConnectionsHTML(guide.id,guides,topics)+(['maya-centers','maya-culture','monte-alban','inca-civilization'].includes(guide.id)?'<section><h2>Read original Indigenous American texts</h2><p><a href="world-everyday-writing.html?region=americas#everyday-texts">Explore original writing beside English translations</a>: vessel labels, deliveries, property and irrigation, with pre-contact and colonial witnesses dated separately.</p></section>':'');
+    const related = guideConnectionsHTML(guide.id,connectionTargets,topics)+(['maya-centers','maya-culture','monte-alban','inca-civilization'].includes(guide.id)?'<section><h2>Read original Indigenous American texts</h2><p><a href="world-everyday-writing.html?region=americas#everyday-texts">Explore original writing beside English translations</a>: vessel labels, deliveries, property and irrigation, with pre-contact and colonial witnesses dated separately.</p></section>':'');
     const parent=guides.find(g=>g.id===guide.parentGuideId);
     const children=guides.filter(g=>g.parentGuideId===guide.id);
     const regionalNav=`${parent?`<p>Part of <a href="${esc(parent.id)}.html">${esc(parent.title)}</a>${parent.storyId?` · <a href="../#story/${esc(parent.storyId)}">Watch the regional movie ↗</a>`:''}</p>`:''}${children.length?`<section class="notice"><h2>Look closer at the places</h2><p>Explore each local history within this connected region.</p><ul>${children.map(g=>`<li><a href="${esc(g.id)}.html">${esc(g.title)}</a>${g.storyId?` · <a href="../#story/${esc(g.storyId)}">Contextual movie ↗</a>`:''}</li>`).join('')}</ul></section>`:''}`;
@@ -252,7 +255,7 @@ export async function buildSiteGuides():Promise<void> {
       <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', (villagePlans?villagePlanCSS:'')+(opening||houseOpening?siteMapOpeningCSS:'')+(chronologyOpening?siteChronologyOpeningCSS:'')+(incaRoads?incaRoadOpeningCSS:'')));
   }
   await buildSourceAttributions((title,body)=>shell(title,body,undefined,undefined,'#library'));
-  const world=await buildWorldGuides(shell);
+  const world=await buildWorldGuides(shell,connectionTargets);
   await writeFile('sites/guide-reuse.html',shell('Guide writing and image reuse',researchMarkdown(await readFile('docs/guide-reuse.md','utf8')),undefined,undefined,'#library'));
   await writeFile('sites/index.html',shell('Place and culture guides',`<h1>Place and culture guides</h1><p><a href="../#dives">Browse all deep dives: Subjects, Places, Languages and Cultures</a></p><h2>Across the human atlases</h2><ul>${world.map(g=>`<li><a href="${g.id}.html">${esc(g.title)}</a></li>`).join('')}</ul>${['site','route','culture'].map(kind=>`<h2>${kind==='site'?'Places and complexes':kind==='route'?'Sea routes and maritime histories':'Cultures and civilizations'}</h2><ul>${guides.filter(g=>(g.kind??'site')===kind).map(g=>`<li><a href="${esc(g.id)}.html">${esc(g.title)}</a> — ${esc(g.region)}</li>`).join('')}</ul>`).join('')}`));
 }

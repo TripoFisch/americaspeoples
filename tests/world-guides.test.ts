@@ -152,3 +152,20 @@ test('early technology and watercraft are reciprocal guides with a dated evidenc
   assert.match(html,/aria-label="Jump to a period"/);
  }
 });
+
+test('farming guide compares early regions, selected food traits and varied field systems',async()=>{
+ const guides=await readWorldGuides();
+ const farming=guides.find(g=>g.id==='world-farming-origins');
+ const maize=guides.find(g=>g.id==='world-maize-four-corners');
+ assert.ok(farming&&maize);
+ assert.ok(farming.relatedGuideIds?.includes(maize.id));
+ assert.ok(maize.relatedGuideIds?.includes(farming.id));
+ const crops=farming.sections.find(s=>s.heading==='How people changed the foods they grew');
+ assert.ok(crops?.rows);
+ const names=new Set(crops.rows.map(r=>r.cells[0]));
+ for(const crop of ['Asian rice','African rice','African pearl millet','Sorghum','Maize','Cassava','Bananas'])assert.ok(names.has(crop),crop);
+ const html=worldGuideHTML(farming,guides,{type:'FeatureCollection',features:[]});
+ assert.match(html,/Compare regions in the same broad window/);
+ assert.match(html,/href="world-maize-four-corners.html"/);
+ assert.ok(maize.map.points.some(point=>point.id==='chaco'));
+});

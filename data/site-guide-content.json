@@ -15,6 +15,13 @@
                 "https://www.nps.gov/chcu/learn/historyculture/chacoan-roads.htm",
                 "https://doi.org/10.1017/aap.2017.25"
               ]
+            },
+            {
+              "text": "Maize provided food that could be stored and carried between households and communities. Researchers compare plant remains, water-control evidence and the chemical signatures of maize cobs to test how local fields and supply from farther away contributed to life at Chaco. Road alignments by themselves cannot identify what travelled on them.",
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0258369",
+                "https://doi.org/10.1073/pnas.022200099"
+              ]
             }
           ],
           "rows": []
@@ -93,6 +100,14 @@
         {
           "title": "National Park Service — Aztec Ruins history and culture",
           "url": "https://www.nps.gov/azru/learn/historyculture/index.htm"
+        },
+        {
+          "title": "Lentz and colleagues, plant evidence and landscape use at Chaco Canyon",
+          "url": "https://doi.org/10.1371/journal.pone.0258369"
+        },
+        {
+          "title": "Benson and colleagues, strontium evidence and proposed maize sources for Chaco",
+          "url": "https://doi.org/10.1073/pnas.022200099"
         }
       ],
       "roadNetwork": {
@@ -340,6 +355,13 @@
               "sources": [
                 "https://www.chacoarchive.org/ChacoAdditionsSurvey/chapter_2",
                 "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/Archive/MainDomestic/NM_Features_20210825.txt"
+              ]
+            },
+            {
+              "text": "Maize helped support the households and gatherings of the canyon. Charred plant remains and cobs give direct evidence of food, and sediments and field features help researchers test how people managed water. Earlier reported maize pollen belongs to a separate line of evidence. Isotopes in a small set of cobs allow possible growing areas to be compared, including areas outside the canyon.",
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0258369",
+                "https://doi.org/10.1073/pnas.022200099"
               ]
             }
           ],
@@ -736,6 +758,14 @@
         {
           "url": "https://www.cambridge.org/core/journals/american-antiquity/article/landscapes-religion-and-social-change-in-pueblo-history/464F15A9CF67B1100F28D35723A62CE0",
           "title": "Weiner and Ortman (2025): Landscapes, Religion, and Social Change in Pueblo History"
+        },
+        {
+          "title": "Lentz and colleagues, plant evidence and landscape use at Chaco Canyon",
+          "url": "https://doi.org/10.1371/journal.pone.0258369"
+        },
+        {
+          "title": "Benson and colleagues, strontium evidence and proposed maize sources for Chaco",
+          "url": "https://doi.org/10.1073/pnas.022200099"
         }
       ],
       "roadNetwork": {
@@ -947,6 +977,12 @@
               "text": "NPS asks visitors to remain on defined trails, avoid touching or entering structures, and leave artifacts in place. Outlying units require additional travel and walking; rough roads can become impassable when wet. Route conditions and permitted access should be checked with the monument before visiting.",
               "sources": [
                 "https://www.nps.gov/hove/planyourvisit/cutthroat.htm"
+              ]
+            },
+            {
+              "text": "Check dams and low walls could slow runoff, catch sediment, and hold moisture in soils where crops could grow. These traces belong alongside the springs and storage structures when asking how canyon-head communities fed themselves. The surviving features cannot tell us precisely how much maize each household harvested.",
+              "sources": [
+                "https://www.nps.gov/im/ncpn/bpd-hove.htm"
               ]
             }
           ],
@@ -1340,6 +1376,14 @@
               "sources": [
                 "https://www.npshistory.com/publications/meve/brochures/mesa-top-loop-2022.pdf"
               ]
+            },
+            {
+              "text": "Mesa-top land provided places to plant maize, beans and squash. Farming terraces near Cedar Tree Tower and the long settlement record at Far View belong alongside cliff villages in the regional story. Rainfall and runoff varied across the mesas, giving nearby households different practical choices for making and tending fields.",
+              "sources": [
+                "https://www.nps.gov/meve/learn/historyculture/mt_cedar_tree_tower.htm",
+                "https://www.nps.gov/places/farviewsites.htm",
+                "https://doi.org/10.1038/ncomms6618"
+              ]
             }
           ],
           "rows": [
@@ -1611,6 +1655,10 @@
         {
           "url": "https://www.npshistory.com/publications/meve/brochures/balcony-house-2013.pdf",
           "title": "Balcony House (2013)"
+        },
+        {
+          "title": "Bocinsky and Kohler, 2,000 years of modeled potential for rain-fed maize in the US Southwest",
+          "url": "https://doi.org/10.1038/ncomms6618"
         }
       ]
     },
@@ -1676,6 +1724,12 @@
                 "https://crowcanyon.org/projects/castle-rock-pueblo/",
                 "https://www.blm.gov/sites/default/files/docs/2024-04/2019%20CANM%20Brochure_0.pdf",
                 "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_arch_block_summary"
+              ]
+            },
+            {
+              "text": "Sand Canyon’s excavations also preserve evidence for food and storage alongside rooms and kivas. Comparing those finds with field landscapes helps distinguish a household’s access to crops from the size of the village or the length of time its buildings stood.",
+              "sources": [
+                "https://crowcanyon.org/ResearchReports/SandCanyon/Text/scpw_summaryconclusions"
               ]
             }
           ],
@@ -7773,6 +7827,14 @@
                 "https://www.nps.gov/chcu/learn/historyculture/chacoan-roads.htm",
                 "https://doi.org/10.1017/aaq.2024.59"
               ]
+            },
+            {
+              "text": "Maize had reached parts of the Southwest by about 2100 BCE, long before the Chaco great houses. In later Pueblo landscapes, the length of the growing season, summer storms, and access to land and water created different opportunities for each household. Field features and plant remains put the buildings on this guide’s map back into the working landscape that helped sustain them.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.0906075106",
+                "https://doi.org/10.1038/ncomms6618",
+                "https://www.npshistory.com/publications/meve/brochures/mesa-top-loop-2022.pdf"
+              ]
             }
           ],
           "rows": []
@@ -7995,6 +8057,14 @@
         {
           "url": "https://utemountainutetribe.com/images/THPO%20information/UMTU%20CRMP.pdf#page=17",
           "title": "Ute Mountain Ute Tribe — Cultural Resource Management Plan"
+        },
+        {
+          "title": "The diffusion of maize to the southwestern United States and its impact",
+          "url": "https://doi.org/10.1073/pnas.0906075106"
+        },
+        {
+          "title": "Bocinsky and Kohler, 2,000 years of modeled potential for rain-fed maize in the US Southwest",
+          "url": "https://doi.org/10.1038/ncomms6618"
         }
       ]
     },

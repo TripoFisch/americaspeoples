@@ -283,6 +283,11 @@
         "kind": "guide",
         "id": "calakmul",
         "reason": "Meet another major Maya capital connected to Tikal through political rivalry and regional networks."
+      },
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
       }
     ],
     "castle-rock": [
@@ -441,6 +446,11 @@
         "kind": "guide",
         "id": "calakmul",
         "reason": "Explore a major court whose political relationships extended across the Maya lowlands."
+      },
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
       }
     ],
     "caral-supe": [
@@ -458,6 +468,16 @@
         "kind": "guide",
         "id": "poverty-point",
         "reason": "Compare early monumental earthworks in a different American region and subsistence setting."
+      },
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      },
+      {
+        "id": "world-farming-origins",
+        "kind": "guide",
+        "reason": "Compare farming evidence, crop domestication, and field engineering across regions."
       }
     ],
     "upano": [
@@ -497,6 +517,11 @@
         "kind": "guide",
         "id": "casarabe",
         "reason": "Compare drainage and stored water supporting farming in the Bolivian Amazon."
+      },
+      {
+        "id": "world-farming-origins",
+        "kind": "guide",
+        "reason": "Compare farming evidence, crop domestication, and field engineering across regions."
       }
     ],
     "tierradentro": [
@@ -592,6 +617,16 @@
         "kind": "guide",
         "id": "poverty-point",
         "reason": "Compare another major earthwork landscape whose builders used a different subsistence economy."
+      },
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      },
+      {
+        "id": "world-farming-origins",
+        "kind": "guide",
+        "reason": "Compare farming evidence, crop domestication, and field engineering across regions."
       }
     ],
     "poverty-point": [
@@ -626,6 +661,11 @@
         "kind": "guide",
         "id": "castle-rock",
         "reason": "Compare a smaller community built around a sandstone butte in the same regional landscape."
+      },
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
       }
     ],
     "aztec": [
@@ -643,6 +683,11 @@
         "kind": "guide",
         "id": "four-corners",
         "reason": "Place Aztec within regional settlement, migration and continuing Pueblo histories."
+      },
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
       }
     ],
     "hovenweep": [
@@ -660,6 +705,11 @@
         "kind": "guide",
         "id": "canyons-of-the-ancients",
         "reason": "Follow the broader landscape of fields, households and public pueblos surrounding Hovenweep."
+      },
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
       }
     ],
     "canada-shield": [
@@ -800,6 +850,159 @@
         "id": "solomons-vanuatu",
         "kind": "guide",
         "reason": "Follow earlier Lapita settlements and neighboring island histories alongside later village and exchange evidence."
+      }
+    ],
+    "chaco": [
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      }
+    ],
+    "chaco-culture": [
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      }
+    ],
+    "four-corners": [
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      }
+    ],
+    "mesa-verde": [
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      }
+    ],
+    "hovenweep-castle": [
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      }
+    ],
+    "salmon": [
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      }
+    ],
+    "pueblo-bonito": [
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      }
+    ],
+    "monte-alban": [
+      {
+        "id": "world-maize-four-corners",
+        "kind": "guide",
+        "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      }
+    ],
+    "machu-picchu": [
+      {
+        "id": "world-farming-origins",
+        "kind": "guide",
+        "reason": "Compare farming evidence, crop domestication, and field engineering across regions."
+      }
+    ],
+    "inca-civilization": [
+      {
+        "id": "world-farming-origins",
+        "kind": "guide",
+        "reason": "Compare farming evidence, crop domestication, and field engineering across regions."
+      }
+    ],
+    "tiwanaku": [
+      {
+        "id": "world-farming-origins",
+        "kind": "guide",
+        "reason": "Compare farming evidence, crop domestication, and field engineering across regions."
+      }
+    ],
+    "chan-chan": [
+      {
+        "id": "world-farming-origins",
+        "kind": "guide",
+        "reason": "Compare farming evidence, crop domestication, and field engineering across regions."
+      }
+    ],
+    "world-maize-four-corners": [
+      {
+        "id": "four-corners",
+        "kind": "guide",
+        "reason": "Follow ancestral Pueblo settlement and continuity across the region."
+      },
+      {
+        "id": "chaco",
+        "kind": "guide",
+        "reason": "Read the canyon’s great houses, nearby households and exchange connections."
+      },
+      {
+        "id": "mesa-verde",
+        "kind": "guide",
+        "reason": "Compare mesa-top farms, village sites and cliff dwellings."
+      },
+      {
+        "id": "hovenweep",
+        "kind": "guide",
+        "reason": "Look for springs and check dams around the canyon heads."
+      },
+      {
+        "id": "canyons-of-the-ancients",
+        "kind": "guide",
+        "reason": "Compare the village record at Sand Canyon, Lowry and other sites."
+      },
+      {
+        "id": "maya-culture",
+        "kind": "guide",
+        "reason": "Continue into Maya history and living traditions."
+      },
+      {
+        "id": "caral-supe",
+        "kind": "guide",
+        "reason": "Compare early coastal Peruvian farming, fishing and exchange."
+      },
+      {
+        "id": "cahokia",
+        "kind": "guide",
+        "reason": "Compare another North American settlement history in the Mississippi valley."
+      },
+      {
+        "id": "maize",
+        "kind": "topic",
+        "reason": "Play the dated evidence for maize, from the Central Balsas to Pueblo farming."
+      }
+    ],
+    "world-farming-origins": [
+      {
+        "id": "machu-picchu",
+        "kind": "guide",
+        "reason": "Compare Inca terraces, separate drainage and the spring supply on the ridge."
+      },
+      {
+        "id": "tiwanaku",
+        "kind": "guide",
+        "reason": "Read the settlement and chronology around Lake Titicaca."
+      },
+      {
+        "id": "caral-supe",
+        "kind": "guide",
+        "reason": "Compare cultivation and fishing in an early coastal Andean food economy."
+      },
+      {
+        "id": "kuk",
+        "kind": "guide",
+        "reason": "Read the highland wetland cultivation and drainage sequence."
       }
     ]
   }

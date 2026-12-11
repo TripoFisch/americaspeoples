@@ -18,6 +18,21 @@
       ]
     },
     {
+      "id": "world-maize-four-corners",
+      "atlasIds": [
+        "americas"
+      ],
+      "category": "subjects",
+      "title": "Maize Across the Americas and into the Four Corners",
+      "description": "Follow maize from early Mexican microfossils to coastal Peru, Maya diets and the later fields, storage and water systems of ancestral Pueblo communities.",
+      "href": "sites/world-maize-four-corners.html",
+      "relatedGuideIds": [
+        "world-farming-origins",
+        "world-early-technology",
+        "world-mediterranean-trade"
+      ]
+    },
+    {
       "id": "world-origin-stories-americas",
       "atlasIds": [
         "americas"
@@ -109,6 +124,7 @@
       "description": "Where researchers found million-year-old stone tools, small-bodied hominin fossils, early rock art, marine food and evidence for crossings toward Sahul.",
       "href": "sites/world-sahul-wallacea-hominins.html",
       "relatedGuideIds": [
+        "world-farming-origins",
         "world-early-watercraft",
         "world-pleistocene-australia",
         "world-new-guinea-highlands-exchange",
@@ -834,6 +850,28 @@
       ]
     },
     {
+      "id": "world-farming-origins",
+      "atlasIds": [
+        "asia-pacific",
+        "africa",
+        "europe",
+        "pacific",
+        "americas"
+      ],
+      "category": "subjects",
+      "title": "How Farming Began Around the World",
+      "description": "Compare the earliest signs of cultivation, regional domestication histories, shared crops, water control and terraces through about 1700 CE.",
+      "href": "sites/world-farming-origins.html",
+      "relatedGuideIds": [
+        "world-maize-four-corners",
+        "world-early-technology",
+        "world-early-watercraft",
+        "world-sahul-wallacea-hominins",
+        "world-mesopotamian-writing",
+        "world-babylonia"
+      ]
+    },
+    {
       "id": "world-global-genetic-drift-divergence",
       "atlasIds": [
         "americas",
@@ -1254,6 +1292,7 @@
       "description": "Read the marks on flakes, bones and worked wood. Follow early toolmakers, fire, composite tools, grinding, copper, bronze and iron at different times across the world.",
       "href": "sites/world-early-technology.html",
       "relatedGuideIds": [
+        "world-farming-origins",
         "world-early-watercraft",
         "world-human-family",
         "world-earliest-activity",
@@ -1281,6 +1320,7 @@
       "description": "Compare crossings inferred from island occupation with waterlogged dugouts, fitted planks and cargoes from the earliest surviving boats.",
       "href": "sites/world-early-watercraft.html",
       "relatedGuideIds": [
+        "world-farming-origins",
         "world-early-technology",
         "world-human-family",
         "world-sahul-wallacea-hominins",
@@ -2371,6 +2411,7 @@
       "description": "Read Babylonian law, compare archives kept on clay, and see how Babylon’s buildings and scholarship changed across dynasties.",
       "href": "sites/world-babylonia.html",
       "relatedGuideIds": [
+        "world-farming-origins",
         "world-uruk-babylon-nineveh",
         "world-mesopotamian-writing",
         "world-persepolis-pasargadae-iran",
@@ -2617,6 +2658,7 @@
       "description": "Follow cuneiform across the Tigris and Euphrates, from early accounts at Uruk to merchants’ letters, school exercises and the collections at Nineveh.",
       "href": "sites/world-mesopotamian-writing.html",
       "relatedGuideIds": [
+        "world-farming-origins",
         "world-uruk-babylon-nineveh",
         "world-everyday-writing",
         "world-egyptian-writing",

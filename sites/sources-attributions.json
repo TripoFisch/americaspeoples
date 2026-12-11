@@ -3809,6 +3809,10 @@
       "notes": [],
       "usedIn": [
         "Record: topic-maize-northeast",
+        "Guide: world-maize-four-corners",
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/topic-evidence-records.json",
         "data/world/americas-pacific-parity.json"
       ]
@@ -5009,6 +5013,21 @@
       "notes": [],
       "usedIn": [
         "data/hazard-events.json"
+      ]
+    },
+    {
+      "title": "Acabado, radiocarbon and Bayesian chronology of the Ifugao rice terraces",
+      "urls": [
+        "https://doi.org/10.1017/S0003598X00099335"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {
@@ -21833,6 +21852,23 @@
       ]
     },
     {
+      "title": "Benson and colleagues, strontium evidence and proposed maize sources for Chaco",
+      "urls": [
+        "https://doi.org/10.1073/pnas.022200099"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: chaco-culture",
+        "Guide: chaco",
+        "Guide: world-maize-four-corners",
+        "data/atlases/americas/maize-deep-dives.json"
+      ]
+    },
+    {
       "title": "Bentonville — 1865-03-19 — source",
       "urls": [
         "https://www.nps.gov/civilwar/search-battles-detail.htm?battleCode=nc020"
@@ -23882,6 +23918,23 @@
       ]
     },
     {
+      "title": "Bocinsky and Kohler, 2,000 years of modeled potential for rain-fed maize in the US Southwest",
+      "urls": [
+        "https://doi.org/10.1038/ncomms6618"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: mesa-verde",
+        "Guide: four-corners",
+        "Guide: world-maize-four-corners",
+        "data/atlases/americas/maize-deep-dives.json"
+      ]
+    },
+    {
       "title": "Bode et al. (2024) · New Archaeometallurgical Fingerprints of Copper and Slag from Early Iron Age Smelting Sites in Faynan and Timna (Metalla)",
       "urls": [
         "https://doi.org/10.46586/metalla.v27.2023.i2.167-219"
@@ -24947,6 +25000,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/world/holocene-africa-north-nile-sahara.json"
       ]
     },
@@ -31422,6 +31477,8 @@
       "usedIn": [
         "Record: site-mesa-cedar-tree-tower",
         "Guide: mesa-verde",
+        "Guide: world-maize-four-corners",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/local-places-expansion-records.json"
       ]
     },
@@ -39114,9 +39171,9 @@
         "TripoFisch Atlas illustration"
       ],
       "kind": "Reused photograph",
-      "license": "CC BY 4.0",
+      "license": "CC BY-NC-SA 4.0",
       "licenseUrls": [
-        "https://creativecommons.org/licenses/by/4.0/"
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/"
       ],
       "notes": [
         "The image file is reproduced unchanged under its own terms."
@@ -39136,9 +39193,9 @@
         "TripoFisch Atlas illustration"
       ],
       "kind": "Reused photograph",
-      "license": "CC BY 4.0",
+      "license": "CC BY-NC-SA 4.0",
       "licenseUrls": [
-        "https://creativecommons.org/licenses/by/4.0/"
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/"
       ],
       "notes": [
         "The image file is reproduced unchanged under its own terms."
@@ -40690,6 +40747,29 @@
       ]
     },
     {
+      "title": "Compare a teosinte ear with a maize ear",
+      "urls": [
+        "https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/maize-ear-comparison.png",
+        "https://raw.githubusercontent.com/TripoFisch/americaspeoples/main/data/world-guide-media/maize-ear-comparison.png"
+      ],
+      "creators": [
+        "TripoFisch Atlas illustration"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      ],
+      "notes": [
+        "The image file is reproduced unchanged under its own terms."
+      ],
+      "usedIn": [
+        "World guide image: maize-ear-comparison",
+        "Guide: world-farming-origins",
+        "Guide: world-maize-four-corners"
+      ]
+    },
+    {
       "title": "Comparison of human and faunal enamel isotopes reveals diverse paleodiet and exchange patterns at the highland Maya Site of Kaminaljuyu, Guatemala",
       "urls": [
         "https://doi.org/10.1007/s12520-021-01498-8"
@@ -41313,8 +41393,10 @@
       "notes": [],
       "usedIn": [
         "Guide: world-mohenjo-daro-harappa-indus",
+        "Guide: world-farming-origins",
         "Guide: world-india-empires-cities-networks",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/atlases/asia-pacific/deep-dives.json",
         "data/world/arabia-india-history.json",
         "data/world/asia-systematic-expansion.json",
@@ -49534,6 +49616,8 @@
       "notes": [],
       "usedIn": [
         "Record: r11v-teotonio-sequence",
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/research-proposals.json",
         "data/round11-reviewed.json",
         "data/round11-synthesis.json",
@@ -53059,6 +53143,8 @@
       "notes": [],
       "usedIn": [
         "Record: topic-maize-belize",
+        "Guide: world-maize-four-corners",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/topic-evidence-records.json",
         "data/world/americas-pacific-parity.json"
       ]
@@ -54062,6 +54148,10 @@
       "usedIn": [
         "Record: fc-chaco-woodland-causation",
         "Record: fc-chaco-early-maize-pollen",
+        "Guide: chaco-culture",
+        "Guide: chaco",
+        "Guide: world-maize-four-corners",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/intake-fourcorners-reviewed.json",
         "data/literature-intake-2026-10-28.json",
         "data/research-proposals.json"
@@ -57091,6 +57181,10 @@
       "usedIn": [
         "Record: early-caral-late-change",
         "Guide: caral-supe",
+        "Guide: world-maize-four-corners",
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/early-continuity-expansion-records.json",
         "data/world/americas-pacific-parity.json"
       ]
@@ -59899,6 +59993,21 @@
       "notes": [],
       "usedIn": [
         "data/world/ancient-shipwrecks-world.json"
+      ]
+    },
+    {
+      "title": "FAO, the chinampa agricultural system at Xochimilco",
+      "urls": [
+        "https://www.fao.org/giahs/giahs-around-the-world/mexico-chinampa-agriculture/en"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {
@@ -64829,7 +64938,24 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/world/holocene-africa-west-central.json"
+      ]
+    },
+    {
+      "title": "Fuller, archaeobotanical evidence for different domestication rates and traits",
+      "urls": [
+        "https://doi.org/10.1093/aob/mcl260"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {
@@ -83380,6 +83506,21 @@
       ]
     },
     {
+      "title": "Hofmanová and colleagues, early farming migrations from the Aegean into Europe",
+      "urls": [
+        "https://doi.org/10.1073/pnas.1523951113"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
+      ]
+    },
+    {
       "title": "Hogup Mountains — public range geometry",
       "urls": [
         "https://www.openstreetmap.org/way/1277913119"
@@ -84682,10 +84823,13 @@
       "notes": [
         "The individual Commons file page explicitly licenses this photograph under CC BY 2.0 and identifies dwhartwig as its creator. The image-specific license and attribution were checked on 2026-11-17.",
         "Wikimedia-generated preview; no local cropping, retouching or recompression.",
-        "The atlas’s noncommercial terms do not apply to this image. Used in: hovenweep"
+        "The atlas’s noncommercial terms do not apply to this image. Used in: hovenweep",
+        "The image file is reproduced unchanged under its own terms."
       ],
       "usedIn": [
-        "Photograph: hovenweep-canyon.jpg"
+        "Photograph: hovenweep-canyon.jpg",
+        "World guide image: hovenweep-canyon",
+        "Guide: world-maize-four-corners"
       ]
     },
     {
@@ -449043,7 +449187,8 @@
       ],
       "usedIn": [
         "World guide image: taj-babeldaob-machu-viracocha",
-        "Guide: world-origin-stories-south-america"
+        "Guide: world-origin-stories-south-america",
+        "Guide: world-farming-origins"
       ]
     },
     {
@@ -453177,6 +453322,21 @@
       ]
     },
     {
+      "title": "Jarvis and colleagues, quinoa’s genome and the genetics of seed bitterness",
+      "urls": [
+        "https://doi.org/10.1038/nature21370"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
+      ]
+    },
+    {
       "title": "JAVA",
       "urls": [
         "https://www.ngdc.noaa.gov/hazel/view/hazards/tsunami/event-more-info/643"
@@ -454938,6 +455098,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/world/central-africa-early-archaeology.json"
       ]
     },
@@ -460283,6 +460445,8 @@
         "Record: fc-wiyo-cultural-transformation",
         "Guide: chaco",
         "Guide: four-corners",
+        "Guide: world-maize-four-corners",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/intake-fourcorners-reviewed.json",
         "data/literature-intake-2026-10-28.json",
         "data/research-proposals.json"
@@ -460726,6 +460890,21 @@
         "Guide: world-otzi",
         "Guide: world-cold-preserved-people",
         "data/atlases/europe/ice-mummies-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Larson and colleagues, different pathways of domestication",
+      "urls": [
+        "https://doi.org/10.1073/pnas.1323964111"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {
@@ -463091,7 +463270,7 @@
       ]
     },
     {
-      "title": "Li et al. (2024) · Identification of 10,000-year-old rice beer at Shangshan in the Lower Yangzi River valley of China (Proceedings of the National Academy of Sciences)",
+      "title": "Li and colleagues, rice processing and fermentation evidence at Shangshan",
       "urls": [
         "https://doi.org/10.1073/pnas.2412274121"
       ],
@@ -463101,6 +463280,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/world/holocene-asia-pacific.json"
       ]
     },
@@ -463159,6 +463340,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/world/sparse-world-zones-30.json"
       ]
     },
@@ -465757,6 +465940,21 @@
       "usedIn": [
         "data/physical-sources/paleoclimate-manifest.json",
         "src/physical-reference.ts"
+      ]
+    },
+    {
+      "title": "Lu and colleagues, early millet evidence at Cishan",
+      "urls": [
+        "https://doi.org/10.1073/pnas.0900158106"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {
@@ -472132,8 +472330,10 @@
         "Record: g20-mesa-sun-point-pueblo",
         "Guide: mesa-verde",
         "Guide: four-corners",
+        "Guide: world-maize-four-corners",
         "Guide narrative: mesa-verde",
         "Guide narrative: four-corners",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/six-guide-expansion-records.json",
         "data/world/americas-pacific-parity.json"
       ]
@@ -482413,6 +482613,21 @@
       ]
     },
     {
+      "title": "National Park Service, ancestral Sonoran Desert farming and canal landscapes",
+      "urls": [
+        "https://www.nps.gov/cagr/learn/historyculture/index.htm"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-maize-four-corners",
+        "data/atlases/americas/maize-deep-dives.json"
+      ]
+    },
+    {
       "title": "National parks and monuments of the Four Corners area",
       "urls": [
         "https://www.nps.gov/cach/planyourvisit/maps.htm"
@@ -488540,7 +488755,9 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
-        "Guide: hovenweep"
+        "Guide: hovenweep",
+        "Guide: world-maize-four-corners",
+        "data/atlases/americas/maize-deep-dives.json"
       ]
     },
     {
@@ -488719,7 +488936,9 @@
       "notes": [],
       "usedIn": [
         "Guide: mesa-verde",
-        "Guide narrative: mesa-verde"
+        "Guide: world-maize-four-corners",
+        "Guide narrative: mesa-verde",
+        "data/atlases/americas/maize-deep-dives.json"
       ]
     },
     {
@@ -489636,6 +489855,21 @@
         "Guide: canada-atlantic",
         "Guide: canada",
         "data/canada-expansion-records.json"
+      ]
+    },
+    {
+      "title": "Nunn and Qian, the crops and other changes of the Columbian Exchange",
+      "urls": [
+        "https://doi.org/10.1257/jep.24.2.163"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {
@@ -491720,6 +491954,21 @@
       ]
     },
     {
+      "title": "Olsen and Schaal, the origin of cassava domestication",
+      "urls": [
+        "https://doi.org/10.1073/pnas.96.10.5586"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
+      ]
+    },
+    {
       "title": "Olustee — 1864-02-20 — source",
       "urls": [
         "https://www.nps.gov/civilwar/search-battles-detail.htm?battleCode=fl005"
@@ -493397,6 +493646,8 @@
         "Record: px-kuk-ditches",
         "Guide: kuk",
         "Guide: new-guinea-islands",
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/early-continuity-expansion-records.json",
         "data/pacific-expansion-records.json",
         "data/world/americas-pacific-parity.json",
@@ -498311,6 +498562,21 @@
       ]
     },
     {
+      "title": "Perrier and colleagues, multidisciplinary evidence for banana domestication",
+      "urls": [
+        "https://doi.org/10.1073/pnas.1102001108"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
+      ]
+    },
+    {
       "title": "Perryville — 1862-10-08 — source",
       "urls": [
         "https://www.nps.gov/civilwar/search-battles-detail.htm?battleCode=ky009"
@@ -500382,7 +500648,9 @@
         "Record: early-kuk-1933",
         "Guide: kuk",
         "Guide: new-guinea-islands",
+        "Guide: world-farming-origins",
         "Guide narrative: kuk",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/early-continuity-expansion-records.json",
         "data/world/americas-pacific-parity.json"
       ]
@@ -502863,7 +503131,9 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
-        "Guide: four-corners"
+        "Guide: four-corners",
+        "Guide: world-maize-four-corners",
+        "data/atlases/americas/maize-deep-dives.json"
       ]
     },
     {
@@ -506239,6 +506509,10 @@
       "notes": [],
       "usedIn": [
         "Record: topic-maize-peru",
+        "Guide: world-maize-four-corners",
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/topic-evidence-records.json",
         "data/world/americas-pacific-parity.json"
       ]
@@ -512124,6 +512398,8 @@
       "notes": [],
       "usedIn": [
         "Record: topic-sweet-tahiti",
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/pacific-topic-evidence-records.json",
         "data/world/americas-pacific-parity.json"
       ]
@@ -515046,6 +515322,21 @@
       "notes": [],
       "usedIn": [
         "Guide: chavin"
+      ]
+    },
+    {
+      "title": "Riehl and colleagues, the Chogha Golan plant sequence in the Zagros foothills",
+      "urls": [
+        "https://doi.org/10.1126/science.1236743"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {
@@ -522545,6 +522836,21 @@
       ]
     },
     {
+      "title": "Schmutz and colleagues, genomic evidence for two common bean domestication histories",
+      "urls": [
+        "https://doi.org/10.1038/ng.3008"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
+      ]
+    },
+    {
       "title": "Schouten and Le Maire at the Hoorn Islands",
       "urls": [
         "https://www.atlasofmutualheritage.nl/page/11100/schouten-and-le-maire-at-the-hoorn-islands"
@@ -528099,6 +528405,38 @@
       ]
     },
     {
+      "title": "Smith, dated early domesticated squash at Guilá Naquitz",
+      "urls": [
+        "https://doi.org/10.1126/science.276.5314.932"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Smith, eastern North America as an independent center of plant domestication",
+      "urls": [
+        "https://doi.org/10.1073/pnas.0604335103"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-maize-four-corners",
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
+        "data/atlases/americas/maize-deep-dives.json"
+      ]
+    },
+    {
       "title": "Smithfield Crossing — 1864-08-25 — source",
       "urls": [
         "https://www.nps.gov/civilwar/search-battles-detail.htm?battleCode=wv015"
@@ -528709,6 +529047,21 @@
       "usedIn": [
         "Guide: world-indian-ocean-monsoon",
         "data/atlases/africa/africa-indian-ocean-studies-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Snir and colleagues, wild cereals and proposed cultivation at Ohalo II",
+      "urls": [
+        "https://doi.org/10.1371/journal.pone.0131422"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {
@@ -529482,6 +529835,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/world/holocene-africa-east-south-madagascar.json"
       ]
     },
@@ -531254,6 +531609,21 @@
       ]
     },
     {
+      "title": "Spooner and colleagues, the domesticated potato and its wild relatives",
+      "urls": [
+        "https://doi.org/10.1073/pnas.0507400102"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
+      ]
+    },
+    {
       "title": "Spotsylvania Court House — 1864-05-08 — source",
       "urls": [
         "https://www.nps.gov/civilwar/search-battles-detail.htm?battleCode=va048"
@@ -532137,6 +532507,10 @@
       "notes": [],
       "usedIn": [
         "Record: topic-maize-balsas",
+        "Guide: world-maize-four-corners",
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/topic-evidence-records.json",
         "data/world/americas-pacific-parity.json"
       ]
@@ -538745,6 +539119,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/world/holocene-asia-pacific.json"
       ]
     },
@@ -539769,9 +540145,11 @@
         "Guide: four-corners",
         "Guide: sand-canyon",
         "Guide: cortez-area",
+        "Guide: world-maize-four-corners",
         "Guide narrative: canyons-of-the-ancients",
         "Guide narrative: sand-canyon",
         "Guide narrative: cortez-area",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/six-guide-expansion-records.json"
       ]
     },
@@ -541930,6 +542308,11 @@
       "notes": [],
       "usedIn": [
         "Record: topic-maize-southwest",
+        "Guide: four-corners",
+        "Guide: world-maize-four-corners",
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
+        "data/atlases/americas/maize-deep-dives.json",
         "data/topic-evidence-records.json",
         "data/world/americas-pacific-parity.json"
       ]
@@ -549842,6 +550225,8 @@
         "Record: r11v-santa-ana-cacao",
         "Record: wama-santa-ana-la-florida-cacao",
         "Guide: world-americas-trade-before-100ce",
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/atlases/americas/americas-trade-deep-dives.json",
         "data/research-proposals.json",
         "data/round11-reviewed.json",
@@ -557340,22 +557725,6 @@
       ]
     },
     {
-      "title": "UNESCO World Heritage Centre — Konso Cultural Landscape (1333)",
-      "urls": [
-        "https://whc.unesco.org/en/list/1333/",
-        "https://whc.unesco.org/en/list/1333"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "data/world/holocene-africa-east-south-madagascar.json",
-        "data/world/regional-thin-spots-coverage.json"
-      ]
-    },
-    {
       "title": "UNESCO World Heritage Centre — Koutammakou, the Land of the Batammariba (1140)",
       "urls": [
         "https://whc.unesco.org/en/list/1140/"
@@ -559087,20 +559456,6 @@
       ]
     },
     {
-      "title": "UNESCO World Heritage Centre · Rice Terraces of the Philippine Cordilleras (Ifugao)",
-      "urls": [
-        "https://whc.unesco.org/en/list/722/"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "data/world/sparse-world-zones.json"
-      ]
-    },
-    {
       "title": "UNESCO World Heritage Centre · Robben Island & Table Bay Complex (List 916)",
       "urls": [
         "https://whc.unesco.org/en/list/916",
@@ -559608,6 +559963,24 @@
       ]
     },
     {
+      "title": "UNESCO, Konso Cultural Landscape",
+      "urls": [
+        "https://whc.unesco.org/en/list/1333/",
+        "https://whc.unesco.org/en/list/1333"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
+        "data/world/holocene-africa-east-south-madagascar.json",
+        "data/world/regional-thin-spots-coverage.json"
+      ]
+    },
+    {
       "title": "UNESCO, Lower Valley of the Omo",
       "urls": [
         "https://whc.unesco.org/en/list/17/"
@@ -559719,6 +560092,22 @@
         "Guide: world-andean-summit-children",
         "data/atlases/americas/summit-children-deep-dives.json",
         "data/guide-maps/manifest.json"
+      ]
+    },
+    {
+      "title": "UNESCO, Rice Terraces of the Philippine Cordilleras",
+      "urls": [
+        "https://whc.unesco.org/en/list/722/"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
+        "data/world/sparse-world-zones.json"
       ]
     },
     {
@@ -565221,6 +565610,21 @@
       ]
     },
     {
+      "title": "Wang and colleagues, the African rice genome and evidence for independent domestication",
+      "urls": [
+        "https://doi.org/10.1038/ng.3044"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
+      ]
+    },
+    {
       "title": "Wang et al. · Baishiya Karst Cave subsistence and Xiahe 2 rib (Nature, 2024)",
       "urls": [
         "https://doi.org/10.1038/s41586-024-07612-9"
@@ -567062,6 +567466,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/world/holocene-africa-east-south-madagascar.json"
       ]
     },
@@ -568434,6 +568840,21 @@
       "usedIn": [
         "Record: battle-cwsac-va056",
         "data/conflict-expansion-records.json"
+      ]
+    },
+    {
+      "title": "Winchell and colleagues, fourth-millennium BCE evidence for sorghum domestication in eastern Sudan",
+      "urls": [
+        "https://doi.org/10.1086/693898"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {
@@ -570501,7 +570922,9 @@
       "notes": [],
       "usedIn": [
         "Guide: machu-picchu",
-        "Guide narrative: machu-picchu"
+        "Guide: world-farming-origins",
+        "Guide narrative: machu-picchu",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {
@@ -573028,7 +573451,7 @@
       ]
     },
     {
-      "title": "Zong and colleagues, the dated Kuahuqiao wetland settlement",
+      "title": "Zong and colleagues, wetland management and rice at Kuahuqiao",
       "urls": [
         "https://doi.org/10.1038/nature06135"
       ],
@@ -573038,7 +573461,9 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-farming-origins",
         "Guide: world-early-watercraft",
+        "data/atlases/africa/farming-deep-dives.json",
         "data/atlases/africa/technology-deep-dives.json"
       ]
     },
@@ -573069,6 +573494,21 @@
       "notes": [],
       "usedIn": [
         "data/hazard-events.json"
+      ]
+    },
+    {
+      "title": "Zuo and colleagues, early rice phytolith evidence from Shangshan",
+      "urls": [
+        "https://doi.org/10.1073/pnas.1704304114"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-farming-origins",
+        "data/atlases/africa/farming-deep-dives.json"
       ]
     },
     {

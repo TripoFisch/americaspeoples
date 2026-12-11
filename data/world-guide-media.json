@@ -864,7 +864,8 @@
     {
       "id": "taj-babeldaob-machu-viracocha",
       "guideIds": [
-        "world-origin-stories-south-america"
+        "world-origin-stories-south-america",
+        "world-farming-origins"
       ],
       "file": "lake-titicaca-island-sun.jpg",
       "width": 999,
@@ -4347,6 +4348,43 @@
       "credit": "TripoFisch Atlas illustration",
       "sourceUrl": "https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/early-boat-hull-clues.png",
       "imageUrl": "https://raw.githubusercontent.com/TripoFisch/americaspeoples/main/data/world-guide-media/early-boat-hull-clues.png",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "id": "hovenweep-canyon",
+      "file": "hovenweep-canyon.jpg",
+      "width": 960,
+      "height": 640,
+      "sha256": "a8c0318352fee0112b99fbe934dad6845e6dfed61d2956bf5003d5f743bb6db9",
+      "title": "Hovenweep tower in its canyon setting",
+      "alt": "A stone tower rises from a large boulder on the floor of a rocky canyon.",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "guideIds": [
+        "world-maize-four-corners"
+      ],
+      "caption": "A surviving Hovenweep tower and the boulder beneath it, photographed in 2021. The canyon setting shows how builders fitted masonry to irregular bedrock. The tower is one part of a canyon-head landscape where springs and runoff mattered to farming.",
+      "credit": "dwhartwig",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hovenweep_National_Monument_-_51199613114.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Hovenweep_National_Monument_-_51199613114.jpg"
+    },
+    {
+      "id": "maize-ear-comparison",
+      "guideIds": [
+        "world-farming-origins",
+        "world-maize-four-corners"
+      ],
+      "file": "maize-ear-comparison.png",
+      "width": 1120,
+      "height": 640,
+      "sha256": "18481e4bdbd124bf871cf380253f9705d2e28d5c3ac17a2797080601dfd20541",
+      "title": "Compare a teosinte ear with a maize ear",
+      "alt": "Schematic teosinte ear with two staggered rows of hard-cased segments and a wider maize ear with many kernels attached to one cob.",
+      "caption": "A teosinte ear sheds hard-cased segments as it ripens. People selected maize ears that held accessible kernels together on a cob, which made the grain easier to gather. The two ears are drawn at different scales.",
+      "credit": "TripoFisch Atlas illustration",
+      "sourceUrl": "https://github.com/TripoFisch/americaspeoples/blob/main/data/world-guide-media/maize-ear-comparison.png",
+      "imageUrl": "https://raw.githubusercontent.com/TripoFisch/americaspeoples/main/data/world-guide-media/maize-ear-comparison.png",
       "license": "CC BY-NC-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }

@@ -26,3 +26,14 @@ test('existing related guides retain useful descriptions and topic links lead ba
   assert.deepEqual(shared.guidesLinkedToTopic('fur',{coast:[{kind:'topic',id:'fur',reason:'Coastal labour and trade.'},{kind:'guide',id:'islands',reason:'Island link.'}]}),[['coast','Coastal labour and trade.']]);
   assert.equal(module.guideConnectionsHTML('islands',guides,[],{}),'');
 });
+
+test('farming connects the stand-alone guides, site reading and maize movie',async()=>{
+ const {relatedDivesHTML}=await import('../src/topic-context');
+ const {topics,topicOnlyIds}=await import('../src/topic-dives');
+ const movie=topics.find(topic=>topic.id==='maize');
+ const pueblo=movie?.scenes.find(scene=>scene.id==='maize-four-corners');
+ assert.equal(pueblo?.year,1100);
+ assert.ok(pueblo?.recordIds.includes('g20-chaco-bonito-residence'));
+ assert.equal(topicOnlyIds.has('g20-chaco-bonito-residence'),false);
+ assert.match(relatedDivesHTML('maize'),/href="sites\/world-maize-four-corners\.html"/);
+});

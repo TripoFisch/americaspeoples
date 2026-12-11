@@ -1,0 +1,950 @@
+{
+  "schemaVersion": 1,
+  "guides": [
+    {
+      "id": "world-farming-origins",
+      "atlasIds": [
+        "asia-pacific",
+        "africa",
+        "europe",
+        "pacific",
+        "americas"
+      ],
+      "category": "subjects",
+      "title": "How Farming Began Around the World",
+      "description": "Compare the earliest signs of cultivation, regional domestication histories, shared crops, water control and terraces through about 1700 CE.",
+      "intro": "A household grinding wild grain by a lake, a gardener tending roots in New Guinea, and a family planting the first maize in a new valley all leave different traces. Start with what survives, then compare what was happening in different regions around 10,000 BCE and in the millennia that followed.",
+      "scope": "Selected archaeological comparisons from before 10,000 BCE to about 1700 CE. Cultivation, inherited changes in crops, reliance on harvests, and field engineering are dated separately. Later history appears briefly where it helps explain earlier developments.",
+      "map": {
+        "bounds": [
+          -168,
+          -55,
+          172,
+          72
+        ],
+        "terrainId": "world-global-genetic-drift-divergence",
+        "heading": "Map of dated evidence and farming landscapes",
+        "scope": "Pins locate selected study areas on modern relief. Dates describe separate finds or landscapes. They do not trace exact paths of crop movement.",
+        "points": [
+          {
+            "id": "ohalo",
+            "label": "Ohalo II, Sea of Galilee",
+            "coordinates": [
+              35.57,
+              32.72
+            ],
+            "date": "About 21,000 BCE",
+            "description": "Wild grass seeds, grinding and disturbed-ground plants survive in a waterlogged camp. Small-scale cultivation is proposed and remains debated.",
+            "sources": [
+              "https://doi.org/10.1371/journal.pone.0131422"
+            ]
+          },
+          {
+            "id": "zagros",
+            "label": "Chogha Golan, Zagros foothills",
+            "coordinates": [
+              46.1,
+              33.42
+            ],
+            "date": "About 9800–7800 BCE",
+            "description": "Layers preserve changing use of wild plants and later evidence of domesticated wheat. The point identifies the broader site area.",
+            "sources": [
+              "https://doi.org/10.1126/science.1236743"
+            ]
+          },
+          {
+            "id": "cishan",
+            "label": "Cishan, northern China",
+            "coordinates": [
+              114.12,
+              36.58
+            ],
+            "date": "Early Holocene",
+            "description": "Stored plant remains and microscopic evidence are part of the debate over early millet growing.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.0900158106"
+            ]
+          },
+          {
+            "id": "shangshan",
+            "label": "Shangshan, lower Yangtze",
+            "coordinates": [
+              119.9,
+              29.45
+            ],
+            "date": "About 8000 BCE",
+            "description": "Pottery residues preserve evidence of rice processing. The gradual development of domesticated rice requires additional evidence.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.2412274121"
+            ]
+          },
+          {
+            "id": "kuk",
+            "label": "Kuk Swamp, Papua New Guinea",
+            "coordinates": [
+              144.33,
+              -5.78
+            ],
+            "date": "Early activity about 8000 BCE; later drainage systems",
+            "description": "Dated wetland features document separate phases of plant management and drainage.",
+            "sources": [
+              "https://doi.org/10.1126/science.1085255",
+              "https://doi.org/10.1080/03122417.2019.1609718"
+            ]
+          },
+          {
+            "id": "balsas",
+            "label": "Central Balsas, Mexico",
+            "coordinates": [
+              -99.4,
+              18.3
+            ],
+            "date": "About 6750 BCE",
+            "description": "Starch and phytoliths from a dated shelter layer are early evidence for maize.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.0812525106"
+            ]
+          },
+          {
+            "id": "amazon",
+            "label": "Llanos de Moxos, Bolivia",
+            "coordinates": [
+              -65.5,
+              -14.7
+            ],
+            "date": "Early to middle Holocene",
+            "description": "Plant microfossils from forest islands point to early use and cultivation. The pin locates a regional study area.",
+            "sources": [
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC6059402/"
+            ]
+          },
+          {
+            "id": "aegean",
+            "label": "Aegean and southeastern Europe",
+            "coordinates": [
+              23.8,
+              39.7
+            ],
+            "date": "Seventh to sixth millennia BCE",
+            "description": "Crop histories and ancient DNA support movement of early farming communities alongside later local interaction.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.1523951113"
+            ]
+          },
+          {
+            "id": "kuahuqiao",
+            "label": "Kuahuqiao, lower Yangtze",
+            "coordinates": [
+              120.23,
+              30.13
+            ],
+            "date": "About 6000 BCE",
+            "description": "Dated wetland sediments support active water and vegetation management where rice was grown.",
+            "sources": [
+              "https://doi.org/10.1038/nature06135"
+            ]
+          },
+          {
+            "id": "sahel",
+            "label": "Middle Tilemsi Valley, Mali",
+            "coordinates": [
+              -0.15,
+              17.45
+            ],
+            "date": "Third millennium BCE",
+            "description": "Impressions in pottery help distinguish wild from domesticated pearl millet across sites. Regional marker.",
+            "sources": [
+              "https://doi.org/10.1007/s10437-021-09428-8"
+            ]
+          },
+          {
+            "id": "eastern",
+            "label": "Eastern Woodlands, North America",
+            "coordinates": [
+              -85.0,
+              37.0
+            ],
+            "date": "Several millennia BCE",
+            "description": "Local domestication included seed crops and squash. Broad regional marker.",
+            "sources": [
+              "https://doi.org/10.1073/pnas.0604335103"
+            ]
+          },
+          {
+            "id": "machu",
+            "label": "Machu Picchu, Peru",
+            "coordinates": [
+              -72.545,
+              -13.164
+            ],
+            "date": "Fifteenth to sixteenth centuries CE",
+            "description": "Retaining walls, layered fill and drainage controlled soil and rain on the Inca ridge.",
+            "sources": [
+              "https://ascelibrary.org/doi/10.1061/%28ASCE%290733-9437%281999%29125%3A6%28360%29"
+            ]
+          },
+          {
+            "id": "ifugao",
+            "label": "Ifugao, Philippines",
+            "coordinates": [
+              121.06,
+              16.93
+            ],
+            "date": "Late precolonial and colonial phases; dates differ by locality",
+            "description": "Dated work in individual valleys challenges a single date for all terraces and for intensive wet-rice farming.",
+            "sources": [
+              "https://doi.org/10.1017/S0003598X00099335",
+              "https://whc.unesco.org/en/list/722/"
+            ]
+          },
+          {
+            "id": "konso",
+            "label": "Konso, Ethiopia",
+            "coordinates": [
+              37.44,
+              5.33
+            ],
+            "date": "Multiple generations; documented historic landscape",
+            "description": "Terracing and stone-walled settlements form a living landscape. Individual walls have different dates.",
+            "sources": [
+              "https://whc.unesco.org/en/list/1333/"
+            ]
+          },
+          {
+            "id": "bokoni",
+            "label": "Bokoni, South Africa",
+            "coordinates": [
+              30.65,
+              -25.47
+            ],
+            "date": "From about the sixteenth century CE",
+            "description": "Stone-lined fields, routes and homesteads were made over successive occupations.",
+            "sources": [
+              "https://doi.org/10.3213/2191-5784-10281"
+            ]
+          },
+          {
+            "id": "mehrgarh",
+            "label": "Mehrgarh, Balochistan",
+            "coordinates": [
+              67.62,
+              29.38
+            ],
+            "date": "From about the seventh millennium BCE in the published regional chronology",
+            "description": "Food-producing communities in the western piedmont of South Asia grew wheat and barley. The dates describe a settlement sequence, not the first arrival of each crop.",
+            "sources": [
+              "https://doi.org/10.1017/cbo9781139020633"
+            ]
+          },
+          {
+            "id": "sorghum",
+            "label": "Eastern Sudan, Kassala region",
+            "coordinates": [
+              36.4,
+              15.48
+            ],
+            "date": "Fourth millennium BCE",
+            "description": "Grain impressions in pottery include evidence for changing sorghum seed heads. Wild and domestication-related traits overlap.",
+            "sources": [
+              "https://doi.org/10.1086/693898"
+            ]
+          },
+          {
+            "id": "african-rice",
+            "label": "Inland Niger Delta, Mali",
+            "coordinates": [
+              -4.9,
+              14.25
+            ],
+            "date": "Later first millennium BCE and onward in regional sequences",
+            "description": "West African rice had its own domestication history. The broad marker locates a major cultivation region, not a first domestication site.",
+            "sources": [
+              "https://doi.org/10.1038/ng.3044"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "period": "Before and around 10,000 BCE",
+          "heading": "What counts as an early sign of farming?",
+          "paragraphs": [
+            {
+              "text": "At Ohalo II, people gathered and processed wild cereals more than 10,000 years before the first village farming systems of the region. Some plants found with the grain thrive in disturbed ground. They raise the possibility that people deliberately tended small plots. A grinding stone can show food preparation, and wild seeds can show what was collected. Evidence for an inherited domestication trait requires a separate test.",
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0131422",
+                "https://doi.org/10.1073/pnas.1323964111"
+              ]
+            },
+            {
+              "text": "At Chogha Golan, changing plant remains in successive layers show how collection and cultivation could blur before domesticated wheat becomes visible. Around 10,000 BCE many communities were still hunting, fishing and gathering, often with detailed knowledge of seasonal harvests. The first material evidence for cultivation in another region may date millennia later.",
+              "sources": [
+                "https://doi.org/10.1126/science.1236743",
+                "https://doi.org/10.1073/pnas.1323964111"
+              ]
+            }
+          ],
+          "columns": [
+            "Clue",
+            "What researchers can learn",
+            "What requires more evidence"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Wild seeds and residues",
+                "Which foods entered a hearth, pot or grinding surface.",
+                "Whether people planted those foods."
+              ],
+              "sources": [
+                "https://doi.org/10.1371/journal.pone.0131422",
+                "https://doi.org/10.1073/pnas.2412274121"
+              ]
+            },
+            {
+              "cells": [
+                "Seed heads, grains and plant impressions",
+                "Traits such as seed retention and size can change across a dated series.",
+                "How widespread the new crops were and how much they fed people."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.1236743",
+                "https://doi.org/10.1007/s10437-021-09428-8"
+              ]
+            },
+            {
+              "cells": [
+                "Ditches, mounds and old soils",
+                "Repeated work on a particular landscape.",
+                "Which crop was grown and whether the feature drained or supplied water."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.1085255",
+                "https://doi.org/10.1080/03122417.2019.1609718",
+                "https://doi.org/10.1038/nature06135"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Around 10,000–6000 BCE",
+          "heading": "Compare regions in the same broad window",
+          "paragraphs": [
+            {
+              "text": "The early Holocene is a useful comparison window. A date for plant processing cannot be treated as a date for fully domesticated crops. Wetlands preserve plant traces that usually vanish on uplands, and some crops rarely leave charred seeds. These differences affect what reaches the map.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.1323964111",
+                "https://doi.org/10.1371/journal.pone.0131422"
+              ]
+            }
+          ],
+          "columns": [
+            "Region",
+            "Dating window",
+            "What was happening"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Southwest Asia",
+                "About 9800–7800 BCE in the Chogha Golan sequence",
+                "People tended and harvested a changing mix of wild and cultivated plants. Later layers preserve domesticated wheat."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.1236743"
+              ]
+            },
+            {
+              "cells": [
+                "Northern China and the lower Yangtze",
+                "Early Holocene; rice processing at Shangshan about 8000 BCE",
+                "Millet became important in northern settings. Lower Yangtze communities used rice and later managed wetlands for growing it."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.0900158106",
+                "https://doi.org/10.1073/pnas.2412274121",
+                "https://doi.org/10.1038/nature06135"
+              ]
+            },
+            {
+              "cells": [
+                "New Guinea highlands",
+                "Early activity at Kuk about 8000 BCE; later cultivation and drainage",
+                "Features and plant traces document working a wetland over time. Early phases have competing interpretations."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.1085255",
+                "https://doi.org/10.1080/03122417.2019.1609718"
+              ]
+            },
+            {
+              "cells": [
+                "South Asia",
+                "From about the seventh millennium BCE in the Mehrgarh sequence",
+                "Wheat and barley were grown in the western piedmont. Crops with western Asian ancestry were taken up in a different setting alongside local husbandry."
+              ],
+              "sources": [
+                "https://doi.org/10.1017/cbo9781139020633",
+                "https://doi.org/10.1093/aob/mcl260"
+              ]
+            },
+            {
+              "cells": [
+                "Mesoamerica",
+                "About 6750 BCE in a dated Balsas shelter context",
+                "Microfossils on tools and in sediments document early maize. The wider community still relied on a range of foods."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.0812525106"
+              ]
+            },
+            {
+              "cells": [
+                "Southwestern Amazonia",
+                "Early to middle Holocene",
+                "Phytoliths from forest islands track early management and cultivation of plants, with crop identifications varying by context."
+              ],
+              "sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6059402/"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "About 7000–1000 BCE",
+          "heading": "How crops and farming knowledge traveled",
+          "paragraphs": [
+            {
+              "text": "Seed can travel with a family, as a gift, or through a succession of exchanges. In the Aegean and southeastern Europe, ancient DNA and archaeological evidence together support migration of early farming communities. Comparing those results with the spread of a particular crop is stronger than assuming that a dated grain alone proves population movement.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.1523951113",
+                "https://doi.org/10.1073/pnas.1323964111"
+              ]
+            },
+            {
+              "text": "Northern Asian millet cultivation expanded into some parts of the Russian Far East. In Africa, domesticated pearl millet can be traced from the Sahel into parts of Central Africa through dated impressions and seeds. Africa’s early pastoral communities also remind us that people could organize livelihoods around herds, fishing and wild grain before crop farming became widespread in a particular area.",
+              "sources": [
+                "https://doi.org/10.1016/j.ara.2020.100177",
+                "https://doi.org/10.1007/s10437-021-09428-8",
+                "https://doi.org/10.3213/1612-1651-10142",
+                "https://doi.org/10.1007/s10963-017-9112-9"
+              ]
+            },
+            {
+              "text": "The Americas had several intersecting food histories. Eastern Woodlands gardeners domesticated local plants independently, and maize moved into that region later. Southwestern Amazonian cultivation and cacao use in the upper Amazon document other paths. When maize turns up on the coast of Peru, its local context belongs alongside the already established coastal food economy.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.0604335103",
+                "https://doi.org/10.1016/j.quascirev.2024.109049",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6059402/",
+                "https://doi.org/10.1038/s41559-018-0697-x",
+                "https://doi.org/10.1073/pnas.1120270109",
+                "https://doi.org/10.1073/pnas.0812645106"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Across the Holocene",
+          "heading": "How people changed the foods they grew",
+          "paragraphs": [
+            {
+              "text": "Domestication means that plant populations changed across generations as people grew, harvested and replanted them. A cereal ear that stays together holds grain until harvest. A squash once valued for a useful rind can enter a food tradition with flesh and seeds selected for eating. These changes were useful to growers and eaters, and many made the plant more dependent on people for dispersal.",
+              "sources": [
+                "https://doi.org/10.1093/aob/mcl260",
+                "https://doi.org/10.1126/science.276.5314.932",
+                "https://doi.org/10.1073/pnas.0812525106"
+              ]
+            },
+            {
+              "text": "Maize had already changed substantially during its early history in Mexico. The later Four Corners story is about communities growing and adapting an established crop to short seasons, uneven rain and different soils. The table compares that pattern with separate domestications, and names cases where the exact place, date or first selected trait remains uncertain.",
+              "sources": [
+                "https://doi.org/10.1073/pnas.0812525106",
+                "https://doi.org/10.1073/pnas.0906075106",
+                "https://doi.org/10.1093/aob/mcl260"
+              ]
+            }
+          ],
+          "columns": [
+            "Food",
+            "Earlier plant or form",
+            "Where and when the evidence points",
+            "Change people could put to use"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Wheat",
+                "Wild einkorn and emmer grasses",
+                "Southwest Asia, early Holocene",
+                "Ears with tougher stalks retained ripe grains for harvest. These traits appear gradually across dated layers."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.1236743",
+                "https://doi.org/10.1093/aob/mcl260"
+              ]
+            },
+            {
+              "cells": [
+                "Barley",
+                "Wild barley",
+                "Southwest Asia, early Holocene",
+                "Seed heads that shatter less hold grains until gathering. Different cultivated forms developed alongside wild populations."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.1236743",
+                "https://doi.org/10.1093/aob/mcl260"
+              ]
+            },
+            {
+              "cells": [
+                "Peas and lentils",
+                "Wild pulse populations",
+                "Southwest Asia, early growing communities",
+                "Seeds that germinated more predictably and pods that held seeds suited repeated sowing and harvest. These traits are harder to see in archaeological pulse seeds than cereal stalk fragments."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.1236743",
+                "https://doi.org/10.1093/aob/mcl260"
+              ]
+            },
+            {
+              "cells": [
+                "Asian rice",
+                "Wild Asian rice populations",
+                "Lower Yangtze, early Holocene plant use; domestication developed over time",
+                "Retention of ripe grains made stalks easier to harvest. Early residues date rice use, and plant remains with domestication features provide a different test."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.2412274121",
+                "https://doi.org/10.1073/pnas.1704304114",
+                "https://doi.org/10.1093/aob/mcl260"
+              ]
+            },
+            {
+              "cells": [
+                "Broomcorn millet",
+                "Early Panicum miliaceum populations",
+                "Northern China, early Holocene evidence and later spread",
+                "A short-season grain that stored well suited cultivation in northern settings. The earliest evidence and the identity of progenitor populations require care."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.0900158106",
+                "https://doi.org/10.1093/aob/mcl260",
+                "https://doi.org/10.1016/j.ara.2020.100177"
+              ]
+            },
+            {
+              "cells": [
+                "African pearl millet",
+                "Wild pearl millet of the western Sahel",
+                "Sahel, third millennium BCE archaeological sequences",
+                "Grain impressions preserve changes in the parts that release ripe seeds. More grain could stay on the head until harvest."
+              ],
+              "sources": [
+                "https://doi.org/10.1007/s10437-021-09428-8"
+              ]
+            },
+            {
+              "cells": [
+                "Sorghum",
+                "Wild sorghum",
+                "Eastern Sudan, fourth millennium BCE evidence",
+                "Pottery impressions preserve both wild and domestication-related attachment traits. Communities grew a cereal adapted to seasonal rainfall."
+              ],
+              "sources": [
+                "https://doi.org/10.1086/693898"
+              ]
+            },
+            {
+              "cells": [
+                "African rice",
+                "Wild African rice related to Oryza barthii",
+                "West Africa, independent African domestication",
+                "Reduced shedding helped people gather ripe grain. Genetic evidence identifies a separate crop history from Asian rice, with no single earliest field yet identified by the genome."
+              ],
+              "sources": [
+                "https://doi.org/10.1038/ng.3044"
+              ]
+            },
+            {
+              "cells": [
+                "Maize",
+                "Teosinte",
+                "Central Balsas, Mexico, about 6750 BCE in the early archaeobotanical evidence",
+                "An ear with exposed, accessible kernels held together for harvesting. Continued selection created varieties for different lengths of season and uses."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.0812525106",
+                "https://doi.org/10.1073/pnas.0906075106"
+              ]
+            },
+            {
+              "cells": [
+                "Squashes",
+                "Wild Cucurbita species",
+                "Mexico and other parts of the Americas; several separate histories",
+                "People selected different combinations of fruit size, seed yield and rind. Early rind fragments give traits archaeologists can compare, while later varieties had different uses."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.276.5314.932",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6059402/",
+                "https://doi.org/10.1073/pnas.0604335103"
+              ]
+            },
+            {
+              "cells": [
+                "Common bean",
+                "Wild common bean populations",
+                "Mesoamerica and the Andes, separate domestication histories",
+                "Larger seeds and pods that scattered fewer beans favored harvest. Genomes preserve the history of the two broad domestication regions."
+              ],
+              "sources": [
+                "https://doi.org/10.1038/ng.3008"
+              ]
+            },
+            {
+              "cells": [
+                "Potato",
+                "Wild Andean potatoes",
+                "Central Andes; origin inferred in part from related wild populations",
+                "People propagated favored tubers and preserved varieties suited to different elevations. Genetic origin studies do not date the first individual garden."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.0507400102"
+              ]
+            },
+            {
+              "cells": [
+                "Quinoa",
+                "Wild relatives and weedy forms of Chenopodium",
+                "Andes, with highland and coastal variety histories",
+                "Grain populations include sweeter varieties with less bitter saponin. Processing and cultivation both affect what makes a useful human food."
+              ],
+              "sources": [
+                "https://doi.org/10.1038/nature21370"
+              ]
+            },
+            {
+              "cells": [
+                "Cassava",
+                "Wild relatives of manioc",
+                "Southwestern Amazonia and nearby lowlands",
+                "People retained plants with useful storage roots and propagated them by cuttings. Processing mattered for varieties with higher levels of naturally occurring toxins."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.96.10.5586",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC6059402/"
+              ]
+            },
+            {
+              "cells": [
+                "Sweet potato",
+                "Wild relatives of Ipomoea batatas",
+                "Tropical Americas; later cultivated across the Pacific",
+                "Selection and vegetative propagation kept plants with useful storage roots. The dates and paths of early Pacific dispersal are separate research questions."
+              ],
+              "sources": [
+                "https://doi.org/10.1016/j.cub.2018.03.020"
+              ]
+            },
+            {
+              "cells": [
+                "Bananas",
+                "Wild Musa relatives, often with hard seeds",
+                "New Guinea and wider island Southeast Asia, with several ancestral contributions",
+                "Seedless fruit and edible pulp could be reproduced by replanting shoots. Starchy crops often leave fewer identifiable remains than cereals."
+              ],
+              "sources": [
+                "https://doi.org/10.1073/pnas.1102001108",
+                "https://doi.org/10.1126/science.1085255"
+              ]
+            },
+            {
+              "cells": [
+                "Cacao",
+                "Wild Theobroma cacao populations",
+                "Upper Amazon, about 3300 BCE evidence of use",
+                "Vessel residues show use and processing; different cultivation histories later shaped the plants and the flavors or textures people prized."
+              ],
+              "sources": [
+                "https://doi.org/10.1038/s41559-018-0697-x"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Late prehistoric to about 1700 CE",
+          "heading": "Terraces, drainage and irrigation solved different problems",
+          "paragraphs": [
+            {
+              "text": "A sloping field loses soil and water differently from a swamp. A terrace can hold a bed of soil on a hillside. A ditch can drain a wet plot, and a channel can also deliver water to a dry one. Engineers and archaeologists compare slope, sediment, intake and outlet locations, and the age of cut layers to work out what a feature actually did.",
+              "sources": [
+                "https://ascelibrary.org/doi/10.1061/%28ASCE%290733-9437%281999%29125%3A6%28360%29",
+                "https://doi.org/10.1038/nature06135",
+                "https://doi.org/10.1126/science.1085255"
+              ]
+            }
+          ],
+          "columns": [
+            "Landscape",
+            "What was built or managed",
+            "What to look for"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Machu Picchu, Andes",
+                "Retaining walls and layered terrace fills on a steep ridge.",
+                "Drainage away from terrace soil and masonry. The spring canal supplying fountains is a separate part of the system."
+              ],
+              "sources": [
+                "https://ascelibrary.org/doi/10.1061/%28ASCE%290733-9437%281999%29125%3A6%28360%29"
+              ]
+            },
+            {
+              "cells": [
+                "Kuk and Kuahuqiao",
+                "Wetland earthworks and vegetation management.",
+                "Dated cuts and deposits can separate local phases of drainage and cultivation."
+              ],
+              "sources": [
+                "https://doi.org/10.1126/science.1085255",
+                "https://doi.org/10.1080/03122417.2019.1609718",
+                "https://doi.org/10.1038/nature06135"
+              ]
+            },
+            {
+              "cells": [
+                "Ifugao, Philippines",
+                "Rice terrace systems that developed through different valley histories.",
+                "Dating a terrace wall, dating a plot, and dating intensive wet-rice farming can give different answers."
+              ],
+              "sources": [
+                "https://doi.org/10.1017/S0003598X00099335",
+                "https://whc.unesco.org/en/list/722/"
+              ]
+            },
+            {
+              "cells": [
+                "Konso, Bokoni and Nyanga, Africa",
+                "Stone terraces and other field boundaries associated with settlements.",
+                "Local soils, building sequences and household histories matter more than a single date or shared method across all three."
+              ],
+              "sources": [
+                "https://whc.unesco.org/en/list/1333/",
+                "https://doi.org/10.3213/2191-5784-10281",
+                "https://doi.org/10.1080/00672709609511455"
+              ]
+            },
+            {
+              "cells": [
+                "Xochimilco, Mexico",
+                "Chinampa plots raised amid shallow water and canals.",
+                "The built-up beds, access canals and water level make a distinct solution for low ground."
+              ],
+              "sources": [
+                "https://www.fao.org/giahs/giahs-around-the-world/mexico-chinampa-agriculture/en"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "1500–1700 CE",
+          "heading": "Crops across oceans and a closing comparison",
+          "paragraphs": [
+            {
+              "text": "In the centuries after 1492, maize, potatoes and cassava moved across oceans, while wheat and other crops reached the Americas through colonial networks. These transfers could change diets, labor and land use as well as yields. The exchange involved conquest and coerced labor alongside maritime trade and local choices about what grew well.",
+              "sources": [
+                "https://doi.org/10.1257/jep.24.2.163"
+              ]
+            },
+            {
+              "text": "New Guinea provides a local example of why later change could still be substantial. Sweet potato was absorbed into an older highland cultivation system, reshaping labor, exchange and pig rearing over time. This guide ends around 1700 and leaves later industrial agriculture to a separate period.",
+              "sources": [
+                "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Starch grain and phytolith evidence for early ninth millennium B.P. maize from the Central Balsas River Valley, Mexico",
+          "url": "https://doi.org/10.1073/pnas.0812525106"
+        },
+        {
+          "title": "Preceramic maize from Paredones and Huaca Prieta, Peru",
+          "url": "https://doi.org/10.1073/pnas.1120270109"
+        },
+        {
+          "title": "A rapid dispersal of maize from the Great Plains to northeastern North America",
+          "url": "https://doi.org/10.1016/j.quascirev.2024.109049"
+        },
+        {
+          "title": "Snir and colleagues, wild cereals and proposed cultivation at Ohalo II",
+          "url": "https://doi.org/10.1371/journal.pone.0131422"
+        },
+        {
+          "title": "Riehl and colleagues, the Chogha Golan plant sequence in the Zagros foothills",
+          "url": "https://doi.org/10.1126/science.1236743"
+        },
+        {
+          "title": "Larson and colleagues, different pathways of domestication",
+          "url": "https://doi.org/10.1073/pnas.1323964111"
+        },
+        {
+          "title": "Hofmanová and colleagues, early farming migrations from the Aegean into Europe",
+          "url": "https://doi.org/10.1073/pnas.1523951113"
+        },
+        {
+          "title": "Li and colleagues, rice processing and fermentation evidence at Shangshan",
+          "url": "https://doi.org/10.1073/pnas.2412274121"
+        },
+        {
+          "title": "Zong and colleagues, wetland management and rice at Kuahuqiao",
+          "url": "https://doi.org/10.1038/nature06135"
+        },
+        {
+          "title": "Lu and colleagues, early millet evidence at Cishan",
+          "url": "https://doi.org/10.1073/pnas.0900158106"
+        },
+        {
+          "title": "Li, T. et al. (2020). Millet agriculture dispersed from Northeast China to the Russian Far East.",
+          "url": "https://doi.org/10.1016/j.ara.2020.100177"
+        },
+        {
+          "title": "Denham et al. (2003) · Origins of Agriculture at Kuk Swamp in the Highlands of New Guinea (Science)",
+          "url": "https://doi.org/10.1126/science.1085255"
+        },
+        {
+          "title": "Terrell (2019) · Ten thousand years of cultivation at Kuk Swamp in the highlands of Papua New Guinea, (Australian Archaeology)",
+          "url": "https://doi.org/10.1080/03122417.2019.1609718"
+        },
+        {
+          "title": "Phase 6: Impact of the Sweet Potato on Swamp Landuse, Pig Rearing and Exchange Relations",
+          "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch16.xhtml"
+        },
+        {
+          "title": "Direct archaeological evidence for Southwestern Amazonia as an early plant domestication and food production centre",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6059402/"
+        },
+        {
+          "title": "The use and domestication of Theobroma cacao during the mid-Holocene in the upper Amazon",
+          "url": "https://doi.org/10.1038/s41559-018-0697-x"
+        },
+        {
+          "title": "Fuller et al. (2021) · Transition From Wild to Domesticated Pearl Millet (Pennisetum glaucum) Revealed in Ceramic Temper at Three Middle Holocene Sites in Northern Mali (African Archaeological Review)",
+          "url": "https://doi.org/10.1007/s10437-021-09428-8"
+        },
+        {
+          "title": "Kahlheber, Bostoen & Neumann (2009) · Early plant cultivation in the Central African rain forest: first millennium BC pearl millet from south Cameroon (JAA)",
+          "url": "https://doi.org/10.3213/1612-1651-10142"
+        },
+        {
+          "title": "Brass (2017) · Early North African Cattle Domestication and Its Ecological Setting: A Reassessment (Journal of World Prehistory)",
+          "url": "https://doi.org/10.1007/s10963-017-9112-9"
+        },
+        {
+          "title": "Smith, eastern North America as an independent center of plant domestication",
+          "url": "https://doi.org/10.1073/pnas.0604335103"
+        },
+        {
+          "title": "Acabado, radiocarbon and Bayesian chronology of the Ifugao rice terraces",
+          "url": "https://doi.org/10.1017/S0003598X00099335"
+        },
+        {
+          "title": "UNESCO, Rice Terraces of the Philippine Cordilleras",
+          "url": "https://whc.unesco.org/en/list/722/"
+        },
+        {
+          "title": "UNESCO, Konso Cultural Landscape",
+          "url": "https://whc.unesco.org/en/list/1333/"
+        },
+        {
+          "title": "Widgren et al. (2016) · Precolonial Agricultural Terracing in Bokoni, South Africa: Typology and an Exploratory Excavation (Journal of African Archaeology)",
+          "url": "https://doi.org/10.3213/2191-5784-10281"
+        },
+        {
+          "title": "Soper (1996) · The Nyanga terrace complex of eastern Zimbabwe: new investigations (Azania Archaeological Research in Africa)",
+          "url": "https://doi.org/10.1080/00672709609511455"
+        },
+        {
+          "title": "Wright, Valencia Zegarra and Lorah 1999 — Ancient Machu Picchu Drainage Engineering",
+          "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%290733-9437%281999%29125%3A6%28360%29"
+        },
+        {
+          "title": "Daniel H. Sandweiss et al. — Environmental change and economic development in coastal Peru between 5,800 and 3,600 years ago",
+          "url": "https://doi.org/10.1073/pnas.0812645106"
+        },
+        {
+          "title": "Nunn and Qian, the crops and other changes of the Columbian Exchange",
+          "url": "https://doi.org/10.1257/jep.24.2.163"
+        },
+        {
+          "title": "FAO, the chinampa agricultural system at Xochimilco",
+          "url": "https://www.fao.org/giahs/giahs-around-the-world/mexico-chinampa-agriculture/en"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.0906075106",
+          "title": "Merrill and colleagues, maize diffusion into the Southwest"
+        },
+        {
+          "url": "https://doi.org/10.1086/693898",
+          "title": "Winchell and colleagues, fourth-millennium BCE evidence for sorghum domestication in eastern Sudan"
+        },
+        {
+          "url": "https://doi.org/10.1038/ng.3044",
+          "title": "Wang and colleagues, the African rice genome and evidence for independent domestication"
+        },
+        {
+          "url": "https://doi.org/10.1093/aob/mcl260",
+          "title": "Fuller, archaeobotanical evidence for different domestication rates and traits"
+        },
+        {
+          "url": "https://doi.org/10.1038/ng.3008",
+          "title": "Schmutz and colleagues, genomic evidence for two common bean domestication histories"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.0507400102",
+          "title": "Spooner and colleagues, the domesticated potato and its wild relatives"
+        },
+        {
+          "url": "https://doi.org/10.1038/nature21370",
+          "title": "Jarvis and colleagues, quinoa’s genome and the genetics of seed bitterness"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.96.10.5586",
+          "title": "Olsen and Schaal, the origin of cassava domestication"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.1102001108",
+          "title": "Perrier and colleagues, multidisciplinary evidence for banana domestication"
+        },
+        {
+          "url": "https://doi.org/10.1073/pnas.1704304114",
+          "title": "Zuo and colleagues, early rice phytolith evidence from Shangshan"
+        },
+        {
+          "url": "https://doi.org/10.1126/science.276.5314.932",
+          "title": "Smith, dated early domesticated squash at Guilá Naquitz"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.cub.2018.03.020",
+          "title": "Muñoz-Rodríguez and colleagues, sweet potato origins and dispersal"
+        },
+        {
+          "url": "https://doi.org/10.1017/cbo9781139020633",
+          "title": "Coningham et al. (2015) · The Archaeology of South Asia: From the Indus to Asoka, c.6500 BCE–200 CE (Cambridge University Press eBooks)"
+        }
+      ],
+      "relatedGuideIds": [
+        "world-maize-four-corners",
+        "world-early-technology",
+        "world-early-watercraft",
+        "world-sahul-wallacea-hominins",
+        "world-mesopotamian-writing",
+        "world-babylonia"
+      ]
+    }
+  ]
+}

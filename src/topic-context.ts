@@ -5,6 +5,7 @@ import {esc} from './dom';
 import {catalogueRecordsById} from './catalogue-index';
 import {recordInTimeline,timeLabel} from './time';
 import {siteGuides} from './site-guides';
+import {worldGuides} from './world-guides';
 import {guidesLinkedToTopic} from './guide-connections';
 
 export function sharedContextRecords(ids:readonly string[],all:readonly DisplayRecord[]):DisplayRecord[]{
@@ -23,7 +24,7 @@ export function relatedDivesHTML(id:string,links=[...(topicConnections[id]??[]),
  if(!links.length)return '';
  const seen=new Set<string>();
  const rows=links.filter(([target])=>!seen.has(target)&&!!seen.add(target)).map(([target,reason])=>{
-  const t=topics.find(t=>t.id===target),g=siteGuides.find(g=>g.id===target),f=futureDives.find(f=>f.id===target);
+  const t=topics.find(t=>t.id===target),g=siteGuides.find(g=>g.id===target)??worldGuides.find(g=>g.id===target),f=futureDives.find(f=>f.id===target);
   if(!t&&!g&&!f)return '';
   const href=t?'#topic/'+encodeURIComponent(target):g?g.href:'#topics/'+encodeURIComponent(target);
   return `<p><a href="${esc(href)}">${esc((t??g??f)!.title)}${t||g?' ↗':' · planned'}</a><small>${esc(reason)}</small></p>`;
