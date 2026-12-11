@@ -66,9 +66,12 @@ try {
   );
   await page.getByRole("link", { name: "Library", exact: true }).click();
   await page.locator('.library-card[href="#proposals"]').click();
-  await page
-    .getByLabel("Import suggestions")
-    .setInputFiles("templates/americas-peoples-import.xlsx");
+  assert.equal(await page.getByRole("link", { name: "Submit on GitHub" }).getAttribute("href"), "https://github.com/TripoFisch/americaspeoples/issues/new");
+  await page.getByLabel("Import suggestions").setInputFiles({
+    name: "suggestion.json",
+    mimeType: "application/json",
+    buffer: Buffer.from(JSON.stringify({ ...sourcePack, proposals: [sourcePack.proposals[1]] })),
+  });
   await page
     .getByRole("heading", { name: "Review import", exact: true })
     .waitFor({ timeout: 30000 });
@@ -96,7 +99,7 @@ try {
   await page.getByRole("button", { name: "Select all", exact: true }).click();
   const downloadEvent = page.waitForEvent("download");
   await page
-    .getByRole("button", { name: "Send to others", exact: true })
+    .getByRole("button", { name: "Download selected drafts", exact: true })
     .click();
   const download = await downloadEvent;
   await mkdir("test-results", { recursive: true });
@@ -138,8 +141,6 @@ try {
   for (const url of [
     "/app.js",
     "/app.css",
-    "/templates/americas-peoples-import.xlsx",
-    "/docs/bulk-import-guide.html",
     "/research-proposals.json",
     "/docs/round8-synthesis.html",
     "/round8-synthesis.json",

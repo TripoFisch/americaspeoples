@@ -1,17 +1,23 @@
 import hashlib
 import json
+import shlex
+import sqlite3
+import subprocess
 import sys
 import tarfile
 import tempfile
 import unittest
+from contextlib import closing
 from io import BytesIO
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from deploy_remote_ct703 import apply_delta_release  # noqa: E402
 from deploy import collect_release_downloads  # noqa: E402
+import deploy  # noqa: E402
 
 
 def add_bytes(tar: tarfile.TarFile, name: str, data: bytes) -> None:
@@ -30,11 +36,9 @@ class ReleaseDownloads(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "release").mkdir()
-            (root / "templates").mkdir()
-            filenames = ["atlas-selfhost.zip", "researched.xlsx", "template.xlsx"]
-            for name in filenames[:2]:
+            filenames = ["atlas-selfhost.zip", "atlas-source.zip"]
+            for name in filenames:
                 (root / "release" / name).write_bytes(name.encode())
-            (root / "templates" / filenames[-1]).write_bytes(b"template")
             (root / "release" / "artifacts.json").write_text(json.dumps({
                 "artifacts": [{"filename": name} for name in filenames],
             }), encoding="utf-8")
@@ -42,11 +46,50 @@ class ReleaseDownloads(unittest.TestCase):
             self.assertEqual([p.name for p in collect_release_downloads(root)],
                              filenames + ["artifacts.json", "SHA256SUMS.txt"])
             (root / "release" / filenames[0]).unlink()
+            (root / "templates").mkdir()
+            (root / "templates" / filenames[0]).write_bytes(b"an archived copy")
             with self.assertRaises(FileNotFoundError):
                 collect_release_downloads(root)
 
 
 class DeltaDeploySafety(unittest.TestCase):
+    def test_dry_run_reads_manifest_without_staging_any_files(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "release").mkdir()
+            (root / "dist").mkdir()
+            (root / "package.json").write_text('{"version":"1.0.0"}', encoding="utf-8")
+            (root / "dist/index.html").write_text("app.js?v=1.0.0 app.css?v=1.0.0", encoding="utf-8")
+            with closing(sqlite3.connect(root / "release/atlas.sqlite3")) as db, db:
+                db.execute("CREATE TABLE records (id TEXT)")
+                db.execute("CREATE TABLE metadata (key TEXT, value TEXT)")
+                db.execute("INSERT INTO metadata VALUES ('manifest', ?)", ('{"version":"1.0.0"}',))
+            (root / "release/artifacts.json").write_text('{"artifacts":[]}', encoding="utf-8")
+            (root / "release/SHA256SUMS.txt").touch()
+            # Execute the script embedded in the SSH command locally. This
+            # catches broken quoting without connecting to the release server.
+            helper = root / "helper.py"
+            helper.write_text(
+                "import sys\nassert sys.argv[1:] == ['--manifest']\n"
+                "print('{\"health\":{\"version\":\"1.0.0\"},\"files\":{}}')\n",
+                encoding="utf-8",
+            )
+
+            def inspect(args, capture=False):
+                self.assertEqual(args[:2], ["ssh", "webserver"])
+                self.assertTrue(capture)
+                command = shlex.split(args[2])
+                self.assertEqual(command[:6], ["pct", "exec", "703", "--", "python3", "-c"])
+                return subprocess.run([sys.executable, *command[5:]], check=True, capture_output=True, text=True)
+
+            with patch.object(deploy, "ROOT", root), patch.object(deploy, "REMOTE_SCRIPT", helper), \
+                 patch.object(deploy, "run", side_effect=inspect) as run_cmd, \
+                 patch.object(sys, "argv", ["deploy.py", "--dry-run"]), patch("builtins.print") as output:
+                deploy.main()
+                run_cmd.assert_called_once()
+                self.assertEqual(json.loads(output.call_args.args[0])["uploadedWebFiles"], 1)
+                self.assertEqual(list((root / "release").glob("*.tar.gz")), [])
+
     def test_delta_apply_unlinks_changed_files_and_keeps_rollback_immutable(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

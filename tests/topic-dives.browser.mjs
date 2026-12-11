@@ -73,7 +73,18 @@ try{
  await page.screenshot({path:'test-results/topic-trade-mobile.png',fullPage:true});
  const overflow=await page.evaluate(()=>Array.from(document.querySelectorAll('body *')).filter(el=>el.getBoundingClientRect().right>innerWidth+1).slice(0,8).map(el=>[el.tagName,el.className,el.getBoundingClientRect().width]));
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'mobile page does not overflow horizontally: '+JSON.stringify(overflow));
- await page.locator('#topic-next').click();assert.match(await page.locator('#topic-year').innerText(),/6,951 BCE/);
+ const mapKey=page.locator('.topic-map-key');
+ await mapKey.getByText('Read the map',{exact:true}).click();
+ assert.equal(await mapKey.getAttribute('open'),'');
+ assert.match(await mapKey.innerText(),/Earlier evidence/);
+ const localEvidence=page.locator('.topic-local-list');
+ await localEvidence.locator('summary').click();
+ assert.equal(await mapKey.getAttribute('open'),null);
+ assert.ok(await localEvidence.getByRole('button').count());
+ await localEvidence.locator('summary').click();
+ await page.locator('#topic-next').click();assert.match(await page.locator('#topic-year').innerText(),/7,001 BCE/);
+ await page.getByRole('button',{name:/Chapter \d+: A stone crosses a continent/}).click();
+ assert.match(await page.locator('#topic-year').innerText(),/6,951 BCE/);
  assert.match(await page.locator('#topic-scene').innerText(),/A stone crosses a continent/);
  assert.deepEqual(errors,[]);console.log('Topic clocks, context isolation, review returns, all chapters, mobile and global state restoration passed.');
 }finally{await browser.close();await new Promise(r=>server.close(r));}

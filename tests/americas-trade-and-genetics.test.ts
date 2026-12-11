@@ -6,6 +6,7 @@ import { readEuropeData } from "../scripts/europe-build";
 import { createWorldSummary, mergeWorldShards } from "../scripts/world-build";
 import { readWorldGuides } from "../scripts/world-guide-data";
 import { worldGuideHTML } from "../scripts/world-guide-build";
+import { esc } from "../src/dom";
 import { historyState } from "../src/history";
 import type { EvidenceRecord, MapRecord } from "../src/model";
 import { dataset } from "../src/published-data";
@@ -101,8 +102,10 @@ test("expanded world-human-family and 3 new Deep Dives validate with media and t
   const whf = allGuides.find((g) => g.id === "world-human-family")!;
   assert.ok(whf.sections.length >= 17, `Expected >= 17 sections in world-human-family, got ${whf.sections.length}`);
   assert.ok(
-    whf.sections.some((s) => /Aboriginal Australians/i.test(s.heading)),
-    "world-human-family missing Australia divergence section",
+    whf.sections.some((section) =>
+      /Australia and New Guinea/.test(section.heading) &&
+      section.paragraphs.some(({ text, sources }) => /Sahul/.test(text) && sources.length > 0)),
+    "world-human-family missing cited coverage of population history in Sahul",
   );
   assert.ok(whf.relatedGuideIds?.includes("world-global-genetic-drift-divergence"));
   assert.ok(whf.relatedGuideIds?.includes("world-archaic-interbreeding-introgression"));
@@ -118,6 +121,6 @@ test("expanded world-human-family and 3 new Deep Dives validate with media and t
     const layout = worldMapLayout(g);
     assert.ok(layout.height >= 400 && layout.height <= 1400, `${gid} height=${layout.height}`);
     const html = worldGuideHTML(g, allGuides, land);
-    assert.match(html, /<h2>Map and dated finds<\/h2>/);
+    assert.ok(html.includes(`<section id="area-map"><h2>${esc(g.map.heading ?? "Map and dated finds")}</h2>`), g.id);
   }
 });

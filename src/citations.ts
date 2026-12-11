@@ -1,5 +1,14 @@
 import type { Source } from "./model";
-import { REFERENCE_TYPES } from "./bulk-schema";
+const REFERENCE_TYPES = [
+  "journal-article",
+  "book",
+  "book-chapter",
+  "report",
+  "thesis",
+  "archival-document",
+  "dataset",
+  "web-resource",
+] as const;
 export const citationFields = [
   "doi",
   "volume",

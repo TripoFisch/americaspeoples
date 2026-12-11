@@ -35,7 +35,7 @@ let saved:SavedEurope|undefined;
 const checked=(v:boolean)=>v?' checked':'';
 
 /** Its own clock, selection and lifecycle; never writes Americas state. */
-export function mountEurope(host:HTMLElement,payload:EuropePayload,land:unknown,returnHref='#movie',initialSite?:string):()=>void {
+export function mountEurope(host:HTMLElement,payload:EuropePayload,land:unknown,initialSite?:string):()=>void {
  const data=payload.evidence,all=normalizeEurope(data),entries=new Map(data.entries.map(e=>[e.id,e]));
  const first=Math.min(...data.entries.map(e=>e.start));
  const state=saved??{year:first,clock:first,region:'all',category:'all',query:'',past:true,warfare:true,interpolate:true,borders:true,trade:true,road:true,rail:true,voyages:true,ice:true,selected:''};saved=state;

@@ -18,8 +18,7 @@
   },
   "dependencies": {
     "d3-contour": "4.0.2",
-    "d3-geo": "3.1.1",
-    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+    "d3-geo": "3.1.1"
   },
   "devDependencies": {
     "@types/d3-contour": "3.0.6",

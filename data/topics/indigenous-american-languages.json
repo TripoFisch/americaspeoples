@@ -158,8 +158,8 @@
      "id": "iroquoian-languages-1",
      "year": 1535,
      "title": "Related languages, distinct towns",
-     "body": "Iroquoian is a language family, not the name of one people or one confederacy. Cherokee and the northern Iroquoian languages have related but distinct histories. Cartier’s 1535 encounter with Hochelaga gives this story a dated town and a written record. The surviving vocabulary helps linguists examine Laurentian Iroquoian, but neither its spellings nor the archaeological category of a village can supply a complete map of its residents’ speech.",
-     "note": "Family homeland models remain hypotheses. Schillaci and colleagues estimate a Finger Lakes root around 2624 BCE; an Appalachian alternative exists. Neither is drawn as a dated migration.",
+     "body": "In 1535 Cartier recorded words at Hochelaga that linguists use to study Laurentian Iroquoian. Cherokee and northern Iroquoian languages are related and have distinct histories. The vocabulary records one encounter in a region where speech varied across communities.",
+     "note": "Studies have proposed homelands near the Finger Lakes and in the Appalachians. The map shows the documented encounter at Hochelaga.",
      "recordIds": [
       "d18-language-hochelaga-1535"
      ],
@@ -277,8 +277,8 @@
      "id": "maya-languages-1",
      "year": 200,
      "title": "A written register within a language family",
-     "body": "Mayan languages form a family with several branches. The Classic lowland inscriptions draw heavily on Ch’olan linguistic forms, but identifying their exact historical variety remains debated. A Classic Ch’olti’an model connects the written language with Eastern Ch’olan; other analyses argue for a less differentiated Proto-Ch’olan basis. A shared written register could serve people whose everyday speech differed. This is why a map of inscriptions cannot simply become a map of all spoken Maya languages.",
-     "note": "200 CE is a conventional opening of the Classic period, not a language split or the first writing. Archaeological Maya and Mayan linguistic classifications are different evidence.",
+     "body": "Many Classic Maya inscriptions use forms associated with Ch’olan languages. Scholars disagree on whether the written language drew mainly on an eastern branch or on a less differentiated predecessor. The inscriptions show how scribes wrote. Everyday speech could vary by place and community.",
+     "note": "The opening uses 200 CE as a conventional start date for the Classic period. The family diagram shows language relationships separately from the map of inscriptions.",
      "recordIds": [
       "site-tikal"
      ],

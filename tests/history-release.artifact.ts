@@ -4,17 +4,16 @@ import {readFile} from 'node:fs/promises';
 import {unzipSync,strFromU8} from 'fflate';
 import {version} from '../package.json';
 import {dataset} from '../src/published-data';
-import {MAX_SUPPORT_ROWS} from '../src/bulk-schema';
 
-test('packaged contributor docs describe supported date windows and current workbook limits',async()=>{
+test('packaged history docs describe supported date windows and the release excludes spreadsheets',async()=>{
  const files=unzipSync(await readFile(`release/americas-peoples-v${version}-selfhost.zip`));
  const history=strFromU8(files['americas-peoples/web/docs/history-update.html']);
  assert.ok(files['americas-peoples/web/docs/northern-europe-next-pass.html']);
  for(const note of ['arctic-review','warfare-and-picts','cold-preserved-people'])assert.ok(files[`americas-peoples/web/docs/research/northern-europe/${note}.md`],note);
- const bulk=strFromU8(files['americas-peoples/web/docs/bulk-import-guide.html']);
  assert.match(history,/Dated finds.*attestation/);
- assert.ok(bulk.includes(MAX_SUPPORT_ROWS.toLocaleString('en-US')+' each in Claims'));
- assert.match(bulk,/intervening gaps are excluded/);
+ assert.ok(!Object.keys(files).some(name => /\.xlsx$/i.test(name)));
+ const artifacts=JSON.parse(await readFile('release/artifacts.json','utf8'));
+ assert.ok(!artifacts.artifacts.some((artifact:{filename:string}) => /\.xlsx$/i.test(artifact.filename)));
 });
 
 test('the packaged evidence appendix contains every canonical published record exactly once',async()=>{

@@ -7,11 +7,7 @@ import { reviewHTML } from "../src/review";
 import { makePackage, parsePackage } from "../src/proposals";
 import { newProposal } from "../src/editor";
 import { mapProjection } from "../src/map-projection";
-import { tablesToPackage } from "../src/bulk-import";
-import { BULK_HEADERS, OVERLAY_HEADERS } from "../src/bulk-schema";
-import { importWorkbook } from "../src/xlsx-import";
 import { createAppendix, renderAppendix } from "../scripts/appendix";
-import * as XLSX from "xlsx";
 
 const languageRecord = () => {
   const r: any = fixture();
@@ -85,32 +81,6 @@ test("default combined frame includes island Asia and Australia while cropping A
   assert.ok(Math.abs(mapProjection("americas")([-110,10])![0]-500)<.01);
   const australia=mapProjection("americas")([132.89,-12.5])!;
   assert.ok(australia[0]>=0&&australia[0]<=1000,'earliest Australian evidence stays in the Americas overview');
-});
-const tables = (overlay: boolean) => {
-  const r = languageRecord();
-  const row: any = {record_id:r.id,operation:"new",record_type:"event",time_model:"interval",start_year:100,start_era:"CE",end_year:200,end_era:"CE",language_json:JSON.stringify(r.linguistics),proposal_state:"draft"};
-  if (overlay) Object.assign(row,{overlay_type:"language",geometry_basis:"schematic",geometry_geojson:JSON.stringify(r.overlay.geometry),geometry_precision:r.overlay.precision,geometry_source:r.overlay.provenance,reach_radius_km:300});
-  return {Evidence:overlay?[]:[row],Overlays:overlay?[row]:[],Claims:[],References:[],ClaimSources:[]};
-};
-test("ordinary and overlay workbook rows preserve language JSON and reject malformed values", async () => {
-  for (const overlay of [false,true]) {
-    const t = tables(overlay);
-    const wb = XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([["format_version",2]]),"Readme");
-    for (const [name,headers] of Object.entries({...BULK_HEADERS,Overlays:OVERLAY_HEADERS})) {
-      const rows=(t as any)[name];
-      XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([headers,...rows.map((r:any)=>headers.map(h=>r[h]??""))]),name);
-    }
-    const bytes = XLSX.write(wb,{type:"array",bookType:"xlsx"});
-    const p = (await importWorkbook(bytes,[])).proposals[0];
-    assert.deepEqual(p.record.linguistics, languageRecord().linguistics);
-    assert.equal(p.record.overlay?.kind, overlay?"language":undefined);
-    const row = (overlay?t.Overlays:t.Evidence)[0];
-    row.language_json = "[";
-    assert.throws(()=>tablesToPackage(t,[]), /language_json/);
-    row.language_json = "[]";
-    assert.throws(()=>tablesToPackage(t,[]), /linguistic/i);
-  }
 });
 test("readable appendix includes language relationship, uncertainty and supporting claim", () => {
   const r=languageRecord();

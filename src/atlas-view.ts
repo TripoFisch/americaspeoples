@@ -11,21 +11,24 @@ export function recordsForView<T extends MapRecord>(
   year: number,
   endYear=END_YEAR,
 ): { dated: T[]; context: T[]; history: T[] } {
-  const eligible=records.filter(record=>recordInTimeline(record,endYear));
-  if(mode==="movie"&&year>endYear)return {dated:[],context:[],history:[]};
-  return mode === "movie"
-    ? {
-        dated: eligible.filter((r) => historyState(r, year) === "active"),
-        context: [],
-        history: eligible.filter((r) =>
-          ["past-place", "founded", "loss"].includes(historyState(r, year)),
-        ),
-      }
-    : {
-        dated: eligible.filter((r) => r.time.kind !== "unplaced"),
-        context: eligible.filter((r) => r.time.kind === "unplaced"),
-        history: [],
-      };
+  const dated: T[] = [];
+  const context: T[] = [];
+  const history: T[] = [];
+  if (mode === "movie" && year > endYear) return { dated, context, history };
+
+  // A record may carry several dated windows. Classify it once per render and
+  // preserve the catalogue order in each output bucket.
+  for (const record of records) {
+    if (!recordInTimeline(record, endYear)) continue;
+    if (mode === "explore") {
+      (record.time.kind === "unplaced" ? context : dated).push(record);
+      continue;
+    }
+    const state = historyState(record, year);
+    if (state === "active") dated.push(record);
+    else if (state !== "outside") history.push(record);
+  }
+  return { dated, context, history };
 }
 export function canSelect(mode: AtlasMode, playing: boolean): boolean {
   return mode !== "movie" || !playing;
@@ -37,11 +40,12 @@ export function retainCurrentSelection<
   eligible: readonly { id: string; proposalKey?: string }[],
   mode: AtlasMode,
 ): T[] {
+  // Most playback frames have no selection. Explore also keeps its selection
+  // across date changes, so neither case needs a catalogue-wide index.
+  if (!selected.length || mode === "explore") return [...selected];
   // A local correction and its published base can have different dates.
   const key = (r: { id: string; proposalKey?: string }) =>
     JSON.stringify([r.id, r.proposalKey ?? null]);
   const ids = new Set(eligible.map(key));
-  return mode === "movie"
-    ? selected.filter((r) => ids.has(key(r)))
-    : [...selected];
+  return selected.filter((r) => ids.has(key(r)));
 }

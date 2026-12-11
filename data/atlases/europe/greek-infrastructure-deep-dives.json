@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "guides": [
+    {
+      "id": "world-greek-roads-and-public-works",
+      "atlasIds": [
+        "europe",
+        "asia-pacific"
+      ],
+      "category": "subjects",
+      "title": "Greek Roads, Waterworks and Ports",
+      "description": "Follow Greek city roads, the Corinthian portage, a mountain tunnel and the harbour defences of Athens.",
+      "intro": "Start on Corinth’s paved portage, then follow a mountain tunnel on Samos and the roads that linked Greek settlements, sanctuaries and ports. The remains show how different cities built for travel, water and trade.",
+      "scope": "Selected works from Archaic to Hellenistic Greece. Site reports, historical accounts and later reconstructions contribute different kinds of evidence.",
+      "map": {
+        "bounds": [
+          20.5,
+          34.5,
+          27,
+          39.2
+        ],
+        "terrainId": "world-knossos-mycenae-athens",
+        "heading": "Roads, sanctuaries, harbours and waterworks around the Aegean",
+        "scope": "Markers locate individual works or their city setting on modern terrain. The sources give further detail about parts of the surviving routes.",
+        "points": [
+          {
+            "id": "corinth-diolkos",
+            "label": "Diolkos near Corinth",
+            "coordinates": [
+              22.99,
+              37.95
+            ],
+            "date": "Archaic construction and later use",
+            "description": "Paved stretches crossed parts of the isthmus. The marker locates the portage area, and the full course and traffic levels remain uncertain.",
+            "sources": [
+              "https://pleiades.stoa.org/places/570182",
+              "https://doi.org/10.1007/s12520-020-01093-3"
+            ]
+          },
+          {
+            "id": "samos-eupalinos",
+            "label": "Tunnel of Eupalinos, Samos",
+            "coordinates": [
+              26.93,
+              37.69
+            ],
+            "date": "Sixth century BCE",
+            "description": "An underground conduit brought spring water through the ridge to the ancient city. The marker locates the tunnel area.",
+            "sources": [
+              "https://whc.unesco.org/en/list/595/"
+            ]
+          },
+          {
+            "id": "athens-acropolis",
+            "label": "Athens and its Acropolis",
+            "coordinates": [
+              23.725,
+              37.972
+            ],
+            "date": "Fifth century BCE and later",
+            "description": "Sanctuary buildings and approaches reveal how city routes and monuments shaped access and movement.",
+            "sources": [
+              "https://whc.unesco.org/en/list/404/",
+              "https://doi.org/10.5325/jeasmedarcherstu.11.4.0373"
+            ]
+          },
+          {
+            "id": "piraeus",
+            "label": "Piraeus and the harbour defences",
+            "coordinates": [
+              23.638,
+              37.941
+            ],
+            "date": "Fifth century BCE",
+            "description": "The port was fortified and linked to Athens by long walls. The marker locates the harbour rather than tracing the defensive corridors.",
+            "sources": [
+              "https://www.perseus.tufts.edu/hopper/text?doc=Thuc.%201.93",
+              "https://doi.org/10.5325/jeasmedarcherstu.11.4.0373",
+              "https://www.perseus.tufts.edu/hopper/text?doc=Thuc.%201.107"
+            ]
+          },
+          {
+            "id": "delphi",
+            "label": "Delphi and the Sacred Way",
+            "coordinates": [
+              22.501,
+              38.482
+            ],
+            "date": "Archaic to Roman use",
+            "description": "The approach within the sanctuary climbed past dedications and treasuries toward the temple.",
+            "sources": [
+              "https://whc.unesco.org/en/list/393/"
+            ]
+          },
+          {
+            "id": "delos",
+            "label": "Delos and its harbour",
+            "coordinates": [
+              25.27,
+              37.4
+            ],
+            "date": "Archaic to Hellenistic period",
+            "description": "The sacred island later grew as a port and commercial town. Its surviving streets, houses and warehouses belong to several periods.",
+            "sources": [
+              "https://whc.unesco.org/en/list/530/"
+            ]
+          },
+          {
+            "id": "epidauros",
+            "label": "Sanctuary of Asklepios at Epidauros",
+            "coordinates": [
+              23.08,
+              37.6
+            ],
+            "date": "Classical and Hellenistic periods",
+            "description": "Buildings for worship, gathering and care include a theatre within the sanctuary’s wider landscape.",
+            "sources": [
+              "https://whc.unesco.org/en/list/491/"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "period": "Roads between places",
+          "heading": "Roads served cities, farms and sanctuaries",
+          "paragraphs": [
+            {
+              "text": "Mainland routes followed terrain between settlements, fields, ports and sanctuaries. At Delphi the Sacred Way records movement inside a sanctuary. Its surviving course can be read alongside the buildings and dedications that bordered it.",
+              "sources": [
+                "https://whc.unesco.org/en/list/393/",
+                "https://www.ascsa.edu.gr/publications/book/?i=9780876615393"
+              ]
+            },
+            {
+              "text": "Road histories depend on what survives. Cuttings, wheel ruts and paved sections can document local use. Later repairs and reuse can make the first construction difficult to date. Archaeologists use settlement patterns and terrain to assess links between the surviving segments.",
+              "sources": [
+                "https://www.ascsa.edu.gr/publications/book/?i=9780876615393"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "The Isthmus of Corinth",
+          "heading": "The Diolkos and overland portage",
+          "paragraphs": [
+            {
+              "text": "At Corinth a paved track provided an overland connection across the isthmus. Surviving parts constrain where it ran. What kinds of vessels or cargo used it, how often, and how operations changed are harder to establish.",
+              "sources": [
+                "https://pleiades.stoa.org/places/570182"
+              ]
+            },
+            {
+              "text": "Amphorae at Corinth give another line of evidence. Sourcing some of those containers reveals long-distance trade. A find at Corinth gives the place of deposition and cannot by itself trace how that shipment crossed the isthmus.",
+              "sources": [
+                "https://doi.org/10.1007/s12520-020-01093-3"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Sixth century BCE",
+          "heading": "Bringing water through a ridge on Samos",
+          "paragraphs": [
+            {
+              "text": "The Tunnel of Eupalinos brought spring water through a hill to the ancient city on Samos. Excavation from opposite ends required workers to keep the tunnel aligned. The water channel ran within a larger passage, giving builders room to work and maintain it.",
+              "sources": [
+                "https://whc.unesco.org/en/list/595/"
+              ]
+            },
+            {
+              "text": "The tunnel is one part of a larger archaeological landscape. UNESCO’s mapped property includes the ancient fortified city and the sanctuary of Hera. The map here locates the works at island scale.",
+              "sources": [
+                "https://whc.unesco.org/en/list/595/"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Classical Athens",
+          "heading": "Connecting Athens with its port",
+          "paragraphs": [
+            {
+              "text": "Athens depended on Piraeus for access to the sea. Fortifications protected the harbour, and the Long Walls secured a land connection with Athens. The fifth-century works developed in stages. Their military purpose differed from that of a processional approach or trading road.",
+              "sources": [
+                "https://www.perseus.tufts.edu/hopper/text?doc=Thuc.%201.93",
+                "https://doi.org/10.5325/jeasmedarcherstu.11.4.0373",
+                "https://whc.unesco.org/en/list/404/",
+                "https://www.perseus.tufts.edu/hopper/text?doc=Thuc.%201.107"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Hellenistic growth",
+          "heading": "Harbour districts and shared spaces",
+          "paragraphs": [
+            {
+              "text": "On Delos a sanctuary, a populated town and a busy harbour occupied the same island. Streets, houses and storage buildings show how commercial growth reorganized parts of the settlement. The surviving town includes buildings from more than one phase.",
+              "sources": [
+                "https://whc.unesco.org/en/list/530/"
+              ]
+            },
+            {
+              "text": "At Epidauros, a theatre, temples and other buildings served people visiting the sanctuary of Asklepios. The arrangement of these public spaces shows how a building could be part of a larger institution of worship, gathering and healing.",
+              "sources": [
+                "https://whc.unesco.org/en/list/491/"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Comparing systems",
+          "heading": "What a map can reconstruct",
+          "paragraphs": [
+            {
+              "text": "The seven pins represent selected localities. For a wider comparison, see how Itiner-e records corridors and uncertain alignments across the later Roman world. Some lines join archaeological observations and other evidence, so certainty about a route can vary along its length.",
+              "sources": [
+                "https://doi.org/10.1038/s41597-025-06140-z",
+                "https://www.ascsa.edu.gr/publications/book/?i=9780876615393"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pleiades Gazetteer — Corinthus / Korinthos (570182)",
+          "url": "https://pleiades.stoa.org/places/570182"
+        },
+        {
+          "title": "Fantuzzi and colleagues — Provenance of Punic amphorae from Corinth",
+          "url": "https://doi.org/10.1007/s12520-020-01093-3"
+        },
+        {
+          "title": "UNESCO World Heritage Centre — Pythagoreion and Heraion of Samos",
+          "url": "https://whc.unesco.org/en/list/595/"
+        },
+        {
+          "title": "UNESCO World Heritage Centre — Acropolis, Athens",
+          "url": "https://whc.unesco.org/en/list/404/"
+        },
+        {
+          "title": "Callaghan and colleagues — Polis Sites and Sightlines in Hellenistic Athens",
+          "url": "https://doi.org/10.5325/jeasmedarcherstu.11.4.0373"
+        },
+        {
+          "title": "Perseus Digital Library — Thucydides, History of the Peloponnesian War, book 1",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Thuc.%201.93"
+        },
+        {
+          "title": "UNESCO World Heritage Centre — Archaeological Site of Delphi",
+          "url": "https://whc.unesco.org/en/list/393/"
+        },
+        {
+          "title": "Yannis A. Lolos — Land of Sikyon, Archaeology and History of a Greek City-State",
+          "url": "https://www.ascsa.edu.gr/publications/book/?i=9780876615393"
+        },
+        {
+          "title": "de Soto and colleagues — Itiner-e dataset of Roman roads",
+          "url": "https://doi.org/10.1038/s41597-025-06140-z"
+        },
+        {
+          "title": "Perseus Digital Library — Thucydides on the building of the Long Walls, 1.107",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Thuc.%201.107"
+        },
+        {
+          "title": "UNESCO World Heritage Centre — Delos",
+          "url": "https://whc.unesco.org/en/list/530/"
+        },
+        {
+          "title": "UNESCO World Heritage Centre — Sanctuary of Asklepios at Epidaurus",
+          "url": "https://whc.unesco.org/en/list/491/"
+        }
+      ],
+      "relatedGuideIds": [
+        "world-knossos-mycenae-athens",
+        "world-roman-empire",
+        "world-mediterranean-trade",
+        "world-alexandria-library"
+      ],
+      "referenceMaps": [
+        {
+          "title": "UNESCO — Pythagoreion and Heraion of Samos",
+          "url": "https://whc.unesco.org/en/list/595/maps/",
+          "description": "See the modern heritage property and compare the city on Samos with the tunnel’s regional marker."
+        }
+      ]
+    }
+  ]
+}

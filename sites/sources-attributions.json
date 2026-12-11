@@ -5192,7 +5192,8 @@
       "usedIn": [
         "World guide image: athens-acropolis-parthenon",
         "Guide: world-knossos-mycenae-athens",
-        "Guide: world-origin-stories-near-east-europe"
+        "Guide: world-origin-stories-near-east-europe",
+        "Guide: world-greek-roads-and-public-works"
       ]
     },
     {
@@ -5211,7 +5212,9 @@
         "Record: eu-gb-athens-delphi-olympia",
         "Europe source: be-whc-404",
         "Guide: world-knossos-mycenae-athens",
+        "Guide: world-greek-roads-and-public-works",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json",
         "data/world/holocene-europe.json"
       ]
     },
@@ -12484,7 +12487,9 @@
         "Record: eu-gb-athens-delphi-olympia",
         "Europe source: be-whc-393",
         "Guide: world-knossos-mycenae-athens",
+        "Guide: world-greek-roads-and-public-works",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json",
         "data/world/holocene-europe.json"
       ]
     },
@@ -22472,6 +22477,21 @@
       ]
     },
     {
+      "title": "Bibliotheca Alexandrina — The modern library",
+      "urls": [
+        "https://www.bibalex.org/en/Default"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-alexandria-library",
+        "data/atlases/africa/alexandria-deep-dives.json"
+      ]
+    },
+    {
       "title": "Bibliothèque de l’Institut de France, the 1822 presentation",
       "urls": [
         "https://www.bibliotheque-institutdefrance.fr/content/le-document-du-mois"
@@ -23710,7 +23730,8 @@
         "World guide image: babylon-ishtar-gate",
         "Guide: world-uruk-babylon-nineveh",
         "Guide: world-mesopotamian-writing",
-        "Guide: world-origin-stories-near-east-europe"
+        "Guide: world-origin-stories-near-east-europe",
+        "Guide: world-babylonia"
       ]
     },
     {
@@ -25717,6 +25738,21 @@
       ]
     },
     {
+      "title": "British Museum — Babylonian Map of the World, BM 92687",
+      "urls": [
+        "https://www.britishmuseum.org/collection/object/W_1882-0714-509"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-babylonia",
+        "data/atlases/asia-pacific/babylonia-deep-dives.json"
+      ]
+    },
+    {
       "title": "British Museum — Scientific Research Newsletter, Issue 4",
       "urls": [
         "https://www.britishmuseum.org/sites/default/files/2022-11/Scientific_Research_newsletter_Issue_4_2018.pdf"
@@ -25729,6 +25765,20 @@
       "usedIn": [
         "Guide: world-mesopotamian-writing",
         "data/atlases/asia-pacific/mesopotamia-deep-dives.json"
+      ]
+    },
+    {
+      "title": "British Museum — the complaint tablet",
+      "urls": [
+        "https://www.britishmuseum.org/collection/object/W_1953-0411-71"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json"
       ]
     },
     {
@@ -25758,9 +25808,12 @@
       "notes": [],
       "usedIn": [
         "Guide: world-afroasiatic-semitic-languages",
+        "Guide: world-alexandria-library",
         "Guide: world-rosetta-stone",
         "data/atlases/africa/africa-languages-cultures-deep-dives.json",
-        "data/atlases/africa/egypt-deep-dives.json"
+        "data/atlases/africa/alexandria-deep-dives.json",
+        "data/atlases/africa/egypt-deep-dives.json",
+        "data/writing-examples/egypt.json"
       ]
     },
     {
@@ -25804,7 +25857,9 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-babylonia",
         "Guide: world-mesopotamian-writing",
+        "data/atlases/asia-pacific/babylonia-deep-dives.json",
         "data/atlases/asia-pacific/mesopotamia-deep-dives.json"
       ]
     },
@@ -27096,6 +27151,21 @@
         "Guide: world-genghis-khan",
         "data/atlases/asia-pacific/genghis-deep-dives.json",
         "data/world/campaigns.json"
+      ]
+    },
+    {
+      "title": "C. H. W. Johns — Babylonian and Assyrian Laws, Contracts and Letters (1904), the deposit receipts",
+      "urls": [
+        "https://github.com/GITenberg/Babylonian-and-Assyrian-Laws-Contracts-and-Letters_28674/blob/master/28674-0.txt"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-babylonia",
+        "data/atlases/asia-pacific/babylonia-deep-dives.json"
       ]
     },
     {
@@ -28811,7 +28881,9 @@
       "notes": [],
       "usedIn": [
         "Guide: world-knossos-mycenae-athens",
+        "Guide: world-greek-roads-and-public-works",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json",
         "data/world/holocene-europe.json"
       ]
     },
@@ -30487,23 +30559,17 @@
       "urls": [
         "https://www.attalus.org/egypt/rosettastone.html"
       ],
-      "creators": [
-        "Carol Andrews"
-      ],
-      "kind": "Original / translated writing witness",
-      "license": "Short quotation from the credited published English translation.",
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
       "licenseUrls": [],
-      "notes": [
-        "Short quotation from the credited published English translation.",
-        "English excerpt; original and translation rights are displayed separately on the paired text."
-      ],
+      "notes": [],
       "usedIn": [
         "Guide: world-rosetta-stone",
         "Guide: world-everyday-writing",
         "data/atlases/africa/egypt-deep-dives.json",
         "data/atlases/africa/writing-deep-dives.json",
-        "data/writing-examples/egypt.json",
-        "Writing pair: egypt-rosetta-three-registers"
+        "data/writing-examples/egypt.json"
       ]
     },
     {
@@ -38382,7 +38448,9 @@
       "notes": [],
       "usedIn": [
         "Guide: world-uruk-babylon-nineveh",
+        "Guide: world-babylonia",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/asia-pacific/babylonia-deep-dives.json",
         "data/world/holocene-asia-pacific.json"
       ]
     },
@@ -44491,6 +44559,72 @@
       ]
     },
     {
+      "title": "Cuneiform Digital Library Initiative — source lines",
+      "urls": [
+        "https://cdli.earth/artifacts/414985"
+      ],
+      "creators": [
+        "Cuneiform Digital Library Initiative",
+        "Tripofisch Atlas, based on the cited edition"
+      ],
+      "kind": "Original / translated writing witness",
+      "license": "Ancient text · editorial transliteration excerpt · Plain-English rendering of the displayed lines.",
+      "licenseUrls": [
+        "https://creativecommons.org/publicdomain/mark/1.0/"
+      ],
+      "notes": [
+        "Obverse lines 11–15. Brackets mark restored signs and # marks damage in the transcription.",
+        "Plain-English rendering of the displayed lines.",
+        "English excerpt; original and translation rights are displayed separately on the paired text."
+      ],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json",
+        "Writing pair: meso-ea-nasir-copper"
+      ]
+    },
+    {
+      "title": "Cuneiform Digital Library Initiative — tablet catalogue record",
+      "urls": [
+        "https://cdli.earth/artifacts/412464"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json"
+      ]
+    },
+    {
+      "title": "Cuneiform Digital Library Initiative — tablet catalogue record",
+      "urls": [
+        "https://cdli.earth/artifacts/412465"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json"
+      ]
+    },
+    {
+      "title": "Cuneiform Digital Library Initiative — tablet catalogue record",
+      "urls": [
+        "https://cdli.earth/artifacts/412468"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json"
+      ]
+    },
+    {
       "title": "Cuneiform Digital Library Initiative — Terms and Scope of the Archive",
       "urls": [
         "https://cdli.earth/terms-of-use"
@@ -47922,7 +48056,9 @@
         "Record: eu-gb-corinth-delos-trade",
         "Europe source: be-whc-530",
         "Guide: world-mediterranean-trade",
+        "Guide: world-greek-roads-and-public-works",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json",
         "data/world/holocene-mediterranean-trade.json"
       ]
     },
@@ -50306,7 +50442,7 @@
         "https://creativecommons.org/publicdomain/mark/1.0/"
       ],
       "notes": [
-        "The English is from the Greek version near the bottom. The photograph also shows the two Egyptian registers above it."
+        "The photograph shows all three registers. Budge’s English presents the decree’s final instruction to make copies and display them in temples."
       ],
       "usedIn": [
         "Guide: world-everyday-writing",
@@ -51555,6 +51691,30 @@
         "Guide: upano",
         "data/early-continuity-expansion-records.json",
         "data/world/americas-pacific-parity.json"
+      ]
+    },
+    {
+      "title": "E. A. Wallis Budge — The Rosetta Stone, British Museum, 1913",
+      "urls": [
+        "https://github.com/GITenberg/The-Rosetta-Stone_48649/blob/master/48649-0.txt"
+      ],
+      "creators": [
+        "E. A. Wallis Budge, British Museum, 1913"
+      ],
+      "kind": "Original / translated writing witness",
+      "license": "Public domain",
+      "licenseUrls": [
+        "https://creativecommons.org/publicdomain/mark/1.0/"
+      ],
+      "notes": [
+        "Public-domain extract from the 1913 British Museum guide. Budge calls the stone basalt. The British Museum’s current object record identifies it as granodiorite.",
+        "English excerpt; original and translation rights are displayed separately on the paired text."
+      ],
+      "usedIn": [
+        "Guide: world-rosetta-stone",
+        "data/atlases/africa/egypt-deep-dives.json",
+        "data/writing-examples/egypt.json",
+        "Writing pair: egypt-rosetta-three-registers"
       ]
     },
     {
@@ -55526,6 +55686,78 @@
       ]
     },
     {
+      "title": "Eleanor Robson, Old Babylonian Tabular Accounts — source lines",
+      "urls": [
+        "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_22738.ods.atf"
+      ],
+      "creators": [
+        "Eleanor Robson, Old Babylonian Tabular Accounts",
+        "Tripofisch Atlas, based on the cited edition"
+      ],
+      "kind": "Original / translated writing witness",
+      "license": "CC BY-SA 3.0 · CC BY-SA 3.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "notes": [
+        "Selected columns from the obverse; bars indicate column breaks. Signs are presented in transliteration.",
+        "Plain-English rendering of the displayed lines.",
+        "English excerpt; original and translation rights are displayed separately on the paired text."
+      ],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json",
+        "Writing pair: meso-obta-412464"
+      ]
+    },
+    {
+      "title": "Eleanor Robson, Old Babylonian Tabular Accounts — source lines",
+      "urls": [
+        "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_85205.ods.atf"
+      ],
+      "creators": [
+        "Eleanor Robson, Old Babylonian Tabular Accounts",
+        "Tripofisch Atlas, based on the cited edition"
+      ],
+      "kind": "Original / translated writing witness",
+      "license": "CC BY-SA 3.0 · CC BY-SA 3.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "notes": [
+        "Selected columns from the obverse; bars indicate column breaks. Signs are presented in transliteration.",
+        "Plain-English rendering of the displayed lines.",
+        "English excerpt; original and translation rights are displayed separately on the paired text."
+      ],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json",
+        "Writing pair: meso-obta-412465"
+      ]
+    },
+    {
+      "title": "Eleanor Robson, Old Babylonian Tabular Accounts — source lines",
+      "urls": [
+        "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_85260.ods.atf"
+      ],
+      "creators": [
+        "Eleanor Robson, Old Babylonian Tabular Accounts",
+        "Tripofisch Atlas, based on the cited edition"
+      ],
+      "kind": "Original / translated writing witness",
+      "license": "CC BY-SA 3.0 · CC BY-SA 3.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "notes": [
+        "Selected columns from the obverse; bars indicate column breaks. Signs are presented in transliteration.",
+        "Plain-English rendering of the displayed lines.",
+        "English excerpt; original and translation rights are displayed separately on the paired text."
+      ],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json",
+        "Writing pair: meso-obta-412468"
+      ]
+    },
+    {
       "title": "Electrical Resistivity Surveying and Pseudo-Three-Dimensional Tomographic Imaging at Sitio Drago, Bocas del Toro, Panama",
       "urls": [
         "https://repository.si.edu/server/api/core/bitstreams/ad7e89d5-d01e-488c-9250-ff459f1825a0/content",
@@ -55545,6 +55777,79 @@
         "data/three-regional-gaps-expansion-records.json",
         "data/trade-0-1200-expansion-records.json",
         "data/world/americas-pacific-parity.json"
+      ]
+    },
+    {
+      "title": "Electronic Text Corpus of Sumerian Literature editors via Oracc — source lines",
+      "urls": [
+        "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000795.atf"
+      ],
+      "creators": [
+        "Electronic Text Corpus of Sumerian Literature editors via Oracc",
+        "Tripofisch Atlas, based on the cited edition"
+      ],
+      "kind": "Original / translated writing witness",
+      "license": "Ancient text · editorial transliteration excerpt · Plain-English rendering checked against the Sumerian text and the Oxford edition. This is one saying from a longer collection.",
+      "licenseUrls": [
+        "https://creativecommons.org/publicdomain/mark/1.0/"
+      ],
+      "notes": [
+        "Composite transliteration of the complete short saying. The subscripts identify sign readings.",
+        "Plain-English rendering checked against the Sumerian text and the Oxford edition. This is one saying from a longer collection.",
+        "English excerpt; original and translation rights are displayed separately on the paired text."
+      ],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json",
+        "Writing pair: meso-sumerian-proverb-1-12"
+      ]
+    },
+    {
+      "title": "Electronic Text Corpus of Sumerian Literature editors via Oracc — source lines",
+      "urls": [
+        "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000796.atf"
+      ],
+      "creators": [
+        "Electronic Text Corpus of Sumerian Literature editors via Oracc",
+        "Tripofisch Atlas, based on the cited edition"
+      ],
+      "kind": "Original / translated writing witness",
+      "license": "Ancient text · editorial transliteration excerpt · Plain-English rendering checked against the Sumerian text and the Oxford edition. This is one saying from a longer collection.",
+      "licenseUrls": [
+        "https://creativecommons.org/publicdomain/mark/1.0/"
+      ],
+      "notes": [
+        "Composite transliteration of the complete short saying. The subscripts identify sign readings.",
+        "Plain-English rendering checked against the Sumerian text and the Oxford edition. This is one saying from a longer collection.",
+        "English excerpt; original and translation rights are displayed separately on the paired text."
+      ],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json",
+        "Writing pair: meso-sumerian-proverb-2-75",
+        "Writing pair: meso-sumerian-proverb-2-112"
+      ]
+    },
+    {
+      "title": "Electronic Text Corpus of Sumerian Literature editors via Oracc — source lines",
+      "urls": [
+        "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000799.atf"
+      ],
+      "creators": [
+        "Electronic Text Corpus of Sumerian Literature editors via Oracc",
+        "Tripofisch Atlas, based on the cited edition"
+      ],
+      "kind": "Original / translated writing witness",
+      "license": "Ancient text · editorial transliteration excerpt · Plain-English rendering checked against the Sumerian text and the Oxford edition. This is one saying from a longer collection.",
+      "licenseUrls": [
+        "https://creativecommons.org/publicdomain/mark/1.0/"
+      ],
+      "notes": [
+        "Composite transliteration of the complete short saying. The subscripts identify sign readings.",
+        "Plain-English rendering checked against the Sumerian text and the Oxford edition. This is one saying from a longer collection.",
+        "English excerpt; original and translation rights are displayed separately on the paired text."
+      ],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json",
+        "Writing pair: meso-sumerian-proverb-5-77"
       ]
     },
     {
@@ -55909,6 +56214,21 @@
         "Europe source: dk-sarup",
         "Guide: world-denmark",
         "data/atlases/europe/nordic-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Encyclopaedia Britannica — Library of Alexandria",
+      "urls": [
+        "https://www.britannica.com/topic/Library-of-Alexandria"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-alexandria-library",
+        "data/atlases/africa/alexandria-deep-dives.json"
       ]
     },
     {
@@ -60431,28 +60751,6 @@
         "Record: ausx-koonalda-cave-nullarbor",
         "data/australia-deep-history-expansion-records.json",
         "data/world/americas-pacific-parity.json"
-      ]
-    },
-    {
-      "title": "Finland from the earliest secure camps to 1900",
-      "urls": [
-        "https://commons.wikimedia.org/wiki/File:Astuvansalmi_hirvia.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/3/35/Astuvansalmi_hirvia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
-      ],
-      "creators": [
-        "Ohto Kokko"
-      ],
-      "kind": "Reused photograph",
-      "license": "CC BY-SA 3.0",
-      "licenseUrls": [
-        "https://creativecommons.org/licenses/by-sa/3.0/"
-      ],
-      "notes": [
-        "The image file is reproduced unchanged under its own terms."
-      ],
-      "usedIn": [
-        "World guide image: media-finland",
-        "Guide: world-finland"
       ]
     },
     {
@@ -83418,6 +83716,7 @@
         "data/writing-examples/americas.json",
         "data/writing-examples/east-asian-latin.json",
         "data/writing-examples/egypt.json",
+        "data/writing-examples/mesopotamia.json",
         "THIRD_PARTY.md"
       ]
     },
@@ -84456,34 +84755,6 @@
       "notes": [],
       "usedIn": [
         "DEPLOYMENT.md"
-      ]
-    },
-    {
-      "title": "http://www.apache.org/licenses/",
-      "urls": [
-        "http://www.apache.org/licenses/"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "THIRD_PARTY.md"
-      ]
-    },
-    {
-      "title": "http://www.apache.org/licenses/LICENSE-2.0",
-      "urls": [
-        "http://www.apache.org/licenses/LICENSE-2.0"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "THIRD_PARTY.md"
       ]
     },
     {
@@ -105217,20 +105488,6 @@
       ]
     },
     {
-      "title": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
-      "urls": [
-        "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "THIRD_PARTY.md"
-      ]
-    },
-    {
       "title": "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/133/2021/02/Creating-Historical-Transportation-Shapefiles-RevisedFeb2021.pdf",
       "urls": [
         "https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/133/2021/02/Creating-Historical-Transportation-Shapefiles-RevisedFeb2021.pdf"
@@ -113483,6 +113740,20 @@
       "notes": [],
       "usedIn": [
         "THIRD_PARTY.md"
+      ]
+    },
+    {
+      "title": "https://github.com/TripoFisch/americaspeoples/issues/new",
+      "urls": [
+        "https://github.com/TripoFisch/americaspeoples/issues/new"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "README.md"
       ]
     },
     {
@@ -443742,6 +444013,8 @@
         "Record: eu-fr-via-agrippa-gaul",
         "Europe source: fr-carla-2021",
         "Europe source: it-carla-2021",
+        "Guide: world-roman-empire",
+        "data/atlases/europe/deep-dives.json",
         "data/world/roman-empire-complete.json"
       ]
     },
@@ -449158,7 +449431,9 @@
         "Europe source: it-desoto-2025",
         "Guide: world-roman-empire",
         "Guide: world-roman-cities",
+        "Guide: world-greek-roads-and-public-works",
         "data/atlases/europe/deep-dives.json",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json",
         "data/world/roman-empire-complete.json"
       ]
     },
@@ -472029,8 +472304,10 @@
       "notes": [],
       "usedIn": [
         "Guide: world-uruk-babylon-nineveh",
+        "Guide: world-babylonia",
         "Guide: world-mesopotamian-writing",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/asia-pacific/babylonia-deep-dives.json",
         "data/atlases/asia-pacific/mesopotamia-deep-dives.json"
       ]
     },
@@ -479112,6 +479389,21 @@
       "usedIn": [
         "Record: removal-muscogee-1836-1837",
         "data/research-proposals.json"
+      ]
+    },
+    {
+      "title": "Musée du Louvre — The Law Code of Hammurabi",
+      "urls": [
+        "https://www.louvre.fr/en/explore/the-palace/justice-according-to-hammurabi"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-babylonia",
+        "data/atlases/asia-pacific/babylonia-deep-dives.json"
       ]
     },
     {
@@ -490998,6 +491290,20 @@
       ]
     },
     {
+      "title": "Old Babylonian Tabular Accounts — catalogue dates and places",
+      "urls": [
+        "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00cat/obta-p.xml"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json"
+      ]
+    },
+    {
       "title": "Old Church — 1864-05-30 — source",
       "urls": [
         "https://www.nps.gov/civilwar/search-battles-detail.htm?battleCode=va059"
@@ -491578,6 +491884,21 @@
       ]
     },
     {
+      "title": "Open Richly Annotated Cuneiform Corpus — Astronomical Diaries Digital",
+      "urls": [
+        "https://oracc.museum.upenn.edu/add/"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-babylonia",
+        "data/atlases/asia-pacific/babylonia-deep-dives.json"
+      ]
+    },
+    {
       "title": "Open Richly Annotated Cuneiform Corpus — Old Babylonian Model Contracts",
       "urls": [
         "https://oracc.museum.upenn.edu/obmc/oldbabylonianmodelcontracts/"
@@ -492118,6 +492439,20 @@
         "data/atlases/africa/writing-deep-dives.json",
         "data/writing-examples/mesopotamia.json",
         "Writing pair: meso-girsu-workers-children"
+      ]
+    },
+    {
+      "title": "Oracc — Old Babylonian Tabular Accounts",
+      "urls": [
+        "https://oracc.museum.upenn.edu/obta/"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json"
       ]
     },
     {
@@ -497876,6 +498211,51 @@
       ]
     },
     {
+      "title": "Perseus Digital Library — Strabo, Geography 17.1.8",
+      "urls": [
+        "https://www.perseus.tufts.edu/hopper/text?doc=Strab.%2017.1.8"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-alexandria-library",
+        "data/atlases/africa/alexandria-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Perseus Digital Library — Thucydides on the building of the Long Walls, 1.107",
+      "urls": [
+        "https://www.perseus.tufts.edu/hopper/text?doc=Thuc.%201.107"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-greek-roads-and-public-works",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json"
+      ]
+    },
+    {
+      "title": "Perseus Digital Library — Thucydides, History of the Peloponnesian War, book 1",
+      "urls": [
+        "https://www.perseus.tufts.edu/hopper/text?doc=Thuc.%201.93"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-greek-roads-and-public-works",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json"
+      ]
+    },
+    {
       "title": "Persistent Early to Middle Holocene tropical foraging in southwestern Amazonia",
       "urls": [
         "https://consensus.app/papers/persistent-early-to-middle-holocene-tropical-foraging-in-capriles-lombardo/249c5209e527525e85b032bcaf944de8/"
@@ -503338,8 +503718,10 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-alexandria-library",
         "Guide: world-christian-traditions",
         "Guide: world-mediterranean-trade",
+        "data/atlases/africa/alexandria-deep-dives.json",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
         "data/world/holocene-mediterranean-trade.json"
       ]
@@ -503400,6 +503782,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-greek-roads-and-public-works",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json",
         "data/world/holocene-mediterranean-trade.json"
       ]
     },
@@ -508681,7 +509065,9 @@
         "Record: eu-gb-corinth-delos-trade",
         "Europe source: be-fantuzzi-2020",
         "Guide: world-mediterranean-trade",
+        "Guide: world-greek-roads-and-public-works",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json",
         "data/world/holocene-mediterranean-trade.json"
       ]
     },
@@ -515576,6 +515962,28 @@
       ]
     },
     {
+      "title": "Rock paintings at Astuvansalmi",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Astuvansalmi_hirvia.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/3/35/Astuvansalmi_hirvia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      ],
+      "creators": [
+        "Ohto Kokko"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY-SA 3.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "notes": [
+        "The image file is reproduced unchanged under its own terms."
+      ],
+      "usedIn": [
+        "World guide image: media-finland",
+        "Guide: world-finland"
+      ]
+    },
+    {
       "title": "Rock Paintings of the Sierra de San Francisco, Baja California Sur",
       "urls": [
         "https://whc.unesco.org/en/list/714/"
@@ -515866,6 +516274,7 @@
         "Record: eu-fr-lugdunum-lyon",
         "Record: eu-fr-pont-du-gard",
         "Europe source: fr-ortloff-2020",
+        "Guide: world-roman-empire",
         "Guide: world-roman-cities",
         "data/atlases/europe/deep-dives.json",
         "data/world/roman-empire-complete.json"
@@ -538741,6 +539150,7 @@
         "Europe source: fr-deming-2019",
         "Europe source: ib-deming-2019",
         "Europe source: it-deming-2019",
+        "Guide: world-roman-empire",
         "Guide: world-roman-cities",
         "data/atlases/europe/deep-dives.json",
         "data/world/roman-empire-complete.json"
@@ -553099,7 +553509,8 @@
         "World guide image: rosetta-stone-tablet",
         "Guide: world-rosetta-stone",
         "Guide: world-egyptian-writing",
-        "Guide: world-afroasiatic-semitic-languages"
+        "Guide: world-afroasiatic-semitic-languages",
+        "Guide: world-alexandria-library"
       ]
     },
     {
@@ -555071,6 +555482,20 @@
       ]
     },
     {
+      "title": "UNESCO — Pythagoreion and Heraion of Samos",
+      "urls": [
+        "https://whc.unesco.org/en/list/595/maps/"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/atlases/europe/greek-infrastructure-deep-dives.json"
+      ]
+    },
+    {
       "title": "UNESCO — Qhapaq Ñan, Andean Road System",
       "urls": [
         "https://whc.unesco.org/en/list/1459"
@@ -555147,6 +555572,20 @@
       "notes": [],
       "usedIn": [
         "Guide: inca-civilization"
+      ]
+    },
+    {
+      "title": "UNESCO — World Heritage maps of Babylon",
+      "urls": [
+        "https://whc.unesco.org/en/list/278/maps/"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/atlases/asia-pacific/babylonia-deep-dives.json"
       ]
     },
     {
@@ -555678,7 +556117,7 @@
       ]
     },
     {
-      "title": "UNESCO Tentative List — Alexandria’s ancient remains",
+      "title": "UNESCO Tentative List — Alexandria, ancient remains and the new library",
       "urls": [
         "https://whc.unesco.org/en/tentativelists/1822"
       ],
@@ -555688,8 +556127,10 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-alexandria-library",
         "Guide: world-roman-empire",
         "Guide: world-roman-cities",
+        "data/atlases/africa/alexandria-deep-dives.json",
         "data/atlases/europe/deep-dives.json"
       ]
     },
@@ -556109,8 +556550,10 @@
       "notes": [],
       "usedIn": [
         "Guide: world-uruk-babylon-nineveh",
+        "Guide: world-babylonia",
         "Guide: world-mesopotamian-writing",
         "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/asia-pacific/babylonia-deep-dives.json",
         "data/atlases/asia-pacific/mesopotamia-deep-dives.json",
         "data/world/holocene-asia-pacific.json"
       ]
@@ -557149,6 +557592,21 @@
       ]
     },
     {
+      "title": "UNESCO World Heritage Centre — Pythagoreion and Heraion of Samos",
+      "urls": [
+        "https://whc.unesco.org/en/list/595/"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-greek-roads-and-public-works",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json"
+      ]
+    },
+    {
       "title": "UNESCO World Heritage Centre — Qutb Minar and its Monuments",
       "urls": [
         "https://whc.unesco.org/en/list/233/"
@@ -557206,6 +557664,21 @@
       "notes": [],
       "usedIn": [
         "data/world/holocene-africa-west-central.json"
+      ]
+    },
+    {
+      "title": "UNESCO World Heritage Centre — Sanctuary of Asklepios at Epidaurus",
+      "urls": [
+        "https://whc.unesco.org/en/list/491/"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-greek-roads-and-public-works",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json"
       ]
     },
     {
@@ -559722,6 +560195,63 @@
         "Guide: world-everyday-writing",
         "data/atlases/africa/writing-deep-dives.json",
         "data/writing-examples/americas.json"
+      ]
+    },
+    {
+      "title": "University of Oxford — English edition of the proverb collection",
+      "urls": [
+        "https://etcsl.orinst.ox.ac.uk/section6/tr6101.htm"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json"
+      ]
+    },
+    {
+      "title": "University of Oxford — English edition of the proverb collection",
+      "urls": [
+        "https://etcsl.orinst.ox.ac.uk/section6/tr6102.htm"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json"
+      ]
+    },
+    {
+      "title": "University of Oxford — English edition of the proverb collection",
+      "urls": [
+        "https://etcsl.orinst.ox.ac.uk/section6/tr6105.htm"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/writing-examples/mesopotamia.json"
+      ]
+    },
+    {
+      "title": "University of Oxford — Oxyrhynchus Papyri",
+      "urls": [
+        "https://www.csad.ox.ac.uk/oxyrhynchus-papyri"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-alexandria-library",
+        "data/atlases/africa/alexandria-deep-dives.json"
       ]
     },
     {
@@ -562482,6 +563012,8 @@
       "usedIn": [
         "Record: eu-gb-via-egnatia",
         "Europe source: be-lolos-2007",
+        "Guide: world-roman-empire",
+        "data/atlases/europe/deep-dives.json",
         "data/world/roman-empire-complete.json"
       ]
     },
@@ -565137,7 +565669,7 @@
       ]
     },
     {
-      "title": "Weaverdyck, E. J. S. (2019). The Roman Empire frontiers across Africa, Arabia & Danube.",
+      "title": "Weaverdyck — The Roman Empire frontiers and imperial integration",
       "urls": [
         "https://doi.org/10.1515/9783110607741-009"
       ],
@@ -565147,6 +565679,7 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-roman-empire",
         "Guide: world-roman-frontiers",
         "data/atlases/europe/deep-dives.json",
         "data/world/roman-empire-complete.json"
@@ -570613,7 +571146,9 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
+        "Guide: world-babylonia",
         "Guide: world-mesopotamian-writing",
+        "data/atlases/asia-pacific/babylonia-deep-dives.json",
         "data/atlases/asia-pacific/mesopotamia-deep-dives.json"
       ]
     },
@@ -570707,6 +571242,21 @@
         "Guide: world-pre-1ma-world",
         "data/atlases/africa/hominin-fossils-deep-dives.json",
         "data/world/pre-1ma-world.json"
+      ]
+    },
+    {
+      "title": "Yannis A. Lolos — Land of Sikyon, Archaeology and History of a Greek City-State",
+      "urls": [
+        "https://www.ascsa.edu.gr/publications/book/?i=9780876615393"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "Guide: world-greek-roads-and-public-works",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json"
       ]
     },
     {

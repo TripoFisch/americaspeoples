@@ -54,6 +54,9 @@
       ],
       "guideIds": [
         "world-mesopotamian-writing"
+      ],
+      "themes": [
+        "accounts"
       ]
     },
     {
@@ -113,6 +116,9 @@
       ],
       "guideIds": [
         "world-mesopotamian-writing"
+      ],
+      "themes": [
+        "accounts"
       ]
     },
     {
@@ -231,6 +237,9 @@
       ],
       "guideIds": [
         "world-mesopotamian-writing"
+      ],
+      "themes": [
+        "accounts"
       ]
     },
     {
@@ -325,6 +334,9 @@
       ],
       "guideIds": [
         "world-mesopotamian-writing"
+      ],
+      "themes": [
+        "humor"
       ]
     },
     {
@@ -560,6 +572,9 @@
       ],
       "guideIds": [
         "world-mesopotamian-writing"
+      ],
+      "themes": [
+        "accounts"
       ]
     },
     {
@@ -654,6 +669,9 @@
       ],
       "guideIds": [
         "world-mesopotamian-writing"
+      ],
+      "themes": [
+        "accounts"
       ]
     },
     {
@@ -842,6 +860,9 @@
       ],
       "guideIds": [
         "world-mesopotamian-writing"
+      ],
+      "themes": [
+        "humor"
       ]
     },
     {
@@ -1218,6 +1239,432 @@
       ],
       "guideIds": [
         "world-mesopotamian-writing"
+      ]
+    },
+    {
+      "id": "meso-sumerian-proverb-1-12",
+      "title": "A joke about passing wind",
+      "language": "Sumerian",
+      "script": "Cuneiform transliteration",
+      "date": "Early second millennium BCE (proverb tradition)",
+      "place": "Mesopotamia (composite edition)",
+      "coordinates": null,
+      "genre": "Proverb",
+      "objectId": "ETCSL 1.12",
+      "themes": [
+        "humor"
+      ],
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "guideIds": [
+        "world-babylonia",
+        "world-mesopotamian-writing"
+      ],
+      "original": {
+        "kind": "text",
+        "text": "niŋ₂ ud-bi-ta la-ba-ŋal₂-la\nki-sikil tur ur₂ dam-ma-na-ka še₁₀ nu-ub-dur₂-re",
+        "sourceUrl": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000795.atf",
+        "license": "Ancient text · editorial transliteration excerpt",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "creator": "Electronic Text Corpus of Sumerian Literature editors via Oracc",
+        "note": "Composite transliteration of the complete short saying. The subscripts identify sign readings."
+      },
+      "translation": {
+        "text": "Here’s something that has never happened since time began: a young woman has never passed wind in her husband’s lap.",
+        "translator": "Tripofisch Atlas, based on the cited edition",
+        "sourceUrl": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000795.atf",
+        "kind": "excerpt",
+        "rightsNote": "Plain-English rendering checked against the Sumerian text and the Oxford edition. This is one saying from a longer collection."
+      },
+      "context": "The proverbial claim is absurdly sweeping for such a private moment. The double negative reflects how the punch line is framed in the source.",
+      "sources": [
+        {
+          "url": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000795.atf",
+          "title": "Electronic Text Corpus of Sumerian Literature editors via Oracc — source lines"
+        },
+        {
+          "url": "https://etcsl.orinst.ox.ac.uk/section6/tr6101.htm",
+          "title": "University of Oxford — English edition of the proverb collection"
+        }
+      ]
+    },
+    {
+      "id": "meso-sumerian-proverb-2-75",
+      "title": "My donkey is good at one thing",
+      "language": "Sumerian",
+      "script": "Cuneiform transliteration",
+      "date": "Early second millennium BCE (proverb tradition)",
+      "place": "Mesopotamia (composite edition)",
+      "coordinates": null,
+      "genre": "Proverb",
+      "objectId": "ETCSL 2.75",
+      "themes": [
+        "humor"
+      ],
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "guideIds": [
+        "world-babylonia",
+        "world-mesopotamian-writing"
+      ],
+      "original": {
+        "kind": "text",
+        "text": "anše-ŋu₁₀ kaš₄ kar-re-de₃ nu-mu-un-tum₂\neme ak-da mu-un-tum₂",
+        "sourceUrl": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000796.atf",
+        "license": "Ancient text · editorial transliteration excerpt",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "creator": "Electronic Text Corpus of Sumerian Literature editors via Oracc",
+        "note": "Composite transliteration of the complete short saying. The subscripts identify sign readings."
+      },
+      "translation": {
+        "text": "My donkey isn’t cut out for running. He’s cut out for braying!",
+        "translator": "Tripofisch Atlas, based on the cited edition",
+        "sourceUrl": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000796.atf",
+        "kind": "excerpt",
+        "rightsNote": "Plain-English rendering checked against the Sumerian text and the Oxford edition. This is one saying from a longer collection."
+      },
+      "context": "One of the animal sayings preserved in Sumerian proverb collections. The donkey is measured by what its owner actually gets out of it.",
+      "sources": [
+        {
+          "url": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000796.atf",
+          "title": "Electronic Text Corpus of Sumerian Literature editors via Oracc — source lines"
+        },
+        {
+          "url": "https://etcsl.orinst.ox.ac.uk/section6/tr6102.htm",
+          "title": "University of Oxford — English edition of the proverb collection"
+        }
+      ]
+    },
+    {
+      "id": "meso-sumerian-proverb-2-112",
+      "title": "The smith’s dog takes it out on the crockery",
+      "language": "Sumerian",
+      "script": "Cuneiform transliteration",
+      "date": "Early second millennium BCE (proverb tradition)",
+      "place": "Mesopotamia (composite edition)",
+      "coordinates": null,
+      "genre": "Proverb",
+      "objectId": "ETCSL 2.112",
+      "themes": [
+        "humor"
+      ],
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "guideIds": [
+        "world-babylonia",
+        "world-mesopotamian-writing"
+      ],
+      "original": {
+        "kind": "text",
+        "text": "ur simug-ke₄ {na₄}šu-min₃-e nu-mu-un-zig₃ pisaŋ₂ dug-a i-im-zig₃",
+        "sourceUrl": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000796.atf",
+        "license": "Ancient text · editorial transliteration excerpt",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "creator": "Electronic Text Corpus of Sumerian Literature editors via Oracc",
+        "note": "Composite transliteration of the complete short saying. The subscripts identify sign readings."
+      },
+      "translation": {
+        "text": "The smith’s dog couldn’t tip over the anvil, so it tipped over the basket and the pot.",
+        "translator": "Tripofisch Atlas, based on the cited edition",
+        "sourceUrl": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000796.atf",
+        "kind": "excerpt",
+        "rightsNote": "Plain-English rendering checked against the Sumerian text and the Oxford edition. This is one saying from a longer collection."
+      },
+      "context": "The proverb sets up an impossible task and ends with the dog making a mess of what it can reach.",
+      "sources": [
+        {
+          "url": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000796.atf",
+          "title": "Electronic Text Corpus of Sumerian Literature editors via Oracc — source lines"
+        },
+        {
+          "url": "https://etcsl.orinst.ox.ac.uk/section6/tr6102.htm",
+          "title": "University of Oxford — English edition of the proverb collection"
+        }
+      ]
+    },
+    {
+      "id": "meso-sumerian-proverb-5-77",
+      "title": "A dog walks into a tavern",
+      "language": "Sumerian",
+      "script": "Cuneiform transliteration",
+      "date": "Early second millennium BCE (proverb tradition)",
+      "place": "Mesopotamia (composite edition)",
+      "coordinates": null,
+      "genre": "Proverb",
+      "objectId": "ETCSL 5.77",
+      "themes": [
+        "humor"
+      ],
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "guideIds": [
+        "world-babylonia",
+        "world-mesopotamian-writing"
+      ],
+      "original": {
+        "kind": "text",
+        "text": "ur-gir₁₅-re eš₂-dam-še₃ in-kur₉-ma\nniŋ₂ na-me igi nu-mu-un-du₈\nne-en ŋal₂ taka₄-en-e-še",
+        "sourceUrl": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000799.atf",
+        "license": "Ancient text · editorial transliteration excerpt",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "creator": "Electronic Text Corpus of Sumerian Literature editors via Oracc",
+        "note": "Composite transliteration of the complete short saying. The subscripts identify sign readings."
+      },
+      "translation": {
+        "text": "A dog went into a tavern. “I can’t see anything. I’ll open this one!”",
+        "translator": "Tripofisch Atlas, based on the cited edition",
+        "sourceUrl": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000799.atf",
+        "kind": "excerpt",
+        "rightsNote": "Plain-English rendering checked against the Sumerian text and the Oxford edition. This is one saying from a longer collection."
+      },
+      "context": "The line never names what “this one” is. What an ancient listener supplied to make sense of the saying remains uncertain.",
+      "sources": [
+        {
+          "url": "https://github.com/oracc/etcslatf/blob/3263c779bc0c81ca863d2d0c3fb18ce15cba1d3e/build/atf/Q000799.atf",
+          "title": "Electronic Text Corpus of Sumerian Literature editors via Oracc — source lines"
+        },
+        {
+          "url": "https://etcsl.orinst.ox.ac.uk/section6/tr6105.htm",
+          "title": "University of Oxford — English edition of the proverb collection"
+        }
+      ]
+    },
+    {
+      "id": "meso-ea-nasir-copper",
+      "title": "Take the copper or leave",
+      "language": "Old Babylonian Akkadian",
+      "script": "Cuneiform transliteration",
+      "date": "About 1750 BCE",
+      "place": "Ur (Tell el-Muqayyar)",
+      "coordinates": [
+        46.1,
+        30.96
+      ],
+      "genre": "Complaint letter",
+      "objectId": "British Museum 131236 · CDLI P414985",
+      "themes": [
+        "humor"
+      ],
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "guideIds": [
+        "world-babylonia",
+        "world-mesopotamian-writing"
+      ],
+      "original": {
+        "kind": "text",
+        "text": "gu-ba-ri la da-am#-qu₂-tim\na-na ma-ar ši-ip-ri-ia\nta-aš-ku-un#-ma um-ma at-ta-ma\nšum-ma te-le-qe₂-a le-qe₂-a\nšum-ma [la] te#-le-qe₂-a at-la-ka",
+        "sourceUrl": "https://cdli.earth/artifacts/414985",
+        "license": "Ancient text · editorial transliteration excerpt",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "creator": "Cuneiform Digital Library Initiative",
+        "note": "Obverse lines 11–15. Brackets mark restored signs and # marks damage in the transcription."
+      },
+      "translation": {
+        "text": "You put poor-quality ingots in front of my messenger and said, “If you want to take them, take them. If you don’t, go away.”",
+        "translator": "Tripofisch Atlas, based on the cited edition",
+        "sourceUrl": "https://cdli.earth/artifacts/414985",
+        "kind": "excerpt",
+        "rightsNote": "Plain-English rendering of the displayed lines."
+      },
+      "context": "Nanni writes to Ea-nāṣir over copper he says was worse than promised. The brusque instruction is Nanni’s account of what the merchant said.",
+      "sources": [
+        {
+          "url": "https://cdli.earth/artifacts/414985",
+          "title": "Cuneiform Digital Library Initiative — source lines"
+        },
+        {
+          "url": "https://www.britishmuseum.org/collection/object/W_1953-0411-71",
+          "title": "British Museum — the complaint tablet"
+        }
+      ]
+    },
+    {
+      "id": "meso-obta-412464",
+      "title": "An orchard ledger under Hammurabi",
+      "language": "Old Babylonian Akkadian",
+      "script": "Cuneiform transliteration",
+      "date": "About 1758 BCE (OBTA catalogue dating)",
+      "place": "Larsa (Tell as-Senkereh)",
+      "coordinates": [
+        45.85,
+        31.29
+      ],
+      "genre": "Tabular account",
+      "objectId": "BM 022738 · CDLI P412464",
+      "themes": [
+        "accounts"
+      ],
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "guideIds": [
+        "world-babylonia",
+        "world-mesopotamian-writing"
+      ],
+      "original": {
+        "kind": "text",
+        "text": "{giš}KIRI₆ GIBIL … im-du-ud | LÁL.Ì | MU {id₂}ha-am-mu-ra-bi-nu-hu-uš-ni-ši\n1(IKU){gana₂} | 1(U) 2(AŠ) <GUR>",
+        "sourceUrl": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_22738.ods.atf",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "creator": "Eleanor Robson, Old Babylonian Tabular Accounts",
+        "note": "Selected columns from the obverse; bars indicate column breaks. Signs are presented in transliteration."
+      },
+      "translation": {
+        "text": "New orchard … he measured out [the amount] | Arrears | Year of the watercourse “Hammurabi is the abundance of the people”\n1 iku = 12 gur",
+        "translator": "Tripofisch Atlas, based on the cited edition",
+        "sourceUrl": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_22738.ods.atf",
+        "kind": "excerpt",
+        "rightsNote": "Plain-English rendering of the displayed lines.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "context": "The account sets out orchard measurements and carries a column for arrears. Iku measures area and gur measures capacity. The year name refers to a watercourse.",
+      "sources": [
+        {
+          "url": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_22738.ods.atf",
+          "title": "Eleanor Robson, Old Babylonian Tabular Accounts — source lines"
+        },
+        {
+          "url": "https://cdli.earth/artifacts/412464",
+          "title": "Cuneiform Digital Library Initiative — tablet catalogue record"
+        },
+        {
+          "url": "https://oracc.museum.upenn.edu/obta/",
+          "title": "Oracc — Old Babylonian Tabular Accounts"
+        },
+        {
+          "url": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00cat/obta-p.xml",
+          "title": "Old Babylonian Tabular Accounts — catalogue dates and places"
+        }
+      ]
+    },
+    {
+      "id": "meso-obta-412465",
+      "title": "Four shares of a Babylonian meadow",
+      "language": "Old Babylonian Akkadian",
+      "script": "Cuneiform transliteration",
+      "date": "About 1758 BCE (OBTA catalogue dating)",
+      "place": "Larsa (Tell as-Senkereh)",
+      "coordinates": [
+        45.85,
+        31.29
+      ],
+      "genre": "Tabular account",
+      "objectId": "BM 085205 · CDLI P412465",
+      "themes": [
+        "accounts"
+      ],
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "guideIds": [
+        "world-babylonia",
+        "world-mesopotamian-writing"
+      ],
+      "original": {
+        "kind": "text",
+        "text": "[4(BURʾU)]{gana₂} | 4(BURʾU){gana₂} | 4(BURʾU){gana₂} | 4(BURʾU){gana₂} | 2(ŠAR₂) 4(BURʾU){gana₂} | A.GÀR ni-ki-is-sà-ta-a",
+        "sourceUrl": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_85205.ods.atf",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "creator": "Eleanor Robson, Old Babylonian Tabular Accounts",
+        "note": "Selected columns from the obverse; bars indicate column breaks. Signs are presented in transliteration."
+      },
+      "translation": {
+        "text": "[40] bur | 40 bur | 40 bur | 40 bur | 160 bur total | Nikissataya meadow",
+        "translator": "Tripofisch Atlas, based on the cited edition",
+        "sourceUrl": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_85205.ods.atf",
+        "kind": "excerpt",
+        "rightsNote": "Plain-English rendering of the displayed lines.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "context": "A ruled land account assigns four shares and adds them in a total column. A bur is a measure of area.",
+      "sources": [
+        {
+          "url": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_85205.ods.atf",
+          "title": "Eleanor Robson, Old Babylonian Tabular Accounts — source lines"
+        },
+        {
+          "url": "https://cdli.earth/artifacts/412465",
+          "title": "Cuneiform Digital Library Initiative — tablet catalogue record"
+        },
+        {
+          "url": "https://oracc.museum.upenn.edu/obta/",
+          "title": "Oracc — Old Babylonian Tabular Accounts"
+        },
+        {
+          "url": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00cat/obta-p.xml",
+          "title": "Old Babylonian Tabular Accounts — catalogue dates and places"
+        }
+      ]
+    },
+    {
+      "id": "meso-obta-412468",
+      "title": "Counting the shortfall in a work crew",
+      "language": "Old Babylonian Akkadian",
+      "script": "Cuneiform transliteration",
+      "date": "About 1792 BCE (OBTA catalogue dating)",
+      "place": "Larsa (Tell as-Senkereh)",
+      "coordinates": [
+        45.85,
+        31.29
+      ],
+      "genre": "Tabular account",
+      "objectId": "BM 085260 · CDLI P412468",
+      "themes": [
+        "accounts"
+      ],
+      "atlasIds": [
+        "asia-pacific"
+      ],
+      "guideIds": [
+        "world-babylonia",
+        "world-mesopotamian-writing"
+      ],
+      "original": {
+        "kind": "text",
+        "text": "6 | 5 | 1 | i-gi-gi\n3.1/3 | 2 | 1.1/3 | a-bu-um-DINGIR",
+        "sourceUrl": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_85260.ods.atf",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "creator": "Eleanor Robson, Old Babylonian Tabular Accounts",
+        "note": "Selected columns from the obverse; bars indicate column breaks. Signs are presented in transliteration."
+      },
+      "translation": {
+        "text": "Igigi: 6 available, 5 checked, 1 short.\nAbum-ili: 3⅓ available, 2 checked, 1⅓ short.",
+        "translator": "Tripofisch Atlas, based on the cited edition",
+        "sourceUrl": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_85260.ods.atf",
+        "kind": "excerpt",
+        "rightsNote": "Plain-English rendering of the displayed lines.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "context": "The columns in the labor ledger compare an expected amount, a checked amount and a shortfall. Fractions follow the accounting units on the tablet.",
+      "sources": [
+        {
+          "url": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00atf/bm_85260.ods.atf",
+          "title": "Eleanor Robson, Old Babylonian Tabular Accounts — source lines"
+        },
+        {
+          "url": "https://cdli.earth/artifacts/412468",
+          "title": "Cuneiform Digital Library Initiative — tablet catalogue record"
+        },
+        {
+          "url": "https://oracc.museum.upenn.edu/obta/",
+          "title": "Oracc — Old Babylonian Tabular Accounts"
+        },
+        {
+          "url": "https://github.com/oracc/obta/blob/87c98868dc0c01be0dfa779d293644d716547cc1/00cat/obta-p.xml",
+          "title": "Old Babylonian Tabular Accounts — catalogue dates and places"
+        }
       ]
     }
   ]

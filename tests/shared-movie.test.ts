@@ -28,6 +28,17 @@ test('contextual chapters reach their dated event without revealing later same-y
  const stop=beagle.stops.find(s=>s.recordId)!;
  assert.equal(storySceneDate({year:Math.floor(dateValue(stop.arrival)),recordIds:[stop.recordId!]},[],voyages),dateValue(stop.arrival));
 });
+test('scene dates retain separate years and follow a replacement voyage list', () => {
+  const records = [{id: 'shared', time: {eventDate: '1839-08-15'}}];
+  const departure = {...beagle.stops[0], recordId: 'shared', arrival: '1839-09-01'};
+  const later = {...departure, arrival: '1839-12-01'};
+  const nextYear = {...departure, arrival: '1840-02-01'};
+  const firstCatalogue = [{...beagle, stops: [departure, nextYear]}, {...beagle, stops: [later]}];
+  const scene = {year: 1839, recordIds: ['shared']};
+  assert.equal(storySceneDate(scene, records, firstCatalogue), dateValue(later.arrival));
+  assert.equal(storySceneDate({...scene, year: 1840}, records, firstCatalogue), dateValue(nextYear.arrival));
+  assert.equal(storySceneDate(scene, records, []), dateValue('1839-08-15'));
+});
 test("every itinerary omits off-scope time but retains Pacific and American travel", () => {
   assert.equal(inAtlas([-4, 50]), false);
   assert.equal(inAtlas([57, -20]), false);

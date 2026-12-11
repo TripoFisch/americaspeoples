@@ -1,6 +1,6 @@
 # Release downloads and withdrawn legacy bundles
 
-Build the current source with `npm run build` to create the current self-host package in `release/`. Current project and third-party license notices travel with that package.
+Run `npm run package:selfhost` to create the self-host ZIP and its checksum in `release/`. The ZIP includes the project and third-party license notices.
 
 The v0.3.0–v0.6.0 ZIP bundles formerly stored in this directory included raw research reports whose public redistribution permission has not been established. They have been withdrawn from the current source tree and retained byte-for-byte in the owner's private archive. Historical checksum manifests are retained as provenance, not as current download offers. Earlier v0.1–v0.2 bundles remain as compatibility fixtures and have not been relicensed retroactively.
 

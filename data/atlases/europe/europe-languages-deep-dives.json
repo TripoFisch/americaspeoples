@@ -10,7 +10,7 @@
       "category": "languages",
       "title": "Indo-European Languages: Steppes, Anatolia & the Hybrid Origin Debate",
       "description": "How Sanskrit, Greek, Latin, Celtic, Slavic, Iranian, Germanic, and Hittite branched across Eurasia—and what 2023 linguistics and archaeogenomics reveal.",
-      "intro": "Stretching from Icelandic sagas and Welsh poetry to Persian ghazals and Sanskrit grammar before 1500 CE, the Indo-European family shares unmistakable regular cognates for kinship, wheels, yokes, and counting. Explaining how it spread bridges Bronze Age Yamnaya horse pastoralists with older Fertile Crescent farmers.",
+      "intro": "Start with the written evidence at Hattusha, then compare it with the dates of languages and ancestry elsewhere on the map. Archaeology, genetics and similarities between languages reach different parts of the origin debate.",
       "scope": "Reviews classical historical linguistics, cuneiform Hittite tablets, ancient Steppe genomes, and Heggarty et al. (2023) hybrid phylogenetic dates.",
       "map": {
         "bounds": [
@@ -74,49 +74,53 @@
               "https://doi.org/10.1073/pnas.2122084119"
             ]
           }
-        ]
+        ],
+        "heading": "Written languages, archaeological settings and proposed dispersal areas"
       },
       "sections": [
         {
-          "heading": "Anatolian, Steppe, and 2023 Hybrid Phylogenies",
+          "heading": "Anatolia, the steppe and the hybrid proposal",
           "paragraphs": [
             {
-              "text": "For decades scholars debated whether Indo-European spread outward from early Anatolian farmers (~8000 BP) or Bronze Age Yamnaya steppe herders (~5000 BP). Dense ancient DNA sampling proved both demographic pulses occurred sequentially across western Eurasia.",
+              "text": "One model links early language dispersal to the spread of farming from Anatolia. A later model places a major expansion on the Pontic–Caspian steppe. Ancient DNA can detect movements of populations, but language is learned and can spread in other ways.",
               "sources": [
                 "https://doi.org/10.1126/science.abg0818",
                 "https://doi.org/10.1073/pnas.2122084119"
               ]
             },
             {
-              "text": "Heggarty et al. (2023) in Science proposed a hybrid synthesis from densely sampled core vocabulary trees (~8,100 BP root south of the Caucasus with later secondary steppe amplification into Europe and Central-South Asia), sparking lively integration with Steppe chariot and Tocharian Tarim archaeology.",
+              "text": "A 2023 vocabulary analysis proposes an early split south of the Caucasus, around 8,100 years ago in its model, with later spread through the steppe. That date depends on the language relationships and chronological assumptions used.",
               "sources": [
                 "https://doi.org/10.1126/science.abg0818"
               ]
             }
-          ]
+          ],
+          "period": "Competing models"
         },
         {
-          "heading": "Written monuments from Mycenaean Linear B to Vedic hymns",
+          "heading": "What the early texts record",
           "paragraphs": [
             {
-              "text": "Comparing Hittite cuneiform archives (c. 1650 BCE), Mycenaean Greek Linear B clay accounts (c. 1400 BCE), oral-transmitted Rigvedic Sanskrit, and Avestan hymns anchored the comparative method that established regular phonological laws across Eurasian branches.",
+              "text": "Hittite survives in cuneiform tablets and early Greek in Linear B accounts. Vedic Sanskrit and Avestan hymns stand in different traditions of preservation. Recurring correspondences across their words help establish linguistic relationships. Their surviving dates set limits on what can be observed directly.",
               "sources": [
                 "https://doi.org/10.1126/science.abg0818"
               ]
             }
-          ]
+          ],
+          "period": "Second millennium BCE onward"
         },
         {
-          "heading": "Maritime Latin–Romance, Slavic, and Indo-Iranian branches",
+          "heading": "Languages in trade, administration and everyday writing",
           "paragraphs": [
             {
-              "text": "Along Eurasia’s eastern and western extremes, Latin diversified into Mediterranean Romance languages while Middle Iranian (Sogdian, Persian), Indo-Aryan Prakrits, and Tocharian manuscripts along the Taklamakan rim documented Indo-European vitality deep across Inner and South Asia.",
+              "text": "Latin developed into Romance languages around the Mediterranean and beyond. Iranian, Indo-Aryan and Tocharian texts document different branches farther east. Individual manuscripts and inscriptions place speakers or writers in specific settings. Their findspots alone cannot trace how the languages reached those places.",
               "sources": [
                 "https://doi.org/10.1073/pnas.2122084119",
                 "https://doi.org/10.1080/00438243.2025.2604285"
               ]
             }
-          ]
+          ],
+          "period": "Historical branches"
         }
       ],
       "sources": [

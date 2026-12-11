@@ -79,5 +79,10 @@ try{
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   await media.screenshot({path:`test-results/${id}-media-phone.png`});
  }
+ await page.setViewportSize({width:390,height:844});
+ await page.goto(fixture.url+'sites/world-pre-1ma-world.html');
+ assert.ok(await page.locator('#reading-1 > p .world-citations').last().locator('a').count()>10);
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),
+  'the early-hominin catalogue wraps long citation groups within the viewport');
  assert.deepEqual(errors,[]);console.log('PASS regional deep dives, full-area maps, dated finds, canonical voyage round trip, licensed media and mobile layouts.');
 }finally{await fixture.close();}

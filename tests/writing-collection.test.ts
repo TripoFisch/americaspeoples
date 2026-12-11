@@ -22,3 +22,12 @@ test('image witnesses need self-hosted verified asset metadata',()=>{
  assert.equal(validateWritingExamples([e]).length,1);
  const html=writingCollectionHTML([e]);assert.match(html,/writing-media\/letter-one.jpg/);assert.doesNotMatch(html,/src="https:/);
 });
+test('reading themes and complete edition links use the validated catalogue',()=>{
+ const themed={...entry,themes:['humor'],translation:{...entry.translation,fullEditionUrl:url}};
+ const examples=validateWritingExamples([themed]);
+ const html=writingCollectionHTML(examples);
+ assert.match(html,/data-writing-themes="humor"/);
+ assert.match(html,/Read the complete English translation line by line/);
+ assert.throws(()=>validateWritingExamples([{...themed,themes:['toString']}]));
+ assert.throws(()=>validateWritingExamples([{...themed,translation:{...themed.translation,fullEditionUrl:'https://unlisted.test/'}}]));
+});

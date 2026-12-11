@@ -9,7 +9,7 @@
       "category": "subjects",
       "title": "Ötzi and the Copper Age Alps",
       "description": "Read the archaeological evidence from one traveller’s equipment, last meals, body and Alpine findspot.",
-      "intro": "A Copper Age man died near an Alpine pass almost 5,300 years before two hikers saw his body emerge from melting ice in 1991. He left an axe, a bow, clothing, food residues and other traces rarely preserved together. Each tells part of his history. The landscape, museum and laboratory archives also show how interpretations of his last journey and death have changed.",
+      "intro": "Start at the hollow near Tisenjoch where hikers found Ötzi in 1991. Then follow the evidence from his clothing, axe and last meal to the studies of his route and wounds.",
       "scope": "A close look at the man known as Ötzi, the site near Tisenjoch, and the evidence collected from his body and belongings. Modern discovery and research dates appear alongside independently dated Copper Age evidence.",
       "relatedGuideIds": [
         "world-cold-preserved-people",
@@ -107,26 +107,28 @@
               "https://www.iceman.it/en/the-research/milestones"
             ]
           }
-        ]
+        ],
+        "heading": "The Alpine discovery, possible travel corridor and museum"
       },
       "sections": [
         {
-          "heading": "A discovery at the Alpine watershed",
+          "heading": "Finding the body and recovering the objects",
           "paragraphs": [
             {
-              "text": "Erika and Helmut Simon found the exposed body on 19 September 1991 while hiking in the Ötztal Alps. The find was initially treated as a comparatively recent death and Austrian responders helped recover it. A survey put the shallow hollow on the Italian side of a boundary close to the watershed. Further fieldwork recovered material from the ice and the hollow during successive visits. A bearskin cap recovered in the 1992 excavation is one reason to distinguish the first discovery from recovery of the assemblage.",
+              "text": "Erika and Helmut Simon found the exposed body on 19 September 1991. Austrian responders initially treated it as a recent death. A survey placed the hollow on the Italian side of the boundary. Later excavation recovered more objects, including the bearskin cap in 1992.",
               "sources": [
                 "https://www.iceman.it/en/oetzi/the-discovery",
                 "https://bora.uib.no/bora-xmlui/bitstream/handle/11250/3054486/09596836221126133.pdf?sequence=1"
               ]
             }
-          ]
+          ],
+          "period": "1991–1992"
         },
         {
-          "heading": "How old was he?",
+          "heading": "Two kinds of age",
           "paragraphs": [
             {
-              "text": "Radiocarbon measurements on the remains place the man within 3350–3120 calibrated BCE. The range expresses the relationship between measured carbon and the calibration curve. It spans more than two centuries because a carbon measurement does not usually resolve an exact historical year. He lived in the Alpine Copper Age, when people worked copper and also depended heavily on stone, wood, hide and plant fibres. Estimates of about 45 years of age come from anatomical evidence and are a separate question from radiocarbon age.",
+              "text": "Radiocarbon dates place Ötzi in the Copper Age. The calibrated range spans more than two centuries. His estimated age at death, about 45, comes from examining the body.",
               "sources": [
                 "https://www.sciencedirect.com/science/article/abs/pii/S0168583X99011969",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC10504632/",
@@ -136,10 +138,10 @@
           ]
         },
         {
-          "heading": "The high hollow and changing ice",
+          "heading": "Why the hollow matters",
           "paragraphs": [
             {
-              "text": "The body lay in a small depression near Tisenjoch at around 3,210 metres. Earlier descriptions emphasised protection from moving glacier ice. A later study re-examined the recovery records and nearby ice-core research and proposed that the location was repeatedly exposed or flooded during warm conditions. That model can account for some movement or altered positions of the artefacts after death. How often thaw exposed material and the precise initial positions of the body and objects remain open questions.",
+              "text": "The body lay in a hollow around 3,210 metres above sea level. Early accounts stressed protection from moving ice. A later study proposed repeated thawing or flooding. That could explain movement of the objects, although the original positions and number of thaw episodes remain uncertain.",
               "sources": [
                 "https://www.iceman.it/en/oetzi/the-discovery",
                 "https://bora.uib.no/bora-xmlui/bitstream/handle/11250/3054486/09596836221126133.pdf?sequence=1",
@@ -149,34 +151,36 @@
           ]
         },
         {
-          "heading": "From plants to a proposed final ascent",
+          "heading": "Moss, pollen and the last ascent",
           "paragraphs": [
             {
-              "text": "A study recorded 75 kinds of moss and liverwort among materials from the find, many of which do not grow at the high-altitude hollow today. Researchers compared species from the soil, clothing and intestines with habitats elsewhere in the Alps. Together with pollen examined in different gut samples, the plants support a possible route northward through Val Senales, with changes of elevation in the earlier stages. Environmental distributions shifted after the Copper Age and people can carry plants indirectly. The evidence supports a corridor and an elevation sequence with room for more than one itinerary.",
+              "text": "Researchers compared mosses and liverworts from the find and pollen from the intestines with habitats at different heights. The plants support travel through a corridor including Val Senales. Some plants can be carried indirectly, and habitats have shifted, leaving the precise route open.",
               "sources": [
                 "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0223752",
                 "https://www.sciencedirect.com/science/article/pii/S0277379106003465"
               ]
             }
-          ]
+          ],
+          "period": "The possible route"
         },
         {
-          "heading": "Food in the stomach",
+          "heading": "What survived in the stomach",
           "paragraphs": [
             {
-              "text": "The stomach’s location was clarified in later imaging, making a new set of samples available separately from intestinal residues. Analysis of fats, proteins, DNA and microscopic remains linked the last meal to Alpine ibex, red deer and einkorn wheat. Researchers also found traces of bracken, whose role is unresolved. The meal contained a large proportion of fat, an energy-rich food in a high-altitude setting. A preserved meal is a short record of a person’s food rather than a full account of diet throughout life.",
+              "text": "Later imaging helped locate the stomach. Tests found evidence of ibex, red deer and einkorn, with a large proportion of fat. The role of bracken traces is uncertain. One meal offers a brief view of his diet.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC6065529/",
                 "https://www.iceman.it/en/the-research/milestones"
               ]
             }
-          ]
+          ],
+          "period": "The last meal"
         },
         {
-          "heading": "How the clothes were made",
+          "heading": "Identifying the hides",
           "paragraphs": [
             {
-              "text": "His surviving clothes include leggings, a coat, footwear, a cap and materials stitched from different hides. Mitochondrial DNA from sampled hides identified sheep and goat among components of the clothing, brown bear in the cap and roe deer in the quiver. A leather component of the footwear yielded cattle DNA. These objects show how domestic animals and hunted animals could contribute different materials to one traveller’s kit. Analyses identify particular samples and the clothing may have been repaired or remade over time.",
+              "text": "DNA from sampled clothing parts identifies several animals, including sheep and goat. The cap yielded brown bear DNA, the quiver roe deer and a footwear component cattle. Each result refers to the piece sampled. Repairs and replacements may have changed how the clothes were assembled.",
               "sources": [
                 "https://www.iceman.it/en/oetzi/equipment",
                 "https://www.nature.com/articles/srep31279"
@@ -185,22 +189,23 @@
           ]
         },
         {
-          "heading": "An axe with a long material history",
+          "heading": "Where the axe metal came from",
           "paragraphs": [
             {
-              "text": "A haft of yew held a copper blade. Residue and construction details show that Late Neolithic or Copper Age builders combined materials with different mechanical properties. Lead isotope ratios in the copper matched ore sources in southern Tuscany better than others tested in the study. The result establishes a material connection between places far apart. Whether an axe, a blade, copper stock or material transferred through several hands travelled that distance remains unresolved.",
+              "text": "A copper blade was fitted to a yew handle. Lead isotope results match tested ore sources in southern Tuscany. The metal travelled a long distance, possibly through trade in raw copper, a blade or a finished axe.",
               "sources": [
                 "https://www.iceman.it/en/oetzi/equipment",
                 "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0179263"
               ]
             }
-          ]
+          ],
+          "period": "Copper and wood"
         },
         {
-          "heading": "Flint, a bow and work still in progress",
+          "heading": "An unfinished bow and used tools",
           "paragraphs": [
             {
-              "text": "Ötzi had a small stone-tool kit that included a dagger and arrowheads. Wear and chipped edges let researchers ask how pieces were made, used and sharpened. The bow that survived was unfinished, and the quiver contained both finished arrows and incomplete shafts. Flint studies link raw materials to more than one Alpine source area. Some pieces were heavily used or recently resharpened, yet the kit does not tell us how he had acquired each piece or why some equipment was unfinished.",
+              "text": "The kit included a flint dagger, arrowheads, an unfinished bow and incomplete shafts. Wear and sharpened edges show tools in use and repair. Flint sources suggest access to more than one part of the Alps, with the circumstances of each acquisition unknown.",
               "sources": [
                 "https://www.iceman.it/en/oetzi/equipment",
                 "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0198292"
@@ -209,23 +214,24 @@
           ]
         },
         {
-          "heading": "An injury visible under the skin",
+          "heading": "What imaging shows",
           "paragraphs": [
             {
-              "text": "Imaging revealed a stone arrowhead in the left shoulder region. An earlier CT study traced damage to the subclavian artery and proposed fatal haemorrhage. A 2025 reconstruction identified a local haematoma and considered whether the wound caused immediate death. Serious bleeding remains plausible, including bleeding outside the body, and the study leaves the time between injury and death open. A wound on his hand and debated signs of head injury add context. They do not identify another person, a motive or a complete order of events.",
+              "text": "Imaging found an arrowhead in the left shoulder and evidence of bleeding. An earlier study proposed fatal arterial bleeding. A later reconstruction revisited whether death followed immediately. The hand wound and debated signs of head injury leave the sequence and circumstances open.",
               "sources": [
                 "https://www.iceman.it/en/oetzi/the-body",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354122/",
                 "https://www.sciencedirect.com/science/article/abs/pii/S0305440307000039"
               ]
             }
-          ]
+          ],
+          "period": "The wounds"
         },
         {
           "heading": "Tattoos, joints and a stomach microbe",
           "paragraphs": [
             {
-              "text": "Multispectral imaging helped researchers map 61 tattoos, mainly lines and crosses. Some lie near joints affected by degenerative changes. A possible therapeutic purpose has been proposed, while the social meaning and technique of each mark cannot be read straight from its location. An ancient genome of Helicobacter pylori was also recovered from his stomach. It gives researchers evidence about the bacterium’s history and his exposure to it, with different evidence needed to establish which symptoms he experienced.",
+              "text": "Imaging mapped 61 tattoos, some near joints with signs of wear. A therapeutic use has been proposed. Their placement alone cannot establish a purpose. A genome recovered from a stomach bacterium offers evidence about its history and past exposure.",
               "sources": [
                 "https://www.iceman.it/en/oetzi/the-body",
                 "https://www.sciencedirect.com/science/article/pii/S2352409X15301772",
@@ -235,10 +241,10 @@
           ]
         },
         {
-          "heading": "What the new genome changed",
+          "heading": "Ancestry and appearance estimates",
           "paragraphs": [
             {
-              "text": "The high-coverage genome published in 2023 reduced problems from contamination that affected earlier genetic work. Statistical models found an unusually high proportion of ancestry related to early Anatolian farmers among the European comparisons used, and no detectable steppe-related ancestry in that model. Variants also suggested relatively dark skin and a predisposition to male-pattern baldness. Phenotype probabilities and ancestry estimates refer to one individual and depend on the samples and models used. They cannot assign a modern national or ethnic identity to the man.",
+              "text": "A higher-coverage genome reduced contamination concerns. The study estimated substantial ancestry related to early Anatolian farmers and detected no steppe-related ancestry in its model. Other variants suggested relatively dark skin and a predisposition to male-pattern baldness. These are estimates for one individual and depend on the model and comparison samples.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC10504632/"
               ]
@@ -246,10 +252,10 @@
           ]
         },
         {
-          "heading": "Keeping a person and his things in care",
+          "heading": "Why the environment is monitored",
           "paragraphs": [
             {
-              "text": "The South Tyrol Museum of Archaeology maintains a cold chamber and monitors the body’s environment. Conservation takes continuing observation, because even well-preserved tissue and organic materials are vulnerable once recovered. Photography and three-dimensional records allow certain spatial questions to be examined without repeatedly moving the remains. The map separates the recovery area from the museum so an institutional address never stands in for an ancient location.",
+              "text": "The museum keeps the body in a monitored cold chamber. Photographs and three-dimensional records let researchers ask some spatial questions while limiting disturbance. The map distinguishes the discovery site from the place of care.",
               "sources": [
                 "https://www.iceman.it/en/oetzi/the-body",
                 "https://www.iceman.it/en/the-research/milestones",
@@ -330,7 +336,8 @@
                 "https://www.nature.com/articles/s41598-020-77518-9"
               ]
             }
-          ]
+          ],
+          "period": "Evidence at a glance"
         }
       ],
       "sources": [
@@ -443,7 +450,7 @@
       "category": "subjects",
       "title": "People preserved in cold landscapes",
       "description": "Compare glacier recoveries, dry Arctic graves and ice-filled Altai burial chambers across the Northern Hemisphere.",
-      "intro": "Cold can preserve clothing, hair, food residues and skin, but the circumstances differ from place to place. Some people died while travelling and were recovered from ice or meltwater. Others were buried by their communities and preserved in dry graves or frozen chambers. The histories of who studied, cared for and returned these people differ as much as their preservation.",
+      "intro": "Follow five landscapes where cold helped preserve people and objects. An Alpine hollow, sheltered Arctic graves and frozen Altai burial chambers each offer a different account of what survived, how it was studied and who decides how it should be cared for.",
       "scope": "Selected northern cases from the Alps, Greenland, northwestern North America and the Altai. The companion Andean guide treats high-elevation Inca offerings separately.",
       "relatedGuideIds": [
         "world-otzi",
@@ -571,7 +578,8 @@
               "https://www.journals.uchicago.edu/doi/full/10.1086/725428"
             ]
           }
-        ]
+        ],
+        "heading": "Glaciers, sheltered graves and frozen chambers"
       },
       "sections": [
         {
@@ -586,64 +594,69 @@
                 "https://www.cambridge.org/core/journals/american-antiquity/article/abs/radiocarbon-dating-and-dietary-stable-isotope-analysis-of-kwaday-dan-tsinchi/BABC04F071AA84487A6200073417356A"
               ]
             }
-          ]
+          ],
+          "period": "Preservation"
         },
         {
           "heading": "Ötzi and the Tisenjoch hollow",
           "paragraphs": [
             {
-              "text": "Ötzi died in the late fourth millennium BCE. Hikers found him in 1991 near the Austria–Italy border. A shallow hollow and changing snow and ice protected many of his belongings. Research continues into whether the find underwent repeated episodes of melt, exposure and displacement. It is possible to read the arrow wound and compare the materials in his toolkit even when the precise way the body reached the hollow is unresolved.",
+              "text": "Hikers found Ötzi in 1991 near the Austria–Italy border. Snow and ice in a shallow hollow protected clothing and tools alongside his body. Researchers continue to study whether melting exposed or moved the finds. The arrow wound and the materials in the toolkit can be studied even while that question remains open.",
               "sources": [
                 "https://www.iceman.it/en/oetzi/the-discovery",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC10504632/",
                 "https://bora.uib.no/bora-xmlui/bitstream/handle/11250/3054486/09596836221126133.pdf?sequence=1"
               ]
             }
-          ]
+          ],
+          "period": "Late fourth millennium BCE"
         },
         {
-          "heading": "A traveller of another Alpine age",
+          "heading": "A traveller on the Theodul glacier",
           "paragraphs": [
             {
-              "text": "Coins, shoes, arms and equipment from the Theodul glacier in Switzerland point to an early modern traveller, with the coins supporting a date around 1600. This was a different period of travel and trade across the Alps, and the assemblage speaks through objects with a different material history. The familiar label “mercenary” is a historical nickname. The traveller’s occupation remains uncertain and the objects’ movements in the ice make their original arrangement difficult to reconstruct.",
+              "text": "Coins help date the shoes, weapons and other equipment found with a traveller on the Theodul glacier in Switzerland. “Mercenary” is a nickname. The traveller’s occupation is unknown, and movement in the ice complicates the original arrangement of the finds.",
               "sources": [
                 "https://www.vs.ch/de/web/culture/medienmitteilung/-/asset_publisher/IiTNSXd7pGMs/content/une-exposition-consacree-au-mercenaire-du-col-du-theodul-1/",
                 "https://doi.org/10.1558/JGA.V2I1.27232"
               ]
             }
-          ]
+          ],
+          "period": "Around 1600 CE"
         },
         {
           "heading": "A community burial near Uummannaq",
           "paragraphs": [
             {
-              "text": "At Qilakitsoq, two graves held six women and two boys buried in skins and clothing. Greenland’s National Museum and Archives dates the burial group to around 1475 and discusses family relationships spanning the two graves. Hans and Jokum Grønvold found them in 1972. Dry and cold conditions in the sheltered graves preserved several of the people. The death of all eight has no established single explanation. The burial grouping describes how they were cared for after death.",
+              "text": "At Qilakitsoq, cold and dry graves preserved six women and two boys buried in skins and clothing. Greenland’s National Museum and Archives dates the group to about 1475. The graves preserve information about family relationships and burial practices. The cause of the deaths remains uncertain.",
               "sources": [
                 "https://en.nka.gl/museum/exhibitions/new-people-the-thule-culture/qilakitsormiut/",
                 "https://tidsskrift.dk/meddrgroenland_man_soc/article/view/146585",
                 "https://tidsskrift.dk/meddrgroenland_man_soc/article/view/146593"
               ]
             }
-          ]
+          ],
+          "period": "Around 1475 CE"
         },
         {
-          "heading": "Garments, skin and change after recovery",
+          "heading": "Inuit clothing and its preservation",
           "paragraphs": [
             {
-              "text": "Inuit seamstresses selected and worked animal skins into garments suited to Arctic conditions. The graves preserved details of seams, layering and how garments fit together. The evidence also includes amulets and skin markings. Conservation investigations after recovery addressed damage from fungi, an illustration of how organisms and humidity can become problems under new conditions. Each current display and research collection has a different history from the people’s original clothing and burial.",
+              "text": "Skins, seams and layers show how Inuit seamstresses made clothing suited to Arctic conditions. The graves also preserved amulets and skin markings. After recovery, conservators addressed fungal damage: new conditions can rapidly alter material that survived for centuries.",
               "sources": [
                 "https://en.nka.gl/museum/exhibitions/new-people-the-thule-culture/qilakitsormiut/",
                 "https://tidsskrift.dk/meddrgroenland_man_soc/article/view/146586",
                 "https://tidsskrift.dk/meddrgroenland_man_soc/article/download/146603/189821"
               ]
             }
-          ]
+          ],
+          "period": "Conservation"
         },
         {
-          "heading": "A person found in Champagne and Aishihik territory",
+          "heading": "Kwäday Dän Ts’ìnchi",
           "paragraphs": [
             {
-              "text": "In 1999, hunters encountered frozen remains in the Tatshenshini-Alsek region. Champagne and Aishihik First Nations led work concerning the person they named Kwäday Dän Ts’ìnchi, often translated as Long Ago Person Found. Radiocarbon modelling that combined bone collagen with a robe put the man between about 1670 and 1850 calibrated CE. Earlier dates on associated objects had suggested a different age. Marine foods affect radiocarbon interpretation, and objects that appear together after melting can have entered the landscape at different times.",
+              "text": "Hunters found frozen remains in the Tatshenshini-Alsek region in 1999. Champagne and Aishihik First Nations led work on the person they named Kwäday Dän Ts’ìnchi, or Long Ago Person Found. Dating his bone and robe together suggests about 1670–1850 CE. Marine foods and how nearby objects became associated with the find affect the dating.",
               "sources": [
                 "https://cafn.ca/wp-content/uploads/2022/03/Kwaday_Dan_Tsinchi_Newsletter_March_2009.pdf",
                 "https://cafn.ca/about/map-of-traditional-territory/",
@@ -651,20 +664,22 @@
                 "https://nrs.objectstore.gov.bc.ca/kuwyyf/tatshenshini_alsek_park_map_ef7b1eeb03.pdf"
               ]
             }
-          ]
+          ],
+          "period": "About 1670–1850 CE"
         },
         {
-          "heading": "What food sources say about travel",
+          "heading": "How coastal food reached an inland glacier",
           "paragraphs": [
             {
-              "text": "Bone chemistry indicates substantial marine food in his longer-term diet, even though the glacier was well inland. Evidence from plants and animals recovered in the investigation helps connect parts of his recent experience with coast and mountain environments. Marine isotope signatures can reflect food transferred through trade or carried on a journey. They are one component of a reconstruction that includes material evidence and Indigenous knowledge of travel through the region.",
+              "text": "Bone chemistry points to substantial marine food in his longer-term diet. Plants and animal remains from the find help connect parts of his experience with coastal and mountain environments. Food may have been carried or traded inland. Indigenous knowledge of travel through the region also informs the interpretation.",
               "sources": [
                 "https://www.cambridge.org/core/journals/american-antiquity/article/abs/radiocarbon-dating-and-dietary-stable-isotope-analysis-of-kwaday-dan-tsinchi/BABC04F071AA84487A6200073417356A",
                 "https://thenorthernreview.ca/index.php/nr/article/view/124",
                 "https://cafn.ca/wp-content/uploads/2022/03/Kwaday_Dan_Tsinchi_Newsletter_March_2009.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Diet and travel"
         },
         {
           "heading": "Family connections and responsibility",
@@ -677,46 +692,50 @@
                 "https://cafn.ca/wp-content/uploads/2022/03/Kwaday_Dan_Tsinchi_Newsletter_March_2009.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Kinship and return"
         },
         {
           "heading": "Burial ice at Pazyryk",
           "paragraphs": [
             {
-              "text": "Altai burial mounds contained wooden chambers and carefully assembled grave deposits. In several mounds water froze within or around the chambers and ice protected felt, leather, wood, textiles and the remains of people and horses. Some human bodies had also undergone deliberate funeral preparation. Post-burial freezing and cultural preparation each contributed to what survived, alongside disturbance and excavation. The distribution is uneven even within one cemetery.",
+              "text": "Water froze in or around several wooden burial chambers at Pazyryk. The ice preserved felt, leather, wood and the remains of people and horses. Some bodies had undergone deliberate funeral preparation. The condition of each burial reflects those practices, later freezing and disturbance.",
               "sources": [
                 "https://whc.unesco.org/en/tentativelists/6283/",
                 "https://www.sciencedirect.com/science/article/pii/S2352226722000617",
                 "https://whc.unesco.org/document/100814"
               ]
             }
-          ]
+          ],
+          "period": "Iron Age Altai"
         },
         {
-          "heading": "Ukok and the debates about care",
+          "heading": "Return, care and public display",
           "paragraphs": [
             {
-              "text": "The individual from Ak-Alakha-3 on the Ukok Plateau is connected to the broader Pazyryk archaeological tradition, in a different burial and landscape from the Pazyryk cemetery. Following research in Novosibirsk, her body returned to the Anokhin National Museum in Gorno-Altaisk in 2012. Ethnographic research describes disputes about display, return and ways of caring for her. Many Indigenous Altai people opposed public display. A regional guide can teach about the burial through its landscape, documented material context and the positions expressed by people with relationships to it.",
+              "text": "The woman from Ak-Alakha-3 was buried on the Ukok Plateau. Her burial shares features with Pazyryk graves. After study in Novosibirsk, she returned to the Anokhin National Museum in 2012. Research documents differing views on her care, including opposition to public display among many Indigenous Altai people.",
               "sources": [
                 "https://archaeology.nsc.ru/en/publications/jr-aeae-en/14-42-4/annot-08/",
                 "https://www.journals.uchicago.edu/doi/full/10.1086/725428",
                 "https://whc.unesco.org/document/100814"
               ]
             }
-          ]
+          ],
+          "period": "Ukok Plateau"
         },
         {
-          "heading": "What an image can reveal or expose",
+          "heading": "Studying tattoos at Pazyryk",
           "paragraphs": [
             {
-              "text": "Near-infrared recording of a tattooed woman from Pazyryk Barrow 5 clarified darkened designs and showed differences in the way parts of the tattoos were made. The work addresses marks on a particular individual, with technique inferred from detail rather than observing the act itself. Research images provide evidence in a scientific setting, while whether and how to show people’s remains publicly remains a question of care and community authority. The map uses landscapes and place descriptions to support comparison.",
+              "text": "Near-infrared images made darkened tattoo designs more legible on a woman buried in Pazyryk Barrow 5. Researchers used details in the marks to infer how different parts had been made. Decisions about public display involve the care of the person and the authority of communities with relationships to her.",
               "sources": [
                 "https://doi.org/10.15184/aqy.2025.10150",
                 "https://icom.museum/es/ressource/ethics-and-human-remains/",
                 "https://www.journals.uchicago.edu/doi/full/10.1086/725428"
               ]
             }
-          ]
+          ],
+          "period": "Research images"
         },
         {
           "heading": "How the cases differ",
@@ -784,7 +803,8 @@
                 "https://archaeology.nsc.ru/en/publications/jr-aeae-en/14-42-4/annot-08/"
               ]
             }
-          ]
+          ],
+          "period": "Evidence at a glance"
         }
       ],
       "sources": [

@@ -59,17 +59,12 @@ const phases = [
   ],
   ["Extracted self-host package", null, ["scripts/selfhost-smoke.py"]],
   [
-    "Spreadsheet import, editing and sharing",
-    node,
-    ["scripts/bulk-browser.mjs"],
-  ],
-  [
     "Layout, chronology and draft regressions",
     node,
     ["scripts/regression-browser.mjs"],
   ],
   [
-    "Complete researched workbook and reviews",
+    "Complete JSON proposal import and reviews",
     node,
     ["--import", "tsx", "scripts/research-browser.mjs"],
   ],

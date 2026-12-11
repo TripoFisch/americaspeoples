@@ -10,7 +10,7 @@
       "category": "subjects",
       "title": "Marco Polo: journey, cities and a difficult book",
       "description": "A dated reading of Polo’s reported travels, the world he described and the evidence behind the map.",
-      "intro": "Marco Polo’s account opens a window onto a connected thirteenth-century world. Its place names range far beyond a personal itinerary: some passages report travel, others describe cities, repeat stories or organize information for readers. Follow the journey while keeping those different kinds of evidence in view.",
+      "intro": "Start with the family’s departure from Venice, then follow the map through Hormuz, Central Asia, Yuan China and the return by sea. Each stop identifies whether it comes from a reported visit, a description or the later history of the book.",
       "scope": "1254–1324 CE, with mapped journey phases mainly 1271–1295 and the account’s composition around 1298. Dates and routes are approximate where the evidence is approximate.",
       "map": {
         "bounds": [
@@ -261,21 +261,22 @@
               "https://www.loc.gov/resource/gdcwdl.wdl_14300/?sp=1&st=grid"
             ]
           }
-        ]
+        ],
+        "heading": "Reported travels, places described and the return voyage"
       },
       "sections": [
         {
-          "heading": "Begin with the family, then the journey",
+          "heading": "Which family journey is mapped?",
           "paragraphs": [
             {
-              "text": "Marco joined his father Niccolò and uncle Maffeo after their earlier visit to Asia. The opening chapter places the three together on the departure from Venice for Acre. Keeping the two family journeys separate prevents a common map error: Marco should not appear on his relatives’ earlier travels through the Black Sea and Central Asia.",
+              "text": "Niccolò and Maffeo had travelled in Asia before Marco joined them. In the book’s opening, the three depart for Acre together. The earlier journeys belong to his relatives.",
               "sources": [
                 "https://dsr.nii.ac.jp/toyobunko/III-2-F-c-39/V-1/page/0089.html.en",
                 "https://www.iranicaonline.org/articles/polo-marco/"
               ]
             },
             {
-              "text": "The playable chronology uses a few broad phases. It gives room to the uncertain years between departure and arrival, rather than assigning an exact year to every town in a geographical description. A line shows the reconstructed connection; a point’s note explains whether it represents a visit claim, a described place or the later creation of the book.",
+              "text": "The atlas groups this later journey into broad phases. Connections between named places are reconstructions, and individual markers state what the account reports.",
               "sources": [
                 "https://www.treccani.it/enciclopedia/marco-polo_(Dizionario-Biografico)/",
                 "https://www.iranicaonline.org/articles/polo-marco/"
@@ -341,56 +342,59 @@
                 "https://www.loc.gov/resource/gdcwdl.wdl_14300/?sp=1&st=grid"
               ]
             }
-          ]
+          ],
+          "period": "Departure from Venice"
         },
         {
-          "heading": "Iranian ports and Central Asian oases",
+          "heading": "Hormuz and Kashgar",
           "paragraphs": [
             {
-              "text": "Hormuz mattered because it joined inland routes with Indian Ocean commerce. The book’s Curmos chapter lists goods brought by ships, making the port a useful reminder that land and sea routes worked together. The mapped site is old Hormuz on the mainland near Minab; the familiar later island city would give the journey the wrong geographical setting.",
+              "text": "The book describes goods arriving by ship at Hormuz. The map uses old Hormuz near Minab on the mainland, a different site from the better-known later port on the island.",
               "sources": [
                 "https://dsr.nii.ac.jp/toyobunko/III-2-F-c-39/V-1/page/0131.html.en",
                 "https://www.persee.fr/doc/befeo_0336-1519_2001_num_88_1_3509"
               ]
             },
             {
-              "text": "Kashgar appears in the book’s eastward geographical sequence as a place of cultivation, craft production and trade. Those observations make an oasis intelligible as a lived settlement. They do not supply a dated entry in a travel diary. Here its location supports a broad reconstruction without pretending to identify a particular caravan track or day of arrival.",
+              "text": "The text describes cultivation, crafts and trade at Kashgar. It places the oasis in a sequence of places to the east without establishing a precise date or caravan route.",
               "sources": [
                 "https://dsr.nii.ac.jp/toyobunko/III-2-F-c-39/V-1/page/0151.html.en"
               ]
             }
-          ]
+          ],
+          "period": "Iran and Central Asia"
         },
         {
-          "heading": "Courts were places with their own histories",
+          "heading": "Read the courts and cities alongside other evidence",
           "paragraphs": [
             {
-              "text": "Shangdu and Khanbaliq belonged to a world already organized around Mongol rule, Chinese cities and regional institutions. Shangdu’s archaeological remains include a planned city and waterworks; UNESCO dates its design to 1256. That history precedes the reported Polo arrival and should not be mistaken for an event created by the visitor.",
+              "text": "Shangdu was planned before the reported arrival of the Polos. Its surviving waterworks and layout record a history of the court independent of the traveller’s account.",
               "sources": [
                 "https://whc.unesco.org/en/list/1389/"
               ]
             },
             {
-              "text": "The account describes Kublai’s winter palace at Cambaluc, while the Shangdu chapter describes another court setting. Scholarship compares such passages with Yuan evidence about palaces and administration. Comparisons can test specific observations, but a convincing description does not independently establish every office, mission or year claimed for the author.",
+              "text": "The book describes court settings at Shangdu and Khanbaliq. Comparing these passages with Yuan documents and remains can test details, while some claims about the author’s role or movements remain uncertain.",
               "sources": [
                 "https://dsr.nii.ac.jp/toyobunko/III-2-F-c-39/V-1/page/0215.html.en",
                 "https://dsr.nii.ac.jp/toyobunko/III-2-F-c-39/V-1/page/0193.html.ja",
                 "https://edizionicafoscari.it/media/pdf/books/978-88-6969-854-5/978-88-6969-854-5-ch-10_OMEdPd9.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Yuan China"
         },
         {
-          "heading": "Read the cities at street level",
+          "heading": "Markets and streets at Hangzhou and Quanzhou",
           "paragraphs": [
             {
-              "text": "Hangzhou, called Quinsai, receives unusually extensive treatment: waterways, markets and public spaces matter as much as rulers. Ca’ Foscari’s critical commentary shows why versions matter: details differ between manuscript traditions and later editions. The map therefore records a described city in a broad period, and leaves out apparently precise population totals that cannot be treated as a modern census.",
+              "text": "In the account of Hangzhou, called Quinsai, markets and waterways occupy much of the description. Manuscript versions differ on details, and the reported population figures are difficult to interpret.",
               "sources": [
                 "https://risorse-esterne.edizionicafoscari.it/lemmi/Quinsai.html"
               ]
             },
             {
-              "text": "Quanzhou supplies an independent material setting for maritime commerce. Its heritage landscape includes docks, bridges, religious places and production sites serving a wider hinterland. These remains establish the scale and organization of a port society during the Song–Yuan period; by themselves they cannot prove that a particular traveller stood at a particular dock.",
+              "text": "At Quanzhou, bridges, docks and religious and production sites show the scale of Song–Yuan maritime trade. The remains give the account a setting. Evidence for an individual’s presence requires more.",
               "sources": [
                 "https://whc.unesco.org/en/decisions/7934",
                 "https://whc.unesco.org/en/list/1561/maps/"
@@ -399,53 +403,55 @@
           ]
         },
         {
-          "heading": "A sea journey governed by weather",
+          "heading": "Delays, departures and named ports",
           "paragraphs": [
             {
-              "text": "The Samarra passage is unusually personal: Marco claims a five-month weather delay. Its account of waiting contrasts with a smooth line drawn across a modern map. Northern Sumatra is shown as a regional anchor because the medieval kingdom’s precise identification is uncertain; the display does not turn the text’s duration into an invented calendar of sailing dates.",
+              "text": "The Samarra passage describes waiting five months for the weather. Northern Sumatra is shown as a regional marker because the precise place remains uncertain.",
               "sources": [
                 "https://it.wikisource.org/wiki/Milione/163"
               ]
             },
             {
-              "text": "The homeward prologue names Trebizond, Constantinople and Negroponte before placing the return to Venice in 1295. Those names support a sequence, while the spaces between them remain schematic. The maritime endpoint at Hormuz is dated broadly because published reconstructions differ.",
+              "text": "The prologue names Trebizond, Constantinople and Negroponte on the return to Venice in 1295. The sequence supports a broad reconstruction, with dates at Hormuz and some intermediate routes still debated.",
               "sources": [
                 "https://dsr.nii.ac.jp/toyobunko/III-2-F-c-39/V-1/page/0101.html.en",
                 "https://www.persee.fr/doc/befeo_0336-1519_2001_num_88_1_3509",
                 "https://doi.org/10.1017/eaa.2017.21"
               ]
             }
-          ]
+          ],
+          "period": "Return by sea"
         },
         {
-          "heading": "What did the writer actually see?",
+          "heading": "Reports, stories and later copies",
           "paragraphs": [
             {
-              "text": "Japan is the clearest caution on this map. Polo’s Cipangu description is secondhand, and its geography and wealth claims require criticism. The marker represents a place described in the account around the time of composition. No journey line reaches it.",
+              "text": "The account of Cipangu, or Japan, is secondhand. Its marker records a place discussed in the book. No journey is plotted there.",
               "sources": [
                 "https://edizionicafoscari.it/media/pdf/article/annali-di-ca-foscari-serie-orientale/2018/1/art-10.14277-2385-3042-2018-001-16_1FrBTkm.pdf"
               ]
             },
             {
-              "text": "The surviving work passed through different languages and manuscripts; its earliest version is lost. The Library of Congress describes a mixture of travel reporting, practical information, legend and hearsay. Reading it critically means asking about each passage’s genre and transmission, rather than choosing between believing everything and dismissing the whole account.",
+              "text": "The earliest version is lost, and the work survives in several languages and manuscript traditions. It brings together travel accounts, useful information and stories with different degrees of support.",
               "sources": [
                 "https://www.iranicaonline.org/articles/polo-marco/",
                 "https://www.loc.gov/resource/gdcwdl.wdl_14300/?sp=1&st=grid"
               ]
             }
-          ]
+          ],
+          "period": "Transmission of the text"
         },
         {
-          "heading": "Objects can test context without identifying a traveller",
+          "heading": "Objects and maps for comparison",
           "paragraphs": [
             {
-              "text": "An archaeological study by Lin Meicun and Ran Zhang reassessed a Chinese porcelain jar in Venice and related finds across the Indian Ocean. The authors argue that its date and distribution support an association with Polo’s era and journey. The association remains an interpretation: an object’s manufacture and movement do not automatically provide its owner’s itinerary.",
+              "text": "One study links a Chinese porcelain jar in Venice to objects found along Indian Ocean routes. Its date and distribution help reconstruct the trade of Polo’s era. The owner and the jar’s exact journey remain open questions.",
               "sources": [
                 "https://doi.org/10.1017/eaa.2017.21"
               ]
             },
             {
-              "text": "Use the linked institutional maps to examine the places behind the narrative. They map surviving heritage sites and their components, not thirteenth-century political borders or an exact Polo route. The paired Silk Roads guide widens the view to other documents and settlements across much longer periods.",
+              "text": "The institutional maps show heritage sites and the areas their sources document. The Silk Roads guide follows other texts, towns and exchanges across a longer period.",
               "sources": [
                 "https://whc.unesco.org/en/list/1389/maps/",
                 "https://whc.unesco.org/en/list/1561/maps/"
@@ -562,9 +568,10 @@
       "category": "subjects",
       "title": "Silk Roads: changing networks of towns, ports and people",
       "description": "Selected land and sea connections from Han-era cities to fourteenth-century merchant instructions, grounded in dated evidence.",
-      "intro": "Silk Roads is a useful plural name for many overlapping connections. Cities, farms, ports and households made those connections possible. The playable scenes follow particular evidence through time, so an ancient port, a Sogdian letter and a Mongol-era handbook keep their own historical settings.",
+      "intro": "Follow a pilot into Barygaza, a letter near Dunhuang, and a merchant’s handbook through Central Asia. The map and playable scenes show how towns, ports and households made long-distance travel and trade possible.",
       "scope": "Selected evidence from 200 BCE to 1500 CE. This is a documented cross-section, not a claim to include every route or to date the beginning and end of Eurasian exchange.",
       "map": {
+        "heading": "Trading towns, ports and places named in surviving texts",
         "bounds": [
           25,
           5,
@@ -835,15 +842,16 @@
       "sections": [
         {
           "heading": "A network changes with its users",
+          "period": "Overlapping routes",
           "paragraphs": [
             {
-              "text": "The modern label gathers land and maritime exchanges under one name. It should not suggest that a single authority built one road, that silk was the only cargo, or that most merchants crossed the whole continent. UNESCO’s overview describes connections carrying goods and knowledge in multiple directions. The map makes that plurality visible through separate dated scenes.",
+              "text": "Silk Roads is a modern name for overlapping land and sea connections. Merchants often travelled only part of the network. Separate dated scenes show goods and knowledge moving in different directions at different times.",
               "sources": [
                 "https://www.unesco.org/en/silk-roads/about-silk-roads"
               ]
             },
             {
-              "text": "Two UNESCO corridor studies provide different geographical scales. Chang’an–Tianshan follows eastern capitals, oasis towns and mountain corridors. Zarafshan–Karakum follows a Central Asian chain toward Merv and distinguishes Sogdian, medieval Islamic and later phases. Neither study supplies a universal timetable for every settlement shown here.",
+              "text": "UNESCO’s Chang’an–Tianshan corridor follows capitals, oases and mountain passages. Its Zarafshan–Karakum study follows a Central Asian chain toward Merv across several periods. Use each to trace the places and phases its researchers identify.",
               "sources": [
                 "https://whc.unesco.org/en/list/1442/",
                 "https://whc.unesco.org/en/decisions/8394"
@@ -914,7 +922,8 @@
           ]
         },
         {
-          "heading": "The cities were more than stops",
+          "heading": "Towns where people lived and worked",
+          "period": "From Han capitals onward",
           "paragraphs": [
             {
               "text": "Weiyang Palace in Chang’an anchors an early Han political center, while Luoyang marks an Eastern Han capital phase. Farther southwest, Sirkap at Taxila was founded around the middle of the second century BCE. These are different kinds of urban evidence. Their dates should remain attached to the particular palace, city phase or foundation being described.",
@@ -935,7 +944,8 @@
           ]
         },
         {
-          "heading": "Small documents, human consequences",
+          "heading": "Letters and transactions across Central Asia",
+          "period": "Third and fourth centuries",
           "paragraphs": [
             {
               "text": "The Kharosthi documents from the Niya region preserve local administration and transactions. Their approximate 235–325 date range belongs to the corpus, not to the entire life of the oasis. Such records allow the map to include settled institutions alongside the better-known long-distance travellers.",
@@ -953,7 +963,8 @@
           ]
         },
         {
-          "heading": "Ports required local knowledge and labour",
+          "heading": "Ports, pilots and local work",
+          "period": "First to fourteenth centuries",
           "paragraphs": [
             {
               "text": "The first-century Periplus connects Red Sea, Arabian and Indian markets. At Barygaza it describes difficult approaches and local pilots; at Cana it links maritime exchange with inland incense. These passages make navigation, water, timing and regional expertise part of the story. The sea connection is a selected commercial scene, not a permanent lane that every ship followed.",
@@ -971,7 +982,8 @@
           ]
         },
         {
-          "heading": "Religion, art and the work of interpretation",
+          "heading": "Caves, places of worship and built landscapes",
+          "period": "Art and religion",
           "paragraphs": [
             {
               "text": "At Mogao, cave temples and manuscripts preserve a long sequence beginning in the fourth century and extending through the fourteenth. They show that religious and intellectual activity belonged to the oasis landscape. Their varied dates matter: a millennium of artistic production should not appear as one event caused by a single caravan.",
@@ -990,7 +1002,8 @@
           ]
         },
         {
-          "heading": "Read a merchant’s instructions as instructions",
+          "heading": "What a merchant’s handbook can tell us",
+          "period": "Around 1340",
           "paragraphs": [
             {
               "text": "Around 1340, Pegolotti’s handbook described stages from Tana through Central Asia toward Cathay. It discussed practical needs such as interpreters and supplies. Its route belongs to a particular commercial and political setting; the author did not claim to have personally made the full journey. The two playable links isolate the western stages and the onward connection rather than inventing daily progress.",
@@ -1008,17 +1021,18 @@
           ]
         },
         {
-          "heading": "The timeline stops; exchange does not",
+          "heading": "Where this guide ends",
+          "period": "Timurid Central Asia",
           "paragraphs": [
             {
-              "text": "Samarkand’s fourteenth–fifteenth-century Timurid development closes this selection with another changing urban landscape. Older Afrasiab and the later city are related places with distinct material histories. Ending this study at 1500 is a choice of scope, not evidence that trade or cultural contact ended then.",
+              "text": "Samarkand’s fourteenth- and fifteenth-century Timurid development closes this selection. The relationship between older Afrasiab and the later city can be seen in their distinct remains.",
               "sources": [
                 "https://whc.unesco.org/en/list/603/",
                 "https://www.unesco.org/en/silk-roads/about-silk-roads"
               ]
             },
             {
-              "text": "All points are locality anchors. Broad centuries describe selected occupation or artistic phases; single years may instead locate the approximate date of a text. Population totals are omitted where no defensible settlement count was established. The linked maps identify heritage components and modern conservation extents, not historic ethnic territories or complete route surveys.",
+              "text": "Each marker identifies a locality. Broad dates can describe a period of occupation, whereas a single date might refer to a text. Reference maps show the heritage sites and modern conservation areas named by their publishers.",
               "sources": [
                 "https://whc.unesco.org/en/list/1442/maps/",
                 "https://whc.unesco.org/en/list/1675/maps/",

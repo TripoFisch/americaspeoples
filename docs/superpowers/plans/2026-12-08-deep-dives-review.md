@@ -45,6 +45,8 @@ Place guides use `data/site-guide-content.json`, `scripts/site-map-opening.ts` a
 
 ## Remaining guides by region
 
+A local check covers the rebuilt page and its navigation in the browser. Source checks open the original citations. Live checks verify the public page after publication.
+
 An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lacked a substantial visual within the first 600 pixels, and eight had at least one paragraph above 125 words. These are review leads. Each guide still needs an individual reading and source check.
 
 ### Americas
@@ -181,153 +183,168 @@ An initial desktop scan loaded all 243 guide pages at 1440 × 950. Fourteen lack
 - [x] [Denmark from Ice Age hunters to 1900](../../../sites/world-denmark.html)
 - [x] [England from ice-age landscapes to 1900](../../../sites/world-england.html)
 - [x] [Faroe Islands — early livestock, ocean connections and local institutions](../../../sites/world-faroe-islands-history.html)
-- [ ] [Finland from the earliest secure camps to 1900](../../../sites/world-finland.html)
-- [ ] [Greenland / Kalaallit Nunaat — homelands, farms and colonial harbours](../../../sites/world-greenland-history.html)
-- [ ] [Hadrian’s Wall](../../../sites/world-hadrians-wall.html)
-- [ ] [Iceland — settlement, assemblies and an enduring population](../../../sites/world-iceland-history.html)
-- [ ] [Ireland from early settlement to 1900](../../../sites/world-ireland-history.html)
-- [ ] [Kilmartin Glen’s cairns, stone settings and rock art](../../../sites/world-kilmartin.html)
-- [ ] [Knossos, Mycenae & Classical Athens](../../../sites/world-knossos-mycenae-athens.html)
-- [ ] [Lascaux and the Vézère Valley](../../../sites/world-lascaux.html)
-- [ ] [Neolithic Orkney’s houses, tombs and stone circles](../../../sites/world-orkney.html)
-- [ ] [Norway from postglacial camps to 1900](../../../sites/world-norway.html)
-- [ ] [Pompeii, Imperial Rome & Ostia](../../../sites/world-pompeii-rome-ostia.html)
-- [ ] [Scotland and its islands through 1900](../../../sites/world-scotland-history.html)
-- [ ] [Shetland’s early farms, standing stones and brochs](../../../sites/world-shetland.html)
-- [ ] [Stonehenge and Its Landscape](../../../sites/world-stonehenge.html)
-- [ ] [Svalbard from the earliest documented voyages to 1900](../../../sites/world-svalbard.html)
-- [ ] [Sweden from Ice Age tools to 1900](../../../sites/world-sweden.html)
-- [ ] [Ulster and the north of Ireland through 1900](../../../sites/world-ulster-history.html)
-- [ ] [Wales from the first people to 1900](../../../sites/world-wales.html)
-- [ ] [Ahmad ibn Fadlan: the 921–922 CE Volga Embassy (Reality vs. Eaters of the Dead)](../../../sites/world-ibn-fadlan.html)
-- [ ] [Early people and changing landscapes of Britain and Ireland](../../../sites/world-britain-ireland-ice-age.html)
-- [ ] [Endurance (1915/2022) & Vasa (1628/1961): Polar Ice, Baltic Hubris & Intact Survival](../../../sites/world-endurance-and-vasa.html)
-- [ ] [Europe: departures, returns and American connections](../../../sites/world-voyages-europe.html)
-- [ ] [Hannibal: the campaign and the elephants](../../../sites/world-hannibal.html)
-- [ ] [Ötzi and the Copper Age Alps](../../../sites/world-otzi.html)
-- [ ] [Scotland’s standing stones, settlements and tombs](../../../sites/world-scotland-stones.html)
-- [ ] [Sápmi across borders, from early landscapes to 1900](../../../sites/world-sapmi.html)
-- [ ] [The Picts, their kingdoms and the emergence of Alba](../../../sites/world-picts.html)
-- [ ] [Indo-European Languages: Steppes, Anatolia & the Hybrid Origin Debate](../../../sites/world-indo-european-languages.html)
+- [ ] [Finland from the earliest secure camps to 1900](../../../sites/world-finland.html) · locally revised, source and live checks pending
+- [ ] [Greenland / Kalaallit Nunaat — homelands, farms and colonial harbours](../../../sites/world-greenland-history.html) · locally revised, source and live checks pending
+- [ ] [Hadrian’s Wall](../../../sites/world-hadrians-wall.html) · locally revised, source and live checks pending
+- [ ] [Iceland — settlement, assemblies and an enduring population](../../../sites/world-iceland-history.html) · locally revised, source and live checks pending
+- [ ] [Ireland from early settlement to 1900](../../../sites/world-ireland-history.html) · locally revised, source and live checks pending
+- [ ] [Kilmartin Glen’s cairns, stone settings and rock art](../../../sites/world-kilmartin.html) · locally revised, source and live checks pending
+- [ ] [Knossos, Mycenae & Classical Athens](../../../sites/world-knossos-mycenae-athens.html) · revised and checked locally, source and live checks pending
+- [ ] [Lascaux and the Vézère Valley](../../../sites/world-lascaux.html) · revised and checked locally, source and live checks pending
+- [ ] [Neolithic Orkney’s houses, tombs and stone circles](../../../sites/world-orkney.html) · revised and checked locally, source and live checks pending
+- [ ] [Norway from postglacial camps to 1900](../../../sites/world-norway.html) · revised and checked locally, source and live checks pending
+- [ ] [Pompeii, Imperial Rome & Ostia](../../../sites/world-pompeii-rome-ostia.html) · revised and checked locally, source and live checks pending
+- [ ] [Scotland and its islands through 1900](../../../sites/world-scotland-history.html) · revised and checked locally, source and live checks pending
+- [ ] [Shetland’s early farms, standing stones and brochs](../../../sites/world-shetland.html) · revised and checked locally, source and live checks pending
+- [ ] [Stonehenge and Its Landscape](../../../sites/world-stonehenge.html) · revised and checked locally, source and live checks pending
+- [ ] [Svalbard from the earliest documented voyages to 1900](../../../sites/world-svalbard.html) · revised and checked locally, source and live checks pending
+- [ ] [Sweden from Ice Age tools to 1900](../../../sites/world-sweden.html) · revised and checked locally, source and live checks pending
+- [ ] [Ulster and the north of Ireland through 1900](../../../sites/world-ulster-history.html) · revised and checked locally, source and live checks pending
+- [ ] [Wales from the first people to 1900](../../../sites/world-wales.html) · revised and checked locally, source and live checks pending
+- [ ] [Ahmad ibn Fadlan and the Volga embassy, 921–922](../../../sites/world-ibn-fadlan.html) · revised and checked locally, source and live checks pending
+- [ ] [Early people and changing landscapes of Britain and Ireland](../../../sites/world-britain-ireland-ice-age.html) · revised and checked locally, source and live checks pending
+- [ ] [Endurance and Vasa: two wrecks and how they survived](../../../sites/world-endurance-and-vasa.html) · revised and checked locally, source and live checks pending
+- [ ] [Europe: departures, returns and American connections](../../../sites/world-voyages-europe.html) · revised and checked locally, source and live checks pending
+- [ ] [Hannibal: the campaign and the elephants](../../../sites/world-hannibal.html) · revised and checked locally, source and live checks pending
+- [ ] [Ötzi and the Copper Age Alps](../../../sites/world-otzi.html) · revised and checked locally, source and live checks pending
+- [ ] [Scotland’s standing stones, settlements and tombs](../../../sites/world-scotland-stones.html) · revised and checked locally, source and live checks pending
+- [ ] [Sápmi across borders, from early landscapes to 1900](../../../sites/world-sapmi.html) · revised and checked locally, source and live checks pending
+- [ ] [The Picts, their kingdoms and the emergence of Alba](../../../sites/world-picts.html) · revised and checked locally, source and live checks pending
+- [ ] [Indo-European Languages: Steppes, Anatolia & the Hybrid Origin Debate](../../../sites/world-indo-european-languages.html) · revised and checked locally, source and live checks pending
 
 ### Asia
 
-- [ ] [Angkor Wat and the waters of Greater Angkor](../../../sites/world-angkor-wat.html)
-- [ ] [Borneo and Brunei](../../../sites/borneo-brunei.html)
-- [ ] [Borobudur, Prambanan & Bagan](../../../sites/world-borobudur-bagan-se-asia.html)
-- [ ] [Cebu and its maritime neighbours](../../../sites/cebu-philippines.html)
-- [ ] [Central Asia: Kazakhstan to Afghanistan Across BMAC Oases, Bactria & Silk Caravan Passes](../../../sites/world-central-asia-oases-steppes.html)
-- [ ] [China's Dynastic Capitals & Grand Canal: Hydraulic States from Erlitou to Ming–Qing](../../../sites/world-china-dynastic-capitals-canal.html)
-- [ ] [Göbekli Tepe, Çatalhöyük & Hattusha](../../../sites/world-gobekli-catalhoyuk-anatolia.html)
-- [ ] [Himalaya & Tea Horse Road (Chama Gudao): Denisovans, Mountain Passes & Bhutan Dzongs](../../../sites/world-himalaya-tea-horse-road.html)
-- [ ] [India Across Three Millennia: Mahajanapadas, Maurya & Gupta Empires, Southern Kingdoms, Sultanates, Mughals, Ahom & Sikh Polities](../../../sites/world-india-empires-cities-networks.html)
-- [ ] [Japanese Castles & Ryukyuan Gusuku: Timber Tenshu Keeps, Stone Ramparts & Castle Towns](../../../sites/world-japan-historic-castles.html)
-- [ ] [Korea: Paleolithic Valleys, Three Kingdoms Gold, Metal Type & Joseon Mountain Citadels](../../../sites/world-korea-kingdoms-fortresses.html)
-- [ ] [Mohenjo-daro, Harappa & Dholavira](../../../sites/world-mohenjo-daro-harappa-indus.html)
-- [ ] [Persepolis, Pasargadae & Bisotun](../../../sites/world-persepolis-pasargadae-iran.html)
-- [ ] [Petra, Hegra & Palmyra](../../../sites/world-petra-palmyra-levant.html)
-- [ ] [Saudi Arabia & the Arabian Peninsula (1000 BCE–1900 CE): Incense Oases, Nabataeans, Caliphates & Diriyah](../../../sites/world-arabia-incense-oases-empires.html)
-- [ ] [Shangchen, Chinese Loess Plateau](../../../sites/world-shangchen.html)
-- [ ] [Siberia, the Urals & Altai: Ice Age Mammoth Hunters to Scythian Frozen Barrows](../../../sites/world-russia-siberia-paleolithic-steppe.html)
-- [ ] [Southeast Asia & the Spice Islands: Early Hominins, Jade Voyagers, Maritime Entrepôts & Maluku](../../../sites/world-southeast-asia-maritime-spice.html)
-- [ ] [The Great Wall of China (Changcheng): Multi-Millennium Frontier Ecology & Stone Ramparts](../../../sites/world-great-wall-of-china.html)
-- [ ] [The Taj Mahal and Mughal Agra’s Yamuna riverfront](../../../sites/world-taj-mahal.html)
-- [ ] [The Terracotta Army and Qin imperial mausoleum](../../../sites/world-terracotta-army.html)
-- [ ] [Timor](../../../sites/timor.html)
-- [ ] [Uruk, Ur, Babylon & Nineveh](../../../sites/world-uruk-babylon-nineveh.html)
-- [ ] [Across Siberia by River & Tea Caravan: Tobolsk, Mangazeya, Irkutsk, Kiakhta & Amur](../../../sites/world-russia-siberian-rivers-fur-tea.html)
-- [ ] [Asia and the Pacific: the other shores of the voyages](../../../sites/world-voyages-asia-pacific.html)
-- [ ] [Buddhist temples, monasteries and networks](../../../sites/world-buddhist-networks.html)
-- [ ] [Confucian temples, learning and government](../../../sites/world-confucian-traditions.html)
-- [ ] [Genghis Khan: conquest, camps and cities](../../../sites/world-genghis-khan.html)
-- [ ] [Hindu and Muslim histories in South Asia](../../../sites/world-south-asian-religions.html)
-- [ ] [Marco Polo: journey, cities and a difficult book](../../../sites/world-marco-polo.html)
-- [ ] [Mesopotamia and the lives written on clay](../../../sites/world-mesopotamian-writing.html)
-- [ ] [The Dead Sea Scrolls: manuscripts, caves and the lives around them](../../../sites/world-dead-sea-scrolls.html)
-- [ ] [Tibet and the Dalai Lama institution](../../../sites/world-tibet-dalai-lamas.html)
-- [ ] [East Asian Literate Traditions: Grand Canal, Hangeul, Kyoto & Edo Crafts](../../../sites/world-east-asian-literate-traditions.html)
-- [ ] [Japan's Three Shogunates: Kamakura, Muromachi & Tokugawa Bakufu (1185–1868)](../../../sites/world-japan-shogunate-samurai.html)
-- [ ] [Mongolia: Deer Stones, Xiongnu, Orkhon Turks, Uyghurs & Mobile Urbanism Beyond 1206](../../../sites/world-mongolia-steppe-empires-culture.html)
-- [ ] [North Sentinel Island & the Sentinelese: Reef Uplift, Isolation & Indian Ocean History](../../../sites/world-north-sentinel-island.html)
-- [ ] [Rus, Volga & Muscovy: Birch-Bark Republics, Timber Craft & Imperial Synthesis](../../../sites/world-russia-rus-muscovy-culture.html)
-- [ ] [South Asian Classical Traditions: Maurya, Gupta, Chola & Mughal Worlds](../../../sites/world-south-asian-classical-traditions.html)
-- [ ] [Steppe & Silk Road Oasis Cultures Across Inner Eurasia](../../../sites/world-steppe-pastoralists-eurasia.html)
-- [ ] [Austronesian Languages: From Taiwan Across Half the Globe’s Oceans](../../../sites/world-austronesian-languages.html)
-- [ ] [Dravidian & Austroasiatic Languages Across South and Mainland SE Asia](../../../sites/world-dravidian-austroasiatic-languages.html)
-- [ ] [Sino-Tibetan Languages: Yellow River Millet Farmers to Over 400 Tongues](../../../sites/world-sino-tibetan-languages.html)
-- [ ] [South Asian, East Asian & Pacific Origin Stories: Vedic Hymns, Pangu & Nüwa, Kojiki, Dangun & Polynesian Cosmogonies](../../../sites/world-origin-stories-asia-pacific.html)
+- [ ] [Angkor Wat and the waters of Greater Angkor](../../../sites/world-angkor-wat.html) · revised and checked locally, source and live checks pending
+- [ ] [Borneo and Brunei](../../../sites/borneo-brunei.html) · revised and checked locally, source and live checks pending
+- [ ] [Borobudur, Prambanan & Bagan](../../../sites/world-borobudur-bagan-se-asia.html) · revised and checked locally, source and live checks pending
+- [ ] [Cebu and its maritime neighbours](../../../sites/cebu-philippines.html) · revised and checked locally, source and live checks pending
+- [ ] [Central Asia: Kazakhstan to Afghanistan Across BMAC Oases, Bactria & Silk Caravan Passes](../../../sites/world-central-asia-oases-steppes.html) · revised and checked locally, source and live checks pending
+- [ ] [China's Dynastic Capitals & Grand Canal: Hydraulic States from Erlitou to Ming–Qing](../../../sites/world-china-dynastic-capitals-canal.html) · revised and checked locally, source and live checks pending
+- [ ] [Göbekli Tepe, Çatalhöyük & Hattusha](../../../sites/world-gobekli-catalhoyuk-anatolia.html) · revised and checked locally, source and live checks pending
+- [ ] [Himalaya & Tea Horse Road (Chama Gudao): Denisovans, Mountain Passes & Bhutan Dzongs](../../../sites/world-himalaya-tea-horse-road.html) · revised and checked locally, source and live checks pending
+- [ ] [India Across Three Millennia: Mahajanapadas, Maurya & Gupta Empires, Southern Kingdoms, Sultanates, Mughals, Ahom & Sikh Polities](../../../sites/world-india-empires-cities-networks.html) · revised and checked locally, source and live checks pending
+- [ ] [Japanese Castles & Ryukyuan Gusuku: Timber Tenshu Keeps, Stone Ramparts & Castle Towns](../../../sites/world-japan-historic-castles.html) · revised and checked locally, source and live checks pending
+- [ ] [Korea: Paleolithic Valleys, Three Kingdoms Gold, Metal Type & Joseon Mountain Citadels](../../../sites/world-korea-kingdoms-fortresses.html) · revised and checked locally, source and live checks pending
+- [ ] [Mohenjo-daro, Harappa & Dholavira](../../../sites/world-mohenjo-daro-harappa-indus.html) · revised and checked locally, source and live checks pending
+- [ ] [Persepolis, Pasargadae & Bisotun](../../../sites/world-persepolis-pasargadae-iran.html) · revised and checked locally, source and live checks pending
+- [ ] [Petra, Hegra & Palmyra](../../../sites/world-petra-palmyra-levant.html) · revised and checked locally, source and live checks pending
+- [ ] [Saudi Arabia & the Arabian Peninsula (1000 BCE–1900 CE): Incense Oases, Nabataeans, Caliphates & Diriyah](../../../sites/world-arabia-incense-oases-empires.html) · revised and checked locally, source and live checks pending
+- [ ] [Shangchen, Chinese Loess Plateau](../../../sites/world-shangchen.html) · revised and checked locally, source and live checks pending
+- [ ] [Siberia, the Urals & Altai: Ice Age Mammoth Hunters to Scythian Frozen Barrows](../../../sites/world-russia-siberia-paleolithic-steppe.html) · revised and checked locally, source and live checks pending
+- [ ] [Southeast Asia & the Spice Islands: Early Hominins, Jade Voyagers, Maritime Entrepôts & Maluku](../../../sites/world-southeast-asia-maritime-spice.html) · revised and checked locally, source and live checks pending
+- [ ] [The Great Wall of China (Changcheng): Multi-Millennium Frontier Ecology & Stone Ramparts](../../../sites/world-great-wall-of-china.html) · revised and checked locally, source and live checks pending
+- [ ] [The Taj Mahal and Mughal Agra’s Yamuna riverfront](../../../sites/world-taj-mahal.html) · revised and checked locally, source and live checks pending
+- [ ] [The Terracotta Army and Qin imperial mausoleum](../../../sites/world-terracotta-army.html) · revised and checked locally, source and live checks pending
+- [ ] [Timor](../../../sites/timor.html) · revised and checked locally, source and live checks pending
+- [ ] [Uruk, Ur, Babylon & Nineveh](../../../sites/world-uruk-babylon-nineveh.html) · revised and checked locally, source and live checks pending
+- [ ] [Across Siberia by River & Tea Caravan: Tobolsk, Mangazeya, Irkutsk, Kiakhta & Amur](../../../sites/world-russia-siberian-rivers-fur-tea.html) · revised and checked locally, source and live checks pending
+- [ ] [Asia and the Pacific: the other shores of the voyages](../../../sites/world-voyages-asia-pacific.html) · revised and checked locally, source and live checks pending
+- [ ] [Buddhist temples, monasteries and networks](../../../sites/world-buddhist-networks.html) · revised and checked locally, source and live checks pending
+- [ ] [Confucian temples, learning and government](../../../sites/world-confucian-traditions.html) · revised and checked locally, source and live checks pending
+- [ ] [Genghis Khan: conquest, camps and cities](../../../sites/world-genghis-khan.html) · revised and checked locally, source and live checks pending
+- [ ] [Hindu and Muslim histories in South Asia](../../../sites/world-south-asian-religions.html) · revised and checked locally, source and live checks pending
+- [ ] [Marco Polo: journey, cities and a difficult book](../../../sites/world-marco-polo.html) · revised and checked locally, source and live checks pending
+- [ ] [Mesopotamia and the lives written on clay](../../../sites/world-mesopotamian-writing.html) · revised and checked locally, source and live checks pending
+- [ ] [The Dead Sea Scrolls: manuscripts, caves and the lives around them](../../../sites/world-dead-sea-scrolls.html) · revised and checked locally, source and live checks pending
+- [ ] [Tibet and the Dalai Lama institution](../../../sites/world-tibet-dalai-lamas.html) · revised and checked locally, source and live checks pending
+- [ ] [East Asian Literate Traditions: Grand Canal, Hangeul, Kyoto & Edo Crafts](../../../sites/world-east-asian-literate-traditions.html) · revised and checked locally, source and live checks pending
+- [ ] [Japan's Three Shogunates: Kamakura, Muromachi & Tokugawa Bakufu (1185–1868)](../../../sites/world-japan-shogunate-samurai.html) · revised and checked locally, source and live checks pending
+- [ ] [Mongolia: Deer Stones, Xiongnu, Orkhon Turks, Uyghurs & Mobile Urbanism Beyond 1206](../../../sites/world-mongolia-steppe-empires-culture.html) · revised and checked locally, source and live checks pending
+- [ ] [North Sentinel Island & the Sentinelese: Reef Uplift, Isolation & Indian Ocean History](../../../sites/world-north-sentinel-island.html) · revised and checked locally, source and live checks pending
+- [ ] [Rus, Volga & Muscovy: Birch-Bark Republics, Timber Craft & Imperial Synthesis](../../../sites/world-russia-rus-muscovy-culture.html) · revised and checked locally, source and live checks pending
+- [ ] [South Asian Classical Traditions: Maurya, Gupta, Chola & Mughal Worlds](../../../sites/world-south-asian-classical-traditions.html) · revised and checked locally, source and live checks pending
+- [ ] [Steppe & Silk Road Oasis Cultures Across Inner Eurasia](../../../sites/world-steppe-pastoralists-eurasia.html) · revised and checked locally, source and live checks pending
+- [ ] [Austronesian Languages: From Taiwan Across Half the Globe’s Oceans](../../../sites/world-austronesian-languages.html) · revised and checked locally, source and live checks pending
+- [ ] [Dravidian & Austroasiatic Languages Across South and Mainland SE Asia](../../../sites/world-dravidian-austroasiatic-languages.html) · revised and checked locally, source and live checks pending
+- [ ] [Sino-Tibetan Languages: Yellow River Millet Farmers to Over 400 Tongues](../../../sites/world-sino-tibetan-languages.html) · revised and checked locally, source and live checks pending
+- [ ] [South Asian, East Asian & Pacific Origin Stories: Vedic Hymns, Pangu & Nüwa, Kojiki, Dangun & Polynesian Cosmogonies](../../../sites/world-origin-stories-asia-pacific.html) · revised and checked locally, source and live checks pending
 
 ### Global & Cross-Regional
 
-- [ ] [Archaic Interbreeding Worldwide: Neanderthals, Denisovans, Ghost Lineages & Adaptive DNA](../../../sites/world-archaic-interbreeding-introgression.html)
-- [ ] [Cape Hatteras and the Outer Banks](../../../sites/graveyard-hatteras.html)
-- [ ] [Chinese Ceramics & Porcelain: 20,000 Years from Xianrendong Clay to Global Blue-and-White](../../../sites/world-chinese-ceramics.html)
-- [ ] [Chinese Explorers, Envoys & Geographers: Zhang Qian to Zheng He and Xu Xiake](../../../sites/world-chinese-explorers.html)
-- [ ] [Chinese Gunpowder & Explosives: From Tang Daoist Elixirs to Global Artillery](../../../sites/world-chinese-gunpowder-explosives.html)
-- [ ] [Christianity: early churches, councils, branches and global traditions](../../../sites/world-christian-traditions.html)
-- [ ] [Columbia Bar and the outer Pacific Northwest](../../../sites/graveyard-pacific-northwest.html)
-- [ ] [Early human relatives and stone tools before one million years ago](../../../sites/world-pre-1ma-world.html)
-- [ ] [Graveyards of the Sea: Golden Gate, Columbia Bar, Cape Hatteras & Global Chokepoints](../../../sites/world-shipwreck-graveyards.html)
-- [ ] [Great Lakes: Thunder Bay and Whitefish Point](../../../sites/graveyard-great-lakes.html)
-- [ ] [Houtman Abrolhos and Western Australia’s wreck coast](../../../sites/graveyard-western-australia.html)
-- [ ] [How migration and isolation shaped human genetic variation](../../../sites/world-global-genetic-drift-divergence.html)
-- [ ] [Islam: origins, branches, law schools and global networks](../../../sites/world-muslim-faith.html)
-- [ ] [Isles of Scilly and the Western Approaches](../../../sites/graveyard-scilly.html)
-- [ ] [Late Antiquity and the Eastern Roman Empire](../../../sites/world-roman-transformations.html)
-- [ ] [Marks on Stone: Global Wall & Rock Art in Toto](../../../sites/world-rock-art-in-toto.html)
-- [ ] [Neanderthal fossils and ancient DNA across Eurasia](../../../sites/world-neanderthal-fossils.html)
-- [ ] [People preserved in cold landscapes](../../../sites/world-cold-preserved-people.html)
-- [ ] [Roman Cities, Trade and People](../../../sites/world-roman-cities.html)
-- [ ] [Roman Expansion and Frontiers](../../../sites/world-roman-frontiers.html)
-- [ ] [Sable Island: wrecks in moving sand](../../../sites/graveyard-sable-island.html)
-- [ ] [Shipwrecks of Antiquity: Sunken Hulls & Maritime Worlds](../../../sites/world-ancient-shipwrecks.html)
-- [ ] [Silk Roads: changing networks of towns, ports and people](../../../sites/world-silk-roads.html)
-- [ ] [Superlative Shipwrecks: The Oldest, the Deepest & the Only Examples of Their Kind](../../../sites/world-superlative-shipwrecks.html)
-- [ ] [The branching human family](../../../sites/world-human-family.html)
-- [ ] [The Quest for Blue & Ancient Dyes: Pigments, Snails, Bugs, Poison & Global Trade](../../../sites/world-history-of-blue-and-dyes.html)
-- [ ] [The Roman Empire](../../../sites/world-roman-empire.html)
-- [ ] [Trade on the Mediterranean Sea: ports, shipwrecks and connected civilizations](../../../sites/world-mediterranean-trade.html)
-- [ ] [Everyday writing: receipts, complaints and ordinary lives](../../../sites/world-everyday-writing.html)
-- [ ] [Near Eastern, Abrahamic & European Origin Stories: Atrahasis, Genesis & Qur'anic Creation, Bundahishn, Hesiod & the Eddas](../../../sites/world-origin-stories-near-east-europe.html)
-- [ ] [Where Did We Come From? Origin & Creation Stories Across World Cultures and Religions](../../../sites/world-origin-stories-compendium.html)
+- [ ] [Archaic Interbreeding Worldwide: Neanderthals, Denisovans, Ghost Lineages & Adaptive DNA](../../../sites/world-archaic-interbreeding-introgression.html) · revised and checked locally, source and live checks pending
+- [ ] [Cape Hatteras and the Outer Banks](../../../sites/graveyard-hatteras.html) · revised and checked locally, source and live checks pending
+- [ ] [Chinese Ceramics & Porcelain: 20,000 Years from Xianrendong Clay to Global Blue-and-White](../../../sites/world-chinese-ceramics.html) · revised and checked locally, source and live checks pending
+- [ ] [Chinese Explorers, Envoys & Geographers: Zhang Qian to Zheng He and Xu Xiake](../../../sites/world-chinese-explorers.html) · revised and checked locally, source and live checks pending
+- [ ] [Chinese Gunpowder & Explosives: From Tang Daoist Elixirs to Global Artillery](../../../sites/world-chinese-gunpowder-explosives.html) · revised and checked locally, source and live checks pending
+- [ ] [Christianity: early churches, councils, branches and global traditions](../../../sites/world-christian-traditions.html) · revised and checked locally, source and live checks pending
+- [ ] [Columbia Bar and the outer Pacific Northwest](../../../sites/graveyard-pacific-northwest.html) · revised and checked locally, source and live checks pending
+- [ ] [Early human relatives and stone tools before one million years ago](../../../sites/world-pre-1ma-world.html) · revised and checked locally, source and live checks pending
+- [ ] [Graveyards of the Sea: Golden Gate, Columbia Bar, Cape Hatteras & Global Chokepoints](../../../sites/world-shipwreck-graveyards.html) · revised and checked locally, source and live checks pending
+- [ ] [Great Lakes: Thunder Bay and Whitefish Point](../../../sites/graveyard-great-lakes.html) · revised and checked locally, source and live checks pending
+- [ ] [Houtman Abrolhos and Western Australia’s wreck coast](../../../sites/graveyard-western-australia.html) · revised and checked locally, source and live checks pending
+- [ ] [How migration and isolation shaped human genetic variation](../../../sites/world-global-genetic-drift-divergence.html) · revised and checked locally, source and live checks pending
+- [ ] [Islam: origins, branches, law schools and global networks](../../../sites/world-muslim-faith.html) · revised and checked locally, source and live checks pending
+- [ ] [Isles of Scilly and the Western Approaches](../../../sites/graveyard-scilly.html) · revised and checked locally, source and live checks pending
+- [ ] [Late Antiquity and the Eastern Roman Empire](../../../sites/world-roman-transformations.html) · revised and checked locally, source and live checks pending
+- [ ] [Marks on Stone: Global Wall & Rock Art in Toto](../../../sites/world-rock-art-in-toto.html) · revised and checked locally, source and live checks pending
+- [ ] [Neanderthal fossils and ancient DNA across Eurasia](../../../sites/world-neanderthal-fossils.html) · revised and checked locally, source and live checks pending
+- [ ] [People preserved in cold landscapes](../../../sites/world-cold-preserved-people.html) · revised and checked locally, source and live checks pending
+- [ ] [Roman Cities, Trade and People](../../../sites/world-roman-cities.html) · revised and checked locally, source and live checks pending
+- [ ] [Roman Expansion and Frontiers](../../../sites/world-roman-frontiers.html) · revised and checked locally, source and live checks pending
+- [ ] [Sable Island: wrecks in moving sand](../../../sites/graveyard-sable-island.html) · revised and checked locally, source and live checks pending
+- [ ] [Shipwrecks of Antiquity: Sunken Hulls & Maritime Worlds](../../../sites/world-ancient-shipwrecks.html) · revised and checked locally, source and live checks pending
+- [ ] [Silk Roads: changing networks of towns, ports and people](../../../sites/world-silk-roads.html) · revised and checked locally, source and live checks pending
+- [ ] [Superlative Shipwrecks: The Oldest, the Deepest & the Only Examples of Their Kind](../../../sites/world-superlative-shipwrecks.html) · revised and checked locally, source and live checks pending
+- [ ] [The branching human family](../../../sites/world-human-family.html) · revised and checked locally, source and live checks pending
+- [ ] [The Quest for Blue & Ancient Dyes: Pigments, Snails, Bugs, Poison & Global Trade](../../../sites/world-history-of-blue-and-dyes.html) · revised and checked locally, source and live checks pending
+- [ ] [The Roman Empire](../../../sites/world-roman-empire.html) · revised and checked locally, source and live checks pending
+- [ ] [Trade on the Mediterranean Sea: ports, shipwrecks and connected civilizations](../../../sites/world-mediterranean-trade.html) · revised and checked locally, source and live checks pending
+- [ ] [Everyday writing: receipts, complaints and ordinary lives](../../../sites/world-everyday-writing.html) · revised and checked locally, source and live checks pending
+- [ ] [Near Eastern, Abrahamic & European Origin Stories: Atrahasis, Genesis & Qur'anic Creation, Bundahishn, Hesiod & the Eddas](../../../sites/world-origin-stories-near-east-europe.html) · revised and checked locally, source and live checks pending
+- [ ] [Where Did We Come From? Origin & Creation Stories Across World Cultures and Religions](../../../sites/world-origin-stories-compendium.html) · revised and checked locally, source and live checks pending
+
+## Classical infrastructure and libraries
+
+- [The Roman Empire](../../../sites/world-roman-empire.html) now maps selected works on the Via Appia, Via Egnatia and Via Traiana Nova, as well as the Pont du Gard. Itiner-e provides the larger road-network reference.
+- [Greek Roads, Waterworks and Ports](../../../sites/world-greek-roads-and-public-works.html) adds a focused comparison of the Corinthian portage, the Samos tunnel, Athenian harbour connections, sanctuaries and Delos.
+- [Babylonia and the Cities of the Euphrates](../../../sites/world-babylonia.html) traces Hammurabi’s kingdom, later dynasties, Neo-Babylonian building, tablet collections and astronomy. Nineveh is included as an Assyrian collecting centre.
+- [Alexandria and Its Ancient Library](../../../sites/world-alexandria-library.html) covers the Ptolemaic harbour, the Mouseion and the evidence for the library. The Rosetta Stone and Oxyrhynchus papyri have their own map markers.
+
+These additions use existing relief assets with matching map extents and link to the related guides. External citation access and publication checks are pending.
 
 ## Movie-only entries
 
 Review each directory card, opening scene, map key and playback navigation as its own item.
 
-- [ ] Across the Pacific · [Contextual movie](../../../index.html#story/pacific-arrivals)
-- [ ] Amazonian peoples and languages · [Independent movie](../../../index.html#topic/amazonian-peoples)
-- [ ] Australian mining: Country, labour and industrial towns · [Independent movie](../../../index.html#topic/australian-mining)
-- [ ] Australian wool: labour, land and ocean passages · [Independent movie](../../../index.html#topic/australian-wool)
-- [ ] Austronesian languages across the islands · [Independent movie](../../../index.html#topic/austronesian-languages)
-- [ ] Boats, crossings and voyaging · [Independent movie](../../../index.html#topic/boats)
-- [ ] Cities across the Caribbean and Latin America · [Contextual movie](../../../index.html#story/caribbean-latin-cities)
-- [ ] Communities before and during westward colonization · [Contextual movie](../../../index.html#story/communities-westward-colonization)
-- [ ] Copper: working metal, connecting communities · [Independent movie](../../../index.html#topic/copper)
-- [ ] Dogs travel with people · [Independent movie](../../../index.html#topic/dogs)
-- [ ] East Coast whaling across the Pacific · [Independent movie](../../../index.html#topic/whaling)
-- [ ] Forced crossings and lives rebuilt · [Contextual movie](../../../index.html#story/coercion-and-atlantic-crossings)
-- [ ] Forced Indigenous relocations · [Independent movie](../../../index.html#topic/forced-relocations)
-- [ ] Haudenosaunee history and lacrosse · [Independent movie](../../../index.html#topic/haudenosaunee)
-- [ ] Hawaiʻi in a connected Pacific · [Contextual movie](../../../index.html#story/hawaii-connections)
-- [ ] Hawaiʻi: the queen, overthrow and statehood · [Independent movie](../../../index.html#topic/hawaii-statehood)
-- [ ] Horses across the Americas · [Independent movie](../../../index.html#topic/horses)
-- [ ] Iroquoian languages · [Independent movie](../../../index.html#topic/iroquoian-languages)
-- [ ] Islands exchanging with islands · [Contextual movie](../../../index.html#story/pacific-exchange)
-- [ ] Languages: roots, movement and contact · [Independent movie](../../../index.html#topic/languages)
-- [ ] Maize: a crop changes worlds · [Independent movie](../../../index.html#topic/maize)
-- [ ] Maya languages · [Independent movie](../../../index.html#topic/maya-languages)
-- [ ] Missionaries and the communities around them · [Independent movie](../../../index.html#topic/missionaries)
-- [ ] Obsidian exchange across land and sea · [Independent movie](../../../index.html#topic/obsidian)
-- [ ] Peoples of the North · [Contextual movie](../../../index.html#story/peoples-of-the-north)
-- [ ] Places people built · [Contextual movie](../../../index.html#story/built-places)
-- [ ] Ports, crossings, and colonial systems · [Contextual movie](../../../index.html#story/connected-oceans)
-- [ ] Pottery: making, cooking and connections · [Independent movie](../../../index.html#topic/pottery)
-- [ ] Quechuan and Aymaran histories · [Independent movie](../../../index.html#topic/andean-languages)
-- [ ] Reading early American evidence · [Contextual movie](../../../index.html#story/early-american-evidence)
-- [ ] Russian and other Pacific-coast fur trades · [Independent movie](../../../index.html#topic/pacific-fur-trades)
-- [ ] Spanish silver, gold and treasure fleets · [Independent movie](../../../index.html#topic/spanish-treasure)
-- [ ] Sweet potatoes across the Pacific · [Independent movie](../../../index.html#topic/sweet-potatoes)
-- [ ] Territorial purchases and the people already there · [Independent movie](../../../index.html#topic/territorial-purchases)
-- [ ] The Caribbean and forced African migration · [Independent movie](../../../index.html#topic/caribbean-enslavement)
-- [ ] Trade networks: materials moving across the world · [Independent movie](../../../index.html#topic/trade)
+All 36 movies were reviewed in the local build at desktop and phone widths. Each check followed the directory card through the opening scene, map key, previous and next controls, seek, play, pause and restart. Changed cards and scenes retain their original evidence and dates. Independent movies now have a map key beside the evidence list. External source and live publication checks remain pending.
+
+- [x] Across the Pacific · [Contextual movie](../../../index.html#story/pacific-arrivals)
+- [x] Amazonian peoples and languages · [Independent movie](../../../index.html#topic/amazonian-peoples)
+- [x] Australian mining: Country, labour and industrial towns · [Independent movie](../../../index.html#topic/australian-mining)
+- [x] Australian wool: labour, land and ocean passages · [Independent movie](../../../index.html#topic/australian-wool)
+- [x] Austronesian languages across the islands · [Independent movie](../../../index.html#topic/austronesian-languages)
+- [x] Boats, crossings and voyaging · [Independent movie](../../../index.html#topic/boats)
+- [x] Cities across the Caribbean and Latin America · [Contextual movie](../../../index.html#story/caribbean-latin-cities)
+- [x] Communities before and during westward colonization · [Contextual movie](../../../index.html#story/communities-westward-colonization)
+- [x] Copper: working metal, connecting communities · [Independent movie](../../../index.html#topic/copper)
+- [x] Dogs travel with people · [Independent movie](../../../index.html#topic/dogs)
+- [x] East Coast whaling across the Pacific · [Independent movie](../../../index.html#topic/whaling)
+- [x] Forced crossings and lives rebuilt · [Contextual movie](../../../index.html#story/coercion-and-atlantic-crossings)
+- [x] Forced Indigenous relocations · [Independent movie](../../../index.html#topic/forced-relocations)
+- [x] Haudenosaunee history and lacrosse · [Independent movie](../../../index.html#topic/haudenosaunee)
+- [x] Hawaiʻi in a connected Pacific · [Contextual movie](../../../index.html#story/hawaii-connections)
+- [x] Hawaiʻi: the queen, overthrow and statehood · [Independent movie](../../../index.html#topic/hawaii-statehood)
+- [x] Horses across the Americas · [Independent movie](../../../index.html#topic/horses)
+- [x] Iroquoian languages · [Independent movie](../../../index.html#topic/iroquoian-languages)
+- [x] Islands exchanging with islands · [Contextual movie](../../../index.html#story/pacific-exchange)
+- [x] Languages: roots, movement and contact · [Independent movie](../../../index.html#topic/languages)
+- [x] Maize: a crop changes worlds · [Independent movie](../../../index.html#topic/maize)
+- [x] Maya languages · [Independent movie](../../../index.html#topic/maya-languages)
+- [x] Missionaries and the communities around them · [Independent movie](../../../index.html#topic/missionaries)
+- [x] Obsidian exchange across land and sea · [Independent movie](../../../index.html#topic/obsidian)
+- [x] Peoples of the North · [Contextual movie](../../../index.html#story/peoples-of-the-north)
+- [x] Places people built · [Contextual movie](../../../index.html#story/built-places)
+- [x] Ports, crossings, and colonial systems · [Contextual movie](../../../index.html#story/connected-oceans)
+- [x] Pottery: making, cooking and connections · [Independent movie](../../../index.html#topic/pottery)
+- [x] Quechuan and Aymaran histories · [Independent movie](../../../index.html#topic/andean-languages)
+- [x] Reading early American evidence · [Contextual movie](../../../index.html#story/early-american-evidence)
+- [x] Russian and other Pacific-coast fur trades · [Independent movie](../../../index.html#topic/pacific-fur-trades)
+- [x] Spanish silver, gold and treasure fleets · [Independent movie](../../../index.html#topic/spanish-treasure)
+- [x] Sweet potatoes across the Pacific · [Independent movie](../../../index.html#topic/sweet-potatoes)
+- [x] Territorial purchases and the people already there · [Independent movie](../../../index.html#topic/territorial-purchases)
+- [x] The Caribbean and forced African migration · [Independent movie](../../../index.html#topic/caribbean-enslavement)
+- [x] Trade networks: materials moving across the world · [Independent movie](../../../index.html#topic/trade)
+
+## Everyday Writing and the Memphis decree
+
+The collection adds four Sumerian proverbs checked against the Oxford corpus, Nanni’s complaint to Ea-nāṣir from Ur, and three dated Old Babylonian accounts from Larsa checked against Eleanor Robson’s edited lines and catalogue. The Babylonia guide also quotes two receipts in C. H. W. Johns’s 1904 translation. Theme filters work with language, genre, region and text search. The Rosetta Stone guide places Budge’s 1913 rendering of the closing order after the photograph and links directly to the complete published English translation of the Greek register. Where an original is transliterated, the text exposes the Latin script to assistive technology and names the source edition.

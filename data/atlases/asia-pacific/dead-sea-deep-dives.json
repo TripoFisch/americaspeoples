@@ -10,7 +10,7 @@
       "category": "subjects",
       "title": "The Dead Sea Scrolls: manuscripts, caves and the lives around them",
       "description": "Read the scrolls as ancient physical objects, a diverse body of Jewish writings, and part of a wider desert archive of everyday documents.",
-      "intro": "The Dead Sea Scrolls are many manuscripts by many hands. Some preserve biblical books; others contain interpretation, prayers, calendars and community rules. The caves also belong to a larger landscape of refuge and documentary survival, including the papers people kept to protect property and family interests.",
+      "intro": "Begin with the caves near Qumran. Their manuscripts preserve biblical books, prayers and community rules. Documents from other caves, including Babatha’s papers, show why people kept written records of family and property.",
       "scope": "The ancient manuscripts and their landscapes come first. Discovery from 1947 onward, conservation and modern research are a separately dated continuation beyond the shared movie’s 1934 endpoint. Geographic labels do not adjudicate ownership or sovereignty.",
       "map": {
         "bounds": [
@@ -102,57 +102,60 @@
               "https://www.jm-qr-objects.jo/en/objects/dead-sea-scrolls"
             ]
           }
-        ]
+        ],
+        "heading": "Qumran and other manuscript findspots in the Judaean Desert"
       },
       "sections": [
         {
-          "heading": "A library of different texts, not one lost book",
+          "heading": "Many texts and many copies",
           "paragraphs": [
             {
-              "text": "The Qumran manuscripts include biblical texts and other Jewish writings from the late Second Temple world. Their differences in spelling, wording and arrangement matter: textual history includes copying, selection and interpretation rather than a single unchanged master document. An ancient copy can be much younger than the composition it preserves.",
+              "text": "The Qumran manuscripts preserve biblical and other Jewish writings. Copies vary in spelling, language and arrangement, and the text may have been composed long before the surviving manuscript.",
               "sources": [
                 "https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction?locale=en_US",
                 "https://www.loc.gov/exhibits/scrolls/libr.html"
               ]
             },
             {
-              "text": "The larger expression “Dead Sea Scrolls” is sometimes used for material from several desert discovery regions. This guide separates the Qumran cave manuscripts from later documentary archives. A marriage or property paper from Nahal Hever cannot automatically explain how a Qumran group organized itself.",
+              "text": "The name Dead Sea Scrolls can also include finds from other desert caves. The later legal papers at Nahal Hever give a different record from the Qumran manuscripts.",
               "sources": [
                 "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-sites?locale=en_US",
                 "https://oi-idb-static.uchicago.edu/multimedia/1024/saoc66.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Late Second Temple manuscripts"
         },
         {
-          "heading": "Languages, scripts and the work of a scribe",
+          "heading": "Languages, scripts and editorial choices",
           "paragraphs": [
             {
-              "text": "Hebrew predominates in the Qumran corpus, alongside Aramaic and a smaller body of Greek. Script and language are different categories: paleo-Hebrew characters, square scripts and cryptic writing systems do not all represent different languages. Letter forms, corrections, margins and changes of hand help researchers examine how an object was copied and used.",
+              "text": "Most of the Qumran material is in Hebrew. The corpus also includes Aramaic and Greek. Different letter forms and scripts can be used for the same language. Margins, corrections and changes of handwriting help researchers study the copying.",
               "sources": [
                 "https://www.deadseascrolls.org.il/learn-about-the-scrolls/languages-and-scripts?locale=en_US"
               ]
             },
             {
-              "text": "The digital archives let readers inspect fragments at a scale unavailable in many display cases. A translation still depends on identifying letters, arranging fragments and distinguishing preserved wording from restoration. Editorial brackets and uncertain readings are part of the evidence, not typographical clutter to remove for a cleaner story.",
+              "text": "An image lets readers inspect surviving marks. An edition decides how fragments fit and which words can be restored. Brackets and uncertain readings show where that interpretation is needed.",
               "sources": [
                 "https://www.deadseascrolls.org.il/explore-the-archive/search?locale=en_US",
                 "https://dss.collections.imj.org.il/"
               ]
             }
-          ]
+          ],
+          "period": "Reading fragments"
         },
         {
-          "heading": "Qumran, community rules and disputed connections",
+          "heading": "What is known about the Qumran community?",
           "paragraphs": [
             {
-              "text": "The relationship between the settlement, the caves and the people who copied or collected the manuscripts remains a subject of archaeological and historical argument. The familiar Essene interpretation is influential, but it does not identify every writer or prove that all manuscripts were produced beside the caves. The guide therefore keeps physical findspots separate from proposed communities.",
+              "text": "Researchers debate the settlement’s relationship to the caves and the collection. The Essene interpretation has been influential, and the origins of individual manuscripts can be hard to trace.",
               "sources": [
                 "https://www.cambridge.org/core/books/abs/archaeology-of-the-holy-land/archaeology-of-qumran-and-the-dead-sea-scrolls/F823694476FAC3FC28C2FBAABE43106F"
               ]
             },
             {
-              "text": "The Community Rule describes an ordered religious community, while other manuscripts preserve different concerns and literary traditions. Such rules can reveal aspirations, authority and discipline. They do not establish that every person living nearby followed them exactly, or that all Second Temple Jews belonged to one group.",
+              "text": "The Community Rule sets out an ordered religious life. It records ideals and instructions, while the practices of all nearby residents remain unknown. Other scrolls have different concerns.",
               "sources": [
                 "https://dss.collections.imj.org.il/",
                 "https://www.loc.gov/exhibits/scrolls/libr.html"
@@ -206,61 +209,65 @@
                 "https://oi-idb-static.uchicago.edu/multimedia/1024/saoc66.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Settlement and caves"
         },
         {
-          "heading": "The everyday papers people chose to keep",
+          "heading": "Babatha and the papers she kept",
           "paragraphs": [
             {
-              "text": "Babatha’s documents bring the story down to property, marriage, guardianship and legal action. They show a woman and her household operating through written records in a multilingual setting. Keeping papers could preserve a claim across family changes or political upheaval. Their survival in a refuge cave is also a reminder that an archive’s last resting place may be far from an ordinary home.",
+              "text": "Babatha’s papers record property, marriage, guardianship and legal disputes in several languages. They show how a household used documents to protect claims. The cave where they survived was a refuge and a later resting place for the archive.",
               "sources": [
                 "https://oi-idb-static.uchicago.edu/multimedia/1024/saoc66.pdf"
               ]
             },
             {
-              "text": "The Cave of the Letters archive contained a wrapped group of 35 documents in a leather purse. This is a different kind of evidence from a monumental inscription: a selection of papers someone carried and retained. The wider writing collection links these documentary habits with receipts, contracts and household messages elsewhere.",
+              "text": "The Cave of the Letters find includes 35 documents wrapped in a leather purse. They record a portable collection that somebody chose to keep.",
               "sources": [
                 "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-sites?locale=en_US"
               ]
             }
-          ]
+          ],
+          "period": "Later documentary finds"
         },
         {
-          "heading": "Dating parchment, handwriting and copies",
+          "heading": "How the age of a fragment is estimated",
           "paragraphs": [
             {
-              "text": "Radiocarbon analysis dates organic writing material, while paleography compares handwriting. Neither automatically supplies a precise day of copying. A 2025 study combined new radiocarbon measurements with a model of handwriting features to reassess manuscript dates. Its results are estimates with uncertainty, dependent on samples, calibration and the training evidence.",
+              "text": "Radiocarbon analysis dates the writing material. Comparing letter shapes can help date the writing. A 2025 study combined radiocarbon measurements and a handwriting model, with results dependent on the samples, model and calibration.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0323185"
               ]
             },
             {
-              "text": "Dates should therefore remain attached to particular manuscripts and methods. A proposed earlier date for one fragment does not move the entire collection backwards, identify its author or settle when a biblical work was composed. The manuscript, the text it preserves and the modern publication each have their own date.",
+              "text": "Dates apply to particular objects. The composition of the text may be older, and a revised date for one fragment leaves others to be assessed on their own evidence.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0323185"
               ]
             }
-          ]
+          ],
+          "period": "Dating and handwriting"
         },
         {
-          "heading": "Discovery, custody and reading today",
+          "heading": "Discovery and present collections",
           "paragraphs": [
             {
-              "text": "Bedouin discoveries in 1947 opened the modern story of the Qumran scrolls, followed by further searches and excavations. Palestinian, Jordanian, Israeli and international institutions now preserve different parts of that history. The UNESCO tentative-list submission records Qumran’s place in Palestinian heritage; it is a submission, not a World Heritage inscription.",
+              "text": "Bedouin discoveries in 1947 were followed by searches and excavations. Institutions in the region and internationally preserve different parts of that history. The Palestinian submission for Qumran appears on UNESCO’s tentative list.",
               "sources": [
                 "https://whc.unesco.org/en/tentativelists/5707",
                 "https://www.cambridge.org/core/books/abs/archaeology-of-the-holy-land/archaeology-of-qumran-and-the-dead-sea-scrolls/F823694476FAC3FC28C2FBAABE43106F"
               ]
             },
             {
-              "text": "The Copper Scroll is displayed in Amman, while the Israel Museum and Israel Antiquities Authority provide major digital collections. Present custody, archaeological origin and claims about ownership are different questions. The linked institutional viewers provide original images without treating a modern museum label as the complete history of an ancient object.",
+              "text": "The Copper Scroll is displayed in Amman. Other institutions provide digital images of manuscripts in their care. The place of discovery, present custody and claims to ownership each have a separate history.",
               "sources": [
                 "https://www.jm-qr-objects.jo/en/objects/dead-sea-scrolls",
                 "https://dss.collections.imj.org.il/",
                 "https://www.deadseascrolls.org.il/explore-the-archive/search?locale=en_US"
               ]
             }
-          ]
+          ],
+          "period": "1947 and after"
         }
       ],
       "sources": [

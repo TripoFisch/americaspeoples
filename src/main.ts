@@ -12,7 +12,7 @@ import './topic-dives.css';
 import {topics,topicOnlyIds} from './topic-dives';
 import {topicEndYear} from './topic-scope';
 import {mountTopicPage} from './topic-page';
-import {storyDetailsHTML} from './story-details';
+import {sceneEvidenceLinksHTML,sceneEvidenceNotesHTML,storyDetailsHTML} from './story-details';
 import {guideMovieNavigationHTML} from './guide-navigation';
 import type {MapCamera} from './map';
 import { atlasAssets, loadAtlasAssets, loadVoyageCatalogue } from './atlas-assets';
@@ -23,10 +23,11 @@ import { movieContextHTML } from './movie-context';
 import {localChronologyHTML} from './local-chronology';
 import { appShell, mapShell, libraryHTML } from "./atlas-shell";
 import {mountMapNavigation,type MapNavigation} from './map-navigation';
-import { loadAtlasManifest, resolveAtlasRoute } from "./atlas-catalog";
+import { loadAtlasManifest } from "./atlas-catalog";
+import { describeAtlasRoute } from "./atlas-route";
 import { atlasPreviewHTML } from "./atlas-switcher";
 import {loadEurope,mountEurope} from './europe-page';
-import {worldRoute,deepTimeLabel} from './world-model';
+import {deepTimeLabel} from './world-model';
 import {mountWorldPage,loadWorldData} from './world-page';
 import {voyageGuideLinksHTML} from './world-guides';
 import { stories } from "./stories";
@@ -149,7 +150,9 @@ const isGuidedStory=()=>mountedMap&&atlasMode==='movie'&&storyId!=='free';
 const hiddenHistory = new Set<string>();
 let showPastPlaces = true;
 let showBoundaries=true,showRails=true,showVoyages=true,voyageId='',voyageClock=0;
-const selectedVoyage=()=>atlasAssets.voyages.find(v=>v.id===voyageId&&isPlayableVoyage(v));
+const selectedVoyage = () => voyageId
+  ? atlasAssets.voyages.find(v => v.id === voyageId && isPlayableVoyage(v))
+  : undefined;
 let tableController: EvidenceTable | undefined;
 const tableState: EvidenceTableState = {
   search: "",
@@ -169,16 +172,21 @@ let showUndated = true,
   showUncertainHazards = false;
 let iceScenario = "optimal";
 const hiddenClimate = new Set<string>();
-const recordMatchesActiveAtlas = (r: DisplayRecord) => {
-  if (atlasMode === "explore") return true;
-  if (isGuidedStory() && currentStory().scenes.some((s) => s.recordIds.includes(r.id))) return true;
-  return activeAtlasRegion === "pacific" ? isPacificRecord(r) : isAmericasRecord(r);
-};
 const mapRows = () => {
   const sourceRows = atlasMode === "explore" && exploreExtraRecords.length
     ? [...rows(), ...exploreExtraRecords]
     : rows();
-  return filterMapRecords(sourceRows.filter(r=>!topicOnlyIds.has(r.id)&&recordInTimeline(r)&&recordMatchesActiveAtlas(r)), hiddenLayers, showModeled).filter(
+  // A contextual story can cite evidence outside the active region. Build
+  // its membership once before walking the catalogue.
+  const storyIds = isGuidedStory()
+    ? new Set(currentStory().scenes.flatMap(scene => scene.recordIds))
+    : undefined;
+  const inRegion = activeAtlasRegion === "pacific" ? isPacificRecord : isAmericasRecord;
+  const eligible = sourceRows.filter(record =>
+    !topicOnlyIds.has(record.id) && recordInTimeline(record) &&
+    (atlasMode === "explore" || storyIds?.has(record.id) || inRegion(record)),
+  );
+  return filterMapRecords(eligible, hiddenLayers, showModeled).filter(
     (r) => !hiddenClimate.has(climateCategory(r) ?? "") && (!r.history || !hiddenHistory.has(r.history.kind)),
   );
 };
@@ -543,7 +551,7 @@ function renderStory(){
   const story=currentStory(),scene=story.scenes[Math.max(0,storySceneIndex)];
   description.textContent=story.subtitle;
   $('#cinema-caption').innerHTML=`<span class="eyebrow">${esc(formatYear(scene.year))} · ${esc(story.title)}</span><h3>${esc(scene.title)}</h3><p>${esc(scene.body)}</p><small>${esc(scene.note)}</small>`;
-  host.innerHTML=`<div class="scene-copy"><div class="scene-kicker"><span class="eyebrow">SCENE ${String(Math.max(0,storySceneIndex)+1).padStart(2,'0')} / ${String(story.scenes.length).padStart(2,'0')}</span><span>${esc(formatYear(scene.year))}</span></div><h2>${esc(scene.title)}</h2><p class="scene-body">${esc(scene.body)}</p><details class="scene-sources scene-notes"><summary>Dates and evidence notes</summary><p class="scene-note">${esc(scene.note)}</p></details>${guideMovieNavigationHTML(story.id,scene.recordIds)}${storyDetailsHTML(scene,dataset.records)}<details class="scene-sources"><summary>Read the evidence · ${scene.recordIds.length}</summary>${scene.recordIds.map(id=>{const r=dataset.records.find(r=>r.id===id);return r?`<a href="${recordHref(r)}">${esc(r.title)} ↗</a>`:'';}).join('')}</details></div>`;
+  host.innerHTML=`<div class="scene-copy"><div class="scene-kicker"><span class="eyebrow">SCENE ${String(Math.max(0,storySceneIndex)+1).padStart(2,'0')} / ${String(story.scenes.length).padStart(2,'0')}</span><span>${esc(formatYear(scene.year))}</span></div><h2>${esc(scene.title)}</h2><p class="scene-body">${esc(scene.body)}</p>${sceneEvidenceNotesHTML(scene)}${guideMovieNavigationHTML(story.id,scene.recordIds)}${storyDetailsHTML(scene,dataset.records)}${sceneEvidenceLinksHTML(scene, dataset.records)}</div>`;
   chapters.innerHTML=story.scenes.map((s,i)=>`<button data-scene="${i}" aria-label="Scene ${i+1}: ${esc(s.title)}" aria-current="${i===storySceneIndex?'step':'false'}" title="${esc(s.title)}">${i+1}</button>`).join('');
 }
 function updateStoryProgress(){
@@ -1241,10 +1249,8 @@ let reviewTopic:string|undefined;
 let pendingTopicLocation:DisplayRecord|undefined;
 async function route() {
   const generation = ++routeGeneration;
-  const rawHash = location.hash || "#world";
-  const qIdx = rawHash.indexOf("?");
-  const hash = qIdx >= 0 ? rawHash.slice(0, qIdx) : rawHash;
-  const hashParams = qIdx >= 0 ? new URLSearchParams(rawHash.slice(qIdx + 1)) : null;
+  const { hash, hashParams, diveRoute, mapRoute, plannedAtlas, worldDestination, activeNav } =
+    describeAtlasRoute(location.hash, activeAtlasRegion);
   if (reverting) {
     reverting = false;
     return;
@@ -1274,7 +1280,6 @@ async function route() {
   } else if(['#world','#origins','#atlas/africa','#atlas/europe','#atlas/asia-pacific','#atlas/asia'].includes(previousHash)){
     lastAtlasRoute=previousHash;
   }
-  const diveRoute=hash==='#dives'||hash.startsWith('#dives/')||hash==='#sites'||hash==='#topics'||hash.startsWith('#topics/')||hash.startsWith('#topic/');
   if(diveRoute&&!topicOriginCamera){topicOriginCamera=lastAtlasCamera;topicOriginRoute=lastAtlasRoute;}
   disposeTopic?.();disposeTopic=undefined;
   mapNavigation?.dispose();mapNavigation=undefined;
@@ -1285,9 +1290,6 @@ async function route() {
   mountedMap = false;
   map.clearHover();
   stop();
-  const plannedAtlas=resolveAtlasRoute(hash);
-  const worldDestination=worldRoute(hash);
-  const activeNav=worldDestination==='world'?'#world':(hash==='#atlas/pacific'||worldDestination==='pacific')?'#atlas/pacific':(worldDestination==='africa'||worldDestination==='africa-early')?'#atlas/africa':(plannedAtlas==='europe'||worldDestination==='europe')?'#atlas/europe':worldDestination==='asia-pacific'?'#atlas/asia-pacific':(worldDestination==='origins'||worldDestination?.startsWith('study:')||diveRoute)?'#dives':hash==='#explore'?'#explore':(hash==='#physical'||hash.startsWith('#physical/'))?'#physical':hash==='#about'?'#about':['#map','#movie'].includes(hash)||hash.startsWith('#story/')?(activeAtlasRegion==='pacific'&&hash.startsWith('#story/')?'#atlas/pacific':'#movie'):'#library';
   document
     .querySelectorAll('nav[aria-label="Main navigation"] a')
     .forEach((a) =>
@@ -1295,7 +1297,6 @@ async function route() {
     );
   document.querySelector(".header-about")?.classList.toggle("active", activeNav === "#about");
   document.body.classList.remove("movie-playing","focus-view");
-  const mapRoute=["#map","#movie","#explore","#atlas/pacific"].includes(hash);
   const isWorldPlayer=worldDestination!==null&&worldDestination!=='world';
   document.body.classList.toggle('topic-page',hash.startsWith('#topic/'));
   document.body.classList.toggle('atlas-page',mapRoute);
@@ -1316,7 +1317,7 @@ async function route() {
       const container=document.createElement('div');const cleanup=await mountWorldPage(container,worldDestination,land,siteParam,taxonParam);
       if(generation!==routeGeneration){cleanup();return;}main.replaceChildren(container);disposeTopic=cleanup;
     }
-    else if (["#map", "#movie", "#explore", "#atlas/pacific"].includes(hash)) {
+    else if (mapRoute) {
       const nextMode=hash === "#explore" ? "explore" : "movie";
       const targetRegion:'americas'|'pacific'=hash==='#atlas/pacific'?'pacific':'americas';
       const regionChanged=nextMode==='movie'&&targetRegion!==activeAtlasRegion;
@@ -1342,7 +1343,7 @@ async function route() {
           const toParam=hashParams.get('to');
           const wrecksParam=hashParams.get('wrecks');
           if(qParam!==null)placeQuery=qParam;
-          if(catParam&&catParam in exploreCategories)placeCategory=catParam;
+          if(catParam&&Object.hasOwn(exploreCategories,catParam))placeCategory=catParam;
           if(fromParam!==null||toParam!==null){
             explorePeriod="all";
             const rawFrom=fromParam!==null?Number(fromParam):EXPLORE_FULL_MIN;
@@ -1439,7 +1440,7 @@ async function route() {
     else if(plannedAtlas==='europe'){
       main.innerHTML='<p class="review-page" role="status">Opening Europe’s places and connections…</p>';
       const europe=await loadEurope();if(generation!==routeGeneration)return;
-      disposeTopic=mountEurope(main,europe,land,lastAtlasRoute,siteParam);
+      disposeTopic=mountEurope(main,europe,land,siteParam);
     }
     else if (plannedAtlas) {
       const manifest=loadAtlasManifest(plannedAtlas);

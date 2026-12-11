@@ -13,7 +13,7 @@
       "category": "subjects",
       "title": "Marks on Stone: Global Wall & Rock Art in Toto",
       "description": "Comparative illustrated archive across every inhabited continent—from monumental Paleolithic caves like Lascaux and Sulawesi to desert rock overhangs in Nevada, the Sahara, Australia and Patagonia.",
-      "intro": "Before cities or alphabets, human communities painted mineral pigments inside limestone caverns, pecked desert-varnished boulders beside waterholes, scraped colossal earth figures into alluvial terraces, and sheltered modest stories beneath wind-carved rock overhangs. Brought together in toto, these visual records reveal shared human creativity shaped by radically different environments.",
+      "intro": "Compare paintings deep inside caves with engravings and figures made on exposed stone. The map connects each place to the evidence used to date it and to the people who care for the site today.",
       "scope": "Spans >51,000 years globally using direct radiocarbon, OSL luminescence, U-series carbonate crusts, and living Indigenous knowledge. All rock-art ages remain approximate minimum or bracketed windows.",
       "map": {
         "bounds": [
@@ -284,33 +284,35 @@
               "https://whc.unesco.org/en/list/936/"
             ]
           }
-        ]
+        ],
+        "heading": "Caves, rock shelters and open-air art sites"
       },
       "sections": [
         {
-          "heading": "Two Extremes on Stone: Deep Dark Caves vs. Sunlit Desert Overhangs",
+          "heading": "Painting and carving in different settings",
           "paragraphs": [
             {
-              "text": "Deep limestone cathedral caves like Lascaux and Chauvet in France—or the pitch-black Mississippi and Tennessee passages of Picture Cave and Mud Glyph Cave—demanded stone lamps or rivercane torches, ochre palettes and collective ritual isolation far underground. Yet across most of human history and geography, the dominant studio was far more intimate: shallow rock overhangs, sun-warmed granite shelves, or basalt boulders beside desert springs in Nevada, California, Nubia, the Sahara, Central India and Patagonia.",
+              "text": "Lascaux and Chauvet in France and sites in Missouri and Tennessee preserve paintings or other marks deep underground. People used artificial light to reach some of these surfaces. Elsewhere, artists worked in daylight at desert springs, on exposed boulders and under shallow rock shelters.",
               "sources": [
                 "https://whc.unesco.org/en/list/85/",
                 "https://doi.org/10.1126/sciadv.adx7205"
               ]
             },
             {
-              "text": "In Nevada alone, small volcanic tuff alcoves like Toquima Cave, coastal Lake Lahontan tufa ledges at Winnemucca Lake, and wind-scooped Aztec sandstone niches in Valley of Fire or Sloan Canyon preserve fragile geometric rings, rakes, bighorn sheep and handprints made within steps of open-air family campfires and pinyon trails. Placing Lascaux and Toquima Cave side by side in toto reveals that monumentality never measured cultural depth: small desert overhangs sustained continuous visual traditions every bit as durable as subterranean European sanctuaries.",
+              "text": "Nevada’s Toquima Cave, the tufa ledges of Winnemucca Lake and the sandstone at Sloan Canyon preserve different kinds of images. Local rock and shelter conditions affected what people could make and what survives today.",
               "sources": [
                 "https://doi.org/10.1016/j.jas.2013.06.022",
                 "https://www.nps.gov/lasc/index.htm"
               ]
             }
-          ]
+          ],
+          "period": "Caves and open air"
         },
         {
-          "heading": "How Rock Art Is Dated (and Why Dates Remain Approximate)",
+          "heading": "What a date measures",
           "paragraphs": [
             {
-              "text": "Carved lines on stone and mineral-iron red ochres contain no organic carbon of their own, so archaeologists combine multiple indirect and direct clocks: uranium-series dating of mineral calcite skins grown over paint in Sulawesi (~51.2 ka); optically stimulated luminescence (OSL) of windblown sand burying petroglyphs at Qurta (>15 ka) and rockfall below Utah's Great Gallery (~1–1100 CE); plasma-chemical oxidation AMS dating of plant/fat binders in Lower Pecos paint (~3700 BCE–900 CE); radiocarbon on Lake Lahontan carbonate crusts sealing Winnemucca Lake incisions (~14.8–10.5 cal ka); and direct AMS charcoal dating inside Chauvet and Missouri's Picture Cave.",
+              "text": "At Sulawesi, calcium carbonate that formed over a painting provides a minimum age for the image. At Qurta and Winnemucca Lake, dated sediments or mineral crusts help bracket when engravings were made. Where a picture contains charcoal or other suitable organic material, researchers may be able to date material from the paint itself. The examples below show how each result relates to the image.",
               "sources": [
                 "https://doi.org/10.1038/s41586-024-07541-7",
                 "https://doi.org/10.1016/j.jas.2013.06.022",
@@ -404,19 +406,21 @@
                 "https://doi.org/10.1073/pnas.1405402111"
               ]
             }
-          ]
+          ],
+          "period": "Dating methods"
         },
         {
-          "heading": "Stewardship, Fragility, and Living Traditions",
+          "heading": "Stewardship and fragile surfaces",
           "paragraphs": [
             {
-              "text": "Rock walls remain sacred archives for descendant Indigenous communities worldwide—among Bininj/Mungguy, Ngarinyin, San, Chewa, Niitsítapi, Anishinaabe, Hopi, Pueblo, Paiute, Shoshone and Chumash stewards. Touching pigments, chalking engravings, or building unmonitored fires permanently destroys microscopic binders needed both for cultural preservation and scientific dating.",
+              "text": "At places such as Kakadu, Traditional Owners maintain relationships with the land and its paintings. Different communities set their own rules for access and photography. Follow the guidance at each site, and leave paint, engravings and their surrounding surfaces untouched.",
               "sources": [
                 "https://whc.unesco.org/en/list/985/",
                 "https://www.nps.gov/lasc/index.htm"
               ]
             }
-          ]
+          ],
+          "period": "Living traditions"
         }
       ],
       "relatedGuideIds": [

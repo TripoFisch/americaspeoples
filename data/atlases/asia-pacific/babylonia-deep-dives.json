@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "guides": [
+    {
+      "id": "world-babylonia",
+      "atlasIds": [
+        "asia-pacific",
+        "africa"
+      ],
+      "category": "subjects",
+      "title": "Babylonia and the Cities of the Euphrates",
+      "description": "Read Babylonian law, compare archives kept on clay, and see how Babylon’s buildings and scholarship changed across dynasties.",
+      "intro": "Open Babylon’s map marker for the Euphrates city and its monumental centre. Then compare Hammurabi’s law stele with temple tablets and astronomical records from other cities. Each preserves a different part of Babylonian history.",
+      "scope": "Selected political, urban and scholarly evidence for Babylonia, with Nineveh shown for comparison as an Assyrian centre that collected Babylonian works.",
+      "map": {
+        "bounds": [
+          41.5,
+          29.8,
+          48,
+          37.5
+        ],
+        "terrainId": "world-uruk-babylon-nineveh",
+        "heading": "Babylon and the cities that kept records on clay",
+        "scope": "Modern terrain locates the cities. Euphrates channels and canals shifted, and a city point can stand for several excavated or recorded contexts.",
+        "points": [
+          {
+            "id": "babylon",
+            "label": "Babylon",
+            "coordinates": [
+              44.42,
+              32.54
+            ],
+            "date": "Second and first millennia BCE",
+            "description": "The city was a centre of Hammurabi’s kingdom and later gained new monumental buildings under Neo-Babylonian rulers.",
+            "sources": [
+              "https://whc.unesco.org/en/list/278/",
+              "https://www.metmuseum.org/essays/the-isin-larsa-and-old-babylonian-periods-2004-1595-b-c"
+            ]
+          },
+          {
+            "id": "sippar",
+            "label": "Sippar",
+            "coordinates": [
+              44.26,
+              33.06
+            ],
+            "date": "Second and first millennia BCE",
+            "description": "Temple collections and tablet finds preserve scholarly and administrative writing. The marker locates the ancient city area.",
+            "sources": [
+              "https://ccp.yale.edu/introduction/cities-and-libraries"
+            ]
+          },
+          {
+            "id": "borsippa",
+            "label": "Borsippa",
+            "coordinates": [
+              44.34,
+              32.39
+            ],
+            "date": "First millennium BCE",
+            "description": "The sanctuary of Nabû was a centre of scholarship near Babylon. Cuneiform commentaries and tablets connect scholarship with particular households and institutions.",
+            "sources": [
+              "https://ccp.yale.edu/introduction/cities-and-libraries"
+            ]
+          },
+          {
+            "id": "uruk",
+            "label": "Uruk",
+            "coordinates": [
+              45.64,
+              31.32
+            ],
+            "date": "Second to first millennium BCE and later",
+            "description": "Uruk’s built landscape and scholarly collections preserve evidence of a southern city through changes in political rule and water use.",
+            "sources": [
+              "https://doi.org/10.3390/land11111955",
+              "https://ccp.yale.edu/introduction/cities-and-libraries"
+            ]
+          },
+          {
+            "id": "nineveh",
+            "label": "Nineveh in Assyria",
+            "coordinates": [
+              43.15,
+              36.36
+            ],
+            "date": "Seventh century BCE",
+            "description": "Ashurbanipal’s Assyrian collections contain texts copied or gathered from Babylonia, among other sources.",
+            "sources": [
+              "https://oracc.museum.upenn.edu/asbp/rlasb/AssemblingtheLibrary/index.html"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "period": "Old Babylonian period",
+          "heading": "Kingship, law and daily records",
+          "paragraphs": [
+            {
+              "text": "Hammurabi ruled from Babylon in the eighteenth century BCE and expanded his kingdom through alliances and war. The famous stele puts legal judgments within an account of just kingship. It was found at Susa centuries after its creation, so its present findspot and the kingdom it describes are different places.",
+              "sources": [
+                "https://www.metmuseum.org/essays/the-isin-larsa-and-old-babylonian-periods-2004-1595-b-c",
+                "https://www.louvre.fr/en/explore/the-palace/justice-according-to-hammurabi"
+              ]
+            },
+            {
+              "text": "Tablets from Mesopotamian towns also document transactions, disputes and schooling. Their particular dates, people and institutions tell us how writing worked in practice. The law stele preserves another kind of document, produced to present a king’s authority.",
+              "sources": [
+                "https://www.metmuseum.org/essays/the-isin-larsa-and-old-babylonian-periods-2004-1595-b-c",
+                "https://www.louvre.fr/en/explore/the-palace/justice-according-to-hammurabi"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "After Hammurabi",
+          "heading": "Political change across the alluvial plain",
+          "paragraphs": [
+            {
+              "text": "Old Babylonian rule ended in the second millennium BCE. Under subsequent dynasties, including the Kassites, Babylon’s political position changed. Southern cities continued to maintain sanctuaries, farms and archives. The channels that sustained agriculture also shifted or required work.",
+              "sources": [
+                "https://www.metmuseum.org/essays/the-isin-larsa-and-old-babylonian-periods-2004-1595-b-c",
+                "https://doi.org/10.3390/land11111955",
+                "https://whc.unesco.org/en/list/278/"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Payments in Hammurabi’s time",
+          "heading": "Two Babylonian receipts",
+          "paragraphs": [
+            {
+              "text": "One tablet acknowledges that Ṣili-Shamash collected ten shekels of silver from his two brothers. It cites a sealed receipt and seven witnesses. C. H. W. Johns translates the closing acknowledgment as “His heart is contented; he will not dispute.” The document dates itself to the fourth year of Hammurabi.",
+              "sources": [
+                "https://github.com/GITenberg/Babylonian-and-Assyrian-Laws-Contracts-and-Letters_28674/blob/master/28674-0.txt"
+              ]
+            },
+            {
+              "text": "A second text acknowledges the return of a silver deposit to Zikrum and Ṣabitum. In Johns’s translation, “They have received it; their hearts are content. They gave up their bond and it was broken.” Breaking the tablet cancelled the earlier obligation. The two receipts show how parties could record both possession and final settlement.",
+              "sources": [
+                "https://github.com/GITenberg/Babylonian-and-Assyrian-Laws-Contracts-and-Letters_28674/blob/master/28674-0.txt"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Seventh and sixth centuries BCE",
+          "heading": "Building the Neo-Babylonian capital",
+          "paragraphs": [
+            {
+              "text": "Nebuchadnezzar II’s Babylon is visible through remains of walls, gateways and the Processional Way. The Ishtar Gate and its decorated bricks belonged to a built approach within the city. The ruins and relocated material can be studied alongside earlier and later descriptions.",
+              "sources": [
+                "https://whc.unesco.org/en/list/278/"
+              ]
+            },
+            {
+              "text": "Persian rule began when Cyrus captured Babylon in 539 BCE. The political transition provides a date in the city’s history. The later tablets show that Babylonian scholarship and record keeping continued under subsequent rulers.",
+              "sources": [
+                "https://whc.unesco.org/en/list/278/",
+                "https://oracc.museum.upenn.edu/add/",
+                "https://ccp.yale.edu/introduction/cities-and-libraries"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Schools and tablet collections",
+          "heading": "Where Babylonian works survived",
+          "paragraphs": [
+            {
+              "text": "Collections at Sippar, Borsippa and Uruk took shape through temples, scholars and households. At Nineveh, Assyrian king Ashurbanipal’s collections included copies or acquisitions of Babylonian works. The provenance of each tablet helps distinguish where a text was copied, used or found.",
+              "sources": [
+                "https://ccp.yale.edu/introduction/cities-and-libraries",
+                "https://oracc.museum.upenn.edu/asbp/rlasb/AssemblingtheLibrary/index.html"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Observing and representing the world",
+          "heading": "Astronomical diaries and a clay map",
+          "paragraphs": [
+            {
+              "text": "Babylonian astronomical diaries record observations alongside other events. Their dated sequences preserve work done by generations of observers. The surviving tablets are partial and sometimes damaged, so gaps in the record matter.",
+              "sources": [
+                "https://oracc.museum.upenn.edu/add/"
+              ]
+            },
+            {
+              "text": "The British Museum’s Babylonian Map of the World represents Babylon and surrounding regions using conventions of its makers. It gives evidence about how authors organized geographic knowledge. The modern basemap above locates archaeological sites for today’s reader.",
+              "sources": [
+                "https://www.britishmuseum.org/collection/object/W_1882-0714-509"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "UNESCO World Heritage Centre — Babylon",
+          "url": "https://whc.unesco.org/en/list/278/"
+        },
+        {
+          "title": "The Metropolitan Museum of Art — The Isin-Larsa and Old Babylonian Periods",
+          "url": "https://www.metmuseum.org/essays/the-isin-larsa-and-old-babylonian-periods-2004-1595-b-c"
+        },
+        {
+          "title": "Yale Cuneiform Commentaries Project — Cities and Libraries",
+          "url": "https://ccp.yale.edu/introduction/cities-and-libraries"
+        },
+        {
+          "title": "Clark and colleagues — Land use and centralization in the region of Uruk",
+          "url": "https://doi.org/10.3390/land11111955"
+        },
+        {
+          "title": "British Museum and LMU Munich — Assembling the Library",
+          "url": "https://oracc.museum.upenn.edu/asbp/rlasb/AssemblingtheLibrary/index.html"
+        },
+        {
+          "title": "Musée du Louvre — The Law Code of Hammurabi",
+          "url": "https://www.louvre.fr/en/explore/the-palace/justice-according-to-hammurabi"
+        },
+        {
+          "title": "Open Richly Annotated Cuneiform Corpus — Astronomical Diaries Digital",
+          "url": "https://oracc.museum.upenn.edu/add/"
+        },
+        {
+          "title": "British Museum — Babylonian Map of the World, BM 92687",
+          "url": "https://www.britishmuseum.org/collection/object/W_1882-0714-509"
+        },
+        {
+          "title": "C. H. W. Johns — Babylonian and Assyrian Laws, Contracts and Letters (1904), the deposit receipts",
+          "url": "https://github.com/GITenberg/Babylonian-and-Assyrian-Laws-Contracts-and-Letters_28674/blob/master/28674-0.txt"
+        }
+      ],
+      "relatedGuideIds": [
+        "world-uruk-babylon-nineveh",
+        "world-mesopotamian-writing",
+        "world-persepolis-pasargadae-iran",
+        "world-alexandria-library"
+      ],
+      "referenceMaps": [
+        {
+          "title": "UNESCO — World Heritage maps of Babylon",
+          "url": "https://whc.unesco.org/en/list/278/maps/",
+          "description": "Open the official maps for the protected site and its documented boundaries."
+        }
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@
       "category": "subjects",
       "title": "Tibet and the Dalai Lama institution",
       "description": "How a reincarnation lineage became a center of government, shaped Tibetan religious and social life, and continued in exile.",
-      "intro": "The title Dalai Lama began in a sixteenth-century encounter between a Tibetan teacher and a Mongol ruler. Over time, recognition of a new incarnation became a way to transmit religious authority. The Fifth Dalai Lama’s government joined that lineage to a state centered on Lhasa, and the rupture of 1959 changed what the institution could do and where it could operate.",
+      "intro": "Start with the sixteenth-century encounter that gave the Dalai Lama lineage its title. The map then follows the monasteries and centres of government around Lhasa, the changes of 1950–1959 and the institutions Tibetans built in exile.",
       "scope": "The history of the lineage, the Lhasa-based Ganden Phodrang government and its continuation as a religious institution in exile. Cultural Tibet includes regions such as Ü-Tsang, Kham and Amdo. Its extent differs from both the historical reach of Lhasa’s government and the present Tibet Autonomous Region. Dates after 1934 continue the history within this guide.",
       "map": {
         "bounds": [
@@ -163,14 +163,15 @@
               "https://journals.sagepub.com/doi/10.1177/23938617241292885"
             ]
           }
-        ]
+        ],
+        "heading": "Monasteries, government centres and exile"
       },
       "sections": [
         {
-          "heading": "How a lineage is recognized",
+          "heading": "The title and the recognition of a successor",
           "paragraphs": [
             {
-              "text": "In Tibetan Buddhist practice, a tulku is a teacher recognized as the rebirth or emanation of a predecessor. Such lineages existed before the Dalai Lamas and serve several Buddhist traditions. Recognition draws on religious authority and community acceptance. Search parties may use a predecessor’s instructions, reported dreams or oracles, and a child’s recognition of people or objects. The procedures have varied by period, and competing identifications have sometimes divided religious and political authorities.",
+              "text": "In Tibetan Buddhism, a tulku is a teacher recognised as the rebirth or emanation of a predecessor. These lineages predate the Dalai Lamas. Search practices have varied, and religious communities and political authorities have sometimes recognised different candidates.",
               "sources": [
                 "https://dalailama.com/the-dalai-lama/biography-and-daily-life/reincarnation/rebirth-recognition-tradition-2011-09-24",
                 "https://cup.columbia.edu/book/forging-the-golden-urn/9780231184069/",
@@ -178,7 +179,7 @@
               ]
             },
             {
-              "text": "In 1578 the Mongol ruler Altan Khan bestowed the title Dalai Lama on the Geluk teacher Sonam Gyatso at an encounter in the Qinghai Lake region. Sonam was counted as the third holder because two earlier teachers, Gendun Drup and Gendun Gyatso, were identified retrospectively as the first and second. The exchange brought the Mongol court a prominent Buddhist teacher and the lineage a powerful patron. The Fourth Dalai Lama, Yonten Gyatso, came from Altan Khan’s family.",
+              "text": "In 1578 Altan Khan bestowed the title Dalai Lama on the Geluk teacher Sonam Gyatso. Two earlier holders were recognised retrospectively, making Sonam the third. The fourth, Yonten Gyatso, came from Altan Khan’s family.",
               "sources": [
                 "https://dalailama.com/the-dalai-lama/previous-dalai-lamas/",
                 "https://treasuryoflives.org/en/incarnation/Dalai-Lama",
@@ -187,19 +188,20 @@
               ]
             },
             {
-              "text": "The Fourteenth Dalai Lama’s office recounts that a search party traveled to Amdo and presented a young boy in Taktser with objects associated with his predecessor. In this account, his responses mattered to the searchers. Recognition was followed by transfer to Lhasa and enthronement in 1940, while a regent exercised political authority.",
+              "text": "The Fourteenth Dalai Lama’s office describes a search in Amdo and tests involving objects associated with his predecessor. The boy identified at Taktser was later enthroned in Lhasa in 1940 while a regent governed.",
               "sources": [
                 "https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/birth-to-exile/",
                 "https://www.dalailama.com/the-dalai-lama/events-and-awards/chronology-of-events"
               ]
             }
-          ]
+          ],
+          "period": "From 1578"
         },
         {
-          "heading": "From monasteries to government",
+          "heading": "Monasteries, the Potala and government in Lhasa",
           "paragraphs": [
             {
-              "text": "The Geluk school grew around Tsongkhapa’s teachings and monasteries such as Ganden, Drepung and Sera. After military victories by the Khoshut Mongol leader Güshi Khan, the Fifth Dalai Lama took political authority in 1642. The new government took the name Ganden Phodrang from the Dalai Lama’s residence at Drepung. Building at the Potala soon provided a palace for government, worship and ceremony.",
+              "text": "The Geluk school grew around Tsongkhapa’s teaching and centres such as Ganden, Drepung and Sera. In 1642, after victories by Güshi Khan, the Fifth Dalai Lama took political authority. His government took its name, Ganden Phodrang, from his residence at Drepung. The Potala provided a new setting for government, worship and ceremony.",
               "sources": [
                 "https://rubinmuseum.org/what-is-the-geluk-tradition/",
                 "https://escholarship.org/uc/item/2w0222qh",
@@ -209,7 +211,7 @@
               ]
             },
             {
-              "text": "The government relied on officials, councils, district administrators and local connections. Monastic and lay officials both served it. Power shifted among the Dalai Lama, appointed regents, aristocratic families, monasteries and external patrons. During a holder’s minority or a vacancy after death, a regent could govern for years. After the Fifth Dalai Lama died in 1682, Regent Sangye Gyatso kept his death secret for an extended period while the next holder was raised. The Sixth Dalai Lama’s eventual enthronement and deposition exposed the political stakes of recognition.",
+              "text": "Monastic and lay officials served a government that also depended on aristocratic families, patrons and local authorities. Regents often governed between holders. After the Fifth died in 1682, Regent Sangye Gyatso concealed his death while the next holder was raised.",
               "sources": [
                 "https://texts.mandala.library.virginia.edu/node/48021",
                 "https://treasuryoflives.org/bo/biographies/view/Fifth-Dalai-Lama/TBRC_p37",
@@ -217,13 +219,14 @@
                 "https://escholarship.org/uc/item/2dj3k52s"
               ]
             }
-          ]
+          ],
+          "period": "From 1642"
         },
         {
-          "heading": "Mongol patronage, Qing intervention and Lhasa self-rule",
+          "heading": "Qing involvement and changing authority",
           "paragraphs": [
             {
-              "text": "Qing troops drove Dzungar Mongol forces from Lhasa in 1720. In 1727 the court established permanent imperial representatives there, known as ambans. Its influence over Lhasa varied across reigns and crises. Following the wars with the Gurkhas, the Qing court introduced the Golden Urn in 1793 for selecting among candidates in major reincarnation lineages. Historians trace both the court’s efforts to regulate recognition and the ways Tibetan and Mongol leaders negotiated and used the procedure. Its practical role differed across successions.",
+              "text": "Qing forces drove Dzungar troops from Lhasa in 1720. The court established permanent representatives in 1727 and introduced the Golden Urn for some successions in 1793. Its influence and the urn’s role varied among periods and lineages.",
               "sources": [
                 "https://cup.columbia.edu/book/forging-the-golden-urn/9780231184069/",
                 "https://escholarship.org/uc/item/2dj3k52s",
@@ -232,7 +235,7 @@
               ]
             },
             {
-              "text": "Political geography varied within cultural Tibet. In Kham and Amdo, local rulers, monasteries and imperial officials exercised authority in different combinations. After the Qing collapsed in 1911–1912, the Thirteenth Dalai Lama returned to Lhasa, and his government exercised substantial de facto self-rule until 1950. International recognition of independence was limited, and successive Chinese governments maintained claims to Tibet. Earlier imperial relationships, functioning government on the ground and modern claims to sovereignty address different historical questions.",
+              "text": "In Kham and Amdo, local rulers and monasteries shared or contested authority with imperial officials. After the Qing collapsed, the Thirteenth Dalai Lama’s government exercised substantial de facto self-rule from Lhasa until 1950. International recognition of independence was limited, and successive Chinese governments retained their claims.",
               "sources": [
                 "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/yokes-of-gold-and-threads-of-silk-sinotibetan-competition-for-authority-in-early-twentieth-century-kham/157B5B560C962E5B6E81F4A55B12B336",
                 "https://dash.harvard.edu/entities/publication/73120378-bfa1-6bd4-e053-0100007fdf3b",
@@ -240,13 +243,14 @@
                 "https://uw.manifoldapp.org/read/untitled-9118f330-7101-4467-8e38-de5061499749/section/2ad9a972-e42d-4f98-8946-23a88c43a247"
               ]
             }
-          ]
+          ],
+          "period": "1720 to 1950"
         },
         {
-          "heading": "Land, work and religious life",
+          "heading": "Estates, households and religious life",
           "paragraphs": [
             {
-              "text": "Monasteries trained scholars, preserved and printed texts, and organized rituals and festivals. Some also managed agricultural estates. Ordinary families encountered religion through household shrines, donations, pilgrimage and ritual services as well as through relatives in monasteries. The Dalai Lamas belonged to the Geluk school, alongside longstanding Nyingma, Kagyu and Sakya traditions. Bön maintained its own ritual and monastic institutions within the same cultural region.",
+              "text": "Monasteries trained scholars, printed texts and served worshippers. Some held estates. Household shrines and pilgrimage mattered alongside monastic life, and the Geluk school was one of several Buddhist traditions in a region that also included Bön institutions.",
               "sources": [
                 "https://webfiles.ucpress.edu/oa/9780520969537_WEB.pdf",
                 "https://rubinmuseum.org/a-household-shrine-room/",
@@ -255,7 +259,7 @@
               ]
             },
             {
-              "text": "In many areas under Lhasa’s government, the state, aristocrats and monasteries held estates. Households owed landlords grain, labor or other dues, and hereditary obligations could limit where a family could move or work. Some arrangements allowed a person to live away from an estate in exchange for payment. Obligations and material conditions varied by household and locality. Oral histories preserve the experiences of villagers, monks and officials as well as the records left by governing institutions.",
+              "text": "Households on estates could owe grain, labour or payments. Hereditary ties could restrict movement, though arrangements and obligations varied. Oral histories add experiences that government records rarely capture.",
               "sources": [
                 "https://faculty.washington.edu/stevehar/ANTH470Goldstein3.pdf",
                 "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/serfdom-and-mobility-an-examination-of-the-institution-of-human-lease-in-traditional-tibetan-society/EC9C0427D69A5ED5B79D6EF1E88FCAF4",
@@ -263,7 +267,7 @@
               ]
             },
             {
-              "text": "Tenzing Phuntsok, interviewed decades later, recalled that he and his brother entered a monastery as part of their nomadic family’s tax obligation. Another interview records Kesang Tsering’s experience of entering a monastery at eight and eventually becoming a factory worker after the 1959 uprising. These recollections show how obligations and political changes reached into individual lives.",
+              "text": "Tenzing Phuntsok recalled entering a monastery with his brother as part of a family tax obligation. Kesang Tsering described joining a monastery at eight and later working in a factory after the 1959 uprising.",
               "sources": [
                 "https://www.loc.gov/item/2020706444/",
                 "https://www.loc.gov/item/2020706065/"
@@ -272,10 +276,10 @@
           ]
         },
         {
-          "heading": "From Chamdo to the 1959 uprising",
+          "heading": "Chamdo, the agreement and the flight from Lhasa",
           "paragraphs": [
             {
-              "text": "In October 1950 the People’s Liberation Army defeated Tibetan forces at Chamdo. The Seventeen-Point Agreement, signed in Beijing on 23 May 1951, placed Tibet under the People’s Republic of China while promising to preserve its existing political system and the Dalai Lama’s position and to respect religious practice. Beijing presents the agreement as the basis for what it calls peaceful liberation. The Dalai Lama’s account describes the delegation as acting under duress. Contemporary diplomatic correspondence records objections and debate over the circumstances of the signing.",
+              "text": "After the People’s Liberation Army defeated Tibetan forces at Chamdo, the 1951 Seventeen-Point Agreement placed Tibet under the People’s Republic of China and promised to preserve existing institutions and religious practice. Beijing presents it as the basis for peaceful liberation. The Dalai Lama’s account says the Tibetan delegation acted under duress.",
               "sources": [
                 "https://www.cambridge.org/core/journals/china-quarterly/article/origins-of-the-17point-agreement-of-23-may-1951-between-the-chinese-central-government-and-the-tibetan-local-government/832775365661C828470A93B57AE60604",
                 "https://history.state.gov/historicaldocuments/frus1951v07p2/d136",
@@ -284,7 +288,7 @@
               ]
             },
             {
-              "text": "Land redistribution, collectivization and interventions in religious life in some eastern Tibetan areas helped drive armed resistance in the 1950s. The crisis reached Lhasa in March 1959. An uprising and its suppression ended the earlier arrangement. The Dalai Lama left Lhasa on 17 March, crossed into India on 31 March and received asylum. After reaching India he publicly repudiated the agreement. Refugees followed, and new institutions took shape in exile as the PRC reorganized government and landholding within Tibet.",
+              "text": "Reforms in parts of eastern Tibet helped spark resistance. The Lhasa uprising and its suppression followed in March 1959. The Dalai Lama left Lhasa on 17 March, crossed into India on 31 March and later repudiated the agreement. Refugees followed as the PRC reorganised government and landholding.",
               "sources": [
                 "https://doi.org/10.7591/cornell/9781501749391.001.0001",
                 "https://uw.manifoldapp.org/read/untitled-9118f330-7101-4467-8e38-de5061499749/section/2ad9a972-e42d-4f98-8946-23a88c43a247",
@@ -293,13 +297,14 @@
                 "https://english.www.gov.cn/archive/whitepaper/202105/21/content_WS60a724e7c6d0df57f98d9da2.html"
               ]
             }
-          ]
+          ],
+          "period": "1950–1959"
         },
         {
-          "heading": "A religious lineage in exile",
+          "heading": "Exile institutions and the next succession",
           "paragraphs": [
             {
-              "text": "After an initial period in Mussoorie, the Dalai Lama moved to Dharamsala in 1960. Tibetans built institutions of exile governance, education and worship in India, including elected representative bodies and relocated monastic communities. In 2011 the Fourteenth Dalai Lama transferred his formal political responsibilities to elected exile leadership. The religious institution continued separately from the political office he had held.",
+              "text": "The Dalai Lama moved to Dharamsala in 1960. Tibetans established new schools, monasteries and representative bodies in India. In 2011 he transferred his formal political responsibilities to elected exile leaders.",
               "sources": [
                 "https://www.dalailama.com/the-dalai-lama/events-and-awards/chronology-of-events",
                 "https://escholarship.org/uc/item/3ns8z976",
@@ -308,20 +313,21 @@
               ]
             },
             {
-              "text": "In 2025 his office affirmed that the Dalai Lama institution would continue and said the Gaden Phodrang Trust alone held authority over recognition. China’s government responded that any successor required central government approval and that procedures included the Golden Urn. These positions show how recognition still brings religious practice into contact with competing claims of authority.",
+              "text": "In 2025 his office said the lineage would continue and that the Gaden Phodrang Trust alone held authority over recognition. China’s government said central approval was required and that its procedures included the Golden Urn. These remain competing claims about the succession.",
               "sources": [
                 "https://dalailama.com/the-dalai-lama/biography-and-daily-life/reincarnation/statement-affirming-the-continuation-of-the-institution-of-dalai-lama-july-2-2025",
                 "https://ca.china-embassy.gov.cn/eng/sgxw/202507/t20250704_11664968.htm",
                 "https://cup.columbia.edu/book/forging-the-golden-urn/9780231184069/"
               ]
             }
-          ]
+          ],
+          "period": "1960 onward"
         },
         {
           "heading": "Changes in the institution over time",
           "paragraphs": [
             {
-              "text": "The lineage has fourteen recognized holders. These dates mark changes in the title, the way authority was exercised, or the political setting of recognition.",
+              "text": "The table follows dates that changed the title, the government associated with it or the setting in which holders were recognised.",
               "sources": [
                 "https://treasuryoflives.org/en/incarnation/Dalai-Lama",
                 "https://www.jstor.org/stable/jj.8501027",

@@ -22,9 +22,9 @@ For production, run the service as a non-root systemd user on loopback, behind C
     npm run test:hosted
     npm run verify:release
 
-Set `PYTHON_PATH` to the Python executable if `python` is not on PATH. The build creates frontend `dist/`, a release database `release/atlas.sqlite3`, a self-host ZIP and SHA256 manifest. The database contains the full published evidence, hazard catalog and ice snapshots. Check `PRAGMA integrity_check` before publication; the importer does this automatically.
+Set `PYTHON_PATH` to the Python executable if `python` is not on PATH. The build creates frontend `dist/` and the release database `release/atlas.sqlite3`. Run `npm run package:selfhost` to include the self-host ZIP and its SHA-256 checksum. The database contains the full published evidence, hazard catalog and ice snapshots. Check `PRAGMA integrity_check` before publication. The importer runs this check automatically.
 
-Production publication makes a new immutable app/database release, validates health and switches symlinks. Restart the atlas service when changing its database pointer: each running process pins one release path. Keep the earlier app/database pair for rollback. Never modify the database under an active immutable reader. Back up versioned DB files outside the public root. Editorial source JSON and import scripts are publication inputs; spreadsheets are exchange formats.
+Production publication makes a new immutable app/database release, validates health and switches symlinks. Restart the atlas service when changing its database pointer: each running process pins one release path. Keep the earlier app/database pair for rollback. Never modify the database under an active immutable reader. Back up versioned DB files outside the public root. Editorial source JSON and import scripts are publication inputs; public additions and corrections go through GitHub.
 
 ## API
 
@@ -43,6 +43,10 @@ The browser preloads the compact map and hazard indexes, then draws and animates
 ## Resource isolation
 
 Use a dedicated systemd service, restricted user, `NoNewPrivileges`, `ProtectSystem`, bounded memory/tasks and CPU quota. The current host is `webserver`, container 703 (`web-edge`); older notes naming NODE01 CT101 are historical. It also serves other public sites, so changes must be scoped to the atlas service and hostname. Check Proxmox memory/load/storage and container headroom before increasing allocation. Do not change other nodes, tunnels, app processes or storage partitions unless a measured need exists.
+
+## Preview an atlas deploy
+
+`python3 scripts/deploy.py --dry-run` checks the local build and compares it with the active release over SSH. It prints the changed and retained file counts without creating an archive or staging files on the host. A real deployment uses unique temporary upload paths, and the remote installer serializes activation.
 
 ## Rolling release retention
 

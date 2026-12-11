@@ -90,6 +90,6 @@ export function libraryHTML(count:number):string{return `<article class="library
  ['sites/world-human-family.html','05','The branching human family','Complete guide to early hominins (~7.2 Ma onward), fossils, ancient DNA, and global dispersals.'],
  ['#dives','06','Deep dives','Illustrated regional studies, playable topic movies, languages, and cultures.'],
  ['#dives/origin-stories','07','Origin Stories','Indigenous, religious, and sacred emergence traditions from around the world.'],
- ['#proposals','08','Contribute evidence','Draft a source-linked correction, import a spreadsheet batch, or export proposals.'],
+ ['#proposals','08','Contribute evidence','Prepare a source-linked draft or submit a correction on GitHub.'],
  ['#about','09','About &amp; methodology','Dating conventions, source-checking workflow, self-hosting guide, and open-access terms.'],
  ].map(([href,n,title,body])=>`<a class="library-card" href="${href}"><span>${n} ↗</span><h3>${title}</h3><p>${body}</p></a>`).join('')}</div>${location.protocol==='file:'?'':`<p class="fine"><a href="https://tripofisch.com/privacy/">Privacy &amp; analytics ↗</a></p>`}</article>`;}

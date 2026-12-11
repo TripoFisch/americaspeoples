@@ -1,10 +1,16 @@
 import {readdir,readFile,copyFile,mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {esc} from '../src/dom';
+const writingThemes={
+ humor:'Jokes, proverbs and wry letters',
+ accounts:'Receipts and accounts',
+} as const;
+type WritingTheme=keyof typeof writingThemes;
 export interface WritingExample {
  id:string;title:string;language:string;script:string;date:string;place:string;coordinates:[number,number]|null;genre:string;objectId:string;atlasIds:string[];guideIds?:string[];
+ themes?:WritingTheme[];
  original:{kind:'image'|'text';text?:string;file?:string;imageUrl?:string;sourceUrl:string;license:string;licenseUrl:string;creator:string;note:string;width?:number;height?:number;sha256?:string};
- translation:{text:string;translator:string;sourceUrl:string;kind:'excerpt'|'complete';rightsNote:string;license?:string;licenseUrl?:string};
+ translation:{text:string;translator:string;sourceUrl:string;kind:'excerpt'|'complete';rightsNote:string;license?:string;licenseUrl?:string;fullEditionUrl?:string};
  context:string;sources:{url:string;title:string}[];
 }
 const nonempty=(v:unknown):v is string=>typeof v==='string'&&v.trim().length>0;
@@ -31,6 +37,7 @@ export function validateWritingExamples(input:unknown):WritingExample[]{
   if(![e.title,e.language,e.script,e.date,e.place,e.genre,e.objectId,e.context].every(nonempty))fail('missing context');
   if(e.coordinates!==null&&(!Array.isArray(e.coordinates)||e.coordinates.length!==2||!e.coordinates.every(Number.isFinite)||Math.abs(e.coordinates[0])>180||Math.abs(e.coordinates[1])>90))fail('invalid location');
   if(!Array.isArray(e.atlasIds)||!e.atlasIds.length||e.atlasIds.some(a=>!['americas','europe','africa','asia-pacific'].includes(a)))fail('invalid atlas references');
+  if(e.themes!==undefined&&(!Array.isArray(e.themes)||e.themes.some(theme=>!Object.hasOwn(writingThemes,theme))))fail('invalid reading theme');
   if(!Array.isArray(e.sources)||!e.sources.length||e.sources.some(s=>!https(s.url)||!nonempty(s.title)))fail('invalid sources');
   const sources=new Set(e.sources.map(s=>s.url)),o=e.original,t=e.translation;
   if(!o||!https(o.sourceUrl)||!sources.has(o.sourceUrl)||!https(o.licenseUrl)||![o.license,o.creator,o.note].every(nonempty))fail('original lacks source or rights');
@@ -39,6 +46,7 @@ export function validateWritingExamples(input:unknown):WritingExample[]{
    if(!o.file||!/^[a-z0-9-]+\.(jpg|jpeg|png|webp)$/.test(o.file)||!https(o.imageUrl)||!o.sha256||!/^[0-9a-f]{64}$/.test(o.sha256)||![o.width,o.height].every(n=>typeof n==='number'&&Number.isSafeInteger(n)&&n>0))fail('image is not a verified local asset');
   }else fail('invalid original type');
   if(!t||![t.text,t.translator,t.rightsNote].every(nonempty)||!['excerpt','complete'].includes(t.kind)||!https(t.sourceUrl)||!sources.has(t.sourceUrl)||t.licenseUrl!==undefined&&!https(t.licenseUrl))fail('translation lacks source or credit');
+  if(t.fullEditionUrl!==undefined&&(!https(t.fullEditionUrl)||!sources.has(t.fullEditionUrl)))fail('complete translation lacks a listed source');
  }
  return input as WritingExample[];
 }
@@ -55,13 +63,71 @@ export function writingFeatureHTML(example:WritingExample):string{
  if(original.kind!=='image')return '';
  return `<figure class="world-writing-feature"><a href="#text-${esc(example.id)}"><img src="writing-media/${esc(original.file!)}" width="${original.width}" height="${original.height}" alt="${esc(example.title)} photographed for ${esc(original.creator)}" decoding="async"></a><figcaption><h2>${esc(example.title)}</h2><p>${esc(example.date)} · ${esc(example.place)}</p><blockquote>${esc(translation.text)}</blockquote><p><a href="#text-${esc(example.id)}">Read the object record</a> · <a href="${esc(translation.sourceUrl)}">${esc(translation.translator)}</a></p><small>Image: ${esc(original.creator)} · <a href="${esc(original.licenseUrl)}">${esc(original.license)}</a></small></figcaption></figure>`;
 }
-export function writingCollectionHTML(examples:WritingExample[],filters=true):string{
+// The full collection adds filters. Individual guides reuse the same paired witness.
+export function writingCollectionHTML(examples:WritingExample[],filters=true,heading='Originals and translations · ordinary lives in writing'):string{
  if(!examples.length)return '';
- const languages=[...new Set(examples.map(e=>e.language))].sort(),genres=[...new Set(examples.map(e=>e.genre))].sort();
- return `<section id="everyday-texts" class="writing-collection"><h2>Originals and translations · ordinary lives in writing</h2><p>Payments, animals, deliveries, disputes, household instructions and the occasional celebration. Originals appear as artifact photographs or credited original-language transcriptions; a transcription uses modern type, not an imitation of an ancient hand. Each English excerpt is labeled and linked to its edition.</p>${filters?`<nav aria-label="Americas reading context"><p>Continue into the Americas: <a href="maya-centers.html">Maya places</a> · <a href="maya-culture.html">Maya histories</a> · <a href="monte-alban.html">Monte Albán and the Oaxaca valleys</a> · <a href="inca-civilization.html">Inka histories</a>. Colonial texts retain their own dates and circumstances.</p></nav><div class="writing-filters"><label>Find a word or object<input type="search" id="writing-search" placeholder="Try donkey, bread, debt, neighbor…"></label><label>Language<select id="writing-language"><option value="">All languages</option>${languages.map(l=>`<option>${esc(l)}</option>`).join('')}</select></label><label>Kind of text<select id="writing-genre"><option value="">All kinds</option>${genres.map(g=>`<option>${esc(g)}</option>`).join('')}</select></label><label>Region<select id="writing-region"><option value="">Across the atlases</option><option value="americas">Americas &amp; Pacific</option><option value="africa">Africa &amp; Middle East</option><option value="europe">Europe &amp; Mediterranean</option><option value="asia-pacific">Asia</option></select></label><button type="button" id="writing-reset">Show everything</button></div><p id="writing-result-count" role="status">${examples.length} texts to explore</p>`:''}<div class="writing-examples">${examples.map(e=>{
- const o=e.original,t=e.translation;
- return `<article id="text-${esc(e.id)}" class="writing-example" data-writing-language="${esc(e.language)}" data-writing-genre="${esc(e.genre)}" data-writing-region="${esc(e.atlasIds.join(' '))}"><div class="eyebrow">${esc(e.language)} · ${esc(e.genre)}</div><h3>${esc(e.title)}</h3><p class="writing-identity">${esc(e.date)} · ${esc(e.place)}<br>${esc(e.objectId)}</p><p>${esc(e.context)}</p><div class="writing-pair"><section><h4>${o.kind==='image'?'The surviving object':'Original-language text'}</h4>${o.kind==='image'?`<a href="writing-media/${esc(o.file!)}"><img src="writing-media/${esc(o.file!)}" width="${o.width}" height="${o.height}" loading="lazy" decoding="async" alt="${esc(e.objectId)}: original ${esc(e.script)} writing; see the witness note below"></a><p><a href="writing-media/${esc(o.file!)}">Open the full-size original image ↗</a></p>`:`<div class="original-text" lang="${originalLanguageTag(e.language)}" dir="auto">${esc(o.text!)}</div>`}<p class="witness-note">${esc(o.note)}</p><p class="writing-credit">${esc(o.creator)} · <a href="${esc(o.sourceUrl)}">Original source</a> · <a href="${esc(o.licenseUrl)}">${esc(o.license)}</a></p></section><section><h4>English translation · ${t.kind}</h4><blockquote>${esc(t.text)}</blockquote><p class="writing-credit">${esc(t.translator)} · <a href="${esc(t.sourceUrl)}">Read the published translation</a></p><p class="writing-credit">${esc(t.rightsNote)}${t.licenseUrl?` <a href="${esc(t.licenseUrl)}">${esc(t.license??'Translation license')}</a>`:''}</p></section></div><details><summary>Object, sources and reading notes</summary><ul>${e.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ul><p>${e.coordinates?`Approximate geographical reference: ${e.coordinates[1]}°, ${e.coordinates[0]}°. Read the place description for findspot or collection context.`:'No location is plotted where the provenance is insufficient.'} A translated excerpt is only part of the witness; consult the edition for uncertain signs, missing passages and alternative readings.</p></details></article>`;
- }).join('')}</div>${filters?'<p id="writing-empty" hidden>No matching texts. Try a different word or show everything.</p><script src="writing-collection.js" defer></script>':''}</section>`;
+ return `<section id="everyday-texts" class="writing-collection">
+  <h2>${esc(heading)}</h2>
+${filters?writingFiltersHTML(examples):''}
+  <div class="writing-examples">${examples.map(writingExampleHTML).join('')}</div>
+${filters?'<p id="writing-empty" hidden>No matching texts. Try a different word or show everything.</p><script src="writing-collection.js" defer></script>':''}
+ </section>`;
+}
+
+function writingFiltersHTML(examples:WritingExample[]):string{
+ const languages=[...new Set(examples.map(e=>e.language))].sort();
+ const genres=[...new Set(examples.map(e=>e.genre))].sort();
+ return `<p>Read ancient jokes, household instructions and the paperwork behind everyday life. Compare each English reading with an artifact photograph or a credited transcription.</p>
+  <nav aria-label="Americas reading context"><p>Continue into the Americas: <a href="maya-centers.html">Maya places</a> · <a href="maya-culture.html">Maya histories</a> · <a href="monte-alban.html">Monte Albán and the Oaxaca valleys</a> · <a href="inca-civilization.html">Inka histories</a>. Colonial texts retain their own dates and circumstances.</p></nav>
+  <div class="writing-filters">
+   <label>Find a word or object<input type="search" id="writing-search" placeholder="Try donkey, bread, debt, neighbor…"></label>
+   <label>Theme<select id="writing-theme"><option value="">All themes</option>${Object.entries(writingThemes).map(([value,label])=>`<option value="${value}">${esc(label)}</option>`).join('')}</select></label>
+   <label>Language<select id="writing-language"><option value="">All languages</option>${languages.map(l=>`<option>${esc(l)}</option>`).join('')}</select></label>
+   <label>Kind of text<select id="writing-genre"><option value="">All kinds</option>${genres.map(g=>`<option>${esc(g)}</option>`).join('')}</select></label>
+   <label>Region<select id="writing-region"><option value="">Across the atlases</option><option value="americas">Americas &amp; Pacific</option><option value="africa">Africa &amp; Middle East</option><option value="europe">Europe &amp; Mediterranean</option><option value="asia-pacific">Asia</option></select></label>
+   <button type="button" id="writing-reset">Show everything</button>
+  </div>
+  <p id="writing-result-count" role="status">${examples.length} texts to explore</p>`;
+}
+
+function writingExampleHTML(example:WritingExample):string{
+ const {original,translation}=example;
+ // ATF transliterations represent the source in Latin characters, not in the wedge script.
+ const scriptTag=example.script.includes('transliteration')?'-Latn':'';
+ const languageTag=originalLanguageTag(example.language)+scriptTag;
+ const imagePath=original.kind==='image'?`writing-media/${esc(original.file!)}`:'';
+ const locationNote=example.coordinates
+  ?`Approximate geographical reference: ${example.coordinates[1]}°, ${example.coordinates[0]}°. Read the place description for findspot or collection context.`
+  :'No location is plotted where the provenance is insufficient.';
+ return `<article id="text-${esc(example.id)}" class="writing-example"
+  data-writing-themes="${esc(example.themes?.join(' ')??'')}" data-writing-language="${esc(example.language)}"
+  data-writing-genre="${esc(example.genre)}" data-writing-region="${esc(example.atlasIds.join(' '))}">
+  <div class="eyebrow">${esc(example.language)} · ${esc(example.genre)}</div>
+  <h3>${esc(example.title)}</h3>
+  <p class="writing-identity">${esc(example.date)} · ${esc(example.place)}<br>${esc(example.objectId)}</p>
+  <p>${esc(example.context)}</p>
+  <div class="writing-pair">
+   <section>
+    <h4>${imagePath?'The surviving object':'Original-language text'}</h4>
+    ${imagePath?`<a href="${imagePath}"><img src="${imagePath}" width="${original.width}" height="${original.height}" loading="lazy" decoding="async" alt="${esc(example.objectId)}: original ${esc(example.script)} writing; see the witness note below"></a>
+     <p><a href="${imagePath}">Open the full-size original image ↗</a></p>`
+      :`<div class="original-text" lang="${languageTag}" dir="auto">${esc(original.text!)}</div>`}
+    <p class="witness-note">${esc(original.note)}</p>
+    <p class="writing-credit">${esc(original.creator)} · <a href="${esc(original.sourceUrl)}">Original source</a> · <a href="${esc(original.licenseUrl)}">${esc(original.license)}</a></p>
+   </section>
+   <section>
+    <h4>English translation · ${translation.kind}</h4>
+${translation.fullEditionUrl?`    <p><a href="${esc(translation.fullEditionUrl)}">Read the complete English translation line by line ↗</a></p>`:''}
+    <blockquote>${esc(translation.text)}</blockquote>
+    <p class="writing-credit">${esc(translation.translator)} · <a href="${esc(translation.sourceUrl)}">Translation source</a></p>
+    <p class="writing-credit">${esc(translation.rightsNote)}${translation.licenseUrl?` <a href="${esc(translation.licenseUrl)}">${esc(translation.license??'Translation license')}</a>`:''}</p>
+   </section>
+  </div>
+  <details><summary>Object, sources and reading notes</summary>
+   <ul>${example.sources.map(source=>`<li><a href="${esc(source.url)}">${esc(source.title)}</a></li>`).join('')}</ul>
+   <p>${locationNote} Consult the edition for uncertain signs, missing passages and alternative readings.</p>
+  </details>
+ </article>`;
 }
 export async function copyWritingAssets(){
  await mkdir('sites/writing-media',{recursive:true});

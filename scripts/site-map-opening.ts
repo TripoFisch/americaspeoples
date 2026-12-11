@@ -23,6 +23,189 @@ interface Opening {
 }
 
 const openings: Partial<Record<string,Opening>> = {
+  'graveyard-western-australia': {
+    title:'The Abrolhos reefs and the mainland wreck coast',
+    mapId:'graveyard-western-australia-area',
+    terrainAlt:'Relief map of the Western Australian coast from Ningaloo Reef to south of Ledge Point.',
+    caption:'Batavia and Zeewijk struck different reefs in the Abrolhos. Open the reef-group map for a closer view of the two wreck areas.',
+    groups:[
+      {heading:'Houtman Abrolhos',tone:'green',places:[
+        {id:'batavia',name:'Batavia at Morning Reef',record:'wreck-wam-812',section:1,row:null,offset:[12,-10]},
+        {id:'zeewijk',name:'Zeewijk near Gun Island',record:'wreck-wam-806',section:2,row:null,offset:[-12,10]},
+      ]},
+      {heading:'Mainland wreck coast',tone:'blue',places:[
+        {id:'rapid',name:'Rapid at Ningaloo Reef',record:'wreck-wam-389',section:5,row:null},
+        {id:'zuytdorp',name:'Zuytdorp north of Kalbarri',record:'wreck-wam-811',section:5,row:null},
+        {id:'vergulde-draeck',name:'Vergulde Draeck off Ledge Point',record:'wreck-wam-786',section:5,row:null},
+      ]},
+    ],
+    links:[
+      {href:'#site-overview-graveyard-abrolhos-close-heading',label:'Abrolhos reef-group map'},
+      {href:'#section-4',label:'What excavation found'},
+    ],
+  },
+  'graveyard-scilly': {
+    title:'The Western Rocks and the approaches to St Mary’s',
+    mapId:'graveyard-scilly-area',
+    terrainAlt:'Relief map of the Isles of Scilly and the Western Approaches toward Cornwall.',
+    caption:'The three markers use the catalogued loss positions. The modern coastline helps distinguish the offshore rocks from the island anchorage.',
+    groups:[
+      {heading:'Offshore rocks',tone:'green',places:[
+        {id:'association',name:'Association at Gilstone Rocks',record:'wreck-ukho-21806',section:1,row:null,offset:[-30,14]},
+        {id:'schiller',name:'Schiller',record:'wreck-ukho-21814',section:3,row:null,offset:[15,9]},
+      ]},
+      {heading:'Approach to St Mary’s',tone:'blue',places:[
+        {id:'colossus',name:'Colossus at Southward Well',record:'wreck-ukho-21858',section:2,row:null,offset:[17,-12]},
+      ]},
+    ],
+    links:[
+      {href:'#section-4',label:'Island rescue and salvage'},
+      {href:'#site-overview-graveyard-scilly-area-heading',label:'Detailed terrain map'},
+    ],
+  },
+  'graveyard-sable-island': {
+    title:'Sable Island and the 1812 convoy loss',
+    mapId:'graveyard-sable-island-area',
+    terrainAlt:'Relief map showing the narrow crescent of Sable Island and its offshore banks.',
+    caption:'Swift, Emeline and HMS Barbadoes share one approximate northeast-island locality. Today’s shoreline gives a sense of the setting.',
+    groups:[
+      {heading:'1812 convoy',tone:'green',places:[
+        {id:'convoy',name:'Approximate loss area for all three ships',record:'wreck-graveyard-sable-swift',section:3,row:null},
+      ]},
+    ],
+    links:[
+      {href:'#section-2',label:'The lifesaving station'},
+      {href:'#section-4',label:'The excavated hull'},
+    ],
+  },
+  'graveyard-hatteras': {
+    title:'Wrecks along the Outer Banks',
+    mapId:'graveyard-hatteras-area',
+    terrainAlt:'Relief map of North Carolina’s Outer Banks and nearby Atlantic waters.',
+    caption:'Markers show documented loss areas on a modern coast. The sand and shoals have moved since these ships were lost.',
+    groups:[
+      {heading:'Civil War shipping',tone:'green',places:[
+        {id:'oriental',name:'Oriental',record:'wreck-graveyard-oriental',section:1,row:null,offset:[18,4]},
+        {id:'monitor',name:'Monitor',record:'wreck-graveyard-monitor',section:1,row:null},
+      ]},
+      {heading:'Later wrecks and rescue',tone:'blue',places:[
+        {id:'huron',name:'Huron',record:'wreck-graveyard-huron',section:3,row:null,offset:[16,-8]},
+        {id:'metropolis',name:'Metropolis',record:'wreck-graveyard-metropolis',section:3,row:null},
+        {id:'laura-barnes',name:'Laura Barnes',record:'wreck-graveyard-laura-barnes',section:4,row:null,offset:[-14,7]},
+        {id:'ga-kohler',name:'G.A. Kohler',record:'wreck-graveyard-ga-kohler',section:2,row:null},
+      ]},
+    ],
+    links:[
+      {href:'#section-0',label:'Currents and shifting shoals'},
+      {href:'#terrain-maps',label:'Detailed terrain map'},
+    ],
+  },
+  'graveyard-pacific-northwest': {
+    title:'The Columbia Bar and the Strait of Juan de Fuca',
+    mapId:'graveyard-pacific-northwest-area',
+    terrainAlt:'Relief map of the Pacific coast from the lower Columbia River to Vancouver Island.',
+    caption:'The wreck of Valencia lies near Vancouver Island, well north of the Columbia Bar. The close map shows the individual Columbia entrance records.',
+    groups:[
+      {heading:'Columbia River entrance',tone:'green',places:[
+        {id:'peacock',name:'Peacock at the river bar',record:'wreck-graveyard-peacock',section:1,row:null,offset:[-18,-11]},
+        {id:'peter-iredale',name:'Peter Iredale',record:'wreck-graveyard-peter-iredale',section:2,row:null,offset:[18,3]},
+      ]},
+      {heading:'Vancouver Island',tone:'blue',places:[
+        {id:'valencia',name:'Valencia near Pachena Point',record:'wreck-graveyard-valencia',section:3,row:null},
+      ]},
+    ],
+    links:[
+      {href:'#site-overview-graveyard-columbia-bar-close-heading',label:'Columbia Bar close map'},
+      {href:'#section-4',label:'Rescue routes and lifesaving'},
+    ],
+  },
+  'graveyard-great-lakes': {
+    title:'Thunder Bay and the approach to Whitefish Point',
+    mapId:'graveyard-great-lakes-area',
+    terrainAlt:'Relief map of the Great Lakes around Lake Huron, Whitefish Point and Whitefish Bay.',
+    caption:'These selected markers introduce the two areas. The terrain maps show additional losses and their documented positions.',
+    groups:[
+      {heading:'Lake Huron and Thunder Bay',tone:'green',places:[
+        {id:'windiate',name:'Cornelia B. Windiate',record:'wreck-graveyard-thunderbay-windiate',section:1,row:null,offset:[10,-15]},
+        {id:'defiance',name:'Defiance collision',record:'wreck-graveyard-thunderbay-defiance',section:2,row:null,offset:[-15,3]},
+        {id:'pewabic',name:'Pewabic',record:'wreck-graveyard-thunderbay-pewabic',section:3,row:null,offset:[8,7]},
+      ]},
+      {heading:'Lake Superior approach',tone:'blue',places:[
+        {id:'whitefish-point',name:'Whitefish Point area',record:'wreck-michigan-289',section:4,row:null},
+      ]},
+    ],
+    links:[
+      {href:'#site-overview-graveyard-thunder-bay-close-heading',label:'Thunder Bay close map'},
+      {href:'#section-0',label:'Where traffic gathered'},
+    ],
+  },
+  'borneo-brunei': {
+    title:'Caves, trading places and ports of northern Borneo',
+    caption:'Follow the coast from Niah and Santubong to the Brunei River and Sabah. Tuaran marks the town used to orient readers to the estate dispute.',
+    terrainAlt:'Relief map of northern Borneo with the coast, offshore islands and inland mountains.',
+    groups:[
+      {heading:'Early communities and exchange',tone:'green',places:[
+        {id:'niah',name:'Niah caves',record:'island-niah-early',section:0,row:null},
+        {id:'santubong',name:'Santubong and Bongkissam',record:'island-bongkissam-shrine',section:1,row:null,offset:[-16,-14]},
+        {id:'kota-batu',name:'Kota Batu',record:'island-kota-batu-centre',section:2,row:null,offset:[-2,14]},
+      ]},
+      {heading:'Ports, labour and oil',tone:'blue',places:[
+        {id:'kuching',name:'Kuching',record:'island-kuching-1839',section:4,row:null,offset:[10,11]},
+        {id:'labuan',name:'Labuan',record:'island-labuan-1846',section:4,row:null,offset:[-10,-11]},
+        {id:'tuaran',name:'Tuaran',record:'island-tuaran-1927',section:6,row:null},
+        {id:'seria',name:'Seria',record:'island-seria-1929',section:7,row:null,offset:[-16,-12]},
+      ]},
+    ],
+    links:[
+      {href:'#section-3',label:'The 1521 encounter'},
+      {href:'#section-5',label:'Protection and residency'},
+      {href:'#terrain-maps',label:'Detailed terrain map'},
+    ],
+  },
+  'cebu-philippines': {
+    title:'Cebu, Mactan and the Butuan boat finds',
+    caption:'The Butuan boats illustrate regional boatbuilding on Mindanao. The map marks evidence locations, with no reconstructed route between the islands.',
+    terrainAlt:'Relief map of Cebu, Mactan and northeastern Mindanao, with nearby Philippine islands.',
+    groups:[
+      {heading:'Older communities and boatbuilding',tone:'green',places:[
+        {id:'san-remigio',name:'San Remigio',record:'island-san-remigio-metal-age',section:0,row:null},
+        {id:'butuan',name:'Butuan',record:'island-butuan-boat1',section:1,row:null},
+      ]},
+      {heading:'Ports and political encounters',tone:'blue',places:[
+        {id:'cebu',name:'Cebu and Sugbu',record:'island-cebu-tradeware',section:2,row:null,offset:[-14,5]},
+        {id:'mactan',name:'Mactan',record:'visit-magellan-elcano-1519-1522-8',section:3,row:null,offset:[14,-5]},
+      ]},
+    ],
+    links:[
+      {href:'#section-4',label:'Colonial foundation and Pacific crossing'},
+      {href:'#section-5',label:'Ground reclaimed and rebuilt'},
+      {href:'#section-6',label:'The international port'},
+      {href:'#terrain-maps',label:'Detailed terrain map'},
+    ],
+  },
+  'timor': {
+    title:'Shelters, hilltop settlements and ports on Timor',
+    caption:'Choose a marker to read about the evidence at that place. Leki Wakik is shown with a regional locator. The terrain shows the modern island.',
+    terrainAlt:'Relief map of Timor, with the island’s mountains, northern coast and surrounding seas.',
+    groups:[
+      {heading:'Shelters and hilltop settlement',tone:'green',places:[
+        {id:'laili',name:'Laili',record:'context-laili-early',section:0,row:null,offset:[-16,20]},
+        {id:'jerimalai',name:'Jerimalai / Asitau Kuru',record:'island-jerimalai-early',section:1,row:null},
+        {id:'leki-wakik',name:'Leki Wakik area',record:'island-leki-wakik-onset',section:3,row:null,offset:[17,-18]},
+      ]},
+      {heading:'Ports and colonial seats',tone:'blue',places:[
+        {id:'kupang',name:'Kupang',record:'island-kupang-1653',section:4,row:null},
+        {id:'lifau',name:'Lifau',record:'island-lifau-1702',section:5,row:null},
+        {id:'dili',name:'Dili',record:'island-dili-1769',section:5,row:null,offset:[-9,-14]},
+      ]},
+    ],
+    links:[
+      {href:'#section-2',label:'The Matja Kuru 2 burial'},
+      {href:'#section-6',label:'Boundary negotiations'},
+      {href:'#section-7',label:'Manufahi and colonial rule'},
+      {href:'#terrain-maps',label:'Detailed terrain map'},
+    ],
+  },
   'mesa-verde': {
     title: 'Mesa tops and cliff dwellings',
     caption: 'Chapin Mesa lies east of Wetherill Mesa. Far View marks the mesa-top settlement area. The numbered places link to their entries in this guide.',

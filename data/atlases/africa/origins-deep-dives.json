@@ -260,9 +260,10 @@
       "category": "subjects",
       "title": "The branching human family",
       "description": "From late Miocene candidates to Homo sapiens, Neanderthals and Denisovans, with the places where the earliest evidence was found.",
-      "intro": "The oldest possible members of the human lineage are millions of years older than Lucy. Later, Australopithecus and Paranthropus overlapped with early Homo, and several populations of Homo shared parts of Eurasia. Fossils document this diversity. DNA from later groups also shows where branches met again.",
+      "intro": "Start with the branching family tree, then follow dated fossils from early hominins in Africa to later populations across Eurasia. The readings explain where fossils leave relationships open and where ancient DNA records encounters between branches.",
       "scope": "A selected fossil and molecular record from Africa and Eurasia, updated through November 2026.",
       "map": {
+        "heading": "Fossil sites and samples discussed in the human family tree",
         "bounds": [
           -13,
           -30,
@@ -809,6 +810,7 @@
       "sections": [
         {
           "heading": "What a first occurrence measures",
+          "period": "Reading the tree",
           "paragraphs": [
             {
               "text": "Hominins include living humans and extinct species more closely related to us than to chimpanzees and bonobos. Near the split, researchers compare such clues as tooth form, the base of the skull and anatomy related to bipedal movement. An isolated bone or tooth can fit more than one evolutionary interpretation.",
@@ -828,7 +830,8 @@
           ]
         },
         {
-          "heading": "Late Miocene and early Pliocene candidates",
+          "heading": "The earliest candidates",
+          "period": "About seven to four million years ago",
           "paragraphs": [
             {
               "text": "Toros-Menalla, the Tugen Hills and the Middle Awash preserve different parts of the earliest fossil record. The 2026 study of limb fragments from Chad strengthens a bipedal interpretation for Sahelanthropus, while the fragmentary remains and disagreements over their anatomy leave its place near the hominin split open.",
@@ -927,6 +930,7 @@
         },
         {
           "heading": "Australopithecus and Paranthropus",
+          "period": "Overlapping branches",
           "paragraphs": [
             {
               "text": "The Ethiopian fossils suggest possible overlap between late Australopithecus anamensis and early Australopithecus afarensis. The latter coexisted in the broader East African region with forms given other names, among them Australopithecus deyiremeda and Kenyanthropus platyops. Comparisons of teeth and feet help assess how these populations differed in diet and locomotion.",
@@ -1095,7 +1099,8 @@
           ]
         },
         {
-          "heading": "Early Homo in Africa and Eurasia",
+          "heading": "Fossils and tools in Africa and Eurasia",
+          "period": "Early Homo",
           "paragraphs": [
             {
               "text": "A fragmentary lower jaw from Ledi-Geraru is the oldest widely cited fossil assigned to Homo. At different localities in the same research area, fossils document Homo around 2.78 and 2.59 Ma and an unnamed Australopithecus around 2.63 Ma. Together with Paranthropus at Mille-Logya around 2.6 Ma, the finds place several lineages in the Afar during this interval.",
@@ -1204,7 +1209,7 @@
           ]
         },
         {
-          "heading": "Middle and Late Pleistocene diversity",
+          "heading": "Later diversity across regions",
           "paragraphs": [
             {
               "text": "Later fossils are still difficult to place in a single tree. The name Homo heidelbergensis has been applied narrowly to specimens resembling the Mauer mandible or more broadly to several Middle Pleistocene populations. Other fossils reveal local branches, such as the small-bodied hominins on Flores and the cave finds on Luzon.",
@@ -1300,7 +1305,8 @@
           ]
         },
         {
-          "heading": "Denisovans and the evidence for contact",
+          "heading": "Contact with other lineages",
+          "period": "Denisovan finds",
           "paragraphs": [
             {
               "text": "Denisovans are a late branch of the human family, first identified through DNA from Denisova Cave. The oldest well-contextualized Denisovan fossils there date to about 200 ka, and cave sediment preserves their mitochondrial DNA in older deposits. Lucy lived about 3.2 Ma and the earliest candidate hominins date to around 7 Ma. The known age of a fossil or sediment sample also differs from the time its lineage separated from another.",
@@ -1415,7 +1421,7 @@
           ]
         },
         {
-          "heading": "What genetic and molecular evidence can establish",
+          "heading": "What DNA and proteins can establish",
           "paragraphs": [
             {
               "text": "Ancient DNA is a physical trace from a particular specimen, but turning it into a population history requires comparison and modelling. Researchers test contamination, fragment damage and consistency across extracts, then compare patterns across many sites in the genome. A resemblance at one position is weaker evidence than a consistent genome-wide pattern.",
@@ -1483,7 +1489,8 @@
           ]
         },
         {
-          "heading": "Interbreeding: a child, recent ancestors and older gene flow",
+          "heading": "A child, recent ancestors and older gene flow",
+          "period": "Ancient encounters",
           "paragraphs": [
             {
               "text": "Denisova 11 is unusually direct evidence. Slon and colleagues (2018) found the genome-wide pattern expected for a first-generation daughter of a Neanderthal mother and a Denisovan father. Her father also carried older Neanderthal ancestry. This establishes parentage for one individual; it does not reveal where her parents met or whether she later had children.",
@@ -1619,7 +1626,7 @@
           ]
         },
         {
-          "heading": "Africa: back-migration and unresolved deep ancestry",
+          "heading": "Back-migration and unresolved deep ancestry",
           "paragraphs": [
             {
               "text": "Africa has its own complex population history. Chen and colleagues (2020) used a method that does not require a supposedly unadmixed modern African reference. Their results support movement back into Africa by people whose ancestors had acquired Neanderthal ancestry in Eurasia. They also show that older gene flow from early modern humans into Neanderthals can produce sequence sharing. Neither process requires Neanderthals themselves to have lived at the location of a present-day African sample.",
@@ -1642,7 +1649,7 @@
           ]
         },
         {
-          "heading": "Sampling, percentages and the missing branches",
+          "heading": "Sampling, percentages and missing branches",
           "paragraphs": [
             {
               "text": "Ancient genomes are unevenly preserved and sampled. A sequenced Altai Denisovan is a reference individual, not a complete representation of Denisovan diversity. Browning et al. (2018) and Jacobs et al. (2019) found patterns inconsistent with a single uniform Denisovan source. Dates, number of contacts and inferred source relationships can change when new genomes are added.",
@@ -1677,6 +1684,7 @@
         },
         {
           "heading": "What became of the other lineages?",
+          "period": "Last known finds",
           "paragraphs": [
             {
               "text": "A lineage can disappear as a distinct population while some of its ancestry continues in another. Neanderthal and Denisovan DNA in later humans demonstrates partial genetic survival. It does not show that every local group was absorbed, identify a single cause of disappearance, or establish that an ancient individual with no detected contribution to sampled people had no descendants at all.",
@@ -1712,10 +1720,10 @@
           ]
         },
         {
-          "heading": "Genetics reading notes and source access",
+          "heading": "Genetics studies and source access",
           "paragraphs": [
             {
-              "text": "This genetics extension was checked on 18 November 2026. Study years below identify the published analysis, not the age of its people. Full-text passages, author manuscripts and abstracts were distinguished during checking; some publisher pages and PMC direct links presented browser challenges. The earlier fossil bibliography remains a separate, broader reading list.",
+              "text": "The studies cited here report their own samples, methods and estimates. Their publication years date the analyses. The fossil bibliography covers a wider body of research, including sites where no genome has been recovered.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC6130845/",
                 "https://doi.org/10.1126/science.adq3010"
@@ -1875,10 +1883,10 @@
           ]
         },
         {
-          "heading": "Genetic drift and the serial founder effect across continents",
+          "heading": "How genetic drift can shape diversity",
           "paragraphs": [
             {
-              "text": "Every time a small pioneering band budded off to settle new terrain outside Africa, it carried only a random subset of its parent population's genetic variants—a bottleneck known as the serial founder effect. Across 142 to 929 sequenced global populations, neutral genetic diversity (heterozygosity) falls smoothly with overland walking distance from sub-Saharan Africa, while genetic drift randomly magnifies differences between separated regions.",
+              "text": "When a small group settles elsewhere, it carries only some of the inherited variation in its source population. In models of repeated migrations, this can lead to cumulative differences over distance. Researchers compare these expectations with genetic data and evidence of later contact.",
               "sources": [
                 "https://doi.org/10.1073/pnas.0507611102",
                 "https://doi.org/10.1073/pnas.0903341106",
@@ -1886,7 +1894,7 @@
               ]
             },
             {
-              "text": "Because African populations remained larger and older with no single Out-of-Africa bottleneck, two African communities (such as Khoe-San hunter-gatherers and West African farmers) often differ more in deep genetic lineages than Europeans do from East Asians or Aboriginal Australians.",
+              "text": "African populations have long and varied histories of separation, movement and contact. Comparisons among sampled communities can reveal deep population structure. No single community represents the continent’s full genetic history.",
               "sources": [
                 "https://doi.org/10.1126/science.aay5012",
                 "https://doi.org/10.1126/sciadv.aax5097"
@@ -1895,10 +1903,10 @@
           ]
         },
         {
-          "heading": "Did Aboriginal Australians end up very different from Europeans and Indigenous Americans?",
+          "heading": "Australia and New Guinea in population studies",
           "paragraphs": [
             {
-              "text": "Yes—in deep lineage divergence, isolation duration, and archaic heritage, Indigenous Australians stand conspicuously distinct from both Europeans and Indigenous Americans. Once ancestors of Australians and Papuans split from Eurasian lineages ~58–50 ka and crossed Wallacea into Pleistocene Sahul, they experienced ~45,000 years of continental genetic isolation from Eurasia, amplified further by strong internal drift across Australia's arid central deserts.",
+              "text": "Early people crossed Wallacea to reach Sahul, the Ice Age landmass that included Australia and New Guinea. Genetic studies record long histories of regional population structure and contact there. The extent and timing of contact vary by place and study.",
               "sources": [
                 "https://doi.org/10.1038/nature18299",
                 "https://doi.org/10.1126/science.1211177",
@@ -1908,7 +1916,7 @@
               ]
             },
             {
-              "text": "At the same time, it is crucial to keep scale clear: all living humans remain ~99.9% identical across shared functional DNA, and non-Africans all stem from the same Out-of-Africa radiation (~70–55 ka). What separates Australia, Europe, and the Americas are three radically different post-exit demographic histories: ~45 millennia of Sahul isolation + dual Denisovan pulses (Australia/PNG), three massive Holocene homogenization waves (Europe), and a late Beringian bottleneck fusing East Asian and Ancient North Eurasian ancestors (Americas).",
+              "text": "Ancestry patterns in Sahul, Europe and the Americas reflect different histories of movement and mixture. Denisovan-related ancestry in parts of Australia and New Guinea records ancient encounters. Differences within each region matter when interpreting comparisons between regions.",
               "sources": [
                 "https://doi.org/10.1126/science.aay5012",
                 "https://doi.org/10.1038/s41586-023-06865-0",
@@ -1978,17 +1986,17 @@
           ]
         },
         {
-          "heading": "Europe's three-wave merger vs. the Beringian standstill",
+          "heading": "Different migrations across time",
           "paragraphs": [
             {
-              "text": "Europe's present-day genome is surprisingly young: 1,600+ ancient Eurasian genomes show that Mesolithic Western Hunter-Gatherers (WHG) were transformed first by incoming Anatolian Neolithic farmers (~7000–4000 BCE) and then again by Pontic–Caspian Yamnaya steppe herders (~3000 BCE).",
+              "text": "Ancient DNA from Europe records several changes in ancestry, including the arrival of farmers with Anatolian ancestry and later migration from the Pontic–Caspian steppe. Local histories varied in how these groups interacted and in when they arrived.",
               "sources": [
                 "https://doi.org/10.1038/s41586-023-06865-0",
                 "https://doi.org/10.1016/j.cell.2022.04.008"
               ]
             },
             {
-              "text": "Remarkably, those Yamnaya herders carried high proportions of Ancient North Eurasian (ANE) ancestry related to ~24 ka Siberian Mal'ta—meaning Native Americans (whose ancestors absorbed ~30–40% ANE alongside East Asians before crossing Beringia) share distant ~15–20% genomic kinship with modern Europeans despite opposite geographic ends of Eurasia.",
+              "text": "Indigenous American ancestry includes contributions related to ancient East Asians and ancient northern Eurasians. Models infer a period of isolation in the history of these founding populations, with its timing and location still under study. Ancient affinities record shared ancestry much older than present-day groups.",
               "sources": [
                 "https://doi.org/10.1126/science.aab3884",
                 "https://doi.org/10.1038/nature25173",
@@ -1998,10 +2006,10 @@
           ]
         },
         {
-          "heading": "Population Y, ghost lineages and adaptive archaic genes worldwide",
+          "heading": "Small ancestry signals and inherited variants",
           "paragraphs": [
             {
-              "text": "Subtle archaic-and-regional exceptions enrich every continent: in Amazonia (Suruí, Karitiana) and ancient Lagoa Santa remains, a ~1–2% Australo-Melanesian affinity ('Population Y') reflects deep Asian/Beringian population structure surviving south of Panama; across Tibet, Denisovan *EPAS1* confers high-altitude hypoxia resilience; and across Europe, Asia, the Americas, and Oceania, archaic Neanderthal and Denisovan immune and mucosal variants (*TLR*, *HLA*, *MUC19*) underwent positive natural selection.",
+              "text": "Population Y names a small statistical signal identified in some South American genetic comparisons. Its origin remains uncertain. Evidence for particular inherited variants can be more specific: a Denisovan-related form near EPAS1 is associated with adaptation to high altitude on the Tibetan Plateau.",
               "sources": [
                 "https://doi.org/10.1073/pnas.2025739118",
                 "https://doi.org/10.1038/nature14895",
@@ -4504,7 +4512,7 @@
       "category": "places",
       "title": "Shangchen, Chinese Loess Plateau",
       "description": "Tool-bearing layers in Shaanxi document early activity outside Africa from about 2.12 million years ago.",
-      "intro": "At Shangchen in central China, stone artifacts recur in thick windblown sediments and fossil soils. The oldest reported tool-bearing level places hominins far to the east of Africa very early in the archaeological record.",
+      "intro": "Look at the loess and buried soil layers on the Loess Plateau. Stone tools turn up at several levels. Magnetic measurements help put those layers in order, with the earliest tool-bearing level dated to about 2.12 million years ago.",
       "scope": "The map shows the Shangchen locality near Lantian in Shaanxi, on the southern Chinese Loess Plateau.",
       "map": {
         "bounds": [
@@ -4529,43 +4537,47 @@
               "https://english.gig.cas.cn/news/rp/202411/t20241127_892508.html"
             ]
           }
-        ]
+        ],
+        "heading": "Shangchen and the Loess Plateau"
       },
       "sections": [
         {
-          "heading": "Artifacts in loess and old soils",
+          "heading": "Stone tools in dust and old soils",
           "paragraphs": [
             {
-              "text": "Researchers reported stone tools from 17 horizons, including detached flakes and cores. Sediment accumulated through repeated cycles of windblown dust deposition and soil formation. The finds preserve hominin activity at distinct times across that sequence.",
+              "text": "Researchers reported stone artefacts from 17 horizons, including flakes and cores. Windblown dust and intervals of soil formation built up the layered deposits. Tools at separate levels show activity at different times.",
               "sources": [
                 "https://english.gig.cas.cn/news/rp/202411/t20241127_892508.html"
               ]
             }
-          ]
+          ],
+          "period": "Sediment layers"
         },
         {
-          "heading": "A magnetic calendar",
+          "heading": "Using Earth’s magnetic reversals to date the layers",
           "paragraphs": [
             {
-              "text": "Magnetic minerals retain information about the polarity of Earth’s field when sediments formed. At Shangchen, polarity changes and regional correlations assign the oldest artifact-bearing beds to about 2.12 million years ago. Other levels extend the record forward to roughly 1.26 million years ago.",
+              "text": "Magnetic grains record the polarity of Earth’s field when the deposits formed. Researchers matched changes in polarity with a regional sequence. The oldest tool-bearing level dates to about 2.12 million years ago, and younger levels extend to about 1.26 million.",
               "sources": [
                 "https://www.nature.com/articles/s41586-018-0299-4",
                 "https://english.gig.cas.cn/news/rp/202411/t20241127_892508.html"
               ]
             }
-          ]
+          ],
+          "period": "About 2.12–1.26 million years ago"
         },
         {
-          "heading": "Tools and bodies tell different stories",
+          "heading": "The makers remain unidentified",
           "paragraphs": [
             {
-              "text": "The excavated artifacts establish an early hominin presence at the locality. Without identified hominin fossils in the tool-bearing levels, the species remains uncertain. The Dmanisi sequence in Georgia provides a younger independent record with both artifacts and fossil hominins.",
+              "text": "The tools record early hominin activity. The tool-bearing layers lack identified hominin remains, so the species is uncertain. At younger Dmanisi, researchers have both artefacts and bodies for comparison.",
               "sources": [
                 "https://www.nature.com/articles/s41586-018-0299-4",
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC3127884/"
               ]
             }
-          ]
+          ],
+          "period": "Interpreting the finds"
         },
         {
           "heading": "Site, age and evidence",
@@ -4589,7 +4601,8 @@
                 "https://english.gig.cas.cn/news/rp/202411/t20241127_892508.html"
               ]
             }
-          ]
+          ],
+          "period": "Evidence at a glance"
         }
       ],
       "sources": [

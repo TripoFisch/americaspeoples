@@ -124,24 +124,55 @@ export function scopedVoyageProgress(v: Voyage, date: number): number {
   );
 }
 const arrivalCache = new WeakMap<readonly Voyage[], Map<string, number>>();
+type DatedRecord = {
+  id: string;
+  time?: { eventDate?: string };
+  history?: { eventDate?: string };
+};
+const sceneDateCache = new WeakMap<readonly DatedRecord[], {
+  voyages: readonly Voyage[];
+  datesByRecord: Map<string, Map<number, number>>;
+}>();
+
 /** A chapter about an August arrival must reach August, not January 1.
  * Keep the shared day-level clock, so later events in that year remain future. */
 export function storySceneDate(
- scene:{year:number;recordIds:readonly string[]},
- records:readonly {id:string;time?:{eventDate?:string};history?:{eventDate?:string}}[],
- voyages:readonly Voyage[],
-):number {
- const ids=new Set(scene.recordIds);
- const dates=records.filter(r=>ids.has(r.id)).map(r=>r.time?.eventDate??r.history?.eventDate);
- for(const voyage of voyages)for(const stop of voyage.stops)if(stop.recordId&&ids.has(stop.recordId))dates.push(stop.arrival);
- return Math.max(scene.year,...dates.filter((d):d is string=>!!d).map(dateValue).filter(d=>Number.isFinite(d)&&Math.floor(d)===scene.year));
+  scene: { year: number; recordIds: readonly string[] },
+  records: readonly DatedRecord[],
+  voyages: readonly Voyage[],
+): number {
+  if (!scene.recordIds.length) return scene.year;
+  // The published catalogue and voyage list are replaced wholesale on load.
+  // Index their dates once, including multiple voyages that cite the same record.
+  let cached = sceneDateCache.get(records);
+  if (!cached || cached.voyages !== voyages) {
+    const datesByRecord = new Map<string, Map<number, number>>();
+    const addDate = (id: string, iso?: string) => {
+      if (!iso) return;
+      const date = dateValue(iso);
+      if (!Number.isFinite(date)) return;
+      const year = Math.floor(date);
+      const years = datesByRecord.get(id) ?? new Map<number, number>();
+      years.set(year, Math.max(years.get(year) ?? date, date));
+      datesByRecord.set(id, years);
+    };
+    for (const record of records) addDate(record.id, record.time?.eventDate ?? record.history?.eventDate);
+    for (const voyage of voyages) {
+      for (const stop of voyage.stops) {
+        if (stop.recordId) addDate(stop.recordId, stop.arrival);
+      }
+    }
+    cached = { voyages, datesByRecord };
+    sceneDateCache.set(records, cached);
+  }
+  let latest = scene.year;
+  for (const id of scene.recordIds) {
+    latest = Math.max(latest, cached.datesByRecord.get(id)?.get(scene.year) ?? scene.year);
+  }
+  return latest;
 }
 export function availableVoyageRecords<
-  T extends {
-    id: string;
-    history?: { eventDate?: string };
-    time?: { eventDate?: string };
-  },
+  T extends DatedRecord,
 >(records: readonly T[], voyages: readonly Voyage[], date: number): T[] {
   let arrivals = arrivalCache.get(voyages);
   if (!arrivals) {
@@ -151,12 +182,14 @@ export function availableVoyageRecords<
         if (s.recordId) arrivals.set(s.recordId, dateValue(s.arrival));
     arrivalCache.set(voyages, arrivals);
   }
-  return records.filter((r) => {
-    const onset = r.time?.eventDate ?? r.history?.eventDate;
-    return (
-      (!arrivals!.has(r.id) || arrivals!.get(r.id)! <= date) &&
-      (!onset || !Number.isFinite(dateValue(onset)) || dateValue(onset) <= date)
-    );
+  const voyageArrivals = arrivals;
+  return records.filter((record) => {
+    const arrival = voyageArrivals.get(record.id);
+    if (arrival !== undefined && !(arrival <= date)) return false;
+    const onset = record.time?.eventDate ?? record.history?.eventDate;
+    if (!onset) return true;
+    const onsetDate = dateValue(onset);
+    return !Number.isFinite(onsetDate) || onsetDate <= date;
   });
 }
 /** Preserve event stops, including fractional itinerary arrivals, while advancing one global clock. */

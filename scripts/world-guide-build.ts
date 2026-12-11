@@ -105,9 +105,19 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
   'world-england': [['Pleistocene','Footprints, flint and fire','reading-0'],['Bronze Age and Roman','Boats, roads and towns','reading-1'],['Early and later medieval','Ship burial and Domesday','reading-2'],['1215–1600','Charters and land','reading-3'],['1779–1900','Industry and protest','reading-4']],
   'world-faroe-islands-history': [['370–765 CE','Compare the early evidence','reading-1'],['Ninth century onward','Farms and medieval church','reading-2'],['1814–1852','The crown and the Løgting','reading-4'],['1840s–1856','Writing and open trade','reading-5']],
   'world-denmark': [['Late Ice Age','Slotseng and Tybrind Vig','reading-0'],['3400–380 BCE','Enclosures and burials','reading-1'],['700 CE onward','Ribe, Jelling and the Sound','reading-2'],['1801–1900','Censuses, rail and work','reading-3']],
+  'world-finland': [['8800–8200 cal BCE','Saarenoja and Sujala','reading-0'],['5000 BCE–11th century CE','Shorelines, paintings and burials','reading-1'],['1280s–1809','Towns, trade and changing rule','reading-2'],['1777–1900','Tar, rail and mills','reading-3']],
+  'world-greenland-history': [['From about 2400 BCE','Early Arctic camps','reading-0'],['Late tenth century onward','Norse farms in the southwest','reading-3'],['From about 1200 CE','Thule ancestors and Inuit continuity','reading-2'],['1721–1900','Colonial settlement and trade','reading-8']],
+  'world-hadrians-wall': [['From about 122 CE','Building the frontier','reading-0'],['Roman frontier','Crossings and settlements','reading-1'],['Later Roman and post-Roman','The return south and Birdoswald','reading-3']],
+  'world-iceland-history': [['Late ninth century','Reykjavík’s earliest wall','reading-0'],['From 930 CE','The assembly at Þingvellir','reading-2'],['1602–1787','Ports and the trade monopoly','reading-6'],['1783–1784','The Laki eruption','reading-7'],['1798–1900','Parliament and the constitution','reading-8']],
+  'world-ireland-history': [['Earliest evidence','Cave bones and camps','reading-0'],['Neolithic and Bronze Age','Fields, tombs and mines','reading-1'],['Early medieval and Viking','Monasteries and ports','reading-2'],['1170s–1801','Lordship, plantation and union','reading-3'],['1834–1900','Rail, famine and migration','reading-4']],
+  'world-kilmartin': [['Neolithic onward','Cairns and earlier burials','reading-0'],['Prehistoric carvings','Outcrops and burial slabs','reading-2'],['Iron Age','Where people lived','reading-3'],['Early medieval','Dunadd and Dál Riata','reading-4']],
  };
- const stops=timelineStops[g.id];
- const chronology=stops?`<nav class="guide-period-links" aria-label="Jump to a period"><ol>${stops.map(([date,label,target])=>`<li><a href="#${target}"><span>${esc(date)}</span><strong>${esc(label)}</strong></a></li>`).join("")}</ol></nav>`:'';
+ const sectionStops: [string, string, string][] = [];
+ g.sections.forEach((section, index) => {
+  if (section.period) sectionStops.push([section.period, section.heading, `reading-${index}`]);
+ });
+ const stops = sectionStops.length ? sectionStops : timelineStops[g.id] ?? [];
+ const chronology=stops.length?`<nav class="guide-period-links" aria-label="Jump to a period"><ol>${stops.map(([date,label,target])=>`<li><a href="#${target}"><span>${esc(date)}</span><strong>${esc(label)}</strong></a></li>`).join("")}</ol></nav>`:'';
  const foldCatalogue=g.id==="world-australopithecus-fossils";
  const sections=g.sections.map((section,i)=>`${aliasesFor('reading-'+i)}<section id="reading-${i}"><h2>${esc(section.heading)}</h2>${section.paragraphs.map(p=>`<p>${guideEmphasis(p.text)} ${sourceLinks(p.sources,g)}</p>`).join('')}${section.rows?.length?`${foldCatalogue?'<details><summary>Open the full specimen catalogue</summary>':''}<div class="table-scroll"><table><thead><tr>${section.columns!.map(c=>`<th scope="col">${esc(c)}</th>`).join('')}<th scope="col">Sources</th></tr></thead><tbody>${section.rows.map(r=>`<tr>${r.cells.map((c,i)=>i?`<td>${esc(c)}</td>`:`<th scope="row">${esc(c)}</th>`).join('')}<td>${sourceLinks(r.sources,g)}</td></tr>`).join('')}</tbody></table></div>${foldCatalogue?'</details>':''}`:''}</section>`).join('');
  const references=g.referenceMaps?.length?`<section id="reference-maps"><h2>Archaeological plans and wider reference maps</h2><p>Open the source maps for their original detail, legends and dates. Their coverage and reproduction terms belong to the issuing institution.</p>${g.referenceMaps.map(m=>`<article class="site-card"><h3><a href="${esc(m.url)}">${esc(m.title)} ↗</a></h3><p>${esc(m.description)}</p></article>`).join('')}</section>`:'';
@@ -119,6 +129,7 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  const interactiveLinks=`<section class="atlas-crosslinks" aria-label="Explore in interactive views"><h2>Explore in the interactive atlas</h2><p><a class="crosslink-btn" href="${exploreHref}">${bounds?'Open this period in Explore':'Open the global map'} ↗</a> <a class="crosslink-btn" href="${atlasHref}">Open ${esc(atlasNames[primaryAtlas])} atlas ↗</a> <a class="crosslink-btn" href="../#physical">Climate, sea level &amp; ice-sheet context ↗</a></p></section>`;
  const related=g.relatedGuideIds?.map(id=>guides.find(item=>item.id===id)!).filter(Boolean)??[];
  const egyptianWriting=g.id==="world-egyptian-writing"&&Boolean(writingHTML);
+ const rosettaReading=g.id==='world-rosetta-stone'&&Boolean(writingHTML);
  const galleryAfterReading=g.id==="world-africa-middle-east-art-habitations";
  const voyageDirectory=g.id==="world-voyages-africa"&&Boolean(voyagesHTML);
  const voyageChapter={href:"connected-voyages",label:"Browse the 15 voyages"};
@@ -126,6 +137,7 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  const chapters:GuideChapter[]=[
   ...(familyTreeHTML?[{href:'family-tree',label:'Branching family tree'},{href:'species-directory',label:'All 28 species'}]:[]),
   ...(g.id==='world-everyday-writing'&&writingHTML?[{href:'everyday-texts',label:'Browse originals and translations'}]:[]),
+  ...(rosettaReading?[{href:'everyday-texts',label:'Read the decree in English'}]:[]),
   {href:'area-map',label:mapHeading},
   ...(voyageDirectory?[voyageChapter]:[]),
   ...(earlySiteIndex?[{href:"oldest-tool-sites",label:"Ten oldest tool and tool-mark sites"}]:[]),
@@ -133,13 +145,13 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
   ...(galleryHTML?[{href:'rock-art-gallery',label:'Specimen archive'}]:[]),
   ...g.sections.map((section,i)=>({href:'reading-'+i,label:section.heading})),
   ...(mediaHTML?[{href:'guide-media',label:'Landscape and objects'}]:[]),
-  ...(writingHTML&&!egyptianWriting&&g.id!=='world-everyday-writing'?[{href:'everyday-texts',label:'Originals and translations'}]:[]),
+  ...(writingHTML&&!egyptianWriting&&!rosettaReading&&g.id!=='world-everyday-writing'?[{href:'everyday-texts',label:'Originals and translations'}]:[]),
   ...(references?[{href:'reference-maps',label:'Reference maps'}]:[]),
   ...(voyagesHTML&&!voyageDirectory?[{href:'connected-voyages',label:'Connected voyages'}]:[]),
   {href:'sources',label:'Sources'},
  ];
  const play=studyId?`<a class="world-study-play" href="../#study/${studyId}">Play the dated map →</a>`:familyTreeHTML?'<a class="world-study-play" href="../#origins">Play the human-family map →</a>':'';
- const primaryWriting=g.id==='world-everyday-writing'?writingHTML:'';
+ const primaryWriting=g.id==='world-everyday-writing'||rosettaReading?writingHTML:'';
  const openingAction=egyptianWriting?'<a class="world-study-play" href="#everyday-texts">Read the original texts →</a>':earlySiteIndex?'<a class="world-study-play" href="#oldest-tool-sites">Compare the ten oldest sites →</a>':voyageDirectory?'<a class="world-study-play" href="#connected-voyages">Browse dated voyages →</a>':g.id==='world-americas-trade-before-100ce'?'<a class="world-study-play" href="../#topic/trade">Explore exchange routes →</a>':
   g.id==='world-north-america-rock-art'&&galleryHTML?'<a class="world-study-play" href="#rock-art-gallery">Open the specimen archive →</a>':
   g.id==='world-andean-summit-children'?'<a class="world-study-play" href="#reading-13">Compare six mountain sites →</a>':
@@ -162,7 +174,7 @@ ${voyageDirectory?voyagesHTML:''}${earlySiteIndex}${primaryWriting}${familyTreeH
  <section id="sources"><h2>Sources</h2><ol>${g.sources.map((s,i)=>`<li id="source-${i+1}"><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ol></section>`;
 }
 
-export const worldGuideCSS=`.world-study-play{display:inline-block;padding:12px 18px;border:2px solid #244D26;background:#569E56;color:#10171A!important;border-radius:6px;font-weight:700;text-decoration:none}.world-study-play:hover{background:#72B273}.atlas-crosslinks{margin:1.75rem 0;padding:1rem 1.25rem;background:#DCEBDD;border:1px solid #72B273;border-radius:8px}.atlas-crosslinks h2{margin-top:0}.atlas-crosslinks p{display:flex;flex-wrap:wrap;gap:8px;margin:.5rem 0 0}.crosslink-btn{display:inline-flex;align-items:center;padding:6px 12px;border-radius:6px;background:#F2F6F8;border:1px solid #244D26;color:#10171A!important;font-size:.9rem;font-weight:700;text-decoration:none}.crosslink-btn:hover{background:#569E56}.world-map{margin:1.5rem 0}.world-map figcaption{font-size:.85rem;margin-top:.6rem;color:#525D64}.world-findings{padding-left:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:1rem 2.5rem}.world-findings li{padding:.8rem 1rem;background:#F2F6F8;border:1px solid #B4BEC4;border-bottom:3px solid #3B783D;scroll-margin-top:1rem}.world-findings h3{margin:.3rem 0;color:#10171A}.world-findings p{margin:.5rem 0}.find-date{font-weight:700;color:#A63108}.find-coord{display:block;font-size:.78rem;color:#525D64;margin-top:.35rem}.world-citations{white-space:nowrap;font-size:.85rem}.world-citations a{margin-right:.4rem}.voyage-stops{font-size:.9rem}.world-map svg a:focus-visible circle{stroke:#A63108;stroke-width:5}`;
+export const worldGuideCSS=`.world-study-play{display:inline-block;padding:12px 18px;border:2px solid #244D26;background:#569E56;color:#10171A!important;border-radius:6px;font-weight:700;text-decoration:none}.world-study-play:hover{background:#72B273}.atlas-crosslinks{margin:1.75rem 0;padding:1rem 1.25rem;background:#DCEBDD;border:1px solid #72B273;border-radius:8px}.atlas-crosslinks h2{margin-top:0}.atlas-crosslinks p{display:flex;flex-wrap:wrap;gap:8px;margin:.5rem 0 0}.crosslink-btn{display:inline-flex;align-items:center;padding:6px 12px;border-radius:6px;background:#F2F6F8;border:1px solid #244D26;color:#10171A!important;font-size:.9rem;font-weight:700;text-decoration:none}.crosslink-btn:hover{background:#569E56}.world-map{margin:1.5rem 0}.world-map figcaption{font-size:.85rem;margin-top:.6rem;color:#525D64}.world-findings{padding-left:2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:1rem 2.5rem}.world-findings li{padding:.8rem 1rem;background:#F2F6F8;border:1px solid #B4BEC4;border-bottom:3px solid #3B783D;scroll-margin-top:1rem}.world-findings h3{margin:.3rem 0;color:#10171A}.world-findings p{margin:.5rem 0}.find-date{font-weight:700;color:#A63108}.find-coord{display:block;font-size:.78rem;color:#525D64;margin-top:.35rem}.world-citations{font-size:.85rem}.world-citations a{white-space:nowrap;margin-right:.4rem}.voyage-stops{font-size:.9rem}.world-map svg a:focus-visible circle{stroke:#A63108;stroke-width:5}`;
 
 const worldGuideOpeningCSS=`
 .world-guide-opening{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(230px,1fr);grid-template-areas:'visual chapters';gap:clamp(1rem,3vw,2.5rem);align-items:start;margin:1.8rem 0 2.4rem}
@@ -232,14 +244,16 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
  const speciesMedia=await loadSpeciesMedia();
  await mkdir('sites',{recursive:true});
  for(const guide of guides){
-  const map=terrain.maps.find(m=>m.id===guide.id),layout=worldMapLayout(guide);
+  const terrainId=guide.map.terrainId??guide.id;
+  const map=terrain.maps.find(m=>m.id===terrainId),layout=worldMapLayout(guide);
   if(!map||map.bounds.some((v,i)=>Math.abs(v-layout.bounds[i])>1e-8))throw Error('Missing or stale world terrain '+guide.id);
   const bytes=await readFile('data/guide-terrain/'+map.file);
   if(createHash('sha256').update(bytes).digest('hex')!==map.sha256)throw Error('World terrain hash mismatch '+guide.id);
   const connectionsHTML=guide.voyageIds&&guide.atlasIds[0]!=='americas'?worldVoyagesHTML(guide.atlasIds[0],connections.links,voyages.voyages,voyages.sources,guide.voyageIds):'';
   const allTexts=guide.id==='world-everyday-writing';
   const pairs=allTexts?writing:writing.filter(e=>e.guideIds?.includes(guide.id));
-  const writingHTML=writingCollectionHTML(pairs,allTexts)+(pairs.length&&!allTexts?'<p><a href="world-everyday-writing.html#everyday-texts">Explore all original texts and translations →</a></p>':'');
+  const rosettaHeading=guide.id==='world-rosetta-stone'?'The Memphis decree in English':undefined;
+  const writingHTML=writingCollectionHTML(pairs,allTexts,rosettaHeading)+(pairs.length&&!allTexts?'<p><a href="world-everyday-writing.html#everyday-texts">Explore all original texts and translations →</a></p>':'');
   const galleryHTML=rockArtGalleryHTML(guide.id,rockArt,media,guide.id==='world-rock-art-in-toto');
   const familyTreeHTML=guide.id==='world-human-family'?renderHumanFamilyTreeSection(world,speciesMedia):'';
   const featuredImage=media.find(image=>image.id===featureMediaIds[guide.id]&&image.guideIds.includes(guide.id));

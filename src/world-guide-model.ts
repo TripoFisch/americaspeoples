@@ -1,8 +1,8 @@
 import type {AtlasId} from './atlas-catalog';
 export interface WorldGuide {
  id:string;atlasIds:AtlasId[];category:'places'|'subjects'|'cultures'|'languages'|'origin-stories';title:string;description:string;intro:string;scope:string;
- map:{bounds:[number,number,number,number];scope:string;heading?:string;points:{id:string;label:string;coordinates:[number,number];date:string;description:string;sources:string[]}[]};
- sections:{heading:string;paragraphs:{text:string;sources:string[]}[];columns?:string[];rows?:{cells:string[];sources:string[]}[]}[];
+ map:{bounds:[number,number,number,number];scope:string;heading?:string;terrainId?:string;points:{id:string;label:string;coordinates:[number,number];date:string;description:string;sources:string[]}[]};
+ sections:{heading:string;period?:string;paragraphs:{text:string;sources:string[]}[];columns?:string[];rows?:{cells:string[];sources:string[]}[]}[];
  sectionAliases?:Record<string,string>;
  exploreBounds?:{from:number;to:number};
  sources:{title:string;url:string}[];relatedGuideIds?:string[];referenceMaps?:{title:string;url:string;description:string}[];voyageIds?:string[];
@@ -28,6 +28,7 @@ export function validateWorldGuides(input:unknown):WorldGuide[]{
   const b=g.map?.bounds;
   if(!Array.isArray(b)||b.length!==4||!b.every(Number.isFinite)||b[0]<-180||b[2]>360||b[2]-b[0]>360||b[0]>=b[2]||b[1]<=-85||b[3]>=85||b[1]>=b[3]||!text(g.map.scope))fail('invalid map extent');
   if(g.map.heading!==undefined&&!text(g.map.heading))fail('invalid map heading');
+  if(g.map.terrainId!==undefined&&(!idPattern.test(g.map.terrainId)||g.map.terrainId===g.id))fail('invalid shared terrain ID');
   if(!Array.isArray(g.map.points)||!g.map.points.length)fail('missing mapped localities');
   const points=new Set<string>();
   for(const p of g.map.points){
@@ -39,6 +40,7 @@ export function validateWorldGuides(input:unknown):WorldGuide[]{
   if(!Array.isArray(g.sections)||!g.sections.length)fail('missing sections');
   for(const s of g.sections){
    if(!text(s.heading)||!Array.isArray(s.paragraphs)||s.paragraphs.some(p=>!text(p.text)||!cited(p.sources)))fail('uncited section');
+   if(s.period!==undefined&&!text(s.period))fail('invalid section period');
    if(s.rows?.length&&(!s.columns?.length||s.rows.some(r=>r.cells.length!==s.columns!.length||!r.cells.every(text)||!cited(r.sources))))fail('invalid table');
   }
   if(g.sectionAliases!==undefined){
@@ -54,7 +56,19 @@ export function validateWorldGuides(input:unknown):WorldGuide[]{
   if(g.relatedGuideIds?.some(id=>!idPattern.test(id)||id===g.id))fail('invalid related guide');
   if(g.voyageIds?.some(id=>!text(id)))fail('invalid voyage reference');
  }
- for(const g of input as WorldGuide[])if(g.relatedGuideIds?.some(id=>!ids.has(id)))throw Error(`${g.id}: unknown related guide`);
+ const guides=input as WorldGuide[];
+ const byId=new Map(guides.map(guide=>[guide.id,guide]));
+ for(const g of guides){
+  if(g.relatedGuideIds?.some(id=>!ids.has(id)))throw Error(`${g.id}: unknown related guide`);
+  // Guides can share a relief asset when their declared map extent matches.
+  // Keep a single owner so terrain generation and provenance remain unambiguous.
+  if(g.map.terrainId){
+   const owner=byId.get(g.map.terrainId);
+   if(!owner||owner.map.terrainId||g.map.bounds.some((value,index)=>value!==owner.map.bounds[index])){
+    throw Error(`${g.id}: shared terrain must match the extent of its owning guide`);
+   }
+  }
+ }
  return input as WorldGuide[];
 }
 const merc=(lat:number)=>Math.log(Math.tan(Math.PI/4+lat*Math.PI/360))*180/Math.PI;

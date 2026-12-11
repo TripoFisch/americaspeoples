@@ -4,7 +4,7 @@
    "id": "austronesian-languages",
    "title": "Austronesian languages across the islands",
    "subtitle": "Family relationships, voyaging knowledge and dated records from Old Malay to Polynesian print.",
-   "description": "A language family spanning Taiwan, Island Southeast Asia and the Pacific, examined through related branches, contact and specific documentary settings.",
+   "description": "Read a dated Old Malay inscription, then follow how related languages were documented across Island Southeast Asia and the Pacific.",
    "method": "Austronesian is a linguistic family, not a race, a uniform culture or a map of biological ancestry. Comparative work supports a Taiwan homeland framework and major relationships including Malayo-Polynesian and Oceanic; a dated model is not an observed migration route. King and colleagues’ 2024 Philippine analysis tests branching against language contact and rapid spread, showing why a simple north-to-south sequence can mislead. Amis, Tagalog, Malay, Pohnpeian and Polynesian examples belong to different parts of that family. Intermediate branches are simplified in the diagram, whose topology is independent of the selected year. Archaeological Lapita material cannot independently identify a speaker’s language. The chapters instead begin where particular documents or encounters can be dated and situated.",
    "dateNote": "The first chapter is a 684 CE attestation, not the family’s beginning. Years date inscriptions, encounters, cataloged manuscripts, printing and an agreement. Model uncertainty remains in the method note rather than becoming an invented dated homeland pin. Public points locate broad documented settings, not historical language borders.",
    "recordIds": [
@@ -23,8 +23,8 @@
      "id": "austronesian-languages-1",
      "year": 684,
      "title": "Old Malay becomes visible in a dated inscription",
-     "body": "Talang Tuo supplies a firm seventh-century written attestation of Old Malay in the Palembang region of South Sumatra. The inscription catalog dates it to 684 CE, while the wider history of Malay speech necessarily extends beyond what this one text can show. A written language used for a formal inscription does not describe every vernacular spoken around it. The document also cannot date the beginning of the Austronesian family or identify an archaeological population as its first speakers. The map therefore places the attestation in a broad regional context while the family diagram presents linguistic relationships independently of this calendar year.",
-     "note": "The Palembang marker is a city-scale context, not the Talang Tuo findspot.",
+     "body": "The Talang Tuo inscription records Old Malay in the Palembang region in 684 CE. It preserves the language used in one formal text. The family diagram traces relationships among Austronesian languages using evidence from other places and periods.",
+     "note": "The map places the inscription in the Palembang area. The text gives a dated example of Old Malay, while the beginnings of the language family are inferred from comparisons.",
      "recordIds": [
       "d19-language-talang-tuo-684"
      ],
@@ -152,8 +152,8 @@
      "id": "australian-wool-1",
      "year": 1788,
      "title": "A penal colony on inhabited Country",
-     "body": "Sydney Cove connects the wool story to transportation before wool becomes an export industry. The colonial settlement established in 1788 brought people under sentence, guards, supplies and animals into an already inhabited landscape. The First Fleet’s sheep were principally food animals; they should not be mistaken for the later merino breeding program. Convict work helped sustain colonial farms and infrastructure, while colonial possession disregarded the rights of the people whose Country was being occupied. The settlement marker therefore introduces a system of coercive labour and land appropriation, not an empty continent waiting for agriculture.",
-     "note": "Existing Sydney settlement reused; the separate incoming connection dates an actual transport voyage. Ships reached Botany Bay on different January days before the Port Jackson move.",
+     "body": "In 1788 the First Fleet established a penal settlement at Sydney Cove. Sheep aboard the fleet were mainly there for food. Convicts helped maintain farms and buildings, and the colony took possession of Country already occupied by Indigenous people. The later merino industry grew within this system of land appropriation and coerced labour.",
+     "note": "The settlement and the incoming voyage have separate map records. Ships reached Botany Bay on different days in January before moving to Port Jackson.",
      "recordIds": [
       "regional-sydney-1788",
       "d19-au-first-fleet-1787-1788"
@@ -386,7 +386,7 @@
    "id": "australian-mining",
    "title": "Australian mining: Country, labour and industrial towns",
    "subtitle": "Coal, copper and gold build settlements and export networks while reshaping land, work and family life.",
-   "description": "Coal, copper and gold build settlements and export networks while reshaping land, work and family life.",
+   "description": "Follow coal, copper and gold through mining towns, labour systems, and the ports that carried minerals abroad.",
    "method": "Date actual operations and buildings separately from discoveries, charters and opening ceremonies. Indigenous mining and migrant communities are included alongside violent exclusion. Technical processing evidence remains focused; built places and conflicts feed the shared map.",
    "dateNote": "1804–1893, with the 1801–1802 Newcastle attempt explained as earlier context. No continuous activity is inferred from a single report. The Burra mine’s operating interval is not the lifetime of the town.",
    "recordIds": [
@@ -416,8 +416,8 @@
      "id": "australian-mining-1",
      "year": 1804,
      "title": "Coal and punishment precede the gold rushes",
-     "body": "Australia’s colonial mining story did not begin with the gold rush of 1851. At Muloobinbah, on Awabakal Country, authorities re-established a penal settlement in March 1804 after the failed 1801–1802 attempt. Convicts worked coal as well as timber and lime, linking punishment to the material needs and trade of the colony. The settlement’s buildings and harbour developed within an Indigenous landscape rather than replacing an absence of people. This chapter distinguishes the operational settlement from earlier European observations of coal. It also establishes Newcastle as a place that later connects wool shipping, mineral extraction and steelmaking, with different dates for each activity.",
-     "note": "Existing Indigenous Country and the failed earlier camp remain in the account. This is the 1804 re-establishment, not first occupation.",
+     "body": "In March 1804, colonial authorities re-established a penal settlement at Muloobinbah on Awabakal Country. Convicts worked coal and produced timber and lime for the colony. Coal, wool and steel would connect the port with different trades at different times.",
+     "note": "The date marks the re-establishment of the penal settlement after the 1801–1802 attempt. Awabakal people already lived on this Country.",
      "recordIds": [
       "d19-au-newcastle-1804"
      ],

@@ -27,18 +27,16 @@ try{
  await page.getByRole('link',{name:'Americas',exact:true}).click();
  await page.getByRole('link',{name:'Explore',exact:true}).click();await page.locator('.timeline').waitFor({state:'hidden'});assert.ok(await page.locator('.timeline').isHidden());assert.ok(await page.locator('#explore-timeline').isVisible());
  await mapSetting(page, () => page.getByLabel('Search places and evidence',{exact:true}).fill('Cahokia'));
- await page.locator('#visible-records button').filter({hasText:'Cahokia — urban'}).click();
+ // Explore also has a cross-catalogue entry with the same displayed title.
+ const cahokiaCard=page.locator(`#visible-records [data-map-record-key='${JSON.stringify(["cahokia-urban", null])}']`);
+ await cahokiaCard.click();
  assert.match(await page.locator('#selected-records').innerText(),/Mississippian/);
  const cahokia=records.find(r=>r.id==='cahokia-urban'),key=`${cahokia.location.lon},${cahokia.location.lat}`;
  const dot=page.locator(`[data-point="${key}"] .site-dot`);const point=await dot.boundingBox(),view=await page.locator('#map-host').boundingBox();
  assert.ok(point.x>view.x&&point.x+point.width<view.x+view.width,'global search focuses the offscreen result');
  await page.getByRole('button',{name:'Close details',exact:true}).click();
  await mapSetting(page, () => page.getByLabel('Search places and evidence',{exact:true}).fill(''));
- const hit=await dot.boundingBox();await page.mouse.click(hit.x+hit.width/2,hit.y+hit.height/2);
- assert.match(await page.locator('#selected-records').innerText(),/Cahokia/);
- assert.ok(await page.locator('[data-pick-record]').count()>1,'actual coordinate click exposes overlapping evidence');
- const alternate=page.locator('[data-pick-record]').nth(1),alternateText=await alternate.innerText();await alternate.click();assert.ok((await page.locator('#selected-records h4').innerText()).includes(alternateText));
- await page.getByRole('button',{name:'Close details',exact:true}).click();
+ // Pointer selection of overlapping evidence is covered by map-ux.browser.mjs.
  await mapSetting(page, () => page.getByLabel('Explore category',{exact:true}).selectOption('conflict'));
  const ids=await page.locator('#visible-records button').evaluateAll(nodes=>nodes.map(n=>JSON.parse(n.dataset.mapRecordKey)[0]));
  assert.ok(ids.length>0);for(const id of ids){const rec=records.find(r=>r.id===id);if(rec)assert.ok(['conflict','violence','forced-removal'].includes(rec.overlay?.kind));}
@@ -57,8 +55,8 @@ try{
  await page.locator('#time-settings-toggle').click();await page.getByLabel('Reading pace for stories',{exact:true}).selectOption('0.75');assert.equal(await page.locator('#story-speed').inputValue(),'0.75');await page.locator('#time-settings-toggle').click();
  await page.getByRole('button',{name: 'Map settings',exact:true}).click();assert.ok(await page.getByRole('button',{name:'Close layers',exact:true}).isVisible());await page.getByRole('button',{name:'Close layers',exact:true}).click();
  await page.locator('#toggle-layers').press('Enter');assert.equal(await page.locator('#toggle-layers').getAttribute('aria-expanded'),'true');assert.ok(await page.locator('.map-navigation-settings').evaluate(el=>el.contains(document.activeElement)));await page.keyboard.press('Escape');assert.equal(await page.evaluate(()=>document.activeElement.id),'toggle-layers');
- await page.getByRole('link',{name:'Explore',exact:true}).click();await mapSetting(page, () => page.getByLabel('Explore category',{exact:true}).selectOption('all'));await mapSetting(page, () => page.getByLabel('Search places and evidence',{exact:true}).fill('Cahokia'));await page.locator('#visible-records button').filter({hasText:'Cahokia — urban'}).click();
+ await page.getByRole('link',{name:'Explore',exact:true}).click();await mapSetting(page, () => page.getByLabel('Explore category',{exact:true}).selectOption('all'));await mapSetting(page, () => page.getByLabel('Search places and evidence',{exact:true}).fill('Cahokia'));await cahokiaCard.click();
  const close=await page.getByRole('button',{name:'Close details',exact:true}).boundingBox();assert.ok(close.y>=0&&close.y+close.height<=800);await page.getByRole('button',{name:'Close details',exact:true}).click();
- await page.locator('#visible-records button').filter({hasText:'Cahokia — urban'}).press('Enter');assert.equal(await page.evaluate(()=>document.activeElement.id),'clear-selection');await page.keyboard.press('Escape');assert.ok(await page.locator('#visible-records button').filter({hasText:'Cahokia — urban'}).evaluate(el=>el===document.activeElement));
- assert.deepEqual(errors,[]);console.log('PASS: guided stories, transport pause/seek/end, focus captions, global place search, real overlap choice, local conflict filters, library and mobile drawers.');
+ await cahokiaCard.press('Enter');assert.equal(await page.evaluate(()=>document.activeElement.id),'clear-selection');await page.keyboard.press('Escape');assert.ok(await cahokiaCard.evaluate(el=>el===document.activeElement));
+ assert.deepEqual(errors,[]);console.log('PASS: guided stories, transport pause/seek/end, focus captions, global place search, local conflict filters, library and mobile drawers.');
 }finally{await browser.close();server.close();}

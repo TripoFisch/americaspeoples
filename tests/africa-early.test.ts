@@ -191,9 +191,10 @@ test('Europe and Asia-Pacific extend systematically to 1900 CE with zero sparse 
  assert.ok(sentinelGuide.sources.some(s=>s.url.includes('doi.org')),'North Sentinel guide includes peer-reviewed DOIs');
  const medGuide=guides.find(x=>x.id==='world-mediterranean-trade')!;
  assert.ok(medGuide.relatedGuideIds?.includes('world-ancient-shipwrecks'),'Mediterranean trade links ancient shipwrecks guide');
- assert.ok(medGuide.sections.some(s=>s.heading.includes('Shipwrecks of Antiquity')),'Mediterranean trade expands Shipwrecks of Antiquity');
+ assert.ok(medGuide.sections.some(s=>/hulls|shipwreck/i.test(s.heading)&&s.paragraphs.some(p=>p.text.includes('Antikythera'))),'Mediterranean trade expands Shipwrecks of Antiquity');
  const romGuide=guides.find(x=>x.id==='world-roman-empire')!;
- assert.ok(romGuide.sections.some(s=>s.heading.includes('Roman Censuses'))&&romGuide.sections.some(s=>s.heading.includes('Imperial Road Network')),'Roman Empire guide covers censuses and road network');
+ assert.ok(romGuide.sections.some(s=>s.paragraphs.some(p=>p.text.includes('Augustus')&&/counts of Roman citizens|citizen counts/i.test(p.text)))
+  &&romGuide.sections.some(s=>/imperial road network/i.test(s.heading)),'Roman Empire guide covers censuses and road network');
  const shipStudy=data.studies?.find(s=>s.id==='ancient-shipwrecks');
  assert.ok(shipStudy&&shipStudy.evidenceIds.length>=50,'Playable ancient-shipwrecks study includes >= 50 dated shipwrecks including Vasa & graveyards');
  assert.ok(data.evidence.some(e=>e.id==='wreck-vasa-1628'&&e.guideId==='world-endurance-and-vasa'),'Raised Vasa 1628 anchored in world-catalogue');

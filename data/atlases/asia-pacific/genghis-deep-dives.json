@@ -9,7 +9,7 @@
       "category": "subjects",
       "title": "Genghis Khan: conquest, camps and cities",
       "description": "Dated campaigns, archaeological settlements and changing territorial reconstructions, with the limits of the chronicles kept visible.",
-      "intro": "From the Onon assembly to Central Asian cities and the final Tangut war, follow the evidence for Chinggis Khan’s reign and distinguish it from the empire his successors built.",
+      "intro": "Follow the dated map from the Onon assembly through campaigns in northern China and Central Asia to the final Tangut war. The guide pairs written accounts with evidence from camps and cities, and distinguishes Chinggis Khan’s reign from later expansion.",
       "scope": "A first sourced study of the 1206–1227 reign, with earlier Avraga radiocarbon context and a clearly marked 1235 successor-era city. Campaign vectors are schematic; urban populations remain unknown where no defensible series exists.",
       "map": {
         "bounds": [
@@ -245,67 +245,71 @@
               "https://www.cambridge.org/core/journals/antiquity/article/mapping-karakorum-the-capital-of-the-mongol-empire/6E86EC9807E3354074D101D1AA15056F"
             ]
           }
-        ]
+        ],
+        "heading": "Camps, cities and campaign sites in Chinggis Khan’s reign"
       },
       "sections": [
         {
-          "heading": "A ruler’s lifetime and an empire that continued growing",
+          "heading": "Chinggis Khan’s reign and his successors",
           "paragraphs": [
             {
-              "text": "This study centres on Chinggis Khan, widely known in English as Genghis Khan, and the campaigns of his reign, 1206–1227. A coalition assembled on the Mongolian plateau became an imperial power operating across very different agricultural and pastoral landscapes. The later Mongol Empire was larger than the realm he personally ruled. Northern China was not completely conquered under him: the Jin dynasty fell in 1234. Conflating his career with all thirteenth-century Mongol expansion puts later armies, cities and frontiers into the wrong decades.",
+              "text": "Chinggis Khan, also known as Genghis Khan, ruled from 1206 to 1227. A coalition on the Mongolian plateau expanded into farming and pastoral regions. The Jin dynasty fell in 1234, after his death, and his successors extended the empire further.",
               "sources": [
                 "https://www.iranicaonline.org/articles/cengiz-khan/"
               ]
             },
             {
-              "text": "The map therefore separates campaign episodes, camp and city evidence, and changing source-derived territorial reconstructions. Its Karakorum point for 1235 is explicitly successor context. These layers answer different questions: where a narrative places an action; what an excavated settlement reveals; and how a modern historical atlas reconstructs a polity. Agreement between them is useful, but none substitutes automatically for the others.",
+              "text": "The map distinguishes campaign episodes, archaeological sites and reconstructed territories. Karakorum in 1235 belongs to the successor context. Each layer has its own date and supports a different kind of claim.",
               "sources": [
                 "https://www.cambridge.org/core/journals/antiquity/article/mapping-karakorum-the-capital-of-the-mongol-empire/6E86EC9807E3354074D101D1AA15056F",
                 "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/5f433377139a6eeaeacbdc894b70f8805b72c8b5"
               ]
             }
-          ]
+          ],
+          "period": "1206–1227"
         },
         {
-          "heading": "Reading the conquest through different kinds of sources",
+          "heading": "A court account and a local document",
           "paragraphs": [
             {
-              "text": "The Secret History is an indispensable Mongolian narrative, yet it is a retrospective court-centred account with literary scenes, memorable speeches and dynastic concerns. Persian histories and later scholarly syntheses preserve other perspectives, including accounts of attacks on urban populations. Neither a vivid speech nor an enormous casualty figure should be treated as a recorded transcript or a counted total. This guide follows the broad chronology while keeping such claims visibly distinct from physical observations.",
+              "text": "The Secret History is a retrospective account centred on the Mongol court. Persian accounts preserve other perspectives on conquest. Speeches and reported deaths require care because the surviving texts convey literary and political purposes alongside recollections.",
               "sources": [
                 "https://altaica.ru/SECRET/lib/Rachewiltz_Secret%20History%20of%20the%20Mongols%20%28popular%29_2015.pdf",
                 "https://www.iranicaonline.org/articles/cengiz-khan/"
               ]
             },
             {
-              "text": "An administrative document offers a much narrower but valuable view. A Persian order in the Bamiyan Papers tells officers to assemble commanders and peasants. Its editors assign it to approximately 1214–1221. That range overlaps the final pre-conquest years, but the document does not itself identify a Mongol assault. Its attributed regional origin also does not turn an unrecorded findspot into an excavated location. Such small records preserve local institutions that conquest-centred histories can otherwise obscure.",
+              "text": "An order among the Bamiyan Papers calls commanders and peasants together. Editors date it to about 1214–1221. It records a local administrative action, while its precise findspot and connection to particular military events remain uncertain.",
               "sources": [
                 "https://www.invisible-east.org/corpus/93/"
               ]
             }
-          ]
+          ],
+          "period": "Reading the records"
         },
         {
-          "heading": "Camps, cities and the people who sustained an army",
+          "heading": "Avraga and Karakorum",
           "paragraphs": [
             {
-              "text": "Avraga is associated with an imperial winter camp. Analyses of livestock bones and teeth support principal occupation during and perhaps shortly after Chinggis Khan’s lifetime, alongside later use of a substantial platform. The dated animals matter because a mobile court depended on managed herds and supplies. The samples do not identify a particular ruler by themselves, and the full radiocarbon envelope is much broader than a single residence episode. On the map, that envelope is retained rather than reduced to an exact founding year.",
+              "text": "Livestock remains at Avraga help date the use of a site associated with a winter camp. A mobile court depended on herds and supplies. The dated animals give a broad range and cannot identify a particular ruler’s residence.",
               "sources": [
                 "https://researchportalplus.anu.edu.au/en/publications/stable-isotope-and-radiocarbon-analyses-of-livestock-from-the-mon/"
               ]
             },
             {
-              "text": "Karakorum illustrates a second distinction. The 1220 camp choice belongs to Chinggis Khan’s lifetime; the urban project and palace associated with Ögödei belong to the next reign. Archaeological survey identifies streets, buildings and occupation beyond familiar walls. Empty-looking areas can have been deliberately kept for mobile dwellings, and the thickness of deposits varies. A surveyed area is therefore evidence about settlement organisation, not a direct conversion table from hectares to inhabitants.",
+              "text": "The choice of a camp at Karakorum in 1220 precedes Ögödei’s urban building programme. Surveys show streets and occupation beyond the walls. Open areas may have held mobile dwellings, and the surveyed area cannot establish a population by itself.",
               "sources": [
                 "https://www.cambridge.org/core/journals/antiquity/article/mapping-karakorum-the-capital-of-the-mongol-empire/6E86EC9807E3354074D101D1AA15056F"
               ]
             }
-          ]
+          ],
+          "period": "Camps and capitals"
         },
         {
-          "heading": "A sequence of campaigns, not one continuous marching column",
+          "heading": "How to read the campaign lines",
           "paragraphs": [
             {
-              "text": "The animated connections show a geographical sequence at a readable scale. Their intermediate bends do not add evidence. They must not be read as traced roads, verified camps or a single general’s route, and their movement encodes neither marching speed nor troop strength.",
+              "text": "The lines connect episodes in geographical sequence. Their bends and animated progress are schematic, leaving intervening roads, camps, troop numbers and speed uncertain.",
               "sources": [
                 "https://www.iranicaonline.org/articles/cengiz-khan/",
                 "https://altaica.ru/SECRET/lib/Rachewiltz_Secret%20History%20of%20the%20Mongols%20%28popular%29_2015.pdf"
@@ -384,10 +388,10 @@
           ]
         },
         {
-          "heading": "Captured cities: violence, abandonment and recovery",
+          "heading": "What survived at captured cities",
           "paragraphs": [
             {
-              "text": "Bukhara’s capture and later reconstruction are both part of the record. Nishapur’s conquest occurred in a city whose built landscape had already shifted after earthquakes and other political changes. Accounts of destruction at Bamiyan likewise need to be read beside surviving urban remains and the documentary record. A point marking conquest is not a claim that every neighbourhood ended on the same day.",
+              "text": "Bukhara experienced capture and reconstruction. Nishapur already bore the effects of earthquakes and other upheavals. At Bamiyan, accounts of violence can be compared with buildings and local documents. A dated conquest has different implications for different parts of a city.",
               "sources": [
                 "https://www.iranicaonline.org/articles/bukhara-iii/",
                 "https://www.iranicaonline.org/articles/nishapur-i/",
@@ -395,36 +399,38 @@
               ]
             },
             {
-              "text": "Campbell’s archaeological comparison is particularly important at Otrar and Merv. Some abandonment previously associated with Otrar’s Mongol siege predates it by decades. At Merv, the excavated pattern is better described as depopulation and desertion than a citywide destruction horizon. This does not make the campaigns harmless. It changes which consequences can be demonstrated at a particular excavation and prevents a famous narrative from assigning dates to every ruined wall.",
+              "text": "At Otrar, some abandonment previously linked to the siege began decades earlier. At Merv, excavations indicate depopulation and desertion, with limited evidence for one destruction episode across the city.",
               "sources": [
                 "https://ora.ox.ac.uk/objects/uuid%3A78c64807-5c43-43d9-999b-06ed6943d35b"
               ]
             }
-          ]
+          ],
+          "period": "Conquest and recovery"
         },
         {
-          "heading": "What the territory versions do and do not show",
+          "heading": "How the territory outlines were selected",
           "paragraphs": [
             {
-              "text": "Four licensed Cliopatria versions cover source intervals 1206–1209, 1210–1215, 1216–1219 and 1220–1226. These are historical-atlas reconstructions, simplified for display while retaining whole source polygon components. They are not surveyed borders or a complete annual record of control. A change at a source interval boundary cannot supply the precise day on which a district changed hands, and territory colour does not measure settlement density, allegiance or the reach of taxation.",
+              "text": "The map uses four Cliopatria reconstructions for intervals between 1206 and 1226. Changes at an interval boundary reflect the dating of a source version. Control and settlement can vary within each outline.",
               "sources": [
                 "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/5f433377139a6eeaeacbdc894b70f8805b72c8b5",
                 "https://doi.org/10.1038/s41597-025-04516-9"
               ]
             },
             {
-              "text": "The next available Mongol polygon spans 1227–1235. Showing it as a precise frontier at Chinggis Khan’s death would silently include a successor-era reconstruction. It is intentionally omitted from this study. The absence of an outline in 1227 is a gap in this selected geometry, not disappearance of the empire; dated campaign points continue to show the final Tangut campaign.",
+              "text": "The next reconstructed interval covers 1227–1235 and includes successor years. It is left off this study’s map. Campaign points still mark events in 1227.",
               "sources": [
                 "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/5f433377139a6eeaeacbdc894b70f8805b72c8b5"
               ]
             }
-          ]
+          ],
+          "period": "Political geography"
         },
         {
-          "heading": "Population and loss: what remains unquantified",
+          "heading": "What the sources can count",
           "paragraphs": [
             {
-              "text": "No numeric settlement populations are attached to these anchors. The consulted evidence supports occupation, campaigns, abandonment or reconstruction, but does not supply comparable dated censuses for the mapped settlements. Reported enemy losses, defenders, households, deported artisans and residents are different quantities. Treating any of them as a city’s total population would create precision the sources cannot support. Unknown does not mean zero.",
+              "text": "Figures for troops, reported losses, households and displaced workers describe different groups. The consulted material does not supply comparable counts of residents across the mapped settlements.",
               "sources": [
                 "https://ora.ox.ac.uk/objects/uuid%3A78c64807-5c43-43d9-999b-06ed6943d35b",
                 "https://www.cambridge.org/core/journals/antiquity/article/mapping-karakorum-the-capital-of-the-mongol-empire/6E86EC9807E3354074D101D1AA15056F",
@@ -434,10 +440,10 @@
           ]
         },
         {
-          "heading": "Source access and study limits",
+          "heading": "The source-access record",
           "paragraphs": [
             {
-              "text": "Access was checked on 18 November 2026. Publisher restrictions are not presented as full-text verification. Each map observation links its own sources and limitations, allowing the broad framework to be expanded without turning a reconstruction into a fact.",
+              "text": "The earlier review logged source access on 18 November 2026 and recorded publisher restrictions where full text was unavailable. The map links the specific evidence and limitations for each observation.",
               "sources": [
                 "https://researchportalplus.anu.edu.au/en/publications/stable-isotope-and-radiocarbon-analyses-of-livestock-from-the-mon/",
                 "https://ora.ox.ac.uk/objects/uuid%3A78c64807-5c43-43d9-999b-06ed6943d35b",

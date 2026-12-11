@@ -1212,11 +1212,68 @@ try {
   await page.locator('[id="reading-6"] + section[id="reading-4"]').waitFor();
   assert.equal(await page.locator(".world-guide-feature img").count(), 1);
 
+  for (const [guide, period, reading, heading] of [
+    ["world-finland", "Saarenoja and Sujala", 0, /dated camps after the ice/],
+    ["world-greenland-history", "Norse farms in the southwest", 3, /districts in the southwest/],
+    ["world-hadrians-wall", "Building the frontier", 0, /about 122 CE/],
+    ["world-iceland-history", "The Laki eruption", 7, /1783–1784/],
+    ["world-ireland-history", "Rail, famine and migration", 4, /famine, migration and the census/],
+    ["world-kilmartin", "Dunadd and Dál Riata", 4, /Dunadd above the River Add/],
+    ["world-knossos-mycenae-athens", "Clay records", 0, /Mycenae and Pylos/],
+    ["world-lascaux", "What the dated bones tell us", 2, /dated bones/],
+    ["world-orkney", "When the lochs and shorelines changed", 4, /shorelines changed/],
+    ["world-norway", "Churches and the stockfish trade", 3, /stockfish trade/],
+    ["world-pompeii-rome-ostia", "From Rome’s public buildings", 0, /Pompeii’s shops/],
+    ["world-scotland-history", "Displacement, labour and the Forth crossing", 4, /Forth crossing/],
+    ["world-shetland", "Mousa, Old Scatness and Jarlshof", 3, /Mousa, Old Scatness and Jarlshof/],
+    ["world-stonehenge", "Sarsens, bluestones and the Altar Stone", 2, /Altar Stone/],
+    ["world-svalbard", "Summer whaling and a winter at Smeerenburg", 1, /Smeerenburg/],
+    ["world-sweden", "Copper, overseas trade and the railway timetable", 3, /railway timetable/],
+    ["world-ulster-history", "A timber circle, a gold boat and a tide mill", 1, /gold boat/],
+    ["world-wales", "Caernarfon, Glyndŵr and Welsh in print", 3, /Welsh in print/],
+  ]) {
+    await page.goto(url + "sites/" + guide + ".html");
+    await checkWideOpening();
+    const map = page.locator(".world-guide-opening #area-map");
+    assert.ok((await map.boundingBox()).y < 550, guide + " opens with the map");
+    const periodLink = page.getByRole("navigation", { name: "Jump to a period" })
+      .getByRole("link", { name: new RegExp(period) });
+    await periodLink.click();
+    await page.waitForURL(new RegExp("#reading-" + reading + "$"));
+    assert.match(await page.locator("#reading-" + reading + " h2").textContent(), heading);
+  }
+
+  await page.goto(url + "sites/world-finland.html");
+  const finlandMap = page.locator("#area-map");
+  const finlandViewer = finlandMap.locator("[data-map-viewer]");
+  await finlandViewer.getByRole("link", { name: /Kuurmanpohja/ }).click();
+  await finlandViewer.getByRole("heading", { name: /Kuurmanpohja/ }).waitFor();
+  await finlandViewer.getByRole("button", { name: "Zoom into map" }).click();
+  assert.match(await finlandViewer.locator("output").textContent(), /150%/);
+  await page.goto(url + "sites/world-finland.html#reference-maps");
+  const officialMap = page.locator("#reference-maps").getByRole("link", { name: /Paikkatietoikkuna/ });
+  assert.equal(await officialMap.getAttribute("href"), "https://kartta.paikkatietoikkuna.fi/");
+  await page.locator('#guide-media img[src$="/finland.jpg"]').evaluate(img => img.decode());
+
   await page.goto(url + "sites/world-human-family.html");
   await checkWideOpening();
   assert.equal(await page.locator(".family-overview li").count(), 4);
   await page.getByRole("link", { name: "Branching family tree", exact: true }).click();
   await page.locator("#family-tree svg").first().waitFor();
+
+  for (const width of [1440, 390]) {
+    await page.setViewportSize({ width, height: 950 });
+    await page.goto(url + "sites/graveyard-scilly.html");
+    const scillyMap = page.locator("#place-map .guide-place-terrain");
+    const markers = scillyMap.getByRole("link");
+    assert.equal(await markers.count(), 3);
+    const bounds = await markers.evaluateAll(links => links.map(link => link.getBoundingClientRect().toJSON()));
+    assert.ok(bounds.every((a, i) => bounds.slice(i + 1).every(b =>
+      a.right <= b.left || a.left >= b.right || a.bottom <= b.top || a.top >= b.bottom
+    )), "Scilly wreck markers have separate hit targets at width " + width);
+    await scillyMap.getByRole("link", { name: "Schiller", exact: true }).click();
+    await page.waitForURL(/#section-3$/);
+  }
 } finally {
   await fixture.close();
 }

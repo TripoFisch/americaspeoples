@@ -10,7 +10,7 @@
       "category": "subjects",
       "title": "Hannibal: the campaign and the elephants",
       "description": "A dated journey across Iberia, the Alps, Italy and North Africa, separating ancient accounts from archaeological evidence and disputed routes.",
-      "intro": "Hannibal’s war crossed cities, mountains and political alliances. Its elephants are famous; what can be established about their route, survival and material traces requires much closer reading.",
+      "intro": "Start in Iberia and follow the campaign to Italy and back to North Africa. The map distinguishes dated encounters from uncertain routes. Read the elephant accounts beside the archaeological find from Córdoba to see what each can establish.",
       "scope": "Selected Second Punic War episodes, 219–202 BCE, with earlier Punic urban and elephant-bone context. No exact Alpine pass or Zama battlefield is asserted; no population is inferred from troop or casualty totals.",
       "map": {
         "bounds": [
@@ -246,106 +246,112 @@
               "https://portalcientifico.uam.es/en/ipublic/item/10674359"
             ]
           }
-        ]
+        ],
+        "heading": "Campaign sites, route anchors and the Córdoba find"
       },
       "sections": [
         {
-          "heading": "A Mediterranean war, not only an Alpine crossing",
+          "heading": "Follow the campaign across the Mediterranean",
           "paragraphs": [
             {
-              "text": "Hannibal’s expedition is often reduced to elephants in the snow. The campaign makes more sense when followed from the fortified Punic base at Qart Hadast, through the siege of Saguntum and the invasion of Italy, to shifting alliances in southern Italy and the eventual return to Africa. Victory at Cannae did not equal the capture of Rome. The war also involved commanders and armies elsewhere; Hasdrubal’s defeat at the Metaurus appears here as the loss of a separate reinforcing force, not a battle commanded by Hannibal.",
+              "text": "From the Punic base at Qart Hadast, the campaign led through the siege of Saguntum and the invasion of Italy. Victory at Cannae did not bring the capture of Rome. Hasdrubal led the separate force defeated at the Metaurus while trying to reinforce Hannibal.",
               "sources": [
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
                 "https://www.livius.org/sources/content/livy/livy-periochae-26-30/"
               ]
             },
             {
-              "text": "The dated map distinguishes archaeological places from literary episodes. A surviving Punic wall can establish a fortified urban phase. A historian’s description can place an army in a river region. A modern polygon can summarise a broad political reconstruction. None of these provides an excavated track through every valley or a reliable headcount of everyone who lived within a coloured boundary.",
+              "text": "A surviving wall dates fortification at a place. A written account may put an army in a river valley. A shaded territory represents a reconstruction of political control. These forms of evidence cover different ground.",
               "sources": [
                 "https://puertodeculturas.cartagena.es/ficha_muralla_punica.asp?idioma=2",
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
                 "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/5f433377139a6eeaeacbdc894b70f8805b72c8b5"
               ]
             }
-          ]
+          ],
+          "period": "219–202 BCE"
         },
         {
-          "heading": "The written witnesses and their distance from events",
+          "heading": "Reading Polybius and Livy",
           "paragraphs": [
             {
-              "text": "Polybius wrote after the Second Punic War and sought to explain Rome’s rise. His narrative is more than a list of dates: it offers arguments about command, terrain, logistics and political decisions. That purpose makes it rich evidence, while also requiring scrutiny of speeches, numerical claims and explanations of success or failure. The surviving books and fragments are not contemporary field reports.",
+              "text": "Polybius wrote after the war. His account explains military choices and Rome’s rise, but speeches and numbers deserve careful reading.",
               "sources": [
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html"
               ]
             },
             {
-              "text": "Livy and the ancient summaries of his books add another Roman narrative tradition. The Periochae are compressed summaries, and modern bracketed dates on a translation page are editorial aids. At Tarentum, their distinction between the captured city and a Roman-held citadel is crucial. At Rome, they describe an approach and encampment, not conquest. Reading those distinctions is more useful than colouring every named place as wholly controlled by one side.",
+              "text": "The surviving summaries of Livy compress events, and some dates in modern translations are editorial. At Tarentum, the city and its citadel were held by different sides. At Rome, the text describes Hannibal’s approach and encampment.",
               "sources": [
                 "https://www.livius.org/sources/content/livy/livy-periochae-21-25/",
                 "https://www.livius.org/sources/content/livy/livy-periochae-26-30/"
               ]
             }
-          ]
+          ],
+          "period": "Ancient testimony"
         },
         {
-          "heading": "What can be said about the elephants",
+          "heading": "Elephants in separate accounts",
           "paragraphs": [
             {
-              "text": "Polybius reports thirty-seven elephants in the Rhône-crossing episode and describes the work required to move them through difficult Alpine ground. Elephants also appear in his account of the Trebia campaign and in the later marsh-crossing story, where Hannibal rides the remaining animal. These are ancient literary numbers and scenes. They do not justify a precise survival graph, a known species for every animal, or the familiar unsupported assertion that most died while actually crossing the Alps.",
+              "text": "Polybius gives a figure of 37 elephants for the Rhône crossing. Elephants appear again at the Trebia and during the later marsh crossing. The accounts give no dependable count of losses in the Alps or identification of each animal.",
               "sources": [
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
               ]
             },
             {
-              "text": "At Zama, Polybius describes elephants again, with an outcome affected by frightened animals and Roman arrangements. That army belonged to a different phase of the war, sixteen years after the first crossing. The narrative does not make those animals survivors of the original Alpine column. The map keeps the 218 BCE and 202 BCE episodes separate.",
+              "text": "Polybius also describes elephants at Zama in 202 BCE. That battle took place sixteen years after the original crossing. The guide treats the two groups separately.",
               "sources": [
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html"
               ]
             }
-          ]
+          ],
+          "period": "218 and 202 BCE"
         },
         {
-          "heading": "A bone from Córdoba: stronger material evidence, narrower conclusions",
+          "heading": "The elephant bone from Córdoba",
           "paragraphs": [
             {
-              "text": "The 2026 Colina de los Quemados study reports a real elephant carpal bone from an archaeological context in Córdoba. Its author-university abstract places the radiocarbon result between the fourth and third centuries BCE. Associated artillery stones, coins and other context suggest a military episode linked to the Second Punic War. The bone is more direct evidence for the presence of an elephant than a literary scene, but it is not an individual identified as one of Hannibal’s elephants.",
+              "text": "A 2026 study reports an elephant wrist bone from Córdoba, dated in the institutional abstract to the fourth or third century BCE. Other finds suggest a military context that may relate to the Second Punic War.",
               "sources": [
                 "https://portalcientifico.uam.es/en/ipublic/item/10674359"
               ]
             },
             {
-              "text": "The map preserves the broad dating range instead of assigning the bone to the year of the Alpine crossing. It also distinguishes the age evidence from the proposed association with a war. The retrieved institutional abstract supports that cautious interpretation; it does not establish which army owned the animal, whether it died in combat, or any passage through an Alpine valley.",
+              "text": "The bone establishes an elephant’s presence in that broad dated context. Its army, cause of death and connection to any particular campaign remain open.",
               "sources": [
                 "https://portalcientifico.uam.es/en/ipublic/item/10674359"
               ]
             }
-          ]
+          ],
+          "period": "Fourth to third centuries BCE"
         },
         {
-          "heading": "Why the Alpine pass remains unresolved",
+          "heading": "Why the Alpine pass is uncertain",
           "paragraphs": [
             {
-              "text": "Modern proposals combine readings of ancient topography with route experiments, geology and environmental traces. These approaches can test whether a proposed path is possible; possibility is different from identification. Bainbridge and Cracolici’s recent study follows the long debate and the ways disciplinary claims have sometimes been made more decisive than the surviving evidence allows. The route question remains open.",
+              "text": "Proposed routes draw on ancient topography, environmental traces and experiments. A route that could have worked is still a candidate. The surviving evidence leaves more than one possible crossing.",
               "sources": [
                 "https://www.research.herts.ac.uk/ws/portalfiles/portal/77527686/htaf020.pdf"
               ]
             },
             {
-              "text": "The map therefore uses a broad western-Alpine connector with no named pass asserted at its central vertex. Neither the Col du Clapier nor Col de la Traversette is designated as the correct answer. The same restraint applies to the Rhône crossing, the Ticinus and Metaurus battlefields, and the final Zama location. The points are regional anchors, with uncertainty stated where a reader encounters the evidence.",
+              "text": "The map uses a broad connection across the western Alps. It also treats the Rhône crossing and several battle sites as approximate anchors where the exact location is uncertain.",
               "sources": [
                 "https://www.research.herts.ac.uk/ws/portalfiles/portal/77527686/htaf020.pdf",
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html"
               ]
             }
-          ]
+          ],
+          "period": "218 BCE"
         },
         {
-          "heading": "Campaign episodes and divided control",
+          "heading": "Dates used in the campaign table",
           "paragraphs": [
             {
-              "text": "Ancient BCE dates are displayed conventionally. Internally, 219 BCE is astronomical year −218, and 202 BCE is −201. This conversion avoids moving the campaign by a year or inserting an extra year between 1 BCE and 1 CE.",
+              "text": "The table uses the conventional BCE dates 219–202. The atlas stores these as years −218 to −201 because its internal chronology includes a year zero.",
               "sources": [
                 "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/5f433377139a6eeaeacbdc894b70f8805b72c8b5"
               ]
@@ -440,20 +446,21 @@
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html"
               ]
             }
-          ]
+          ],
+          "period": "Campaign chronology"
         },
         {
-          "heading": "Territory is not a measure of the army’s presence",
+          "heading": "Armies, allies and divided cities",
           "paragraphs": [
             {
-              "text": "Nine Carthage versions are selected from Cliopatria’s dated historical-polity reconstruction and clipped to this study’s 219–202 BCE window. They retain whole source components rather than filling a hull around battle points. Their irregular source intervals can combine changes within several years; the final interval may also combine battle and subsequent treaty adjustments. They are broad political context, not a claim that Hannibal continuously occupied every place inside them.",
+              "text": "The territorial layer uses nine source versions from Cliopatria within 219–202 BCE. Some source intervals combine years of change. The final interval may include arrangements made after the battle.",
               "sources": [
                 "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/5f433377139a6eeaeacbdc894b70f8805b72c8b5",
                 "https://doi.org/10.1038/s41597-025-04516-9"
               ]
             },
             {
-              "text": "Allied communities retained local interests, citadels could remain in opposing hands, and armies moved beyond settled control. Tarentum’s divided city and citadel make the problem concrete. Routes are therefore displayed as qualified campaign connections and territories as a separate reconstruction. An active route does not manufacture a frontier, and an old battle point does not demonstrate ongoing occupation.",
+              "text": "The city and citadel at Tarentum show how control could be divided. Armies moved across territory that they did not continuously occupy. Read the campaign lines and the territorial layer separately.",
               "sources": [
                 "https://www.livius.org/sources/content/livy/livy-periochae-21-25/",
                 "https://github.com/Seshat-Global-History-Databank/cliopatria/tree/5f433377139a6eeaeacbdc894b70f8805b72c8b5"
@@ -462,10 +469,10 @@
           ]
         },
         {
-          "heading": "Population numbers that this map does not invent",
+          "heading": "What the numbers count",
           "paragraphs": [
             {
-              "text": "The sources used here do not provide comparable dated resident totals for every mapped city. Ancient troop strengths, battlefield deaths, captives and Roman citizen registrations measure different groups. Even a genuine registration figure would not equal the population of the city of Rome. Numeric population observations are consequently omitted rather than assigning city totals from military counts or area. The absence of a number means that this draft has not established it.",
+              "text": "Army strengths, captives, casualties and citizen registrations measure different groups. The available sources give no comparable dated resident counts for the cities on this map.",
               "sources": [
                 "https://www.livius.org/sources/content/livy/livy-periochae-26-30/",
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
@@ -474,10 +481,10 @@
           ]
         },
         {
-          "heading": "Sources, access and degrees of confidence",
+          "heading": "Editions and access notes",
           "paragraphs": [
             {
-              "text": "Access was checked on 18 November 2026. The archaeological paper’s publisher page blocked full-text retrieval; its author-university abstract was available. The public-domain Polybius translations and open Alpine study were directly readable. Modern discovery and publication years never become ancient occupation dates.",
+              "text": "The original research used public Polybius translations, an open study of the Alpine debate and an institutional abstract for the Córdoba find. The bone study’s full text was inaccessible during that review.",
               "sources": [
                 "https://portalcientifico.uam.es/en/ipublic/item/10674359",
                 "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html",

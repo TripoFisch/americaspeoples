@@ -10,7 +10,7 @@
       "category": "places",
       "title": "Siberia, the Urals & Altai: Ice Age Mammoth Hunters to Scythian Frozen Barrows",
       "description": "Over 200,000 years across northern Eurasia: Kapova murals, Denisova and Okladnikov hominins, Mal'ta–Yana mammoth hunters, Lake Baikal cemeteries, and frozen Pazyryk horse-lord tombs.",
-      "intro": "Far from a peripheral Ice Age wasteland, Siberia and the Ural corridor nourished Denisovans, easternmost Neanderthals, Ancient North Eurasians at Mal'ta, and iron-forging Scythian–Saka horse confederations.",
+      "intro": "Follow the map from Altai caves to Arctic camps and the later burial mounds of the steppe. Bones, tools, pottery and textiles answer different questions about how people lived and travelled across these landscapes.",
       "scope": "Urals to Beringia: Kapova Cave ochre art, Altai caves, Irkutsk Angara–Baikal terraces, Lower Amur early ceramics, and Altai–Tuva royal kurgans.",
       "map": {
         "bounds": [
@@ -107,34 +107,36 @@
               "https://doi.org/10.31250/2658-3828-2025-2-136-149"
             ]
           }
-        ]
+        ],
+        "heading": "Caves, rivers, Arctic camps and steppe burials"
       },
       "sections": [
         {
-          "heading": "Three lineages across the Altai–Ural corridor",
+          "heading": "Altai caves and northern camps",
           "paragraphs": [
             {
-              "text": "Multi-layered caves across the northwestern Altai foothills preserve rare genetic overlap between Denisovans, late-arriving Neanderthals at Okladnikov and Chagyrskaya, and early Upper Paleolithic Homo sapiens.",
+              "text": "At Altai caves, fossils, dated layers and ancient DNA record different groups of hominins, including Denisovans and Neanderthals. They visited the region at different times. Where layers are disturbed, it can be difficult to connect individual finds with one another.",
               "sources": [
                 "https://doi.org/10.21608/shedet.004.01",
                 "https://doi.org/10.26516/2227-2380.2022.41.31"
               ]
             },
             {
-              "text": "Farther north by 32,000 years ago along the Yana River inside the Arctic Circle and later around Mal'ta west of Lake Baikal, mobile mammoth-steppe groups carved bone needles, tailored fur parkas, and bird-and-Venus ivory figurines belonging to an Ancient North Eurasian lineage.",
+              "text": "The Yana site gives evidence of activity north of the Arctic Circle about 32,000 years ago. Finds around Lake Baikal, including at Mal’ta, preserve other traces of clothing, tools and carving. Each assemblage comes from a particular place and time.",
               "sources": [
                 "https://doi.org/10.1038/s41586-019-1279-z",
                 "https://doi.org/10.3406/valah.2017.1203",
                 "https://doi.org/10.1017/ehs.2021.5"
               ]
             }
-          ]
+          ],
+          "period": "Pleistocene"
         },
         {
-          "heading": "Holocene Uralic–Yeniseian taiga worlds and early ceramics",
+          "heading": "Wood, pottery and river camps",
           "paragraphs": [
             {
-              "text": "Ancient genomics across West Siberia and Lake Baikal now maps how Early Holocene hunter-gatherers—already crafting sculpted larch shrines like the Shigir Idol in the Urals and coarse salmon-cooking pots along the Amur—diversified into Uralic- and Yeniseian-speaking groups.",
+              "text": "The carved Shigir figure in the Urals and early pots near the Amur show how rarely wood and ceramics survive together. Ancient DNA can help trace ancestry among people sampled in West Siberia or near Lake Baikal. The languages they spoke are a separate question.",
               "sources": [
                 "https://doi.org/10.1038/s41586-025-09189-3",
                 "https://doi.org/10.17746/1563-0110.2023.51.1.052-058",
@@ -142,39 +144,41 @@
               ]
             },
             {
-              "text": "Along the Angara and Vitim gorges, multi-horizon camps such as Ust-Yodarma II and Kovrizhka IV show long seasonal fishing and hematite rituals that fed Cis-Baikal nephrite networks.",
+              "text": "Sites along the Angara and Vitim preserve several phases of occupation and evidence of fishing and other work. Deposits and transported materials can establish connections between places, although many seasonal journeys cannot be traced precisely.",
               "sources": [
                 "https://doi.org/10.26516/2227-2380.2023.44.20",
                 "https://doi.org/10.17746/1563-0102.2020.48.3.033-042",
                 "https://doi.org/10.2478/logos-2019-0010"
               ]
             }
-          ]
+          ],
+          "period": "Early Holocene and later"
         },
         {
-          "heading": "Chariots, Minusinsk bronzes and frozen Pazyryk barrows",
+          "heading": "Chariot burials, bronze objects and frozen mounds",
           "paragraphs": [
             {
-              "text": "Starting around 2100 BCE in the southern Urals (Sintashta–Arkaim), fortified circular settlements pioneered spoked-wheel horse chariots before Seima–Turbino tin-bronze smiths spread socketed spearheads across the Irtysh and Ob.",
+              "text": "Burials and settlements in the southern Urals preserve some of the earliest evidence of spoked-wheel chariots. Later bronze finds across the Ob and Irtysh show similarities across a wide area, with more than one possible way for objects or techniques to have spread.",
               "sources": [
                 "https://doi.org/10.1038/s41586-025-09189-3",
                 "https://doi.org/10.31250/2658-3828-2025-2-136-149"
               ]
             },
             {
-              "text": "Between 800 and 300 BCE, royal kurgans in Tuva (Arzhan), Khakassia (Salbyk), and Altai mountain permafrost (Pazyryk, Bashadar) fused Scythian animal-style goldwork with Iranian textiles and Chinese lacquer.",
+              "text": "Mounds at Arzhan, Salbyk and Pazyryk preserve different elite burial practices. At Pazyryk, frozen conditions kept textiles and other organic objects that rarely survive in ordinary soils. Some materials and motifs show contacts over long distances.",
               "sources": [
                 "https://doi.org/10.14258/tpai(2024)36(2).-14",
                 "https://doi.org/10.24147/2312-1300.2025.12(1).186-190"
               ]
             }
-          ]
+          ],
+          "period": "Bronze and Iron Ages"
         },
         {
-          "heading": "Arctic sled-dogs, Beringia and subarctic resilience",
+          "heading": "Dogs, stone and exchange in the Arctic",
           "paragraphs": [
             {
-              "text": "At 76°N on Zhokhov Island (~9,000 BP), islanders selectively bred harnessed sled-dogs and hauled Anadyr–Chukotka obsidian 1,500 km across sea ice, laying technological foundations for Ekven–Uelen and North Pacific maritime peoples.",
+              "text": "Zhokhov preserves early evidence of dogs used in northern travel. Obsidian sourced to distant areas shows that people or materials moved over long distances. Intermediate stops are difficult to recover.",
               "sources": [
                 "https://doi.org/10.21638/spbu02.2023.412",
                 "https://doi.org/10.3390/quat6040056",
@@ -182,13 +186,14 @@
               ]
             },
             {
-              "text": "Subarctic permafrost sites such as Zeleny Yar and Ust-Polui near the Ob mouth show northern Samoyedic and Ugric traders exchanging Siberian furs south for Iranian silver dishes centuries before Muscovite expansion.",
+              "text": "Sites near the lower Ob preserve evidence of work and exchange before Muscovite expansion. Imported metal objects show some of the distances involved. Their findspots by themselves leave the languages and identities of the users uncertain.",
               "sources": [
                 "https://doi.org/10.1093/gbe/evae063",
                 "https://doi.org/10.1038/s41586-025-09189-3"
               ]
             }
-          ]
+          ],
+          "period": "Northern routes"
         }
       ],
       "sources": [
@@ -282,7 +287,7 @@
       "category": "cultures",
       "title": "Rus, Volga & Muscovy: Birch-Bark Republics, Timber Craft & Imperial Synthesis",
       "description": "From Staraya Ladoga and Novgorod birch-bark letters to Volga Bulgaria, white-stone Vladimir–Suzdal cathedrals, Moscow Kremlin, and the Great Abatis Line.",
-      "intro": "Russian history grew out of interconnected northern waterways binding Baltic silver, Finno-Ugric and Slav villagers, Volga Bulgar–Tatar cities, and Byzantine Orthodox liturgy into a vast Eurasian state.",
+      "intro": "Follow people, goods and writing along routes from the Baltic through the Volga region and the northern forests. The map links markets and river towns to craft centres and places of government in Muscovy.",
       "scope": "Novgorod, Pskov, Staraya Ladoga, Kizhi, Vladimir–Suzdal, Moscow Kremlin, Tula Abatis Line, Bolgar, Kazan, Nizhny Novgorod, and Astrakhan.",
       "map": {
         "bounds": [
@@ -377,77 +382,82 @@
               "https://doi.org/10.18254/s268684310023803-1"
             ]
           }
-        ]
+        ],
+        "heading": "Baltic and Volga towns, Muscovite centres and northern ports"
       },
       "sections": [
         {
-          "heading": "Silver dirhams, Novgorod birch-bark literacy and Old Rus towns",
+          "heading": "Silver finds and everyday letters",
           "paragraphs": [
             {
-              "text": "Excavations at Staraya Ladoga (753 CE) and Veliky Novgorod reveal wooden bridges, craft quarters, and thousands of Baltic–Volga Abbasid silver coins traded for northern sable, wax, and amber.",
+              "text": "At Staraya Ladoga and Novgorod, excavated walks, buildings and workshops show life in river towns. Silver coins from the Islamic world record exchange over long distances, though each coin’s route can rarely be reconstructed.",
               "sources": [
                 "https://doi.org/10.32629/jher.v5i6.3248",
                 "https://doi.org/10.1093/ehr/cew104"
               ]
             },
             {
-              "text": "More than 1,100 surviving birch-bark letters (*beresty*) preserve everyday legal contracts, debt tallies, love notes, and childhood drawings by men and women across medieval Novgorod, Staraya Russa, and Pskov.",
+              "text": "Birch-bark writing preserves loans, requests, family disputes and children’s exercises at Novgorod and other towns. These are brief records of particular exchanges, including some people who rarely appear in court or church accounts.",
               "sources": [
                 "https://doi.org/10.1093/ehr/cew104",
                 "https://doi.org/10.38210/rustudh.2022.4.2"
               ]
             }
-          ]
+          ],
+          "period": "Early Rus"
         },
         {
-          "heading": "Volga Bulgaria, Kazan and multicultural steppe cities",
+          "heading": "Bolgar, Kazan and changes in rule",
           "paragraphs": [
             {
-              "text": "Downriver at Ancient Bolgar and later Kazan, Volga Bulgar, Golden Horde, and Kazan Tatar builders engineered stone caravanserais, heated bathhouses, and cast-iron foundries welcoming merchants from Baghdad to Moscow.",
+              "text": "Bolgar and Kazan grew within different political settings on the Volga. Archaeology preserves workshops, baths and buildings used in trade. The evidence links the cities to both inland and more distant markets.",
               "sources": [
                 "https://doi.org/10.5539/jsd.v8n7p76",
                 "https://doi.org/10.38210/rustudh.2022.4.2"
               ]
             },
             {
-              "text": "Following 1552, Kazan, Astrakhan, and Nizhny Novgorod became dual Christian–Muslim Eurasian entrepôts linking Safavid Iranian, Bukharan, Indian, and Russian trading yards.",
+              "text": "After the conquest of Kazan in 1552, cities such as Kazan and Astrakhan continued to connect merchants from several regions. Political change and the daily practices of Christian and Muslim communities had different timelines.",
               "sources": [
                 "https://doi.org/10.5539/jsd.v8n7p76",
                 "https://doi.org/10.1134/s1019331622110041"
               ]
             }
-          ]
+          ],
+          "period": "Medieval Volga and after 1552"
         },
         {
-          "heading": "Muscovy's Kremlin, Abatis frontier and artisan metallurgy",
+          "heading": "The Kremlin, defence works and manufacturing",
           "paragraphs": [
             {
-              "text": "Stratified trenches inside Moscow's Kremlin and Zaryadye reveal how a wooden river redoubt adopted white-stone Vladimir–Suzdal masonry, Italian-engineered brick *kremlins*, and the 600-kilometer Tula forest Abatis Line guarding farming plains.",
+              "text": "Excavations in Moscow preserve traces of timber buildings, stonework and the later brick Kremlin. Earthworks and barriers across stretches of the southern frontier belonged to other projects with their own locations and periods.",
               "sources": [
                 "https://doi.org/10.1134/s1019331622110041",
                 "https://doi.org/10.5860/choice.36-4854"
               ]
             },
             {
-              "text": "At Tula and across northern Stroganov Perm estates, water-powered bellows forged iron cannons, scythes, and bells while financing illuminated manuscripts and regional icon schools.",
+              "text": "Industrial and estate records from Tula and the Stroganov lands trace part of the work of forging iron and supplying towns. Manuscripts and icons preserve other forms of skilled labour and patronage.",
               "sources": [
                 "https://doi.org/10.17516/1997-1370-0616",
                 "https://doi.org/10.5860/choice.36-4854"
               ]
             }
-          ]
+          ],
+          "period": "Muscovy"
         },
         {
-          "heading": "Axe-hewn northern timber cathedrals and architectural fusion",
+          "heading": "Timber and stone around the White Sea",
           "paragraphs": [
             {
-              "text": "Along Lake Onega, the White Sea (Solovki), and Sukhona river ports like Totma, Pomor fishermen and Siberian merchant guilds raised intricate tent-roofed wooden churches and baroque stone chapels later exported eastward to Irkutsk.",
+              "text": "At Lake Onega, the White Sea and ports such as Totma, builders made wooden churches and stone buildings for distinct communities. Some forms later appeared in towns farther east as builders and merchants travelled.",
               "sources": [
                 "https://doi.org/10.21209/1996-7853-2024-19-2-113-122",
                 "https://doi.org/10.18254/s268684310023803-1"
               ]
             }
-          ]
+          ],
+          "period": "Northern building traditions"
         }
       ],
       "sources": [
@@ -509,7 +519,7 @@
       "category": "subjects",
       "title": "Across Siberia by River & Tea Caravan: Tobolsk, Mangazeya, Irkutsk, Kiakhta & Amur",
       "description": "How river portages, Arctic kogge ships, *ostrog* stockades, and the 1727 Kiakhta Tea Road connected the Urals and Moscow across all of North Asia to Kamchatka and the Pacific.",
-      "intro": "Long before the Trans-Siberian Railway, three giant north-flowing Arctic river basins—Ob, Yenisei, and Lena—knit together by short wooded portages allowed Cossack, Pomor, Bukharan, Sakha, Buryat, and Chinese merchants to trade fur, iron, and brick tea.",
+      "intro": "Start with the rivers and overland crossings east of the Urals. Follow the map to Mangazeya’s northern trade, the communities of the Lena valley, the tea markets of Kiakhta and the routes toward the Pacific.",
       "scope": "Verkhoturye customs gate, Mangazeya, Tobolsk Kremlin, Obdorsk, Yeniseysk, Irkutsk, Yakutsk, Kiakhta–Maimaicheng, Albazin Amur, Okhotsk, and Vladivostok.",
       "map": {
         "bounds": [
@@ -608,14 +618,15 @@
               "https://doi.org/10.1080/13518046.2020.1824103"
             ]
           }
-        ]
+        ],
+        "heading": "River crossings, trading posts and caravan routes"
       },
       "sections": [
         {
-          "heading": "Portage logistics from the Urals to Mangazeya",
+          "heading": "From the Urals to Mangazeya",
           "paragraphs": [
             {
-              "text": "Channeling Stroganov salt revenues and Babinov's overland Ural trail via the mandatory Verkhoturye customs gate (1598), Muscovite *sluzhilye lyudi* built river *ostrogs* at Tyumen, Tara, and Tobolsk overlooking Bukharan–Tatar neighborhoods.",
+              "text": "The Babinov route led through the customs station at Verkhoturye. Forts at Tyumen, Tara and Tobolsk became centres of state activity and trade near existing Tatar and Bukharan communities.",
               "sources": [
                 "https://doi.org/10.20874/2071-0437-2022-58-3-7",
                 "https://doi.org/10.17516/1997-1370-0148",
@@ -623,19 +634,20 @@
               ]
             },
             {
-              "text": "Further north on the Taz permafrost, 'Gold-Boiling' Mangazeya (1601–1672) yielded remarkably preserved wooden houses, woolens, imported beads, and ship timbers hauled along the Kara coastal route before Moscow closed sea access in 1619.",
+              "text": "Farther north, preserved timbers, clothing and beads show trade at Mangazeya on the Taz River. Some goods travelled along the Kara coast before Moscow closed that sea route in 1619.",
               "sources": [
                 "https://doi.org/10.37482/issn2221-2698.2025.59.249",
                 "https://doi.org/10.15826/qr.2020.1.460"
               ]
             }
-          ]
+          ],
+          "period": "Around 1600"
         },
         {
-          "heading": "Yenisei, Lena, Sakha resilience and church architecture",
+          "heading": "The Yenisei and the Lena",
           "paragraphs": [
             {
-              "text": "Crossing the Makovskoye and Ilimsk watersheds by 1632, expeditions reached the Lena Valley where Yakutsk grew beside enduring Sakha pastoralist *alas* meadows while Yeniseysk and Irkutsk merchants funded ornate Siberian Baroque stone churches.",
+              "text": "Travel between river basins required overland crossings. Yakutsk grew in the Lena valley alongside Sakha communities with established pastoral economies. In towns such as Yeniseysk and Irkutsk, merchants helped fund churches.",
               "sources": [
                 "https://doi.org/10.31518/2618-9100-2022-3-7",
                 "https://doi.org/10.18384/2949-5164-2024-4-44-58",
@@ -644,47 +656,50 @@
               ]
             },
             {
-              "text": "Tobolsk and Irkutsk diocesan ledgers and rural village digs illuminate daily Russian–indigenous coexistence, intermarriage, mosque-and-church frontier policies, and agrarian old-settler towns.",
+              "text": "Administrative records and excavated villages preserve evidence of local trade, settlement and religious life. They show relationships between Russian settlers and Indigenous communities that differed from place to place.",
               "sources": [
                 "https://doi.org/10.30759/1728-9718-2022-1(74)-82-91",
                 "https://doi.org/10.15826/qr.2025.1.957",
                 "https://doi.org/10.24224/2227-1295-2021-9-512-536"
               ]
             }
-          ]
+          ],
+          "period": "Seventeenth-century river routes"
         },
         {
-          "heading": "The Kiakhta Great Tea Road: Beijing to Moscow via Baikal",
+          "heading": "Tea at the Kiakhta border markets",
           "paragraphs": [
             {
-              "text": "Signed in 1727, the Treaty of Kiakhta created twin border emporia—Russian Troitskosavsk–Kiakhta and Qing Maimaicheng—where Chinese brick and leaf tea traded duty-free by barter for Siberian sable, ermine, leather, and European broadcloth.",
+              "text": "The Treaty of Kiakhta established arrangements for border trade. Markets at Kiakhta and Maimaicheng exchanged Chinese tea for goods including furs, leather and cloth.",
               "sources": [
                 "https://doi.org/10.26118/2782-4586.2025.83.17.016",
                 "https://doi.org/10.1080/10286632.2022.2059075"
               ]
             },
             {
-              "text": "During winter freezes across Lake Baikal and frozen post roads through Tomsk, Tobolsk, and Kazan, sledges hauled millions of pounds of tea west to Nizhny Novgorod Fair and Moscow teahouses.",
+              "text": "Winter roads and frozen waterways could carry sledges across Siberia and toward western markets. Conditions changed with the seasons, and shipments could use different routes.",
               "sources": [
                 "https://doi.org/10.26118/2782-4586.2025.83.17.016",
                 "https://doi.org/10.21285/2227-2917-2025-1-165-177",
                 "https://doi.org/10.31518/2618-9100-2019-6-13"
               ]
             }
-          ]
+          ],
+          "period": "From 1727"
         },
         {
-          "heading": "Amur diplomacy, Kamchatka shipyards and Chukotka mapping",
+          "heading": "The Amur and journeys to the Pacific",
           "paragraphs": [
             {
-              "text": "After stubborn sieges along the Upper Amur at Albazin, the 1689 Treaty of Nerchinsk demarcated Asia's earliest European-style border treaty with Qing China, while Russia turned northeast to Okhotsk, Kamchatka, Chukotka expeditions, and Pacific voyages.",
+              "text": "The Treaty of Nerchinsk in 1689 followed fighting around Albazin and set terms between Russia and Qing China. Routes farther northeast linked Okhotsk, Kamchatka and Chukotka to a separate history of surveys, shipbuilding and Pacific travel.",
               "sources": [
                 "https://doi.org/10.1080/13518046.2020.1824103",
                 "https://doi.org/10.1080/03085694.2018.1450558",
                 "https://doi.org/10.38210/rustudh.2022.4.2"
               ]
             }
-          ]
+          ],
+          "period": "From the late seventeenth century"
         }
       ],
       "sources": [
@@ -797,7 +812,7 @@
       "category": "places",
       "title": "The Great Wall of China (Changcheng): Multi-Millennium Frontier Ecology & Stone Ramparts",
       "description": "Not a single continuous wall, but two millennia of Qi, Zhao, Qin, Han, Northern Wei, Jin, and Ming walls, signal beacons, water-gates, and regulated horse-for-tea market towns.",
-      "intro": "From early Warring States earthwork ridges in Shandong to Han tamarisk-reed desert lines past Dunhuang and Qi Jiguang's brick hollow-tower Ming walls from Jiayuguan to Bohai's Laolongtou sea pier, the Great Wall engineered China's northern steppe–farm interface.",
+      "intro": "Follow several walls along the northern frontier. Early states built earthworks in different places, Han stations kept records of traffic, and Ming builders added brick towers along selected stretches. The map separates these phases.",
       "scope": "Qi Wall, Qin Yinshan, Han Dunhuang Jade Gate, Juyan beacons, Jiayuguan, Yansui desert forts, Badaling–Juyongguan, Jinshanling, Shanhaiguan, and Jiumenkou water wall.",
       "map": {
         "bounds": [
@@ -895,53 +910,56 @@
               "https://doi.org/10.1186/s40494-024-01198-1"
             ]
           }
-        ]
+        ],
+        "heading": "Wall sections, relay stations and frontier markets"
       },
       "sections": [
         {
-          "heading": "From Warring States Qi–Yan walls to Qin unification",
+          "heading": "Earlier walls and the Qin frontier",
           "paragraphs": [
             {
-              "text": "Field surveys and tile-end chronologies prove northern 'long walls' began in the 7th–4th centuries BCE when Qi, Zhao, and Yan built regional rammed-earth and rubble walls—accompanied by rapid frontier spread of iron farming tools and weapons.",
+              "text": "Qi, Zhao and Yan built separate walls in the centuries before Qin unification. Their surviving banks and rubble vary with the ground and materials available. Surveys and excavations date particular sections.",
               "sources": [
                 "https://doi.org/10.14258/tpai(2023)35(1).-11",
                 "https://doi.org/10.56028/aehssr.15.1.64.2025"
               ]
             },
             {
-              "text": "In 221–214 BCE, Qin Shi Huang's general Meng Tian connected Zhao–Yan fragments across the Yinshan heights using intervisible stone watchtowers placed tightly along the semi-arid farming limit.",
+              "text": "After unification, Qin activity reused some earlier lines and extended others. The surviving evidence places walls and watchpoints along sections of the frontier, with gaps and changes in alignment.",
               "sources": [
                 "https://doi.org/10.1371/journal.pone.0329298",
                 "https://doi.org/10.1163/156852301100402822",
                 "https://doi.org/10.1177/09596836241291982"
               ]
             }
-          ]
+          ],
+          "period": "Warring States and Qin"
         },
         {
-          "heading": "Han tamarisk-gravel engineering and Hexi relay stations",
+          "heading": "Desert materials and station records",
           "paragraphs": [
             {
-              "text": "Extending past Jiayuguan toward Lop Nor, Han engineers abandoned stone blocks for laminated desert gravel and tamarisk-reed bundles paired with smoke-and-fire beacon towers spaced every 2–5 kilometers.",
+              "text": "In parts of the Hexi Corridor, layers of gravel, earth and plant bundles suited conditions where dressed stone was less readily available. Beacon towers and stations formed part of the system along the route.",
               "sources": [
                 "https://doi.org/10.3390/rs11222711",
                 "https://doi.org/10.1038/s40494-026-02718-x"
               ]
             },
             {
-              "text": "Along the same corridor at Xuanquanzhi and Juyan, 50,000+ excavated wooden slips document passport checks, camel rations, and foreign embassies moving cleanly along the Silk Road under wall garrison guard.",
+              "text": "Wooden slips from Xuanquanzhi and Juyan record travellers, provisions and movements under official oversight. They supply details about activity at the stations that walls alone cannot show.",
               "sources": [
                 "https://doi.org/10.1016/j.jasrep.2024.104407",
                 "https://doi.org/10.1163/156852301100402822"
               ]
             }
-          ]
+          ],
+          "period": "Han corridors"
         },
         {
-          "heading": "Ming brick hollow towers and coastal hydraulic gates",
+          "heading": "Brick towers and difficult crossings",
           "paragraphs": [
             {
-              "text": "After earlier Northern Wei, Jin, and Khitan earthworks across Inner Mongolia's steppe margins, Ming defense peaked between 1567 and 1590 when Qi Jiguang standardized brick-faced hollow watchtowers across Ji-Town ridges from Badaling to Shanhaiguan and arched Jiumenkou's river sluices.",
+              "text": "Ming builders added brick-faced towers and walls along mountain ridges and at approaches to the coast. At places such as Jiumenkou, the wall crossed a watercourse. Earlier states also built across the steppe margins, with lines and building methods that differed by period.",
               "sources": [
                 "https://doi.org/10.1186/s40494-024-01198-1",
                 "https://doi.org/10.3390/su15032615",
@@ -949,13 +967,14 @@
                 "https://doi.org/10.3390/land10100997"
               ]
             }
-          ]
+          ],
+          "period": "Ming rebuilding"
         },
         {
-          "heading": "Ecological boundary and regulated horse-for-tea markets",
+          "heading": "Rainfall, markets and movement",
           "paragraphs": [
             {
-              "text": "Archaeobotanical and climate studies along Yansui and Hebei show the Great Wall closely tracks the 400-mm monsoon rainfall frontier—and functioned equally as a fiscal valve hosting peaceful Ming–Mongol horse fairs at Yulin, Datong, and Guihua.",
+              "text": "On some stretches, the frontier lay near a transition between farming and grazing zones. Routes also reflected politics and terrain, and comparisons with rainfall vary by section. Markets at places such as Yulin and Datong provided regulated settings for trade with communities across the frontier.",
               "sources": [
                 "https://doi.org/10.1177/09596836241291982",
                 "https://doi.org/10.1038/s40494-025-01816-6",
@@ -963,7 +982,8 @@
                 "https://doi.org/10.1177/2455929616684437"
               ]
             }
-          ]
+          ],
+          "period": "Frontier farming and trade"
         }
       ],
       "sources": [
@@ -1044,7 +1064,7 @@
       "category": "places",
       "title": "China's Dynastic Capitals & Grand Canal: Hydraulic States from Erlitou to Ming–Qing",
       "description": "Tracing 4,000 years of urban continuity and canal engineering—from Shimao, Erlitou, and Anyang to Chang'an, Kaifeng, Hangzhou, Nanjing, Jingdezhen, Pingyao, and Beijing.",
-      "intro": "Unlike fragmented empires that rose once and vanished, successive Chinese dynasties stitched the millet-growing North China Plain to the rice-rich Yangtze basin with the 1,800-kilometer Grand Canal, stamped brick ramparts, and nationwide fiscal banking.",
+      "intro": "Start with early cities in several regions, then follow the waterways that supplied later capitals. Kilns, salt wells and sea ports show other economies beyond the Grand Canal.",
       "scope": "Yangtze & Yellow River hearths, Grand Canal pound locks, Song Kaifeng & Hangzhou, Ming Nanjing, Changsha/Dingzhou/Jingdezhen kilns, Quanzhou–Zhangzhou ports, and Pingyao banks.",
       "map": {
         "bounds": [
@@ -1143,59 +1163,63 @@
               "https://doi.org/10.4337/9781789908718.00009"
             ]
           }
-        ]
+        ],
+        "heading": "Early cities, canal towns and maritime ports"
       },
       "sections": [
         {
-          "heading": "Urban grids and Central Plain vs. multi-regional origins",
+          "heading": "Walled centres in several regions",
           "paragraphs": [
             {
-              "text": "Radiocarbon banks across Early China show walled third-millennium complexes emerging simultaneously in Zhejiang (Liangzhu), Shaanxi (Shimao), and Shanxi (Taosi) before Central Plain states at Erlitou and Anyang standardized bronze ritual hierarchies.",
+              "text": "Liangzhu, Shimao and Taosi preserve large walled settlements in different regions. Later centres at Erlitou and Anyang help trace changing political and ritual institutions on the Central Plain. These places belong to overlapping histories with different dates.",
               "sources": [
                 "https://doi.org/10.1038/s41597-025-05956-z",
                 "https://doi.org/10.1515/char-2025-0001",
                 "https://doi.org/10.1080/13527258.2021.1883713"
               ]
             }
-          ]
+          ],
+          "period": "Early cities"
         },
         {
-          "heading": "The Grand Canal: hydraulic unification across shifting rivers",
+          "heading": "How the canal supplied capitals",
           "paragraphs": [
             {
-              "text": "Linking five natural river basins over 1,800 kilometers, Sui, Song, Yuan, and Ming engineers invented pound-lock gates at Huai'an and summit feeders in Shandong to supply northern capitals with Jiangnan tribute rice.",
+              "text": "Successive dynasties rebuilt and redirected canal sections to connect major river basins. Locks and water feeders addressed changes in height and flow. The network carried grain from southern producing regions to northern capitals.",
               "sources": [
                 "https://doi.org/10.1080/13527258.2024.2363824",
                 "https://doi.org/10.1186/s40494-024-01258-6"
               ]
             },
             {
-              "text": "Sui–Tang underground granaries in Luoyang and Northern Song Kaifeng's stacked brick street layers buried under Yellow River silt reflect massive canal-borne state logistics.",
+              "text": "Underground granaries at Luoyang give material evidence of storage. At Kaifeng, streets and buildings were buried under Yellow River sediment. Their layers help show how a city linked to the canal changed over time.",
               "sources": [
                 "https://doi.org/10.1080/13527258.2024.2363824",
                 "https://doi.org/10.1515/char-2025-0001"
               ]
             }
-          ]
+          ],
+          "period": "Sui to Ming"
         },
         {
-          "heading": "Kiln workshops, Shanxi banks and interior tea-salt industries",
+          "heading": "Kilns, salt wells and merchants’ drafts",
           "paragraphs": [
             {
-              "text": "High-temperature coal kilns in Hebei (Dingzhou), copper-painted Tang dragon kilns in Changsha, and Jingdezhen export porcelain combined with Pingyao *piaohao* silver drafts and Zigong deep-bore salt wells.",
+              "text": "Dingzhou, Changsha and Jingdezhen preserve different traditions of ceramic production. Deep wells at Zigong supported salt extraction. Silver drafts from Pingyao document trade finance rather than the movement of a particular shipment.",
               "sources": [
                 "https://doi.org/10.1007/s11457-026-09515-4",
                 "https://doi.org/10.1515/char-2025-0001",
                 "https://doi.org/10.1080/10286632.2022.2059075"
               ]
             }
-          ]
+          ],
+          "period": "Tang to Qing"
         },
         {
-          "heading": "Maritime Silk ports from Canton and Quanzhou to Moon Harbor",
+          "heading": "The coast beyond the canal",
           "paragraphs": [
             {
-              "text": "From Guangzhou's Tang Nanhai Temple and Song Quanzhou's oyster-cemented bridges to late-Ming Yuegang (Moon Harbor), Chinese coastal ports brokered silk and blue-and-white ceramics directly for Persian, Southeast Asian, Japanese, and Manila bullion.",
+              "text": "Guangzhou’s Nanhai Temple and Quanzhou’s bridges preserve material traces of maritime exchange. At Yuegang, late Ming shipping linked the coast with other Asian ports and Manila. Ceramics and silver moved through several trading communities.",
               "sources": [
                 "https://doi.org/10.4337/9781789908718.00009",
                 "https://doi.org/10.17576/jebat.2025.5201.02",
@@ -1203,7 +1227,8 @@
                 "https://doi.org/10.2307/j.ctv2x00w7b"
               ]
             }
-          ]
+          ],
+          "period": "Tang to late Ming"
         }
       ],
       "sources": [
@@ -1272,7 +1297,7 @@
       "category": "cultures",
       "title": "Mongolia: Deer Stones, Xiongnu, Orkhon Turks, Uyghurs & Mobile Urbanism Beyond 1206",
       "description": "Over 45,000 years on the Eastern Steppe—Tolbor blades, flying-stag deer stones, Xiongnu ironworks and royal silk barrows, Göktürk runic steles, Uyghur Ordu-Baliq, Khitan towns, and Buddhist monasteries.",
-      "intro": "Mongolia was never just a sudden 13th-century explosion: ancient DNA and valley excavations reveal three millennia of indigenous pastoralist confederations inventing composite steppe statecraft, mobile cities, and literate traditions long before Temüjin.",
+      "intro": "Begin with stone tools at Tolbor and monuments made by Bronze Age herders. Then compare Xiongnu burials, inscriptions and fortified towns in the Orkhon valley with later monasteries and a capital that moved.",
       "scope": "Tolbor Valley, Tsagaan Salaa Altai petroglyphs, Uushgiin Övör & Tsatsyn Ereg deer stones, Noin-Ula & Tamir Xiongnu sites, Orkhon Göktürk & Uyghur capitals, Khar Bukh Balgas, Karakorum, Amarbayasgalant, and Ikh Khüree.",
       "map": {
         "bounds": [
@@ -1370,14 +1395,15 @@
               "https://doi.org/10.26118/2782-4586.2025.83.17.016"
             ]
           }
-        ]
+        ],
+        "heading": "Monuments, fortified towns and moving centres on the Mongolian steppe"
       },
       "sections": [
         {
-          "heading": "45,000 years on the Eastern Steppe and horse domestication",
+          "heading": "Tools, herding and stone monuments",
           "paragraphs": [
             {
-              "text": "Multi-layer Upper Paleolithic terraces along the Tolbor River record early modern human blade dispersion ~45,000 years ago, followed millennia later by Bronze Age herding transformations visible in a 6,000-year ancient DNA transect.",
+              "text": "Tools in dated layers at Tolbor record activity around 45,000 years ago. Much later, animal remains and ancient DNA provide evidence for changes in Bronze Age pastoral communities.",
               "sources": [
                 "https://doi.org/10.1007/s10814-020-09152-y",
                 "https://doi.org/10.1016/j.cell.2020.10.015",
@@ -1385,7 +1411,7 @@
               ]
             },
             {
-              "text": "By 1300–700 BCE, builders across Arkhangai, Khuvsgul, and Uvs erected monumental stone *khirigsuur* mounds ringed by hundreds of east-facing horse sacrifices alongside carved basalt deer stones.",
+              "text": "Across the steppe, stone mounds and carved deer stones mark places where people gathered and made offerings. Some rings of deposits contain horse remains. The monuments varied in date, construction and use.",
               "sources": [
                 "https://doi.org/10.5252/anthropozoologica2019v54a15",
                 "https://doi.org/10.1080/00934690.2026.2633473",
@@ -1393,13 +1419,14 @@
                 "https://doi.org/10.5564/sa.v48i2.4736"
               ]
             }
-          ]
+          ],
+          "period": "Pleistocene and Bronze Age"
         },
         {
-          "heading": "Xiongnu multi-ethnic empire and trans-Eurasian metallurgy",
+          "heading": "Xiongnu rule and connections across the steppe",
           "paragraphs": [
             {
-              "text": "Around 209 BCE, the Xiongnu fused culturally distinct Eastern Slab Grave and Western Altai herders into Asia's first steppe empire—substantiated by imperial-scale aDNA and iron-smelting villages supplying arrowheads and chariots.",
+              "text": "The Xiongnu brought together people from different regions. Archaeology and DNA from sampled burials show varied connections within their empire. Workshops and metal objects provide separate evidence for production and exchange.",
               "sources": [
                 "https://doi.org/10.1126/sciadv.adf3904",
                 "https://doi.org/10.1111/arcm.12942",
@@ -1407,13 +1434,14 @@
                 "https://doi.org/10.1073/pnas.2418485122"
               ]
             }
-          ]
+          ],
+          "period": "From about 209 BCE"
         },
         {
-          "heading": "Orkhon Turks, Uyghur Ordu-Baliq and steppe cities",
+          "heading": "Inscriptions and cities in the Orkhon valley",
           "paragraphs": [
             {
-              "text": "Along the sacred Orkhon pastures, 8th-century Göktürk rulers raised bilingual runic steles (732–735 CE), followed by the Uyghur Khaganate's sprawling fortified craft and Sogdian-Manichaean metropolis of Ordu-Baliq (Khar Balgas).",
+              "text": "Göktürk rulers left inscribed monuments in the Orkhon valley. The later Uyghur capital at Ordu-Baliq had fortifications, buildings and workshops. Writing and religious evidence connect it with Sogdian communities and wider networks.",
               "sources": [
                 "https://doi.org/10.22353/am.202301.02",
                 "https://doi.org/10.5564/sa.v44i1.3523",
@@ -1421,25 +1449,27 @@
               ]
             },
             {
-              "text": "Khitan earthen wall networks and later valley towns like Khar Khul Khaany Balgas demonstrate that steppe polities systematically blended nomadic tent courts with permanent walled granaries and artisan quarters.",
+              "text": "Khitan walls and later walled towns show other ways to organise the valley. Mobile courts, herding and permanent workshops could exist within the same political landscape.",
               "sources": [
                 "https://doi.org/10.1080/00934690.2022.2085916",
                 "https://doi.org/10.3390/land10100997"
               ]
             }
-          ]
+          ],
+          "period": "Eighth century and later"
         },
         {
-          "heading": "From Erdene Zuu and Zanabazar to Urga's mobile capital",
+          "heading": "Buddhist centres and a capital on the move",
           "paragraphs": [
             {
-              "text": "Following 16th-century Buddhist revival at Erdene Zuu (1586) and bronze-casting workshops under sculptor-hierarch Zanabazar, Ikh Khüree moved 28 times by ox-cart before anchoring permanently at Ulaanbaatar along the Kiakhta tea trail.",
+              "text": "Erdene Zuu marked the growth of Buddhist institutions from the late sixteenth century. Zanabazar’s sculpture belongs to a later tradition of patronage and craft. Ikh Khüree moved repeatedly before settling at the site of Ulaanbaatar, where trade routes passed nearby.",
               "sources": [
                 "https://doi.org/10.22353/am.202301.02",
                 "https://doi.org/10.26118/2782-4586.2025.83.17.016"
               ]
             }
-          ]
+          ],
+          "period": "Sixteenth century onward"
         }
       ],
       "sources": [
@@ -1540,7 +1570,7 @@
       "category": "cultures",
       "title": "Japan's Three Shogunates: Kamakura, Muromachi & Tokugawa Bakufu (1185–1868)",
       "description": "Seven centuries of dual imperial-and-warrior rule: from Kamakura legal codes and Hakata Bay Mongol defense through Ashikaga Kyoto, Sekigahara, and Edo's Tōkaidō *sankin-kōtai* highways.",
-      "intro": "Rather than erasing the Kyoto imperial court, three successive samurai *bakufu* ('tent governments')—Kamakura (1185–1333), Muromachi/Ashikaga (1336–1573), and Tokugawa Edo (1603–1868)—built decentralized warrior federations linking castle-towns, coastal shipping, and urban print culture.",
+      "intro": "Follow military government from Kamakura to Kyoto and Edo. Ports, roads and post towns show how the three shogunates depended on people and places beyond their headquarters, while the imperial court continued in Kyoto.",
       "scope": "Heian court origins, Kamakura waterfront & Hakata *Genkō Bōrui*, Muromachi Kyoto & Ōnin fragmentation, Sekigahara (1600), Edo *sankin-kōtai* highways, Sado–Iwami bullion, Kitamaebune, Matsumae Ezo frontier, and Meiji Yokohama.",
       "map": {
         "bounds": [
@@ -1638,14 +1668,15 @@
               "https://doi.org/10.30954/2249-6637.04.2020.13"
             ]
           }
-        ]
+        ],
+        "heading": "Military capitals, ports and roads across Japan"
       },
       "sections": [
         {
-          "heading": "Kamakura Bakufu: Samurai estate codes and the 1274–1281 Mongol crisis",
+          "heading": "Kamakura and warrior administration",
           "paragraphs": [
             {
-              "text": "Breaking Heian reliance on court nobility after the Genpei War (1180–1185), Minamoto no Yoritomo anchored warrior justice in Kamakura and later the 1232 *Goseibai Shikimoku* law code governing land stewards (*jitō*) across the realm.",
+              "text": "Minamoto no Yoritomo made Kamakura his base after the Genpei War. The 1232 law code offers a later view of how warrior officials dealt with estates, duties and disputes.",
               "sources": [
                 "https://doi.org/10.4324/9781003497936-10",
                 "https://doi.org/10.22363/2313-2337-2020-24-4-965-984",
@@ -1653,32 +1684,34 @@
               ]
             },
             {
-              "text": "Excavations at Kamakura's Yuigahama quarter and Wakaejima stone pier match Hakata Bay's 20-km *Genkō Bōrui* seawall, where mobilized Kyushu vassals helped thwart Kublai Khan's 1274 and 1281 amphibious assaults.",
+              "text": "The pier at Wakaejima and remains at Yuigahama record urban and port activity. Farther west, walls at Hakata Bay preserve evidence of defences built or strengthened in the years of the Mongol invasions.",
               "sources": [
                 "https://doi.org/10.4324/9781003497936-10",
                 "https://doi.org/10.2307/j.ctv177tk03"
               ]
             }
-          ]
+          ],
+          "period": "1185–1333"
         },
         {
-          "heading": "Ashikaga Kyoto, Ming tally trade and the Warring States",
+          "heading": "Kyoto, overseas trade and regional conflict",
           "paragraphs": [
             {
-              "text": "Returning military headquarters to Kyoto's Muromachi district in 1336, Ashikaga shoguns fused warrior politics with imperial culture—sponsoring Kinkaku-ji, Noh drama, and regulated *kangōsen* bullion ships to Ming China before the 1467 Ōnin War fractured regional power.",
+              "text": "The Ashikaga shogunate established its headquarters in Kyoto. Patronage at places such as Kinkaku-ji and ties to theatre kept warriors connected to court culture. Licensed trade reached Ming China. The Ōnin War that began in 1467 weakened central authority.",
               "sources": [
                 "https://doi.org/10.4324/9781003497936-14",
                 "https://doi.org/10.1080/10371390902780498",
                 "https://doi.org/10.26577/jos.2021.v97.i2.09"
               ]
             }
-          ]
+          ],
+          "period": "1336–1573"
         },
         {
-          "heading": "Tokugawa Pax (1603–1868): Sekigahara, Sankin-kōtai and Five Highways",
+          "heading": "Edo and the domain roads",
           "paragraphs": [
             {
-              "text": "After Oda Nobunaga and Toyotomi Hideyoshi unified provinces with matchlocks and cadastral surveys, Tokugawa Ieyasu's 1600 Sekigahara victory inaugurated 265 years of Edo stability balanced across ~260 *daimyō* domains.",
+              "text": "After earlier campaigns to unify the country, Tokugawa Ieyasu’s victory at Sekigahara shaped the new order. The shogunate governed alongside domains whose rulers retained extensive responsibilities in their own territories.",
               "sources": [
                 "https://doi.org/10.53477/2668-6511-22-31",
                 "https://doi.org/10.20473/jjs.v8i1.51568",
@@ -1687,27 +1720,29 @@
               ]
             },
             {
-              "text": "Mandatory alternate attendance (*sankin-kōtai*) marched lavish domain processions from Satsuma and Matsumae along the Tōkaidō and Nakasendō highways to Edo—creating dense post-towns, national market credit, and literacy.",
+              "text": "Alternate attendance required lords to spend time in Edo. Retinues used routes such as the Tōkaidō and Nakasendō. Along these roads, inns, ferries and markets served travellers and moved goods.",
               "sources": [
                 "https://doi.org/10.1017/s0080440122000056",
                 "https://doi.org/10.1080/1755182x.2023.2283430",
                 "https://doi.org/10.1177/00961442221078915"
               ]
             }
-          ]
+          ],
+          "period": "1603–1868"
         },
         {
-          "heading": "Silver islands, Kitamaebune shipping and the 1868 Meiji transition",
+          "heading": "Trade and a changing political order",
           "paragraphs": [
             {
-              "text": "Fed by Iwami and Sado precious-metal mines, Osaka rice futures, and *Kitamaebune* cargo circuits reaching Ainu settlements in Ezo, Japan's early modern castle-town infrastructure industrialized rapidly once treaties opened Yokohama and Nagasaki after 1854.",
+              "text": "Silver and gold mines, Osaka markets and coastal shipping linked many regions, including ports trading with Ainu communities. Mid-nineteenth-century treaties changed access to ports such as Yokohama and Nagasaki. The Meiji Restoration in 1868 changed the institutions that governed this economy.",
               "sources": [
                 "https://doi.org/10.1177/00961442221078915",
                 "https://doi.org/10.5209/mira.80013",
                 "https://doi.org/10.1017/s0080440118000063"
               ]
             }
-          ]
+          ],
+          "period": "Ports, mines and the Meiji transition"
         }
       ],
       "sources": [
@@ -1796,7 +1831,7 @@
       "category": "places",
       "title": "Japanese Castles & Ryukyuan Gusuku: Timber Tenshu Keeps, Stone Ramparts & Castle Towns",
       "description": "Engineering monumental *ishigaki* stone slopes and multi-tiered wooden *tenshu* across Azuchi, Osaka, Himeji, Matsumoto, Inuyama, Hikone, Matsue, Kumamoto, Nijō, and Okinawa's limestone *gusuku*.",
-      "intro": "Japan's surviving pre-1868 wooden keeps and parabolic dressed-stone walls represent a uniquely indigenous synthesis of Sengoku artillery fortification, seismic joinery, bureaucratic display, and radial merchant city planning.",
+      "intro": "Compare a hillside fort, a wooden keep and an Okinawan gusuku. Each was built for a different landscape and political setting. The map also distinguishes castles that retain older buildings from sites that were rebuilt or repurposed.",
       "scope": "Oda Nobunaga's Azuchi revolution, Osaka siegeworks, surviving Edo keeps (Himeji, Matsumoto, Inuyama, Hikone, Matsue, Bitchū Matsuyama, Marugame), Kumamoto walls, Nijō Shogunal Palace, and Ryukyuan *gusuku*.",
       "map": {
         "bounds": [
@@ -1893,27 +1928,29 @@
               "https://doi.org/10.1007/s11457-026-09515-4"
             ]
           }
-        ]
+        ],
+        "heading": "Castle hills, towns and Ryūkyūan gusuku"
       },
       "sections": [
         {
-          "heading": "From ridge yamajiro forts to Azuchi's 1576 stone–timber revolution",
+          "heading": "From ridge forts to Azuchi",
           "paragraphs": [
             {
-              "text": "Early medieval *yamajiro* relied on earthen terraces and timber palisades until Portuguese matchlocks arrived in 1543, spurring Oda Nobunaga's 1576 Azuchi Castle to pioneer towering dry-laid granite *ishigaki* ramparts topped by a seven-story gilded *tenshu*.",
+              "text": "Earlier hill forts used ridges, earthworks and timber defences. Azuchi Castle, begun in 1576, combined large stone ramparts with a tall timber keep. It exemplifies changing architecture and the public display of a powerful lord.",
               "sources": [
                 "https://doi.org/10.3130/aija.81.2021",
                 "https://doi.org/10.4324/9781351105248-5",
                 "https://doi.org/10.1017/s1479591426100667"
               ]
             }
-          ]
+          ],
+          "period": "Medieval to late sixteenth century"
         },
         {
-          "heading": "Seismic stone geometry, tenshudai engineering and Edo's twelve original keeps",
+          "heading": "Stone foundations, timber keeps and castle towns",
           "paragraphs": [
             {
-              "text": "Geotechnical studies show curved *ishigaki* stone skirts relieve lateral soil pressure and dissipate earthquake energy beneath timber keeps—preserving twelve pre-1868 original wooden towers including Himeji, Matsumoto, Inuyama, Hikone, Matsue, and Bitchū Matsuyama.",
+              "text": "The curved stone walls supported platforms below timber keeps. Researchers study how their geometry, foundations and drainage respond to pressure and earthquakes. Himeji, Matsumoto and Hikone are among the castles with surviving early keeps.",
               "sources": [
                 "https://doi.org/10.1680/jenhh.23.00005",
                 "https://doi.org/10.1017/9781108680578",
@@ -1921,38 +1958,41 @@
               ]
             },
             {
-              "text": "Massive multi-ring moats at Osaka (whose 1614–1615 siege trenches underlie Tokugawa stone curtains), Nagoya, and Kumamoto also housed residential *jōkamachi* castle towns organized strictly by artisan, merchant, and samurai status wards.",
+              "text": "At Osaka, Nagoya and Kumamoto, rings of moats and ramparts enclosed large areas. The towns around them had districts shaped by work and social status. Surviving walls and buildings often come from more than one rebuilding phase.",
               "sources": [
                 "https://doi.org/10.51347/jum.v1i1.3862",
                 "https://doi.org/10.1080/09555803.2019.1646786"
               ]
             }
-          ]
+          ],
+          "period": "Late sixteenth century to Edo"
         },
         {
-          "heading": "Okinawa's limestone Gusuku and maritime sovereignty",
+          "heading": "Ryūkyū’s limestone gusuku",
           "paragraphs": [
             {
-              "text": "Independent of mainland samurai timber design, 14th–15th century Okinawan lords carved undulating coral-limestone *gusuku* citadels—Shuri, Nakijin, Zakimi, and Katsuren—stocked with Longquan celadon and tropical spices.",
+              "text": "Shuri, Nakijin, Zakimi and Katsuren use curved walls made with local limestone. Their settings and imported objects connect them to political and maritime networks in the Ryūkyū Islands. They belong to a distinct architectural history.",
               "sources": [
                 "https://doi.org/10.1017/s1557466019029292",
                 "https://doi.org/10.1007/s11457-026-09515-4"
               ]
             }
-          ]
+          ],
+          "period": "Fourteenth and fifteenth centuries"
         },
         {
-          "heading": "Meiji abolition, Imperial garrisons and modern civic heritage",
+          "heading": "Dismantling, reuse and preservation",
           "paragraphs": [
             {
-              "text": "After the 1873 Meiji Castle Abolition Law auctioned or demolished over 100 citadels and repurposed inner grounds like Edo, Osaka, and Hiroshima as Imperial army headquarters, citizen preservation campaigns saved Japan's historic surviving keeps.",
+              "text": "Meiji policies brought the sale or dismantling of many castles. Some grounds became military sites, including at Edo, Osaka and Hiroshima. Local preservation efforts helped protect a number of surviving structures.",
               "sources": [
                 "https://doi.org/10.1017/s0080440118000063",
                 "https://doi.org/10.1080/09555803.2019.1646786",
                 "https://doi.org/10.1017/9781108680578"
               ]
             }
-          ]
+          ],
+          "period": "From 1873"
         }
       ],
       "sources": [
@@ -2017,7 +2057,7 @@
       "category": "places",
       "title": "Korea: Paleolithic Valleys, Three Kingdoms Gold, Metal Type & Joseon Mountain Citadels",
       "description": "From Seokjang-ni and Jeongok-ri Pleistocene terraces, Bangudae whaling cliffs, and dolmen cemeteries to Goguryeo Yalu citadels, Silla Gyeongju, 1377 *Jikji* metal type, and Joseon Hwaseong–Imjin defenses.",
-      "intro": "Positioned on a mountainous peninsula jutting between Northeast Asia's steppe frontier and the Japanese archipelago, Korean societies paired granite mountain-ridge engineering and unmatched East Asian movable metal-type printing with agile coastal navigation.",
+      "intro": "Begin with stone tools from river terraces. The map then links early coastal communities, the fortresses of the Three Kingdoms, and later sites where people printed books, built ships and planned cities.",
       "scope": "Seokjang-ni & Jeongok-ri, Bibong-ri dugout & Bangudae cliffs, Gochang dolmens, Pyongyang Anhak & Goguryeo forts, Gongju–Iksan Baekje, Gyeongju Bulguksa–Seokguram, Byokrando–Kaesong, Cheongju *Jikji*, and Hansando–Namhansanseong–Hwaseong.",
       "map": {
         "bounds": [
@@ -2102,14 +2142,15 @@
               "https://doi.org/10.53477/2668-6511-22-31"
             ]
           }
-        ]
+        ],
+        "heading": "River sites, fortresses, ports and printing centres"
       },
       "sections": [
         {
-          "heading": "Pleistocene river terraces and the world's early maritime whalers",
+          "heading": "River terraces and coastal evidence",
           "paragraphs": [
             {
-              "text": "Multi-horizon quartz assemblages at Jeongok-ri and Seokjang-ni along the Hantan and Geum rivers establish deep Pleistocene settlement across Korea's western lowlands prior to Yellow Sea post-glacial flooding.",
+              "text": "At Jeongok-ri and Seokjang-ni, separate layers preserve quartz tools along the Hantan and Geum rivers. The finds record activity at different times during the Pleistocene, before the shoreline took its modern form.",
               "sources": [
                 "https://doi.org/10.1002/jqs.3530",
                 "https://doi.org/10.52954/kps.2025.1.51.27",
@@ -2117,20 +2158,21 @@
               ]
             },
             {
-              "text": "By 6000 BCE at Bibong-ri, wetland dwellers paddled carved pine dugouts while coastal communities at Bangudae chipped >300 scenes of whales, net-fishing craft, and harpoons—later raising the planet's densest concentration of Bronze Age megalithic dolmens.",
+              "text": "Bibong-ri preserves an early wooden dugout. At Bangudae, carvings of whales, boats and other subjects give another kind of evidence for life near the water. Dolmens belong to later burial traditions and have their own dates.",
               "sources": [
                 "https://doi.org/10.1353/asi.2015.0001",
                 "https://doi.org/10.18778/0208-6034.34.12",
                 "https://doi.org/10.5564/pmas.v60i4.1507"
               ]
             }
-          ]
+          ],
+          "period": "Early settlements"
         },
         {
-          "heading": "Goguryeo mountain forts, Baekje granite craft and Silla gold",
+          "heading": "Fortresses and objects from royal centres",
           "paragraphs": [
             {
-              "text": "Rather than enclosing sprawling flat plains, Goguryeo (Ji'an and Pyongyang Taesong) and Baekje (Gongsanseong, Buyeo, Iksan) crowned rugged ridges with dry-stone and rammed-earth fortresses while shipping silk, gilt bronze, and Buddhism overseas to Japan.",
+              "text": "Fortifications at Ji’an and Pyongyang preserve parts of Goguryeo’s political landscape. Baekje sites such as Gongsanseong and Buyeo show other ways to build and govern. Finds and written accounts trace the movement of Buddhist practices and objects across the sea to Japan.",
               "sources": [
                 "https://doi.org/10.1080/00438243.2024.2304321",
                 "https://doi.org/10.1111/arcm.12293",
@@ -2140,38 +2182,41 @@
               ]
             },
             {
-              "text": "Bio-anthropological and ancient genomic analyses of 6th-century Silla Gyeongju tombs reveal elite kinship cohesion alongside vibrant Eurasian Silk Road imports reflected in Roman glass, gold filigree crowns, and Seokguram's stone dome.",
+              "text": "Goldwork and imported glass from Gyeongju reveal different connections of Silla’s elites. Human remains help researchers ask who was buried together, while particular imported objects trace exchange. Seokguram belongs to a later Buddhist building programme.",
               "sources": [
                 "https://doi.org/10.22372/ijkh.2021.26.1.35",
                 "https://doi.org/10.1126/sciadv.ady8614",
                 "https://doi.org/10.23158/jkaa.2022.v16_01"
               ]
             }
-          ]
+          ],
+          "period": "Three Kingdoms"
         },
         {
-          "heading": "Goryeo Byokrando celadon ports and 1377 Jikji movable metal type",
+          "heading": "Celadon, woodblocks and movable type",
           "paragraphs": [
             {
-              "text": "Under Goryeo (918–1392), Byokrando harbor near Kaesong welcomed Song Chinese and Middle Eastern ships while state artisans perfected jade-green celadon, the 81,258 woodblocks of *Tripitaka Koreana*, and movable bronze-alloy type attested in 1234 and surviving 1377 *Jikji*.",
+              "text": "The port of Byokrando served the Goryeo capital at Kaesong and received overseas traders. Kilns produced celadon. The Tripitaka Koreana preserves printing woodblocks, while the surviving 1377 Jikji gives an example of a book printed with movable metal type.",
               "sources": [
                 "https://doi.org/10.22372/ijkh.2019.24.1.71",
                 "https://doi.org/10.5564/pmas.v60i4.1507"
               ]
             }
-          ]
+          ],
+          "period": "Goryeo"
         },
         {
-          "heading": "Joseon Hangeul, Imjin naval defense and Hwaseong",
+          "heading": "Writing, scholarship and later fortifications",
           "paragraphs": [
             {
-              "text": "From King Sejong's phonetic Hangeul script and Andong clan academies to Admiral Yi Sun-sin's coastal Imjin War victories (1592–1598), Namhansanseong's 12-km mountain bastion, and Suwon Hwaseong's 1794 *Silhak* brick-and-stone ramparts, late Joseon fused Confucian scholarship with military engineering.",
+              "text": "The Hangeul writing system belongs to King Sejong’s period. Academies at Andong show other forms of scholarship. Naval records from the Imjin War and later fortifications at Namhansanseong and Hwaseong document responses to different political and military needs.",
               "sources": [
                 "https://doi.org/10.22372/ijkh.2019.24.1.71",
                 "https://doi.org/10.53477/2668-6511-22-31"
               ]
             }
-          ]
+          ],
+          "period": "Joseon"
         }
       ],
       "sources": [
@@ -2256,7 +2301,7 @@
       "category": "places",
       "title": "Himalaya & Tea Horse Road (Chama Gudao): Denisovans, Mountain Passes & Bhutan Dzongs",
       "description": "How brick tea, pashmina wool, Tibetan salt, Newar silver, and Himalayan genomics crossed 5,000-meter passes from Pu'er and Chengdu to Lhasa, Kathmandu, Thimphu, Ladakh, and Hunza.",
-      "intro": "Far from an impenetrable barrier, the Himalaya and Hengduan gorges were traversed since Denisovans lived at Baishiya Karst Cave (>160 ka) and Nwya Devu blade-makers (40–30 ka), evolving into the dense Yunnan–Sichuan–Tibet Tea Horse Road and Trans-Himalayan salt networks.",
+      "intro": "Begin with early evidence from the Tibetan Plateau, then follow several routes for tea, horses, salt and wool. The map separates the plateau’s archaeological sites from the much later caravan towns, passes and forts.",
       "scope": "Baishiya Karst, Nwya Devu, Pu'er–Lijiang–Shaxi–Dukezong Tea Road, Kangding–Chamdo–Lhasa, Upper Mustang sky caves, Rasuwa–Kodari passes, Gorkha, Bhutan Punakha–Trongsa *dzongs*, Sikkim Jelep La, and Leh–Baltit Karakoram corridors.",
       "map": {
         "bounds": [
@@ -2354,14 +2399,15 @@
               "https://doi.org/10.1016/j.isci.2025.114349"
             ]
           }
-        ]
+        ],
+        "heading": "Plateau sites, mountain passes and caravan towns"
       },
       "sections": [
         {
-          "heading": "Pleistocene high-altitude Denisovans and 40 ka plateau settlers",
+          "heading": "Early traces on the Tibetan Plateau",
           "paragraphs": [
             {
-              "text": "Excavations at Baishiya Karst Cave (Xiahe, Gansu) recovered a ~160 ka Denisovan mandible, 48–32 ka Denisovan sedimentary DNA, and plateau-mammal subsistence, proving archaic humans mastered cold hypoxic plateaus long before Homo sapiens forged prismatic blades at 4,600-meter Nwya Devu.",
+              "text": "A jaw from Baishiya Karst Cave and ancient DNA in its sediment help place Denisovans on the plateau at different dates. Stone tools at Nwya Devu offer separate evidence of activity at high elevation. A tool assemblage alone cannot identify its makers.",
               "sources": [
                 "https://doi.org/10.1038/s41586-019-1139-x",
                 "https://doi.org/10.1038/s41586-024-07612-9",
@@ -2370,20 +2416,21 @@
               ]
             },
             {
-              "text": "Ancient genomes from Nepal's Upper Mustang sky caves and Ladakh confirm remarkable long-term high-altitude genetic stability coupled with trans-Himalayan cultural gene flow.",
+              "text": "Ancient DNA from burials in Upper Mustang and Ladakh sheds light on ancestry in the sampled communities. The results support both continuity and connections across the region, within the dates and locations sampled.",
               "sources": [
                 "https://doi.org/10.1126/sciadv.adu9625",
                 "https://doi.org/10.1038/s41467-022-28827-2",
                 "https://doi.org/10.64898/2026.01.26.701789"
               ]
             }
-          ]
+          ],
+          "period": "Pleistocene and later samples"
         },
         {
-          "heading": "Chama Gudao: The Tea Horse Road from Yunnan & Sichuan to Lhasa",
+          "heading": "Routes from Yunnan and Sichuan",
           "paragraphs": [
             {
-              "text": "To offset vitamin-poor barley-and-butter highland diets and provision Tang–Song–Ming cavalry with steppe horses, human porters and mule trains hauled compressed Pu'er and Ya'an brick tea through steep Shaxi, Lijiang, Dukezong, and Kangding gorges to Lhasa.",
+              "text": "Porters and pack animals carried compressed tea north. Shaxi, Lijiang, Dukezong and Kangding mark different branches and stops. Trade in horses, tea and other goods shifted as markets and governments changed.",
               "sources": [
                 "https://doi.org/10.4324/9781003050056",
                 "https://doi.org/10.11648/j.ijecs.20230803.15",
@@ -2391,13 +2438,14 @@
                 "https://doi.org/10.3389/feart.2022.1079055"
               ]
             }
-          ]
+          ],
+          "period": "Tea and horses"
         },
         {
-          "heading": "Nepal passes, Bhutan dzongs and India–Tibet corridors",
+          "heading": "Salt, wool and routes through Nepal and Bhutan",
           "paragraphs": [
             {
-              "text": "Cutting north–south across the Main Himalayan Crest along the Kali Gandaki, Rasuwa–Kyirong, Jelep La, and Bhutan's Mangde Chhu trails controlled by Trongsa and Punakha dzongs, merchants swapped Tibetan rock salt and wool for Newar coins, Assam endi silk, and rice.",
+              "text": "The Kali Gandaki and Rasuwa–Kyirong routes crossed the mountains through Nepal. Jelep La and Bhutan’s valleys linked other districts. Forts such as Trongsa and Punakha stood within networks carrying salt, wool, grain and textiles.",
               "sources": [
                 "https://doi.org/10.3126/hj.v14i1.52959",
                 "https://doi.org/10.3126/hisan.v8i1.53076",
@@ -2405,20 +2453,22 @@
                 "https://doi.org/10.1177/09596836221131698"
               ]
             }
-          ]
+          ],
+          "period": "Across the Himalayan crest"
         },
         {
-          "heading": "Karakoram–Ladakh caravans connecting South to Inner Asia",
+          "heading": "Ladakh and the Inner Asian markets",
           "paragraphs": [
             {
-              "text": "Further west across 5,500-meter Ladakh and Hunza saddles guarded by Leh Palace and Baltit's cribbed-juniper forts, yak caravans linked Kashmiri saffron and shawl looms directly with Khotan jade and Yarkand markets.",
+              "text": "Leh and Baltit mark separate western routes through high passes. Kashmir, Ladakh and markets such as Yarkand handled goods including wool, saffron and jade. Recorded connections describe a network rather than a single caravan’s complete journey.",
               "sources": [
                 "https://doi.org/10.64898/2026.01.26.701789",
                 "https://doi.org/10.1016/j.isci.2025.114349",
                 "https://doi.org/10.3389/feart.2022.1079055"
               ]
             }
-          ]
+          ],
+          "period": "Western connections"
         }
       ],
       "sources": [
@@ -2507,7 +2557,7 @@
       "category": "places",
       "title": "Central Asia: Kazakhstan to Afghanistan Across BMAC Oases, Bactria & Silk Caravan Passes",
       "description": "Country-by-country across Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan, Tajikistan, and Afghanistan: Botai, Gonur Depe, Sarazm, Shortugai, Ai-Khanoum, Samarkand, Bukhara, Khiva, Tash Rabat, and Herat.",
-      "intro": "Rather than a passive transit corridor between China and the Mediterranean, Central Asia was an engine of horse domestication, tin-bronze mining, irrigated Oxus urbanism, Kushan Buddhist synthesis, and Islamic-Timurid astronomy.",
+      "intro": "Follow the map from early farms and Bronze Age oases to caravan towns and courts. Crop remains, burial goods and architecture show different connections across the steppe, mountains and irrigated valleys.",
       "scope": "Botai–Shilikty–Saraishyk (KZ), Jeitun–Gonur–Nisa (TM), Sarazm–Soii Havzak–Yamchun (TJ), Tash Rabat–Saimaluu-Tash (KG), Djarkutan–Toprak-Kala–Samarkand–Khiva (UZ), and Shortugai–Ai-Khanoum–Bamiyan–Herat (AF).",
       "map": {
         "bounds": [
@@ -2593,14 +2643,15 @@
               "https://doi.org/10.3389/feart.2023.1224873"
             ]
           }
-        ]
+        ],
+        "heading": "Oases, mountain passes and steppe settlements"
       },
       "sections": [
         {
-          "heading": "From Jeitun mudbrick villages and Sarazm tin to the Oxus BMAC",
+          "heading": "Farms, metal and crops across the mountains",
           "paragraphs": [
             {
-              "text": "Neolithic farmers at Jeitun (~6200 BCE) cultivated einkorn wheat along the Kopet Dag piedmont, paving the way for third-millennium metallurgy at Sarazm (tin-lapis trade) and monumental fortified BMAC cities at Gonur Depe (Turkmenistan), Djarkutan (Uzbekistan), and Indus lapis outposts at Shortugai (Afghanistan).",
+              "text": "At Jeitun, early farming took place along the Kopet Dag foothills. Sarazm preserves evidence of metalworking and exchange. Gonur Depe and Djarkutan help trace Bronze Age oasis settlements, while Shortugai records contacts with the Indus world.",
               "sources": [
                 "https://doi.org/10.1179/1749631413y.0000000008",
                 "https://doi.org/10.15184/aqy.2020.118",
@@ -2609,53 +2660,57 @@
               ]
             },
             {
-              "text": "Archaeobotanical sampling from Pamir high camps, Fergana foothills, and Zerafshan oases shows highland pastoralists simultaneously traded millet westward and wheat eastward as early as the Bronze Age.",
+              "text": "Seeds from highland and foothill sites show that crops moved between regions during the Bronze Age. Millet reached places farther west and wheat reached places farther east. Individual journeys are harder to reconstruct.",
               "sources": [
                 "https://doi.org/10.1016/j.isci.2025.114349",
                 "https://doi.org/10.1007/s00334-025-01058-3",
                 "https://doi.org/10.1080/00934690.2024.2330201"
               ]
             }
-          ]
+          ],
+          "period": "Neolithic and Bronze Age"
         },
         {
-          "heading": "Steppe confederations, Greco-Bactria and Kushan crossroads",
+          "heading": "Burial mounds, fortified towns and Bactria",
           "paragraphs": [
             {
-              "text": "In Kazakhstan and Kyrgyzstan, Saka royal barrows at Shilikty and Issyk met Khwarazmian desert citadels (Toprak-Kala), while northern Afghanistan's Ai-Khanoum blended Greek gymnasia and Delphic maxims with Bactrian irrigation prior to Kushan rule at Surkh Kotal, Termez, and Bamiyan.",
+              "text": "Saka burials at Shilikty and Issyk preserve evidence of elite life. Toprak-Kala represents a different tradition of fortified settlements. At Ai-Khanoum, inscriptions and buildings show Greek and Bactrian connections. Termez, Surkh Kotal and Bamiyan carry the story into other periods.",
               "sources": [
                 "https://doi.org/10.70728/tech.v2.i10.013",
                 "https://doi.org/10.1080/02634937.2020.1769024",
                 "https://doi.org/10.33722/afes.1095356"
               ]
             }
-          ]
+          ],
+          "period": "Iron Age and early empires"
         },
         {
-          "heading": "Sogdian caravans, Karakhanid brick craft and multi-crop oases",
+          "heading": "Work and exchange in the caravan towns",
           "paragraphs": [
             {
-              "text": "Excavations at Bukhara, Panjakent, Balasagun, and Uzgen demonstrate how Sogdian and Karakhanid oasis guilds unified cotton-rice hydrology, steel smithing (Talgar), and polyglot caravan houses extending across Chach and the Tian Shan passes.",
+              "text": "Panjakent and Bukhara preserve different kinds of oasis settlement. Balasagun and Uzgen are examples of later brick construction. Metalworking at Talgar adds evidence for production as well as trade. The towns depended on local farming and workshops alongside caravan travel.",
               "sources": [
                 "https://doi.org/10.1007/s12520-023-01827-z",
                 "https://doi.org/10.1080/05786967.2020.1769495",
                 "https://doi.org/10.55956/nrbn8116"
               ]
             }
-          ]
+          ],
+          "period": "Medieval towns"
         },
         {
-          "heading": "Timurid renaissance, stone caravanserais and Oasis Khanates",
+          "heading": "Courts, caravanserais and later trade",
           "paragraphs": [
             {
-              "text": "From Shahrisabz, Samarkand's Ulugh Beg Madrasa, and Herat's Timurid scriptorium to Khiva's walled Itchan Kala and Naryn's 3,200-meter Tash Rabat stone caravanserai, early modern Central Asian khanates brokered Russian, Chinese brick-tea, and Indian goods into 1900.",
+              "text": "Shahrisabz, Samarkand and Herat preserve distinct Timurid centres of building and learning. Tash Rabat marks a high mountain stop, and the walls of Khiva enclose a later oasis town. Trade with Russia, China and South Asia continued through changing political arrangements.",
               "sources": [
                 "https://doi.org/10.33722/afes.1095356",
                 "https://doi.org/10.17762/pae.v58i1.1710",
                 "https://doi.org/10.1080/05786967.2020.1769495"
               ]
             }
-          ]
+          ],
+          "period": "Timurid and later centuries"
         }
       ],
       "sources": [
@@ -2744,7 +2799,7 @@
       "category": "places",
       "title": "Southeast Asia & the Spice Islands: Early Hominins, Jade Voyagers, Maritime Entrepôts & Maluku",
       "description": "From Java–Flores–Luzon hominins and Tam Pà Ling/Lenggong caves through Ban Chiang bronze, Funan–Óc Eo, Champa, Srivijaya, Majapahit, Brunei Kota Batu, Manila, and the Maluku clove-nutmeg networks.",
-      "intro": "Linking the Bay of Bengal and South China Sea through island straits and monsoon corridors, Southeast Asia hosted three distinct Pleistocene hominin lineages, indigenous bronze-drum networks, and maritime sultanates supplying global cloves, nutmeg, camphor, and pepper.",
+      "intro": "Start with early finds in caves and islands, then compare metal, jade and trading ports around the South China Sea. The last stops look at how merchants moved cloves, nutmeg and mace out of Maluku.",
       "scope": "Laang Spean, Lenggong, Bubog–Callao, Ille–Batanes, Viengxay–Vilabouly, Hội An–Giong Ca Vo, Chaiya Kra Isthmus, Santubong, Temasek Singapore, Kota Batu Brunei, Makassar, and Maluku Banda–Ternate–Tidore.",
       "map": {
         "bounds": [
@@ -2828,14 +2883,15 @@
               "https://doi.org/10.54423/jsk.v4i2.152"
             ]
           }
-        ]
+        ],
+        "heading": "Caves, coastal exchanges and the spice islands"
       },
       "sections": [
         {
-          "heading": "Deep island hominins and Hoabinhian rainforest–maritime foragers",
+          "heading": "Different dates and discoveries across the islands",
           "paragraphs": [
             {
-              "text": "Pleistocene crossings deposited *Homo erectus* in Java, *Homo floresiensis*, and *Homo luzonensis* in northern Luzon (~67–50 ka), while early *Homo sapiens* adapted across Laang Spean, Tam Pà Ling, Lenggong's Toba-ash beds, Ilin Island's Bubog Strait (~33 ka), and Palawan's Ille Cave.",
+              "text": "Fossils from Java, Flores and Luzon document several early hominins in Southeast Asia. Other cave and coastal sites preserve separate evidence of early humans, including tools and food remains. The finds belong to different periods and leave many routes across water unresolved.",
               "sources": [
                 "https://doi.org/10.1038/s41586-019-1067-9",
                 "https://doi.org/10.1080/00438243.2023.2172072",
@@ -2843,13 +2899,14 @@
                 "https://doi.org/10.1016/j.ara.2020.100236"
               ]
             }
-          ]
+          ],
+          "period": "Pleistocene"
         },
         {
-          "heading": "South China Sea bronze-drum and Fengtien jade spheres",
+          "heading": "Bronze and jade around the South China Sea",
           "paragraphs": [
             {
-              "text": "Waterlogged timber copper shafts at Vilabouly (Laos) and Khao Wong Prachan (Thailand) fed Đông Sơn bronze-drum foundries while Austronesian outriggers moved green Taiwan nephrite *lingling-o* rings between Batanes, Palawan, An Sơn, and Sa Huỳnh ports.",
+              "text": "Old mines and workshops help trace metal production in mainland Southeast Asia. Bronze drums circulated widely, though a mine cannot always be linked to a particular drum. Jade sourced to Taiwan appears in ornaments at sites around the region, providing evidence that material, objects or both moved between islands and coasts.",
               "sources": [
                 "https://doi.org/10.1007/s12520-021-01489-9",
                 "https://doi.org/10.1016/j.jas.2022.105612",
@@ -2857,13 +2914,14 @@
                 "https://doi.org/10.22459/ta45.03.2017.18"
               ]
             }
-          ]
+          ],
+          "period": "Prehistoric craft and exchange"
         },
         {
-          "heading": "Indian Ocean portages, Srivijaya, Funan and Majapahit",
+          "heading": "Portages, canals and strait trade",
           "paragraphs": [
             {
-              "text": "Overland Kra Isthmus trails (Chaiya–Takuapa), Mekong canal cities (Óc Eo–Angkor Borei), West Java's Buni–Batujaya sites, and Straits maritime polities (Srivijaya, Temasek, Melaka, Brunei Kota Batu) fused Sanskrit–Arabic–Malay statecraft with transoceanic monsoon shipping.",
+              "text": "Places such as Chaiya, Óc Eo and Batujaya show different ways to connect rivers, coasts and overland routes. Later ports in the straits, including Melaka and Kota Batu, drew on routes with their own earlier histories. Inscriptions and imported objects document only parts of the traffic.",
               "sources": [
                 "https://doi.org/10.54631/vs.2023.71-321707",
                 "https://doi.org/10.1484/j.jua.5.123677",
@@ -2872,13 +2930,14 @@
                 "https://doi.org/10.54423/jsk.v4i2.152"
               ]
             }
-          ]
+          ],
+          "period": "Early historic ports"
         },
         {
-          "heading": "The Maluku Spice Epicenter: Banda, Ternate, Tidore and Makassar",
+          "heading": "How spices reached distant buyers",
           "paragraphs": [
             {
-              "text": "Until early modern transplantation, endemic nutmeg/mace on the Banda islets and cloves on Ternate–Tidore traveled west via Makassarese, Javanese, and Malay fleets to Hội An, Martaban, and Mantai—driving world maritime competition from Zheng He to the VOC.",
+              "text": "Banda supplied nutmeg and mace, while Ternate and Tidore were noted for cloves. Merchants carried spices through other ports, including Makassar, before they reached more distant markets. Later competition involved local rulers and foreign fleets, with production and shipment still rooted in particular islands.",
               "sources": [
                 "https://doi.org/10.24832/kapata.v13i1.388",
                 "https://doi.org/10.22459/ta50.2019.13",
@@ -2886,7 +2945,8 @@
                 "https://doi.org/10.15184/aqy.2018.168"
               ]
             }
-          ]
+          ],
+          "period": "Maluku and later trade"
         }
       ],
       "sources": [

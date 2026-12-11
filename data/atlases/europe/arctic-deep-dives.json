@@ -9,8 +9,8 @@
       ],
       "category": "places",
       "title": "Greenland / Kalaallit Nunaat — homelands, farms and colonial harbours",
-      "description": "From early Arctic camps to Inuit communities, Norse settlements and nineteenth-century connections.",
-      "intro": "Greenland has several intersecting human histories. Norse farms are one part of an Arctic landscape occupied by earlier peoples and by Inuit whose histories continue. Follow camps, fjords, exchange, changing settlement and colonial institutions without turning the island into a single European possession on every date.",
+      "description": "Trace early Arctic camps, Inuit travel and community life, Norse farming, and the growth of colonial trade and industry.",
+      "intro": "Start with the map of camps, fjords and harbours. The early Arctic sites predate the Norse farms by millennia. Inuit community life continued after those farms fell out of use and through the colonial period.",
       "scope": "Earliest supported regional evidence through 1900. Modern discovery, conservation and reference-map information retain their actual dates. This is selected evidence, not a complete census of every community or event.",
       "map": {
         "bounds": [
@@ -331,14 +331,15 @@
               "https://da.nka.gl/museet/bygningsfredning/fredede-bygninger/find-dit-hus/sermersooq-kommune/"
             ]
           }
-        ]
+        ],
+        "heading": "Camps, fjords and harbours"
       },
       "sections": [
         {
-          "heading": "Start with the Arctic evidence",
+          "heading": "Early camps at Qeqertasussuk and Nipisat",
           "paragraphs": [
             {
-              "text": "The early camp sites in this guide precede the Norse by millennia. Qeqertasussuk preserves unusually rich organic material, while Nipisat records repeated visits within a dated sequence. Such finds tell us about technologies and resource use without supplying a continuous population count.",
+              "text": "At Qeqertasussuk, preserved organic material gives a rare view of early Arctic technology and food. Nipisat records repeated use over several dated phases. The dates describe excavated deposits, with gaps between some phases.",
               "sources": [
                 "https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/saqqaq/"
               ]
@@ -346,10 +347,10 @@
           ]
         },
         {
-          "heading": "Cultures are archaeological categories",
+          "heading": "Dorset and Independence II across the Arctic",
           "paragraphs": [
             {
-              "text": "Early Dorset and Independence II describe patterns in material evidence. The Disko Bay midden chronology covers approximately 600 BCE to 200 CE. Earlier Independence II evidence near 800–600 BCE belongs to northern contexts, while Dove Bugt has some younger dates. A later Dorset record in the High Arctic belongs to another period. Archaeological categories and dated finds do not give an annual population history.",
+              "text": "Early Dorset and Independence II are archaeological names for patterns in artifacts and sites. Disko Bay middens date to about 600 BCE–200 CE. Independence II evidence from northern sites can be older, while some Dove Bugt dates are younger. Later Dorset evidence in the High Arctic belongs to a separate period.",
               "sources": [
                 "https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/early-dorset/",
                 "https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/independence-ii/",
@@ -359,10 +360,10 @@
           ]
         },
         {
-          "heading": "Thule ancestors and living Greenlanders",
+          "heading": "Thule ancestors and Inuit continuity",
           "paragraphs": [
             {
-              "text": "The Greenland National Museum places the arrival of Thule ancestors around 1200. This was a broad Arctic movement associated with hunting, technology and travel. Inuit community life continued into the colonial period and beyond 1900. Regional histories include changes in where people lived and how they moved. This continuity is independent of the ending of Norse farming settlements in southwest Greenland.",
+              "text": "The Greenland National Museum places the arrival of Thule ancestors around 1200 CE. Their travel and hunting were part of a wider Arctic history. Inuit communities continued across the colonial period and beyond the map’s 1900 endpoint.",
               "sources": [
                 "https://en.nka.gl/museum/exhibitions/new-people-the-thule-culture/",
                 "https://nka.gl/fileadmin/user_upload/Museet._AArsrapport_2009_komp.pdf"
@@ -371,10 +372,10 @@
           ]
         },
         {
-          "heading": "Eastern and Western are names within southwest Greenland",
+          "heading": "The two Norse districts in the southwest",
           "paragraphs": [
             {
-              "text": "Both Norse settlement districts lie in the southwest. The Western Settlement was in the Nuuk fjords; the Eastern Settlement lay farther south around present-day Kujataa. Their names do not describe settlements on the island’s opposite coasts.",
+              "text": "Both Norse districts were in southwest Greenland. The Western Settlement occupied fjords near Nuuk. The Eastern Settlement lay farther south, around present-day Kujataa.",
               "sources": [
                 "https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/norse/"
               ]
@@ -382,10 +383,10 @@
           ]
         },
         {
-          "heading": "Farms, church and maritime work",
+          "heading": "Farms, churches and exchange",
           "paragraphs": [
             {
-              "text": "Farming, herding, hunting and imported materials supported Norse households. Church sites and wealthy farms were connected to smaller holdings. Greenland’s museum presents these as communities with varied work, not simply as exploration bases.",
+              "text": "Norse households combined farming, herding and hunting with trade for imported materials. Churches and large farms were connected to smaller holdings.",
               "sources": [
                 "https://en.nka.gl/museum/exhibitions/arctic-peasants-norse-greenlanders/"
               ]
@@ -393,10 +394,10 @@
           ]
         },
         {
-          "heading": "What the retreat dates actually mean",
+          "heading": "What the records say about the last farms",
           "paragraphs": [
             {
-              "text": "Around 1350 and around 1450 are useful regional abandonment anchors for the Western and Eastern settlements. They are not known last-departure days. Hvalsey’s wedding in 1408 is a surviving written event; occupation evidence continued after that document. The movie retains the earlier places while identifying the loss of supported Norse occupation.",
+              "text": "Evidence places the end of Norse occupation in the Western Settlement around 1350 and in the Eastern Settlement around 1450. Both are regional estimates. A record of a wedding at Hvalsey in 1408 dates that event. Archaeological evidence shows occupation continued after it.",
               "sources": [
                 "https://natmus.dk/organisation/forskning-og-kulturarv/nyere-tid-og-verdens-kulturer/etnografisk-samling/arktisk-forskning/prehistory-of-greenland/norse/"
               ]
@@ -404,10 +405,10 @@
           ]
         },
         {
-          "heading": "Different kinds of explanation",
+          "heading": "Why the farms fell out of use",
           "paragraphs": [
             {
-              "text": "Changes in climate, relative sea level, grazing, maritime access and exchange are investigated with different evidence. They should not be compressed into one demonstrated cause of the settlements’ end. A regional decline also need not have happened identically at every farm.",
+              "text": "Researchers examine climate, relative sea level, grazing, access by sea and trade. These lines of evidence suggest several pressures. Their effects could differ from farm to farm.",
               "sources": [
                 "https://pmc.ncbi.nlm.nih.gov/articles/PMC10151458/"
               ]
@@ -415,10 +416,10 @@
           ]
         },
         {
-          "heading": "Clothes and households at Qilakitsoq",
+          "heading": "Clothing and households at Qilakitsoq",
           "paragraphs": [
             {
-              "text": "The preserved people at Qilakitsoq make clothing and family histories unusually tangible. Their approximate fifteenth-century date belongs to Inuit history, not the chronology of Norse abandonment. The separate cold-preservation study examines what these remains can and cannot tell us.",
+              "text": "At Qilakitsoq, preserved Inuit clothing shows how garments were made and worn around 1475. The cold-preservation study puts the surviving evidence in the context of family and community life.",
               "sources": [
                 "https://da.nka.gl/museet/udstillinger/nye-mennesker-thulekulturen/qilakitsormiut/"
               ]
@@ -426,10 +427,10 @@
           ]
         },
         {
-          "heading": "A colony enters an inhabited landscape",
+          "heading": "Colonial settlement and existing travel routes",
           "paragraphs": [
             {
-              "text": "The 1721 venture and the later Nuuk buildings mark new colonial institutions. Egede’s own account also witnessed substantial Indigenous movement near Kangeq. A colonial arrival therefore belongs beside an existing network of gathering places and travel.",
+              "text": "The 1721 venture and later Nuuk buildings mark the arrival and growth of colonial institutions. Egede’s account describes Indigenous people already gathering and travelling near Kangeq.",
               "sources": [
                 "https://trap.gl/en/historie/the-colonial-period-until-the-war-years/"
               ]
@@ -437,10 +438,10 @@
           ]
         },
         {
-          "heading": "Nineteenth-century work and continuity",
+          "heading": "Work and community life through 1900",
           "paragraphs": [
             {
-              "text": "The provision store at Nuuk, farming at Igaliku and cryolite at Ivittuut represent distinct economic histories. Tasiilaq’s 1894 trade and mission station altered conditions for existing Tunumiit communities in the east. These dates identify institutions or workplaces. The 1900 display ceiling does not describe the ending of the mine or any community.",
+              "text": "A Nuuk provision store, farming at Igaliku and cryolite mining at Ivittuut document different kinds of work. The 1894 trade and mission station at Tasiilaq altered conditions for existing Tunumiit communities in the east. The atlas ends in 1900.",
               "sources": [
                 "https://da.nka.gl/museet/bygningsfredning/fredede-bygninger/find-dit-hus/sermersooq-kommune/",
                 "https://en.nka.gl/fileadmin/user_upload/Cruise_Ship_Resources/2021/202104_1.pdf",
@@ -556,8 +557,8 @@
       ],
       "category": "places",
       "title": "Iceland — settlement, assemblies and an enduring population",
-      "description": "Follow the settlement landscape, legal institutions, church, trade and nineteenth-century Reykjavík.",
-      "intro": "Iceland’s story continues after the end of Norse farming in Greenland. Archaeological settlement evidence, medieval texts and later administrative records let us follow different kinds of change while keeping the continuity of Iceland’s population in view.",
+      "description": "Compare Reykjavík’s earliest walls, the assembly at Þingvellir, trade restrictions, the Laki eruption and the return of parliament.",
+      "intro": "Start in Reykjavík, where a layer of volcanic ash helps date an early wall. Follow the map to the assembly at Þingvellir, the trading harbours and the Laki fissures, then return to Reykjavík for nineteenth-century parliament.",
       "scope": "Earliest supported regional evidence through 1900. Modern discovery, conservation and reference-map information retain their actual dates. This is selected evidence, not a complete census of every community or event.",
       "map": {
         "bounds": [
@@ -819,14 +820,15 @@
               "https://www.althingi.is/english/about-the-parliament/the-parliament-house"
             ]
           }
-        ]
+        ],
+        "heading": "Settlement, assemblies and trade"
       },
       "sections": [
         {
-          "heading": "The first settlement evidence",
+          "heading": "Reykjavík: a wall beneath the ash",
           "paragraphs": [
             {
-              "text": "At Reykjavík the early wall fragment predates the tephra dated about 871 ± 2 CE. The ash constrains the age of evidence beneath it and the later longhouse has its own chronology. The settlement tradition and excavated remains have different dating evidence.",
+              "text": "The early Reykjavík wall is older than the ash layer dated to about 871 ± 2 CE. A later longhouse dates to about 930–1000 CE. These are separate archaeological dates, alongside the written settlement traditions.",
               "sources": [
                 "https://borgarsogusafn.is/en/adalstraeti-en",
                 "https://thjodminjasafn.is/en/syningar-og-vidburdir/thjod-verdur-til"
@@ -835,10 +837,10 @@
           ]
         },
         {
-          "heading": "The papar: a tradition, not a traced voyage",
+          "heading": "A late account of earlier Christian visitors",
           "paragraphs": [
             {
-              "text": "Ari’s account describes Christian people said to have been present before the Norse. It was written centuries after the period it describes. We can map the production of the account and explain the claim; we cannot draw a documented Irish-monks itinerary from it.",
+              "text": "In the early twelfth century Ari wrote of Christian people, the papar, who were said to have been there before Norse settlement. The account was written centuries after the events it describes. It supplies a tradition, with their routes and dates unresolved.",
               "sources": [
                 "https://www.vsnr.org/wp-content/uploads/2010/11/%C3%8Dslendingab%C3%B3k.-Kristni-saga.pdf"
               ]
@@ -846,10 +848,10 @@
           ]
         },
         {
-          "heading": "An assembly in a landscape",
+          "heading": "The assembly at Þingvellir",
           "paragraphs": [
             {
-              "text": "Þingvellir provided a setting for an assembly from 930. Legal practice, meetings and the physical landscape changed over time. This was not a modern parliament with universal suffrage.",
+              "text": "From 930 the assembly met at Þingvellir. People gathered there to make and apply laws. The historical assembly’s powers and rules for participation changed over time.",
               "sources": [
                 "https://www.althingi.is/pdf/enska.pdf"
               ]
@@ -857,10 +859,10 @@
           ]
         },
         {
-          "heading": "Religion and learning",
+          "heading": "Conversion and the bishop’s seat",
           "paragraphs": [
             {
-              "text": "The adoption of Christianity and the creation of church institutions changed authority, education and material culture. Skálholt’s long history as a bishop’s seat is a separate sequence from any one conversion date.",
+              "text": "Iceland adopted Christianity around 1000. Skálholt became an episcopal centre in 1056. The history of its buildings, schools and bishops extends over centuries.",
               "sources": [
                 "https://www.thjodminjasafn.is/en/syningar-og-vidburdir/thjod-verdur-til"
               ]
@@ -868,10 +870,10 @@
           ]
         },
         {
-          "heading": "Royal allegiance and local law",
+          "heading": "Norwegian rule and Jónsbók",
           "paragraphs": [
             {
-              "text": "The agreements of 1262–1264 brought Iceland under the Norwegian crown; Jónsbók followed in 1281. Local institutions continued under changed powers. A shared crown is a relationship between jurisdictions, not proof that their administration was identical.",
+              "text": "Agreements in 1262–1264 brought Iceland under the Norwegian crown. Jónsbók followed in 1281. Local institutions continued to operate within the new political arrangement.",
               "sources": [
                 "https://www.althingi.is/pdf/enska.pdf"
               ]
@@ -879,10 +881,10 @@
           ]
         },
         {
-          "heading": "Books and the Icelandic language",
+          "heading": "Icelandic in print",
           "paragraphs": [
             {
-              "text": "Printing arrived around 1530. The museum’s account emphasizes religious publications and the use of Icelandic. Writing and printing expanded the ways texts circulated; they did not replace every oral or manuscript practice at once.",
+              "text": "Printing reached Iceland around 1530. Religious publications in Icelandic circulated alongside manuscript and oral traditions.",
               "sources": [
                 "https://www.thjodminjasafn.is/en/syningar-og-vidburdir/thjod-verdur-til"
               ]
@@ -890,10 +892,10 @@
           ]
         },
         {
-          "heading": "Ports and restricted commerce",
+          "heading": "German merchants and the Danish monopoly",
           "paragraphs": [
             {
-              "text": "Hafnarfjörður’s German merchants belong to an earlier harbour history. The Danish monopoly from 1602 through 1787 was a later legal regime affecting foreign commerce. Neither interval establishes an exact ship route for every transaction.",
+              "text": "German merchants used Hafnarfjörður before the Danish trade monopoly. The monopoly governed foreign commerce from 1602 to 1787. The dates identify trade arrangements and ports. Individual voyages need separate evidence.",
               "sources": [
                 "https://www.thjodminjasafn.is/en/syningar-og-vidburdir/thjod-verdur-til"
               ]
@@ -901,10 +903,10 @@
           ]
         },
         {
-          "heading": "A volcanic crisis with human witnesses",
+          "heading": "The Laki eruption in 1783–1784",
           "paragraphs": [
             {
-              "text": "The Laki eruption of 1783–1784 is represented by its fissure-region anchor and by contemporary written accounts. Its consequences extended beyond the eruption site; a point is not an environmental impact boundary.",
+              "text": "The map marks the fissure region. Written accounts document effects experienced far from the eruption. Read the account alongside the map to see the difference in scale.",
               "sources": [
                 "https://landsbokasafn.is/en/about-the-earthquake-in-iceland-in-the-year-1783/"
               ]
@@ -912,10 +914,10 @@
           ]
         },
         {
-          "heading": "Institutional interruption, not depopulation",
+          "heading": "Parliament moves, closes and returns",
           "paragraphs": [
             {
-              "text": "The final meeting at Þingvellir was in 1798. The assembly met in Reykjavík in 1799 and 1800 before it was abolished. A restored advisory parliament met in Reykjavík in 1845. Icelanders’ communities and daily activities continued across the changes in these institutions.",
+              "text": "The assembly last met at Þingvellir in 1798. It met in Reykjavík in 1799 and 1800 before abolition. An advisory parliament opened in Reykjavík in 1845.",
               "sources": [
                 "https://www.thingvellir.is/en/education/history/",
                 "https://www.althingi.is/pdf/enska.pdf"
@@ -924,10 +926,10 @@
           ]
         },
         {
-          "heading": "Toward 1900",
+          "heading": "The 1874 constitution and parliament house",
           "paragraphs": [
             {
-              "text": "The 1874 constitution and the 1881 parliament building help place nineteenth-century political change in Reykjavík. Later home rule and sovereignty belong beyond this movie’s ceiling. The clock stops; the history does not.",
+              "text": "The constitution of 1874 and the parliament house inaugurated in 1881 mark separate political changes in Reykjavík. The guide ends in 1900, before home rule and later sovereignty.",
               "sources": [
                 "https://www.althingi.is/english/about-the-parliament/the-parliament-house",
                 "https://www.althingi.is/pdf/enska.pdf"

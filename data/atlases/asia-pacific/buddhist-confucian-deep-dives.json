@@ -9,7 +9,7 @@
       "category": "subjects",
       "title": "Buddhist temples, monasteries and networks",
       "description": "From early Indian stupas to pilgrimage, scholarship and temple patronage across Asia.",
-      "intro": "Buddhism arose in South Asia in the first millennium BCE. Over many centuries, worshippers, translators and rulers created distinct religious landscapes across Asia. A stupa at Sanchi, a manuscript from Dunhuang and the Great Buddha at Nara show different ways people built communities around Buddhist practice.",
+      "intro": "Start with pilgrimage and worship at Lumbini and Sanchi. Then follow gifts, teachers and scriptures from Nalanda to Dunhuang, East Asia and the ports of the Indian Ocean.",
       "scope": "Selected institutions from South Asia to Sri Lanka, Tibet, eastern Asia and Southeast Asia. Site ages identify particular monuments or phases of use. They often postdate the earliest local Buddhist communities.",
       "map": {
         "bounds": [
@@ -181,14 +181,15 @@
               "https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/"
             ]
           }
-        ]
+        ],
+        "heading": "Places of pilgrimage, study and Buddhist patronage"
       },
       "sections": [
         {
-          "heading": "The Buddha and the places of pilgrimage",
+          "heading": "Lumbini, Bodh Gaya and Sanchi",
           "paragraphs": [
             {
-              "text": "Buddhist traditions connect Siddhartha Gautama’s awakening to Bodh Gaya and his birth to Lumbini. His exact lifetime is debated, but Buddhism’s origins lie several centuries before the Common Era. The Aśokan pillar at Lumbini records a royal visit in the third century BCE, placing a pilgrimage tradition in the historical record centuries after the Buddha’s life.",
+              "text": "Traditions place the Buddha’s birth at Lumbini and awakening at Bodh Gaya. His exact lifetime is debated. Aśoka’s pillar at Lumbini records a third-century BCE royal visit and gives a historical date for the pilgrimage site.",
               "sources": [
                 "https://whc.unesco.org/en/list/666/",
                 "https://whc.unesco.org/en/list/1056/",
@@ -196,20 +197,21 @@
               ]
             },
             {
-              "text": "Teachings about suffering, ethical conduct and paths to liberation traveled through oral instruction, texts and communities of practice. Stupas could hold relics or commemorate a person or event. Walking clockwise around a stupa made worship a physical practice. Sanchi’s original Mauryan monument was enlarged, and its gates and sculpture belong to later periods of investment.",
+              "text": "Teaching travelled through speech, texts and practice. Worshippers could walk around a stupa, a monument for relics or remembrance. Sanchi’s early stupa was enlarged, and gateways and sculpture date to later work.",
               "sources": [
                 "https://www.metmuseum.org/essays/buddhism-and-buddhist-art",
                 "https://whc.unesco.org/en/list/524/",
                 "https://asia.si.edu/whats-on/exhibitions/encountering-the-buddha-art-and-practice-across-asia/"
               ]
             }
-          ]
+          ],
+          "period": "Early pilgrimage"
         },
         {
-          "heading": "Who supported a monastery?",
+          "heading": "Who supported Buddhist practice?",
           "paragraphs": [
             {
-              "text": "Buddhist communities depended on relations between people who left household life and people who provided food, property, money or labor. Commissioning an image or monument and giving to a community were ways of seeking religious merit. At Indian sites, inscriptions preserve gifts from laypeople and from monks and nuns. The named sponsors of images make the economic and devotional roles of women visible.",
+              "text": "Laypeople, monks and nuns gave food, property or labour. Inscriptions naming donors record acts of devotion and show women taking part in supporting images and institutions.",
               "sources": [
                 "https://courtauld.ac.uk/wp-content/uploads/2022/06/Schopen-On-Monks-Nuns-and-Vulgar-Practices.pdf",
                 "https://www.metmuseum.org/essays/buddhism-and-buddhist-art",
@@ -217,26 +219,27 @@
               ]
             },
             {
-              "text": "In Sri Lanka, Anuradhapura combined royal patronage with longstanding monastic communities. The sacred Bodhi tree is revered as a descendant of the tree at Bodh Gaya. The tradition linking those trees made a South Asian place of awakening present in the ritual and political life of another island capital.",
+              "text": "Anuradhapura combined royal and monastic support. Its sacred tree is revered as descended from the tree at Bodh Gaya, linking pilgrimage and worship across the sea.",
               "sources": [
                 "https://whc.unesco.org/en/list/200/",
                 "https://whc.unesco.org/en/list/1056/"
               ]
             },
             {
-              "text": "A ninth-century copperplate from Nalanda records King Devapāla’s grant of five villages at the request of Bālaputradeva, a ruler based in Sumatra. The grant supported the monks, the monastery’s upkeep and the copying of texts. It ties an Indian monastery to patrons across the Bay of Bengal and to the agricultural resources that sustained scholarship on the ground.",
+              "text": "A ninth-century grant at Nalanda names King Devapāla and a ruler based in Sumatra. Five villages helped support the monks, buildings and copying of texts.",
               "sources": [
                 "https://museumsofindia.gov.in/repository/record/nat_del-47-51-22228",
                 "https://ignca.gov.in/Asi_data/50352.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Monasteries and donors"
         },
         {
-          "heading": "Learning, copying and translation",
+          "heading": "Teachers, translators and a printed scripture",
           "paragraphs": [
             {
-              "text": "At Nalanda, monks lived and studied in a network of brick monasteries and shrines. The seventh-century Chinese pilgrim Xuanzang studied there. His travels and writing connect a specific institution with the movement of teachers, books and pilgrims across linguistic and political frontiers.",
+              "text": "The Chinese pilgrim Xuanzang studied at Nalanda in the seventh century. His account links its monasteries to the journeys of teachers, students and texts.",
               "sources": [
                 "https://whc.unesco.org/en/list/1502/",
                 "https://whc.unesco.org/en/list/1502/maps/",
@@ -245,20 +248,21 @@
               ]
             },
             {
-              "text": "Dunhuang’s caves preserve painted ritual settings and manuscripts from successive regimes at a Silk Roads oasis. A printed Diamond Sutra dated 868 names Wang Jie in its colophon and records that he had it made for distribution on behalf of his parents. This surviving book shows how copying and circulating a scripture could express family devotion and make religious merit visible.",
+              "text": "The caves at Dunhuang preserve manuscripts and painted places of worship. In the printed Diamond Sutra of 868, Wang Jie records making copies for distribution on behalf of his parents.",
               "sources": [
                 "https://whc.unesco.org/en/list/440/",
                 "https://www.getty.edu/news/the-global-multicultural-past-of-dunhuang/",
                 "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/collection-items/buddhism-on-the-ground-collection-items/"
               ]
             }
-          ]
+          ],
+          "period": "Seventh to ninth centuries"
         },
         {
-          "heading": "Courts, communities and political risk",
+          "heading": "How courts supported or restricted institutions",
           "paragraphs": [
             {
-              "text": "Longmen’s patrons cut individual niches and enormous sculptures into cliffs near Luoyang. At Nara, Emperor Shōmu’s government supported Tōdai-ji and provincial temples and nunneries. Such projects brought together resources, ritual specialists and artisans to make Buddhism visible within political life.",
+              "text": "Patrons at Longmen commissioned carvings near Luoyang. In Japan, Emperor Shōmu supported Tōdai-ji and a network of provincial temples and nunneries. Building projects brought artisans and ritual specialists together.",
               "sources": [
                 "https://whc.unesco.org/en/list/1003/",
                 "https://www.todaiji.or.jp/en/history/narajidai/",
@@ -266,19 +270,20 @@
               ]
             },
             {
-              "text": "Patronage could be withdrawn. Tang emperor Wuzong’s edict of 845 ordered the suppression of Buddhist institutions. Its language shows rulers treating the wealth, buildings and personnel of monasteries as political and economic issues. The edict records one government’s position in a particular crisis.",
+              "text": "Tang emperor Wuzong’s 845 edict ordered the suppression of Buddhist institutions. It shows how one government responded to their land, property and personnel in a particular crisis.",
               "sources": [
                 "https://afe.easia.columbia.edu/main_pop/ps/ps_china-emperor-wuzong-suppress-buddhism.htm",
                 "https://www.metmuseum.org/essays/buddhism-and-buddhist-art"
               ]
             }
-          ]
+          ],
+          "period": "Court patronage"
         },
         {
-          "heading": "Maritime worlds and changing landscapes",
+          "heading": "Different traditions in different places",
           "paragraphs": [
             {
-              "text": "Buddhist teachers, texts and images also traveled through Indian Ocean and Southeast Asian ports. Theravāda lineages became influential in Sri Lanka and mainland Southeast Asia, while institutions shaped by Mahāyāna and esoteric teachings developed in other places. Their histories intersected with Hindu courts and local traditions. These broad designations cover many different communities and ritual practices.",
+              "text": "Buddhist traditions travelled with teachers and merchants. Theravāda institutions became important in Sri Lanka and mainland Southeast Asia, while Mahāyāna and esoteric teachings took other forms across the region.",
               "sources": [
                 "https://resources.metmuseum.org/resources/metpublications/pdf/Lost_Kingdoms_Hindu_Buddhist_Sculpture_of_Early_Southeast_Asia.pdf",
                 "https://asia.si.edu/whats-on/exhibitions/encountering-the-buddha-art-and-practice-across-asia/",
@@ -286,7 +291,7 @@
               ]
             },
             {
-              "text": "Borobudur’s terraces guide visitors past reliefs and stupas. Bagan’s monuments fill a capital’s surrounding landscape. At Angkor Wat, a temple built for Vishnu later housed Buddhist worship. In Tibet, institutions such as the Potala linked particular Buddhist lineages to government. These sites show how communities made different uses of architecture and political sponsorship over time.",
+              "text": "Borobudur guides visitors through reliefs and stupas. Bagan preserves a different temple landscape. Angkor Wat changed from worship of Vishnu to Buddhist use, and the Potala reflects a particular relationship between Buddhist institutions and government in Tibet.",
               "sources": [
                 "https://whc.unesco.org/en/list/592/",
                 "https://whc.unesco.org/en/list/1588/",
@@ -296,13 +301,14 @@
                 "https://rubinmuseum.org/projecthimalayanart/object-essays-introduction/"
               ]
             }
-          ]
+          ],
+          "period": "Maritime and inland networks"
         },
         {
           "heading": "Places and periods",
           "paragraphs": [
             {
-              "text": "The date of a monument, dedication or rebuilding provides a specific anchor for each place. Early traditions and later layers of use can belong to the same site.",
+              "text": "The table dates specific foundations, dedications and rebuilding. A monument may preserve several phases of use.",
               "sources": [
                 "https://whc.unesco.org/en/list/1056/",
                 "https://whc.unesco.org/en/list/524/",
@@ -441,7 +447,8 @@
                 "https://rubinmuseum.org/projecthimalayanart/glossary/tibetan-buddhism/"
               ]
             }
-          ]
+          ],
+          "period": "Dates at a glance"
         }
       ],
       "referenceMaps": [
@@ -603,7 +610,7 @@
       "category": "subjects",
       "title": "Confucian temples, learning and government",
       "description": "From Confucius and Mencius to academies, examinations and ritual across East Asia.",
-      "intro": "Confucian traditions began in first-millennium BCE China with teachings about moral formation, family relationships, ritual and public responsibility. Later courts and communities built temples to teachers, academies for study and systems for selecting officials. These institutions developed differently in China, Korea, Vietnam and Japan.",
+      "intro": "Start at Qufu, where temples and a family residence preserve Confucius’s later commemoration. Then compare colleges, academies and shrines in China, Korea, Vietnam and Japan.",
       "scope": "Selected people, texts and institutions in East Asia across three periods of change, from classical teachings to imperial academies and later regional adaptations.",
       "map": {
         "bounds": [
@@ -745,54 +752,57 @@
               "https://nichibun.repo.nii.ac.jp/record/181/files/JN2503.pdf"
             ]
           }
-        ]
+        ],
+        "heading": "Temples, academies and places of learning"
       },
       "sections": [
         {
-          "heading": "Teaching and ritual in early China",
+          "heading": "Confucius, Mencius and early teaching",
           "paragraphs": [
             {
-              "text": "Confucius, traditionally dated 551–479 BCE, taught in a period of competing states. The Analects gathers sayings and exchanges handed down by followers. It asks how a person learns to act with humanity and how ritual, including ways of honoring parents and ancestors, can shape character. Good government depends on what leaders do and how others learn from their example.",
+              "text": "Confucius taught in an age of competing states. The Analects preserves sayings and exchanges about humane conduct, ritual, and how leaders set examples.",
               "sources": [
                 "https://plato.stanford.edu/entries/confucius/",
                 "https://afe.easia.columbia.edu/tps/1000bce_cn.htm"
               ]
             },
             {
-              "text": "Later thinkers developed competing answers. Mencius discussed how people cultivate moral capacities and insisted that rulers must attend to the conditions in which people live. The Qufu precinct links the teacher’s temple to a cemetery and the residence of the Kong lineage. The later temple to Mencius at Zoucheng commemorates another early thinker through a local and publicly sponsored ritual history.",
+              "text": "Mencius argued that rulers should attend to the conditions in which people live. At Qufu and Zoucheng, later temples show how communities and governments honoured these teachers across generations.",
               "sources": [
                 "https://plato.stanford.edu/entries/mencius/",
                 "https://whc.unesco.org/en/list/704/",
                 "https://doi.org/10.3390/rel17050565"
               ]
             }
-          ]
+          ],
+          "period": "First millennium BCE"
         },
         {
-          "heading": "Temples, schools and access to office",
+          "heading": "Who could learn and who could take office?",
           "paragraphs": [
             {
-              "text": "At Beijing’s Confucius Temple and Imperial College, ritual recognition of learned predecessors and education for government stood side by side. In later imperial China, exams tested mastery of classical writing and interpretation. They became a major route into official service and helped circulate a common curriculum. Preparation took money and time, and many trained candidates never became officials.",
+              "text": "Beijing’s Confucius Temple and Imperial College stood beside one another. Examinations helped circulate a classical curriculum and opened a route to government service. Preparing for them took resources, and only some candidates gained posts.",
               "sources": [
                 "https://english.beijing.gov.cn/specials/ticketing/museums/202409/t20240929_3909675.html",
                 "https://www.princeton.edu/~elman/documents/Civil_Service_Examinations.pdf"
               ]
             },
             {
-              "text": "Women were excluded from regular examination access, although women studied, wrote and taught in household and other settings. Ban Zhao’s Han-period admonitions promoted gendered duties while also making a case for educating girls. Reading her work beside later examination records shows how learning could be valued while official opportunities remained sharply unequal.",
+              "text": "Women studied, taught and wrote but were excluded from the regular examinations. Ban Zhao’s work gives an early example of arguments for educating girls within sharply gendered roles.",
               "sources": [
                 "https://afe.easia.columbia.edu/main_pop/ps/ps_china-banzhao-admonitions.htm",
                 "https://plato.stanford.edu/entries/confucian-gender/",
                 "https://www.princeton.edu/~elman/documents/Civil_Service_Examinations.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Imperial schools and examinations"
         },
         {
-          "heading": "Reworking the classics in Buddhist and Daoist settings",
+          "heading": "Reading the classics in a changing intellectual world",
           "paragraphs": [
             {
-              "text": "Song thinkers reread earlier works in intellectual worlds also shaped by Buddhist and Daoist institutions. Zhu Xi brought the Analects, Mencius, Great Learning and Doctrine of the Mean together as the Four Books, emphasizing disciplined study and investigation. At Mount Lu he revived White Deer Grotto Academy. Buddhist temples and Daoist sites in the wider mountain landscape attest to the presence of other traditions.",
+              "text": "Zhu Xi grouped four classical works for study and supported White Deer Grotto Academy at Mount Lu. Buddhist and Daoist sites nearby were part of the wider intellectual landscape.",
               "sources": [
                 "https://plato.stanford.edu/entries/song-ming-confucianism/",
                 "https://plato.stanford.edu/archives/spr2025/entries/zhu-xi/",
@@ -801,7 +811,7 @@
               ]
             },
             {
-              "text": "Neo-Confucian writers disputed Buddhist views of self, attachment and withdrawal even as they addressed questions of personal cultivation that Buddhist teachers had long discussed. Later, Ming thinker Wang Yangming differed from Zhu Xi’s followers over the relation between moral knowledge and action. These disputes mattered for what teachers asked students to practice.",
+              "text": "Some thinkers disputed Buddhist accounts of self and attachment while addressing shared questions about cultivation. Wang Yangming later gave a different account of the relationship between knowing and acting.",
               "sources": [
                 "https://plato.stanford.edu/entries/song-ming-confucianism/",
                 "https://plato.stanford.edu/archives/spr2025/entries/zhu-xi/",
@@ -809,19 +819,20 @@
               ]
             },
             {
-              "text": "Some of those crossings can be traced through institutions. From the thirteenth century, Japanese Zen monks who had studied in China brought back works by Song Confucian thinkers. Those writings were read in Japanese Zen monasteries long before the Tokugawa academy at Yushima. A monastery could be a conduit for ideas that later teachers debated in a different setting.",
+              "text": "Japanese Zen monks brought back Song-era writings from China. Their monasteries circulated writings that teachers later discussed in other institutions.",
               "sources": [
                 "https://plato.stanford.edu/entries/japanese-confucian/",
                 "https://www.mext.go.jp/b_menu/hakusho/html/others/detail/1317226.htm"
               ]
             }
-          ]
+          ],
+          "period": "Song and Ming debates"
         },
         {
-          "heading": "Local forms across East Asia",
+          "heading": "Korea, Vietnam and Japan",
           "paragraphs": [
             {
-              "text": "In Joseon Korea, the state academy in Seoul prepared students for classical learning and government service. Locally supported seowon combined study with honoring earlier scholars. At Jongmyo the royal family’s rituals served a different purpose, using offerings, music and rites to affirm the dynasty’s relationship with its ancestors.",
+              "text": "In Joseon Korea, the state academy in Seoul and regional seowon supported learning. At Jongmyo, the court honoured royal ancestors through a different set of rites.",
               "sources": [
                 "https://search.skku.edu/eng/About/s620/sub03_01.do",
                 "https://plato.stanford.edu/entries/korean-confucianism/",
@@ -830,7 +841,7 @@
               ]
             },
             {
-              "text": "In Hanoi, the Temple of Literature and its academy developed at the Vietnamese royal capital. Later steles name successful candidates and sometimes their home villages. The inscriptions preserve evidence of who received official credentials and how the court represented scholarly achievement. In Tokugawa Japan, the Yushima Seidō shrine and school trained readers of the classics within a shogunate setting. Courts and teachers adapted shared texts to local institutions and forms of authority.",
+              "text": "In Hanoi, steles preserve the names of successful candidates at the royal academy. At Edo’s Yushima Seidō, classical learning developed in the setting of the Tokugawa shogunate.",
               "sources": [
                 "https://vnct.org/en/destinations/temple-of-literature/",
                 "https://media.unesco.org/sites/default/files/webform/mow001/vietnam_stone_stele_records_royal_examinations_le_mac_dynasties.pdf",
@@ -840,13 +851,14 @@
                 "https://nichibun.repo.nii.ac.jp/record/181/files/JN2503.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Regional institutions"
         },
         {
-          "heading": "What the built sites preserve",
+          "heading": "Read buildings and inscriptions together",
           "paragraphs": [
             {
-              "text": "A temple hall could honor a teacher or ancestors, an academy could support reading and discussion, and a stele could preserve the names of successful candidates. Some places combined several purposes. At Qufu the Kong family residence adds evidence of the hereditary privileges and obligations that could grow around public honor for a teacher. Confucian texts, ceremonies and education therefore shaped social hierarchies as well as ideals for how people should exercise power.",
+              "text": "An academy, a temple hall and an exam stele preserve different activities. The Kong residence at Qufu also records a hereditary role for a family whose ancestor received public honours.",
               "sources": [
                 "https://whc.unesco.org/en/list/704/",
                 "https://english.beijing.gov.cn/specials/ticketing/museums/202409/t20240929_3909675.html",
@@ -854,13 +866,14 @@
                 "https://www.princeton.edu/~elman/documents/Civil_Service_Examinations.pdf"
               ]
             }
-          ]
+          ],
+          "period": "What survived"
         },
         {
           "heading": "Places and periods",
           "paragraphs": [
             {
-              "text": "The founding dates of schools and shrines mark particular institutional choices. Later reconstructions and continuing use are part of the history of each site.",
+              "text": "The dates mark foundations or other documented changes. Later rebuilding and continuing use also belong to each institution’s history.",
               "sources": [
                 "https://whc.unesco.org/en/list/704/",
                 "https://whc.unesco.org/en/list/738/",
@@ -979,7 +992,8 @@
                 "https://nichibun.repo.nii.ac.jp/record/181/files/JN2503.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Dates at a glance"
         }
       ],
       "referenceMaps": [

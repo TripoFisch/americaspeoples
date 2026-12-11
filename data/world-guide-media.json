@@ -487,7 +487,8 @@
       "guideIds": [
         "world-rosetta-stone",
         "world-egyptian-writing",
-        "world-afroasiatic-semitic-languages"
+        "world-afroasiatic-semitic-languages",
+        "world-alexandria-library"
       ],
       "file": "rosetta-stone-trilingual-stele.jpg",
       "width": 1280,
@@ -618,7 +619,8 @@
       "id": "athens-acropolis-parthenon",
       "guideIds": [
         "world-knossos-mycenae-athens",
-        "world-origin-stories-near-east-europe"
+        "world-origin-stories-near-east-europe",
+        "world-greek-roads-and-public-works"
       ],
       "file": "acropolis-parthenon-athens.jpg",
       "width": 1280,
@@ -899,7 +901,8 @@
       "guideIds": [
         "world-uruk-babylon-nineveh",
         "world-mesopotamian-writing",
-        "world-origin-stories-near-east-europe"
+        "world-origin-stories-near-east-europe",
+        "world-babylonia"
       ],
       "file": "babylon-ishtar-gate-glazed-brick.jpg",
       "width": 1280,
@@ -3112,9 +3115,9 @@
       "width": 1024,
       "height": 768,
       "sha256": "d3264a3e31ee96c0562c0192aa43c9857ae511fc90712f63aeba2533538df95a",
-      "title": "Finland from the earliest secure camps to 1900",
-      "alt": "Astuvansalmi prehistoric rock paintings (moose, human figures and a boat) in Ristiina, Finland. Article at the UNESCO World Heritage Centre website: http://whc.unesco.org/en/tentativelists/220/",
-      "caption": "Astuvansalmi prehistoric rock paintings (moose, human figures and a boat) in Ristiina, Finland. Article at the UNESCO World Heritage Centre website: http://whc.unesco.org/en/tentativelists/220/",
+      "title": "Rock paintings at Astuvansalmi",
+      "alt": "Red ochre outlines of moose, human figures and a boat on the rock face at Astuvansalmi.",
+      "caption": "At Lake Saimaa, the height of the painted cliff above earlier shorelines helps researchers ask when people could reach it by boat.",
       "credit": "Ohto Kokko",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astuvansalmi_hirvia.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Astuvansalmi_hirvia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",

@@ -1,7 +1,9 @@
 import {mapSetting,showMapEvidence} from './browser-fixture.mjs';
 import { isAmericasRecord } from "../src/region-partition.ts";
 import assert from "node:assert/strict";
-import { mkdir } from "node:fs/promises";
+import { newProposal } from "../src/editor.ts";
+import { makePackage } from "../src/proposals.ts";
+import { mkdir, writeFile } from "node:fs/promises";
 import {
   browserFixture,
   localPackage,
@@ -39,7 +41,7 @@ const renderedOverlayCount = async kind => {
 };
 try {
   // Verify a focused frontend fix before rebuilding the data release; the API and
-  // workbook remain the real release artifacts. The normal gate still uses dist.
+  // dataset remain the real release artifacts. The normal gate still uses dist.
   if (process.env.RESEARCH_BROWSER_SOURCE === '1') {
     const { build } = await import('esbuild');
     const bundle = await build({ entryPoints: ['src/bootstrap.ts'], bundle: true, format: 'iife', platform: 'browser', target: ['chrome110'], outfile: 'app.js', loader: { '.geojson': 'json' }, write: false });
@@ -49,16 +51,22 @@ try {
     }
   }
   await mkdir("test-results", { recursive: true });
-  process.env.WORKBOOK_OUT = "test-results/americas-peoples-researched-import.xlsx";
-  await import("./archive/workbook-tables.ts");
+  const proposalFile = "test-results/americas-peoples-researched-import.json";
+  const proposals = dataset.records.map(record => ({
+    ...newProposal(record),
+    state: "ready",
+    rationale: "Compare a source-linked correction against the published record.",
+  }));
+  const inspectedIndex = Math.floor(expectedRecords / 2);
+  proposals[inspectedIndex].record.title += " (proposed wording)";
+  await writeFile(proposalFile, JSON.stringify(makePackage(proposals)));
   await page.goto(url + "#map");
   await page.getByRole("link", { name: "Library", exact: true }).click();
   await page.locator('.library-card[href="#proposals"]').click();
   const importStarted = performance.now();
-  await page.locator('#import-file').setInputFiles("test-results/americas-peoples-researched-import.xlsx");
+  await page.locator('#import-file').setInputFiles(proposalFile);
   // Scope large-batch checks to known controls. A document-wide role query walks
   // every card and its collapsed comparisons before finding this heading.
-  // The full 11,370-record workbook takes ~25-30 s to parse in a headless browser.
   await page.locator('#confirm-import').waitFor({ timeout: 120000 });
   assert.equal(await page.locator('.proposals-page > h2').textContent(), 'Review import');
   console.log(`Imported ${expectedRecords} records for review in ${Math.round(performance.now() - importStarted)} ms`);
@@ -67,7 +75,6 @@ try {
   assert.equal(await page.locator('.comparison[data-comparison-pending]').count(), expectedRecords);
   assert.equal(await page.locator('.comparison pre').count(), 0, 'Collapsed batch comparisons must not eagerly render source text');
   console.log('Import preview DOM:', await page.evaluate(() => ({ elements: document.querySelectorAll('*').length, preCharacters: [...document.querySelectorAll('main pre')].reduce((sum, pre) => sum + pre.textContent.length, 0), heapBytes: performance.memory?.usedJSHeapSize })));
-  const inspectedIndex = Math.floor(expectedRecords / 2);
   const incomingDetails = page.locator(`[data-incoming-index="${inspectedIndex}"]`);
   await incomingDetails.locator('summary').click();
   await page.waitForFunction(index => document.querySelector(`[data-incoming-index="${index}"]`)?.getAttribute('data-loaded') === 'true', inspectedIndex);
@@ -196,8 +203,7 @@ try {
   }
   await page.getByRole("link", { name: "Library", exact: true }).click();
   await page.locator('.library-card[href="#proposals"]').click();
-  await page.locator('#import-file').setInputFiles("test-results/americas-peoples-researched-import.xlsx");
-  // The full 11,370-record workbook takes ~25-30 s to parse in a headless browser.
+  await page.locator('#import-file').setInputFiles(proposalFile);
   await page.locator('#confirm-import').waitFor({ timeout: 120000 });
   assert.equal(await page.locator('.proposals-page > h2').textContent(), 'Review import');
   assert.deepEqual(await page.locator('.proposal-card > .tag').allTextContents(), Array(expectedRecords).fill('duplicate'));
@@ -210,7 +216,7 @@ try {
   );
   fixture.assertPrivacy();
   console.log(
-    "PASS: actual researched workbook imports the full current snapshot, renders every claim and bibliography, and reimports without duplicates. " +
+    "PASS: JSON proposal batch imports the full current snapshot, renders every claim and bibliography, and reimports without duplicates. " +
       (await browser.version()),
   );
 } finally {

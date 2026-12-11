@@ -10,7 +10,7 @@
       "category": "subjects",
       "title": "Asia and the Pacific: the other shores of the voyages",
       "description": "Ports, passages and return journeys linked to the same dated voyages already shown in the Americas and Pacific atlas.",
-      "intro": "Follow the voyages beyond the edge of one regional map. A departure port, an island stop and a return anchorage are parts of the same journey, with the same evidence and the same limits on what can be reconstructed.",
+      "intro": "Open a stop at Batavia, Tidore or Mactan, then follow the same voyage beyond the region in the dated list. Places for anchoring, encounters ashore and sightings offshore tell different parts of a journey.",
       "scope": "This directory connects the existing voyage catalogue across regional guides. It does not add speculative stages or change the shared movie. Representative mapped anchors introduce the area; the complete dated regional list follows below.",
       "map": {
         "bounds": [
@@ -217,51 +217,55 @@
               "https://www.captaincooksociety.com/cooks-life/overview/the-third-voyage"
             ]
           }
-        ]
+        ],
+        "heading": "Asian and Pacific anchorages, landfalls and offshore sightings"
       },
       "sections": [
         {
-          "heading": "One journey across several regions",
+          "heading": "What a marker tells you",
           "paragraphs": [
             {
-              "text": "The dated lists retain each itinerary’s original descriptions. A documented landfall, a roadstead stay and a passage offshore are different kinds of evidence. Where the source leaves a gap, a linking animation is an illustration rather than a recovered daily ship track.",
+              "text": "The dated list keeps the descriptions used in each itinerary. An anchorage, a recorded landing and a sighting at sea are different events. An animated connection across a gap shows the sequence without supplying daily positions.",
               "sources": [
                 "https://darwin-online.org.uk/converted/Ancillary/BeagleLibrary/1772_Bougainville_A745.html",
                 "https://philhistoricsites.nhcp.gov.ph/registry_database/mactan-ruta-ng-ekspedisyon-magallanes-elcano-sa-pilipinas/",
                 "https://www.gutenberg.org/ebooks/74723"
               ]
             }
-          ]
+          ],
+          "period": "A voyage across regions"
         },
         {
-          "heading": "Read departures and returns together",
+          "heading": "Read each visit in sequence",
           "paragraphs": [
             {
-              "text": "The same port can occur more than once in a journey, and several expeditions can share a harbor. Keeping those visits separate makes it possible to follow preparation, outbound movement and return without turning a port into one timeless event.",
+              "text": "Several voyages can use one harbour, and one ship can return to a port more than once. Open the dated visits to see whether crews were leaving, passing through or returning.",
               "sources": [
                 "https://darwin-online.org.uk/converted/Ancillary/BeagleLibrary/1772_Bougainville_A745.html",
                 "https://philhistoricsites.nhcp.gov.ph/registry_database/mactan-ruta-ng-ekspedisyon-magallanes-elcano-sa-pilipinas/",
                 "https://www.gutenberg.org/ebooks/74723"
               ]
             }
-          ]
+          ],
+          "period": "Departure and return"
         },
         {
-          "heading": "3. Archival Coverage, Monsoon / Seasonal Constraints & Limits of Sea-Lane Maps",
+          "heading": "What the route lines can show",
           "paragraphs": [
             {
-              "text": "Historical route lines connecting Batavia roadstead, Tidore: surviving ships, Mactan: Magellan’s death aggregate recurring seasonal sailing tracks, diplomatic dispatches, and coastal provisioning harbors documented in Asia and the Pacific: the other shores of the voyages rather than claiming every vessel followed identical GPS coordinates in every year.",
+              "text": "The Batavia roadstead, the surviving ships at Tidore and Magellan’s death at Mactan are separate recorded stops. Weather, winds and local arrangements affected journeys, and the accuracy of the track varies with the surviving record.",
               "sources": [
                 "https://darwin-online.org.uk/converted/Ancillary/BeagleLibrary/1772_Bougainville_A745.html"
               ]
             },
             {
-              "text": "Unequal archival survival—where European admiralty logs or monumental stone harbors outnumber wooden dhow, outrigger, and domestic reed-papyrus records—makes comparative archaeological shipwrecks and bilingual inscriptions essential for reading ocean history evenly.",
+              "text": "Many records here come from large expeditions whose documents were retained. Shipwrecks, objects and inscriptions can preserve other histories of movement, including journeys for which written logs are scarce.",
               "sources": [
                 "https://philhistoricsites.nhcp.gov.ph/registry_database/mactan-ruta-ng-ekspedisyon-magallanes-elcano-sa-pilipinas/"
               ]
             }
-          ]
+          ],
+          "period": "Records and gaps"
         }
       ],
       "sources": [

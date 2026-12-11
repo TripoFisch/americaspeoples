@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "guides": [
+    {
+      "id": "world-alexandria-library",
+      "atlasIds": [
+        "africa",
+        "europe"
+      ],
+      "category": "subjects",
+      "title": "Alexandria and Its Ancient Library",
+      "description": "Explore Ptolemaic Alexandria through its harbours, the Mouseion, surviving descriptions and papyri from elsewhere in Egypt.",
+      "intro": "Follow Alexandria’s harbour to the royal quarter where ancient authors place the Mouseion. The city has visible and submerged ruins. The library’s building, holdings and end are harder to reconstruct, and the surviving evidence answers those questions unevenly.",
+      "scope": "Alexandria under the Ptolemies and Rome, with other Egyptian finds that illustrate how writing survived. The city marker locates the historical setting, without fixing a library footprint.",
+      "map": {
+        "bounds": [
+          28.5,
+          23.35,
+          34.3,
+          32.1
+        ],
+        "terrainId": "world-egyptian-writing",
+        "heading": "Alexandria, the Egyptian coast and papyrus findspots",
+        "scope": "Alexandria marks the ancient city and harbour area. The Rosetta Stone and Oxyrhynchus papyri have separate findspots and separate histories.",
+        "points": [
+          {
+            "id": "alexandria-harbour",
+            "label": "Alexandria and Pharos",
+            "coordinates": [
+              29.89,
+              31.21
+            ],
+            "date": "From the late fourth century BCE",
+            "description": "The Ptolemies built a royal capital and major port. Later descriptions place the Mouseion in the palace district, without preserving a certain building plan.",
+            "sources": [
+              "https://pleiades.stoa.org/places/727070",
+              "https://whc.unesco.org/en/tentativelists/1822",
+              "https://www.perseus.tufts.edu/hopper/text?doc=Strab.%2017.1.8"
+            ]
+          },
+          {
+            "id": "rosetta",
+            "label": "Rosetta and the stone’s rediscovery",
+            "coordinates": [
+              30.39,
+              31.4
+            ],
+            "date": "Decree of 196 BCE, found in 1799",
+            "description": "The monument’s three scripts show how a Ptolemaic decree reached different readers. The marker locates the town near the stone’s rediscovery in 1799.",
+            "sources": [
+              "https://www.britishmuseum.org/collection/object/Y_EA24"
+            ]
+          },
+          {
+            "id": "oxyrhynchus",
+            "label": "Oxyrhynchus papyrus findspots",
+            "coordinates": [
+              30.65,
+              28.53
+            ],
+            "date": "Ptolemaic to late antique material",
+            "description": "Discarded documents and literary texts survived in dry deposits. The findspot documents where those copies survived.",
+            "sources": [
+              "https://www.csad.ox.ac.uk/oxyrhynchus-papyri"
+            ]
+          }
+        ]
+      },
+      "sections": [
+        {
+          "period": "From 331 BCE",
+          "heading": "A royal city and two harbours",
+          "paragraphs": [
+            {
+              "text": "Alexander founded Alexandria in the late fourth century BCE. The Ptolemaic rulers made it their capital. The harbours connected court and city with the Mediterranean and the Nile Delta. The Pharos lighthouse belonged to the maritime landscape, while the institutions of scholarship belonged to the city.",
+              "sources": [
+                "https://pleiades.stoa.org/places/727070",
+                "https://whc.unesco.org/en/tentativelists/1822"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Third and second centuries BCE",
+          "heading": "The Mouseion and the library",
+          "paragraphs": [
+            {
+              "text": "The Ptolemies supported a community of scholars, the Mouseion. Strabo later describes a communal dining hall, a walk and a priest overseeing it in the royal quarter. This helps locate the institutional setting. Archaeology has yet to establish the plan of the ancient library.",
+              "sources": [
+                "https://www.perseus.tufts.edu/hopper/text?doc=Strab.%2017.1.8",
+                "https://www.britannica.com/topic/Library-of-Alexandria"
+              ]
+            },
+            {
+              "text": "Ancient accounts describe collecting and editing texts at Alexandria. Callimachus is associated with the Pinakes, a bibliographic work known only in fragments and later references. Reported book totals vary and cannot be checked against a surviving inventory.",
+              "sources": [
+                "https://www.britannica.com/topic/Library-of-Alexandria"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "People and languages",
+          "heading": "Greek scholarship in an Egyptian capital",
+          "paragraphs": [
+            {
+              "text": "Greek-language scholarship flourished within an Egyptian city with multiple writing traditions. The decree on the Rosetta Stone survives in Greek, Demotic and hieroglyphic Egyptian. It documents Ptolemaic administration and priestly practice independently of the library.",
+              "sources": [
+                "https://www.britishmuseum.org/collection/object/Y_EA24",
+                "https://pleiades.stoa.org/places/727070"
+              ]
+            },
+            {
+              "text": "At Oxyrhynchus, excavators recovered papyri from rubbish deposits. Copies of literary texts and everyday records at this separate site show how written material can survive in dry environments. Their findspot is evidence for their own use and discard.",
+              "sources": [
+                "https://www.csad.ox.ac.uk/oxyrhynchus-papyri"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Roman and late antique accounts",
+          "heading": "What can be said about the losses",
+          "paragraphs": [
+            {
+              "text": "Reports of a fire during Caesar’s war and of later changes in the city concern different events. Ancient writers disagree about what the fire reached and how much was lost. There is no secure inventory or timeline that ties the whole collection to one destruction. The destruction of the Serapeum belongs to a later episode. The fate of the earlier royal collections remains uncertain.",
+              "sources": [
+                "https://www.britannica.com/topic/Library-of-Alexandria",
+                "https://whc.unesco.org/en/tentativelists/1822"
+              ]
+            },
+            {
+              "text": "The modern Bibliotheca Alexandrina is a new institution. Its books, archives and exhibitions can be visited today. The ancient institution is reconstructed from texts, objects and the archaeology of the city.",
+              "sources": [
+                "https://www.bibalex.org/en/Default",
+                "https://whc.unesco.org/en/tentativelists/1822"
+              ]
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pleiades Gazetteer — Alexandria (727070)",
+          "url": "https://pleiades.stoa.org/places/727070"
+        },
+        {
+          "title": "UNESCO Tentative List — Alexandria, ancient remains and the new library",
+          "url": "https://whc.unesco.org/en/tentativelists/1822"
+        },
+        {
+          "title": "Perseus Digital Library — Strabo, Geography 17.1.8",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Strab.%2017.1.8"
+        },
+        {
+          "title": "British Museum — Rosetta Stone",
+          "url": "https://www.britishmuseum.org/collection/object/Y_EA24"
+        },
+        {
+          "title": "University of Oxford — Oxyrhynchus Papyri",
+          "url": "https://www.csad.ox.ac.uk/oxyrhynchus-papyri"
+        },
+        {
+          "title": "Encyclopaedia Britannica — Library of Alexandria",
+          "url": "https://www.britannica.com/topic/Library-of-Alexandria"
+        },
+        {
+          "title": "Bibliotheca Alexandrina — The modern library",
+          "url": "https://www.bibalex.org/en/Default"
+        }
+      ],
+      "relatedGuideIds": [
+        "world-egyptian-writing",
+        "world-rosetta-stone",
+        "world-mediterranean-trade",
+        "world-greek-roads-and-public-works",
+        "world-babylonia"
+      ]
+    }
+  ]
+}

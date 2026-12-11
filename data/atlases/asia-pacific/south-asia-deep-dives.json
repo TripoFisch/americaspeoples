@@ -9,7 +9,7 @@
       "category": "subjects",
       "title": "Hindu and Muslim histories in South Asia",
       "description": "From Malabar’s merchant ports to Mughal courts and colonial Punjab, Hindu and Muslim lives intersected through trade, worship, law, political alliances and conflict.",
-      "intro": "A copper-plate grant from Malabar, a Persian translation of the Mahabharata and a weaver’s songs offer different views of religious life in South Asia. Merchant records, court documents and survivor testimony show how relations changed with the institutions and politics of each place.",
+      "intro": "Start with a grant made in a Malabar port, then follow courts, shrines and households through the centuries. Records from each place show how Hindu and Muslim communities interacted and how those relationships changed under different rulers and institutions.",
       "scope": "Selected episodes from the early medieval period through the British Raj. A separate epilogue in this guide covers the 1947 Partition, after the atlas timeline ends in 1934.",
       "map": {
         "bounds": [
@@ -170,20 +170,21 @@
               "https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/"
             ]
           }
-        ]
+        ],
+        "heading": "Ports, courts, shrines and Partition-era cities"
       },
       "sections": [
         {
-          "heading": "Ports and inland frontiers",
+          "heading": "Sindh and the Indian Ocean",
           "paragraphs": [
             {
-              "text": "In the early eighth century, Umayyad armies under Muhammad ibn Qasim conquered parts of Sindh in the lower Indus valley. The Persian Chachnama was written centuries later. Historian Manan Ahmed Asif reads it in the context of thirteenth-century Sindh, where its stories of conquest were also arguments about how rulers should govern a religiously diverse society.",
+              "text": "Umayyad armies conquered parts of Sindh in the early eighth century. The Persian Chachnama was written centuries later. Historian Manan Ahmed Asif reads its account in the setting of thirteenth-century debates about governing diverse communities.",
               "sources": [
                 "https://www.jstor.org/stable/j.ctv24w64sq"
               ]
             },
             {
-              "text": "Muslim traders settled in Malabar’s ports, which had links to Arabia and the wider Indian Ocean. The Kollam copper plates of 849 record a grant by a local ruler to a Christian establishment. Signatures in several scripts attest to the port’s religious diversity. A twelfth-century letter preserved in the Cairo Geniza asked a Jewish trader in southwestern India to pass news about iron prices to two Hindu associates and one Muslim associate.",
+              "text": "At Kollam, copper plates record a grant to a Christian institution in 849. Several scripts appear in the signatures. A later letter in the Cairo Geniza connects a Jewish trader with Hindu and Muslim associates through news about iron prices.",
               "sources": [
                 "https://jewseast.ceres.rub.de/en/research/south-india/",
                 "https://www.cambridge.org/core/books/monsoon-islam/4D4912CDF1C25EC62D3B2F8842AC0278",
@@ -192,13 +193,14 @@
                 "https://www.lib.cam.ac.uk/collections/departments/taylor-schechter-genizah-research-unit/fragment-month/fotm-2026/fragment-5"
               ]
             }
-          ]
+          ],
+          "period": "Early ports and frontiers"
         },
         {
-          "heading": "Sultanates, conquest and settlement",
+          "heading": "Delhi, Bengal and the Deccan",
           "paragraphs": [
             {
-              "text": "After the Ghurid conquest of Delhi in the late twelfth century, Qutb al-Din Aibak began a congregational mosque at Mehrauli, reusing pillars from Hindu and Jain temples. Aibak became the first sultan of Delhi in 1206. In the fifteenth-century Bengal delta, Khalifatabad, now Bagerhat, developed mosques alongside roads and reservoirs. Historian Richard Eaton links the later growth of Muslim communities in eastern Bengal to agricultural expansion. Some Mughal land grants required recipients to cultivate the land and maintain a mosque or shrine.",
+              "text": "After the Ghurid conquest of Delhi, Qutb al-Din Aibak commissioned a mosque at Mehrauli using pillars from Hindu and Jain temples. In Bengal, roads, reservoirs and mosques formed part of new settlements. Richard Eaton connects later growth of Muslim communities in eastern Bengal with agricultural expansion.",
               "sources": [
                 "https://whc.unesco.org/en/list/233/",
                 "https://whc.unesco.org/document/162833",
@@ -209,18 +211,19 @@
               ]
             },
             {
-              "text": "In the sixteenth-century Deccan, Vijayanagara’s ruler Rama Raya exploited rivalries among neighbouring sultanates, dealing with rulers and nobles across religious lines. In 1565 several of those sultanates joined against him at Talikota, defeated his army and sacked his capital.",
+              "text": "Vijayanagara’s rulers made alliances across religious boundaries. In 1565 a coalition of neighbouring sultanates defeated Rama Raya at Talikota and sacked the capital.",
               "sources": [
                 "https://resources.metmuseum.org/resources/metpublications/pdf/Sultans_of_Deccan_India_1500_1700.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Sultanates and settlement"
         },
         {
-          "heading": "Mughal rule and the politics of patronage",
+          "heading": "Patronage, alliances and conflict",
           "paragraphs": [
             {
-              "text": "Akbar’s court drew some Rajput houses into the empire through marriage and military service. Other Rajput rulers faced imperial campaigns. Near Agra at Fatehpur Sikri, his court built a mosque, a Sufi tomb and palaces that drew on different architectural traditions. In 1582 he commissioned the Persian Razmnama, a translation of the Sanskrit epic Mahabharata. Surviving illustrated copies show how the imperial workshop made that epic available in a new language and visual form.",
+              "text": "Akbar brought some Rajput houses into the imperial court through service and marriage, while others resisted campaigns. Fatehpur Sikri shows several building traditions, and the Persian Razmnama, commissioned in 1582, translated the Mahabharata.",
               "sources": [
                 "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/pilgrimage-performance-and-peripatetic-kingship-akbars-journeys-to-ajmer-and-the-formation-of-the-mughal-empire/737BAAF780618C6D7F2457DA28E7A15C",
                 "https://whc.unesco.org/en/list/255",
@@ -230,20 +233,21 @@
               ]
             },
             {
-              "text": "In 1670 Aurangzeb ordered the destruction of Mathura’s Keshava Deva temple. Eaton situates the attack in the context of rebellion near Mathura and reads the targeting of politically prominent temples as an expression of imperial power in religious terms. In the 1660s, two provincial governors under Aurangzeb granted resources to priests who served at the Mahakaleshwar temple in Ujjain.",
+              "text": "Aurangzeb ordered the destruction of the Keshava Deva temple in Mathura in 1670. Eaton reads it in the context of local rebellion. In a separate case, provincial governors under Aurangzeb granted resources to priests at the Mahakaleshwar temple in Ujjain.",
               "sources": [
                 "https://academic.oup.com/jis/article-abstract/11/3/283/660642",
                 "https://franpritchett.com/00islamlinks/txt_eaton_temples2.pdf",
                 "https://www.cambridge.org/core/books/negotiating-mughal-law/zamindars-lords-of-the-marches/2010156A6D7EF50B369CE5409C543EC5"
               ]
             }
-          ]
+          ],
+          "period": "Mughal courts"
         },
         {
-          "heading": "Shrines, songs and religious practice",
+          "heading": "Pilgrims, songs and books",
           "paragraphs": [
             {
-              "text": "At Ajmer the tomb of Muinuddin Chishti drew Muslim and Hindu pilgrims to a shrine of the Chishti Sufi order. Akbar repeatedly offered gifts and alms there between 1562 and 1579. The journeys also gave him opportunities to form alliances and assert authority. At Uch Sharif in southern Punjab, the tomb of Bibi Jawindi commemorates a woman remembered for her piety and influence within a Sufi lineage.",
+              "text": "Akbar visited and gave to the shrine of Muinuddin Chishti at Ajmer, which drew Hindu and Muslim pilgrims. At Uch Sharif, Bibi Jawindi’s tomb preserves the memory of a woman in a Sufi lineage.",
               "sources": [
                 "https://whc.unesco.org/en/tentativelists/1883/",
                 "https://www.jstor.org/stable/j.ctv24w64sq",
@@ -251,7 +255,7 @@
               ]
             },
             {
-              "text": "Bhakti, devotion to the divine, took many forms. The songs associated with Kabir, remembered as a weaver from a Muslim family in Varanasi, address a formless divine and criticize caste prejudice and sectarian pride. Communities have passed down different versions of his songs. In Bijapur, Sultan Ibrahim Adil Shah II’s Kitab-i Nauras invoked Saraswati, the Hindu goddess of music and learning, alongside Muslim holy figures.",
+              "text": "Songs associated with Kabir were passed down in several versions and criticise caste and sectarian pride. At Bijapur, Ibrahim Adil Shah II invoked Saraswati alongside Muslim holy figures in his book on music.",
               "sources": [
                 "https://macmillan.yale.edu/southasia/kabir-singers-yale",
                 "https://resources.metmuseum.org/resources/metpublications/pdf/Sultans_of_Deccan_India_1500_1700.pdf",
@@ -259,20 +263,21 @@
                 "https://web.stanford.edu/~lionda/Linda_Hess/Kabir_Oral_Traditions_files/Bodies%20of%20Song.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Shrines and devotional works"
         },
         {
-          "heading": "Work, property and caste",
+          "heading": "Property, work and caste",
           "paragraphs": [
             {
-              "text": "Legal papers from a family of Hindu landholders in Dhar, central India, show them using courts presided over by Muslim judges. In one inheritance dispute a judge apportioned shares without referring to the family’s religion. The surviving papers offer a view from a property-owning family, whose access to courts is easier to trace than that of landless neighbours.",
+              "text": "Papers from Hindu landowners in Dhar record their use of courts headed by Muslim judges. An inheritance ruling apportions shares without referring to the family’s religion. Landless households left fewer records of access to such institutions.",
               "sources": [
                 "https://www.cambridge.org/core/books/negotiating-mughal-law/disputes-judges-and-courts/5D1D5B0F77B75B20813611B784CE1C15",
                 "https://www.cambridge.org/core/books/negotiating-mughal-law/zamindars-lords-of-the-marches/2010156A6D7EF50B369CE5409C543EC5"
               ]
             },
             {
-              "text": "In colonial Punjab, official returns recorded members of some subordinated caste groups as Hindu, Muslim, Sikh or Christian. Religious affiliation offered ways to organize and claim a different social position. In the countryside, dependence on dominant landowners and restrictions on access to land continued to shape what working families could change.",
+              "text": "Colonial returns in Punjab assigned people to religious categories, including families from subordinated caste groups. Religious affiliation could offer ways to organise. Land ownership and access to work still affected what families could change.",
               "sources": [
                 "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/limits-of-conversion-caste-labor-and-the-question-of-emancipation-in-colonial-panjab/7BE9EA08A9A7DD8432B6054B51CD6407"
               ]
@@ -280,17 +285,17 @@
           ]
         },
         {
-          "heading": "Colonial categories and political coalitions",
+          "heading": "Census categories, movements and repression",
           "paragraphs": [
             {
-              "text": "From the late nineteenth century, British census officials sought to place people in standardized categories of caste and religion. The results gave officials and political organizers figures for the size of communities. The 1909 Morley–Minto reforms gave Muslim voters on designated rolls separate electorates for some legislative seats, giving religious identification a formal role in political representation.",
+              "text": "From the late nineteenth century, British censuses standardised categories of caste and religion. The 1909 reforms gave designated Muslim voters separate electorates for some seats.",
               "sources": [
                 "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/limits-of-conversion-caste-labor-and-the-question-of-emancipation-in-colonial-panjab/7BE9EA08A9A7DD8432B6054B51CD6407",
                 "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/colonial-anthropology-and-the-decline-of-the-raj-caste-religion-and-political-change-in-india-in-the-early-twentieth-century1/02280B35046E25813BFAC3C9C97117B3"
               ]
             },
             {
-              "text": "In 1905 British authorities divided Bengal and made Dhaka the capital of Eastern Bengal and Assam. The All-India Muslim League was founded in Dhaka the following year. The division provoked opposition and was reversed in 1911. After the First World War, Gandhi and Congress joined Khilafat activists, who sought to preserve the Ottoman caliphate, in the Non-Cooperation campaign against British rule.",
+              "text": "The division of Bengal in 1905 made Dhaka a provincial capital. The Muslim League was founded there the next year. British authorities reversed the division in 1911. After World War I, Congress and Khilafat activists joined in non-cooperation.",
               "sources": [
                 "https://assets.cambridge.org/97811084/73699/frontmatter/9781108473699_frontmatter.pdf",
                 "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6363F4902DA5D4F82FA351F5F0B3CFEC/9780511497384int_p1-16_CBO.pdf/introduction.pdf",
@@ -298,14 +303,15 @@
               ]
             },
             {
-              "text": "In 1921 Muslim Mappila peasants in Malabar rose against colonial authority amid long-standing conflicts over land and rent. Some rebels attacked Hindu civilians and temples. British forces suppressed the uprising, and colonial courts imposed mass convictions.",
+              "text": "In 1921, Muslim Mappila peasants in Malabar rose amid conflicts about rent and land. Some rebels attacked Hindu civilians and temples. British forces suppressed the uprising, followed by mass convictions.",
               "sources": [
                 "https://academic.oup.com/book/33051/chapter-abstract/281532838",
                 "https://academic.oup.com/book/33020/chapter/280486077",
                 "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/mappilla-rebellion-1921-peasant-revolt-in-malabar/DE09865655D6BFD23271D668C3627FCE"
               ]
             }
-          ]
+          ],
+          "period": "Colonial rule"
         },
         {
           "heading": "Selected dates",
@@ -441,10 +447,10 @@
           ]
         },
         {
-          "heading": "Epilogue — Partition in 1947",
+          "heading": "Partition and forced migration",
           "paragraphs": [
             {
-              "text": "As British rule ended in August 1947, Partition created independent India and Pakistan and divided Punjab and Bengal. The boundary awards became public after independence. Lahore and Amritsar, neighbouring cities separated by the new border, experienced attacks, forced departures and refugee resettlement. Across the new states millions fled or moved. Hindu, Muslim and Sikh families lost relatives and homes. Survivor testimony also documents abduction, forced marriage and other sexual violence.",
+              "text": "Partition created India and Pakistan and divided Punjab and Bengal. Violence and forced departures affected cities such as Lahore and Amritsar. Millions moved or fled, and survivors described killings, abduction and sexual violence across communities.",
               "sources": [
                 "https://www.cambridge.org/core/journals/modern-asian-studies/article/tale-of-two-cities-the-aftermath-of-partition-for-lahore-and-amritsar-19471957/75D1667BFB03A63CAD4D19FCD037DC29",
                 "https://www.nationalarchives.gov.uk/education/teaching-resources/partition-of-british-india/",
@@ -453,13 +459,14 @@
               ]
             },
             {
-              "text": "In Punjab the upheaval around the transfer of power was especially concentrated. Bengal saw waves of displacement over a longer period, with Hindu refugees leaving East Bengal and Muslims moving east from India. Who could remain or return depended on local security, property and the policies of the new states.",
+              "text": "Much of Punjab’s displacement was concentrated around 1947. Bengal saw further waves over a longer period. Security, property and the policies of the new states shaped who could stay, leave or return.",
               "sources": [
                 "https://www.cambridge.org/core/journals/modern-asian-studies/article/tale-of-two-cities-the-aftermath-of-partition-for-lahore-and-amritsar-19471957/75D1667BFB03A63CAD4D19FCD037DC29",
                 "https://www.cambridge.org/core/journals/itinerario/article/partition-of-india-bengali-new-jews-and-refugee-democracy-transnational-horizons-of-indian-refugee-political-discourse/1B7D428F55EA13245AD730EB4C68BD23"
               ]
             }
-          ]
+          ],
+          "period": "August 1947 and after"
         }
       ],
       "sources": [

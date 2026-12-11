@@ -492,7 +492,8 @@
         }
       ],
       "relatedGuideIds": [
-        "world-rosetta-stone"
+        "world-rosetta-stone",
+        "world-alexandria-library"
       ],
       "referenceMaps": [
         {
@@ -516,7 +517,7 @@
       "category": "subjects",
       "title": "The Rosetta Stone",
       "description": "Read the three scripts on the stone, compare translations and follow the fragment from the Nile Delta to London.",
-      "intro": "Egyptian priests issued a decree in 196 BCE honoring Ptolemy V. A broken copy found near Rashid in 1799 carries it in three scripts. Select a register on the photograph to see what survives and open a translation.",
+      "intro": "In 196 BCE, Egyptian priests issued a decree honoring Ptolemy V. Read its closing order in English below the photograph, then follow the full text line by line in the published translation. Select a register on the photograph to see what survives in each script.",
       "scope": "Compare the three registers, then follow the decree’s original setting, the fragment’s discovery and the transfer to Britain.",
       "map": {
         "bounds": [
@@ -605,6 +606,20 @@
                 "https://www.attalus.org/egypt/rosettastone.html",
                 "https://doi.org/10.1515/9783111608051-010",
                 "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf"
+              ]
+            },
+            {
+              "text": "The opening names the king and the priests and dates the meeting. The decree then credits Ptolemy with gifts to temples, reductions in dues, the release of prisoners, and the defeat of rebels at Lycopolis. These are the honors publicly claimed for him by the council.",
+              "sources": [
+                "https://github.com/GITenberg/The-Rosetta-Stone_48649/blob/master/48649-0.txt",
+                "https://www.attalus.org/egypt/rosettastone.html"
+              ]
+            },
+            {
+              "text": "The council orders temples to honor him with statues, golden shrines, processions, and annual and monthly observances. Priests are to add his cult to their titles. The last instruction calls for copies of the decree in all three scripts in temples of the first, second and third ranks.",
+              "sources": [
+                "https://github.com/GITenberg/The-Rosetta-Stone_48649/blob/master/48649-0.txt",
+                "https://www.attalus.org/egypt/rosettastone.html"
               ]
             }
           ]
@@ -777,6 +792,10 @@
         {
           "title": "Alexandra Nespoulous-Phalippou · The Memphis Decree and its surviving copies",
           "url": "https://doi.org/10.1515/9783111608051-010"
+        },
+        {
+          "title": "E. A. Wallis Budge — The Rosetta Stone, British Museum, 1913",
+          "url": "https://github.com/GITenberg/The-Rosetta-Stone_48649/blob/master/48649-0.txt"
         }
       ],
       "relatedGuideIds": [

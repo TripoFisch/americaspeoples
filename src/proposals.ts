@@ -1,7 +1,7 @@
 import type { EvidenceRecord, Proposal, SharePackage } from "./model";
 import { validateRecord } from "./validation";
 // Correction exports preserve both the original and proposed record. Keep this
-// finite byte budget separate from spreadsheet ZIP/row limits and schema checks.
+// byte budget independent of the record count and schema checks.
 export const MAX_PACKAGE_BYTES = 96_000_000;
 export const MAX_PROPOSALS = 12000;
 export function canonical(value: unknown): string {
@@ -18,6 +18,7 @@ export function canonical(value: unknown): string {
   return JSON.stringify(value);
 }
 function proposalContent(p: Proposal): string {
+  // Older spreadsheet imports regenerated timestamps when the same file was converted.
   if (!p.id.startsWith("bulk-")) return canonical(p);
   const { createdAt, updatedAt, ...content } = p;
   return canonical(content);

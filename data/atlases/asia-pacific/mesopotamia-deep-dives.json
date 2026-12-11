@@ -10,7 +10,7 @@
       "category": "subjects",
       "title": "Mesopotamia and the lives written on clay",
       "description": "Follow cuneiform across the Tigris and Euphrates, from early accounts at Uruk to merchants’ letters, school exercises and the collections at Nineveh.",
-      "intro": "Someone counted barley. Someone borrowed silver. A pupil copied the signs on the other side of a clay tablet. These objects record the work of people who rarely appear by name in monuments, as well as the ambitions of the merchants, officials and kings who employed scribes.",
+      "intro": "Look at the work written on clay. A ration tablet counts grain, a letter records a shortage, and a school exercise preserves a pupil’s practice. The map links those objects to cities and collections across the region.",
       "scope": "Selected writing sites in the Tigris and Euphrates river systems and connected sites in Anatolia and Iran, from the late fourth millennium BCE through the first millennium BCE. Dates are approximate unless a specific year is given.",
       "map": {
         "bounds": [
@@ -160,21 +160,22 @@
               "https://www.iranicaonline.org/articles/rawlinson-ii/"
             ]
           }
-        ]
+        ],
+        "heading": "Writing, archives and schools along the Tigris and Euphrates"
       },
       "sections": [
         {
-          "heading": "From counters and signs to writing",
+          "heading": "Counting goods and making wedges",
           "paragraphs": [
             {
-              "text": "The earliest large group of surviving clay records in southern Mesopotamia comes from Uruk in the late fourth millennium BCE. Tablets marked with numerals and signs recorded commodities such as grain. The system is called proto-cuneiform. Many signs probably denoted goods, quantities or officials, but readings of individual signs and the language underlying the earliest records remain uncertain. One tablet attributed to Uruk appears to account for malt and barley groats.",
+              "text": "Early clay accounts from Uruk use signs and numbers for goods and quantities. This writing is called proto-cuneiform. Some readings remain uncertain. One tablet appears to record malt and barley groats.",
               "sources": [
                 "https://www.metmuseum.org/essays/the-origins-of-writing",
                 "https://www.metmuseum.org/art/collection/search/327385"
               ]
             },
             {
-              "text": "Scribes increasingly impressed the tips of their styluses into moist clay, leaving the wedges that give cuneiform its name. Signs could represent words, syllables or categories such as divine names. Sumerian and Akkadian are different languages that used cuneiform. Akkadian also had varieties, including the Assyrian and Babylonian forms found in letters and records from different regions and centuries.",
+              "text": "Scribes later pressed wedges into clay. Signs could represent words or syllables, among other uses. Both Sumerian and Akkadian were written in cuneiform.",
               "sources": [
                 "https://www.metmuseum.org/essays/the-origins-of-writing",
                 "https://oracc.museum.upenn.edu/dcclt/intro/lexical_intro.html",
@@ -182,13 +183,14 @@
                 "https://whc.unesco.org/en/list/1222/"
               ]
             }
-          ]
+          ],
+          "period": "Late fourth millennium BCE"
         },
         {
-          "heading": "Counting work, equipment and food",
+          "heading": "Rations, tools and wages",
           "paragraphs": [
             {
-              "text": "The cities of the lower Tigris and Euphrates grew in a landscape of channels and wetlands. Their institutions collected and issued goods, and the accounts show what administrators chose to measure. One early tablet records individual allocations of copper knives. A Girsu tablet calculates categories of barley rations, including those assigned to enslaved women and children. Later accounts from Umma record barley and bread for female workers and their sons, or distinguish labour spent ploughing and harrowing fields. Such records tell us more about how institutions assigned work and provisions than about how recipients experienced it.",
+              "text": "One tablet records allocations of copper knives. Others count barley rations for workers, including enslaved women and children. Administrators’ choices about what to count tell us about institutions and their demands.",
               "sources": [
                 "https://whc.unesco.org/en/list/1481/",
                 "https://www.metmuseum.org/art/collection/search/325500",
@@ -197,45 +199,47 @@
               ]
             },
             {
-              "text": "Work could also be counted in days. A tablet attributed to Umma calculates the time needed to clear grass and thornbush and sets barley wages for hired workers. It names a foreman and identifies a scribe through a cylinder seal. The account ties a particular field, a work schedule and a rate of pay together on a tablet that fits in one hand.",
+              "text": "An account from Umma sets wages in barley for clearing land. It names a foreman and identifies a scribe through a seal. A small tablet could record who did the work and how it was paid.",
               "sources": [
                 "https://www.metmuseum.org/art/collection/search/324536",
                 "https://resources.metmuseum.org/resources/metpublications/pdf/Cuneiform_Texts_in_The_Metropolitan_Museum_of_Art_Volume_I_Tablets_Cones_and_Bricks_of_the_Third_.pdf",
                 "https://cdli.earth/artifacts/20116"
               ]
             }
-          ]
+          ],
+          "period": "Work and provisions"
         },
         {
-          "heading": "Merchants, households and disputes",
+          "heading": "Letters, contracts and disputes",
           "paragraphs": [
             {
-              "text": "In the early second millennium BCE, merchants based in Ashur traded with communities across Anatolia. At Kaneš, a major trading centre, merchants’ archives contain loans, commercial memoranda and letters to business partners and family members. Caravans carried tin and textiles. Clay letters carried questions and orders. For some documents, seals impressed on a clay envelope identified participants or witnesses. Opening the envelope exposed the tablet inside.",
+              "text": "Kaneš archives preserve loans, business letters and messages to relatives from merchants trading with Ashur. Clay envelopes could carry seals that identified the people involved.",
               "sources": [
                 "https://www.metmuseum.org/essays/the-old-assyrian-period",
                 "https://www.metmuseum.org/art/collection/search/325846"
               ]
             },
             {
-              "text": "Two merchants in a lawsuit from Kaneš each claimed a private archive and accused the other of stealing its contents. The documents and cylinder seals inside were worth fighting over, and some tablets had been entrusted to the archive by other people. A household’s clay records could establish debts, transactions and claims long after the goods had moved on. The surviving text records testimony and a request to transfer the case to Ashur. The outcome remains unknown.",
+              "text": "A lawsuit at Kaneš records two merchants claiming the same archive. Its tablets and seals could help establish debts and ownership. Their written testimony survives, but the verdict is unknown.",
               "sources": [
                 "https://www.metmuseum.org/art/collection/search/325846"
               ]
             },
             {
-              "text": "Centuries later, records found at Nineveh preserve other kinds of business. A delivery contract lists what is due if the recipient never receives a promised donkey mare and her young. In a separate letter, blacksmiths list what they have delivered and explain that they have run out of firewood. The contract sets terms in advance. The letter documents an obstacle the workers wanted someone in authority to address.",
+              "text": "At Nineveh, one contract sets terms for failure to deliver a donkey mare and her young. Another letter reports that blacksmiths have run out of firewood. Together they show how records could promise work or document what prevented it.",
               "sources": [
                 "https://oracc.museum.upenn.edu/saao/saa14/P224962",
                 "https://oracc.museum.upenn.edu/saao/saa16/P313428"
               ]
             }
-          ]
+          ],
+          "period": "Trade and households"
         },
         {
-          "heading": "How a scribe learned",
+          "heading": "A teacher’s model and a pupil’s copy",
           "paragraphs": [
             {
-              "text": "A small round exercise tablet preserves a teacher’s model on one face and a pupil’s practice on the other. More advanced exercises from Nippur and other cities included word lists, metrology and sample contracts before students copied literary compositions. Model contracts taught the language of loans, leases, marriages and other transactions. A contract on a school tablet may therefore be evidence of instruction, even when its formula resembles a real agreement.",
+              "text": "One exercise tablet holds a teacher’s model on one face and a pupil’s practice on the other. Students copied word lists, measures and specimen contracts before harder texts. A school copy may resemble a legal agreement without documenting an actual transaction.",
               "sources": [
                 "https://oracc.museum.upenn.edu/obmc/oldbabylonianschool/index.html",
                 "https://www.metmuseum.org/art/collection/search/321878",
@@ -243,13 +247,14 @@
                 "https://oracc.museum.upenn.edu/dcclt/intro/lexical_intro.html"
               ]
             }
-          ]
+          ],
+          "period": "Learning to write"
         },
         {
-          "heading": "Libraries and the survival of stories",
+          "heading": "How stories and notes survived",
           "paragraphs": [
             {
-              "text": "Cuneiform preserved proverbs, incantations, reports and literature alongside everyday documents. Akkadian poems about Gilgamesh and stories about a great flood are attested in the Old Babylonian period. Much later, Ashurbanipal acquired and copied texts for royal collections at Nineveh. Short scribal notes called colophons can identify ownership or link a tablet to a particular collection. Other collections belonged to temples or private individuals. At Nineveh, nineteenth-century excavations recovered many fragments whose exact findspots were rarely recorded.",
+              "text": "Old Babylonian works preserve stories of Gilgamesh and a flood. Later, copies collected under Ashurbanipal carried short scribal notes that sometimes identify owners. Temples and private households had collections as well. The exact findspots of many Nineveh fragments have been lost.",
               "sources": [
                 "https://www.metmuseum.org/essays/the-isin-larsa-and-old-babylonian-periods-2004-1595-b-c",
                 "https://oracc.museum.upenn.edu/asbp/rlasb/AssemblingtheLibrary/index.html",
@@ -257,13 +262,14 @@
                 "https://ccp.yale.edu/introduction/cities-and-libraries"
               ]
             }
-          ]
+          ],
+          "period": "Libraries and collections"
         },
         {
-          "heading": "Reading the wedges again",
+          "heading": "Reading the objects again",
           "paragraphs": [
             {
-              "text": "Darius I’s inscription at Bisotun presents related accounts of his rise to power in Old Persian, Elamite and Babylonian. In the nineteenth century, scholars including Henry Rawlinson and Edward Hincks tested readings of cuneiform against multiple texts. In 1857, a comparison of independently prepared translations of an Assyrian inscription helped establish that the methods worked. Faded signs, broken edges and uncertain names still produce different readings. A translator’s brackets often identify words lost or restored rather than intact writing.",
+              "text": "Bisotun’s versions in Old Persian, Elamite and Babylonian helped nineteenth-century scholars compare readings. Later comparisons tested the method. Even today, damaged signs and missing passages can leave several interpretations.",
               "sources": [
                 "https://whc.unesco.org/en/list/1222/",
                 "https://www.iranicaonline.org/articles/rawlinson-ii/",
@@ -271,7 +277,7 @@
               ]
             },
             {
-              "text": "Clay can survive where other writing materials decay. Some archives, including houses at Kaneš, were preserved by destruction and fire. Archaeologists and conservators document findspots, photograph each surface and sometimes scan tablet fragments or sealed clay envelopes. Digital catalogues let readers trace an edition to the object and compare different readings. An image presents the marks on an object. A transliteration identifies signs using another writing system, and a translation offers an interpretation of the text.",
+              "text": "Photographs and scans show the object. Transliteration identifies its signs in another writing system, and translation interprets the text. Archaeologists also record where tablets were found, including deposits preserved by fires.",
               "sources": [
                 "https://www.metmuseum.org/art/collection/search/325846",
                 "https://www.britishmuseum.org/sites/default/files/2022-11/Scientific_Research_newsletter_Issue_4_2018.pdf",
@@ -279,7 +285,8 @@
                 "https://oracc.museum.upenn.edu/dcclt/intro/lexical_intro.html"
               ]
             }
-          ]
+          ],
+          "period": "Decipherment and digital access"
         },
         {
           "heading": "Dates and surviving records",
@@ -494,7 +501,9 @@
       "relatedGuideIds": [
         "world-uruk-babylon-nineveh",
         "world-everyday-writing",
-        "world-egyptian-writing"
+        "world-egyptian-writing",
+        "world-babylonia",
+        "world-alexandria-library"
       ]
     }
   ]

@@ -9,7 +9,7 @@
       "category": "subjects",
       "title": "Europe: departures, returns and American connections",
       "description": "Ports, passages and return journeys linked to the same dated voyages already shown in the Americas and Pacific atlas.",
-      "intro": "Follow the voyages beyond the edge of one regional map. A departure port, an island stop and a return anchorage are parts of the same journey, with the same evidence and the same limits on what can be reconstructed.",
+      "intro": "Choose a port or offshore sighting, then open the voyage list to follow the same journey into another region. Plymouth, Palos and Sanlúcar mark different departures. Lisbon appears as a later stop on a return journey.",
       "scope": "This directory connects the existing voyage catalogue across regional guides. It does not add speculative stages or change the shared movie. Representative mapped anchors introduce the area; the complete dated regional list follows below.",
       "map": {
         "bounds": [
@@ -179,51 +179,55 @@
               "https://www.gutenberg.org/files/6317/6317-h/6317-h.htm"
             ]
           }
-        ]
+        ],
+        "heading": "Departure ports, returns and offshore sightings"
       },
       "sections": [
         {
-          "heading": "One journey across several regions",
+          "heading": "What a map marker tells you",
           "paragraphs": [
             {
-              "text": "The dated lists retain each itinerary’s original descriptions. A documented landfall, a roadstead stay and a passage offshore are different kinds of evidence. Where the source leaves a gap, a linking animation is an illustration rather than a recovered daily ship track.",
+              "text": "Each entry carries the original description from the dated itinerary. Landing, lying at anchor and sighting a coast from offshore are different events. An animated line across an undocumented interval illustrates the connection.",
               "sources": [
                 "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text",
                 "https://darwin-online.org.uk/content/contentblock?itemID=A575&basepage=1&viewtype=text",
                 "https://ems.kcl.ac.uk/content/etext/e020.html"
               ]
             }
-          ]
+          ],
+          "period": "Following an itinerary"
         },
         {
-          "heading": "Read departures and returns together",
+          "heading": "Read a port visit in sequence",
           "paragraphs": [
             {
-              "text": "The same port can occur more than once in a journey, and several expeditions can share a harbor. Keeping those visits separate makes it possible to follow preparation, outbound movement and return without turning a port into one timeless event.",
+              "text": "A ship can call at the same harbour more than once. Open each dated visit to see whether the ship was preparing to depart, underway or coming home. Several expeditions can use the same harbour in different years.",
               "sources": [
                 "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text",
                 "https://darwin-online.org.uk/content/contentblock?itemID=A575&basepage=1&viewtype=text",
                 "https://ems.kcl.ac.uk/content/etext/e020.html"
               ]
             }
-          ]
+          ],
+          "period": "Outbound and return visits"
         },
         {
-          "heading": "3. Archival Coverage, Monsoon / Seasonal Constraints & Limits of Sea-Lane Maps",
+          "heading": "How gaps enter a voyage map",
           "paragraphs": [
             {
-              "text": "Historical route lines connecting Plymouth, departure, Palos, departure, Sanlúcar de Barrameda, departure aggregate recurring seasonal sailing tracks, diplomatic dispatches, and coastal provisioning harbors documented in Europe: departures, returns and American connections rather than claiming every vessel followed identical GPS coordinates in every year.",
+              "text": "Darwin’s account links particular passages and stops to dates. The line connecting them gives the sequence of the journey rather than a log of the ship’s position at every moment.",
               "sources": [
                 "https://darwin-online.org.uk/content/contentblock?itemID=F10.2&basepage=1&viewtype=text"
               ]
             },
             {
-              "text": "Unequal archival survival—where European admiralty logs or monumental stone harbors outnumber wooden dhow, outrigger, and domestic reed-papyrus records—makes comparative archaeological shipwrecks and bilingual inscriptions essential for reading ocean history evenly.",
+              "text": "Edited extracts from letters or voyage records reflect what was recorded and what survives. The documentation is uneven, and journeys with sparse surviving records are harder to reconstruct.",
               "sources": [
                 "https://darwin-online.org.uk/content/contentblock?itemID=A575&basepage=1&viewtype=text"
               ]
             }
-          ]
+          ],
+          "period": "Reading the records"
         }
       ],
       "sources": [

@@ -16,13 +16,19 @@
 
 `physical-data.ts` owns climate-catalog loading state, source snapshot selection and caches. A partial/failed hazard download is never interpreted as an empty catalog. `latest-request-cache.ts` owns bounded concurrent loads and the latest desired snapshot: always drain queued current work after success or failure, and never let an old failure own a new selection's status. `physical-rules.ts` contains pure classification, `physical-reference.ts` source descriptions and editorial ocean geometry, `physical-review.ts` full-source markup, and `physical-page.ts` the catalog UI. `physical.ts` is a small feature facade, not a second data store.
 
-`main.ts` connects controllers, shared UI state and route-generation guards. Keep page-specific rendering out of this coordinator. `about-page.ts` contains the method/privacy explanation. Async work must check its route/request generation, and page teardown must abort search work. Imported text and source links continue through escaping and URL validation.
+`atlas-route.ts` classifies hash routes and their parameters without changing the DOM. Test aliases, the active navigation tab and map query parameters here. `main.ts` connects the route to page controllers and owns teardown. Async work checks its route generation before mounting a view so a late response cannot replace a newer page. Page teardown aborts pending search work.
+
+`atlas-view.ts` partitions dated and undated evidence for each surface while preserving catalogue order. Movie rendering treats the dated evidence interval and its later map visibility as separate decisions. A selected correction can have different dates from its published base, so selection identity includes the proposal key.
+
+`story-player.ts` determines chapter holds and transitions. `shared-movie.ts` aligns that clock with exact record and voyage dates inside the selected year. The published catalogues are replaced as a unit, so their date and record indexes can be reused by array identity. Mutable proposal previews stay in `record-view.ts`. `story-details.ts` owns the evidence notes and links shared by contextual movies and independent topics. Imported text and source links continue through escaping and URL validation.
 
 ## Verification
 
-Run `npm run verify:release` with `PYTHON_PATH` and, if needed, `BROWSER_PATH` set. The command stops at the first failed phase and verifies unit/type/data contracts, the production build/database, actual Python API, complete workbook flow, all current browser suites and the extracted self-host bundle. `--list` lists phases without running them. Verification does not deploy.
+Run `npm run verify:release` with `PYTHON_PATH` and, if needed, `BROWSER_PATH` set. The command stops at the first failed phase and verifies unit/type/data contracts, the production build/database, actual Python API, JSON proposal flow, all current browser suites and the extracted self-host bundle. `--list` lists phases without running them. Verification does not deploy.
 
-Benchmarks are diagnostic, not pass/fail wall-clock assertions: run `npm run benchmark` and `node scripts/benchmark-render.mjs`. Compare before/after on the same machine and workload; deterministic complexity/parity tests enforce the important algorithmic invariants.
+Run `npm run typecheck` for the TypeScript lint checks as well as type errors. CI rejects unused locals and parameters, unreachable statements and accidental switch fallthrough. Run `python3 -m unittest discover -s server -p 'test_*.py'` after building to cover the API, deployment and release retention.
+
+Run `npm run benchmark` and `node scripts/benchmark-render.mjs` to measure playback and rendering. Compare results on the same machine and workload. Unit tests check date and route behavior independently of wall-clock timings.
 
 Historical integration scripts are editorial one-offs, not normal build steps. Several depend on private intake archives outside the repository and mutate published JSON. Read their docstrings and source assumptions before running them. The normal release builder does not rerun those scripts or publish private report copies. New information needs source access, chronology, geography, ambiguity and attribution review; repeated generated summaries are not independent corroboration.
 
@@ -30,10 +36,9 @@ For production installation, resource limits, API routes and rollback, use [DEPL
 
 ## Reproducible builds
 
-`npm run build` must produce the same committed outputs (`sites/sources-attributions.*`, the researched XLSX template) on any checkout. Everything it reads is in git:
+`npm run build` must produce the same committed outputs (`sites/sources-attributions.*`) on any checkout. Everything it reads is in git:
 
 - The paleoclimate download cache, `data/physical-sources/paleo/`, is committed. `python3 scripts/restore-paleo-cache.py --verify` checks every file against the SHA-256 and size in `data/physical-sources/paleoclimate-manifest.json`; without `--verify` it re-downloads anything missing or damaged. The attribution build fails if the cache is absent rather than publishing a smaller credits file.
-- The XLSX template is only rewritten when a sheet actually changes, so a build does not churn it.
 - `data/intake/` remains private working material and is not read by the build or tests.
 
 After a build, `git status` should show no changes unless data or code changed. CI (`.github/workflows/ci.yml`) runs typecheck, unit tests, dataset validation, the build and the API tests.

@@ -12,7 +12,7 @@
       "category": "origin-stories",
       "title": "Where Did We Come From? Origin & Creation Stories Across World Cultures and Religions",
       "description": "Master thematic gateway comparing how world religions, Indigenous oral traditions and ancient epics answer 'where did we come from?'—kept carefully distinct from the factual fossil and genomic atlas.",
-      "intro": "On the main interactive atlas, pins trace dated stones, fossils, potsherds, and genomes. In this Master Section of Origin Stories, we listen to a completely different register of human knowledge: what diverse peoples across every inhabited continent decided they came from—their sacred texts, creation songs, Emergence ladders, cosmic eggs, sky-earth separations, and pottery-clay ancestors.",
+      "intro": "Begin with accounts of earth brought up from water, sky separated from land, or people formed from clay. Follow the regional guides for specific tellings, their languages and the communities that preserve them.",
       "scope": "Global comparative synthesis of religious and Indigenous creation traditions linking dedicated regional guides for Australia, Asia-Pacific, North & Middle America, South America, Africa, and the Near East & Europe.",
       "sources": [
         {
@@ -53,6 +53,7 @@
         }
       ],
       "map": {
+        "heading": "Places connected with selected written and living origin traditions",
         "bounds": [
           -155,
           -45,
@@ -145,17 +146,18 @@
       },
       "sections": [
         {
-          "heading": "1. Why this Master Section exists alongside the Factual Map",
+          "heading": "Where the accounts come from",
+          "period": "Reading the traditions",
           "paragraphs": [
             {
-              "text": "Every archaeological record on the main globe maps material traces—flaked cobbles, radiocarbon charcoal, pottery, inscriptions, and ancient genomes. Yet human history is never only stones and bones: across every continent, communities answered the existential question 'Where did we come from?' through poetry, sacred law, temple liturgy, and oral memory centuries or millennia before modern stratigraphy.",
+              "text": "Origin accounts survive in songs, oral teachings, sacred texts and inscriptions. Some are shared publicly in several versions, and others are told in particular settings. The regional guides identify the version or community where the sources permit.",
               "sources": [
                 "https://doi.org/10.4102/hts.v76i1.5853",
                 "https://doi.org/10.5040/9798400633393"
               ]
             },
             {
-              "text": "Keeping these traditions in their own clearly labeled Master Section respects both disciplines: physical science tests physical timelines without pressing poetic symbolism into radiocarbon dates, while world religions and Indigenous epistemologies speak authentically on their own terms as profound statements about moral kinship, land stewardship, language, and human dignity.",
+              "text": "These stories speak about kinship, responsibility and the beginnings of the world in different ways. The atlas links them with places associated with their transmission. Archaeological dates elsewhere in the atlas describe other evidence, such as a burial, an inscription or a tool.",
               "sources": [
                 "https://doi.org/10.3390/rel17020245",
                 "https://doi.org/10.4102/hts.v77i4.6896"
@@ -164,10 +166,11 @@
           ]
         },
         {
-          "heading": "2. Six Recurrent Ways Humanity Told Its Beginning",
+          "heading": "Words, water, earth and living landscapes",
+          "period": "Recurring themes",
           "paragraphs": [
             {
-              "text": "Comparative historians of religion (including Witzel, Leeming, Eliade, and Long) observe six recurring narrative families globally—often blended vividly inside a single culture: (1) Creation by Sovereign Word or Thought *ex nihilo* (Memphite Ptah's heart-and-tongue, Genesis 1, Qur'anic *Kun fa-yakūn*, Guarani Ñamandú's pre-earth sacred language *Ayvu*); (2) Earth-Diver & Primeval Mound emergence from boundless water (Haudenosaunee Muskrat onto Turtle Island, Yoruba Odùduwà lowering sand onto primeval ocean from Ilé-Ifẹ̀'s golden chain, Heliopolitan Nun mound); (3) Sky-Earth Separation & World Parents pushed apart to admit light (Māori Tāne-mahuta separating Ranginui and Papatūānuku, Chinese Pangu cracking chaos egg Hundun, Egyptian Shu lifting Nut above Geb).",
+              "text": "Speech gives form to the world in accounts of Ptah and in Genesis. In some Haudenosaunee tellings, earth brought up from water becomes Turtle Island. Māori accounts of the separation of Ranginui and Papatūānuku describe how light enters the world. Compare the individual accounts before drawing parallels.",
               "sources": [
                 "https://doi.org/10.3390/rel17020245",
                 "https://doi.org/10.1093/acprof:oso/9780195367461.001.0001",
@@ -175,7 +178,7 @@
               ]
             },
             {
-              "text": "Three further patterns shape human bodily origins: (4) Potter's Clay, Wood & Breath—fashioning humans lovingly from damp earth, red ochre, driftwood, or yellow maize (Mesopotamian Atrahasis/Enki & Ninmah, Abrahamic clay-and-spirit Adam, Egyptian Khnum's potter's wheel, Kulin Bunjil, Chinese Nüwa, K'iche' Maya Popol Vuh maize ancestors, Māori Hine-ahu-one at Kurawaka, Norse Ask & Embla); (5) Underground Emergence through layered cosmic rooms (Diné *Diné Bahaneʼ*, Hopi *Sipapu*, Zulu *Uhlanga* reed-bed, Andean *paqarinas*); and (6) Ancestral Songlines & Landscape Law across Indigenous Australia—where ancestral creators shaped country, laws, waterholes, and spirit-children simultaneously across an eternal Everywhen (*Tjukurpa*, *Wangarr*, *Nyitting*).",
+              "text": "Clay is used to make people in Atrahasis, while the K’iche’ Popol Vuh tells of people made from maize. Some Diné and Hopi traditions tell of emergence through layered worlds. Aboriginal Australian accounts connect ancestral beings with particular lands, waters and laws. Each belongs to its own community and place.",
               "sources": [
                 "https://doi.org/10.5040/9798400633393",
                 "https://doi.org/10.1163/ej.9789004157651.i-424.11"
@@ -247,16 +250,17 @@
           ]
         },
         {
-          "heading": "3. Oral Guardianship, Literary Transmission & Keeping Religious Meaning Distinct from Material Dates",
+          "heading": "Why the version and setting matter",
+          "period": "Transmission and care",
           "paragraphs": [
             {
-              "text": "Transmission matters when reading Where Did We Come From? Origin & Creation Stories Across World Cultures and Religions: temple inscriptions, early manuscripts compiled during cultural contact, and living oral recitations often carry poetic genealogies, ethical imperatives toward land and kin, and layered symbolic epochs that lose nuance if flattened into literal geological years.",
+              "text": "An inscription, a manuscript and a living recitation reach readers through different histories. A surviving copy can tell us when someone recorded a version. A spoken telling may depend on the speaker, audience, language and occasion.",
               "sources": [
                 "https://doi.org/10.3390/rel17020245"
               ]
             },
             {
-              "text": "By placing these sacred narratives inside the Master Section of Origin Stories alongside links to archaeological companions, readers can honor what communities teach about ultimate purpose and human relatedness while inspecting radiocarbon and fossil dates separately on the atlas.",
+              "text": "Read the regional pages for the sources cited beside each example. Where communities share public guidance about access or retelling, that guidance belongs with the account.",
               "sources": [
                 "https://doi.org/10.1093/acprof:oso/9780195367461.001.0001"
               ]

@@ -73,6 +73,21 @@ test('all published guide connections resolve and early activity comprises ten s
  assert.ok(early.relatedGuideIds?.includes('world-pre-1ma-world')&&early.relatedGuideIds?.includes('world-australopithecus-fossils'));
  for(const g of guides){const m=worldMapLayout(g);assert.ok(m.height>=599&&m.height<=1201,g.id);}
 });
+test('infrastructure and library guides share terrain with matching coordinates',async()=>{
+ const guides=await readWorldGuides();
+ const byId=new Map(guides.map(g=>[g.id,g]));
+ const terrain = JSON.parse(readFileSync('data/guide-terrain/sources.json','utf8')).maps as {id:string;bounds:number[];file:string}[];
+ for(const id of ['world-greek-roads-and-public-works','world-babylonia','world-alexandria-library']){
+  const g=byId.get(id)!;
+  const background=terrain.find(map=>map.id===g.map.terrainId)!;
+  assert.equal(readFileSync('data/guide-terrain/'+background.file).subarray(8,12).toString(),'WEBP',id);
+  assert.deepEqual(worldMapLayout(g).bounds,worldMapLayout(byId.get(background.id)!).bounds,id);
+  assert.ok(g.map.points.every(p=>p.sources.length>0),id);
+ }
+ const invalid=structuredClone(guides);
+ invalid.find(g=>g.id==='world-greek-roads-and-public-works')!.map.terrainId='world-roman-empire';
+ assert.throws(()=>validateWorldGuides(invalid),/shared terrain must match/);
+});
 test('regional voyage connections retain canonical dates and reject reordered or stale anchors',()=>{
  const catalog=JSON.parse(readFileSync('data/voyages.json','utf8'));
  const {links}=JSON.parse(readFileSync('data/atlas-voyage-links.json','utf8'));

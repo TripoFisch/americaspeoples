@@ -4,7 +4,7 @@ Corrections, new sources, translations, accessible interfaces, and community kno
 
 ## Suggest historical evidence
 
-Use the app's contribution editor and download your suggestion, or open a repository issue with the place, claim, source link, and proposed correction. The editor saves privately in your browser; it does not send or publish anything. A GitHub issue or pull request is public. Do not include private information or culturally restricted knowledge.
+[Open a GitHub issue](https://github.com/TripoFisch/americaspeoples/issues/new) with the place, claim, source link, and proposed addition or correction. You can prepare a private draft in the atlas and download it as JSON. GitHub issues and pull requests are public. Do not include private information or culturally restricted knowledge.
 
 Include the historical date or range and how it was established, a source locator such as a page or section, location accuracy, disagreements, and what remains unknown. A paper's publication year is not an event date. Distinguish a community's earlier presence from colonial foundation, and documented abandonment from the end of surviving evidence. For violence, distinguish demonstrated injury or killing from uncertain cause and unknown perpetrators.
 

@@ -47,12 +47,12 @@ const sourceStories: Story[] = [
     id: "pacific-arrivals",
     title: "Across the Pacific",
     subtitle: "Arrivals, onward voyages, continuing communities",
-    description: "Begin with Pleistocene sea crossings and island occupation, then follow later Lapita and Polynesian settlement. These are different migrations, separated by many millennia.",
+    description: "Follow the crossings that brought people to Sahul, then trace the much later Lapita and Polynesian voyages through dated evidence.",
     scenes: [
       {
         id: "early-sahul", year: -63050, title: "Sea crossings long before Lapita",
-        body: "People had reached northern Australia tens of thousands of years before Lapita. The early occupation model at Madjedbebe belongs to this much older history. Reaching Sahul required sea crossings even when lower sea levels joined land that is separate today.",
-        note: "An archaeological arrival estimate does not recover a particular boat or a complete route. Today’s coastlines and relief are reference geography.",
+        body: "Madjedbebe preserves evidence of early occupation in northern Australia. Even when lower seas joined Australia and New Guinea as Sahul, reaching that landmass from the north meant crossing water. These arrivals took place tens of thousands of years before Lapita communities began moving east across the Pacific.",
+        note: "Madjedbebe dates occupation on land. Boats and the precise paths taken across the water remain unknown. The map uses today’s coastlines.",
         recordIds: ["px-madjedbebe-onset", "comparative-sahul-purposeful-voyaging"], scope: "pacific", center: [132, -8], zoom: 4,
       },
       {
@@ -119,9 +119,9 @@ const sourceStories: Story[] = [
   },
   {
     id: "hawaii-connections", title: "Hawaiʻi in a connected Pacific", subtitle: "Arrival, island exchange, and ocean trade",
-    description: "Hawaiian communities remained connected: distinguish settlement models, sourced tools, and documented maritime commerce.",
+    description: "Follow settlement estimates, stone tools exchanged between islands and the ships that later linked Hawaiʻi with ports across the Pacific.",
     scenes: [
-      {id:"hawaii-founding",year:1100,title:"Across the open ocean",body:"An East Polynesian migration brought people to Hawaiʻi. One arrival model places settlement in 940–1130 CE; precise departure islands and individual voyages remain unresolved.",note:"The route is a regional relationship. Alternative chronologies remain in the evidence library.",recordIds:["context-hawaii-arrival"],scope:"pacific",center:[-154,8],zoom:3},
+      {id:"hawaii-founding",year:1100,title:"Across the open ocean",body:"An East Polynesian migration brought people to Hawaiʻi. One arrival model places settlement in 940–1130 CE; precise departure islands and individual voyages remain unresolved.",note:"The line shows a relationship between regions inferred from settlement evidence. The evidence library includes other published chronologies.",recordIds:["context-hawaii-arrival"],scope:"pacific",center:[-154,8],zoom:3},
       {id:"hawaii-valleys",year:1350,title:"Communities after arrival",body:"Pololū Valley preserves evidence of continuing habitation on Hawaiʻi Island. People occupied the valley after the founding period, adding a local settlement history to the wider story of migration and island connections.",note:"One inhabited valley is positive evidence of people, not a map of every Hawaiian settlement.",recordIds:["history-hawaii-island-regional-occupation","hawaii-local-lapakahi"],scope:"pacific",center:[-156.4,20.5],zoom:45},
       {id:"hawaii-island-exchange",year:1700,title:"Tools move between islands",body:"Basalt used at Kahikinui on Maui came from several islands. These sourced objects make interisland exchange visible alongside local settlement and agricultural growth.",note:"The archaeological contexts span roughly 1400–1800. They do not provide an annual shipping schedule or a known date when contact stopped.",recordIds:["context-hawaii-maui-adzes","context-lanai-maui-adzes","context-kahoolawe-maui-adzes","context-oahu-maui-adzes","context-kahikinui-community"],scope:"pacific",center:[-156.8,20.8],zoom:45},
       {id:"hawaii-contested-islands",year:1782,title:"Rival rulers, connected islands",body:"Kamehameha and his allies fight Kīwalaʻō in south Kona while Kahekili retakes Kaʻuiki in east Maui. These are separate conflicts within a connected archipelago, not an inevitable march toward one kingdom.",note:"The named headland is known. Regional battle references do not pretend to locate every fighter or defensive wall.",recordIds:["hawaii-local-mokuohai","hawaii-local-kauiki"],scope:"pacific",center:[-156.3,20.3],zoom:65},
@@ -261,12 +261,12 @@ const sourceStories: Story[] = [
     id: "early-american-evidence",
     title: "Reading early American evidence",
     subtitle: "Footprints, artifacts, and debated dates",
-    description: "Visit three different kinds of early evidence. This is a comparison of sites and their chronologies, not a reconstructed migration route between them.",
+    description: "Compare three early sites and the different kinds of evidence used to date the people who were there.",
     scenes: [
       {
         id: "white-sands-trackmaking", year: -21000, title: "People leave footprints at White Sands",
-        body: "Multiple footprint horizons at White Sands document repeated human presence during the Last Glacial Maximum. Different dating methods help assess the sequence. These traces bring people into view at a particular place, without identifying their cultural affiliation or the direction from which they arrived.",
-        note: "The displayed year lies within an aggregate dating envelope, not a continuously occupied settlement. The map locator is generalized.",
+        body: "At White Sands, human footprints occur in several layers from the Last Glacial Maximum. Different dating methods help researchers check the sequence. The footprints record visits to this place. The people’s affiliations and the direction they travelled remain unknown.",
+        note: "The map uses a generalized location for the track sites. The scene year falls within the combined dating range for the layers.",
         recordIds: ["white-sands-footprints"], scope: "americas", center: [-106.17, 32.78], zoom: 5,
       },
       {

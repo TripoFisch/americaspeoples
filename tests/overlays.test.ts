@@ -5,7 +5,7 @@ import { validateRecord } from "../src/validation";
 import { makePackage, parsePackage } from "../src/proposals";
 import { newProposal } from "../src/editor";
 import { activeRecords } from "../src/time";
-import { tablesToPackage } from "../src/bulk-import";
+import { comparisonHTML, reviewHTML } from "../src/review";
 const record = () =>
   ({
     ...structuredClone(data.records[4]),
@@ -53,40 +53,6 @@ test("overlay time bounds are inclusive and independent of scrubbing direction",
     [0, 1, 1, 0, 1, 0],
   );
 });
-test("overlay-only workbook creates an explicitly typed proposal, never a migration", () => {
-  const r = record();
-  const t: any = {
-    Evidence: [],
-    Overlays: [
-      {
-        record_id: "trade-example",
-        operation: "new",
-        record_type: "event",
-        time_model: "occurrence",
-        start_year: 100,
-        start_era: "CE",
-        end_year: 110,
-        end_era: "CE",
-        title: "Test exchange connection",
-        culture_id: "unknown",
-        proposal_state: "draft",
-        overlay_type: "trade",
-        geometry_basis: "schematic",
-        geometry_geojson: JSON.stringify(r.overlay.geometry),
-        geometry_precision: r.overlay.precision,
-        geometry_source: r.overlay.provenance,
-      },
-    ],
-    Claims: [],
-    References: [],
-    ClaimSources: [],
-  };
-  const p = tablesToPackage(t, []).proposals[0];
-  assert.equal(p.record.overlay?.kind, "trade");
-  assert.equal(p.record.type, "event");
-});
-
-import { comparisonHTML, reviewHTML } from "../src/review";
 test("removing an overlay is visible in the correction comparison", () => {
   const p = newProposal(record());
   delete p.record.overlay;

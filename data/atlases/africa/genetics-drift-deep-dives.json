@@ -14,7 +14,7 @@
       "category": "subjects",
       "title": "How migration and isolation shaped human genetic variation",
       "description": "Explore how migration, contact and chance changed the frequency of inherited variants across generations.",
-      "intro": "Genetic drift is the change in how common inherited variants are through chance. Its effects are easiest to see in small populations. Migration, contact and isolation also change patterns of ancestry over time. These histories overlap and vary within regions.",
+      "intro": "Why can nearby communities have different patterns of ancestry? Start with what happens when a small group moves, then compare what studies of Sahul, Europe and the Americas reveal about migration, isolation and contact.",
       "scope": "Examples come from studies in Africa, Sahul, Europe and the Americas. Sahul was the landmass that joined Australia and New Guinea at lower sea levels.",
       "map": {
         "bounds": [
@@ -146,7 +146,8 @@
               "https://doi.org/10.1126/science.adk5081"
             ]
           }
-        ]
+        ],
+        "heading": "Ancient samples and regions discussed in genetic studies"
       },
       "sections": [
         {
@@ -161,13 +162,14 @@
                 "https://doi.org/10.1126/science.aay5012"
               ]
             }
-          ]
+          ],
+          "period": "Drift and movement"
         },
         {
-          "heading": "Population history within Sahul",
+          "heading": "Reaching Sahul and moving within it",
           "paragraphs": [
             {
-              "text": "Early populations reached Sahul by crossing islands and straits in Wallacea. Genetic studies of present-day communities find long histories of regional population structure within Australia and New Guinea.",
+              "text": "Early populations reached Sahul, the Ice Age landmass that included Australia and New Guinea, by crossing islands and straits in Wallacea. Studies of present-day communities find evidence of long histories of population structure within Sahul.",
               "sources": [
                 "https://doi.org/10.1038/nature18299",
                 "https://doi.org/10.1126/science.1211177",
@@ -185,13 +187,14 @@
                 "https://doi.org/10.1016/j.cell.2019.02.035"
               ]
             }
-          ]
+          ],
+          "period": "Australia and New Guinea"
         },
         {
-          "heading": "Ancient migration in Europe and through Beringia",
+          "heading": "Farming, steppe migration and the peopling of the Americas",
           "paragraphs": [
             {
-              "text": "Unlike Australia's deep uninterrupted regional continuity, ancient DNA from 1,600+ western Eurasians proves Europe was genetically remade twice: Anatolian farmers (~7000–4000 BCE) replaced most Mesolithic hunter-gatherers, followed by Pontic–Caspian Yamnaya steppe herders (~3000 BCE) introducing Ancient North Eurasian ancestry.",
+              "text": "Ancient DNA reflects several major changes in European ancestry. Farmers with roots in Anatolia spread into Europe in the Neolithic. Later, migrations from the Pontic–Caspian steppe brought another substantial ancestry contribution. The pattern varied in timing and scale across regions.",
               "sources": [
                 "https://doi.org/10.1038/s41586-023-06865-0",
                 "https://doi.org/10.1016/j.cell.2022.04.008",
@@ -199,7 +202,7 @@
               ]
             },
             {
-              "text": "In the Americas, ~30–40% of that same Ancient North Eurasian (Mal'ta) gene pool had fused much earlier (~24–20 ka) with an East Asian lineage before undergoing an intense thousands-of-years Beringian Standstill (~23–15 ka), then exploding southward to Patagonia within two millennia.",
+              "text": "Studies of Indigenous American ancestry find contributions from populations related to ancient East Asians and ancient northern Eurasians. Models infer a period of isolation before people spread farther into the Americas. Its exact timing, location and duration remain subjects of research.",
               "sources": [
                 "https://doi.org/10.1126/science.aab3884",
                 "https://doi.org/10.1038/nature25173",
@@ -208,13 +211,14 @@
                 "https://doi.org/10.1038/s41586-026-10406-w"
               ]
             }
-          ]
+          ],
+          "period": "Europe and Beringia"
         },
         {
-          "heading": "Structured ancestry and Population Y in South America",
+          "heading": "What researchers mean by Population Y",
           "paragraphs": [
             {
-              "text": "Even within South America's post-glacial radiation, high-resolution sequencing reveals ~1–2% excess Australo-Melanesian (*Population Y*) affinity in Amazonian Suruí, Karitiana, and ancient Lagoa Santa burials—likely inherited from deeply structured Asian/Beringian ancestral sub-lineages prior to hemispheric settlement.",
+              "text": "Some studies detect a small excess of genetic affinity to Australasian populations in comparisons with certain Indigenous South American groups or ancient samples. Population Y is a name for this statistical signal. Its source, route and timing remain uncertain.",
               "sources": [
                 "https://doi.org/10.1038/nature14895",
                 "https://doi.org/10.1073/pnas.2025739118",
@@ -278,7 +282,8 @@
                 "https://doi.org/10.1038/s41586-026-10406-w"
               ]
             }
-          ]
+          ],
+          "period": "South America"
         }
       ],
       "sources": [
@@ -435,7 +440,7 @@
       "category": "subjects",
       "title": "Archaic Interbreeding Worldwide: Neanderthals, Denisovans, Ghost Lineages & Adaptive DNA",
       "description": "Mapping every continent's inherited archaic DNA—from West African ghost hominins and European–Asian Neanderthal contacts to dual Sahul/Philippine Denisovan pulses, Tibetan EPAS1, and American MUC19.",
-      "intro": "Far from strict reproductive isolation, *Homo sapiens* hybridized repeatedly with archaic sister lineages as we spread across Eurasia, Africa, and Sahul margins—retaining key archaic immune, altitude, and metabolic alleles under natural selection.",
+      "intro": "Genomes preserve traces of contact between early human populations. Start with evidence involving Neanderthals and Denisovans, then compare what researchers can infer from DNA in living people when ancient samples are scarce.",
       "scope": "Neanderthal–Sapiens pulses (~55–40 ka), Basal Eurasian dilution, Back-to-Africa Neanderthal retention, dual/triple Denisovan lineages across Tibet/Philippines/PNG/Australia, West African ghost hominins, and *EPAS1*/*MUC19* adaptive introgression.",
       "map": {
         "bounds": [
@@ -560,14 +565,15 @@
               "https://doi.org/10.1126/science.aef8874"
             ]
           }
-        ]
+        ],
+        "heading": "Ancient DNA finds and regions discussed in ancestry studies"
       },
       "sections": [
         {
-          "heading": "Multiple Neanderthal pulses, Basal Eurasian dilution and Back-to-Africa segments",
+          "heading": "Shared DNA and later movement",
           "paragraphs": [
             {
-              "text": "Phased archaic haplotypes show the bulk of global non-African Neanderthal DNA (~1.8–2.4%) entered in a major Southwest Asian pulse ~50–45 ka, accompanied by local secondary Eurasian contacts like Bacho Kiro and East Asia.",
+              "text": "Comparisons of ancient and present-day genomes support interbreeding between Neanderthals and ancestors of people who spread across Eurasia. Ancient individuals at sites such as Bacho Kiro show that the encounters took place more than once. Dates and estimated proportions depend on the samples and models.",
               "sources": [
                 "https://doi.org/10.1038/s41467-021-26503-5",
                 "https://doi.org/10.1073/pnas.1904824116",
@@ -575,19 +581,20 @@
               ]
             },
             {
-              "text": "Crucially, modern sub-Saharan Africans are no longer considered zero-Neanderthal outgroups: later Holocene Eurasian back-migration carried ~0.3–1.5% Neanderthal tracks across East and West Africa, while 'Basal Eurasian' farmers diluted European percentages slightly below East Asian levels.",
+              "text": "Some Neanderthal-related segments also occur in African populations. Later movement from Eurasia into Africa is one contribution. Different histories of mixture affect comparisons across regions.",
               "sources": [
                 "https://doi.org/10.1038/s41467-021-26503-5",
                 "https://doi.org/10.1126/science.aef8874"
               ]
             }
-          ]
+          ],
+          "period": "Neanderthal ancestry"
         },
         {
-          "heading": "Multiple Denisovan populations from Siberia to Wallacea and Sahul",
+          "heading": "Several patterns of shared DNA",
           "paragraphs": [
             {
-              "text": "Comparing archaic segments across Tibet, Luzon (Ayta Magbukon), Papua New Guinea, and Australia uncovers at least two—possibly three—deeply diverged Denisovan lineages separated from Siberian Denisovans by hundreds of thousands of years.",
+              "text": "Denisovan-related DNA in populations from parts of Asia and Oceania differs across groups. Some models infer contributions from more than one ancient population. Few Denisovan genomes are available, so the locations and dates of the encounters remain open.",
               "sources": [
                 "https://doi.org/10.1016/j.cell.2019.02.035",
                 "https://doi.org/10.1126/science.aad9416",
@@ -595,26 +602,28 @@
                 "https://doi.org/10.1073/pnas.1904824116"
               ]
             }
-          ]
+          ],
+          "period": "Denisovan ancestry"
         },
         {
-          "heading": "Sub-Saharan Africa's 'ghost' hominin introgression",
+          "heading": "Reading the unnamed lineages",
           "paragraphs": [
             {
-              "text": "Tropical humidity prevents ancient DNA preservation in sub-Saharan Pleistocene fossils, yet site-frequency spectrum and ARG models in West and Central African genomes reveal 2–19% ancestry from a deeply diverged 'ghost' *Homo* lineage that split well before Neanderthals and modern humans.",
+              "text": "Some studies use present-day genomes to infer contributions from unsampled ancient populations in Africa. A model can also fit patterns produced by long-standing structure among early populations. Ancient samples are sparse, leaving important alternatives unresolved.",
               "sources": [
                 "https://doi.org/10.1126/sciadv.aax5097",
                 "https://doi.org/10.64898/2026.04.17.719197",
                 "https://doi.org/10.1002/ajpa.23951"
               ]
             }
-          ]
+          ],
+          "period": "Ancestry with no sampled source genome"
         },
         {
-          "heading": "Archaic deserts vs. adaptive survival toolkits (EPAS1, MUC19, HLA)",
+          "heading": "What survived from ancient encounters",
           "paragraphs": [
             {
-              "text": "Purifying selection stripped deleterious archaic DNA out of brain-expression and X-chromosome 'deserts', while positive selection preserved ready-adapted archaic variants for cold skin keratin, *HLA*/*TLR* viral immunity, Tibet's Denisovan *EPAS1* hypoxia gene, and Indigenous American *MUC19*.",
+              "text": "Some inherited DNA became rare over generations, while variants such as the Denisovan-related form near EPAS1 are associated with adaptation to high altitude. The effects and histories of other variants vary by population and genomic region.",
               "sources": [
                 "https://doi.org/10.1038/nature13408",
                 "https://doi.org/10.1073/pnas.2020803118",
@@ -668,7 +677,8 @@
                 "https://doi.org/10.64898/2026.04.17.719197"
               ]
             }
-          ]
+          ],
+          "period": "Inherited variants"
         }
       ],
       "sources": [

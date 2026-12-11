@@ -9,7 +9,7 @@
       "category": "places",
       "title": "Lascaux and the Vézère Valley",
       "description": "Upper Paleolithic cave art, the evidence for its age, and the landscape around the original cave and its replicas.",
-      "intro": "Above the Vézère River in southwestern France, painters and engravers used a limestone cave to make images of horses, aurochs, stags and other animals. The chambers preserve a sequence of artistic choices. Bones and tools on the cave floor supply a different record of the people who went underground.",
+      "intro": "Start with the valley map, then open the cave plan. Inside Lascaux, broad paintings in the Hall of the Bulls give way to dense engraving deeper in the cave. Bones and lamps give separate clues about the people who went underground.",
       "scope": "Upper Paleolithic art and visits to the original cave, with nearby archaeological sites and the history of discovery, conservation and replication. Ages in calibrated years before present use 1950 as the reference year.",
       "map": {
         "bounds": [
@@ -148,14 +148,15 @@
               "https://whc.unesco.org/en/list/85/maps/"
             ]
           }
-        ]
+        ],
+        "heading": "Lascaux and other sites along the Vézère"
       },
       "sections": [
         {
-          "heading": "A valley of many sites",
+          "heading": "Find the cave in the wider valley",
           "paragraphs": [
             {
-              "text": "The protected landscape reaches well beyond the Lascaux hill. The World Heritage property groups 15 components, including caves, open rock shelters and sites known for deposits left by people. At Le Cap Blanc, sculpted animals project from a rock shelter wall. Paint and engraving at Font-de-Gaume show another combination of techniques. The valley brings these records into geographic proximity, even though people used its sites over many different periods.",
+              "text": "The Vézère World Heritage property includes 15 components. At Le Cap Blanc, sculpted animals project from a shelter wall. At Font-de-Gaume, people combined painting and engraving. Each site has its own dates and history of use.",
               "sources": [
                 "https://whc.unesco.org/en/list/85/",
                 "https://whc.unesco.org/en/list/85/maps/",
@@ -163,51 +164,53 @@
               ]
             },
             {
-              "text": "Lascaux’s entrance stands roughly 110 metres above the valley floor. Inside, the available passages branch through the limestone for a combined length of about 235 metres. The ministry’s cave plan follows the passage from the entrance through the broad Hall of the Bulls, then shows the branches and lower chamber where other groups of images survive.",
+              "text": "The entrance to Lascaux sits about 110 metres above the valley. The cave’s branching passages total about 235 metres. The ministry’s plan shows how the Hall of the Bulls leads to the Axial Gallery, with branches to other groups of images.",
               "sources": [
                 "https://archeologie.culture.gouv.fr/lascaux/en/lascaux-cave"
               ]
             }
-          ]
+          ],
+          "period": "The Vézère Valley"
         },
         {
-          "heading": "Making images underground",
+          "heading": "Paint, engraving and light",
           "paragraphs": [
             {
-              "text": "At the entrance end, the Hall of the Bulls opens into the Axial Gallery. Their pale calcite surfaces reflect light and give strong contrast to broad painted figures. Elsewhere the texture of the rock differs, and the Apse is densely engraved. The cave’s overall plan helps make sense of the shift in scale and technique from one surface to the next.",
+              "text": "Pale calcite gives painted animals in the Hall of the Bulls and the Axial Gallery a bright background. The Apse has a different wall surface and is densely engraved.",
               "sources": [
                 "https://archeologie.culture.gouv.fr/lascaux/en/lascaux-cave",
                 "https://archeologie.culture.gouv.fr/lascaux/en/rock-support"
               ]
             },
             {
-              "text": "Where a painted contour crosses another, specialists can sometimes work out which figure was put down first. In the Hall of the Bulls, an early group of dark horses preceded the large aurochs, and some small stags were added later. Paint composition offers a second line of evidence for changes in technique. These observations establish a relative order for individual figures. The time between painting episodes remains uncertain.",
+              "text": "Overlapping outlines can show the order in which figures were made. In the Hall of the Bulls, some dark horses came before the large aurochs, and small stags were added later. Paint composition offers a second line of evidence. The gaps between episodes remain uncertain.",
               "sources": [
                 "https://archeologie.culture.gouv.fr/lascaux/en/construction-panels",
                 "https://onlinelibrary.wiley.com/doi/abs/10.1111/arcm.12960"
               ]
             },
             {
-              "text": "People carried light into the inner cave. Archaeologists recovered lamps, including a shaped sandstone example from the Shaft. Finds of portable objects and stone tools open a second window onto activity underground, alongside the marks that survive on the walls.",
+              "text": "People brought light underground. A shaped sandstone lamp from the Shaft, together with stone tools and other objects, records activity on the cave floor.",
               "sources": [
                 "https://archeologie.culture.gouv.fr/lascaux/en/lighting",
                 "https://archeologie.culture.gouv.fr/lascaux/en/archaeology-cave-floors"
               ]
             }
-          ]
+          ],
+          "period": "Inside the cave"
         },
         {
-          "heading": "Dating a visit and dating a painting",
+          "heading": "What the dated bones tell us",
           "paragraphs": [
             {
-              "text": "Radiocarbon dates refer first to the material sampled. Researchers dated five reindeer remains from different sectors of Lascaux to around 21,500–21,000 calibrated years before present, near the transition between the Badegoulian and early Magdalenian archaeological traditions. The result is evidence for human visits that left material on the floor. A connection between these visits and particular paintings remains open.",
+              "text": "Five reindeer remains from different parts of Lascaux date to around 21,500–21,000 calibrated years before present. They record visits that left material on the floor. A link to particular paintings remains open.",
               "sources": [
                 "https://journals.openedition.org/paleo/4558",
                 "https://onlinelibrary.wiley.com/doi/abs/10.1111/arcm.12960"
               ]
             },
             {
-              "text": "Earlier measurements on reindeer antler suggested an older age for some material, and stylistic comparisons have supported different attributions. Calibration also changes the numbers readers encounter in older accounts. A laboratory age is expressed in radiocarbon years and must be calibrated to estimate elapsed calendar time.",
+              "text": "Some earlier measurements on antler gave older ages, and stylistic comparisons have given different results. Radiocarbon measurements need calibration before they can be compared with calendar ages.",
               "sources": [
                 "https://archeologie.culture.gouv.fr/lascaux/en/dating-figures-lascaux",
                 "https://archeologie.culture.gouv.fr/lascaux/en/conventional-ages-calibrated-ages-proper-use-c-14-dating"
@@ -252,13 +255,14 @@
                 "https://onlinelibrary.wiley.com/doi/abs/10.1111/arcm.12960"
               ]
             }
-          ]
+          ],
+          "period": "About 21,500–21,000 years ago"
         },
         {
-          "heading": "Discovery, conservation and facsimiles",
+          "heading": "The original cave and the replicas",
           "paragraphs": [
             {
-              "text": "Marcel Ravidat, Georges Agniel, Simon Coencas and Jacques Marsal entered the cave in September 1940. Public visits began in 1948. The first guides reported green algae in the late 1950s, and the state closed the original to the public in 1963. Conservation now treats the cave and its surroundings as a system whose environment requires continuing observation.",
+              "text": "Four young people entered the cave in September 1940. Public visits began in 1948. Guides reported green algae in the late 1950s, and the original closed to visitors in 1963. Conservation now monitors the cave and the environment around it.",
               "sources": [
                 "https://archeologie.culture.gouv.fr/lascaux/en/four-discoverers",
                 "https://archeologie.culture.gouv.fr/lascaux/en/firm-commitment-state",
@@ -266,7 +270,7 @@
               ]
             },
             {
-              "text": "Lascaux II opened in 1983 with copies of the two large painted spaces near the former visitor entrance. The International Centre of Cave Art opened Lascaux IV in 2016 as a much more extensive reproduction. The three locations sit close together. The wider valley map places them in their landscape, while the cave plan shows the arrangement of rooms underground.",
+              "text": "Lascaux II opened in 1983 with copies of the two main painted spaces. Lascaux IV opened in 2016 with a more extensive reproduction. Use the valley map to find the visitor sites and the cave plan to follow the chamber layout.",
               "sources": [
                 "https://lascaux.fr/en/history-of-lascaux/",
                 "https://archeologie.culture.gouv.fr/lascaux/en/lascaux-ii-and-iii",
@@ -316,7 +320,8 @@
                 "https://lascaux.fr/en/history-of-lascaux/"
               ]
             }
-          ]
+          ],
+          "period": "1940 to present"
         }
       ],
       "sources": [
@@ -421,7 +426,7 @@
       "category": "subjects",
       "title": "The Roman Empire",
       "description": "A Mediterranean-wide guide to Roman expansion, provincial life and the empire’s transformation in Late Antiquity.",
-      "intro": "Roman power reached across Europe, North Africa and western Asia. From Rome to Alexandria, Carthage, Palmyra and Constantinople, people experienced it through different institutions and ways of life. These sites show how imperial rule changed over time and why the history of Rome has several turning points.",
+      "intro": "Read Augustus’s account of his own rule, then follow the map to a temple in Egypt, a bilingual gravestone in Britain and the later court at Constantinople. These places show how Roman authority worked and changed across the provinces.",
       "scope": "The late Republic and Roman Empire, with emphasis on the first centuries of imperial rule and on changes from the third to seventh centuries CE. The medieval eastern Roman Empire appears in outline through 1453.",
       "relatedGuideIds": [
         "world-roman-frontiers",
@@ -430,16 +435,19 @@
         "world-hadrians-wall",
         "world-ancient-shipwrecks",
         "world-mediterranean-trade",
-        "world-pompeii-rome-ostia"
+        "world-pompeii-rome-ostia",
+        "world-greek-roads-and-public-works",
+        "world-alexandria-library"
       ],
       "map": {
+        "heading": "Roman capitals, frontiers, roads and waterworks",
         "bounds": [
           -12,
           25,
           44,
           57
         ],
-        "scope": "Modern terrain and approximate landmarks from Britain to the eastern Mediterranean. Sites belong to different periods of Roman rule and its successors.",
+        "scope": "Markers locate cities and selected works. A road marker identifies one locality on a longer corridor. Open the Itiner-e reference map to compare possible alignments and their evidence.",
         "points": [
           {
             "id": "rome",
@@ -554,12 +562,69 @@
               "https://whc.unesco.org/en/list/788",
               "https://whc.unesco.org/en/list/788/maps/"
             ]
+          },
+          {
+            "id": "via-appia",
+            "label": "Via Appia near Rome",
+            "coordinates": [
+              12.52,
+              41.84
+            ],
+            "date": "From 312 BCE",
+            "description": "The republican road was extended in stages through Italy. The marker locates part of the approach to Rome.",
+            "sources": [
+              "https://doi.org/10.1163/9789004411449_005",
+              "https://doi.org/10.1038/s41597-025-06140-z"
+            ]
+          },
+          {
+            "id": "via-egnatia",
+            "label": "Via Egnatia near Thessaloniki",
+            "coordinates": [
+              22.94,
+              40.64
+            ],
+            "date": "Second century BCE and later",
+            "description": "A road from the Adriatic across Macedonia linked ports, towns and military routes. Its alignments and extensions changed over time.",
+            "sources": [
+              "https://doi.org/10.1080/09518960802005844",
+              "https://doi.org/10.1038/s41597-025-06140-z"
+            ]
+          },
+          {
+            "id": "pont-du-gard",
+            "label": "Pont du Gard aqueduct bridge",
+            "coordinates": [
+              4.535,
+              43.947
+            ],
+            "date": "First century CE",
+            "description": "The crossing belonged to the water system for Nemausus, now Nîmes.",
+            "sources": [
+              "https://doi.org/10.3390/w13010054",
+              "https://doi.org/10.1111/gwat.12958"
+            ]
+          },
+          {
+            "id": "via-traiana-nova",
+            "label": "Via Traiana Nova and the Jordanian frontier",
+            "coordinates": [
+              35.98,
+              31.34
+            ],
+            "date": "Early second century CE and later",
+            "description": "A regional marker near the route and Qasr Bshir. The surviving fort and the early road belong to different phases.",
+            "sources": [
+              "https://doi.org/10.1038/s41597-025-06140-z",
+              "https://doi.org/10.1515/9783110607741-009"
+            ]
           }
         ]
       },
       "sections": [
         {
           "heading": "How republican expansion became imperial rule",
+          "period": "31–27 BCE",
           "paragraphs": [
             {
               "text": "Rome governed subject territories well before it had an emperor. Republican armies and diplomacy established provinces around the Mediterranean. In the last century BCE civil wars transformed who held power at Rome. Octavian defeated Antony and Cleopatra at Actium in 31 BCE, took control of Egypt in 30 BCE, and received the name Augustus from the Senate in 27 BCE. The last of these events is the conventional start of the imperial period.",
@@ -580,6 +645,7 @@
         },
         {
           "heading": "How the provinces worked",
+          "period": "Provincial life",
           "paragraphs": [
             {
               "text": "Subjects encountered the empire in the demands of soldiers, tax collectors, local authorities and courts, and in opportunities offered by commerce or military service. The same imperial system could leave quite different local records. At Dendur in Egypt, Augustus appears in the visual role of a pharaoh in a temple honoring Egyptian gods and two local figures. Farther north, a bronze military diploma is evidence of how service in the Roman army could confer citizenship before Caracalla’s broader grant in 212 CE.",
@@ -607,6 +673,7 @@
         },
         {
           "heading": "When Roman rule changed",
+          "period": "330–1453 CE",
           "paragraphs": [
             {
               "text": "The empire had more than one political center by Late Antiquity. Constantinople was dedicated in 330 CE and became the enduring eastern capital. The western court moved to Ravenna in 402. In the fifth century, armies and kingdoms took over parts of the West. Some successor rulers continued to govern through institutions and elites inherited from the empire. The change looked different from one province to the next.",
@@ -703,6 +770,7 @@
         },
         {
           "heading": "Following the evidence across three studies",
+          "period": "Related guides",
           "paragraphs": [
             {
               "text": "The frontiers study begins where Roman administration met the terrain, from Britain’s stone and turf barriers to a bridge and fort in Dacia. The cities study follows the infrastructure and people that sustained exchange. The Late Antiquity study traces power through Ravenna, Carthage and Constantinople, where changes in government left different archaeological and artistic records.",
@@ -718,10 +786,11 @@
           ]
         },
         {
-          "heading": "Roman Censuses, Citizenship & Empire-Wide Demography (550 BCE–258 CE)",
+          "heading": "Who counted in Roman records",
+          "period": "Census and citizenship",
           "paragraphs": [
             {
-              "text": "Few pre-industrial states counted their human population as relentlessly as Rome. Beginning with five-year Republican lustra (used to assign tax tiers and legionary centuries), Augustus publicized three exact Imperial citizen counts in the Res Gestae (28 BCE: 4,063,000; 8 BCE: 4,233,000; 14 CE: 4,937,000), rising to 5,984,072 registered citizens under Claudius in 47/48 CE. Provincial non-citizens were tracked separately via direct provincial registrations: Syria's Apamea stele (6 CE: 117,000 cives) and over 300 surviving Egyptian 14-year household census papyri listing names, exact ages, family ties, trades, and enslaved laborers.",
+              "text": "Augustus listed three counts of Roman citizens in his account of his reign. Egyptian household returns record another part of Roman administration, including ages, occupations and household relationships. Each register counted people for particular legal or administrative purposes.",
               "sources": [
                 "https://doi.org/10.1177/097194580300600208",
                 "https://doi.org/10.1017/cbo9780511584053",
@@ -730,7 +799,7 @@
               ]
             },
             {
-              "text": "When Caracalla extended Roman citizenship to virtually every free resident across Europe, North Africa, and West Asia in 212 CE (Constitutio Antoniniana), the legal citizen body merged with an imperial population modern scholars estimate at roughly 50 to 70 million inhabitants, including an ~800,000–1,000,000 metropolis in Rome fed by Egyptian and African grain fleets.",
+              "text": "Caracalla extended citizenship to most free inhabitants of the empire in 212 CE. Modern estimates of the imperial population draw on several kinds of evidence. The surviving citizen totals cover the people counted under particular rules.",
               "sources": [
                 "https://doi.org/10.1093/pastj/gtv043",
                 "https://doi.org/10.1017/s0003598x00085859"
@@ -792,20 +861,48 @@
           ]
         },
         {
-          "heading": "The Imperial Road Network: 80,000+ km of Paved Trunk Highways",
+          "period": "Roads and relays",
+          "heading": "How the imperial road network worked",
           "paragraphs": [
             {
-              "text": "Beginning with the 312 BCE Via Appia ('Queen of Roads') and extending across Via Flaminia (220 BCE), Via Egnatia (146 BCE across the Balkans), Via Domitia & Via Augusta into Spain, Watling Street in Britain, and the 106–114 CE Via Traiana Nova down to the Red Sea, Rome built more than 80,000 km of graded, drained, milestone-marked paved highways supplemented by ~200,000+ km of secondary provincial feeder roads mapped by the Itiner-e 2025 project.",
+              "text": "The Via Appia began under the Republic and was extended in stages. The Via Egnatia connected Adriatic approaches with Macedonia and the eastern Balkans. The Via Traiana Nova belongs to a later phase of expansion in Arabia. Each corridor took shape through construction, repair and reuse.",
               "sources": [
-                "https://doi.org/10.1038/s41597-025-06140-z",
-                "https://doi.org/10.1038/s41467-026-75453-3"
+                "https://doi.org/10.1163/9789004411449_005",
+                "https://doi.org/10.1080/09518960802005844",
+                "https://doi.org/10.1038/s41597-025-06140-z"
               ]
             },
             {
-              "text": "Equipped every 10–15 miles with Imperial courier relay stations (mutationes) and lodging inns (mansiones) under Augustus' cursus publicus, these roads allowed imperial dispatches to travel ~80–100 km/day while permanently anchoring the spatial urbanization footprint of medieval and modern Europe and the Mediterranean.",
+              "text": "Milestones, road surfaces, excavated bridges and written itineraries can help trace a route. A surviving section gives a specific alignment. Gaps between sections require interpretation. Itiner-e distinguishes routes with different levels of certainty.",
               "sources": [
-                "https://doi.org/10.1038/s41467-026-75453-3",
-                "https://doi.org/10.1515/jah-2024-0011"
+                "https://doi.org/10.1038/s41597-025-06140-z"
+              ]
+            },
+            {
+              "text": "Roads served local communities as well as military and official travellers. Relay stations and lodging kept government traffic moving. Journeys depended on terrain, weather, animals and supplies.",
+              "sources": [
+                "https://doi.org/10.1038/s41597-025-06140-z",
+                "https://doi.org/10.1515/9783110607741-009"
+              ]
+            }
+          ]
+        },
+        {
+          "period": "Waterworks and harbours",
+          "heading": "What public works made possible",
+          "paragraphs": [
+            {
+              "text": "Under the Republic, the Aqua Appia brought water into Rome. A road and aqueduct could be sponsored near the same time while serving different needs. The surviving bridge at Pont du Gard was part of an aqueduct that carried water to Nemausus. Its grade mattered along the whole route, including the stretches away from the bridge.",
+              "sources": [
+                "https://doi.org/10.1111/gwat.12958",
+                "https://doi.org/10.3390/w13010054"
+              ]
+            },
+            {
+              "text": "Within the provinces, forts and crossings connected networks over land. Ports provided another kind of infrastructure. The related Roman Frontiers and Roman Cities studies show bridges, forts, harbours and water supply at closer scales.",
+              "sources": [
+                "https://doi.org/10.1515/9783110607741-009",
+                "https://doi.org/10.1038/s41597-025-06140-z"
               ]
             }
           ]
@@ -971,6 +1068,26 @@
         {
           "title": "Christopher, J. T. (2025). Roads to Empire: on roadbuilding traditions in ancient Rome and early China.",
           "url": "https://doi.org/10.1515/jah-2024-0011"
+        },
+        {
+          "title": "Carlà-Uhink — Roman roads and Republican Italy",
+          "url": "https://doi.org/10.1163/9789004411449_005"
+        },
+        {
+          "title": "Lolos — Via Egnatia after Egnatius",
+          "url": "https://doi.org/10.1080/09518960802005844"
+        },
+        {
+          "title": "Deming — The Aqueducts and Water Supply of Ancient Rome",
+          "url": "https://doi.org/10.1111/gwat.12958"
+        },
+        {
+          "title": "Ortloff — Roman Hydraulic Engineering at Pont du Gard and Nemausus",
+          "url": "https://doi.org/10.3390/w13010054"
+        },
+        {
+          "title": "Weaverdyck — The Roman Empire frontiers and imperial integration",
+          "url": "https://doi.org/10.1515/9783110607741-009"
         }
       ],
       "referenceMaps": [
@@ -988,6 +1105,11 @@
           "title": "Byzantium under Justinian",
           "url": "https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/byzantine.pdf",
           "description": "Map 1 in The Met’s teaching resource puts the eastern Roman capital and the sixth-century western reconquests in a Mediterranean context."
+        },
+        {
+          "title": "Itiner-e — roads of the Roman Empire",
+          "url": "https://www.itiner-e.org/",
+          "description": "Explore the wider reconstructed network. Consult the route documentation for the evidence and precision assigned to individual segments."
         }
       ]
     },
@@ -1001,7 +1123,7 @@
       "category": "subjects",
       "title": "Roman Expansion and Frontiers",
       "description": "How conquest, bridges, garrisons and local settlements shaped the outer provinces of the Roman Empire.",
-      "intro": "At Birdoswald, the Roman army placed a fort above a river. In Dacia, a bridge and fort helped secure a crossing of a much larger river, the Danube. These were different answers to local terrain, military priorities and the movement of people and goods.",
+      "intro": "Compare a fort overlooking the River Irthing with a bridge built across the Danube. The map places each within a network of forts, roads and towns that served different stretches of the Roman frontier.",
       "scope": "The late Republic through the third century CE, with case studies in Britain, Dacia, North Africa and Syria.",
       "relatedGuideIds": [
         "world-roman-empire",
@@ -1102,7 +1224,8 @@
               "https://whc.unesco.org/en/list/23/maps/"
             ]
           }
-        ]
+        ],
+        "heading": "Forts, bridges, walls and communities on Roman frontiers"
       },
       "sections": [
         {
@@ -1126,10 +1249,11 @@
                 "https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/hadrian/"
               ]
             }
-          ]
+          ],
+          "period": "First and second centuries CE"
         },
         {
-          "heading": "Britain’s built frontier",
+          "heading": "Hadrian’s Wall and the forts in Britain",
           "paragraphs": [
             {
               "text": "Work on Hadrian’s Wall began around 122 CE. Its design changed during building, and forts were incorporated into the system. Excavations at Birdoswald distinguish an early turf barrier from subsequent stone building. The fort itself occupied high ground over a river and housed troops. The remains show how a wall line connected to a larger landscape of posts, routes and settlements.",
@@ -1146,10 +1270,11 @@
                 "https://whc.unesco.org/document/184623"
               ]
             }
-          ]
+          ],
+          "period": "From about 122 CE"
         },
         {
-          "heading": "The Danube and the Dacian uplands",
+          "heading": "Crossings, upland forts and colonies",
           "paragraphs": [
             {
               "text": "At Drobeta, a fort and the remains of Trajan’s bridge mark a connection across the Danube. The Dacian limes farther inland combined legionary and auxiliary forts, temporary camps, watchtowers and earthworks. In a landscape broken by hills and valleys, sites helped control approaches to the province and access to resources such as gold and salt.",
@@ -1166,7 +1291,8 @@
                 "https://whc.unesco.org/en/list/1718/maps/"
               ]
             }
-          ]
+          ],
+          "period": "Danube and Dacia"
         },
         {
           "heading": "Communities around forts and colonies",
@@ -1230,13 +1356,14 @@
                 "https://whc.unesco.org/en/list/194/maps/"
               ]
             }
-          ]
+          ],
+          "period": "Life around the garrisons"
         },
         {
-          "heading": "Walls, Limes & Frontier Fortifications Across Three Continents",
+          "heading": "How frontier defences differed",
           "paragraphs": [
             {
-              "text": "Beyond Britain's Hadrian's and Antonine Walls, Rome fortified thousands of kilometers of frontier across mainland Europe, North Africa, and the Syrian/Arabian desert: the 550-km Upper Germanic–Rhaetian Limes palisade and watchtower curtain linking Rhine to Danube, Carnuntum and Trajan's 20-pier Danube Bridge at Drobeta leading into Dacian fortifications, North Africa's 750-km Fossatum Africae customs ditch regulating Sahara pastoral migrations, and the Qasr Bshir quadriburgia along the Via Traiana Nova (Limes Arabicus).",
+              "text": "A line of watchtowers and barriers linked parts of the Rhine and Danube frontiers. At Drobeta, Trajan’s bridge and nearby forts helped control a river crossing. In North Africa and on roads in the Syrian and Arabian deserts, ditches and forts marked other ways of watching movement. Qasr Bshir preserves one example of a desert fort.",
               "sources": [
                 "https://doi.org/10.1017/s0068113x22000216",
                 "https://doi.org/10.1080/00665983.2023.2282823",
@@ -1245,7 +1372,7 @@
               ]
             },
             {
-              "text": "When 3rd–5th century Germanic, Sarmatian, and Hunnic invasions pierced linear frontiers, Emperors Aurelian (271–275 CE, 19-km brick Aurelian Walls of Rome) and Theodosius II (408–413 CE, triple land walls of Constantinople) shifted imperial security inward to monumental urban circuits that protected the Eastern capital through 1453 CE.",
+              "text": "Rome gained a new defensive circuit under Aurelian in the third century. Constantinople built its major land walls in the fifth. These urban defences met different local needs from the barriers and crossings built along provincial frontiers.",
               "sources": [
                 "https://whc.unesco.org/en/list/356/",
                 "https://doi.org/10.1017/s0068113x22000216"
@@ -1316,7 +1443,8 @@
                 "https://whc.unesco.org/en/list/356/"
               ]
             }
-          ]
+          ],
+          "period": "Europe, Africa and Asia"
         }
       ],
       "sources": [
@@ -1441,7 +1569,7 @@
       "category": "subjects",
       "title": "Roman Cities, Trade and People",
       "description": "Harbours, streets, inscriptions and letters show how goods moved and how people lived across the Roman world.",
-      "intro": "A harbour basin near Rome, a shop in Pompeii, a carved face at Palmyra and a letter from Vindolanda preserve different kinds of evidence. Together they show the work, institutions and relationships behind the movement of goods and people.",
+      "intro": "Start with the harbour that supplied Rome, then follow goods and people to shops in Pompeii, caravan routes at Palmyra and a household at Vindolanda.",
       "scope": "Urban and everyday life in the first three centuries CE, from Mediterranean ports and a Syrian oasis to the communities of northern Roman Britain.",
       "relatedGuideIds": [
         "world-roman-empire",
@@ -1556,7 +1684,8 @@
               "https://romaninscriptionsofbritain.org/inscriptions/TabVindol291"
             ]
           }
-        ]
+        ],
+        "heading": "Ports, streets, waterworks and links between settlements"
       },
       "sections": [
         {
@@ -1584,10 +1713,11 @@
                 "https://www.itiner-e.org/documentation"
               ]
             }
-          ]
+          ],
+          "period": "Portus"
         },
         {
-          "heading": "Two kinds of city on commercial networks",
+          "heading": "Two cities and their trade networks",
           "paragraphs": [
             {
               "text": "Floods, eruptions and subsequent excavation shape which buildings can be studied. Pompeii offers an exceptional street-level record because of the Vesuvius eruption of 79 CE. Shops opposite the Stabian Baths opened onto a busy part of the city. Their relationship to streets and public buildings helps place trade within the daily life of a neighborhood.",
@@ -1604,7 +1734,8 @@
                 "https://www.metmuseum.org/art/collection/search/322375"
               ]
             }
-          ]
+          ],
+          "period": "Pompeii and Palmyra"
         },
         {
           "heading": "Citizens, freedpeople and military households",
@@ -1630,10 +1761,11 @@
                 "https://romaninscriptionsofbritain.org/inscriptions/TabVindol291"
               ]
             }
-          ]
+          ],
+          "period": "Legal and family records"
         },
         {
-          "heading": "Artifacts and what they can tell us",
+          "heading": "What objects and buildings can tell us",
           "paragraphs": [
             {
               "text": "A harbour, a letter and a legal document answer different scales of question. Portus shows how cargo could be handled, the Vindolanda tablet records a relationship between two people, and the citizenship edict captures a change intended to reach almost the whole free population.",
@@ -1702,10 +1834,11 @@
                 "https://www.unesco.org/en/memory-world/constitutio-antoniniana"
               ]
             }
-          ]
+          ],
+          "period": "Evidence at a glance"
         },
         {
-          "heading": "Waterworks and migration in Roman cities",
+          "heading": "Aqueducts and urban populations",
           "paragraphs": [
             {
               "text": "Aqueducts carried spring water to Roman cities. The Pont du Gard was part of the aqueduct that supplied Nîmes. At Las Médulas in northwestern Spain, channels directed water through hillsides to extract gold.",
@@ -1721,7 +1854,8 @@
                 "https://doi.org/10.1080/03014460.2021.1944313"
               ]
             }
-          ]
+          ],
+          "period": "Water and movement"
         }
       ],
       "sources": [
@@ -1871,7 +2005,7 @@
       "category": "subjects",
       "title": "Late Antiquity and the Eastern Roman Empire",
       "description": "Changes of rule in the West, continuity at Constantinople, and the changing place of North Africa and the eastern Mediterranean.",
-      "intro": "Ravenna, Carthage and Constantinople followed different paths through the fifth and sixth centuries. Ravenna passed from a western imperial court to Ostrogothic and eastern Roman rule. Constantinople sustained a Roman imperial government for centuries after the western court disappeared.",
+      "intro": "Follow the eastern and western Roman courts through Ravenna, Carthage and Constantinople. Buildings, excavated imports and legal texts show what changed as control passed between different rulers.",
       "scope": "The third through seventh centuries CE, especially Italy, North Africa and the eastern Mediterranean, with an outline of eastern Roman continuity to 1453.",
       "relatedGuideIds": [
         "world-roman-empire",
@@ -1961,11 +2095,12 @@
               "https://whc.unesco.org/en/list/356/maps/"
             ]
           }
-        ]
+        ],
+        "heading": "Imperial courts, ports and surviving monuments"
       },
       "sections": [
         {
-          "heading": "More than one imperial center",
+          "heading": "More than one imperial centre",
           "paragraphs": [
             {
               "text": "Emperors in Late Antiquity governed through different courts. Under Diocletian, a four-ruler arrangement known as the Tetrarchy distributed imperial responsibilities. Constantine later established his imperial city at Byzantium, on the Bosporus between the Black Sea and the Mediterranean. Dedicated in 330 CE, Constantinople became the durable seat of the eastern Roman court. The western court established itself in Ravenna in 402.",
@@ -1982,10 +2117,11 @@
                 "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam"
               ]
             }
-          ]
+          ],
+          "period": "Third and fourth centuries"
         },
         {
-          "heading": "The end of the western court in Italy",
+          "heading": "The western court ends in Italy",
           "paragraphs": [
             {
               "text": "The Vandals captured Carthage in 439, taking a major North African city from the western empire. In 476 the military commander Odoacer deposed Romulus Augustulus in Italy. Historians use 476 to mark the end of the western imperial court in Italy. Governance in the former western provinces developed through different arrangements, as rulers worked with locally rooted elites and legacies of imperial institutions.",
@@ -2009,10 +2145,11 @@
                 "https://assets.cambridge.org/97811071/52717/frontmatter/9781107152717_frontmatter.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Fifth century"
         },
         {
-          "heading": "Justinian’s empire across the sea",
+          "heading": "Justinian’s campaigns, buildings and laws",
           "paragraphs": [
             {
               "text": "In 533 Justinian launched a campaign against the Vandal kingdom in North Africa. Eastern Roman forces took Carthage and later reestablished imperial rule in Italy after prolonged war. The reconquests placed new demands on a state whose military interests also extended east. In Constantinople, construction of the present Hagia Sophia under Justinian gave the capital a new imperial church.",
@@ -2030,10 +2167,11 @@
                 "https://whc.unesco.org/en/list/788"
               ]
             }
-          ]
+          ],
+          "period": "Sixth century"
         },
         {
-          "heading": "Territorial change and a longer eastern history",
+          "heading": "Changing territory and the longer eastern history",
           "paragraphs": [
             {
               "text": "By the start of the seventh century, Syria, Egypt and North Africa included many of the eastern empire’s wealthiest provinces. During and after the seventh-century conquests they passed under Islamic rule at different times. Objects gathered in The Met’s Age of Transition exhibition trace the continuation of trade, craft and religious life amid that change. A silver plate showing the biblical battle of David and Goliath, dated 629–630, combines a Christian subject with figures in late Roman military dress.",
@@ -2133,19 +2271,21 @@
                 "https://academic.oup.com/book/46840"
               ]
             }
-          ]
+          ],
+          "period": "Seventh century onward"
         },
         {
-          "heading": "The eastern empire and the fall of Constantinople",
+          "heading": "The capture of Constantinople",
           "paragraphs": [
             {
-              "text": "Roman imperial government continued in Constantinople after the western court ended in the fifth century. Justinian’s reign left a major collection of Roman law. The city’s walls helped defend it for centuries, until the Ottoman army under Mehmed II captured Constantinople on 29 May 1453.",
+              "text": "The Ottomans under Mehmed II captured Constantinople on 29 May 1453. The city’s walls had served successive governments for centuries. The monuments, laws and trade evidence in this guide trace different parts of the eastern empire’s history before that event.",
               "sources": [
                 "https://doi.org/10.1353/jla.2025.a969352",
                 "https://whc.unesco.org/en/list/356/"
               ]
             }
-          ]
+          ],
+          "period": "1453"
         }
       ],
       "sources": [
@@ -2251,8 +2391,8 @@
       ],
       "category": "places",
       "title": "Hadrian’s Wall",
-      "description": "The Tyne–Solway frontier, its forts and crossing points, and the communities whose lives continued around it.",
-      "intro": "From Wallsend on the Tyne to Bowness on the Solway Firth, Hadrian’s Wall crossed river valleys, uplands and low coastal ground. Its curtain wall was one part of an evolving system of fortifications, roads and communities that can still be traced through excavation and surviving earthworks.",
+      "description": "Explore the Roman frontier from the Tyne to the Solway, with forts, gates, civilian settlements and evidence of later occupation.",
+      "intro": "Follow the map from Wallsend to Bowness. Six sites show how the Roman army built and used the frontier, where people lived around it, and what survived after Roman rule.",
       "scope": "Northern Roman Britain, from the start of construction around 122 CE through the late Roman period and evidence of later occupation at Birdoswald. The guide map covers the Tyne–Solway corridor.",
       "relatedGuideIds": [
         "world-roman-frontiers",
@@ -2354,14 +2494,15 @@
               "https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/hadrians-wall/history/hadrians-wall-phased-plan.pdf"
             ]
           }
-        ]
+        ],
+        "heading": "Six sites from the Tyne to the Solway"
       },
       "sections": [
         {
-          "heading": "Building across the isthmus",
+          "heading": "Building the frontier from about 122 CE",
           "paragraphs": [
             {
-              "text": "Construction began on Hadrian’s orders around 122 CE. Military roads and forts already served the region, including along the Stanegate to the south of much of the new line. Legionaries built much of the frontier. Plans changed as the work went on, including the addition of forts directly on the line and an eastward extension to Wallsend. The western part initially used turf in stretches later rebuilt in stone.",
+              "text": "Work began around 122 CE under Hadrian. Roads and forts along the Stanegate already served northern Britain. The army revised its design during construction, adding forts on the wall and extending the eastern end to Wallsend. Some western stretches were built in turf and later rebuilt in stone.",
               "sources": [
                 "https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history",
                 "https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/description/",
@@ -2369,7 +2510,7 @@
               ]
             },
             {
-              "text": "The completed curtain ran for roughly 80 Roman miles, about 117 kilometers, between Wallsend and Bowness-on-Solway. Beyond the western end a chain of military installations extended down the Cumbrian coast. The frontier used ridges, rivers and shorelines as well as constructed barriers. Ground plans and excavations reveal its course where the standing wall has disappeared.",
+              "text": "The curtain ran roughly 80 Roman miles (117 km) from Wallsend to Bowness-on-Solway. Coastal military sites continued south from the western end. Excavations and earthworks help trace the route where the standing wall has gone.",
               "sources": [
                 "https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/hadrians-wall/history/hadrians-wall-phased-plan.pdf",
                 "https://historicengland.org.uk/images-books/publications/archaeological-map-hadrians-wall/",
@@ -2380,10 +2521,10 @@
           ]
         },
         {
-          "heading": "Gates, towers, forts and the Vallum",
+          "heading": "Crossings, forts and the Vallum",
           "paragraphs": [
             {
-              "text": "Regularly spaced gateways occupied small fortified enclosures known as milecastles. Two smaller turrets generally stood between neighboring milecastles. At Poltross Burn, the surviving stair steps help archaeologists estimate the level of an upper walkway. At Chesters, fortifications overlooked the North Tyne crossing, and excavated structures include a bathhouse down by the river.",
+              "text": "Milecastles guarded gateways through the wall. Usually two smaller turrets stood between neighboring milecastles. Stairs at Poltross Burn help reconstruct the level of the walkway. At Chesters, a fort watched the North Tyne crossing and a bathhouse stood down by the river.",
               "sources": [
                 "https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/description/",
                 "https://www.english-heritage.org.uk/visit/places/poltross-burn-milecastle-hadrians-wall/history/",
@@ -2391,7 +2532,7 @@
               ]
             },
             {
-              "text": "A ditch lay north of the wall where the ground called for one. The Vallum lay to the south and consisted of a broad ditch with banks. Its causeways channeled movement through the military zone. A road known as the Military Way linked installations behind the curtain in a later phase. These features show how the army used depth, communication and controlled passage along the line.",
+              "text": "A ditch protected many stretches of the wall on the north. To the south, the broad ditch and banks of the Vallum directed crossings to causeways. The Military Way later linked the installations behind the wall.",
               "sources": [
                 "https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history",
                 "https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/description/",
@@ -2453,10 +2594,10 @@
           ]
         },
         {
-          "heading": "The people around the line",
+          "heading": "Farmers, soldiers and families",
           "paragraphs": [
             {
-              "text": "Farmers lived in northern Britain before the wall went up, and farmsteads and settlements continued around the military zone. Excavation near Brampton preserves traces of enclosed Romano-British farmsteads. Near the forts, civilians lived close to military households. The archaeological record captures some of the people moving across long distances into this region as well as people with local roots.",
+              "text": "Farmsteads around Brampton preserve evidence of farming near the frontier. Civilians lived close to the forts, alongside military households and people who had travelled long distances.",
               "sources": [
                 "https://historicengland.org.uk/listing/the-list/list-entry/1015420",
                 "https://www.english-heritage.org.uk/visit/places/housesteads-roman-fort-hadrians-wall/history/",
@@ -2465,7 +2606,7 @@
               ]
             },
             {
-              "text": "At South Shields, beyond the wall’s eastern end, a gravestone commemorates Regina. Its Latin text identifies her as a woman of the Catuvellauni and the freedwoman and wife of Barates, who was from Palmyra in Syria. A second inscription uses Palmyrene Aramaic. One surviving object thus records enslavement, freedom, marriage and migration in the society around the frontier.",
+              "text": "Regina’s gravestone at South Shields names her as a woman of the Catuvellauni and as the freedwoman and wife of Barates, a man from Palmyra. Its Latin and Palmyrene Aramaic inscriptions record one life shaped by migration, enslavement and freedom.",
               "sources": [
                 "https://romaninscriptionsofbritain.org/inscriptions/1065",
                 "https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/hadrians-wall/history/hadrians-wall-phased-plan.pdf"
@@ -2474,17 +2615,17 @@
           ]
         },
         {
-          "heading": "Abandonment, return and later occupation",
+          "heading": "The return south and life after Rome",
           "paragraphs": [
             {
-              "text": "In the 140s CE Antoninus Pius pushed the frontier north to the Forth–Clyde line, building the separate Antonine Wall. About two decades later Roman forces returned to Hadrian’s Wall and brought installations back into use. The frontier continued to be rebuilt and occupied through the later Roman centuries.",
+              "text": "In the 140s CE, Antoninus Pius moved the frontier north and built the separate Antonine Wall. Around two decades later the army returned to Hadrian’s Wall. Forts and stretches of the wall remained in use through later Roman centuries.",
               "sources": [
                 "https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history",
                 "https://historicengland.org.uk/listing/the-list/list-entry/1000098"
               ]
             },
             {
-              "text": "Birdoswald gives unusually detailed evidence for the period after formal Roman rule in Britain ended. Excavations found timber structures built over parts of the Roman fort, including former granary areas. This sequence shows continued use of the site and a change in the form of occupation. Archaeologists infer how the new buildings may have functioned from their postholes and relationship to the former fort.",
+              "text": "At Birdoswald, timber buildings were erected over parts of the old fort, including former granaries, after formal Roman rule ended. The postholes show where buildings stood. Their exact uses remain a matter of interpretation.",
               "sources": [
                 "https://www.english-heritage.org.uk/visit/places/birdoswald-roman-fort-hadrians-wall/history-and-stories/history/",
                 "https://www.english-heritage.org.uk/visit/places/birdoswald-roman-fort-hadrians-wall/history-and-stories/the-secrets-of-birdoswald/"
@@ -2646,7 +2787,7 @@
       "category": "places",
       "title": "Stonehenge and Its Landscape",
       "description": "The stone circle, earthworks and burial monuments of Salisbury Plain, and what the stones reveal about their origins.",
-      "intro": "On Salisbury Plain, Stonehenge stands among burial mounds and the remains of paths, enclosures and timber circles. Farming communities made and revisited these places over many generations. Archaeological surveys reveal their relationships in the landscape, while geological studies trace some of the stones to distant sources.",
+      "intro": "Start with the map of Salisbury Plain. Compare the early earthworks with the stone circle and the houses at Durrington Walls, then see what geology tells us about where the stones came from.",
       "scope": "The Neolithic and Early Bronze Age around Stonehenge in Wiltshire, including earlier earthworks, several phases at the stone circle and evidence for three distinct groups of stone. Avebury is the separate northern component of the World Heritage property.",
       "map": {
         "bounds": [
@@ -2747,21 +2888,22 @@
               "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/timeline/"
             ]
           }
-        ]
+        ],
+        "heading": "Stonehenge, the Avon and nearby earthworks"
       },
       "sections": [
         {
-          "heading": "An earthwork before the stone circle",
+          "heading": "The Cursus, the ditch and the standing stones",
           "paragraphs": [
             {
-              "text": "The Greater Cursus to the north was already ancient when the major stone settings went up. Its bank and ditch enclose a long strip of chalk downland. Early Neolithic communities also built long barrows in the area. These works leave clues to gathering and burial across Salisbury Plain well before the most familiar stages of Stonehenge.",
+              "text": "The Greater Cursus was already old when the large stones went up. Its bank and ditch enclose a strip of chalk downland. Nearby long barrows preserve other evidence of early Neolithic burial.",
               "sources": [
                 "https://historicengland.org.uk/research/results/reports/103-2011",
                 "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/timeline/"
               ]
             },
             {
-              "text": "Around 3000 BCE people dug a circular ditch and formed banks. A ring of pits known as the Aubrey Holes belongs to the early history of the site, and cremated human remains have been found in and around the earthwork. Around 2500 BCE builders raised the large sarsens, constructing a circle with lintels and a horseshoe of taller paired uprights. Subsequent work rearranged smaller stones within the enclosure.",
+              "text": "Around 3000 BCE, people dug the circular ditch and raised banks. The Aubrey Holes belong to the site’s early history, and cremations survive in and around the enclosure. Around 2500 BCE, builders raised the large sarsens. Later work altered the smaller stone settings.",
               "sources": [
                 "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/timeline/",
                 "https://historicengland.org.uk/listing/the-list/list-entry/1010140",
@@ -2825,13 +2967,14 @@
                 "https://historicengland.org.uk/listing/the-list/list-entry/1012381"
               ]
             }
-          ]
+          ],
+          "period": "Before the stones to about 2500 BCE"
         },
         {
-          "heading": "Houses, timber rings and a route to the river",
+          "heading": "Houses, timber circles and the River Avon",
           "paragraphs": [
             {
-              "text": "At Durrington Walls, floors and postholes mark houses, while pottery and animal bones record food preparation and large gatherings. Some houses were occupied around the time of the major work at Stonehenge. English Heritage presents a connection with the builders as an archaeological interpretation. Nearby Woodhenge shows another form of monument, recognizable through the arrangement of postholes left by its timbers.",
+              "text": "At Durrington Walls, house floors, pottery and animal bones point to gatherings around the time of major building at Stonehenge. English Heritage interprets some houses as connected with the builders. Woodhenge shows a different layout through the postholes of its timber rings.",
               "sources": [
                 "https://historicengland.org.uk/listing/the-list/list-entry/1009133",
                 "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/food-and-feasting-at-stonehenge/",
@@ -2839,39 +2982,41 @@
               ]
             },
             {
-              "text": "The Avenue runs from the circle toward the River Avon. Near Stonehenge its alignment corresponds to midsummer sunrise and midwinter sunset along the monument’s principal axis. The link to the river and the solar alignment are visible relationships. The ceremonies that may have used the route and the meanings participants attached to them remain matters of interpretation.",
+              "text": "The Avenue runs toward the Avon. Near the stone circle it follows an axis aligned with midsummer sunrise and midwinter sunset. The surviving route and alignment support comparisons. How people used them in ceremonies remains open.",
               "sources": [
                 "https://historicengland.org.uk/listing/the-list/list-entry/1010140",
                 "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
                 "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/stonehenge-landscape/"
               ]
             }
-          ]
+          ],
+          "period": "Around the main building phases"
         },
         {
-          "heading": "What the stones say about their sources",
+          "heading": "Sarsens, bluestones and the Altar Stone",
           "paragraphs": [
             {
-              "text": "Chemical analyses show that 50 of the 52 sampled surviving sarsens belong to a closely similar group. A core from one of the uprights matches stone from West Woods in the Marlborough Downs, making that area a likely source for most of the large sarsens. Geological comparisons trace several of the smaller bluestones, including types of dolerite and rhyolite, to the Preseli area of west Wales.",
+              "text": "Fifty of 52 surviving sarsens sampled belong to one closely similar group. A core from a single upright matches stone from West Woods in the Marlborough Downs, a likely source for most of the large blocks. Several bluestones match rocks in west Wales’s Preseli area.",
               "sources": [
                 "https://doi.org/10.1126/sciadv.abc0133",
                 "https://www.cambridge.org/core/journals/antiquity/article/megalith-quarries-for-stonehenges-bluestones/AAF715CC586231FFFCC18ACB871C9F5E"
               ]
             },
             {
-              "text": "The flat sandstone known as the Altar Stone has a different geological history. In 2024, researchers compared the ages and chemistry of mineral grains and matched it to rocks of the Orcadian Basin in northeastern Scotland. A 2026 follow-up found the closest age matches in Caithness sandstone and assessed possible glacial dispersal, alongside the need for substantial human transport. The precise source outcrop and itinerary remain unresolved.",
+              "text": "Mineral grains in the sandstone Altar Stone match rocks in the Orcadian Basin. A later study found the strongest age matches in Caithness and assessed possible glacial movement alongside substantial human transport. The exact source outcrop and route remain unresolved.",
               "sources": [
                 "https://doi.org/10.1038/s41586-024-07652-1",
                 "https://research-information.bris.ac.uk/en/publications/from-highlands-to-henge-refining-the-provenance-and-transport-pat/"
               ]
             }
-          ]
+          ],
+          "period": "Sources of the stones"
         },
         {
-          "heading": "A landscape revisited across generations",
+          "heading": "Later burials in the older landscape",
           "paragraphs": [
             {
-              "text": "Round barrows at New King Barrows and elsewhere on the downs brought new burials into view of older monuments. The surrounding area spans thousands of years of construction, burial and alteration. The local terrain map places individual sites in relation to the Avon and the chalk ridges. The linked historic landscape maps show the scale of the earthworks and why Avebury is treated as a separate component of the same World Heritage property.",
+              "text": "Round barrows such as those at New King Barrows added burials to a landscape already full of monuments. The relief map shows how those sites sit along ridges and above the Avon. The linked maps show the larger World Heritage property, including its separate Avebury component.",
               "sources": [
                 "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/timeline/",
                 "https://historicengland.org.uk/listing/the-list/list-entry/1012381",
@@ -2880,7 +3025,8 @@
                 "https://whc.unesco.org/en/list/373/maps"
               ]
             }
-          ]
+          ],
+          "period": "Later prehistoric burials"
         }
       ],
       "sources": [
@@ -2992,10 +3138,10 @@
         "asia-pacific"
       ],
       "category": "subjects",
-      "title": "Ahmad ibn Fadlan: the 921–922 CE Volga Embassy (Reality vs. Eaters of the Dead)",
-      "description": "What really happened on the 4,000-km Abbasid diplomatic mission from Baghdad across Khwarazm and the steppes to Volga Bulgaria and Viking Rus merchants—and how Michael Crichton adapted it into fiction.",
-      "intro": "In 921 CE, the Abbasid court in Baghdad dispatched jurist and chronicler Ahmad ibn Fadlan on an extraordinary diplomatic embassy north across Iran, Samanid Bukhara, frozen Khwarazm, and nomadic Oghuz–Pecheneg–Bashkir steppes to reach the Volga Bulgar king Almish near modern Kazan. Eight centuries later, Michael Crichton used Ibn Fadlan as the narrator of Eaters of the Dead (1976; filmed as The 13th Warrior) by splicing the Arabic manuscript onto Beowulf.",
-      "scope": "Historical itinerary, ethnographic observations, Samanid–Volga silver archaeology, and point-by-point separation of the historical Mashhad Risala from Crichton’s literary invention (921–925 CE).",
+      "title": "Ahmad ibn Fadlan and the Volga embassy, 921–922",
+      "description": "Follow the embassy from Baghdad to the Volga and compare Ibn Fadlan’s account with Michael Crichton’s adaptation.",
+      "intro": "Follow the embassy from Baghdad to the Volga in 921–922. Ibn Fadlan’s account records what the delegation saw and heard. The comparison below shows where Michael Crichton’s novel leaves that account and draws on Beowulf.",
+      "scope": "The journey of 921–922, the account of the Rus’ and the later adaptation in Eaters of the Dead. The Khazar delta is shown as regional context.",
       "sources": [
         {
           "title": "Montgomery (2014/2017) · Mission to the Volga: Ahmad ibn Fadlan (Library of Arabic Literature, NYU Press)",
@@ -3192,52 +3338,55 @@
               "https://nyupress.org/9781479826698/mission-to-the-volga/"
             ]
           }
-        ]
+        ],
+        "heading": "From Baghdad to the Middle Volga"
       },
       "sections": [
         {
-          "heading": "1. Geopolitics of 921 CE: Why Baghdad sent an embassy north to the Volga",
+          "heading": "Why the embassy left Baghdad",
           "paragraphs": [
             {
-              "text": "Far from being an aimless exile or walkabout (as Michael Crichton playfully framed the opening in his novel), Ahmad ibn Fadlan’s journey was an official Abbasid diplomatic mission prompted by Almish ibn Shilki, ruler (*Yiltawar*) of Volga Bulgaria. Seeking political independence, defense, and trade autonomy from the Jewish-ruled Khazar Khaganate downriver at Atil, Almish wrote to Caliph al-Muqtadir requesting Islamic scholars, builders for a fortress, and money.",
+              "text": "Almish, ruler of Volga Bulgaria, asked the Abbasid caliph for religious teachers and help building a fortress. The request came amid political and economic pressure from the Khazar Khaganate.",
               "sources": [
                 "https://nyupress.org/9781479826698/mission-to-the-volga/",
                 "https://doi.org/10.5040/9780755618194"
               ]
             },
             {
-              "text": "Departing Baghdad on 21 June 921 CE (11 Safar 309 AH) under senior ambassador Susan al-Rassi with Tekin al-Turki and Baris al-Saqlabi, the delegation followed well-established trunk roads across Iran and into Samanid Transoxania—because Samanid silver mines in Panjhir and Shash already flooded Russian and Baltic hoards with dirhams exchanged for northern furs, amber, and slaves. Unfortunately, political turmoil blocked release of 4,000 dinars promised from estates at Paykand near Bukhara, setting up furious confrontations once the envoys finally reached the Volga.",
+              "text": "The delegation left Baghdad in June 921 and travelled through Iran to the Samanid court at Bukhara. It failed to obtain the money promised for the fortress. Silver coins found farther north show the extent of commerce with Samanid lands.",
               "sources": [
                 "https://doi.org/10.15688/nav.jvolsu.2023.2.8",
                 "https://doi.org/10.5040/9780755618194"
               ]
             }
-          ]
+          ],
+          "period": "921 CE"
         },
         {
-          "heading": "2. Winter ordeal in Khwarazm & crossing Oghuz, Pecheneg, and Bashkir steppes",
+          "heading": "Winter in Khwarazm and the steppe crossing",
           "paragraphs": [
             {
-              "text": "After sailing down the Amu Darya to Kath and wintering three bitterly cold months in Gurganj where frost cracked brass pitchers and froze the wide river 17 spans thick, all the professional Islamic jurists and the religious instructor turned back toward Baghdad. Ibn Fadlan—whose title as legal orator grew by default when the jurists bolted—pressed north on 3–4 March 922 CE across the Ust-Urt Plateau in blinding snowstorms, packing collapsible camel-hide river boats.",
+              "text": "The embassy stopped at Kath and wintered at Gurganj. Some members turned back. Ibn Fadlan continued north in spring 922, describing cold weather, river crossings and the difficulties of moving across the steppe.",
               "sources": [
                 "https://nyupress.org/9781479826698/mission-to-the-volga/",
                 "https://markuswiener.com/product/ibn-fadlans-journey-to-russia/"
               ]
             },
             {
-              "text": "During the two-month steppe crossing, Ibn Fadlan produced precious eyewitness ethnography: among nomadic Oghuz Turks (*al-Ghuzziyya*) he noted leather felt dwellings, bridewealth in Khwarazmian coats, wooden memorial statues (*balbals*) set over warriors’ graves, and a nervous steppe council where commander Etrek’s lieutenants nearly sliced the envoys in half before diplomatic persuasion and peppered gifts opened their road across Pecheneg grazings and Bashkir forests.",
+              "text": "His account describes Oghuz households, graves and the negotiations that let the party travel onward. These details come from one visitor writing about encounters on a particular journey. Several locations can be placed only roughly.",
               "sources": [
                 "https://doi.org/10.5007/2175-7976.2020.e66883",
                 "https://doi.org/10.5040/9780755618194"
               ]
             }
-          ]
+          ],
+          "period": "Winter 921–922"
         },
         {
-          "heading": "3. Arrival at Bolgar: White Nights, Auroras, Dirhams & the Rus’ Ship Funeral",
+          "heading": "Arrival and the Rus’ funeral",
           "paragraphs": [
             {
-              "text": "On 12 May 922 CE (12 Muharram 310 AH), the surviving party reached King Almish at his spring Three Lakes camp near later Bolgar. Ibn Fadlan read Caliph al-Muqtadir’s letter aloud while Bulgar horsemen showered dirhams over their heads—though Almish grew furious when the 4,000 fortress dinars failed to arrive. Ibn Fadlan spent the summer marveling at subarctic white nights where twilight merged straight into dawn, eerie red auroral clouds fighting across the sky, giant eroded pleistocene bones, and Bolgar’s transition from nomadic camps into a permanent timber-and-stone hub backed by Samanid silver.",
+              "text": "The party reached Almish in May 922. Ibn Fadlan read the caliph’s letter. The missing funds remained a point of disagreement. The map places the reception near the later centre of Bolgar.",
               "sources": [
                 "https://doi.org/10.5539/jsd.v8n7p68",
                 "https://whc.unesco.org/en/list/981/",
@@ -3245,27 +3394,28 @@
               ]
             },
             {
-              "text": "Ibn Fadlan’s most famous chapters describe Scandinavian/Varangian Rus’ merchants arriving on longships down the Volga carrying marten pelts and enslaved *Saqaliba* youths. He admired their tall pine-tree stature, dark green-blue wood-ash tattoos from fingertips to neck, broad grooved Frankish swords, and wives wearing iron-silver neck rings (each torque representing 10,000 dirhams of trade profit)—yet winced at their shared communal washbowl, before watching step-by-step a ten-day noble chieftain ship cremation led by an elder woman ritualist called the “Angel of Death,” including music, intoxicants, sacrificed dogs, horses, weapons, and an enslaved volunteer girl laid beside her lord on his burning vessel.",
+              "text": "Ibn Fadlan describes Rus’ traders on the Volga and one ship funeral. An enslaved young woman was killed as part of the rite. This is a detailed account of a particular funeral, and it comes from an observer writing from outside the community.",
               "sources": [
                 "https://doi.org/10.1017/s0020743816001240",
                 "https://doi.org/10.5617/viking.9052",
                 "https://doi.org/10.1515/culture-2025-0128"
               ]
             }
-          ]
+          ],
+          "period": "May 922 and after"
         },
         {
-          "heading": "4. Separating Real 922 CE History from Michael Crichton’s Eaters of the Dead (1976)",
+          "heading": "Where the novel departs from the account",
           "paragraphs": [
             {
-              "text": "When Michael Crichton wrote Eaters of the Dead (later adapted as the 1999 film The 13th Warrior), he took only the real historical setup—Baghdad court, steppe journey, Volga arrival, and first Rus’ descriptions—and openly joked in his own afterword that he grafted the rest onto Beowulf to see if readers noticed the literary seam. There are no Neanderthal “Wendol” mist-cannibals, no sea voyage west to Denmark/Norway with Buliwyf, and no thirteen-warrior monster caves in the actual tenth-century Arabic manuscript.",
+              "text": "Michael Crichton used the embassy as the starting point for Eaters of the Dead, later filmed as The 13th Warrior. The northern voyage and the monster story belong to the novel’s adaptation of Beowulf.",
               "sources": [
                 "https://nyupress.org/9781479826698/mission-to-the-volga/",
                 "https://doi.org/10.1515/culture-2025-0128"
               ]
             },
             {
-              "text": "Yet real history was even stranger and more impressive than fiction: the unique single full eyewitness version sat unnoticed for centuries until Bashkir historian and politician Zeki Velidi Togan identified the 13th-century Mashhad Manuscript in Mashhad, Iran in 1923—proving every major silver-coin trail across Eastern Europe and Scandinavia right back to Bukhara and Baghdad.",
+              "text": "A manuscript identified at Mashhad in 1923 preserves the most extensive surviving version of the account. It and the archaeological finds are different kinds of evidence, with different gaps. See the comparisons below.",
               "sources": [
                 "https://doi.org/10.5040/9780755618194",
                 "https://doi.org/10.15688/nav.jvolsu.2023.2.8"
@@ -3280,9 +3430,9 @@
           "rows": [
             {
               "cells": [
-                "Why Ibn Fadlan Left Baghdad",
-                "Official embassy secretary dispatched at King Almish’s request for Muslim scholars & Khazar defense funds",
-                "Exiled from court over a romantic intrigue and thrust upon northern foreigners"
+                "Reason for leaving Baghdad",
+                "An official embassy answered Almish’s requests for religious teachers and funds for a fortress.",
+                "Ibn Fadlan is sent away from court after a romantic intrigue."
               ],
               "sources": [
                 "https://nyupress.org/9781479826698/mission-to-the-volga/"
@@ -3290,9 +3440,9 @@
             },
             {
               "cells": [
-                "Final Destination",
-                "Volga–Kama Confluence (Three Lakes & Bolgar, Tatarstan) trading with Rus’ river boats",
-                "Seaborne viking hall in Scandinavia (\"Hrothgar’s land\") borrowed from Beowulf"
+                "Destination",
+                "The embassy reaches Almish near the later centre at Bolgar.",
+                "A later sea journey takes the story to a Scandinavian hall inspired by Beowulf."
               ],
               "sources": [
                 "https://whc.unesco.org/en/list/981/",
@@ -3301,9 +3451,9 @@
             },
             {
               "cells": [
-                "The Viking / Rus’ Encounter",
-                "10-day commercial anchorage, tattoos, neck-torques & eyewitness 10-day chieftain ship funeral",
-                "Faithfully borrows Ibn Fadlan’s ship funeral & hygiene quotes, then adds a 13-man expedition"
+                "Encounter with the Rus’",
+                "The account describes merchants and a ship funeral on the Volga.",
+                "The novel draws on the funeral and introduces an expedition of thirteen warriors."
               ],
               "sources": [
                 "https://doi.org/10.5617/viking.9052",
@@ -3312,28 +3462,30 @@
             },
             {
               "cells": [
-                "Mist Monsters (\"Wendol\")",
-                "Completely absent; real dangers were steppe freezing, bandit extortion, and Khazar-Bulgar rivalries",
-                "Literary reimagining of Grendel & his Mother as surviving relict Neanderthals in northern mist caves"
+                "The Wendol",
+                "The embassy account describes difficult crossings and negotiations on the steppe.",
+                "Crichton adapts the monsters of Beowulf as a fictional people called the Wendol."
               ],
               "sources": [
                 "https://doi.org/10.1515/culture-2025-0128",
                 "https://doi.org/10.5007/2175-7976.2020.e66883"
               ]
             }
-          ]
+          ],
+          "period": "Manuscript and adaptation"
         },
         {
-          "heading": "5. Archaeological Evidence: Silver Dirhams & Early Bolgar",
+          "heading": "What silver finds can establish",
           "paragraphs": [
             {
-              "text": "Excavations along the Middle Volga (Bolgar, Bilyar, Izmeri) and across Gotland, Birka, Staraya Ladoga, and Podbolotyevo confirm Ibn Fadlan’s economic picture down to isotope ratios: over 90% of silver in early 10th-century Viking-Age Eurasian hoards derives from Samanid dirhams mined in Tashkent/Central Asia and funneled northward along the exact Bolgar–Khwarazm river-and-caravan axis Ibn Fadlan walked in 921–922 CE.",
+              "text": "Excavations on the Middle Volga and finds of silver coins farther north support a picture of wide trade connections. Coin origins and findspots give evidence for where silver circulated. The precise route of each coin and its connection to the embassy remain uncertain.",
               "sources": [
                 "https://doi.org/10.15688/nav.jvolsu.2023.2.8",
                 "https://doi.org/10.5539/jsd.v8n7p68"
               ]
             }
-          ]
+          ],
+          "period": "Coins and excavations"
         }
       ],
       "referenceMaps": [
@@ -3365,9 +3517,10 @@
       "category": "subjects",
       "title": "Shipwrecks of Antiquity: Sunken Hulls & Maritime Worlds",
       "description": "How ancient and medieval shipwrecks across the Mediterranean, Nile, Red Sea, North Atlantic, Indian Ocean, and East China Sea preserve exact sinking dates, hull engineering, and lost cargoes.",
-      "intro": "Before printing presses or shipping ledgers survived intact, the seafloor acted as humanity's most reliable maritime archive. Across the Old World—from Egypt's 2550 BCE cedar barques and Bronze Age Aegean ingot carriers to Punic war fleets, Roman 400-ton wine ships, Arab-Indian stitched dhows, and Southern Song bulkhead junks—shipwrecks capture instantaneous moments of global trade.",
+      "intro": "Start with the cedar timbers stored at Egyptian harbours, then follow the map through wrecks off Anatolia, northern Europe and East Asia. Hulls reveal how boats were built. Cargoes show what people were carrying on particular journeys.",
       "scope": "Synthesizes excavated Bronze Age through early-16th-century shipwrecks across the Mediterranean, Black Sea, Red Sea, Atlantic-Baltic Europe, South/Southeast Asia, and East Asia; pairs with the playable timeline study #study/ancient-shipwrecks.",
       "map": {
+        "heading": "Wrecks, buried boats and ship timbers from ancient harbours",
         "bounds": [
           -10,
           -10,
@@ -3623,10 +3776,11 @@
       },
       "sections": [
         {
-          "heading": "1. Four Global Traditions of Ancient Hull Engineering",
+          "heading": "How shipbuilders joined planks",
+          "period": "Hull construction",
           "paragraphs": [
             {
-              "text": "Shipbuilding traditions evolved along distinct regional lines that are immediately readable from excavated wreck timbers. Across the Red Sea, the Mediterranean before 500 BCE, Bronze Age Britain, Iron Age Scandinavia, and the entire Indian Ocean through medieval times, shipwrights built hulls 'shell-first' by sewing curved planks together with vegetable cords—flax, halfa grass, twisted yew withies, lime bast, or coconut coir—before inserting light stiffening frames.",
+              "text": "Sewing planks together was one way to build a hull. Surviving boats show this technique in the Red Sea, early Mediterranean, northern Europe and Indian Ocean. Builders used locally available fibres, including twisted yew in parts of Bronze Age Britain and coconut fibre in some Indian Ocean vessels.",
               "sources": [
                 "https://doi.org/10.1111/1095-9270.12337",
                 "https://doi.org/10.1111/j.1095-9270.2005.00041.x",
@@ -3634,7 +3788,7 @@
               ]
             },
             {
-              "text": "By the 5th century BCE in the Mediterranean, edge-joined mortise-and-tenon oak-pegged planking supported massive grain, wine, and stone bulk carriers, whereas Northern Europe perfected overlapping iron-riveted clinker strakes (Nydam, Oseberg, Skuldelev) and flat-bottomed cog hulls (Bremen). Meanwhile, South and East China pioneered rigid watertight transverse bulkheads—visible in the Nanhai No. 1, Quanzhou, and Sinan junks—allowing compartmented survival even after hull puncture.",
+              "text": "Mediterranean hulls also preserve pegged mortise-and-tenon joints. In northern Europe, the Nydam, Oseberg and Skuldelev boats show overlapping planks. Wrecks at Quanzhou and Sinan preserve internal bulkheads. Each find dates the use of a technique on one vessel.",
               "sources": [
                 "https://doi.org/10.4000/archaeonautica.3587",
                 "https://doi.org/10.1080/21662282.2016.1245885",
@@ -3644,10 +3798,11 @@
           ]
         },
         {
-          "heading": "2. Nile, Red Sea & Bronze Age Mediterranean Cargo Wrecks",
+          "heading": "Egyptian harbours and Mediterranean cargos",
+          "period": "Bronze and early Iron Age",
           "paragraphs": [
             {
-              "text": "Pharaonic Egypt invented modular ocean logistics: at Wadi al-Jarf (c. 2550 BCE) and Wadi Gawasis (c. 1950–1800 BCE), disassembled Lebanese-cedar hulls marked for reassembly after Punt and Sinai voyages lie inside desert rock galleries alongside limestone anchors and coiled rigging. In the Aegean and southern Anatolia, Early and Late Bronze Age wrecks—Dokos (~2200 BCE), Kekova, Kumluca, Uluburun (~1320 BCE), Point Iria, and Cape Gelidonya (~1200 BCE)—track copper and Central Asian tin bullion powering palace metallurgy.",
+              "text": "At Wadi al-Jarf and Wadi Gawasis, archaeologists found ship timbers and other maritime equipment on land. Finds at Dokos, Kumluca, Uluburun and Cape Gelidonya come from the sea. Copper and tin at some of the Bronze Age wrecks record materials moving between trading communities.",
               "sources": [
                 "https://doi.org/10.1111/j.1095-9270.2009.00229.x",
                 "https://doi.org/10.1126/sciadv.abq3766",
@@ -3656,7 +3811,7 @@
               ]
             },
             {
-              "text": "Phoenician and Archaic Greek expansion added sewn-to-mortised freighters across the central and western Mediterranean (Mazarrón 1–2, Bajo de la Campana ivory cargo, Giglio Campese, and Marseille's Place Jules-Verne boats), bridging Iberian silver mines with Levantine workshops.",
+              "text": "The boats at Mazarrón, Giglio and Marseille preserve different approaches to joining planks. Ivory from Bajo de la Campana shows a different part of the trade. Use the cargo and hull records together to see which questions each find can answer.",
               "sources": [
                 "https://doi.org/10.1111/1095-9270.12337",
                 "https://doi.org/10.4000/archaeonautica.3587"
@@ -3665,10 +3820,11 @@
           ]
         },
         {
-          "heading": "3. Classical, Roman & Anoxic Black Sea Deep-Water Wrecks",
+          "heading": "Merchant ships, a battlefield and deep water",
+          "period": "Classical to medieval",
           "paragraphs": [
             {
-              "text": "Direct seabed evidence illuminates both Mediterranean commerce and ancient naval combat. The Kyrenia merchantman (c. 300 BCE) preserves Rhodes wine amphorae and almonds inside a lead-sheathed hull; off western Sicily, 25 inscribed cast-bronze rams mark the 241 BCE Battle of the Egadi Islands that ended the First Punic War. By the 1st century BCE, Roman amphora tankers like Madrague de Giens hauled 400 tonnes of Campanian wine while luxury ships like Mahdia and Antikythera ferried bronze sculpture and geared astronomical calculators across open crossings.",
+              "text": "The Kyrenia wreck preserves wine jars and almonds. Bronze rams off the Egadi Islands record a naval battle in 241 BCE. The ships at Madrague de Giens, Mahdia and Antikythera carried different loads, from wine jars to sculpture and the geared mechanism found at Antikythera.",
               "sources": [
                 "https://doi.org/10.4000/12lsp",
                 "https://doi.org/10.3389/fmars.2021.772499",
@@ -3677,7 +3833,7 @@
               ]
             },
             {
-              "text": "Where oxygen vanishes—beneath two kilometers of Black Sea water (~400 BCE Greek merchantman) or rapid fluvial muds at Pisa–San Rossore and Istanbul's Yenikapı harbor—wood, hemp cordage, masts, and deck superstructures survive almost whole, documenting the momentous 1st-millennium shift to frame-first skeleton construction seen also at Yassıada and Ma'agan Mikhael B.",
+              "text": "Low oxygen in the deep Black Sea has helped preserve wooden hulls. Sediment protected remains at Pisa and Yenikapı. The surviving timbers, along with finds at Yassıada and Ma’agan Mikhael, let researchers compare the roles of planks and frames in different periods.",
               "sources": [
                 "https://doi.org/10.1017/s0570608423000054",
                 "https://doi.org/10.1111/1095-9270.12331"
@@ -3686,10 +3842,11 @@
           ]
         },
         {
-          "heading": "4. Atlantic, North Sea & Viking-to-Tudor Shipbuilding",
+          "heading": "From sewn boats to clinker ships and cogs",
+          "period": "Atlantic and northern Europe",
           "paragraphs": [
             {
-              "text": "Northern Europe cultivated an independent Atlantic boatbuilding lineage millennia before Roman galleys arrived. Ferriby (c. 1930 BCE) and Dover (c. 1550 BCE) preserve ocean-going oak plank craft stitched with yew withies, followed by Denmark's ~350 BCE Hjortspring war canoe and 4th-century CE Nydam warship—where iron rivets and overlapping clinker strakes emerge. By the Viking Age, Oseberg (834 CE), Gokstad, and Roskilde Fjord's five Skuldelev ships showcase flexible longships built from Ireland to Norway, later complemented by flat-bottomed Romano-Celtic barges (Blackfriars, Zwammerdam), Hanseatic cogs (Bremen 1380), Newport (c. 1468), and Henry VIII's carvel-built warship Mary Rose (1545).",
+              "text": "Ferriby and Dover preserve sewn oak planks. Hjortspring and Nydam show later choices in vessel design. Compare the overlapping planks at Oseberg and Skuldelev with the flat-bottomed Bremen cog, then use Newport and Mary Rose to follow other northern European building traditions.",
               "sources": [
                 "https://doi.org/10.1111/j.1095-9270.2005.00041.x",
                 "https://doi.org/10.1371/journal.pone.0336965",
@@ -3702,10 +3859,11 @@
           ]
         },
         {
-          "heading": "5. Indian Ocean Monsoon Dhows & East China Sea Junks",
+          "heading": "Glass, ceramics and coin cargoes",
+          "period": "Indian Ocean and East Asian seas",
           "paragraphs": [
             {
-              "text": "Across the Indian Ocean and South China Sea, ancient shipwrecks exploded nineteenth-century assumptions that Asian seas relied on disconnected short-hop relays. Godavaya off Sri Lanka (c. 150 BCE–100 CE) carries raw glass and metal ingots; Phanom-Surin in Thailand (c. 750–800 CE) and the Belitung wreck in Indonesia (c. 826 CE) prove that West Asian/Indian coconut-coir stitched dhows sailed all the way to Tang China carrying Khuzestan bitumen jars and 60,000 Changsha ceramics back to Basra.",
+              "text": "Godavaya preserves glass and metals off Sri Lanka. Phanom-Surin and Belitung preserve sewn timbers in Southeast Asian waters. The large Tang ceramic cargo at Belitung shows how goods could travel far from their workshops. The vessel’s full itinerary remains uncertain.",
               "sources": [
                 "https://doi.org/10.18520/cs/v117/i10/1664-1672",
                 "https://doi.org/10.1016/j.jas.2020.105111",
@@ -3714,7 +3872,7 @@
               ]
             },
             {
-              "text": "By the Song and Yuan dynasties, Chinese compartmented ocean junks—exemplified by Nanhai No. 1 (c. 1183 CE), Quanzhou Bay (c. 1277 CE), Kublai Khan's typhoon-sunk Takashima armada (1281 CE), and the Sinan merchantman bound from Ningbo to Japan with 28 tonnes of copper coins (1323 CE)—carried industrialized porcelain, iron, and spice volumes across East and Southeast Asia.",
+              "text": "Nanhai No. 1, Quanzhou and Sinan preserve evidence of shipbuilding and cargo in the Song and Yuan periods. The Takashima wrecks belong to a fleet lost in 1281. The Sinan merchant ship, which sank in 1323, carried ceramics and copper coins on a voyage from China to Japan.",
               "sources": [
                 "https://doi.org/10.1057/s41280-026-00409-1",
                 "https://doi.org/10.1080/00393630.2025.2492000",
@@ -3973,9 +4131,10 @@
       "category": "subjects",
       "title": "Superlative Shipwrecks: The Oldest, the Deepest & the Only Examples of Their Kind",
       "description": "Earth's extraordinary benchmark shipwrecks—from the oldest planked boats and Uluburun to the 6,895 m deep USS Samuel B. Roberts, Shackleton's Endurance, Sweden's raised Vasa, and one-of-a-kind archaeological time capsules.",
-      "intro": "Certain shipwrecks bend our understanding of human engineering, trade, warfare, and polar exploration because nothing else like them survived anywhere on land. Together, the oldest surviving hulls, the deepest wrecks on the abyssal ocean floor, and unique 'only known example' vessels reveal both the ambition that drove sailors across every ocean and the environmental quirks that preserved their ships.",
+      "intro": "Compare Khufu’s buried boat, the Tang ceramics at Belitung, and wrecks found kilometres below the surface. Each case helps answer a different question about what survives, how it was found and how far a record claim can go.",
       "scope": "Cross-era synthesis of record-holding maritime wrecks worldwide, explicitly connecting sinking events to migrations, commodity monopolies, warfare, and preservation science (deep/cold/anoxic/brackish).",
       "map": {
+        "heading": "Findspots for unusually early, deep or well-preserved vessels",
         "bounds": [
           -130,
           -70,
@@ -4160,10 +4319,11 @@
       },
       "sections": [
         {
-          "heading": "1. The Oldest Surviving Ships & Cargoes on Earth",
+          "heading": "When the hull or cargo survives",
+          "period": "Early survivors",
           "paragraphs": [
             {
-              "text": "Earliest watercraft rarely survive waterlogged bacterial decay, making the handful of 4,500-to-3,300-year-old ships extraordinary milestones in human spread. Egypt's c. 2550 BCE Khufu solar barque preserves 1,224 lashed Lebanese cedar timbers inside a sealed limestone pit; Greece's c. 2200 BCE Dokos ceramic spill and Britain's c. 1930–1520 BCE yew-stitched Ferriby and Dover boats document open-water Early Bronze crossings; and the c. 1320 BCE Uluburun wreck off Turkey remains the oldest intact multi-kingdom royal metal cargo—tying Cypriot copper mines, Central Asian tin veins, Nubian ebony, and Baltic amber on one vessel.",
+              "text": "Khufu’s boat was buried in a sealed pit at Giza. At Dokos, scattered pottery gives evidence for a Bronze Age cargo, while Ferriby and Dover preserve sewn planks. At Uluburun, copper and tin travelled with materials from several regions. These are different kinds of surviving evidence.",
               "sources": [
                 "https://doi.org/10.1080/17480272.2024.2411548",
                 "https://doi.org/10.1111/j.1095-9270.1998.tb00803.x",
@@ -4171,7 +4331,7 @@
               ]
             },
             {
-              "text": "Outside the Mediterranean, the c. 150 BCE–100 CE Godavaya cargo off southern Sri Lanka stands as the oldest known deep-water shipwreck in the entire Indian Ocean, proving high-volume regional monsoon trade in cobalt-blue glass, iron, and copper ingots long before medieval spice armadas.",
+              "text": "At Godavaya off Sri Lanka, glass and metal ingots record early cargo movement in the Indian Ocean. The site’s date falls within a range. In outlining the earliest known examples, the catalogue reflects what researchers have found and dated so far.",
               "sources": [
                 "https://doi.org/10.18520/cs/v117/i10/1664-1672"
               ]
@@ -4179,17 +4339,18 @@
           ]
         },
         {
-          "heading": "2. The Deepest Shipwrecks Ever Located: 2,000 to 6,895 Meters Down",
+          "heading": "Wrecks found kilometres below the surface",
+          "period": "Deep water",
           "paragraphs": [
             {
-              "text": "Deep abyssal waters halt wave scour, treasure looting, and surface oxygen—turning the deep seafloor into an intact museum accessible only via deep-submergence submersibles and autonomous underwater vehicles (AUVs). In the Philippine Sea, the WWII destroyer escort USS Samuel B. Roberts (DE-413) holds the all-time depth record at 6,895 meters (22,621 ft, located June 2022), just deeper than USS Johnston (6,469 m), both lost defending trans-Pacific supply corridors at the 1944 Battle off Samar.",
+              "text": "In the Philippine Sea, surveys reported USS Samuel B. Roberts at 6,895 metres and USS Johnston at 6,469 metres. Both were lost off Samar in 1944. These depths refer to documented discoveries and can be compared as exploration continues.",
               "sources": [
                 "https://doi.org/10.1080/10572414.2025.2597344",
                 "https://doi.org/10.1007/s11457-023-09365-4"
               ]
             },
             {
-              "text": "In polar and inland seas, Shackleton's Endurance (sunk 1915, located March 2022 at 3,008 m in the Weddell Sea) and RMS Titanic (3,800 m, sunk 1912 carrying >1,300 European migrants westward toward New York) preserve modern steel and polar timber architecture, while the c. 400 BCE Black Sea MAP Classical Greek ship (>2,000 m off Bulgaria) stands as the deepest intact ancient wooden hull ever recorded thanks to the Black Sea's anoxic hydrogen-sulfide bottom layer.",
+              "text": "Endurance was found just over 3,000 metres down in the Weddell Sea, and Titanic lies about 3,800 metres deep in the North Atlantic. A Classical Greek vessel was found roughly two kilometres down in the Black Sea. Local water conditions matter for what survives at a given depth.",
               "sources": [
                 "https://doi.org/10.1017/s0954102020000103",
                 "https://doi.org/10.1017/s0570608423000054"
@@ -4198,10 +4359,11 @@
           ]
         },
         {
-          "heading": "3. 'The Only Example of Its Kind': Unparalleled Historical Witnesses",
+          "heading": "What individual finds reveal",
+          "period": "Rare survivors",
           "paragraphs": [
             {
-              "text": "Several wrecks preserve technology or ship architecture totally absent from terrestrial ruins and libraries: the c. 70–60 BCE Antikythera wreck yielded the sole surviving ancient bronze analog planetary-and-eclipse computer; Thonis-Heracleion Ship 17 (c. 450 BCE) provided the only direct physical verification of Herodotus' weird tenoned Egyptian 'baris'; Denmark's c. 350 BCE Hjortspring bog boat is the only complete pre-Roman Scandinavian sewn war canoe; and the Egadi/Marsala wrecks preserve the only actual Carthaginian warship construction letters and Punic battle rams.",
+              "text": "The mechanism recovered at Antikythera preserves ancient geared astronomical calculations. A boat at Thonis-Heracleion can be compared with Herodotus’ account of Egyptian shipbuilding. The Hjortspring remains, the Marsala hull and the Egadi rams each preserve a different part of the history of warfare at sea.",
               "sources": [
                 "https://doi.org/10.1057/s41599-018-0210-9",
                 "https://doi.org/10.1080/10572414.2026.2679631",
@@ -4211,7 +4373,7 @@
               ]
             },
             {
-              "text": "For medieval and early modern maritime history, Indonesia's c. 826 CE Belitung wreck remains the only excavated coconut-coir sewn Arab/Indian dhow carrying 60,000 Tang ceramics direct across the Asian monsoons; the 1380 Bremen Cog is Europe's only near-complete medieval cog; and Sweden's 1628 Vasa (raised whole in 1961) is the sole intact 17th-century royal galleon anywhere in the world.",
+              "text": "Belitung preserves a sewn hull alongside Tang ceramics. The Bremen cog preserves much of a medieval merchant hull, and Vasa preserves extensive evidence of seventeenth-century Swedish shipbuilding. A rare survivor can answer questions about construction where texts or smaller fragments offer limited detail.",
               "sources": [
                 "https://doi.org/10.1080/00438240122811",
                 "https://doi.org/10.4000/archaeonautica.2699",
@@ -4221,10 +4383,11 @@
           ]
         },
         {
-          "heading": "4. Why They Sank—and Why They Survived",
+          "heading": "How a wreck survives after sinking",
+          "period": "Preservation",
           "paragraphs": [
             {
-              "text": "Every wreck on this list was created by human push against geographical or engineering limits: Bronze Age royal cargoes hugged treacherous rocky capes without weather forecasts; Titanic and Batavia raced schedules across poorly charted hazards before marine radar or reliable longitude; Vasa sacrificed ballast stability to royal vanity; and WWII/Punic fleets clashed over imperial chokepoints. Where salinity was too low for Teredo navalis shipworms (Baltic Sea), water too cold/deep (Weddell Sea, Philippine Trench), or mud/oxygen starved decay (Black Sea, Yenikapı, Pisa), disaster ironically became the sole preservative saving humanity's craft heritage.",
+              "text": "The cause of a sinking and the survival of its hull are separate questions. Low oxygen in the Black Sea, burial in sediment at Yenikapı and Pisa, and Baltic conditions that limit wood-boring organisms help explain what survives in those places.",
               "sources": [
                 "https://doi.org/10.1007/s41826-024-00090-y",
                 "https://doi.org/10.1017/s0032247425100090",
@@ -4234,10 +4397,11 @@
           ]
         },
         {
-          "heading": "5. Benchmark Superlative Wrecks Ledger",
+          "heading": "Compare the wreck records",
+          "period": "Evidence at a glance",
           "paragraphs": [
             {
-              "text": "The comparative table below pairs each superlative distinction with its physical survival environment and the migration, trade, or imperial driver behind the fatal voyage.",
+              "text": "Use the table to compare find depth, preservation and the evidence available for each vessel. Dates of construction, loss and rediscovery refer to different events.",
               "sources": [
                 "https://doi.org/10.1017/s0570608423000054"
               ]
@@ -4458,10 +4622,10 @@
         "americas"
       ],
       "category": "subjects",
-      "title": "Endurance (1915/2022) & Vasa (1628/1961): Polar Ice, Baltic Hubris & Intact Survival",
-      "description": "The story of Ernest Shackleton's Endurance (discovered 3,008 m under Weddell Sea ice in March 2022) and Sweden's 1628 royal warship Vasa (which turtled in Stockholm Harbor and was raised whole in 1961).",
-      "intro": "Two of history's most visually astonishing shipwrecks—one resting three kilometers beneath permanent Antarctic sea ice, the other standing intact inside a Stockholm museum after sitting 333 years on a harbor mudbank—share a rare bond: neither should have survived intact in ordinary oceans, yet both freeze-frame supreme moments of human ambition.",
-      "scope": "Documents the 1914–1916 Imperial Trans-Antarctic Expedition, the March 2022 Endurance22 AUV discovery, the 1628 capsizing and 1961 raising of Sweden's Vasa (alongside neighboring Danish Roskilde skuldelev museum parallels), and why both vessels remain global archaeological treasures.",
+      "title": "Endurance and Vasa: two wrecks and how they survived",
+      "description": "Compare the wreck of Endurance in Antarctica with Vasa, which sank in Stockholm harbour and was raised in 1961.",
+      "intro": "Compare two wreck sites on the map. Endurance lies on the Weddell Sea floor, where it was filmed in 2022. Vasa was raised from Stockholm harbour in 1961. Their survival lets researchers ask different questions about how they were built, lost and preserved.",
+      "scope": "The loss of Endurance in 1915, the crew’s rescue and the 2022 wreck survey, alongside the sinking and recovery of Vasa.",
       "map": {
         "bounds": [
           -75,
@@ -4539,88 +4703,93 @@
               "https://doi.org/10.1111/j.1095-9270.2007.163_1.x"
             ]
           }
-        ]
+        ],
+        "heading": "The Weddell Sea, the escape route and Stockholm harbour"
       },
       "sections": [
         {
-          "heading": "1. Shackleton's Endurance (1914–1915): Frozen in the Weddell Sea",
+          "heading": "How Endurance was lost",
           "paragraphs": [
             {
-              "text": "Built in Sandefjord, Norway in 1912 with massive Belgian oak, Norwegian pine, and dense Guyanan greenheart sheathing (originally named Polaris), Sir Ernest Shackleton's three-masted barquentine Endurance set out in late 1914 to make the first overland crossing of Antarctica. Early pack ice trapped her in January 1915 at 76°34'S, locking the ship inside a clockwise drifting gyre for ten grueling months before crushing lateral sea-ice pressure ridges popped her rudder, tore her sternpost, and forced abandonment in October 1915; she slipped beneath the Weddell floes on 21 November 1915.",
+              "text": "Shackleton sailed in 1914 to attempt a crossing of Antarctica. Pack ice trapped Endurance in January 1915. The ship drifted until pressure damaged the hull. The crew abandoned her in October, and she sank on 21 November.",
               "sources": [
                 "https://doi.org/10.5194/hgss-14-1-2023",
                 "https://doi.org/10.1017/s0032247425100090"
               ]
             },
             {
-              "text": "A century later, naval engineering analyses by Jukka Tuhkuri (2025) comparing diaries against structural finite-element strength showed that Endurance was not merely defeated by extreme ice alone—her long unbraced engine-room hold without diagonal deck knees buckled fatally once rudder/sternpost damage allowed sustained side crushing.",
+              "text": "A 2025 engineering study combined expedition records with a structural model. It examined how the engine-room framing and earlier damage may have affected the ship’s ability to resist ice pressure. The model tests a possible sequence of failure.",
               "sources": [
                 "https://doi.org/10.1017/s0032247425100090"
               ]
             }
-          ]
+          ],
+          "period": "1914–1915"
         },
         {
-          "heading": "2. The James Caird Miracle & March 2022 Discovery at 3,008 Meters",
+          "heading": "The crew’s rescue and the wreck search",
           "paragraphs": [
             {
-              "text": "No human perished in the sinking: Shackleton marched and rafted all 27 crewmen north on melting floes, rowed three ship's boats to barren Elephant Island, and sailed 800 nautical miles of winter Southern Ocean storms in the open 7-meter whaleboat James Caird using skipper Frank Worsley's dead-reckoned sextant shots to hit South Georgia and rescue every single man without loss in August 1916.",
+              "text": "All 28 people from Endurance survived. After reaching Elephant Island, Shackleton and five companions sailed the James Caird to South Georgia. The men who remained at Point Wild were rescued in August 1916.",
               "sources": [
                 "https://doi.org/10.1017/s0954102023000184"
               ]
             },
             {
-              "text": "Yes—Endurance HAS been found! On 5 March 2022, after earlier 2019 expeditions failed due to impenetrable Weddell sea ice, the Endurance22 expedition deployed Saab Sabertooth hybrid AUVs from Agulhas II and filmed Endurance sitting upright on the flat 3,008-meter seabed—her oak hull, deadeyes, helm wheel, portholes, and gilded transom lettering 'ENDURANCE' remarkably crisp because Antarctica's sub-freezing abyssal water lacks wood-boring Teredo shipworms.",
+              "text": "An earlier search in 2019 was hampered by ice. In March 2022 the Endurance22 team filmed the wreck about 3,008 metres below the surface. Its hull and stern markings remain visible. Cold water and the absence of the usual wood-boring shipworms helped preserve it.",
               "sources": [
                 "https://doi.org/10.1017/s0954102020000103",
                 "https://doi.org/10.5194/egusphere-egu2020-21896",
                 "https://doi.org/10.1017/s0954102023000184"
               ]
             }
-          ]
+          ],
+          "period": "1916 and 2022"
         },
         {
-          "heading": "3. Vasa (10 August 1628): The Top-Heavy Royal Flagship That Turtled on Day One",
+          "heading": "Why Vasa sank on its first voyage",
           "paragraphs": [
             {
-              "text": "Remembered across northern Europe alongside Denmark's raised Roskilde ships (though commissioned in Stockholm by Sweden's King Gustav II Adolf against Poland and Habsburg forces during the Thirty Years' War), the 69-meter royal galleon Vasa represents 17th-century European naval arms-race ambition pushed beyond basic stability physics. Mid-construction, royal orders squeezed an unprecedented second enclosed gun deck of heavy 24-pounder bronze cannons onto a narrow warship hull with insufficient stone ballast (~120 tons) down in its tapered bilge.",
+              "text": "Vasa was a Swedish royal warship with two gun decks. Its tall structure and heavy armament made stability a problem. The weight of the guns, the shape of the hull and the amount of ballast all mattered.",
               "sources": [
                 "https://doi.org/10.1111/j.1095-9270.2007.163_1.x",
                 "https://doi.org/10.1080/00253359.2025.2485764"
               ]
             },
             {
-              "text": "When 30 sailors ran side-to-side during a harbor stability test, the ship rocked so violently that Admiral Fleming stopped the test—yet feared delaying departure under royal displeasure. Setting four small sails on 10 August 1628 before cheering crowds, a sudden light squall heeled Vasa just past 1,300 meters off Beckholmen; water poured straight through open lower gunports, capsizing and sinking the flagship intact in minutes (~30 crew & guests drowned).",
+              "text": "A harbour stability test was halted when the ship rolled sharply. On the first voyage it heeled, and water entered through open lower gunports. The ship sank within sight of Stockholm. About 30 people are thought to have died.",
               "sources": [
                 "https://doi.org/10.1111/j.1095-9270.2007.163_1.x"
               ]
             }
-          ]
+          ],
+          "period": "10 August 1628"
         },
         {
-          "heading": "4. Raising Vasa in 1961 & Preserving a Raised Museum Time Capsule",
+          "heading": "Raising and conserving Vasa",
           "paragraphs": [
             {
-              "text": "Unlike Atlantic or Mediterranean wrecks devoured rapidly by warm-water shipworms, Stockholm's brackish Baltic Sea salinity (~0.2–0.7%) excluded Teredo navalis completely. After diver Per Edvin Fälting and researcher Anders Franzén located the black-oak hull in 1956, tunnels were jetted under the keel in anoxic harbor clay so heavy lifting pontoons raised Vasa unbroken to the surface on 24 April 1961—followed by 17 years of continuous polyethylene glycol (PEG) spraying and 98% original timber restoration.",
+              "text": "Researchers located the wreck in 1956. Divers prepared the hull for lifting, and it came to the surface in April 1961. Stockholm harbour’s brackish water inhibited the shipworms that destroy timber on many other wrecks. The recovered wood still needed years of treatment.",
               "sources": [
                 "https://doi.org/10.1007/s41826-024-00090-y",
                 "https://doi.org/10.4000/archaeonautica.1919"
               ]
             },
             {
-              "text": "Today, Vasa provides unmatched evidence of 17th-century Baltic maritime logistics: dendrochronology shows timbers harvested from eastern Sweden, coastal Germany, and Polish oaklands, while crew boots, butter tubs, painted polychrome carvings, and skeletons reveal multinational Baltic seamanship—even though she sits dry inside Stockholm's Vasa Museum rather than under the waves.",
+              "text": "Timber studies help trace the origins of the wood. Clothing, containers, carvings and human remains offer evidence about shipboard work and life. The context of each find matters, including what moved during the sinking or recovery.",
               "sources": [
                 "https://doi.org/10.4000/archaeonautica.1919",
                 "https://doi.org/10.1080/00253359.2025.2485764"
               ]
             }
-          ]
+          ],
+          "period": "1956–1961 and after"
         },
         {
-          "heading": "5. Endurance vs. Vasa: Extreme Cold & Low Salinity as Archives",
+          "heading": "What the two wrecks can show",
           "paragraphs": [
             {
-              "text": "Together, these two wrecks show how human ambition—imperial Baltic warfare and polar exploration—produced catastrophic losses whose extreme cold or fresh waters saved whole timber ships for modern science.",
+              "text": "Cold deep water helped preserve Endurance, while brackish harbour water helped preserve Vasa. Endurance can be studied through surveys and images on the seabed. The raised Vasa can be examined in the museum and requires ongoing conservation.",
               "sources": [
                 "https://doi.org/10.1017/s0032247425100090",
                 "https://doi.org/10.1007/s41826-024-00090-y"
@@ -4636,10 +4805,10 @@
           "rows": [
             {
               "cells": [
-                "Vasa (Stockholm, Sweden)",
-                "10 Aug 1628: Top-heavy dual gun decks flooded open ports on maiden sail",
-                "Found 1956 · Raised intact 24 Apr 1961 (Vasa Museum)",
-                "Brackish Baltic prevented Teredo decay; only complete 17th-c. capital warship with painted carvings & Baltic timber origins"
+                "Vasa (Stockholm)",
+                "10 August 1628. The ship heeled and flooded through open gunports.",
+                "Located in 1956. Raised on 24 April 1961.",
+                "Brackish harbour water helped preserve timber. The hull needed long-term treatment after recovery."
               ],
               "sources": [
                 "https://doi.org/10.1111/j.1095-9270.2007.163_1.x",
@@ -4648,17 +4817,18 @@
             },
             {
               "cells": [
-                "Endurance (Weddell Sea, Antarctica)",
-                "21 Nov 1915: Crushed for months in sea-ice pressure ridges",
-                "Found 5 Mar 2022 at 3,008 m by Endurance22 AUVs (left in situ)",
-                "Sub-freezing Weddell abyssal water lacks shipworms; preserves Heroic Age polar engineering & site of all-28-man survival epic"
+                "Endurance (Weddell Sea)",
+                "21 November 1915. Pressure from sea ice damaged the hull before it sank.",
+                "Surveyed on 5 March 2022 at a depth of about 3,008 metres.",
+                "Cold water and limited attack by wood-boring organisms helped preserve the wreck on the seabed."
               ],
               "sources": [
                 "https://doi.org/10.1017/s0954102020000103",
                 "https://doi.org/10.1017/s0032247425100090"
               ]
             }
-          ]
+          ],
+          "period": "Preservation"
         }
       ],
       "sources": [
@@ -4790,7 +4960,7 @@
       "category": "subjects",
       "title": "Graveyards of the Sea: Golden Gate, Columbia Bar, Cape Hatteras & Global Chokepoints",
       "description": "Why sailors kept forcing the world's deadliest maritime chokepoints—from San Francisco's Golden Gate, Columbia River Bar, Cape Hatteras, and the Great Lakes to Cape Horn, Namibia's Skeleton Coast, Agulhas, Scilly, and Western Australia.",
-      "intro": "Shipwrecks do not scatter evenly across empty ocean: they pile up by the hundreds and thousands at narrow river bars, shifting sandbanks, colliding ocean currents, and fog-bound straits where every trade, migration, or wartime fleet HAD to pass.",
+      "intro": "Compare places where shipping and difficult conditions met. Start with river bars, barrier shoals and fog-bound coasts, then open the regional guides to see what can be established about individual losses and rescue efforts.",
       "scope": "Links coastal physical oceanography (shoaling river bars, cross-currents, fog, reefs) directly to human migration, gold rushes, spice monopolies, grain/timber freight, and navigation breakthroughs across 10 major maritime graveyards.",
       "map": {
         "bounds": [
@@ -4931,86 +5101,91 @@
               "https://doi.org/10.1080/00794236.2022.2120718"
             ]
           }
-        ]
+        ],
+        "heading": "Selected sea routes and clusters of documented shipwrecks"
       },
       "sections": [
         {
-          "heading": "1. Right Outside the Golden Gate & Up to the Columbia River Bar",
+          "heading": "The Golden Gate and the Columbia Bar",
           "paragraphs": [
             {
-              "text": "On America's Pacific coast, ships risked catastrophic shallow-bar approaches because the alternative was having zero deep-water protected anchorage across 1,000 miles of mountainous surf. Right outside San Francisco's Golden Gate, fierce six-knot bay ebb currents collide with Pacific swells over the horseshoe-shaped Fourfathom Bank ('Potato Patch Shoal') under thick summer advection fog and jagged Duxbury/Farallon rocks. Beginning in earnest with the 1849 California Gold Rush—when hundreds of thousands of Forty-Niners, Oregon lumber schooners, and trans-Pacific coal steamers surged through a single narrow throat—ships like SS Tennessee (1853), SS Lewis (1853), and SS City of Rio de Janeiro (1901, 128 lost in dense fog off Fort Point) wrecked right outside or inside the Gate.",
+              "text": "At the Golden Gate, currents, swells, shoals and low visibility affected ships entering and leaving San Francisco Bay. Gold Rush traffic added many voyages to an already difficult approach. Named losses record the outcomes of particular attempts.",
               "sources": [
                 "https://doi.org/10.3390/heritage9040129",
                 "https://doi.org/10.1017/s0570608423000054"
               ]
             },
             {
-              "text": "Further north, the Columbia River Bar earned the title 'Graveyard of the Pacific': draining much of western North America, the river hurls monumental spring snowmelt directly against incoming North Pacific winter storm swells over rapidly shifting sand spits, turning waves into steep breaking pyramids. Ever since fur traders (Robert Gray 1792), Hudson's Bay supply brigs, Oregon agricultural settlers, and salmon/timber fleets began forcing the river mouth—preceded earlier on nearby Oregon dunes by the c. 1693 Manila Galleon Beeswax Wreck—~2,000 vessels have wrecked on or beside the Bar, from USS Peacock (1841) to the iron barque skeleton Peter Iredale (1906).",
+              "text": "At the Columbia Bar, river outflow, sediment and incoming waves can change conditions quickly. Wrecks at the river entrance and along the farther northern coast illustrate different problems of navigation and rescue.",
               "sources": [
                 "https://doi.org/10.5539/jgg.v17n1p1"
               ]
             }
-          ]
+          ],
+          "period": "Pacific approaches"
         },
         {
-          "heading": "2. North Atlantic Chokepoints: Cape Hatteras, Sable Island & the Great Lakes",
+          "heading": "Hatteras, Sable Island and the Great Lakes",
           "paragraphs": [
             {
-              "text": "Along eastern North America, economics and gulf-stream physics forged twin traps. At Cape Hatteras ('Graveyard of the Atlantic'), captains rode the warm three-knot northward Gulf Stream like a watery conveyor belt—while southbound skippers hugged shallow beach water to dodge it, only to get shoved into shifting Diamond Shoals when northeast gales slammed into the Gulf Stream wall. Over 2,000 vessels—spanning colonial tobacco/sugar convoys, USS Monitor (1862), coastal lumber schooners, and WWII oil tankers torpedoed along 'Torpedo Junction'—litter Hatteras sands.",
+              "text": "Ships following the Atlantic coast passed near shifting shoals at Cape Hatteras. Storms, fog, heavy seas and wartime losses each belong to the record. The numbers of known losses also reflect the volume of traffic and the history of recording them.",
               "sources": [
                 "https://doi.org/10.1007/s11457-023-09365-4",
                 "https://doi.org/10.1017/s0570608423000054"
               ]
             },
             {
-              "text": "Further north, Sable Island's 42-km roving sandbar sat directly along the shortest Great Circle transatlantic migration route between Europe and Halifax/Boston/New York, while inland North America's industrial grain, iron-ore, coal, and immigrant migration funnel turned Thunder Bay ('Shipwreck Alley') and the Great Lakes into an archive of >6,000 intact freshwater hulls.",
+              "text": "Sable Island lies near important ocean routes. The Great Lakes carried grain, ore and passengers through different conditions, including sudden storms, collisions and fire. Cold freshwater has preserved some hulls that are valuable for archaeology.",
               "sources": [
                 "https://doi.org/10.3390/heritage9080308"
               ]
             }
-          ]
+          ],
+          "period": "Atlantic and inland routes"
         },
         {
-          "heading": "3. Southern Ocean & African Traps: Cape Horn, Skeleton Coast & Cape Agulhas",
+          "heading": "Cape Horn and southern African waters",
           "paragraphs": [
             {
-              "text": "Before the Panama Canal opened in 1914 (and before Suez opened in 1869), virtually every bulk voyage connecting Europe/eastern US with California gold, Chilean nitrates, India, China tea, or Australian wool had to survive either the Southern Ocean around Cape Horn or the storms of southern Africa. At Cape Horn, unrestricted Furious Fifties–Sixties gales accelerate through the Drake Passage mountain-wave funnel, shattering overloaded grain and Gold Rush clippers against headwinds and snowsqualls (>800 wrecks, ~10,000 dead).",
+              "text": "Cape Horn lay on important shipping routes before the Panama Canal opened. Wind, swell and exposure threatened loaded ships. Records of individual voyages offer stronger evidence for causes than estimates for an entire ocean approach.",
               "sources": [
                 "https://doi.org/10.1080/00794236.2022.2120718"
               ]
             },
             {
-              "text": "Around Africa, the freezing Benguela Current off Namibia produces permanent coastal fog banks along a featureless desert coastline—producing the haunting Skeleton Coast where dune-advancing ships like Eduard Bohlen (1909) sit inland in sand—while southern Cape Agulhas pits Indian Ocean Agulhas currents head-on against Antarctic swells to trigger >25 m freak waves and shallow reef traps like HMS Birkenhead (1852) carrying soldiers and migrating families.",
+              "text": "Fog and surf recur in accounts from Namibia’s Skeleton Coast. Near southern Africa, changing currents, reefs and weather could make coastal navigation difficult. Each wreck needs its own account.",
               "sources": [
                 "https://doi.org/10.1017/s0570608423000054"
               ]
             }
-          ]
+          ],
+          "period": "Southern ocean routes"
         },
         {
-          "heading": "4. European & Indian Ocean Traps—and How Disasters Remade Navigation",
+          "heading": "Shoals, reefs and changing precautions",
           "paragraphs": [
             {
-              "text": "European prosperity ran on dangerous home waters too: every Dutch Baltic fleet and London merchantman threaded Goodwin Sands off Kent (>2,000 ships swallowed in exposed-at-low-tide quicksand) and the rocky Isles of Scilly threshold. Off Western Australia, Dutch VOC captains deliberately plunged south from Cape Town into the Roaring Forties Brouwer Route to catch high-speed east winds toward Java—and because nobody could measure longitude at sea before 1760, ships like Batavia (1629) and Zeewijk (1727) slammed headlong into low coral reefs off the Houtman Abrolhos.",
+              "text": "The Goodwin Sands and Isles of Scilly lay near busy European approaches. At the Houtman Abrolhos, Dutch ships sailing toward Java met reefs. Wreck sites and navigational records help reconstruct particular losses.",
               "sources": [
                 "https://doi.org/10.1080/10572414.2024.2320774",
                 "https://doi.org/10.1080/00794236.2022.2120718"
               ]
             },
             {
-              "text": "Mass sinkings directly forced scientific innovation: the 1707 Isles of Scilly catastrophe (>1,400 Royal Navy sailors drowned because Admiral Shovell miscalculated longitude by ~100 miles) prompted Parliament's Longitude Act of 1714 and John Harrison's marine chronometer; Columbia Bar & Golden Gate tolls built modern West Coast lighthouse, foghorn, and pilot-bar engineering; and Titanic's 1912 sinking mandated 24-hour radio watch, full lifeboats, and the International Ice Patrol.",
+              "text": "Disasters helped strengthen the case for better navigation and rescue. Later responses included improved instruments, aids and policies. The relationship between a loss and a reform depends on the specific history.",
               "sources": [
                 "https://doi.org/10.1017/s0570608423000054",
                 "https://doi.org/10.3390/heritage9040129"
               ]
             }
-          ]
+          ],
+          "period": "European and Indian Ocean approaches"
         },
         {
-          "heading": "5. Maritime Graveyards Comparative Synthesis",
+          "heading": "How to read a shipwreck cluster",
           "paragraphs": [
             {
-              "text": "Each graveyard reflects a classic trade-off between economic shortcut (fastest river port, fastest Great Circle arc, Gulf Stream conveyor) and lethal local fluid dynamics or navigation blindness.",
+              "text": "A cluster combines the hazards ships faced, the number of voyages and the records that survived. The comparison below points to recurring conditions. It cannot measure the chance of a wreck without comparable traffic data.",
               "sources": [
                 "https://doi.org/10.1017/s0570608423000054"
               ]
@@ -5090,7 +5265,8 @@
                 "https://doi.org/10.1080/00794236.2022.2120718"
               ]
             }
-          ]
+          ],
+          "period": "Compare the regions"
         }
       ],
       "sources": [

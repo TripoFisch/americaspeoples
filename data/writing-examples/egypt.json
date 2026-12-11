@@ -58,6 +58,9 @@
       ],
       "atlasIds": [
         "africa"
+      ],
+      "themes": [
+        "accounts"
       ]
     },
     {
@@ -317,11 +320,14 @@
       ],
       "atlasIds": [
         "africa"
+      ],
+      "themes": [
+        "accounts"
       ]
     },
     {
       "id": "egypt-rosetta-three-registers",
-      "title": "The decree specifies its own scripts",
+      "title": "The decree’s closing order",
       "language": "Ancient Greek and Egyptian",
       "script": "Greek alphabet, Demotic and Egyptian hieroglyphs",
       "date": "196 BCE",
@@ -339,24 +345,31 @@
         "license": "Public domain",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
         "creator": "Donald Macbeth, published by the British Museum in 1922",
-        "note": "The English is from the Greek version near the bottom. The photograph also shows the two Egyptian registers above it.",
+        "note": "The photograph shows all three registers. Budge’s English presents the decree’s final instruction to make copies and display them in temples.",
         "file": "egypt-rosetta-three-registers.jpg",
         "width": 960,
         "height": 1173,
         "sha256": "bfb08a781e795133a743e1bb5bfdbc293156c0971aa1b727ab60a6c36f3727d2"
       },
       "translation": {
-        "text": "native [that is demotic] and Greek characters",
-        "translator": "Carol Andrews",
-        "sourceUrl": "https://www.attalus.org/egypt/rosettastone.html",
+        "text": "That copies of this Decree shall be cut upon slabs of basalt in the “writing of the speech of the god,” i.e. hieroglyphs, and in the writing of the books, i.e. demotic, and in the writing of the Ueienin, i.e. Greek.\n\n“And a basalt slab on which a copy of this Decree is cut shall be set up in the temples of the first, second and third orders, side by side with the statue of Ptolemy, the ever-living god.”",
+        "translator": "E. A. Wallis Budge, British Museum, 1913",
+        "sourceUrl": "https://github.com/GITenberg/The-Rosetta-Stone_48649/blob/master/48649-0.txt",
         "kind": "excerpt",
-        "rightsNote": "Short quotation from the credited published English translation."
+        "rightsNote": "Public-domain extract from the 1913 British Museum guide. Budge calls the stone basalt. The British Museum’s current object record identifies it as granodiorite.",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "fullEditionUrl": "https://www.attalus.org/egypt/rosettastone.html"
       },
       "context": "A council of priests issued the decree at Memphis. Its closing instruction explains why the stone carries the same decree in three scripts. The fort where it was recovered was built centuries later.",
       "sources": [
         {
+          "url": "https://github.com/GITenberg/The-Rosetta-Stone_48649/blob/master/48649-0.txt",
+          "title": "E. A. Wallis Budge — The Rosetta Stone, British Museum, 1913 (digitized by Project Gutenberg)"
+        },
+        {
           "url": "https://www.attalus.org/egypt/rosettastone.html",
-          "title": "Carol Andrews, English translation of the Greek text, line 54"
+          "title": "Carol Andrews — complete line-by-line English translation of the Greek version"
         },
         {
           "url": "https://commons.wikimedia.org/wiki/File:The_Rosetta_Stone.jpg",
@@ -369,6 +382,10 @@
         {
           "url": "https://sais.webspace.durham.ac.uk/delta/rashid/",
           "title": "Durham University, Survey of Ancient Inundation Systems fieldwork in Rashid"
+        },
+        {
+          "url": "https://www.britishmuseum.org/collection/object/Y_EA24",
+          "title": "British Museum — Rosetta Stone EA24"
         }
       ],
       "guideIds": [
@@ -428,6 +445,9 @@
       ],
       "atlasIds": [
         "africa"
+      ],
+      "themes": [
+        "accounts"
       ]
     },
     {

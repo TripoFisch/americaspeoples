@@ -400,6 +400,24 @@
       ]
     },
     {
+      "id": "world-alexandria-library",
+      "atlasIds": [
+        "africa",
+        "europe"
+      ],
+      "category": "subjects",
+      "title": "Alexandria and Its Ancient Library",
+      "description": "Explore Ptolemaic Alexandria through its harbours, the Mouseion, surviving descriptions and papyri from elsewhere in Egypt.",
+      "href": "sites/world-alexandria-library.html",
+      "relatedGuideIds": [
+        "world-egyptian-writing",
+        "world-rosetta-stone",
+        "world-mediterranean-trade",
+        "world-greek-roads-and-public-works",
+        "world-babylonia"
+      ]
+    },
+    {
       "id": "world-jenne-jeno",
       "atlasIds": [
         "africa"
@@ -550,7 +568,9 @@
         "world-roman-empire",
         "world-hannibal",
         "world-mecca",
-        "world-muslim-faith"
+        "world-muslim-faith",
+        "world-greek-roads-and-public-works",
+        "world-alexandria-library"
       ]
     },
     {
@@ -647,7 +667,8 @@
         "world-mesopotamian-writing",
         "world-gobekli-catalhoyuk-anatolia",
         "world-persepolis-pasargadae-iran",
-        "world-mohenjo-daro-harappa-indus"
+        "world-mohenjo-daro-harappa-indus",
+        "world-babylonia"
       ]
     },
     {
@@ -711,7 +732,9 @@
         "world-mediterranean-trade",
         "world-pompeii-rome-ostia",
         "world-carthage-leptis-north-africa",
-        "world-gobekli-catalhoyuk-anatolia"
+        "world-gobekli-catalhoyuk-anatolia",
+        "world-greek-roads-and-public-works",
+        "world-alexandria-library"
       ]
     },
     {
@@ -790,7 +813,8 @@
       "description": "Read an Egyptian household letter in the original, compare four scripts and find the archives along the Nile that preserved them.",
       "href": "sites/world-egyptian-writing.html",
       "relatedGuideIds": [
-        "world-rosetta-stone"
+        "world-rosetta-stone",
+        "world-alexandria-library"
       ]
     },
     {
@@ -1253,7 +1277,7 @@
       ],
       "category": "languages",
       "title": "Everyday writing: receipts, complaints and ordinary lives",
-      "description": "Explore 87 paired originals and translations: food, animals, wages, deliveries, debts, quarrels and invitations across the ancient world and colonial Americas.",
+      "description": "Read ancient jokes, unusual letters, receipts and accounts in English alongside their originals, from cuneiform tablets to colonial Indigenous American manuscripts.",
       "href": "sites/world-everyday-writing.html",
       "relatedGuideIds": [
         "world-egyptian-writing",
@@ -1272,7 +1296,7 @@
       ],
       "category": "places",
       "title": "Greenland / Kalaallit Nunaat — homelands, farms and colonial harbours",
-      "description": "From early Arctic camps to Inuit communities, Norse settlements and nineteenth-century connections.",
+      "description": "Trace early Arctic camps, Inuit travel and community life, Norse farming, and the growth of colonial trade and industry.",
       "href": "sites/world-greenland-history.html",
       "relatedGuideIds": [
         "world-cold-preserved-people",
@@ -1286,7 +1310,7 @@
       ],
       "category": "places",
       "title": "Iceland — settlement, assemblies and an enduring population",
-      "description": "Follow the settlement landscape, legal institutions, church, trade and nineteenth-century Reykjavík.",
+      "description": "Compare Reykjavík’s earliest walls, the assembly at Þingvellir, trade restrictions, the Laki eruption and the return of parliament.",
       "href": "sites/world-iceland-history.html",
       "relatedGuideIds": [
         "world-greenland-history",
@@ -1363,7 +1387,7 @@
       ],
       "category": "places",
       "title": "Ireland from early settlement to 1900",
-      "description": "An island-wide guide to prehistoric settlement, medieval Ireland, plantation, famine and land reform.",
+      "description": "Read early settlement evidence, passage tombs, medieval ports and the records of famine, migration and urban growth.",
       "href": "sites/world-ireland-history.html",
       "relatedGuideIds": [
         "world-ulster-history",
@@ -1438,7 +1462,9 @@
         "world-hadrians-wall",
         "world-ancient-shipwrecks",
         "world-mediterranean-trade",
-        "world-pompeii-rome-ostia"
+        "world-pompeii-rome-ostia",
+        "world-greek-roads-and-public-works",
+        "world-alexandria-library"
       ]
     },
     {
@@ -1500,7 +1526,7 @@
       ],
       "category": "places",
       "title": "Hadrian’s Wall",
-      "description": "The Tyne–Solway frontier, its forts and crossing points, and the communities whose lives continued around it.",
+      "description": "Explore the Roman frontier from the Tyne to the Solway, with forts, gates, civilian settlements and evidence of later occupation.",
       "href": "sites/world-hadrians-wall.html",
       "relatedGuideIds": [
         "world-roman-frontiers",
@@ -1531,8 +1557,8 @@
         "asia-pacific"
       ],
       "category": "subjects",
-      "title": "Ahmad ibn Fadlan: the 921–922 CE Volga Embassy (Reality vs. Eaters of the Dead)",
-      "description": "What really happened on the 4,000-km Abbasid diplomatic mission from Baghdad across Khwarazm and the steppes to Volga Bulgaria and Viking Rus merchants—and how Michael Crichton adapted it into fiction.",
+      "title": "Ahmad ibn Fadlan and the Volga embassy, 921–922",
+      "description": "Follow the embassy from Baghdad to the Volga and compare Ibn Fadlan’s account with Michael Crichton’s adaptation.",
       "href": "sites/world-ibn-fadlan.html",
       "relatedGuideIds": [
         "world-silk-roads",
@@ -1590,8 +1616,8 @@
         "americas"
       ],
       "category": "subjects",
-      "title": "Endurance (1915/2022) & Vasa (1628/1961): Polar Ice, Baltic Hubris & Intact Survival",
-      "description": "The story of Ernest Shackleton's Endurance (discovered 3,008 m under Weddell Sea ice in March 2022) and Sweden's 1628 royal warship Vasa (which turtled in Stockholm Harbor and was raised whole in 1961).",
+      "title": "Endurance and Vasa: two wrecks and how they survived",
+      "description": "Compare the wreck of Endurance in Antarctica with Vasa, which sank in Stockholm harbour and was raised in 1961.",
       "href": "sites/world-endurance-and-vasa.html",
       "relatedGuideIds": [
         "world-superlative-shipwrecks",
@@ -1633,6 +1659,23 @@
       "relatedGuideIds": [
         "world-steppe-pastoralists-eurasia",
         "world-south-asian-classical-traditions"
+      ]
+    },
+    {
+      "id": "world-greek-roads-and-public-works",
+      "atlasIds": [
+        "europe",
+        "asia-pacific"
+      ],
+      "category": "subjects",
+      "title": "Greek Roads, Waterworks and Ports",
+      "description": "Follow Greek city roads, the Corinthian portage, a mountain tunnel and the harbour defences of Athens.",
+      "href": "sites/world-greek-roads-and-public-works.html",
+      "relatedGuideIds": [
+        "world-knossos-mycenae-athens",
+        "world-roman-empire",
+        "world-mediterranean-trade",
+        "world-alexandria-library"
       ]
     },
     {
@@ -1769,7 +1812,7 @@
       ],
       "category": "places",
       "title": "Finland from the earliest secure camps to 1900",
-      "description": "Postglacial settlements, lake and coastal economies, medieval towns, new institutions and nineteenth-century work.",
+      "description": "Follow Finland’s lakes, Baltic harbours and mill towns through dated camps, rock paintings, burials and records.",
       "href": "sites/world-finland.html",
       "relatedGuideIds": [
         "world-sapmi",
@@ -1896,7 +1939,7 @@
       ],
       "category": "places",
       "title": "Kilmartin Glen’s cairns, stone settings and rock art",
-      "description": "A valley-wide guide from the linear cemetery and Temple Wood to carved rock above the watershed and the later stronghold of Dunadd.",
+      "description": "Follow Kilmartin Glen’s cairns, carved stones, excavated houses and the later stronghold at Dunadd.",
       "href": "sites/world-kilmartin.html",
       "relatedGuideIds": [
         "world-scotland-stones",
@@ -2259,6 +2302,23 @@
       ]
     },
     {
+      "id": "world-babylonia",
+      "atlasIds": [
+        "asia-pacific",
+        "africa"
+      ],
+      "category": "subjects",
+      "title": "Babylonia and the Cities of the Euphrates",
+      "description": "Read Babylonian law, compare archives kept on clay, and see how Babylon’s buildings and scholarship changed across dynasties.",
+      "href": "sites/world-babylonia.html",
+      "relatedGuideIds": [
+        "world-uruk-babylon-nineveh",
+        "world-mesopotamian-writing",
+        "world-persepolis-pasargadae-iran",
+        "world-alexandria-library"
+      ]
+    },
+    {
       "id": "world-buddhist-networks",
       "atlasIds": [
         "asia-pacific"
@@ -2464,7 +2524,7 @@
       ],
       "category": "subjects",
       "title": "Chinese Gunpowder & Explosives: From Tang Daoist Elixirs to Global Artillery",
-      "description": "How Daoist immortality alchemists chasing elixirs in 9th-century China stumbled upon saltpeter-sulfur-charcoal black powder—launching Song fire arrows, iron thunder-crash bombs, 1280s metal guns, Mongol Eurasian transmission, and the modern world.",
+      "description": "Tang and Song texts, excavated objects and later records trace the early history of gunpowder technology across Eurasia.",
       "href": "sites/world-chinese-gunpowder-explosives.html",
       "relatedGuideIds": [
         "world-chinese-ceramics",
@@ -2500,7 +2560,9 @@
       "relatedGuideIds": [
         "world-uruk-babylon-nineveh",
         "world-everyday-writing",
-        "world-egyptian-writing"
+        "world-egyptian-writing",
+        "world-babylonia",
+        "world-alexandria-library"
       ]
     },
     {

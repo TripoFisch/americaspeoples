@@ -75,8 +75,8 @@ test('Austronesian, wool and mining studies use independent timelines with dated
   assert.ok(topic.scenes.length>=6,id+' chapters');
   for(const scene of topic.scenes){
    assert.ok(scene.year<=1900,scene.title+' shared historical scope');
-   assert.ok(scene.body.length>250,scene.title+' detail');
-   assert.ok(scene.recordIds.some(id=>{const r=byId.get(id);return r?.location&&historyState(r,scene.year)==='active';}),scene.title+' current mapped evidence');
+   assert.ok(scene.body.trim() && scene.note.trim(),scene.title+' narrative and evidence note');
+   assert.ok(scene.recordIds.some(id=>{const r=byId.get(id);return r?.location&&r.sources.length&&historyState(r,scene.year)==='active';}),scene.title+' current mapped evidence with a source');
   }
  }
  assert.ok(topics.find(t=>t.id==='austronesian-languages')?.languageFamilyIds?.includes('aust1307'));

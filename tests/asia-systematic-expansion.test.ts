@@ -6,6 +6,7 @@ import { readEuropeData } from "../scripts/europe-build";
 import { createWorldSummary, mergeWorldShards } from "../scripts/world-build";
 import { readWorldGuides } from "../scripts/world-guide-data";
 import { worldGuideHTML } from "../scripts/world-guide-build";
+import { esc } from "../src/dom";
 import { dataset } from "../src/published-data";
 import { worldMapLayout } from "../src/world-guide-model";
 import type { WorldData } from "../src/world-model";
@@ -110,6 +111,6 @@ test("all 12 new Asia Deep Dive guides validate, have media, and have shaded ter
     const layout = worldMapLayout(g);
     assert.ok(layout.height >= 400 && layout.height <= 1400, `${g.id} height=${layout.height}`);
     const html = worldGuideHTML(g, allGuides, land);
-    assert.match(html, /<h2>Map and dated finds<\/h2>/);
+    assert.ok(html.includes(`<section id="area-map"><h2>${esc(g.map.heading ?? "Map and dated finds")}</h2>`), g.id);
   }
 });

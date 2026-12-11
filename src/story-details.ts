@@ -1,6 +1,8 @@
 import type {StoryScene} from './stories';
 import type {MapRecord} from './model';
 import {esc} from './dom';
+import {catalogueRecordsById} from './catalogue-index';
+import {recordHref} from './review';
 
 type Detail={title:string;text:string;url?:string;source?:string};
 /** Additional explanatory context, kept separate from the scene's headline narrative. */
@@ -28,7 +30,22 @@ function context(scene:StoryScene):Detail|undefined{
  return undefined;
 }
 export function storyDetailsHTML(scene:StoryScene,records:readonly MapRecord[]):string{
- const rows=scene.recordIds.map(id=>records.find(r=>r.id===id)).filter((r):r is MapRecord=>!!r);
+ const byId=catalogueRecordsById(records);
+ const rows=scene.recordIds.map(id=>byId.get(id)).filter((r):r is MapRecord=>!!r);
  const detail=context(scene);
  return `<section class="story-detail-blocks" aria-label="Chapter detail">${detail?`<details open><summary>${esc(detail.title)}</summary><p>${esc(detail.text)}</p>${detail.url?`<a href="${esc(detail.url)}" target="_blank" rel="noopener">${esc(detail.source??'Source')} ↗</a>`:''}</details>`:''}<details><summary>What the evidence establishes</summary>${rows.slice(0,3).map(r=>`<article><strong>${esc(r.title)}</strong><p>${esc(r.claims.find(c=>c.status==='well-supported')?.text??r.claims[0]?.text??r.review.summary)}</p><a href="#review/${encodeURIComponent(r.id)}">Claim, dating and sources ↗</a></article>`).join('')}</details>${rows[0]?`<details><summary>What remains uncertain here</summary><p>${esc(rows[0].review.limitations)}</p><a href="#review/${encodeURIComponent(rows[0].id)}">Examine the evidence ↗</a></details>`:''}</section>`;
+}
+
+/** The two players share the evidence controls and preserve the scene's source order. */
+export function sceneEvidenceNotesHTML(scene: StoryScene): string {
+  return `<details class="scene-sources scene-notes"><summary>Dates and evidence notes</summary><p class="scene-note">${esc(scene.note)}</p></details>`;
+}
+
+export function sceneEvidenceLinksHTML(scene: StoryScene, records: readonly MapRecord[]): string {
+  const byId = catalogueRecordsById(records);
+  const links = scene.recordIds.flatMap(id => {
+    const record = byId.get(id);
+    return record ? [`<a href="${recordHref(record)}">${esc(record.title)} ↗</a>`] : [];
+  });
+  return `<details class="scene-sources"><summary>Read the evidence · ${scene.recordIds.length}</summary>${links.join("")}</details>`;
 }

@@ -1170,7 +1170,7 @@
       "category": "subjects",
       "title": "Early human relatives and stone tools before one million years ago",
       "description": "Compare fossils, stone tools and markings on bones across Africa, Eurasia and the islands of Wallacea.",
-      "intro": "Fossils document some early human relatives in Africa before the oldest known stone tools. Tools and fossils later appear across parts of Eurasia and on islands in Wallacea. At some sites, researchers still disagree about whether the finds show human activity. These discoveries constrain when dispersal could have happened and leave many routes open to debate.",
+      "intro": "Start with fossils and stone tools in Africa, then follow the map through early sites in Eurasia and Wallacea. The catalogue explains what was found, how it was dated and where researchers still disagree.",
       "scope": "The map has 18 regional markers. The catalogue has 164 entries, including well-supported finds and disputed claims.",
       "map": {
         "bounds": [
@@ -1437,14 +1437,15 @@
               "https://doi.org/10.1038/nature08844"
             ]
           }
-        ]
+        ],
+        "heading": "Fossils, stone tools and proposed early finds before one million years ago"
       },
       "sections": [
         {
-          "heading": "Early fossils and tools in Africa",
+          "heading": "Fossils, stone tools and their makers",
           "paragraphs": [
             {
-              "text": "African fossil sites document Sahelanthropus, Orrorin, Ardipithecus, Australopithecus, Kenyanthropus and Paranthropus over several million years. Stone tools date to about 3.3 million years ago at Lomekwi 3. Nyayanga, Namorotukunan and sites in Ethiopia preserve later Oldowan tools. The presence of a fossil nearby rarely identifies the toolmaker.",
+              "text": "African fossils preserve evidence of early human relatives including Sahelanthropus, Orrorin, Ardipithecus, Australopithecus, Kenyanthropus and Paranthropus. Lomekwi 3 has reported stone tools dated to about 3.3 million years ago. Nyayanga, Namorotukunan and Ethiopian sites record later early toolmaking.",
               "sources": [
                 "https://doi.org/10.1038/nature14464",
                 "https://doi.org/10.1126/science.abo7452",
@@ -1452,20 +1453,21 @@
               ]
             },
             {
-              "text": "The Aïn Boucherit deposits in Algeria preserve Oldowan tools and marked bones. Later, large cutting tools appear at Kokiselei, Olduvai and Konso, with Acheulean sites documented elsewhere in eastern, southern and northern Africa. The finds establish where and when tools occur. They leave the routes and toolmakers open in most cases.",
+              "text": "Aïn Boucherit has stone tools and marked bones. Larger cutting tools occur at sites including Kokiselei, Olduvai and Konso. Fossils and tools rarely identify their maker merely by occurring in the same area.",
               "sources": [
                 "https://doi.org/10.1126/science.aau0008",
                 "https://doi.org/10.1126/science.add9115",
                 "https://doi.org/10.1016/j.jhevol.2008.09.006"
               ]
             }
-          ]
+          ],
+          "period": "Early African evidence"
         },
         {
-          "heading": "Possible routes into Eurasia and Wallacea",
+          "heading": "Sites across Eurasia and past the Sunda Shelf",
           "paragraphs": [
             {
-              "text": "Sites in the Jordan Valley and the Caucasus document an early presence outside Africa. The Sinai–Jordan Rift and routes through Arabia are possible corridors. Dmanisi in Georgia preserves fossils and tools. At Grăunceanu in Romania, researchers disagree over whether marks on animal bones show tool use. The evidence establishes a series of places and dates, with gaps between them.",
+              "text": "Finds in the Jordan Valley and the Caucasus document an early presence outside Africa. Dmanisi preserves fossils alongside tools. These sites make some routes plausible while leaving stretches without evidence.",
               "sources": [
                 "https://doi.org/10.1016/j.quascirev.2019.06.007",
                 "https://doi.org/10.1038/s41598-022-05712-y",
@@ -1476,7 +1478,7 @@
               ]
             },
             {
-              "text": "Early tools at Shangchen in China, and later finds in Java, show that early human relatives reached East and Southeast Asia. Lower sea levels exposed the Sunda Shelf. Deep straits continued to separate some islands farther east. Finds at Calio on Sulawesi and Wolo Sege on Flores point to a crossing, but how it happened remains unknown.",
+              "text": "Shangchen, Java, Calio and Wolo Sege point to early activity across parts of Asia. Lower seas exposed the Sunda Shelf. Deep straits remained toward Flores and Sulawesi, and how people crossed them is uncertain.",
               "sources": [
                 "https://doi.org/10.1038/s41586-018-0299-4",
                 "https://doi.org/10.1126/sciadv.ady2270",
@@ -1485,7 +1487,7 @@
               ]
             },
             {
-              "text": "Several early claims remain disputed. At Trachilos, researchers debate the age and maker of the impressions. At Masol and Untermaßfeld, disagreement concerns whether marks on bones record human activity. At Longgupo, researchers have proposed different identities for the jaw fragment. The catalogue gives these qualifications with each entry.",
+              "text": "Proposed early traces at sites such as Trachilos, Grăunceanu, Masol and Untermaßfeld remain disputed. Researchers debate the age or cause of individual marks, while some Longgupo finds are disputed for reasons of identification.",
               "sources": [
                 "https://doi.org/10.1016/j.pgeola.2017.07.006",
                 "https://doi.org/10.1038/s41598-021-98618-0",
@@ -1501,13 +1503,14 @@
                 "https://pubmed.ncbi.nlm.nih.gov/29146006/"
               ]
             }
-          ]
+          ],
+          "period": "Beyond Africa"
         },
         {
           "heading": "Catalogue of early finds",
           "paragraphs": [
             {
-              "text": "Entries run from about seven million to one million years ago. They record the evidence at each site and distinguish proposed finds from better-supported evidence.",
+              "text": "The catalogue runs from roughly seven million to one million years ago and records the different kinds of evidence at each place. The notes distinguish proposed finds from those with stronger support.",
               "sources": [
                 "https://doi.org/10.1038/s41586-018-0299-4",
                 "https://doi.org/10.1016/j.earscirev.2024.104855",
@@ -3443,7 +3446,8 @@
                 "https://intchron.org/sadb/record"
               ]
             }
-          ]
+          ],
+          "period": "Evidence at a glance"
         }
       ],
       "sources": [

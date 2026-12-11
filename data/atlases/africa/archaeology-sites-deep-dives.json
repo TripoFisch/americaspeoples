@@ -1647,7 +1647,7 @@
       "category": "subjects",
       "title": "Islam: origins, branches, law schools and global networks",
       "description": "An introduction to Sunni, Shīʿī (Twelver, Ismāʿīlī, Zaydī), Ibāḍī, legal madhhabs, and Sufi traditions linking Arabia, Africa, the Mediterranean, and Asia.",
-      "intro": "Shared commitment to the Qur’an, Muhammad’s prophetic example, prayer, alms, Ramadan fasting, and Hajj toward Mecca unites Muslim communities globally—yet historical debates over early leadership, legal interpretation, theology, and spiritual guidance produced distinct Sunni, Shīʿī, Ibāḍī, and Sufi traditions.",
+      "intro": "Start with the debates over leadership after Muhammad’s death, then follow the map to cities where law was taught, manuscripts circulated and Muslim communities built places of worship.",
       "scope": "Comparative historical geography of early Islamic communities, succession debates, legal schools (madhhabs), Imamate lineages, Ibāḍī oases, and Sufi networks c. 610–1900 CE.",
       "map": {
         "bounds": [
@@ -1772,14 +1772,15 @@
               "https://doi.org/10.1111/rec3.70033"
             ]
           }
-        ]
+        ],
+        "heading": "Places of worship, scholarship and manuscript circulation"
       },
       "sections": [
         {
-          "heading": "Succession after 632 CE: Sunni, Shīʿī, and Ibāḍī branches",
+          "heading": "Succession and the development of Sunni, Shīʿī and Ibāḍī traditions",
           "paragraphs": [
             {
-              "text": "Following the death of Muhammad in 632 CE, Muslims divided over who rightly held spiritual and political authority over the ummah (community). Historians emphasize that mature doctrinal identities crystalized gradually across the seventh to tenth centuries rather than springing fully formed at a single moment.",
+              "text": "After Muhammad died in 632 CE, Muslims debated who should lead the community. Sunni, Shīʿī and Ibāḍī identities developed over several centuries through arguments about authority, the interpretation of texts and communal practice.",
               "sources": [
                 "https://doi.org/10.1080/0048721x.2024.2432774",
                 "https://doi.org/10.1017/9781139424790",
@@ -1787,7 +1788,7 @@
               ]
             },
             {
-              "text": "Sunni Muslims (Ahl al-Sunnah wa-l-Jamāʿah, historically 85–90% of Muslims) affirmed the consensus community leadership of the first four Rightly Guided Caliphs and transmitted Prophetic practice through canonical Hadith and legal jurisprudence. Shīʿī Muslims (Shīʿat ʿAlī) held that inspired leadership belonged by designation to the Prophet’s cousin and son-in-law ʿAlī ibn Abī Ṭālib and an inherited line of Imāms from the Prophet’s household (Ahl al-Bayt), branching into Twelver (Ithnā ʿAsharī), Ismāʿīlī (who established the North African Fāṭimid Caliphate and founded Cairo in 969 CE), and Zaydī traditions.",
+              "text": "Sunni traditions recognize the first four caliphs as legitimate leaders and draw on accounts of the Prophet’s practice. Shīʿī traditions give ʿAlī and the Prophet’s household a central place in religious authority. Twelver, Ismāʿīlī and Zaydī traditions developed different understandings of the Imamate. The Ismāʿīlī Fatimid dynasty founded Cairo in 969 CE.",
               "sources": [
                 "https://doi.org/10.1080/0048721x.2024.2432774",
                 "https://doi.org/10.2307/j.ctvp2n4ft",
@@ -1795,7 +1796,7 @@
               ]
             },
             {
-              "text": "A third major surviving branch, Ibāḍī Islam, emerged from seventh-century Basran piety movements that rejected both dynastic Umayyad/Abbasid claims and the militant exclusionism of armed Khārijī factions, teaching that the Imāmate belongs to the most pious qualified scholar chosen by consensus regardless of ancestry. Ibāḍī states flourished across interior Oman (Nizwa) and North Africa (Rustamid Tahert, Algeria’s M’zab Valley, Jebel Nafusa, and Djerba), later shaping nineteenth-century East Africa around Zanzibar alongside Shāfiʿī and Ismāʿīlī neighbors.",
+              "text": "Ibāḍī communities emerged from early movements centred on Basra. Their tradition emphasizes the choice of a qualified imam. Centres developed in Oman and North Africa, including Nizwa and the M’zab Valley. Later, Ibāḍī communities in Zanzibar lived alongside Muslims from other traditions.",
               "sources": [
                 "https://doi.org/10.1111/rec3.12164",
                 "https://doi.org/10.4324/9781315691411-29",
@@ -1866,13 +1867,14 @@
                 "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one"
               ]
             }
-          ]
+          ],
+          "period": "From 632 CE"
         },
         {
-          "heading": "Schools of law, Sufism and African-Asian syntheses",
+          "heading": "Teachers, pilgrims and merchants",
           "paragraphs": [
             {
-              "text": "Within Sunni Islam, four classical schools of jurisprudence (*madhhabs*) crystallized around Iraq and Medina by the ninth century CE: Ḥanafī, Mālikī, Shāfiʿī, and Ḥanbalī, mutually recognizing one another as valid interpretive paths rather than rival sects. Across Africa, Islamic learning traveled primarily along merchant caravans and scholar-pilgrim networks—Mālikī manuals copied in Kairouan, Fez, and Timbuktu shaped Saharan courts, while Shāfiʿī scholarship along Red Sea and monsoon lanes connected Aden, Kilwa, and Malabar, and Sufi teaching orders deepened vernacular devotion.",
+              "text": "Four schools of jurisprudence developed within Sunni Islam: Ḥanafī, Mālikī, Shāfiʿī and Ḥanbalī. Legal texts and teachers moved with pilgrims and merchants. Mālikī scholarship connected centres such as Kairouan, Fez and Timbuktu. Shāfiʿī learning circulated between Aden, Kilwa and Malabar. Sufi teachers built networks that could cross these legal and geographic boundaries.",
               "sources": [
                 "https://doi.org/10.69900/ag.v6i4.629",
                 "https://doi.org/10.1558/jia.25864",
@@ -1880,36 +1882,39 @@
                 "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
               ]
             }
-          ]
+          ],
+          "period": "Law and learning"
         },
         {
-          "heading": "3. Institutional Diversity: Fiqh Madrasas, Astronomical Observatories & Local Mosques",
+          "heading": "Mosques, legal schools and Sufi orders",
           "paragraphs": [
             {
-              "text": "Across more than thirteen centuries prior to 1900 CE, unity around five core devotional pillars (*Shahādah*, *Ṣalāh*, *Zakāh*, *Ṣawm*, *Ḥajj*) coexisted with remarkable institutional and doctrinal diversity: four enduring Sunnī legal schools (*Ḥanafī, Mālikī, Shāfiʿī, Ḥanbalī*), Twelver and Ismāʿīlī Shīʿī *marjaʿiyya* and philosophical academies, Ibāḍī councils in Oman and Mzab, and vibrant transnational Sufi *ṭuruq* (*Qādiriyya, Chishtiyya, Naqshbandiyya, Tijāniyya*).",
+              "text": "Prayer, almsgiving, fasting during Ramadan and pilgrimage to Mecca are among the practices widely shared by Muslims. Institutions for teaching and worship developed in different ways, including local Ibāḍī councils, Shīʿī centres of scholarship and Sufi orders such as the Qādiriyya and Chishtiyya.",
               "sources": [
                 "https://doi.org/10.1080/0048721x.2024.2432774"
               ]
             },
             {
-              "text": "Regional mosque architecture never enforced a single blueprint: coral-ragstone pillars at Kilwa Kisiwani, rammed earth and toron timber beams in Djenné and Timbuktu, curved brick terracotta in Gaur, timber hypostyles across northern India/China, and stone arches from Córdoba to Damascus all served identical liturgical prayer rows (*ṣaff*) aligned toward the Kaaba (*qibla*).",
+              "text": "Mosque builders worked with local materials and building traditions. Kilwa’s coral stone, Djenné’s earth and timber, and Bengal’s brick produced distinct buildings. Worshippers in each aligned their prayer toward the Kaaba in Mecca.",
               "sources": [
                 "https://doi.org/10.69900/ag.v6i4.629"
               ]
             }
-          ]
+          ],
+          "period": "Local institutions"
         },
         {
-          "heading": "4. Manuscript Circulation, Historiography & Map Scope Limits",
+          "heading": "What the mapped places document",
           "paragraphs": [
             {
-              "text": "Historical map coordinates localize iconic centers of scholarship, legal schools, and surviving inscriptions—from Cairo and Qom to Karbala, Nizwa, Kano, and Aceh—without claiming doctrinal uniformity inside any city or flattening minority communities surrounded by larger dynasties.",
+              "text": "Markers identify selected buildings, inscriptions and centres of learning, from Cairo and Qom to Nizwa, Kano and Aceh. A surviving mosque or manuscript gives evidence for one part of local history. A city could be home to several traditions at once.",
               "sources": [
                 "https://whc.unesco.org/en/list/89/",
                 "https://doi.org/10.1080/0048721x.2024.2432774"
               ]
             }
-          ]
+          ],
+          "period": "Map and sources"
         }
       ],
       "sources": [
@@ -2007,7 +2012,7 @@
       "category": "subjects",
       "title": "Christianity: early churches, councils, branches and global traditions",
       "description": "How Christological councils, imperial politics, monasticisms, African kingdoms, and European Reformations shaped the Church of the East, Oriental Orthodox, Eastern Orthodox, Catholic, Protestant, and independent traditions.",
-      "intro": "Christian communities emerged across West Asia, North and Northeast Africa, and the Mediterranean long before Europe became predominantly Christian. Over two millennia, theological debates over the nature of Christ, church governance, liturgy, and scripture produced distinct ecclesiastical families across continents.",
+      "intro": "Follow churches, councils and archives from West Asia and the Mediterranean to African, Asian and European communities. The map shows where particular texts, institutions and decisions are documented.",
       "scope": "Institutional, archaeological, and liturgical history across the Church of the East, Oriental Orthodox (Coptic, Ethiopian, Nubian, Syriac, Armenian), Eastern Orthodox, Roman Catholic, and Protestant/Independent traditions through 1900 CE.",
       "map": {
         "bounds": [
@@ -2169,21 +2174,22 @@
               "https://whc.unesco.org/en/list/1511/"
             ]
           }
-        ]
+        ],
+        "heading": "Councils, churches, monasteries and manuscript traditions"
       },
       "sections": [
         {
-          "heading": "Conciliar divisions (431 & 451 CE) and the ancient Eastern churches",
+          "heading": "Councils and the Eastern churches",
           "paragraphs": [
             {
-              "text": "Long before Western Europe fragmented in the sixteenth century, ancient debates over how divinity and humanity unite in Jesus Christ divided Christianity along linguistic and imperial frontiers. At the Council of Ephesus (431 CE), Syriac-speaking churches in Sasanian Persia upheld a two-nature distinction (Dyophysitism) associated with Theodore of Mopsuestia, developing as the independent Church of the East (historically mislabeled \"Nestorian\") stretching across Baghdad to India and China.",
+              "text": "The Council of Ephesus in 431 debated how to speak of Jesus’s divinity and humanity. In the Sasanian Empire, Syriac-speaking communities developed their own institutions in the Church of the East. Later missions and communities reached India and China.",
               "sources": [
                 "https://doi.org/10.3390/rel15040457",
                 "https://doi.org/10.4324/9781003399063"
               ]
             },
             {
-              "text": "Twenty years later, the Council of Chalcedon (451 CE) defined Christ as one person in two distinct natures—precipitating a permanent rupture. Pro-Chalcedonian imperial churches anchored Eastern Orthodoxy (Greek/Slavic Byzantine communion, formally estranged from Latin Rome in 1054) and Roman Catholicism, while non-Chalcedonian Oriental Orthodox churches (Coptic Egypt, Ethiopian and Eritrean Tewahedo, Syriac, Armenian, and Indian Malankara) preserved Cyril of Alexandria’s formula of one united incarnate divine-human nature (Miaphysitism, often inaccurately called \"Monophysitism\").",
+              "text": "The Council of Chalcedon in 451 proposed a formula about Christ’s two natures. Churches that received or rejected it developed separate institutions over time. The later breach between Rome and Constantinople was a different process, with 1054 a familiar date in its history.",
               "sources": [
                 "https://doi.org/10.51216/2687-072x_2023_3_118-132",
                 "https://doi.org/10.51216/2687-072x_2024_1_160-175",
@@ -2253,13 +2259,14 @@
                 "https://doi.org/10.4102/ve.v26i2.229"
               ]
             }
-          ]
+          ],
+          "period": "431 and 451 CE"
         },
         {
-          "heading": "Roman Catholicism, Reformations, and African Christian appropriations",
+          "heading": "The Reformations and African churches",
           "paragraphs": [
             {
-              "text": "Beginning in 1517 CE, European Reformations fractured Western Latin Catholicism into Lutheran, Reformed/Calvinist, Anglican (retaining historic episcopacy), and Radical/Anabaptist traditions, followed in subsequent centuries by Wesleyan/Methodist, Baptist, restorationist, and nineteenth-century holiness movements.",
+              "text": "Sixteenth-century disputes reshaped the churches of western Europe. Lutheran, Reformed, Anglican and Anabaptist communities developed different practices. Some other Protestant traditions took shape later.",
               "sources": [
                 "https://doi.org/10.1017/s0080440116000050",
                 "https://doi.org/10.35285/ucc3.1.2017.art5",
@@ -2268,7 +2275,7 @@
               ]
             },
             {
-              "text": "Across Africa, Christianity is neither solely European nor solely modern: Alexandria and Carthage produced foundational church fathers and desert monasticism, Aksum’s fourth-century kings and medieval Lalibela and Nubian Dongola sustained vibrant indigenous churches for over a millennium, King Afonso I built an African Catholic kingdom in Kongo from 1506 onward, and nineteenth-century converts pioneered independent African churches interpreting translated scriptures on local terms.",
+              "text": "Christian communities in Alexandria, Aksum and Nubia have their own early histories. In Kongo, rulers such as Afonso I adopted Catholicism in a different political context. Later African churches and translators developed other forms of worship and authority.",
               "sources": [
                 "https://doi.org/10.1080/0067270x.2025.2529113",
                 "https://doi.org/10.14746/pst.2021.39.10",
@@ -2276,36 +2283,39 @@
                 "https://doi.org/10.1017/s0021853725100662"
               ]
             }
-          ]
+          ],
+          "period": "Regional histories"
         },
         {
-          "heading": "3. Syriac, Coptic, Geʽez, Latin & Slavic Manuscript Transformations",
+          "heading": "Translation and monastic libraries",
           "paragraphs": [
             {
-              "text": "Christianity’s spread outward from first-century Judea proceeded through polyglot translation rather than monoliths: early Syriac Aramaic Bibles in Edessa, Sahidic/Bohairic Coptic and Geʽez liturgies down the Nile and across Ethiopia’s Aksumite plateaus, St. Thomas Christians along India’s Malabar coast, Church of the East missions reaching Chang’an’s 781 CE Xi’an Stele, Greek Constantinople, Latin Rome/Canterbury, and Cyrillic Kyivan Rus’.",
+              "text": "Early communities used Greek, Syriac, Coptic, Geʽez and Latin, among other languages. The Xi’an Stele and churches in India’s Malabar region document distinct Asian histories. Slavic writing and worship developed in yet other settings.",
               "sources": [
                 "https://doi.org/10.4324/9781003399063"
               ]
             },
             {
-              "text": "Monasteries in Wadī al-Naṭrūn, Mar Saba, Lalibela, Mount Athos, Cluny, and Iona preserved classical texts alongside liturgical art and agricultural engineering.",
+              "text": "Monasteries such as Mar Saba, Cluny and Iona kept libraries and supported local institutions. Their buildings and manuscripts survive unevenly, giving particular glimpses of how texts moved and were used.",
               "sources": [
                 "https://doi.org/10.51216/2687-072x_2023_3_118-132"
               ]
             }
-          ]
+          ],
+          "period": "Texts and worship"
         },
         {
-          "heading": "4. Schisms, Reformations & Boundary Limits of Historical Maps",
+          "heading": "What an institutional marker shows",
           "paragraphs": [
             {
-              "text": "Christological councils (431 CE Ephesus, 451 CE Chalcedon), the 1054 East–West divide, the 16th-century European Protestant Reformations, and colonial–Indigenous appropriations in Kongo and Ethiopia transformed global Christian confessions; map anchors locate historical synod and monastery centers rather than exclusive confessional territories.",
+              "text": "A council venue, a monastery and a dated inscription mark different kinds of evidence. Their locations help place changes in worship and government, while communities and traditions often overlapped.",
               "sources": [
                 "https://whc.unesco.org/en/list/18/",
                 "https://doi.org/10.4324/9781003399063"
               ]
             }
-          ]
+          ],
+          "period": "Map and sources"
         }
       ],
       "sources": [
@@ -2435,9 +2445,10 @@
       "category": "subjects",
       "title": "Trade on the Mediterranean Sea: ports, shipwrecks and connected civilizations",
       "description": "How five millennia of maritime shipping—from Byblos timber ships and the Uluburun wreck to Phoenician-Greek colonies, Roman Portus, Cairo Geniza networks, and Suez—tied Africa, West Asia, and Europe together.",
-      "intro": "Over four millennia of maritime exchange turned the Mediterranean into a single interconnected economic and cultural basin—documented directly on the seabed by hundreds of ancient shipwrecks from Early Bronze Age Aegean cargo vessels and Uluburun to Classical trireme battlefields, Roman amphora mega-freighters, and Yenikapı's Byzantine harbor fleet.",
+      "intro": "Follow a copper cargo at Uluburun, a harbour basin at Portus and a merchant letter from the Cairo Geniza. Each records a different part of the work that connected Mediterranean ports.",
       "scope": "Archaeology of Bronze Age shipwrecks, Phoenician and Greek colonies, Hellenistic/Roman concrete harbors, and medieval–modern shipping networks across the Mediterranean, c. 3000 BCE–1900 CE.",
       "map": {
+        "heading": "Ports, wrecks and places mentioned in merchants’ records",
         "bounds": [
           -8,
           29.5,
@@ -2664,10 +2675,11 @@
       },
       "sections": [
         {
-          "heading": "Bronze Age hulls to Phoenician and Greek container networks",
+          "heading": "Copper, timber and shipping jars",
+          "period": "Bronze Age and after",
           "paragraphs": [
             {
-              "text": "Maritime logistics enabled metallurgy and urbanization long before iron tools. Third-millennium Byblos cedar convoys supplied treeless Egypt’s temples and royal hulls, while the fourteenth-century BCE Uluburun shipwreck off southwest Turkey reveals ten tons of Cypriot copper paired with Central Asian tin, Syrian resin, raw cobalt glass ingots, and African ivory—all carried in a single mortise-and-tenon hull.",
+              "text": "Egyptian demand for timber tied Nile ports to the Levant. The Bronze Age wreck at Uluburun carried copper, tin and other goods from several regions. Its surviving cargo makes one voyage unusually visible.",
               "sources": [
                 "https://doi.org/10.1111/j.1095-9270.1998.tb00803.x",
                 "https://doi.org/10.1126/sciadv.abq3766",
@@ -2676,7 +2688,7 @@
               ]
             },
             {
-              "text": "Following the Late Bronze crisis, Phoenician merchants from Tyre and Sidon and Aegean sailors from Corinth, Euboea, and Ionia knit the entire basin together from Nile Naukratis to Carthage, Syracuse, Massalia, and Atlantic Cádiz. Standardized clay transport amphorae (\"containerization\"), silver coinage, and the West Semitic–Greek alphabets spread swiftly along these commercial shipping lanes.",
+              "text": "Later Phoenician and Greek settlements linked ports such as Tyre, Naukratis, Carthage and Massalia. Transport jars and coins help trace those links. A jar can preserve clues to where it was made or what it once held.",
               "sources": [
                 "https://doi.org/10.1007/s12520-020-01093-3",
                 "https://doi.org/10.1086/677034",
@@ -2740,10 +2752,11 @@
           ]
         },
         {
-          "heading": "Hydraulic concrete empires, Yenikapı hulls and the Geniza merchants",
+          "heading": "Harbours, dockyards and merchant networks",
+          "period": "Roman and medieval ports",
           "paragraphs": [
             {
-              "text": "Integrating Campanian volcanic-ash hydraulic concrete allowed Roman engineers at Caesarea Maritima and Imperial Portus to pour massive artificial harbors directly into open seas, supporting grain fleets (annona) of up to 1,200 tons per ship alongside Baetican and African oil cargoes stacked sky-high in Rome’s Monte Testaccio.",
+              "text": "At Caesarea Maritima and Portus, engineers used concrete that could set underwater. Their works protected shipping and made it easier to handle large cargoes. At Rome, discarded jars at Monte Testaccio offer evidence of oil imports.",
               "sources": [
                 "https://doi.org/10.1111/j.1095-9270.2004.00020.x",
                 "https://doi.org/10.15184/aqy.2019.64",
@@ -2752,7 +2765,7 @@
               ]
             },
             {
-              "text": "Maritime exchange remained polycentric rather than halting with western Rome: Constantinople’s 37 Yenikapı hulls trace structural frame-first shipbuilding evolution; the 1025 CE Serçe Limanı vessel carried three tons of Islamic Syrian glass cullet for Byzantine recyclers; Cairo Geniza letters chronicle dense eleventh-century Muslim–Jewish business agency between Egypt, Tunisia, and Sicily; and Amalfi, Pisa, Genoa, and Venice institutionalized marine insurance, partnerships, and convoy shipping before the 1869 Suez Canal united Mediterranean waters directly with Indian Ocean steamships.",
+              "text": "The Yenikapı hulls in Constantinople and a cargo of broken glass at Serçe Limanı preserve parts of medieval maritime commerce. Letters from the Cairo Geniza show how merchants arranged business between ports in Egypt, North Africa and elsewhere.",
               "sources": [
                 "https://doi.org/10.1111/1095-9270.12084",
                 "https://doi.org/10.4324/9781315235646-9",
@@ -2764,16 +2777,17 @@
           ]
         },
         {
-          "heading": "3. Wreck Cargoes, Amphora Typologies & Banking Ledger Archaeology",
+          "heading": "What wrecks and written records can tell us",
+          "period": "Cargo and correspondence",
           "paragraphs": [
             {
-              "text": "Submerged shipwrecks—from Late Bronze Age Uluburun and Cape Gelidonya carrying Cypriot oxhide copper ingots and Baltic amber to Classical Kyrenia amphorae, Roman hydraulic pozzolana barges off Ostia and Caesarea, and Byzantine/Ottoman Yenikapı hulls sealed beneath Istanbul silt—offer closed time-capsule inventories impossible on heavily robbed land ports.",
+              "text": "Cape Gelidonya and Uluburun preserve metal cargoes, while Kyrenia preserves transport jars. Burial in silt kept some of the Yenikapı hulls intact enough to study construction. Each site preserves different parts of the vessel and its contents.",
               "sources": [
                 "https://doi.org/10.1126/sciadv.abq3766"
               ]
             },
             {
-              "text": "Complemented by Cairo Geniza Judeo-Arabic merchant letters detailing flax, pepper, silk, and maritime insurance contracts connecting Almería, Mazara, Mahdia, Alexandria, Aden, and Malabar, maritime archaeology reveals how interdependent ports bridged Africa, Europe, and Southwest Asia long before modern globalization.",
+              "text": "Geniza letters describe goods, business risks and arrangements between merchants. Documents that name Alexandria, Mahdia or Aden can help trace connections across several voyages. Their survival reflects the households and archives that kept them.",
               "sources": [
                 "https://doi.org/10.1111/j.1095-9270.1998.tb00803.x"
               ]
@@ -2781,10 +2795,11 @@
           ]
         },
         {
-          "heading": "4. Harbor Siltation, Underwater Preservation & Chronological Notes",
+          "heading": "What present-day maps can show",
+          "period": "Changing waterfronts",
           "paragraphs": [
             {
-              "text": "Ports shifted constantly as river deltas silted inward or earthquakes dropped wharves underwater; mapped harbor pins track active classical, late antique, and medieval emporia while warning that single wreck dates reflect the ship’s final sinking voyage, not all prior trade centuries.",
+              "text": "Rivers could fill harbours with silt, and earthquakes or changes in shore level could leave wharves underwater. Map markers locate the evidence described in the sources. A wreck date normally relates to one loss, while a harbour may have served generations.",
               "sources": [
                 "https://whc.unesco.org/en/list/295/",
                 "https://doi.org/10.1126/sciadv.abq3766"
@@ -2793,10 +2808,11 @@
           ]
         },
         {
-          "heading": "5. Shipwrecks of Antiquity: Sunken Cargoes as Mediterranean Time Capsules",
+          "heading": "Compare hulls, battle remains and cargoes",
+          "period": "Shipwreck archaeology",
           "paragraphs": [
             {
-              "text": "Because land settlements are continually rebuilt and looted, Mediterranean shipwrecks provide the single cleanest closed-context snapshots of ancient commerce. Unlike port warehouses, a sunken merchantman freezes one exact voyage date, shipwright joinery method, crew diet, coin purse, and multi-origin cargo manifest on the seabed—spanning the Bronze Age copper-and-tin hulls at Dokos, Kekova/Kumluca, Uluburun, and Cape Gelidonya to Archaic sewn-plank traders at Mazarrón, Giglio, and Marseille.",
+              "text": "Wrecks from Dokos to Cape Gelidonya preserve different parts of Bronze Age shipping. At Mazarrón, Giglio and Marseille, fragments of hull also give clues to how planks were joined. Sediment, salvage and weather determine which parts of a wreck remain.",
               "sources": [
                 "https://doi.org/10.1007/s11457-026-09532-3",
                 "https://doi.org/10.1080/00310328.2019.1579467",
@@ -2805,7 +2821,7 @@
               ]
             },
             {
-              "text": "Hull archaeology reveals a dramatic four-stage Mediterranean engineering trajectory. Archaic Greek, Etruscan, and Phoenician ships (Giglio, Jules-Verne 9, Mazarrón) initially stitched planks edge-to-edge with twisted vegetable cordage before shifting rapidly by ~500 BCE to tightly pegged mortise-and-tenon shell-first joinery (Jules-Verne 7, Kyrenia, Ma'agan Mikhael, Madrague de Giens) capable of supporting 400-ton wine and marble bulk freighters. Even Nilotic Delta craft like Ship 17 of Thonis-Heracleion used extraordinarily long acacia tenons confirming Herodotus' famous firsthand description.",
+              "text": "Some Mediterranean ships used sewn planks, while others used pegged mortise-and-tenon joints. The boats at Marseille and the Kyrenia and Madrague de Giens wrecks document particular choices. A boat from Thonis-Heracleion preserves a different use of long joints in the Nile Delta.",
               "sources": [
                 "https://doi.org/10.4000/archaeonautica.3587",
                 "https://doi.org/10.1111/1095-9270.12060",
@@ -2813,7 +2829,7 @@
               ]
             },
             {
-              "text": "Between the 1st century BCE and the 11th century CE, deep-water wrecks and silted ports preserve warfare, luxury technology, and structural transformation: 25 cast-bronze Punic and Roman battle rams from the 241 BCE Battle of the Egadi Islands, the ~70–60 BCE Antikythera wreck bearing an astronomical geared computer, >30 flood-buried hulls at Pisa–San Rossore, anoxic Classical wrecks 2 km down in the Black Sea, and the 4th–11th century Yassıada, Ma'agan Mikhael B, Yenikapı, and Serçe Limanı transition from shell-first joinery to modern frame-first skeleton ships.",
+              "text": "Rams from the Egadi Islands document a battle, and the Antikythera wreck preserved a geared mechanism. Timbers from Pisa, Yenikapı, Yassıada and Serçe Limanı help researchers compare hulls across periods. The conditions that preserve bronze, timber and whole cargoes differ.",
               "sources": [
                 "https://doi.org/10.3389/fmars.2021.772499",
                 "https://doi.org/10.1080/10572414.2026.2679631",
@@ -3094,7 +3110,9 @@
         "world-roman-empire",
         "world-hannibal",
         "world-mecca",
-        "world-muslim-faith"
+        "world-muslim-faith",
+        "world-greek-roads-and-public-works",
+        "world-alexandria-library"
       ],
       "referenceMaps": [
         {
@@ -4408,7 +4426,7 @@
       "category": "places",
       "title": "Göbekli Tepe, Çatalhöyük & Hattusha",
       "description": "Follow the Anatolian arc from tenth-millennium BCE T-pillar enclosures at Göbekli Tepe and Karahan Tepe to Çatalhöyük’s mudbrick town and Hittite capital Hattusha.",
-      "intro": "Anatolia preserves the globe’s sharpest transformation from wild-foraging monumentality to dense egalitarian farming towns and imperial Bronze Age kingdoms—connecting Upper Euphrates limestone sanctuaries with Konya Plain murals and central Anatolian cuneiform archives.",
+      "intro": "Use the map to compare three very different places in Anatolia. At Göbekli Tepe there are carved enclosures, at Çatalhöyük houses were rebuilt in layers, and at Hattusha walls and tablets preserve evidence of an imperial capital.",
       "scope": "UNESCO sites 1572 (Göbekli Tepe), 1405 (Çatalhöyük) and 377 (Hattusha) integrated with architectural geometry, shared symbolism and ceramic-neolithic radiocarbon studies.",
       "map": {
         "bounds": [
@@ -4478,14 +4496,15 @@
               "https://doi.org/10.21608/shedet.2025.424414.1329"
             ]
           }
-        ]
+        ],
+        "heading": "Early enclosures, farming settlements and Hittite cities"
       },
       "sections": [
         {
-          "heading": "Enclosures before agriculture and roof-entered mudbrick towns",
+          "heading": "Carved enclosures and houses on the Konya Plain",
           "paragraphs": [
             {
-              "text": "At Göbekli Tepe and Karahan Tepe above the Harran Plain, hunter-gatherer groups sculpted limestone T-pillars up to 16 tons carved with foxes, boars, vultures, scorpions and human arms before full plant domestication appeared in the valley. Geometric spatial analyses across Enclosures B, C and D reveal deliberate equilateral triangular planning and vast gazelle-hunting feast middens fueled by rainwater-harvesting bedrock channels and newly recognized semi-subterranean dwellings.",
+              "text": "At Göbekli Tepe and Karahan Tepe, early communities shaped limestone pillars and cut structures into bedrock. Animal carvings and deposits of food remains offer different clues to activities at these places. Proposed geometric plans and interpretations of feasting depend on the context of particular enclosures.",
               "sources": [
                 "https://whc.unesco.org/en/list/1572/",
                 "https://doi.org/10.1017/s0959774319000660",
@@ -4494,7 +4513,7 @@
               ]
             },
             {
-              "text": "Two millennia later on the Konya wetland alluvial fan, Çatalhöyük packed thousands of villagers into honeycombed mudbrick households linked across flat communal roofs. Rebuilt over eighteen stratified levels through 5700 BCE, residents cultivated domestic wheat, herded sheep and cattle, traded Cappadocian obsidian as far as the Levant and plastered walls with wild-bull, leopard and landscape depictions.",
+              "text": "At Çatalhöyük, mudbrick households were built close together. Rebuilding left many levels, with evidence for crops, herding and obsidian. Wall paintings and reliefs survive in some interiors. They document particular houses and practices within a long settlement history.",
               "sources": [
                 "https://whc.unesco.org/en/list/1405/",
                 "https://doi.org/10.1017/s0010417524000100",
@@ -4543,13 +4562,14 @@
                 "https://doi.org/10.21608/shedet.2025.424414.1329"
               ]
             }
-          ]
+          ],
+          "period": "Early farming and foraging"
         },
         {
-          "heading": "Imperial statecraft on the Kızılırmak Bend: Hittite Hattusha",
+          "heading": "Hattusha’s fortifications and clay archives",
           "paragraphs": [
             {
-              "text": "By 1650 BCE, northern central Anatolian Hattusha expanded over fortified limestone crags inside the Kızılırmak Bend. Armed with rock-cut corbelled tunnels (Yerkapı potern), double casemate mudbrick-on-stone walls and monumental Lower and Upper City temple quarters, Hittite kings preserved tens of thousands of Akkadian and Hittite clay tablets—documenting diplomatic parity with New Kingdom Egypt—before sudden Late Bronze Age dissolution around 1180 BCE.",
+              "text": "Hattusha grew into a Hittite capital within the bend of the Kızılırmak. Walls, gates, a tunnel and temple quarters survive. Clay tablets in several languages preserve diplomacy, including exchanges with Egypt. The physical remains and tablets tell different parts of the story of the city’s rise and decline.",
               "sources": [
                 "https://whc.unesco.org/en/list/377/",
                 "https://doi.org/10.1017/s0066154624000012",
@@ -4557,7 +4577,8 @@
                 "https://doi.org/10.21608/shedet.2025.424414.1329"
               ]
             }
-          ]
+          ],
+          "period": "Second millennium BCE"
         }
       ],
       "sources": [
@@ -4640,7 +4661,7 @@
       "category": "places",
       "title": "Uruk, Ur, Babylon & Nineveh",
       "description": "Trace Mesopotamia’s urban core from Eridu and Uruk’s proto-cuneiform temples through Ur’s Royal Cemetery, Hammurabi’s Babylon and Nineveh’s Assyrian libraries.",
-      "intro": "Fed by engineered canal grids off the Tigris and Euphrates, southern and northern Mesopotamia forged humanity’s first megacities, state accountancy, legal codifications, stepped brick ziggurats and multi-ethnic territorial empires over three millennia prior to Achaemenid conquest.",
+      "intro": "Begin in the southern wetlands and the districts of Uruk and Ur. Then follow the rivers north to the Assyrian cities and back to Babylon, where walls, street decoration and clay records preserve different parts of urban life.",
       "scope": "UNESCO properties 1481 (Ahwar/Uruk–Ur–Eridu), 278 (Babylon) and 1130 (Ashur) alongside Tigris/Euphrates urban surveys, Ur renewals and cuneiform collections.",
       "map": {
         "bounds": [
@@ -4724,14 +4745,15 @@
               "https://doi.org/10.1080/19369816.2017.1328913"
             ]
           }
-        ]
+        ],
+        "heading": "Canals, trading towns and royal cities in Mesopotamia"
       },
       "sections": [
         {
-          "heading": "From Eridu flood canals and Uruk bureaucracy to Ur III temples",
+          "heading": "Water and work at Eridu, Uruk and Ur",
           "paragraphs": [
             {
-              "text": "Aerial and satellite mapping of Eridu’s fossilized levee branches shows Sumerian farmers engineered branching irrigation ditches and basin reservoirs across marsh-fringed alluvium centuries before cities mushroomed. At fourth-millennium Uruk, rapid rural migration expanded mudbrick precincts around Eanna and the White Temple while scribes etched pictographic barley, sheep, silver and textile ledgers onto wet clay alongside cylinder-sealed jars and beveled-rim ration bowls.",
+              "text": "Survey and satellite images around Eridu reveal former waterways and levees. At fourth-millennium Uruk, people built ceremonial districts and used early clay accounts to record goods and quantities. Sealed jars and bowls offer a separate record of storage and distribution.",
               "sources": [
                 "https://doi.org/10.15184/aqy.2025.19",
                 "https://doi.org/10.24908/iqurcp15482",
@@ -4740,7 +4762,7 @@
               ]
             },
             {
-              "text": "During the Early Dynastic and Third Dynasty of Ur, southern cities linked Persian Gulf ships bringing Dilmun copper, Oman diorite and Indus carnelian with lapis lazuli from Badakhshan. Re-excavations beside Ur’s baked-brick Ziggurat and neighboring Abu Salabikh illuminate domestic scribe quarters, bakery ovens and Ur III administrative tablets.",
+              "text": "Finds from Ur connect southern Mesopotamia with places producing copper, stone and carved beads around and beyond the Gulf. Excavations in residential areas preserve ovens, houses and tablets that show some of the everyday work behind the temples.",
               "sources": [
                 "https://doi.org/10.1017/irq.2022.1",
                 "https://doi.org/10.2307/jj.14416283",
@@ -4789,13 +4811,14 @@
                 "https://doi.org/10.1080/19369816.2017.1328913"
               ]
             }
-          ]
+          ],
+          "period": "Fourth to third millennia BCE"
         },
         {
-          "heading": "Assyrian reliefs on the Tigris and Nebuchadnezzar’s Babylon",
+          "heading": "Assyrian cities and the rebuilding of Babylon",
           "paragraphs": [
             {
-              "text": "In northern Mesopotamia, Ashur’s merchants pioneered credit contracts and tin–textile caravans to central Anatolia around 1900 BCE before Neo-Assyrian monarchs built Nineveh and Nimrud—raising stone aqueducts, botanical palace parks and library rooms copying Sumerian–Akkadian epics. Following Nineveh’s 612 BCE fall, Nebuchadnezzar II rebuilt Babylon astride the Euphrates with cobalt-blue molded brick dragons and bulls along the Processional Way, bequeathing astronomical diaries that tracked planetary cycles down to Hellenistic times.",
+              "text": "Merchants from Ashur kept records of credit and caravans to Anatolia long before the Neo-Assyrian palaces at Nineveh and Nimrud. At Nineveh, waterworks and collections of tablets record different kinds of royal investment. After Nineveh fell in 612 BCE, Babylon grew under Nebuchadnezzar II. Tiles and reliefs preserve its ceremonial streets, while later astronomical records document another urban practice.",
               "sources": [
                 "https://whc.unesco.org/en/list/278/",
                 "https://whc.unesco.org/en/list/1130/",
@@ -4803,7 +4826,8 @@
                 "https://www.metmuseum.org/essays/the-old-assyrian-period"
               ]
             }
-          ]
+          ],
+          "period": "Second and first millennia BCE"
         }
       ],
       "sources": [
@@ -4864,7 +4888,8 @@
         "world-mesopotamian-writing",
         "world-gobekli-catalhoyuk-anatolia",
         "world-persepolis-pasargadae-iran",
-        "world-mohenjo-daro-harappa-indus"
+        "world-mohenjo-daro-harappa-indus",
+        "world-babylonia"
       ],
       "referenceMaps": [
         {
@@ -4886,7 +4911,7 @@
       "category": "places",
       "title": "Mohenjo-daro, Harappa & Dholavira",
       "description": "Investigate South Asia’s Indus Valley Civilization: civic waterworks, standardized baked bricks, Rakhigarhi’s plains network and Dholavira’s desert reservoirs.",
-      "intro": "Covering nearly a million square kilometers across modern Pakistan and northwestern India between c. 2600 and 1900 BCE, the Indus (Harappan) Civilization prioritized urban sanitation, uniform metrology, carnelian and shell workshops and resilient multi-crop farming without Egypt-style pyramid tombs.",
+      "intro": "Compare the street drains and wells of Mohenjo-daro with the reservoirs at Dholavira. The map also follows craft and trade beyond the cities and shows why changes after 1900 BCE varied across the Indus region.",
       "scope": "UNESCO properties 138 (Mohenjo-daro) and 1645 (Dholavira) paired with excavations and agro-climate syntheses from Harappa, Rakhigarhi and Mehrgarh.",
       "map": {
         "bounds": [
@@ -4969,14 +4994,15 @@
               "https://doi.org/10.71317/rjsa.004.03.1098"
             ]
           }
-        ]
+        ],
+        "heading": "Indus cities, water systems and trade links"
       },
       "sections": [
         {
-          "heading": "Civic infrastructure without royal palaces: Sanitation and standardization",
+          "heading": "Water, streets and workshops",
           "paragraphs": [
             {
-              "text": "Where contemporary Ur or Old Kingdom Egypt poured wealth into royal ziggurats and pyramid necropolises, Indus metropolises invested heavily in shared public goods. Across Mohenjo-daro, Harappa and Rakhigarhi, homes stood upon raised flood-resistant mudbrick platforms using standardized 1:2:4 proportioned bricks, indoor bathing platforms draining into corbeled brick street sewers, and over 700 brick-lined public and household wells.",
+              "text": "At Mohenjo-daro, brick-built wells, bathing platforms and street drains show how water moved through houses and neighbourhoods. Harappa and Rakhigarhi offer other evidence for planning and shared brick proportions. The facilities varied among sites and districts.",
               "sources": [
                 "https://whc.unesco.org/en/list/138/",
                 "https://doi.org/10.3389/fpos.2022.823071",
@@ -4985,7 +5011,7 @@
               ]
             },
             {
-              "text": "At arid island city Dholavira in the Rann of Kutch, engineers dammed two seasonal streams into sixteen interconnected rock-cut sandstone reservoirs covering roughly one-tenth of the fortified urban footprint, sustaining jewelers carving agate, jasper, lapis and coastal conch shell beside one of history’s earliest known monumental public signboards inlaid with ten crystalline Harappan characters.",
+              "text": "At Dholavira, residents collected seasonal water in large reservoirs. Craftspeople worked stone and shell, and a large sign with Indus characters was found near a gateway. The characters remain undeciphered.",
               "sources": [
                 "https://whc.unesco.org/en/list/1645/",
                 "https://doi.org/10.1086/690112",
@@ -5034,20 +5060,22 @@
                 "https://doi.org/10.4038/sljarshss.v14i2.26"
               ]
             }
-          ]
+          ],
+          "period": "About 2600–1900 BCE"
         },
         {
-          "heading": "Climate resilience, Maritime Meluhha and post-urban reorganization",
+          "heading": "Goods moved as cities changed",
           "paragraphs": [
             {
-              "text": "Mesopotamian Akkadian tablets mention Meluhha ships delivering etched Indus carnelian beads, ivory and hardwoods up the Persian Gulf. After c. 1900 BCE, shifting monsoon rainfall and river migrations disrupted uniform cubical weights and script-seal administration, yet multi-proxy archaeobotany at Rakhigarhi and Gujarat demonstrates Indus rural farmers adapted flexibly by diversifying winter wheat–barley toward summer drought-hardy millets, rice and pulses.",
+              "text": "Mesopotamian texts name Meluhha, widely associated with the Indus region. Beads and other imported objects show exchange across the Gulf, with individual routes often unknown. After about 1900 BCE, some large cities declined. Crop finds show farming communities used different combinations of grains and pulses as rainfall and rivers changed.",
               "sources": [
                 "https://doi.org/10.1086/690112",
                 "https://doi.org/10.4038/sljarshss.v14i2.26",
                 "https://doi.org/10.1017/cbo9781139020633"
               ]
             }
-          ]
+          ],
+          "period": "Trade and the period after 1900 BCE"
         }
       ],
       "sources": [
@@ -5110,7 +5138,7 @@
       "category": "places",
       "title": "Persepolis, Pasargadae & Bisotun",
       "description": "Examine the Achaemenid Persian capitals in Fars and Media: Cyrus’s irrigated Paradise gardens at Pasargadae, Darius’s carved Bisotun manifesto and Persepolis’s multi-ethnic reliefs and archives.",
-      "intro": "Between 559 and 330 BCE, the Achaemenid Persian Empire forged the ancient world’s largest multi-continental realm from the Aegean and Nile to the Oxus and Indus—celebrated in monumental limestone terraces at Persepolis, geometric gardens at Pasargadae and Darius I’s trilingual cliff charter at Bisotun.",
+      "intro": "Start with the garden and pavilions at Pasargadae, then visit the terrace at Persepolis. Bisotun adds a different record of Achaemenid rule, cut into a cliff above a route between Mesopotamia and the Iranian plateau.",
       "scope": "UNESCO properties 114 (Persepolis), 1106 (Pasargadae) and 1222 (Bisotun) paired with recent Fars-Khuzestan survey and Persian urbanism syntheses.",
       "map": {
         "bounds": [
@@ -5177,21 +5205,22 @@
               "https://doi.org/10.4000/abstractairanica.55048"
             ]
           }
-        ]
+        ],
+        "heading": "Royal sites and the Bisotun inscription"
       },
       "sections": [
         {
-          "heading": "From Pasargadae’s fourfold Paradise gardens to Persepolis’s Apadana",
+          "heading": "Gardens at Pasargadae and halls at Persepolis",
           "paragraphs": [
             {
-              "text": "Instead of crowding densely walled streets in an older Mesopotamian style, Cyrus the Great conceived Pasargadae as an open landscape of gleaming limestone pavilions separated by stone-lined irrigation canals inside a geometric four-quadrant watered orchard (paridaida)—giving Europe the word \"paradise\". Recent geophysical surveys reinforce that Achaemenid Persian urbanism consciously integrated nomadic pavilion tents, fruit gardens and hydraulic terraces.",
+              "text": "At Pasargadae, stone channels, pavilions and survey evidence help reconstruct a planned garden associated with Cyrus. The surviving waterworks give firmer evidence for the layout than for the plants or appearance of each part of the garden.",
               "sources": [
                 "https://whc.unesco.org/en/list/1106/",
                 "https://doi.org/10.4000/abstractairanica.56612"
               ]
             },
             {
-              "text": "On a 125,000-square-meter terrace carved out of Kuh-e Rahmat under Darius I and Xerxes, Persepolis fused Ionian column fluting, Egyptian cavetto cornices and Assyrian bull-capital sculpture inside the Apadana Hall. Staircase reliefs depict Lydians, Ethiopians, Gandharans, Scythians and Babylonians escorted hand-in-hand rather than in chains, while clay Fortification tablets show female and male artisans of dozens of nationalities paid equal state wine, beer and grain rations.",
+              "text": "Darius and Xerxes built halls and terraces at Persepolis. Reliefs on the Apadana stairs represent delegations from across the empire. Administrative tablets preserve a separate record of workers, travel and rations, with payments varying by role and circumstances.",
               "sources": [
                 "https://whc.unesco.org/en/list/114/",
                 "https://doi.org/10.4000/abstractairanica.56612",
@@ -5239,20 +5268,22 @@
                 "https://doi.org/10.4000/abstractairanica.55048"
               ]
             }
-          ]
+          ],
+          "period": "Sixth century BCE and after"
         },
         {
-          "heading": "Bisotun: The cuneiform key along the Zagros Royal Road",
+          "heading": "Bisotun and its three scripts",
           "paragraphs": [
             {
-              "text": "High on Mount Behistun beside the strategic pass linking Mesopotamian plains to the Iranian plateau, Darius I commissioned the three-language cuneiform cliff text in 520 BCE. Over two thousand years later, Henry Rawlinson scaled the cliff face to copy its Old Persian, Elamite and Babylonian columns—providing nineteenth-century scholars the key to decipher Mesopotamian cuneiform across the ancient Near East.",
+              "text": "Darius’s cliff inscription sets out his account of taking power in Old Persian, Elamite and Babylonian. Nineteenth-century copies helped scholars compare the versions and decipher cuneiform. The carving records the king’s public account of events.",
               "sources": [
                 "https://whc.unesco.org/en/list/1222/",
                 "https://doi.org/10.66224/pjas.993.243.3",
                 "https://doi.org/10.4000/abstractairanica.55048"
               ]
             }
-          ]
+          ],
+          "period": "Around 520 BCE"
         }
       ],
       "sources": [
@@ -5311,7 +5342,7 @@
       "category": "places",
       "title": "Petra, Hegra & Palmyra",
       "description": "Discover how Nabataean hydraulic engineers at Petra and Hegra and bilingual caravan senators at Palmyra turned arid desert passes into monumental stone capitals.",
-      "intro": "Bridging Red Sea spice fleets and Persian Gulf silk ports with Mediterranean harbors, Petra in Jordan, Hegra (Al-Hijr) in northwestern Arabia and Palmyra in the Syrian steppe harnessed flash-flood cisterns, terraced qanats and tribal diplomacy to erect timeless sandstone and limestone colonnades.",
+      "intro": "Follow three stops across the map. Petra’s waterworks show how people used a sandstone valley. Hegra’s tombs preserve rights and names in writing. Palmyra’s inscriptions and imported goods trace trade across the Syrian steppe.",
       "scope": "UNESCO properties 326 (Petra), 1293 (Hegra / Al-Hijr) and 23 (Palmyra) supported by harra desert epigraphy, Palmyrene caravan studies, Dura-Europos and satellite trackways.",
       "map": {
         "bounds": [
@@ -5379,21 +5410,22 @@
               "https://doi.org/10.5194/isprsannals-ii-5-w3-279-2015"
             ]
           }
-        ]
+        ],
+        "heading": "Petra, Hegra and Palmyra across the caravan routes"
       },
       "sections": [
         {
-          "heading": "Engineering rainwater in Petra and carving legal facades at Hegra",
+          "heading": "Water at Petra and inscriptions at Hegra",
           "paragraphs": [
             {
-              "text": "Entered through the narrow Siq sandstone canyon, Petra thrived by turning lethal seasonal wadi flash floods into year-round civic wealth. Nabataean engineers built the Siq diversion tunnel, terracotta gravity pipelines, plastered cisterns and garden pools supporting a cosmopolitan caravan terminus for South Arabian frankincense, myrrh and Dead Sea bitumen bound for Alexandria and Gaza.",
+              "text": "At Petra, the Siq channelled travellers into a valley vulnerable to sudden floods. Diversion works, pipes and cisterns helped collect and distribute water. Trade connected the town with markets that handled incense and other goods.",
               "sources": [
                 "https://whc.unesco.org/en/list/326/",
                 "https://doi.org/10.1080/00758914.2024.2360794"
               ]
             },
             {
-              "text": "Four hundred kilometers south along the Hejaz caravan track at Hegra (Al-Hijr), over 110 monumental rock-cut Nabataean sandstone tomb facades preserve carved Aramaic legal inscriptions specifying familial burial rights, stonemason signatures and penalties overseen by Dushara and Manat.",
+              "text": "At Hegra, some sandstone tombs carry inscriptions naming families, specifying burial rights or recording the work of stonecutters. The surviving texts give examples of how rights were stated at particular tombs.",
               "sources": [
                 "https://whc.unesco.org/en/list/1293/",
                 "https://doi.org/10.1080/00758914.2024.2360794"
@@ -5441,13 +5473,14 @@
                 "https://doi.org/10.5194/isprsannals-ii-5-w3-279-2015"
               ]
             }
-          ]
+          ],
+          "period": "Nabataean towns"
         },
         {
-          "heading": "Palmyra’s desert brokers between Rome, Parthia and China",
+          "heading": "Palmyra’s merchants and caravan connections",
           "paragraphs": [
             {
-              "text": "After Rome annexed Nabataea in 106 CE, Palmyra’s tribal-senatorial merchants mastered camel-guarded overland logistics linking Syrian Antioch and Euphrates ports directly to Persian Gulf Charax and Parthian Babylonia. Tower tombs at Palmyra preserved Chinese damasked Han silks, Indian textiles and Roman glass side by side—captured vividly in bilingual Palmyrene Aramaic–Greek inscriptions and Dura-Europos Palmyrene sanctuaries.",
+              "text": "Palmyrene merchants traded through Roman and Parthian territories and reached ports near the Gulf. Bilingual inscriptions name participants in that trade. Silk and other imported objects found in tombs travelled long distances, possibly through several markets and traders.",
               "sources": [
                 "https://whc.unesco.org/en/list/23/",
                 "https://doi.org/10.1007/s10814-024-09203-8",
@@ -5456,7 +5489,8 @@
                 "https://www.metmuseum.org/essays/palmyra"
               ]
             }
-          ]
+          ],
+          "period": "Roman-period Syria"
         }
       ],
       "sources": [
@@ -5519,7 +5553,7 @@
       "category": "places",
       "title": "Knossos, Mycenae & Classical Athens",
       "description": "Follow the Aegean sequence from Minoan Knossos and Mycenaean Pylos–Mycenae to Archaic and Classical Athens Acropolis, Delphi and Olympia.",
-      "intro": "Across rocky mountain basins and maritime islands, Aegean communities developed Europe’s earliest palatial archives (Linear A and Mycenaean Greek Linear B), re-emerged through Iron Age alphabetic city-states and erected marble civic temples and Panhellenic sanctuaries whose legacy shaped Mediterranean urbanism.",
+      "intro": "Start at Knossos and Mycenae, where palace records survive on clay. Then follow the map through the cities and sanctuaries of the Iron Age to the marble buildings of classical Athens.",
       "scope": "UNESCO properties 1733 (Minoan Palatial Centres — Knossos), 941 (Mycenae & Tiryns), 404 (Acropolis, Athens), 393 (Delphi) and 517 (Olympia) paired with archaeogenomics, Linear B craft studies and polis sightline surveys.",
       "map": {
         "bounds": [
@@ -5617,14 +5651,15 @@
               "https://doi.org/10.1111/hic3.12392"
             ]
           }
-        ]
+        ],
+        "heading": "Palaces, cities and sanctuaries of the Aegean"
       },
       "sections": [
         {
-          "heading": "Bronze Age palatial scripts from Minoan Knossos to Mycenaean Pylos",
+          "heading": "Clay records from Knossos, Mycenae and Pylos",
           "paragraphs": [
             {
-              "text": "Archaeogenomics confirms both Minoan Crete and continental Mycenaeans derived heavily from local Aegean Neolithic farmers plus eastward Caucasus/Iranian and Pontic-Steppe affinities, building strikingly literate Bronze Age societies. Minoan courts like Knossos administered olives, grain and purple-dyed textiles via Hieroglyphic and Linear A tablets before Mycenaean mainland kingdoms adapted the script into Linear B—the earliest attested form of the Greek language preserved at Mycenae and Pylos.",
+              "text": "At Bronze Age palaces, people kept records of goods such as grain, oil and textiles. Knossos preserves examples of Cretan writing, including Linear A. Linear B tablets record an early form of Greek at Mycenae and Pylos. Ancient DNA can trace ancestry and connections across the Aegean. The tablets provide the direct evidence for writing and language.",
               "sources": [
                 "https://whc.unesco.org/en/list/1733/",
                 "https://whc.unesco.org/en/list/941/",
@@ -5634,7 +5669,7 @@
               ]
             },
             {
-              "text": "Following the c. 1200 BCE collapse of palatial redistribution networks, Iron Age Aegean poleis adopted the Phoenician consonant–vowel alphabet, planted maritime colonies across the Black Sea and southern Italy and turned shared religious truce-grounds at Olympia and Delphi into arenas of civic architecture, athletic competition and inscribed bronze treaties.",
+              "text": "After many palaces fell around 1200 BCE, the written record changes. In the Iron Age, Greek speakers adapted the Phoenician alphabet, adding signs for vowels. Settlement spread around the Black Sea and into southern Italy. At sanctuaries such as Olympia and Delphi, communities gathered for worship and competition and set up inscriptions.",
               "sources": [
                 "https://whc.unesco.org/en/list/393/",
                 "https://whc.unesco.org/en/list/517/",
@@ -5685,13 +5720,14 @@
                 "https://whc.unesco.org/en/list/517/"
               ]
             }
-          ]
+          ],
+          "period": "Bronze Age to Iron Age"
         },
         {
-          "heading": "Athens’s marble sanctuary and Hellenistic civic sightlines",
+          "heading": "Marble, silver and public space at Athens",
           "paragraphs": [
             {
-              "text": "Powered by Laurion silver mines and Delian maritime leagues, Periclean Athens crowned its limestone Acropolis citadel with Pentelic marble temples built to delicate optical refinements by Iktinos, Kallikrates and Pheidias. Across Classical through Hellenistic cities from Corinth to Metropolis, GIS sightline modeling and regional survey reveal theaters, stoas and bouleuteria deliberately staging civic memory within mountainous Mediterranean landscapes.",
+              "text": "Silver from Laurion and resources from Athens’s maritime alliances helped support the fifth-century building programme. The marble temples on the Acropolis use small adjustments to the lines and spacing builders set out. Elsewhere, surveys and computer models help explain how places such as theatres and council buildings fitted into their surroundings.",
               "sources": [
                 "https://whc.unesco.org/en/list/404/",
                 "https://doi.org/10.1017/s0570608422000072",
@@ -5699,7 +5735,8 @@
                 "https://doi.org/10.1111/hic3.12392"
               ]
             }
-          ]
+          ],
+          "period": "Classical and Hellenistic"
         }
       ],
       "sources": [
@@ -5768,7 +5805,9 @@
         "world-mediterranean-trade",
         "world-pompeii-rome-ostia",
         "world-carthage-leptis-north-africa",
-        "world-gobekli-catalhoyuk-anatolia"
+        "world-gobekli-catalhoyuk-anatolia",
+        "world-greek-roads-and-public-works",
+        "world-alexandria-library"
       ],
       "referenceMaps": [
         {
@@ -5790,7 +5829,7 @@
       "category": "places",
       "title": "Pompeii, Imperial Rome & Ostia",
       "description": "Connect Rome’s marble imperial fora and apartment insulae at harbor city Ostia Antica with Pompeii and Herculaneum’s 79 CE preserved Campanian streets.",
-      "intro": "Whereas centuries of unbroken rebuilding buried most ancient European city blocks, three paired Italian ensembles let us walk inside intact Roman civic and domestic life: imperial Rome’s monumental center, its bustling Tiber–Mediterranean brick port at Ostia, and Pompeii and Herculaneum frozen under Vesuvian tephra in 79 CE.",
+      "intro": "Use the map to compare three kinds of urban evidence. Rome has monumental public buildings, Ostia and Portus show how goods came in by sea, and the eruption of 79 CE preserved streets and rooms at Pompeii and Herculaneum.",
       "scope": "UNESCO properties 91 (Rome) and 829 (Pompeii, Herculaneum & Torre Annunziata) paired with Ostia Antica imperial-harbor documentation, Ancient Graffiti Project inscriptions and acoustic/spatial forum studies.",
       "map": {
         "bounds": [
@@ -5860,14 +5899,15 @@
               "https://doi.org/10.1515/etst-2025-0007"
             ]
           }
-        ]
+        ],
+        "heading": "Rome, the Tiber ports and the Vesuvian towns"
       },
       "sections": [
         {
-          "heading": "Street-level everyday urbanism: From Rome’s fora to Pompeii’s shops",
+          "heading": "From Rome’s public buildings to Pompeii’s shops",
           "paragraphs": [
             {
-              "text": "Imperial Rome’s monumental marble basilicas and Colosseum relied on vast maritime grain and olive-oil supply chains converging at Ostia and Trajan’s hexagonal Portus basin—where multi-storey brick insula blocks housed diverse cosmopolitan merchant guilds around warehouse horrea and mosaic-paved collegial squares.",
+              "text": "Grain and olive oil reached Rome through networks that included Ostia and Trajan’s hexagonal harbour at Portus. Warehouses, brick residential blocks and mosaic-paved meeting places show different parts of that economy.",
               "sources": [
                 "https://whc.unesco.org/en/list/91/",
                 "https://ostiaantica.cultura.gov.it/en/sites/imperial-harbours-of-claudius-and-trajan/",
@@ -5876,7 +5916,7 @@
               ]
             },
             {
-              "text": "At Pompeii and Herculaneum 200 kilometers south, the 79 CE eruption buried multi-use streets lined with stepped curbstones, lead water mains, taverns, fulleries and bakeries intact. Scratched wall graffiti record daily bread and wine prices, electoral endorsements, gladiatorial billing and affectionate verses—turning silent stone ruins into audible Italian neighborhood conversations.",
+              "text": "The 79 CE eruption buried streets, houses and workshops at Pompeii and Herculaneum. At Pompeii, bakeries, water pipes and shopfronts record work and services. Wall-writing preserves election notices, gladiatorial announcements and personal messages.",
               "sources": [
                 "https://whc.unesco.org/en/list/829/",
                 "https://pompeiisites.org/en/excavations-plan-en/shops/",
@@ -5926,20 +5966,22 @@
                 "https://doi.org/10.1080/17458927.2025.2589007"
               ]
             }
-          ]
+          ],
+          "period": "Roman cities and the 79 CE eruption"
         },
         {
-          "heading": "Modern digital preservation: Acoustic reconstruction and LiDAR mapping",
+          "heading": "Reading the sites with scans and models",
           "paragraphs": [
             {
-              "text": "Contemporary non-invasive campaigns integrate mobile LiDAR terrain models in Campania with 3D acoustic simulation across the Roman, Ostian and Pompeian fora—measuring how orators’ voices carried through open colonnades and marble basilicas while helping stabilize exposed Vesuvian frescoed walls and roofs.",
+              "text": "Laser scanning records the terrain and standing remains. Acoustic simulations ask how speech might have carried through a forum or basilica in a particular reconstruction. Both help researchers talk about what survives and what depends on the model.",
               "sources": [
                 "https://doi.org/10.1080/17458927.2025.2589007",
                 "https://doi.org/10.32028/groma-issue-6-2021-1982",
                 "https://doi.org/10.1017/9781316226438"
               ]
             }
-          ]
+          ],
+          "period": "Modern archaeology"
         }
       ],
       "sources": [
@@ -6018,7 +6060,7 @@
       "category": "places",
       "title": "Borobudur, Prambanan & Bagan",
       "description": "Compare Southeast Asia’s monumental irrigated kingdoms: Sailendra Borobudur and Mataram Prambanan on Central Java alongside Bagan’s thousands of Irrawaddy brick stupas and Óc Eo–Ayutthaya.",
-      "intro": "From first-millennium Mekong canal emporia at Óc Eo through Java’s fertile volcanic plains and Myanmar’s dry-zone Irrawaddy bend, Southeast Asian societies merged indigenous wet-rice hydraulic engineering and Austronesian–Tibeto-Burman statecraft with South Asian Buddhist and Hindu temple cosmologies.",
+      "intro": "Compare three temple landscapes. Borobudur’s galleries guide visitors upward through Buddhist stories. At Prambanan, reliefs and towers surround Hindu shrines. Bagan’s brick monuments spread across a dry plain beside the Irrawaddy.",
       "scope": "UNESCO properties 592 (Borobudur), 642 (Prambanan), 1588 (Bagan) and 576 (Ayutthaya) integrated with Central Java classic-era architecture studies, Óc Eo Funan archaeology and Malacca–Bay of Bengal maritime networks.",
       "map": {
         "bounds": [
@@ -6099,21 +6141,22 @@
               "https://doi.org/10.17576/geo-2022-1804-08"
             ]
           }
-        ]
+        ],
+        "heading": "Temple landscapes in Java and the Irrawaddy valley"
       },
       "sections": [
         {
-          "heading": "Java’s volcanic stone mandalas: Borobudur and Prambanan",
+          "heading": "Borobudur’s galleries and Prambanan’s towers",
           "paragraphs": [
             {
-              "text": "Built without mortar from roughly two million interlocking volcanic andesite blocks around a natural hill in Central Java’s Kedu rice basin, Sailendra dynasty Borobudur maps a three-tier Buddhist spiritual ascent: hidden base reliefs of everyday earthly desires, square narrative galleries portraying Jataka tales and the Gandavyuha pilgrimage, and three circular open terraces ringing seventy-two latticed dagobas.",
+              "text": "At Borobudur, reliefs lead visitors from the base through square galleries with Buddhist narratives. Above, circular terraces hold rows of openwork stupas. The stone monument follows the shape of the hill.",
               "sources": [
                 "https://whc.unesco.org/en/list/592/",
                 "https://doi.org/10.26593/risa.v2i03.2950.232-248"
               ]
             },
             {
-              "text": "Across the nearby Opak–Progo watershed less than fifty kilometers east, Hindu Sanjaya and Mataram rulers raised Prambanan’s 47-meter central Shiva spire bordered by Brahma and Vishnu shrines alongside Ramayana bas-reliefs. Coexisting beside Mahayana Buddhist Sewu, Kalasan and Plaosan temples, Prambanan underscores religious pluralism anchored in productive volcanic sawah rice yields and Indian Ocean aromatics trade.",
+              "text": "Prambanan centres on a tall Shiva shrine, flanked by shrines dedicated to Brahma and Vishnu. Ramayana reliefs run along the temple walls. Nearby Buddhist complexes such as Sewu show that more than one religious tradition built monuments in the area.",
               "sources": [
                 "https://whc.unesco.org/en/list/642/",
                 "https://doi.org/10.26593/risa.v2i03.2950.232-248",
@@ -6163,13 +6206,14 @@
                 "https://doi.org/10.17576/geo-2022-1804-08"
               ]
             }
-          ]
+          ],
+          "period": "Central Java"
         },
         {
-          "heading": "Bagan’s Irrawaddy temple plain and mainland–maritime heirs",
+          "heading": "Bagan’s brick monuments and inscriptions",
           "paragraphs": [
             {
-              "text": "Expanding an earlier urban–canal synthesis built by the Pyu city-states, Bagan transformed Upper Myanmar’s semi-arid plain into a sprawling devotional landscape between the eleventh and thirteenth centuries. Nobles, monks and farmers endowed over 3,500 vaulted brick gu shrines—such as Ananda, Dhammayangyi and Shwezigon—commemorated in Burmese, Mon, Pyu and Pali stone pillar inscriptions before mainland Theravada kingdoms from Sukhothai to Ayutthaya carried these hydraulic and architectural traditions into the early modern spice trade.",
+              "text": "At Bagan, patrons endowed thousands of monuments across the Irrawaddy plain. Ananda, Dhammayangyi and Shwezigon illustrate different forms of construction and devotion. Inscriptions in several languages help identify donors and institutions. The extent of the surviving temple landscape reflects many separate acts of building.",
               "sources": [
                 "https://whc.unesco.org/en/list/1588/",
                 "https://whc.unesco.org/en/list/576/",
@@ -6177,7 +6221,8 @@
                 "https://doi.org/10.1484/j.jua.5.123677"
               ]
             }
-          ]
+          ],
+          "period": "Eleventh to thirteenth centuries"
         }
       ],
       "sources": [

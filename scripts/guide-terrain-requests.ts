@@ -10,6 +10,6 @@ const requests=siteGuides.filter(g=>g.kind!=='culture'||g.mapRecordIds).flatMap(
   return {...map,outputPixels:[width,Math.round(width*(map.pixels?.[1]??600)/1200)]};});
 });
 mkdirSync('work',{recursive:true});
-const world=(await readWorldGuides()).map(worldMapLayout).map(({id,bounds,outputPixels})=>({id,bounds,outputPixels}));
+const world=(await readWorldGuides()).filter(guide=>!guide.map.terrainId).map(worldMapLayout).map(({id,bounds,outputPixels})=>({id,bounds,outputPixels}));
 writeFileSync('work/guide-terrain-requests.json',JSON.stringify([...requests,...world],null,2)+'\n');
 console.log(requests.length+world.length+' full-size terrain map requests');

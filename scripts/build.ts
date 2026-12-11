@@ -12,7 +12,7 @@ import {
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { zipSync } from "fflate";
+import { zipSync, type Zippable } from "fflate";
 import { execFileSync } from 'node:child_process';
 import { validateDataset } from "../src/validation";
 import { marked } from "marked";
@@ -161,7 +161,6 @@ for(const [from,to] of [
  ["data/physical-sources/fetch-manifest.json","physical-source-manifest.json"],
  ["data/physical-sources/paleoclimate-manifest.json","paleoclimate-manifest.json"],
 ]){await copyFile(from,`dist/${to}`);names.push(to);}
-await mkdir("dist/templates", { recursive: true });
 await mkdir("dist/docs/research/northern-europe", { recursive: true });
 for (const name of [
   "README.md",
@@ -219,21 +218,19 @@ for (const name of [
   "docs/developer-guide.md",
   "docs/code-audit-2026-10-29.md",
   "docs/roadmap.md",
-  "docs/bulk-import-guide.md",
   "DEPLOYMENT.md",
   "docs/landing-page-content.md",
-  "templates/americas-peoples-import.xlsx",
 ]) {
   await copyFile(name, `dist/${name}`);
   names.push(name);
 }
-for (const document of ["northern-europe-next-pass", "multi-atlas-plan", "maritime-trade-expansion", "coverage-15-review", "voyage-coverage-review", "sparse-ten-histories", "eastern-brazil", "trade-coverage-audit", "three-regional-gaps", "shield-aleutian-local-histories", "canada-aleutians", "island-networks", "island-history-evidence", "map-marker-audit", "guide-reuse", "bulk-import-guide", "history-update", "ui-redesign", "reuse-and-contributing", "atlas-expansion", "cities-conflicts-topic-dives", "cities-conflicts-coverage", "pacific-topic-dives", "community-topic-dives", "land-sovereignty-dives", "remaining-topic-dives", "australasia-archaeology", "world-coverage-audit", "regional-gap-evidence", "interior-frontiers", "early-continuity", "coming-soon-campaign", "six-guide-expansions"]) {
+for (const document of ["northern-europe-next-pass", "multi-atlas-plan", "maritime-trade-expansion", "coverage-15-review", "voyage-coverage-review", "sparse-ten-histories", "eastern-brazil", "trade-coverage-audit", "three-regional-gaps", "shield-aleutian-local-histories", "canada-aleutians", "island-networks", "island-history-evidence", "map-marker-audit", "guide-reuse", "history-update", "ui-redesign", "reuse-and-contributing", "atlas-expansion", "cities-conflicts-topic-dives", "cities-conflicts-coverage", "pacific-topic-dives", "community-topic-dives", "land-sovereignty-dives", "remaining-topic-dives", "australasia-archaeology", "world-coverage-audit", "regional-gap-evidence", "interior-frontiers", "early-continuity", "coming-soon-campaign", "six-guide-expansions"]) {
 const guide = await marked.parse(
   await readFile(`docs/${document}.md`, "utf8"),
 );
 await writeFile(
   `dist/docs/${document}.html`,
-  `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'"><title>Americas Peoples — ${document === "northern-europe-next-pass" ? "Northern Europe: coverage and next research" : document === "multi-atlas-plan" ? "Four atlases, one application" : document === "maritime-trade-expansion" ? "Voyages, trade and maritime history" : document === "coverage-15-review" ? "Fifteen regional gaps and connected histories" : document === "voyage-coverage-review" ? "American and polar expedition coverage" : document === "sparse-ten-histories" ? "Ten sparse areas: connected local histories" : document === "eastern-brazil" ? "Eastern Brazil, 501–1500 CE" : document === "three-regional-gaps" ? "Three regional histories and coverage" : document === "trade-coverage-audit" ? "Trade and exchange, 0–1200 CE" : document === "shield-aleutian-local-histories" ? "Inland Shield and Aleutian village histories" : document === "canada-aleutians" ? "Canada, Aleutians and illustrated histories" : document === "island-networks" ? "Island networks and illustrated guides" : document === "island-history-evidence" ? "Falklands and Galápagos evidence" : document === "map-marker-audit" ? "Map marker audit" : document === "guide-reuse" ? "Guide writing and reuse" : document === "six-guide-expansions" ? "Archaeological places and connected regional histories" : document === "coming-soon-campaign" ? "Dedicated deep-dive studies" : document === "early-continuity" ? "Early Americas and Pacific continuity" : document === "interior-frontiers" ? "Amazon, Chaco and Guianas evidence" : document === "regional-gap-evidence" ? "Regional evidence and source decisions" : document === "remaining-topic-dives" ? "Trade, missions and material histories" : document === "australasia-archaeology" ? "Australia and Aotearoa archaeology" : document === "world-coverage-audit" ? "Where the map has gaps" : document === "land-sovereignty-dives" ? "Land and sovereignty topic movies" : document === "community-topic-dives" ? "Community history topic movies" : document === "pacific-topic-dives" ? "Pacific topic movies and connected history" : document === "cities-conflicts-topic-dives" ? "Cities, encounters and topic dives" : document === "cities-conflicts-coverage" ? "Coverage and source decisions" : document === "history-update" ? "History layers" : document === "ui-redesign" ? "Watch and Explore" : document === "reuse-and-contributing" ? "Free education and reuse" : document === "atlas-expansion" ? "An expanding atlas" : "Bulk import guide"}</title><style>body{font:16px/1.65 system-ui,sans-serif;background:#E3E8EB;color:#10171A;max-width:1100px;margin:40px auto;padding:0 24px 60px}h1,h2,h3{line-height:1.25;margin-top:1.6em}h1{font-size:36px}a{color:#244D26}table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow:auto;background:#F2F6F8}td,th{border:1px solid #B4BEC4;padding:10px;text-align:left;min-width:140px}th{background:#CFD6DA;color:#10171A}code{background:#F2F6F8;padding:2px 4px;border-radius:3px}pre{padding:16px;background:#F2F6F8;border:1px solid #B4BEC4;overflow:auto}pre code{padding:0}blockquote{border-left:3px solid #3B783D;margin-left:0;padding-left:20px}li{margin:6px 0}</style></head><body><a href="../index.html#proposals">← Back to Americas Peoples</a>${guide}</body></html>`,
+  `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'"><title>Americas Peoples — ${document === "northern-europe-next-pass" ? "Northern Europe: coverage and next research" : document === "multi-atlas-plan" ? "Four atlases, one application" : document === "maritime-trade-expansion" ? "Voyages, trade and maritime history" : document === "coverage-15-review" ? "Fifteen regional gaps and connected histories" : document === "voyage-coverage-review" ? "American and polar expedition coverage" : document === "sparse-ten-histories" ? "Ten sparse areas: connected local histories" : document === "eastern-brazil" ? "Eastern Brazil, 501–1500 CE" : document === "three-regional-gaps" ? "Three regional histories and coverage" : document === "trade-coverage-audit" ? "Trade and exchange, 0–1200 CE" : document === "shield-aleutian-local-histories" ? "Inland Shield and Aleutian village histories" : document === "canada-aleutians" ? "Canada, Aleutians and illustrated histories" : document === "island-networks" ? "Island networks and illustrated guides" : document === "island-history-evidence" ? "Falklands and Galápagos evidence" : document === "map-marker-audit" ? "Map marker audit" : document === "guide-reuse" ? "Guide writing and reuse" : document === "six-guide-expansions" ? "Archaeological places and connected regional histories" : document === "coming-soon-campaign" ? "Dedicated deep-dive studies" : document === "early-continuity" ? "Early Americas and Pacific continuity" : document === "interior-frontiers" ? "Amazon, Chaco and Guianas evidence" : document === "regional-gap-evidence" ? "Regional evidence and source decisions" : document === "remaining-topic-dives" ? "Trade, missions and material histories" : document === "australasia-archaeology" ? "Australia and Aotearoa archaeology" : document === "world-coverage-audit" ? "Where the map has gaps" : document === "land-sovereignty-dives" ? "Land and sovereignty topic movies" : document === "community-topic-dives" ? "Community history topic movies" : document === "pacific-topic-dives" ? "Pacific topic movies and connected history" : document === "cities-conflicts-topic-dives" ? "Cities, encounters and topic dives" : document === "cities-conflicts-coverage" ? "Coverage and source decisions" : document === "history-update" ? "History layers" : document === "ui-redesign" ? "Watch and Explore" : document === "reuse-and-contributing" ? "Free education and reuse" : document === "atlas-expansion" ? "An expanding atlas" : "Americas Peoples"}</title><style>body{font:16px/1.65 system-ui,sans-serif;background:#E3E8EB;color:#10171A;max-width:1100px;margin:40px auto;padding:0 24px 60px}h1,h2,h3{line-height:1.25;margin-top:1.6em}h1{font-size:36px}a{color:#244D26}table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow:auto;background:#F2F6F8}td,th{border:1px solid #B4BEC4;padding:10px;text-align:left;min-width:140px}th{background:#CFD6DA;color:#10171A}code{background:#F2F6F8;padding:2px 4px;border-radius:3px}pre{padding:16px;background:#F2F6F8;border:1px solid #B4BEC4;overflow:auto}pre code{padding:0}blockquote{border-left:3px solid #3B783D;margin-left:0;padding-left:20px}li{margin:6px 0}</style></head><body><a href="../index.html#proposals">← Back to Americas Peoples</a>${guide}</body></html>`,
 );
 names.push(`docs/${document}.html`);
 }
@@ -250,34 +247,24 @@ await buildSiteGuides();
 await includeDirectory("sites");
 execFileSync(process.env.PYTHON_PATH || 'python', ['server/database.py','--dataset','dist/dataset.json','--hazards','data/hazard-events.json','--ice','data/ice-snapshots.json','--target','release/atlas.sqlite3'],{stdio:'inherit'});
 const releaseName = `americas-peoples-v${version}-selfhost.zip`;
-const artifactFiles: { path: string; repositoryPath: string }[] = [
-  {
-    path: "templates/americas-peoples-import.xlsx",
-    repositoryPath: "templates/americas-peoples-import.xlsx",
-  },
-];
+const artifactFiles: { path: string; repositoryPath: string }[] = [];
 if (includeSelfhost) {
-  const files: Record<string, Uint8Array> = {};
-  for (const name of names)
-    files[`americas-peoples/web/${name}`] = new Uint8Array(
-      await readFile("dist/" + name),
-    );
+  const files: Zippable = {};
+  for (const name of names) {
+    const bytes = await readFile("dist/" + name);
+    const compressedImage = /\.(?:webp|jpe?g|png)$/i.test(name);
+    files[`americas-peoples/web/${name}`] = compressedImage ? [bytes, { level: 0 }] : bytes;
+  }
   for(const name of ['server/app.py','server/database.py','server/release_retention.py'])files['americas-peoples/'+name]=new Uint8Array(await readFile(name));
   files['americas-peoples/data/atlas.sqlite3']=new Uint8Array(await readFile('release/atlas.sqlite3'));
   files['americas-peoples/DEPLOYMENT.md']=new Uint8Array(await readFile('DEPLOYMENT.md'));
-  const zip = zipSync(files, { level: 9 });
+  const zip = zipSync(files, { level: 3 });
   await writeFile("release/americas-peoples-selfhost.zip", zip);
   await writeFile(`release/${releaseName}`, zip);
-  artifactFiles.unshift({
+  artifactFiles.push({
     path: `release/${releaseName}`,
     repositoryPath: `downloads/${releaseName}`,
   });
-  const workbook = "release/americas-peoples-researched-import.xlsx";
-  execFileSync(process.execPath, ["--import", "tsx", "scripts/archive/workbook-tables.ts"], {
-    env: { ...process.env, WORKBOOK_OUT: workbook },
-    stdio: "inherit",
-  });
-  artifactFiles.push({ path: workbook, repositoryPath: "downloads/americas-peoples-researched-import.xlsx" });
 }
 const artifacts = await Promise.all(
   artifactFiles.map(async (item) => {

@@ -11,7 +11,7 @@
       "category": "subjects",
       "title": "Neanderthal fossils and ancient DNA across Eurasia",
       "description": "Explore fossil and ancient-DNA evidence from western Europe to the Altai Mountains.",
-      "intro": "Bones, teeth and ancient DNA trace Neanderthal populations across Eurasia. The record reaches back about 430,000 years to Sima de los Huesos in Spain. The last well-dated Neanderthal populations lived around 40,000 years ago.",
+      "intro": "Start with the roughly 430,000-year-old fossils from Sima de los Huesos, then follow the record east to the Altai. Open the catalogue to compare what bones, teeth and DNA can each establish.",
       "scope": "The map has 19 regional markers. The catalogue has 121 entries with fossil or ancient-DNA evidence, including sites with debated dates or identifications.",
       "exploreBounds": {
         "from": -428050,
@@ -296,14 +296,15 @@
               "https://doi.org/10.1073/pnas.2534576123"
             ]
           }
-        ]
+        ],
+        "heading": "Fossil sites and ancient DNA across Eurasia"
       },
       "sections": [
         {
-          "heading": "Early Neanderthal evidence",
+          "heading": "Early fossils and genomes",
           "paragraphs": [
             {
-              "text": "Neanderthal nuclear DNA divergence from Denisovans dates deep into the Middle Pleistocene (>430 ka): Sima de los Huesos in northern Spain already carries early Neanderthal nuclear DNA and derived mandibles by 430 ka, accompanied by transitional European fossils at Swanscombe (~400 ka), Steinheim (~300–250 ka), Saccopastore (~250 ka MIS 7), Pontnewydd (~225 ka), Biache-Saint-Vaast and Tourville-la-Rivière (~200 ka), Ehringsdorf (~230 ka), and early Southwest Asian teeth at Qaleh Kurd (Iran) and Tabun.",
+              "text": "Nuclear DNA from Sima de los Huesos in Spain places people there on the Neanderthal lineage about 430,000 years ago. Later fossils from Swanscombe, Pontnewydd and other sites preserve some traits linked to Neanderthals. The catalogue gives the date and evidence at each place.",
               "sources": [
                 "https://doi.org/10.1002/ar.25190",
                 "https://doi.org/10.1016/j.quascirev.2015.10.027",
@@ -312,7 +313,7 @@
               ]
             },
             {
-              "text": "By ~172–115 ka, calcified skeletons like Altamura Man (Apulia, Italy), >800 Krapina bones (Croatia, preserving white-tailed eagle talons crafted into ornaments), Scladina (Belgium, 127 ka), Hohlenstein-Stadel (Germany, 124 ka carrying an ancient ~270 ka introgressed African mtDNA lineage), Baume Moula-Guercy (~120 ka), and Stajnia (~116 ka north of the Carpathians) prove classic Neanderthals thrived across temperate interglacial Europe and simultaneously reached Denisova Cave (~120 ka Denisova 5) in Altai Siberia.",
+              "text": "Altamura in Italy, Krapina in Croatia and Scladina in Belgium preserve bones or teeth from later Neanderthal populations. Denisova Cave in the Altai also preserves evidence of Neanderthals around this broad period. The dates and material differ from site to site.",
               "sources": [
                 "https://doi.org/10.1038/s42003-023-04644-1",
                 "https://doi.org/10.1371/journal.pone.0119802",
@@ -321,13 +322,14 @@
                 "https://doi.org/10.1016/j.cub.2026.03.069"
               ]
             }
-          ]
+          ],
+          "period": "About 430,000 to 115,000 years ago"
         },
         {
-          "heading": "Classic & Eastern Dispersals: Iberia & Doggerland to Crimea, Levant, Zagros & Altai (100–45 ka)",
+          "heading": "From the Atlantic to the Altai",
           "paragraphs": [
             {
-              "text": "During MIS 5–3 glacial cycles, Neanderthals adapted across extraordinarily diverse habitats: coastal marine foraging along Portugal (Figueira Brava, Oliveira), Gibraltar, Italy (Guattari, Cavallo, Archi), and submerged Doggerland plains ('Krijn' dredged from the North Sea floor); alpine Jura caves (Cotencher); tundra hunting at 52°N Salzgitter; intentional pit burials across SW France (La Chapelle-aux-Saints, La Ferrassie, Le Moustier, Regourdou), Syria (Dederiyeh infants), Iraq (Shanidar 1–10 & Shanidar Z), Mount Carmel/Galilee (Kebara hyoid, Amud 1), open-air 'Ein Qashish, and southernmost Shukbah in Palestine.",
+              "text": "Coastal sites in Portugal and the southern Levant’s caves and open-air sites preserve different parts of Neanderthal life. The North Sea find nicknamed Krijn came from land that is now submerged. Shanidar, Kebara and Dederiyeh preserve remains important for studying anatomy and burial.",
               "sources": [
                 "https://doi.org/10.1016/j.jhevol.2009.09.001",
                 "https://doi.org/10.1073/pnas.1316780110",
@@ -338,7 +340,7 @@
               ]
             },
             {
-              "text": "Across Eastern Europe and Asia, two profound discoveries link geographically vast regions: (1) Pigott et al. (2025 PNAS) extracted an unexpected ~46 ka Neanderthal femur mitogenome from Starosele in Crimea closely matching Micoquian groups >3,000 km away at Chagyrskaya and Okladnikov in Siberia, confirming a rapid ~65–50 ka steppe migration alongside Teshik-Tash (Uzbekistan) and North Caucasus Mezmaiskaya; and (2) genetic evidence at Denisova 11 ('Denny', an F1 Neanderthal–Denisovan daughter) documents inter-lineage encounters at Eurasian crossroads.",
+              "text": "Mitochondrial DNA from Starosele in Crimea shows affinities to Neanderthals in the Altai thousands of kilometres away. It traces one line of ancestry. At Denisova Cave, a different genome identifies an individual with a Neanderthal mother and a Denisovan father.",
               "sources": [
                 "https://doi.org/10.1073/pnas.2518974122",
                 "https://doi.org/10.1073/pnas.1918047117",
@@ -346,7 +348,8 @@
                 "https://doi.org/10.1073/pnas.2534576123"
               ]
             }
-          ]
+          ],
+          "period": "About 100,000 to 45,000 years ago"
         },
         {
           "heading": "Late populations and their disappearance",
@@ -368,7 +371,8 @@
                 "https://doi.org/10.1073/pnas.1521269113"
               ]
             }
-          ]
+          ],
+          "period": "Around 40,000 years ago"
         },
         {
           "heading": "Catalogue of fossils and ancient DNA",
@@ -1820,7 +1824,8 @@
                 "https://doi.org/10.1016/j.tube.2023.102420"
               ]
             }
-          ]
+          ],
+          "period": "Evidence at a glance"
         }
       ],
       "sources": [

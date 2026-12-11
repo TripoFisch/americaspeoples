@@ -10,10 +10,11 @@
       ],
       "category": "languages",
       "title": "Everyday writing: receipts, complaints and ordinary lives",
-      "description": "Explore 87 paired originals and translations: food, animals, wages, deliveries, debts, quarrels and invitations across the ancient world and colonial Americas.",
-      "intro": "A missing tunic, a donkey sale, a demand for beer, a silk payroll. Receipts, letters and accounts record what people bought, argued about and asked for. Read each surviving text alongside its English translation.",
+      "description": "Read ancient jokes, unusual letters, receipts and accounts in English alongside their originals, from cuneiform tablets to colonial Indigenous American manuscripts.",
+      "intro": "A Sumerian dog walks into a tavern. Nanni complains about bad copper. An Egyptian taxpayer keeps the receipt for a pigeon house. Browse the collection for jokes, receipts, invitations and other writing that people once used in daily life.",
       "scope": "The collection pairs ancient writing with separately dated colonial Indigenous American texts. Search the everyday examples below. Royal and ceremonial texts are labeled.",
       "map": {
+        "heading": "Places where the letters, receipts and accounts were written or found",
         "bounds": [
           -120,
           -25,
@@ -313,9 +314,10 @@
       "sections": [
         {
           "heading": "How to read the originals",
+          "period": "Originals and translations",
           "paragraphs": [
             {
-              "text": "Some originals are photographs of the surviving object. Others are published original-language transcriptions in modern type. A normalized sign view is an editorial reading, not a facsimile of the ancient hand. Notes identify those differences, damaged passages and editorial uncertainty. English excerpts are labeled as excerpts, with translator and edition beside them.",
+              "text": "An original may be a photograph of an object, a transcription in modern type or a sign view prepared by an editor. The notes explain which one you are seeing and flag gaps or uncertain readings. English extracts identify the translator and edition.",
               "sources": [
                 "https://www.metmuseum.org/art/collection/search/761272",
                 "https://www.metmuseum.org/hubs/open-access"
@@ -324,10 +326,11 @@
           ]
         },
         {
-          "heading": "Different archives, different lives",
+          "heading": "Different records preserve different lives",
+          "period": "People and archives",
           "paragraphs": [
             {
-              "text": "The collection preserves its dated local contexts. A colonial Nahuatl or Quechua document cannot serve as a direct window into an unchanged pre-contact society. A vessel label, an account, a letter and a legal narrative also record different kinds of action. Read the object description before treating a colorful line as evidence of a general custom.",
+              "text": "A label, a receipt, a letter and a legal account were written for different purposes. Read the object description for its date and setting. Colonial Nahuatl and Quechua documents reflect communities living through colonial rule.",
               "sources": [
                 "https://www.metmuseum.org/art/collection/search/761272"
               ]

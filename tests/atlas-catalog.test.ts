@@ -26,6 +26,25 @@ test('future routes resolve only their exact registered destination', async () =
   }
 });
 
+test('route classification separates navigation, map surfaces and deep links', async () => {
+  const { describeAtlasRoute } = await import('../src/atlas-route');
+  const explore = describeAtlasRoute('#explore?site=river%20camp&from=-500', 'americas');
+  assert.equal(explore.activeNav, '#explore');
+  assert.equal(explore.mapRoute, true);
+  assert.equal(explore.hashParams?.get('site'), 'river camp');
+  assert.equal(explore.hashParams?.get('from'), '-500');
+  for (const [hash, tab] of [
+    ['', '#world'], ['#atlas/asia', '#atlas/asia-pacific'], ['#atlas/africa/early', '#atlas/africa'],
+    ['#origins/europe', '#atlas/europe'], ['#story/pacific-arrivals', '#atlas/pacific'],
+    ['#topic/boats', '#dives'], ['#study/roman-empire', '#dives'],
+    ['#physical/hazard', '#physical'], ['#review/find', '#library'],
+  ]) {
+    assert.equal(describeAtlasRoute(hash, 'pacific').activeNav, tab, hash);
+  }
+  assert.equal(describeAtlasRoute('#topic/boats', 'americas').diveRoute, true);
+  assert.equal(describeAtlasRoute('#topic/boats', 'americas').mapRoute, false);
+});
+
 test('every future manifest is empty and cannot accidentally enable research content', async () => {
   const { loadAtlasManifest, validatePlannedAtlasManifest } = await catalog();
   for (const id of ['africa', 'asia-pacific'] as const) {

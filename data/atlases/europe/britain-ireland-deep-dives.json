@@ -619,7 +619,7 @@
       "category": "places",
       "title": "Wales from the first people to 1900",
       "description": "Cave archaeology, maritime exchange, Welsh polities, language, coal and slate.",
-      "intro": "Cave burials, copper workings and forts form part of the record of Wales, alongside books, contested marches and industrial landscapes. Some connections ran along the Welsh coast, some crossed to Ireland, and others followed river valleys into the borderlands. The map connects selected places across those different settings.",
+      "intro": "Start in the caves, then trace mines, forts and borderlands. The last stops compare the mills, canals and quarries of industrial Wales with the places where workers and rural communities organised.",
       "scope": "Places in modern Wales and the Welsh borderlands, from the Middle Pleistocene to the onset of the Penrhyn dispute in 1900. Early regional labels follow the relevant archaeological or documentary evidence.",
       "map": {
         "bounds": [
@@ -916,27 +916,29 @@
               "https://museum.wales/news/1386/Quarrymen-swap-Industrial-workshops-for-Castle-splendour-as-part-of-major-redevelopment-programme-at-the-National-Slate-Museum/"
             ]
           }
-        ]
+        ],
+        "heading": "Caves, borderlands and working landscapes"
       },
       "sections": [
         {
-          "heading": "Caves and journeys",
+          "heading": "Ice Age evidence from Pontnewydd and Paviland",
           "paragraphs": [
             {
-              "text": "The teeth and stone artefacts from Pontnewydd predate the deeply coloured burial at Paviland by a vast interval. Gower’s cliffs and the Great Orme’s caves now frame modern coasts. At different points in the Ice Age, people approached these places through very different environments. Dates from the caves describe separate episodes and surviving people.",
+              "text": "Teeth and stone tools from Pontnewydd are far older than the ochre-stained burial at Paviland. The caves are close to modern coasts, but Ice Age approaches changed with climate and sea level. Each deposit dates a separate episode.",
               "sources": [
                 "https://museum.wales/curatorial/archaeology/early-prehistory/",
                 "https://rcahmw.gov.uk/paviland-cave-gower/",
                 "https://www.nhm.ac.uk/discover/news/2022/october/oldest-human-dna-uk-reveals-two-distinct-populations-ice-age-Britain.html"
               ]
             }
-          ]
+          ],
+          "period": "Ice Age"
         },
         {
-          "heading": "Farming communities and the work of metals",
+          "heading": "Bryn Celli Ddu, the Great Orme and Iron Age finds",
           "paragraphs": [
             {
-              "text": "The mound at Bryn Celli Ddu reused the site of an older enclosure. The Great Orme mine shows miners following and working ore veins in a different part of the landscape. At Castell Henllys the postholes of houses anchor reconstructions of community life. Some of the most elaborate regional Iron Age objects, including parts of vehicles and weapons, survived near a former Anglesey lake.",
+              "text": "The builders of Bryn Celli Ddu reused an earlier enclosure. Great Orme miners followed veins of ore underground. At Castell Henllys, postholes show where roundhouses stood. Metal objects from a former Anglesey lake include parts of vehicles and weapons.",
               "sources": [
                 "https://cadw.gov.wales/more-about-bryn-celli-ddu",
                 "https://webapps.bgs.ac.uk/Memoirs/docs/B01553.html",
@@ -944,13 +946,14 @@
                 "https://museum.wales/media/50248/Iron-Age-Wales---Gods-and-War-compressed.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Neolithic to Iron Age"
         },
         {
-          "heading": "Forts, borderlands and Welsh polities",
+          "heading": "Roman forts, Offa’s Dyke and Eliseg’s Pillar",
           "paragraphs": [
             {
-              "text": "Caerleon and Segontium preserve different scales of Rome’s military presence. Later, an earthwork associated with Mercian king Offa crossed parts of the borderlands. Near Llantysilio the rulers of Powys used a carved Latin inscription on Eliseg’s Pillar to recall dynastic ties. The earthwork and the inscription tell different stories about power across a shifting frontier.",
+              "text": "Caerleon and Segontium show different kinds of Roman military presence. Offa’s Dyke follows parts of a later frontier. The Latin inscription on Eliseg’s Pillar recalls the ruling family of Powys. These remains record different uses of power in the borderlands.",
               "sources": [
                 "https://cadw.gov.wales/learn/sites-through-centuries/roman-wales",
                 "https://cadw.gov.wales/visit/places-to-visit/segontium-roman-fort",
@@ -958,13 +961,14 @@
                 "https://cadw.gov.wales/visit/places-to-visit/elisegs-pillar"
               ]
             }
-          ]
+          ],
+          "period": "Roman and early medieval"
         },
         {
-          "heading": "Conquest, diplomacy and Welsh in print",
+          "heading": "Caernarfon, Glyndŵr and Welsh in print",
           "paragraphs": [
             {
-              "text": "Medieval church networks centred on places such as St Davids. Edward I’s castle and walled town at Caernarfon changed access to land and commerce after conquest. Glyndŵr later used diplomatic correspondence to pursue a different status for Wales and its church. Tudor legislation reorganised secular administration, while William Morgan’s 1588 Bible supported widespread use of written Welsh in worship.",
+              "text": "St Davids was part of a medieval church network. After conquest, Edward I built a castle and town walls at Caernarfon. Glyndŵr pursued different arrangements for Wales and its church through diplomacy. Later Tudor laws changed administration, and William Morgan’s 1588 Bible widened the use of written Welsh in worship.",
               "sources": [
                 "https://stdavidscathedral.org.uk/history-cathedral",
                 "https://cadw.gov.wales/more-about-castell-caernarfon",
@@ -973,13 +977,14 @@
                 "https://www.library.wales/discover-learn/digital-exhibitions/printed-material/1588-welsh-bible"
               ]
             }
-          ]
+          ],
+          "period": "Medieval to Tudor"
         },
         {
-          "heading": "Iron, slate and protest",
+          "heading": "Iron, slate and workers’ disputes",
           "paragraphs": [
             {
-              "text": "Furnaces, coalfields, canals and tramroads connected south Wales to markets far from the valleys. The Merthyr and Newport risings and rural toll protests arose from different pressures and forms of organisation. In the northwest, quarry workers’ dispute at Penrhyn began in 1900. Working sites, settlements and transport routes explain how industrial output depended on everyday lives.",
+              "text": "Furnaces, canals and tramroads linked the south Wales valleys to distant markets. The Merthyr and Newport risings and rural toll protests arose from different local pressures. In the northwest, the Penrhyn quarry dispute began in 1900.",
               "sources": [
                 "https://museum.wales/childrenoftherevolution/community/resources/blaenafon-1842/",
                 "https://museum.wales/media/60169/Birth-of-the-Railway-Locomotive--Trevithick-and-the-Penydarren-Locomotive-min_11zon.pdf",
@@ -990,7 +995,8 @@
                 "https://museum.wales/news/1386/Quarrymen-swap-Industrial-workshops-for-Castle-splendour-as-part-of-major-redevelopment-programme-at-the-National-Slate-Museum/"
               ]
             }
-          ]
+          ],
+          "period": "Industry and protest to 1900"
         }
       ],
       "sources": [
@@ -1118,7 +1124,7 @@
       "category": "places",
       "title": "Scotland and its islands through 1900",
       "description": "Mainland and island histories from hunter-gatherers to medieval polities, mills, crofting and rail.",
-      "intro": "From struck flint in South Lanarkshire to the steel spans of the Forth Bridge, surviving places record very different ways of moving, living and governing. Scotland’s mainland and islands connect to each other and to Ireland, Scandinavia and wider Atlantic routes. Those connections have their own timelines.",
+      "intro": "Start with early camps and island houses, then trace Roman roads, ports and political centres. The last stops follow land struggles, mills and the railway bridge across the Forth.",
       "scope": "Mainland Scotland, the Hebrides, Orkney and Shetland through 1900. Separate landscape guides cover selected island and mainland monuments in greater depth.",
       "map": {
         "bounds": [
@@ -1467,27 +1473,29 @@
               "https://www.visionofbritain.org.uk/census/table/S1891AGE_M%5B1%5D?show=DB&u_id=10359752"
             ]
           }
-        ]
+        ],
+        "heading": "Sites and connections across Scotland and its islands"
       },
       "sections": [
         {
-          "heading": "After the ice",
+          "heading": "Flint, hearths and a rising sea",
           "paragraphs": [
             {
-              "text": "South Lanarkshire’s late-glacial flint scatter resembles tools found elsewhere in northern Europe, giving archaeologists a basis for assessing its age. Mesolithic hearths and hazelnut shells at Cramond can be placed more closely in time. Offshore and coastal sediments preserve changes in sea level and the Storegga tsunami, helping explain why some early coastal settings are difficult to find or recognise today.",
+              "text": "Flint from South Lanarkshire resembles late-glacial tools elsewhere in northern Europe. Hearths and hazelnut shells at Cramond give more precise dates. Coastal sediments preserve evidence of changing sea levels and the Storegga tsunami and help explain why some early shore sites are hard to find.",
               "sources": [
                 "https://scarf.scot/regional/sesarf/sesarf-case-studies/howburn-farm-and-the-scottish-hamburgian/",
                 "https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-2301-1/dissemination/pdf/2004_SAVILLE_Mesolithic_Scotland.pdf",
                 "https://scarf.scot/national/palaeolithic-mesolithic-panel-report/3-environment/3-4-relative-sea-level-changes-during-the-last-15000-years/3-4-2-storegga-tsunami/"
               ]
             }
-          ]
+          ],
+          "period": "After the ice"
         },
         {
-          "heading": "Island houses and monument landscapes",
+          "heading": "Orkney houses, Calanais stones and Mousa’s tower",
           "paragraphs": [
             {
-              "text": "Stone houses in Orkney preserve hearths, rooms and furniture. Uprights at Calanais in Lewis and the surviving tower at Mousa in Shetland belong to other landscapes and activities separated by long periods of time. The linked island guides show how these buildings fit among smaller remains, farms and routes by sea.",
+              "text": "In Orkney, stone houses preserve rooms and furniture. The standing stones at Calanais and the much later tower on Mousa show other uses of stone. The island guides put each in its own setting of farms, smaller sites and journeys by sea.",
               "sources": [
                 "https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-352-1%2Fdissemination%2Fpdf%2Fvol_113%2F113_040_121.pdf",
                 "https://www.historicenvironment.scot/visit/all/skara-brae/history-and-stories/",
@@ -1495,13 +1503,14 @@
                 "https://www.historicenvironment.scot/visit/all/mousa-broch/"
               ]
             }
-          ]
+          ],
+          "period": "Early island settlements and monuments"
         },
         {
-          "heading": "Military corridors and maritime communities",
+          "heading": "Roman corridors and early medieval networks",
           "paragraphs": [
             {
-              "text": "Roman military movement left roads and fortifications, including the Antonine line and the corridor near Trimontium. Later, Dunadd organised craft, exchange and royal authority in Argyll, while religious communities at Iona and Portmahomack developed different ties around the Irish Sea and North Sea. These networks can be traced through excavation, objects and historical records.",
+              "text": "Roman roads and forts survive near Trimontium and along the Antonine line. Later, craft and exchange at Dunadd supported a centre of power in Argyll. Iona and Portmahomack preserve evidence of religious communities with ties around different seas.",
               "sources": [
                 "https://www.trimontium.co.uk/learning/trimontium-fort/",
                 "https://www.historicenvironment.scot/visit/all/dere-street-roman-road/history-and-stories/",
@@ -1511,13 +1520,14 @@
                 "https://pure.york.ac.uk/portal/en/publications/an-iona-of-the-east-the-early-medieval-monastery-at-portmahomack-/"
               ]
             }
-          ]
+          ],
+          "period": "Roman and early medieval"
         },
         {
-          "heading": "Norse settlements, Scottish kingdoms and unions",
+          "heading": "Norse settlements, kingdoms and unions",
           "paragraphs": [
             {
-              "text": "Norse households at Jarlshof and the cathedral at Kirkwall are evidence for northern island histories. The pledges and annexation of Orkney and Shetland between 1468 and 1472 changed their relationship to the Scottish Crown. Mainland struggles over sovereignty produced events and documents such as Bannockburn and the Arbroath letter. Parliamentary union with England followed in 1707, a century after the union of crowns.",
+              "text": "Jarlshof preserves Norse households, and Kirkwall preserves a Norse-era cathedral. Orkney and Shetland were pledged and annexed between 1468 and 1472. Bannockburn and the Arbroath letter record mainland struggles over sovereignty. The crowns united in 1603, and the parliaments in 1707.",
               "sources": [
                 "https://www.historicenvironment.scot/visit/all/brough-of-birsay/",
                 "https://www.historicenvironment.scot/visit/all/jarlshof-prehistoric-and-norse-settlement/history-and-stories/",
@@ -1528,13 +1538,14 @@
                 "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/overview/united-into-one-kingdom/"
               ]
             }
-          ]
+          ],
+          "period": "Norse settlement to 1707"
         },
         {
-          "heading": "Land, work and movement",
+          "heading": "Displacement, labour and the Forth crossing",
           "paragraphs": [
             {
-              "text": "Culloden and its aftermath changed some patterns of authority in the Highlands. Later estate decisions brought displacement in places such as Sutherland. Crofters drew on local organisation to press for protections. In the industrial regions the mills at New Lanark, the growing population of Glasgow and the Forth railway crossing illustrate different effects of demands for labour and transport.",
+              "text": "Culloden’s aftermath changed authority in the Highlands. Later estate decisions displaced people, including in Sutherland. Crofters organised for protections. New Lanark’s mills, Glasgow’s growing population and the Forth railway bridge trace different consequences of industrial work and transport.",
               "sources": [
                 "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CBTL6",
                 "https://www.historicenvironment.scot/protect-and-care/protected-historic-places/world-heritage-sites/new-lanark/",
@@ -1544,7 +1555,8 @@
                 "https://www.visionofbritain.org.uk/census/table/S1891AGE_M%5B1%5D?show=DB&u_id=10359752"
               ]
             }
-          ]
+          ],
+          "period": "From 1746 to industrial Scotland"
         }
       ],
       "sources": [
@@ -1695,8 +1707,8 @@
       ],
       "category": "places",
       "title": "Ireland from early settlement to 1900",
-      "description": "An island-wide guide to prehistoric settlement, medieval Ireland, plantation, famine and land reform.",
-      "intro": "The history on this map belongs to the whole island of Ireland. A marked bear bone, passage graves, harbour excavations, letters from exiles and census tables offer distinct views of life on the island. Sites in the north connect to the separate Ulster guide, which follows movements across present-day jurisdictions and the North Channel.",
+      "description": "Read early settlement evidence, passage tombs, medieval ports and the records of famine, migration and urban growth.",
+      "intro": "Use the map to move from the earliest traces of people to the census and passenger records of the nineteenth century. A marked bone, an excavated house and a written record can each answer a different kind of historical question.",
       "scope": "Selected evidence from across Ireland through 1900, including north–south and overseas connections. Modern jurisdictions locate sources and sites.",
       "map": {
         "bounds": [
@@ -2085,14 +2097,15 @@
               "https://www.cso.ie/en/media/csoie/census/census1926results/volume3/C_1_1926_V3.pdf"
             ]
           }
-        ]
+        ],
+        "heading": "Evidence across the island of Ireland"
       },
       "sections": [
         {
-          "heading": "What can a cave bone show?",
+          "heading": "A cut-marked bone, houses and a cremation",
           "paragraphs": [
             {
-              "text": "A reindeer bone from Castlepook has a reported cut mark and an age of about 33,000 years. This possible evidence predates the better-established cut marks on a bear bone from County Clare. The surviving finds are sparse and record individual actions. Later, work at Mount Sandel and Hermitage reveals early postglacial evidence of housing, food processing and burial.",
+              "text": "A reindeer bone from Castlepook, about 33,000 years old, bears a reported cut mark. It is possible evidence of much earlier activity than the better-established marked bear bone from County Clare. Mount Sandel and Hermitage provide later postglacial evidence from huts and burial.",
               "sources": [
                 "https://www.corkcoco.ie/sites/default/files/2023-06/heritage-artefacts-of-county-cork-2021.pdf",
                 "https://mariondowd.com/wp-content/uploads/2025/04/2016-qsr-palaeolithic-ireland.pdf",
@@ -2103,10 +2116,10 @@
           ]
         },
         {
-          "heading": "Fields, tombs and copper",
+          "heading": "Field walls, passage tombs and copper mines",
           "paragraphs": [
             {
-              "text": "The wall lines below peat at Céide Fields, passage tombs in Meath and the Giant’s Ring near Belfast preserve different uses of land. How much of the field network at Céide belongs to the earliest farming phase remains under discussion. Copper workings at Ross Island and settlement evidence on Inis Mór widen the record to places of resource extraction and habitation.",
+              "text": "Céide Fields preserves wall lines under peat. Researchers debate how much of the network belongs to the earliest farming phase. Passage tombs in Meath and the Giant’s Ring near Belfast show other uses of land. Ross Island preserves copper workings, while Inis Mór has evidence of settlement.",
               "sources": [
                 "https://egqsj.copernicus.org/articles/69/1/2020/egqsj-69-1-2020.html",
                 "https://heritageireland.ie/places-to-visit/bru-na-boinne-visitor-centre-newgrange-knowth-and-dowth/",
@@ -2118,10 +2131,10 @@
           ]
         },
         {
-          "heading": "Royal places, monasteries and ports",
+          "heading": "Royal sites, monasteries and sea routes",
           "paragraphs": [
             {
-              "text": "Tara acquired great significance in traditions of Irish kingship. Clonmacnoise grew at a strategic water and land crossing, and Nendrum’s tide mill shows the scale of a monastery’s engineering and food processing. The Gospel book associated with Kells and Iona followed a religious network, while excavations in Dublin and written accounts about Waterford document different routes by sea.",
+              "text": "Tara is a landmark in traditions of kingship. Clonmacnoise grew beside a river crossing, and Nendrum’s tide mill shows how a monastery used water power. The Book of Kells links religious communities, while excavation at Dublin and written sources for Waterford document maritime settlement.",
               "sources": [
                 "https://heritageireland.ie/places-to-visit/hill-of-tara/",
                 "https://heritageireland.ie/places-to-visit/clonmacnoise-monastic-site/",
@@ -2134,10 +2147,10 @@
           ]
         },
         {
-          "heading": "Lordships, plantation and parliamentary union",
+          "heading": "Castles, plantation and the 1801 union",
           "paragraphs": [
             {
-              "text": "The strongholds at Trim, Carrickfergus and Donegal grew from distinct forms of lordship. Ulster leaders went into exile in 1607, and Crown-backed plantations recast holdings in the early seventeenth century. Campaigns around the Boyne and uprisings such as those in 1798 followed other struggles over rule. Union with Great Britain took effect in 1801.",
+              "text": "Trim, Carrickfergus and Donegal preserve strongholds of different lordships. The flight of Ulster leaders in 1607 and Crown-backed plantations changed landholding. The Battle of the Boyne and the 1798 uprising mark later conflicts over rule. Union with Great Britain took effect in 1801.",
               "sources": [
                 "https://heritageireland.ie/assets/uploads/2016/03/heritiage-ireland-ezine-issue3.pdf",
                 "https://www.communities-ni.gov.uk/heritage-sites/carrickfergus-castle",
@@ -2152,10 +2165,10 @@
           ]
         },
         {
-          "heading": "Famine, emigration and urban change",
+          "heading": "Rail, famine, migration and the census",
           "paragraphs": [
             {
-              "text": "The Dublin–Kingstown railway began operating in 1834, a decade before potato blight deepened widespread hardship. Relief records document a part of the catastrophe, and passengers such as those on the Jeanie Johnston connect it to North American ports. Campaigns over land continued into the later century. In Dublin, repeated censuses describe the borough’s changing population within one published historical comparison area.",
+              "text": "The Dublin–Kingstown railway opened in 1834. Famine-era relief records document part of the catastrophe that followed potato blight. Passenger voyages on the Jeanie Johnston link Ireland to North American ports. Later land campaigns and Dublin’s censuses record changes in who held land and how the city grew.",
               "sources": [
                 "https://www.dib.ie/index.php/node/17953",
                 "https://nationalarchives.ie/help-with-research/research-guides/famine-records-distress-papers-and-the-relief-commission/",
@@ -2322,7 +2335,7 @@
       "category": "places",
       "title": "Ulster and the north of Ireland through 1900",
       "description": "Early settlement, Gaelic and Anglo-Norman sites, plantations, dissent and manufacturing in the north.",
-      "intro": "The Bann, the Foyle, Lough Erne and Strangford Lough carried people and materials through the north of Ireland. Ports along the North Channel reached out to Scotland, while medieval and early modern centres were part of histories that also include Donegal. Use the points to explore these connections and the growth of industrial Belfast.",
+      "intro": "Follow the Bann and Foyle from early settlement to later towns. Then compare the waterways of medieval communities with the mills, shipyards and neighbourhoods that grew around Belfast’s harbour.",
       "scope": "Northern Ireland and selected related places in historical Ulster before 1900. Historical Ulster spans the present-day border, and its boundaries and systems of rule changed over time.",
       "map": {
         "bounds": [
@@ -2528,27 +2541,29 @@
               "https://www.cso.ie/en/media/csoie/statistics/archive/census1891/442_Area%2C_houses%2C_and_population%2C_Vol._III%2C_Ireland%2C_1891_Antrim.pdf"
             ]
           }
-        ]
+        ],
+        "heading": "Waterways, strongholds and industrial Belfast"
       },
       "sections": [
         {
-          "heading": "Hunter-gatherers and farming landscapes",
+          "heading": "Mount Sandel, Ballynahatty and Beaghmore",
           "paragraphs": [
             {
-              "text": "Hut plans and pits at Mount Sandel reveal early postglacial work and settlement above the Bann. The broad bank at Ballynahatty preserves a Neolithic monument beside related but differently dated features. At Beaghmore, peat kept multiple stone settings and cairns visible to archaeologists, even where individual dates are hard to determine.",
+              "text": "Hut plans and pits at Mount Sandel mark early settlement above the Bann. At Ballynahatty, a broad bank and nearby features belong to different phases. Peat preserved stone settings and cairns at Beaghmore, where dates for some features remain uncertain.",
               "sources": [
                 "https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/abs/new-bayesian-chronology-for-mesolithic-occupation-at-mount-sandel-northern-ireland/51EC4111C92E2D5FD128928277103028",
                 "https://www.communities-ni.gov.uk/heritage-sites/giants-ring",
                 "https://www.communities-ni.gov.uk/heritage-sites/beaghmore-stone-circles"
               ]
             }
-          ]
+          ],
+          "period": "Early camps and later monuments"
         },
         {
-          "heading": "Timber structures, precious metal and mills",
+          "heading": "A timber circle, a gold boat and a tide mill",
           "paragraphs": [
             {
-              "text": "The circular timber structure at Navan Fort is one stage in a long-used landscape. The gold miniature boat deposited near the Roe offers an unusual record of ancient water travel and skill, through the decisions of a craftsperson. Early medieval communities placed working infrastructure beside navigable water, as the mill on Mahee Island and the monastic buildings on Devenish demonstrate.",
+              "text": "The circular timber structure at Navan Fort is one phase of a much-used site. A miniature gold boat from near the Roe preserves details of craft and water travel. The mill on Mahee Island and monastic buildings on Devenish show other uses of navigable water.",
               "sources": [
                 "https://onlinelibrary.wiley.com/doi/full/10.1111/ojoa.12198",
                 "https://cms.museum.ie/ga-IE/Collections-Research/Collection/The-Treasury/Artefact/The-Broighter-Collar/26dc0a99-6da3-40a3-8ae1-78b0c6513dc5",
@@ -2556,13 +2571,14 @@
                 "https://www.communities-ni.gov.uk/heritage-sites/devenish-ecclesiastical-site"
               ]
             }
-          ]
+          ],
+          "period": "Iron Age and early medieval"
         },
         {
-          "heading": "Gaelic and settler power",
+          "heading": "Strongholds and changes in landholding",
           "paragraphs": [
             {
-              "text": "The strongholds at Carrickfergus, Donegal and Dunluce belonged to overlapping histories of Anglo-Norman expansion, Gaelic lordship and cross-channel kinship. The Flight of the Earls and the construction of a fortified plantation town on the Foyle mark different parts of the shift to more direct Crown rule and large-scale changes in landholding.",
+              "text": "Carrickfergus, Donegal and Dunluce belonged to different networks of Anglo-Norman expansion, Gaelic lordship and kinship across the channel. The Flight of the Earls and the building of a fortified plantation town on the Foyle mark distinct stages in the shift toward more direct Crown rule.",
               "sources": [
                 "https://www.communities-ni.gov.uk/heritage-sites/carrickfergus-castle",
                 "https://heritageireland.ie/visit/places-to-visit/donegal-castle/",
@@ -2571,20 +2587,22 @@
                 "https://www.communities-ni.gov.uk/heritage-sites/derry-walls"
               ]
             }
-          ]
+          ],
+          "period": "Medieval to early modern"
         },
         {
-          "heading": "Textile work, shipbuilding and urban life",
+          "heading": "Linen, shipyards and the 1891 census",
           "paragraphs": [
             {
-              "text": "Belfast’s linen works and shipyards gathered workers and capital near the harbour. At Jennymount, expansions preserve evidence of a mill’s changing needs. The shipyards occupied a different part of the waterfront and developed on a different scale. The 1891 census counts 255,950 people within the city scope used in its table, a date-specific measure of an industrial city.",
+              "text": "The linen mill at Jennymount expanded as production changed. Shipyards occupied other parts of Belfast’s waterfront. The 1891 census counted 255,950 people within the city boundary used for that table.",
               "sources": [
                 "https://apps.communities-ni.gov.uk/Buildings/buildview.aspx?id=4149",
                 "https://visitbelfast.com/explore/city-areas/belfast-historic-waterfront-and-maritime-mile/quays-docks-and-slipways/",
                 "https://www.cso.ie/en/media/csoie/statistics/archive/census1891/442_Area%2C_houses%2C_and_population%2C_Vol._III%2C_Ireland%2C_1891_Antrim.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Industrial Belfast to 1900"
         }
       ],
       "sources": [
@@ -2675,7 +2693,7 @@
       "category": "subjects",
       "title": "Early people and changing landscapes of Britain and Ireland",
       "description": "Footprints, cave remains and hearths from intermittent Pleistocene activity to postglacial settlement.",
-      "intro": "One coastal find records footsteps in ancient mud. Another is a set of teeth. Others are marks on bones, hearth debris and worked stone. The map brings these discoveries together to show where and when archaeologists can place early activity in Britain and Ireland, across a record with long breaks.",
+      "intro": "Start with the footprints at Happisburgh. Follow the map from early coastal finds to Ice Age burials and the camps that appeared after the ice retreated. The sites record separate episodes over a long period.",
       "scope": "Selected early hominin and postglacial evidence across Britain and Ireland. Dates before written history come from geological dating, radiocarbon measurements and comparison of objects. Rounded ages retain their uncertainty on the timeline.",
       "map": {
         "bounds": [
@@ -2894,14 +2912,15 @@
               "https://pure.york.ac.uk/portal/en/publications/stone-dead-uncovering-early-mesolithic-mortuary-rites-hermitage-i/"
             ]
           }
-        ]
+        ],
+        "heading": "Footprints, cave finds and early camps"
       },
       "sections": [
         {
-          "heading": "Footprints, flakes and fossils",
+          "heading": "Footprints, tools and teeth",
           "paragraphs": [
             {
-              "text": "Footprints at Happisburgh carry a geological age range of about one million to 780,000 years ago. Pakefield and Boxgrove preserve evidence of other periods. At Boxgrove, bone and teeth give researchers a different way to ask about human ancestry than flint alone. The Welsh teeth at Pontnewydd document an early Neanderthal presence substantially later in the Middle Pleistocene.",
+              "text": "The Happisburgh footprints date to between about one million and 780,000 years ago. Tools at Pakefield and human remains and artefacts at Boxgrove come from other periods. Teeth at Pontnewydd in Wales give later Middle Pleistocene evidence of early Neanderthals.",
               "sources": [
                 "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0088329",
                 "https://www.nature.com/articles/nature04227",
@@ -2910,26 +2929,28 @@
                 "https://museum.wales/curatorial/archaeology/early-prehistory/"
               ]
             }
-          ]
+          ],
+          "period": "Early and Middle Pleistocene"
         },
         {
-          "heading": "Burials and the reach of sparse finds",
+          "heading": "Paviland and the Irish cave finds",
           "paragraphs": [
             {
-              "text": "At Paviland the age of the ochre burial comes from the human remains themselves. In Ireland, the Castlepook claim depends on interpretation of a mark on a reindeer bone from a historic collection. Bone from an Irish bear gives stronger late-glacial evidence of human activity through microscopic study and radiocarbon dating. Neither Irish cave by itself records the length of anyone’s stay.",
+              "text": "Human remains date the ochre burial at Paviland. The Castlepook claim hinges on a mark on a reindeer bone from an older collection. In another Irish cave, microscopic study and radiocarbon dating give stronger evidence of human activity from a marked bear bone. Neither find establishes how long people stayed.",
               "sources": [
                 "https://rcahmw.gov.uk/paviland-cave-gower/",
                 "https://www.corkcoco.ie/sites/default/files/2023-06/heritage-artefacts-of-county-cork-2021.pdf",
                 "https://mariondowd.com/wp-content/uploads/2025/04/2016-qsr-palaeolithic-ireland.pdf"
               ]
             }
-          ]
+          ],
+          "period": "Ice Age burials and late-glacial evidence"
         },
         {
-          "heading": "Different paths back as climate shifted",
+          "heading": "Returning as conditions changed",
           "paragraphs": [
             {
-              "text": "Human remains at Gough’s Cave and Kendrick’s Cave have yielded genetic evidence for people with different ancestry affinities, within a small and unevenly preserved sample. At Howburn, similarities in the shape and working of stone tools matter more to dating than a layer sealed by later deposits. Flowstone above a carving at Creswell confines the age of the image from the other direction, giving a minimum age for the engraving.",
+              "text": "Genetic evidence from Gough’s Cave and Kendrick’s Cave points to different ancestry affinities in a small sample. At Howburn, stone-tool comparisons help date finds whose layers are harder to pin down. At Creswell, dated flowstone above an engraving establishes a minimum age for the carving.",
               "sources": [
                 "https://www.nhm.ac.uk/discover/the-cannibals-of-goughs-cave.html",
                 "https://scarf.scot/regional/sesarf/sesarf-case-studies/howburn-farm-and-the-scottish-hamburgian/",
@@ -2937,13 +2958,14 @@
                 "https://historicengland.org.uk/research/results/reports/5467/Uranium-SeriesDatingofFlowstonesOverlyingtheEngravingsatCreswellCragsDerbyshire"
               ]
             }
-          ]
+          ],
+          "period": "Late-glacial Britain"
         },
         {
-          "heading": "Water, camps and burial after deglaciation",
+          "heading": "Wetland camps, burial and changing shores",
           "paragraphs": [
             {
-              "text": "Wet ground preserved timber around Star Carr, while charred hazelnut shells helped date activity at Cramond. Pits and postholes at Mount Sandel anchor an early chronological sequence in the north of Ireland. The cremation at Hermitage reveals evidence of funerary practice. Sediments from the Storegga tsunami record part of the changing coastal geography, with the effects on individual settlements difficult to establish.",
+              "text": "Wet ground preserved wood at Star Carr. Charred hazelnut shells help date activity at Cramond, and pits and postholes mark early settlement at Mount Sandel. A cremation at Hermitage offers a separate record of burial. Storegga tsunami deposits show how coasts changed, although the impact at individual settlements remains hard to establish.",
               "sources": [
                 "https://historicengland.org.uk/listing/the-list/list-entry/1401425/",
                 "https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-2301-1/dissemination/pdf/2004_SAVILLE_Mesolithic_Scotland.pdf",
@@ -2952,7 +2974,8 @@
                 "https://scarf.scot/national/palaeolithic-mesolithic-panel-report/3-environment/3-4-relative-sea-level-changes-during-the-last-15000-years/3-4-2-storegga-tsunami/"
               ]
             }
-          ]
+          ],
+          "period": "After the ice"
         }
       ],
       "sources": [
