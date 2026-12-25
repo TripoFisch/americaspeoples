@@ -14,14 +14,38 @@ export function recordInTimeline(record:Pick<MapRecord,"time"|"history">, maxYea
 export function formatYear(year: number): string {
   return `${(year <= 0 ? 1 - year : year).toLocaleString("en-US")} ${year <= 0 ? "BCE" : "CE"}`;
 }
+/** Human-friendly year label that avoids off-by-1 million-year BCE numbers (e.g. 1,420,001 BCE). */
+export function formatDisplayYear(year: number): string {
+  if (1950 - year >= 1_000_000)
+    return `~${((1950 - year) / 1_000_000).toLocaleString("en-US", { maximumFractionDigits: 2 })} Ma`;
+  if (year <= -20_000)
+    return `~${Math.round((1950 - year) / 100) / 10} ka BP`;
+  return formatYear(year);
+}
+export function splitDeepTimeInput(year: number): { value: string; era: "CE" | "BCE" | "ka" | "Ma" } {
+  const bp = 1950 - year;
+  if (bp >= 1_000_000) {
+    return { value: String(Math.round((bp / 1_000_000) * 100) / 100), era: "Ma" };
+  }
+  if (year <= -20_000) {
+    return { value: String(Math.round((bp / 1000) * 10) / 10), era: "ka" };
+  }
+  return { value: String(year <= 0 ? 1 - year : year), era: year <= 0 ? "BCE" : "CE" };
+}
 export function parseYear(value: string, era: string): number {
-  const n = Number(value.replaceAll(",", ""));
-  if (
-    !Number.isSafeInteger(n) ||
-    n < 1 ||
-    n > 1_000_000 ||
-    !["BCE", "CE"].includes(era)
-  )
+  const clean = value.replaceAll(",", "").trim();
+  const n = Number(clean);
+  if (!Number.isFinite(n) || n <= 0)
+    throw new Error("Enter a positive number and select CE, BCE, ka, or Ma.");
+  if (era === "Ma") {
+    if (n > 20) throw new Error("Enter a value up to 20 Ma.");
+    return Math.round(1950 - n * 1_000_000);
+  }
+  if (era === "ka") {
+    if (n > 20_000) throw new Error("Enter a value up to 20,000 ka.");
+    return Math.round(1950 - n * 1000);
+  }
+  if (!Number.isSafeInteger(n) || n < 1 || n > 10_000_000 || !["BCE", "CE"].includes(era))
     throw new Error("Enter a positive whole year and select BCE or CE.");
   return era === "BCE" ? 1 - n : n;
 }

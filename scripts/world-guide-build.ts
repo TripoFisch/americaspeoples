@@ -172,7 +172,8 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
   g.id==='world-longgupo'?'<a class="world-study-play" href="#reading-2">Compare the teeth, tools and dating →</a>':
   g.id==='world-ain-boucherit'?'<a class="world-study-play" href="#reading-0">Compare the two dated layers →</a>':play;
  const relatedHTML=related.length?`<section><h2>Continue exploring</h2><ul>${related.map(r=>`<li><a href="${r.id}.html">${esc(r.title)}</a> — ${esc(r.description)}</li>`).join('')}</ul></section>`:'';
- return `<p class="guide-crumb"><a href="../#dives">Deep Dives</a> / <span>${esc(g.atlasIds.map(a=>atlasNames[a]).join(' · '))}</span></p><h1>${esc(g.title)}</h1><p class="lead">${esc(g.intro)}</p>
+ const crumbLabel=g.atlasIds.length>=3?'Global':g.atlasIds.map(a=>atlasNames[a]).join(' · ');
+ return `<p class="guide-crumb"><a href="../#dives">Deep Dives</a> / <span>${esc(crumbLabel)}</span></p><h1>${esc(g.title)}</h1><p class="lead">${esc(g.intro)}</p>
 ${chronology}
  <div class="world-guide-opening">${chapterMenu(chapters,g.scope,openingAction)}<div class="world-guide-visual">${featureHTML||map}</div></div>
 ${voyageDirectory?voyagesHTML:''}${earlySiteIndex}${primaryWriting}${familyTreeHTML}${featureHTML?map:''}${galleryAfterReading?"":mediaHTML+galleryHTML}
@@ -185,7 +186,7 @@ export const worldGuideCSS=`.world-study-play{display:inline-block;padding:12px 
 const worldGuideOpeningCSS=`
 .world-guide-opening{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(230px,1fr);grid-template-areas:'visual chapters';gap:clamp(1rem,3vw,2.5rem);align-items:start;margin:1.8rem 0 2.4rem}
 .world-guide-visual{grid-area:visual;min-width:0}
-.guide-period-links ol{list-style:none;margin:1.15rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:.55rem}
+.guide-period-links ol{list-style:none;margin:1.15rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.55rem}
 .guide-period-links a{display:grid;gap:.25rem;align-content:start;height:100%;padding:.6rem .75rem;border:1px solid #aebeb5;border-top:4px solid #3b783d;border-radius:7px;background:#f2f6f3;color:#173c49;text-decoration:none}
 .guide-period-links a:hover,.guide-period-links a:focus-visible{background:#dcebdd;text-decoration:underline}
 .guide-period-links span{color:#48595b;font-size:.83rem}

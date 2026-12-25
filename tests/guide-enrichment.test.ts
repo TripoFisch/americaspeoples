@@ -49,7 +49,7 @@ test('guide rendering includes attribution, preserves reading fallback, and esca
   assert.match(narrative, /<figure/);
   assert.match(narrative, /Joekoz451/);
   assert.match(narrative, /Public domain/);
-  assert.match(narrative, /not subject to the atlas/);
+  assert.match(narrative, /Source ↗/);
   assert.doesNotMatch(narrative, /<img[^>]*src="https:/);
   const reading = module.guideReadingHTML('new-island-guide', [{url:'https://example.org/research',title:'An <island> source'}], enrichment);
   assert.match(reading, /Further reading/);

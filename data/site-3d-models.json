@@ -65,7 +65,7 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "hovenweep-castle-habs-north",
+        "mediaId": "hovenweep-square-tower-3d-preview",
         "alt": "Black-and-white HABS photograph of the north masonry walls and D-shaped tower of Hovenweep Castle perched on sandstone bedrock.",
         "summary": "Static HABS photograph shown initially so no 3D mesh bytes download until requested. Select Load interactive 3D model to explore Little Ruin Canyon and switch live between As It Is (2020), Reconstructed (~1277 CE), and Bare-earth LiDAR from the same camera angle.",
         "spatialNotes": "Observed standing masonry and boulders are rendered in weathered sandstone; switching to Reconstructed (~1277 CE) overlays interpreted upper stories, viga/latilla timber roofs, and kiva roofs in lighter earthen plaster so observed and reconstructed geometry remain visually distinct."
@@ -246,7 +246,7 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "hovenweep-castle-habs-north",
+        "mediaId": "hovenweep-square-tower-3d-preview",
         "alt": "Black-and-white HABS photograph of the north masonry walls and D-shaped tower of Hovenweep Castle perched on sandstone bedrock.",
         "summary": "Survey-derived ~1277 CE architectural reconstruction aligned to the observed Square Tower Group survey.",
         "spatialNotes": "Reconstructed upper walls, roofs, and doorways are visually distinguished in lighter earthen plaster from the darker observed masonry base."
@@ -574,7 +574,7 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "hovenweep-castle-habs-tower",
+        "mediaId": "hovenweep-castle-3d-preview",
         "alt": "Black-and-white HABS photograph looking up at the coursed sandstone masonry of Hovenweep Castle's central tower.",
         "summary": "Static HABS photograph shown initially until the 7.36 MB textured photogrammetry model is requested.",
         "spatialNotes": "Inspect individual coursed sandstone walls, D-shaped tower masonry, and exterior openings at 1:1 metric scale; drag to orbit and scroll to zoom close."
@@ -645,7 +645,7 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "mesa-verde-cliff-palace",
+        "mediaId": "mesa-verde-canyons-3d-preview",
         "alt": "Cliff Palace cliff dwelling in its sandstone alcove at Mesa Verde National Park.",
         "summary": "Static photograph shown initially so no 3D mesh bytes download until requested. Select Load interactive 3D model to explore Cliff, Fewkes & Soda Canyons and toggle live between As It Is (2018) and Reconstructed (~1260 CE) from the exact same camera angle.",
         "spatialNotes": "Use Fly to in the 3D toolbar to snap directly into Cliff Palace, Balcony House, Sun Temple, Oak Tree House, Fire Temple, New Fire House, or Sun Point Pueblo."
@@ -875,7 +875,7 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "mesa-verde-cliff-palace",
+        "mediaId": "mesa-verde-canyons-3d-preview",
         "alt": "Cliff Palace cliff dwelling in its sandstone alcove at Mesa Verde National Park.",
         "summary": "Survey-derived ~1260 CE reconstruction aligned to the observed Chapin Canyons LiDAR survey.",
         "spatialNotes": "Reconstructed upper stories, timber balcony deck, Sun Temple sky-court, and roofed kiva plazas appear in lighter buff earthen plaster above the darker observed lower walls."
@@ -996,7 +996,7 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "mesa-verde-cliff-palace",
+        "mediaId": "mesa-verde-balcony-house-3d-preview",
         "alt": "Mesa Verde cliff dwelling sandstone alcove reference photograph.",
         "summary": "Static reference photograph shown initially until the 1.85 MB textured Balcony House photogrammetry model is requested.",
         "spatialNotes": "Drag to orbit and zoom close into the timber balcony beams, T-shaped doorway, masonry kivas, and defensive alcove bench."
@@ -1068,7 +1068,7 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "tulum-coastal-ruins",
+        "mediaId": "tulum-precinct-3d-preview",
         "alt": "Present-day reference photograph of the ruins at Tulum.",
         "summary": "The present-day coastal view shows the location covered by both model layers. Select Load interactive 3D model to explore Tulum (Zama)'s coastal cliffs and toggle live between As It Is (2026) and Reconstructed (~1450 CE).",
         "spatialNotes": "Switch to Reconstructed (~1450 CE) to restore Postclassic cream-white lime stucco, cinnabar-red and Maya-blue cornice friezes, thatched colonnaded roofs, El Castillo's seaward navigation beacon, and coastal trading canoes."
@@ -1299,7 +1299,7 @@
         "projectLicenseApplies": false
       },
       "fallback": {
-        "mediaId": "tulum-coastal-ruins",
+        "mediaId": "tulum-precinct-3d-preview",
         "alt": "Present-day reference photograph of the ruins at Tulum.",
         "summary": "Survey-derived ~1450 CE coastal precinct reconstruction aligned to Tulum's surveyed limestone ruins.",
         "spatialNotes": "Restores Postclassic East Coast Maya lime stucco, red & Maya-blue friezes, thatched roofs, beacon fires, and cove canoes."

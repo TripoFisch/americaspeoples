@@ -76,7 +76,7 @@
 .world-hub {
   max-width: 1400px;
   margin: auto;
-  padding: 24px 30px 20px;
+  padding: 14px 28px 20px;
 }
 .world-hub.world-hub-embedded {
   max-width: none;
@@ -88,44 +88,71 @@
 .world-intro {
   display: grid;
   grid-template-columns: 1.15fr 1fr;
-  gap: 36px;
-  align-items: start;
+  gap: 24px;
+  align-items: center;
+}
+.world-intro.world-intro-compact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px 28px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--slate-300);
+}
+.world-intro-main {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+.world-intro-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+.world-intro-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
 }
 .world-kicker {
   font-size: 11px !important;
   font-weight: 750;
   letter-spacing: 0.15em;
   color: #317982;
-  margin: 0 0 12px;
+  margin: 0 0 4px;
   text-transform: uppercase;
 }
 .world-intro h1 {
-  font-size: clamp(38px, 4.4vw, 60px);
-  line-height: 1.02;
-  letter-spacing: -0.055em;
-  margin: 8px 0 12px;
+  font-size: clamp(30px, 3.3vw, 44px);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  margin: 2px 0 6px;
   font-weight: 750;
 }
 .world-intro h1 span {
   color: #199887;
 }
 .world-lede {
-  font-size: 17px;
-  max-width: 34em;
-  line-height: 1.55;
+  font-size: 15px;
+  max-width: 44em;
+  line-height: 1.45;
   color: #4b6369;
+  margin: 0;
 }
 .world-stats {
   display: flex;
-  gap: 34px;
-  margin: 18px 0 10px;
+  gap: 24px;
+  margin: 0;
 }
 .world-stats strong {
-  font-size: 28px;
+  font-size: 22px;
   font-weight: 700;
   color: #123943;
   display: block;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
 }
 .world-stats span {
   font-size: 12px;
@@ -165,7 +192,7 @@
   line-height: 1.6;
 }
 .world-atlas {
-  margin-top: 24px;
+  margin-top: 12px;
 }
 .world-section-head {
   display: flex;
@@ -1267,19 +1294,27 @@
 }
 @media (max-width: 700px) {
   .world-top {
-    padding: 10px 12px;
-    gap: 8px;
+    padding: 8px 12px;
+    gap: 6px 8px;
   }
   .world-top .header-about {
-    display: none;
+    display: inline-flex;
+    align-items: center;
+    margin-left: auto;
+    font-size: 11.5px;
   }
   .world-top nav {
+    order: 3;
     gap: 4px 6px;
     width: 100%;
   }
   .world-top nav a {
     font-size: 11.5px;
     padding: 5px 7px;
+  }
+  .world-intro-right {
+    align-items: flex-start;
+    width: 100%;
   }
   .family-map-navigation .family-filter {
     grid-template-columns: 1fr;
@@ -1292,6 +1327,57 @@
 }
 .family-map-stage {
   position: relative;
+}
+.family-map-stage .map-site-popup {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  bottom: 14px;
+  width: min(360px, calc(100% - 28px));
+  z-index: 12;
+  display: flex;
+  flex-direction: column;
+  background: var(--mist, #F2F6F8);
+  color: var(--night, #10171A);
+  border: 1px solid var(--slate-400, #8E99A0);
+  border-radius: 10px;
+  box-shadow: 0 12px 36px rgba(16, 23, 26, 0.45);
+  overflow: hidden;
+}
+.family-map-stage .map-site-popup[hidden] {
+  display: none !important;
+}
+.family-map-stage .map-site-popup-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 14px;
+  background: var(--slate-100, #E3E8EB);
+  border-bottom: 1px solid var(--slate-300, #B4BEC4);
+  flex-shrink: 0;
+}
+.family-map-stage .map-site-popup-close {
+  min-width: 30px;
+  min-height: 30px;
+  padding: 0 8px;
+  border: 0;
+  background: transparent;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--night, #10171A);
+  cursor: pointer;
+}
+.family-map-stage .map-site-popup-body {
+  padding: 12px 14px 16px;
+  overflow-y: auto;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.family-map-stage .map-site-popup-body h2 {
+  font: 600 19px/1.2 Georgia, serif;
+  margin: 4px 0 8px;
+  color: var(--night, #10171A);
 }
 .family-map-banner {
   position: absolute;
@@ -2467,9 +2553,23 @@ body.world-player-page .family-page.is-spread .family-layout {
   background: var(--lineage-color);
 }
 .family-world-action {
-  display: inline-block;
-  margin-block-start: .6rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 7px;
+  background: var(--forest-500, #569E56);
+  color: var(--night, #10171A) !important;
+  border: 1px solid var(--forest-800, #244D26);
+  font-size: 13.5px;
   font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.family-world-action:hover {
+  background: var(--forest-400, #72B273);
+  color: var(--night, #10171A) !important;
+  text-decoration: none;
 }
 .spread-patch.dated { opacity: .66; }
 .spread-patch.earlier { opacity: .18; }

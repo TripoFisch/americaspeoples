@@ -42,7 +42,11 @@ test('source register covers the full published dataset and all guide citation U
   }
   for (const image of input.media.images) {
     const source = entries.find((e:any) => e.urls.includes(image.sourcePage));
-    assert.equal(source?.kind, image.role === 'site-plan' ? 'Reused historical map / chart' : 'Reused photograph');
+    if (image.role === 'model-preview') {
+      assert.ok(['Reused photograph', 'Reused 3D survey / model'].includes(source?.kind ?? ''), `unexpected kind for ${image.id}: ${source?.kind}`);
+    } else {
+      assert.equal(source?.kind, image.role === 'site-plan' ? 'Reused historical map / chart' : 'Reused photograph');
+    }
     assert.equal(source?.license, image.license);
   }
   const geonames = entries.find((e:any) => e.urls.includes('https://www.geonames.org/export/'));

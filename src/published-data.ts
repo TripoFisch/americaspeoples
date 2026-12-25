@@ -72,7 +72,7 @@ export function publishedDataset(
     version: appVersion,
     license: 'Original educational content and copyrightable curated data: CC BY-NC-SA 4.0. Software: PolyForm Noncommercial 1.0.0. Third-party components retain their own terms; public-domain facts and materials remain unrestricted. See LICENSE.md and THIRD_PARTY.md. Free noncommercial educational project.',
     records,
-    coverage: `${records.length} source-linked records are included by default. Coverage is selected, not comprehensive. Active evidence follows supported dates; earlier places and loss records remain labeled as history; unmapped records remain available in the evidence index.`,
+    coverage: `${records.length.toLocaleString("en-US")} primary-sourced records are included across the global and regional atlases. Mapped sites appear during their dated occupation; earlier settlements remain visible as background history, and unmapped sites can be searched in the Evidence Index.`,
   };
   const errors = validateDataset(result);
   if (errors.length) throw new Error(errors.join("\n"));

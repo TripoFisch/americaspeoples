@@ -942,8 +942,8 @@ function mount3DViewer(root: HTMLElement): void {
     loadBtn.hidden = false;
     loadBtn.disabled = false;
     for (const btn of variantBtns) btn.disabled = false;
-    loadBtn.textContent = `Load interactive 3D model (${formatMB(activeVariant.bytes)})`;
-    statusEl.textContent = message ?? 'Static documentation photograph displayed. No 3D geometry is loaded.';
+    loadBtn.textContent = `Load 3D model (${formatMB(activeVariant.bytes)})`;
+    statusEl.textContent = message ?? '';
   };
 
   const fetchParsedVariant = async (variant: ViewerVariant, signal: AbortSignal): Promise<{ parsed: ParsedGLB; bytes: number }> => {

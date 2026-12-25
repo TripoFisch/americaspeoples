@@ -29,16 +29,14 @@ export function physicalHTML(id?: string): string {
           <p class="physical-hero-sub">Compare global temperature, sea level, CO₂, continuous Pleistocene ice sheets, and 8,896 natural hazard records from 7 Ma to 1900 CE.</p>
         </div>
         <nav class="physical-hero-nav" aria-label="Environment page navigation">
-          <a href="#map">← Map</a>
-          <a href="#world">World overview</a>
-          <a href="#library">Library</a>
+          <a href="#map">← Return to map</a>
         </nav>
       </div>
       <div class="physical-kpis">
         <div class="physical-kpi"><span>Timeline Span</span><strong>7 Ma – 1900 CE</strong><small>Miocene savanna transition to post-glacial Common Era</small></div>
         <div class="physical-kpi"><span>Sea-Level Swing</span><strong>−125 m to +25 m</strong><small>Exposes Beringia, Sundaland, Doggerland &amp; Sahul</small></div>
         <div class="physical-kpi"><span>Ice-Core CO₂</span><strong>172 – 296 ppm</strong><small>Antarctic air bubbles across 8 glacial–interglacial cycles</small></div>
-        <div class="physical-kpi"><span>Ice Coverage</span><strong>Batchelor + DATED-1 + NADI-1</strong><small>Continuous NH, Eurasian &amp; North American reconstructions</small></div>
+        <div class="physical-kpi"><span>Ice Sheets</span><strong>3 Continental Models</strong><small>Batchelor, DATED-1 &amp; NADI-1 continuous reconstructions</small></div>
         <div class="physical-kpi"><span>Natural Hazards</span><strong>8,896 Events</strong><small>Smithsonian GVP, NOAA Earthquakes/Tsunamis &amp; ENSO</small></div>
       </div>
     </header>

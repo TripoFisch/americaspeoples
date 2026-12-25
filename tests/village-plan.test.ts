@@ -78,9 +78,8 @@ test('a village plan displays one local chart, its rights statement, and linked 
   assert.equal(html.match(/<img [^>]*src="guide-media\/historical-chart\.jpg"/g)?.length, 1);
   assert.match(html, /alt="Survey chart with labeled buildings near the harbor\."/);
   assert.match(html, /href="https:\/\/example.org\/survey">Survey office/);
-  assert.match(html, /href="https:\/\/example.org\/chart">Image source/);
+  assert.match(html, /href="https:\/\/example.org\/chart">Source ↗/);
   assert.match(html, /href="https:\/\/example.org\/rights">Public domain/);
-  assert.match(html, /Resized from the archived scan/);
   assert.ok(html.indexOf('Open full-resolution chart') < html.indexOf('<img'));
 });
 

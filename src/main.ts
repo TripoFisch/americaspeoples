@@ -119,13 +119,13 @@ const EXPLORE_FULL_MIN = -7238050;
 let exploreRangeMin = EXPLORE_FULL_MIN;
 let exploreRangeMax = END_YEAR;
 let exploreRangeFromUrl = false;
-let hideExploreWrecks = false;
+let hideExploreWrecks = true;
 let exploreExtraRecords: DisplayRecord[] = [];
 let exploreCatalogsPromise: Promise<void> | null = null;
 let storyId='free', storyElapsed=0, storySceneIndex=-1, storyRate=1;
 let pendingStoryYear:number|null=null;
 let movieClock=year;
-let openingPlayback=['#map','#movie','#atlas/pacific'].includes(location.hash);
+let openingPlayback = false;
 let exploreRegion: ExploreRegion = 'all';
 let placeQuery='', placeCategory:ExploreCategory='all', explorePeriod:'all'|'current'='all';
 let selectionCandidates:DisplayRecord[]=[];
@@ -502,10 +502,16 @@ function renderConcurrentContext(){
   const html=local.length?localChronologyHTML(local,year):movieContextHTML(currentVisible,year,frame?.coordinates);
   if(host.innerHTML!==html)host.innerHTML=html;
   if(storyId==='free'){
-    const inView=map.visibleRecords();
-    const activeAtYear=inView.filter(r=>r.time.start!==null&&r.time.start<=year&&(r.time.end===null||r.time.end>=year));
-    const headlines=[...activeAtYear].sort((a,b)=>(a.time.start===year?0:1)-(b.time.start===year?0:1)||Math.abs(year-(a.time.start??year))-Math.abs(year-(b.time.start??year))).slice(0,3).map(r=>r.title);
-    $('#cinema-caption').innerHTML=`<span class="eyebrow">${esc(formatYear(year))} · IN THIS VIEW</span><h3>${v?esc(v.name):`${activeAtYear.length} active record${activeAtYear.length===1?'':'s'} · ${inView.length} mapped`}</h3><p>${headlines.length?esc(headlines.join(' · ')):'Zoom out or advance along the timeline to follow regional events.'}</p>`;
+    const cap=$('#cinema-caption');
+    if(v){
+      const inView=map.visibleRecords();
+      const activeAtYear=inView.filter(r=>r.time.start!==null&&r.time.start<=year&&(r.time.end===null||r.time.end>=year));
+      cap.hidden=false;
+      cap.innerHTML=`<span class="eyebrow">${esc(formatYear(year))} · EXPEDITION</span><h3>${esc(v.name)}</h3><p>${activeAtYear.length} active record${activeAtYear.length===1?'':'s'} in view</p>`;
+    } else {
+      cap.hidden=true;
+      cap.innerHTML='';
+    }
   }
 }
 function renderExpeditionsNow(){
@@ -1006,6 +1012,10 @@ function renderMapData() {
   if (atlasMode === "explore" && region !== "all") candidates = candidates.filter(record => recordInExploreRegion(record, region));
   if(atlasMode==='movie'||explorePeriod==='current')candidates=availableVoyageRecords(candidates,atlasAssets.voyages,voyageId?voyageClock:movieClock);
   if(atlasMode==='explore'&&hideExploreWrecks&&placeCategory!=='wrecks')candidates=candidates.filter(r=>exploreCategory(r)!=='wrecks');
+  // In broad all-time global Explore view, hide overlapping point-to-point migration curves until zoomed/filtered.
+  if(atlasMode==='explore'&&exploreRegion==='all'&&placeCategory==='all'&&!placeQuery&&exploreRangeMin===EXPLORE_FULL_MIN&&exploreRangeMax===END_YEAR&&map.camera().pixelScale<420){
+    candidates=candidates.filter(r=>!r.destination&&!r.overlay?.geometry);
+  }
   if(atlasMode==='explore'&&placeCategory!=='all')candidates=candidates.filter(r=>exploreCategory(r)===placeCategory);
   if (atlasMode === "explore" && explorePeriod === "all") {
     const rangeView = filterByDateRange(
@@ -1093,8 +1103,10 @@ function renderHistorySummary(){
   const count=(kind:string)=>visible.filter(r=>r.history?.kind===kind).length;
   const possibleFoundations=visible.filter(r=>r.history?.kind==='settlement'&&year<r.time.end!).length;
   const connections=visible.filter(r=>['migration','exchange'].includes(r.history?.kind??'')&&currentActive.includes(r));
-  summary.hidden=atlasMode==='explore'||(isGuidedStory()&&!count('settlement')&&!count('wreck')&&!connections.length);
-  summary.innerHTML=`<span><b>${count('settlement')-possibleFoundations}</b> foundation records${possibleFoundations?` + ${possibleFoundations} possible`:''}</span><span><b>${connections.length}</b> active connections</span><span><b>${count('wreck')}</b> recorded losses</span><small>In this view</small>`;
+  const settlements=count('settlement');
+  const wrecks=count('wreck');
+  summary.hidden=atlasMode==='explore'||(!settlements&&!wrecks&&!connections.length);
+  summary.innerHTML=`<span><b>${settlements-possibleFoundations}</b> foundation records${possibleFoundations?` + ${possibleFoundations} possible`:''}</span><span><b>${connections.length}</b> active connections</span><span><b>${wrecks}</b> recorded losses</span><small>In this view</small>`;
 }
 function openDetails(){
   if(!mountedMap)return;
@@ -1363,12 +1375,12 @@ async function route() {
             hideExploreWrecks=wrecksParam==='0'||wrecksParam==='false';
             exploreRangeFromUrl=true;
           }else if(exploreRangeFromUrl&&fromParam===null&&toParam===null){
-            hideExploreWrecks=false;
+            hideExploreWrecks=true;
           }
         }else if(exploreRangeFromUrl){
           exploreRangeMin=EXPLORE_FULL_MIN;
           exploreRangeMax=END_YEAR;
-          hideExploreWrecks=false;
+          hideExploreWrecks=true;
           exploreRangeFromUrl=false;
         }
       }

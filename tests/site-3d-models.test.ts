@@ -52,7 +52,7 @@ test('site3DHTML renders on-demand button, classification badge, variant switche
   const html = site3DHTML('hovenweep-castle', manifest, media);
   assert.match(html, /data-load-3d/);
   assert.match(html, /Observed survey/);
-  assert.match(html, /hovenweep-castle-habs-north\.jpg/);
+  assert.match(html, /hovenweep-square-tower-3d-preview\.jpg/);
   assert.match(html, /U\.S\. Geological Survey/);
   assert.match(html, /Hovenweep Castle/);
   assert.match(html, /data-3d-variant="hovenweep-square-tower-as-is"/);

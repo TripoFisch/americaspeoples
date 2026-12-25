@@ -15,7 +15,7 @@ test('map evidence leads with a named place and the find, not editorial bookkeep
  const lead=html.split('<details')[0];
  assert.match(lead,/What this shows/);assert.match(lead,/Where/);
  assert.doesNotMatch(lead,/Typological coexistence|Dedicated radiocarbon|source audit|Modelled|Modeled/);
- assert.match(html,/<summary>Evidence and uncertainty<\/summary>/);
+ assert.match(html,/<summary>Dating &amp; map notes<\/summary>/);
 });
 
 test('approximate route endpoints remain named without suggesting precise tracks',()=>{

@@ -331,11 +331,11 @@ export function site3DHTML(
     <p class="site-3d-meta">Creator: ${m.provenance.creatorUrl ? `<a href="${safeSourceURL(m.provenance.creatorUrl)}" target="_blank" rel="noopener">${esc(m.provenance.creator)} ↗</a>` : esc(m.provenance.creator)} · Capture: ${esc(m.provenance.captureDate)} · Revision ${m.provenance.revision}</p>
   </div>
   <div class="site-3d-controls-bar">
-    <button type="button" class="site-3d-load-btn" data-load-3d>Load interactive 3D model (${formatMB(m.bytes)})</button>
+    <button type="button" class="site-3d-load-btn" data-load-3d>Load 3D model (${formatMB(m.bytes)})</button>
     <button type="button" data-cancel-3d hidden>Cancel download</button>
-    <button type="button" data-unload-3d hidden>Unload 3D (show static photo)</button>
+    <button type="button" data-unload-3d hidden>Close 3D view</button>
     ${variantSwitcherHTML}
-    <p class="site-3d-status" data-3d-status role="status" aria-live="polite">Static documentation photograph displayed. No 3D geometry is loaded until requested.</p>
+    <p class="site-3d-status" data-3d-status role="status" aria-live="polite"></p>
   </div>
   <div class="site-3d-toolbar" data-3d-toolbar role="group" aria-label="3D view controls" hidden>
     <button type="button" data-3d-action="left" aria-label="Rotate left">↺ Left</button>
@@ -356,15 +356,15 @@ export function site3DHTML(
   <figure class="site-3d-fallback" data-3d-fallback>
     ${guideImageHTML(fallbackImage, 'site-3d-fallback-img')}
     ${guideImageCaptionHTML(fallbackImage)}
-    <p class="site-3d-fallback-note">${esc(m.fallback.summary)} ${esc(m.fallback.spatialNotes)}</p>
   </figure>
+  <details class="site-3d-provenance-drawer"><summary>Model details, scale &amp; license (${formatMB(m.bytes)} · ${m.triangleCount.toLocaleString()} tris · ${esc(m.license.name)})</summary>
   <dl class="site-3d-provenance">
     <div><dt>Classification</dt><dd>${esc(m.classificationLabel)}</dd></div>
-    <div><dt>Creator &amp; capture date</dt><dd>${esc(m.provenance.creator)} (${esc(m.provenance.captureDate)}${m.provenance.publicationDate ? `, published ${esc(m.provenance.publicationDate)}` : ''})</dd></div>
+    <div><dt>Creator &amp; capture</dt><dd>${esc(m.provenance.creator)} (${esc(m.provenance.captureDate)}${m.provenance.publicationDate ? `, published ${esc(m.provenance.publicationDate)}` : ''})</dd></div>
     <div><dt>Method &amp; scale</dt><dd>${esc(m.provenance.method)} ${esc(m.scaleNote)}</dd></div>
-    <div><dt>Mesh &amp; revision</dt><dd>glTF 2.0 binary (${formatMB(m.bytes)}, ${m.vertexCount.toLocaleString()} vertices, ${m.triangleCount.toLocaleString()} triangles) · Revision ${m.provenance.revision}</dd></div>
-    <div><dt>License</dt><dd><a href="${safeSourceURL(m.license.url)}" target="_blank" rel="noopener">${esc(m.license.name)} ↗</a> — ${esc(m.license.evidence)} This 3D asset retains its own terms and is not subject to the atlas’s noncommercial license.</dd></div>
-  </dl>
+    <div><dt>Mesh</dt><dd>glTF 2.0 binary (${formatMB(m.bytes)}, ${m.vertexCount.toLocaleString()} vertices, ${m.triangleCount.toLocaleString()} triangles) · Rev ${m.provenance.revision}</dd></div>
+    <div><dt>License</dt><dd><a href="${safeSourceURL(m.license.url)}" target="_blank" rel="noopener">${esc(m.license.name)} ↗</a> — ${esc(m.license.evidence)}</dd></div>
+  </dl></details>
   ${variantNotesHTML}
   ${annotationsHTML}
   <details class="site-3d-citations"><summary>3D model provenance &amp; citations (${allCitations.size})</summary><ul>${citationsHTML}</ul></details>
@@ -374,8 +374,7 @@ export function site3DHTML(
     .join('');
 
   return `<section id="model-3d" class="site-3d-section" aria-labelledby="model-3d-heading">
-  <h2 id="model-3d-heading">Interactive 3D survey (loaded on demand)</h2>
-  <p>Large 3D survey files are kept separate from the global atlas catalog and load only when you request them. Each model states whether it is observed survey data or an interpretive reconstruction, with capture provenance and an accessible photographic fallback.</p>
+  <h2 id="model-3d-heading">3D Survey &amp; Reconstruction</h2>
   ${cards}
 </section>`;
 }

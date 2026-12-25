@@ -90,24 +90,32 @@
   background: var(--mist);
   border: 1px solid var(--slate-300);
   border-radius: 8px;
-  padding: 12px 14px;
+  padding: 10px 12px;
   display: flex;
   flex-direction: column;
   min-width: 0;
 }
 .dive-foundation-card h3 {
-  font: 17px/1.22 Georgia, serif;
-  margin: 6px 0 5px;
+  font: 16px/1.22 Georgia, serif;
+  margin: 4px 0 4px;
   color: var(--night);
 }
 .dive-foundation-card p {
   font-size: 12px;
-  line-height: 1.48;
+  line-height: 1.42;
   color: var(--slate-600);
-  margin: 0;
+  margin: 0 0 8px;
+}
+.dive-foundation-card .dive-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 .dive-foundation-card .dive-actions a {
   position: relative;
+  padding: 5px 10px;
+  font-size: 12px;
 }
 .dive-filter-bar {
   display: flex;

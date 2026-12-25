@@ -1,8 +1,24 @@
 import type {MapRecord, Place} from './model';
-import {esc} from './dom';
+import {esc, escInline} from './dom';
 import {timeLabel} from './time';
 import {deepTimeLabel} from './world-model';
 import {contextDateMeaning} from './date-context';
+
+/** Strip repetitive internal/legal boilerplate sentences from reader-facing record cards. */
+const BOILERPLATE_SENTENCES = [
+  /\s*Approximate public locality anchor;\s*not an excavated building footprint or a reconstructed battle line\.?/gi,
+  /\s*Public source consulted[^.]*;\s*factual description independently written for this atlas\.?/gi,
+  /\s*Source-specific factual synthesis;\s*geographic precision and chronology are recorded separately\.?/gi,
+  /\s*Local evidence is distinguished from regional culture labels\.\s*Coverage is selected,\s*not a census of every community or encounter\.?/gi,
+  /\s*[^.]*retained privately\.?/gi,
+];
+
+export function cleanReaderNote(text: string | undefined, fallback = ''): string {
+  let out = String(text ?? '').trim();
+  for (const re of BOILERPLATE_SENTENCES) out = out.replace(re, '');
+  out = out.replace(/\s{2,}/g, ' ').trim();
+  return out || fallback;
+}
 
 /** Older imports contain audit notes in the summary field. Never make those
  * the visitor's only explanation of an archaeological find or historical event. */
@@ -64,7 +80,10 @@ export function readerTimeDisplay(r:MapRecord):string{
  * one click away, alongside the original dating description and geographic limits. */
 export function readerDetailHTML(r:MapRecord):string{
  const facts=readerFacts(r).filter(f=>!/typological coexistence|dedicated radiocarbon|source audit|\bmodeled\b|\bmodelled\b/i.test(f.text));
- const ctx=readerContext(r);
- const ctxHTML=ctx&&!/source audit|\bmodeled\b|\bmodelled\b/i.test(ctx)?`<p class="reader-context">${esc(ctx)}</p>`:'';
- return `<section class="reader-evidence"><h5>What this shows</h5><p class="reader-finding">${esc(readerSummary(r))}</p>${ctxHTML}${facts.length?`<ul class="reader-facts">${facts.map(f=>`<li>${esc(f.text)}</li>`).join('')}</ul>`:''}<dl class="record-precision"><dt>Where</dt><dd>${esc(readerLocation(r))}</dd><dt>When</dt><dd>${esc(readerTimeDisplay(r))}<span class="reader-date-meaning">${esc(readerDateMeaning(r))}</span></dd></dl><details class="reader-methods"><summary>Evidence and uncertainty</summary><p><strong>What is uncertain:</strong> ${esc(r.review.limitations)}</p><p><strong>Dating evidence:</strong> ${esc(r.time.original)} ${esc(r.time.method)}</p><p>${esc(r.time.interpretation)}</p><p><strong>Map accuracy:</strong> ${esc(r.location?.precision??r.overlay?.precision??'A location has not been established.')}</p>${r.destination?`<p><strong>Destination accuracy:</strong> ${esc(r.destination.precision)}</p>`:''}</details></section>`;
+ const ctx=cleanReaderNote(readerContext(r));
+ const ctxHTML=ctx&&!/source audit|\bmodeled\b|\bmodelled\b/i.test(ctx)?`<p class="reader-context">${escInline(ctx)}</p>`:'';
+ const summary=cleanReaderNote(readerSummary(r),readerSummary(r));
+ const limitations=cleanReaderNote(r.review.limitations,'Dating and geographic extent follow the linked primary sources.');
+ const precision=cleanReaderNote(r.location?.precision??r.overlay?.precision,'Area-level coordinates');
+ return `<section class="reader-evidence"><h5>What this shows</h5><p class="reader-finding">${escInline(summary)}</p>${ctxHTML}${facts.length?`<ul class="reader-facts">${facts.map(f=>`<li>${escInline(f.text)}</li>`).join('')}</ul>`:''}<dl class="record-precision"><dt>Where</dt><dd>${esc(readerLocation(r))}</dd><dt>When</dt><dd>${esc(readerTimeDisplay(r))}<span class="reader-date-meaning">${esc(readerDateMeaning(r))}</span></dd></dl><details class="reader-methods"><summary>Dating &amp; map notes</summary><p><strong>Limits:</strong> ${escInline(limitations)}</p><p><strong>Dating:</strong> ${esc(r.time.original)} ${esc(r.time.method)}</p><p>${escInline(r.time.interpretation)}</p><p><strong>Coordinates:</strong> ${esc(precision)}</p>${r.destination?`<p><strong>Destination:</strong> ${esc(cleanReaderNote(r.destination.precision,'Area-level coordinates'))}</p>`:''}</details></section>`;
 }

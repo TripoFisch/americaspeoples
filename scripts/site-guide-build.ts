@@ -28,6 +28,7 @@ import { lanseOpening } from './lanse-opening';
 import { lowryOpening } from './lowry-opening';
 import { monteAlbanOpening } from './monte-alban-opening';
 import { paquimeOpening } from './paquime-opening';
+import { tulumOpening } from './tulum-opening';
 import { salmonOpening } from './salmon-opening';
 import { sanAgustinOpening } from './san-agustin-opening';
 import { sandCanyonOpening } from './sand-canyon-opening';
@@ -60,12 +61,12 @@ type ResearchStatus = {id:string;title:string;url:string;publication:'private-so
 export function researchStatusHTML(review:ResearchStatus):string {
   if(review.publication==='original-source-review'){
     const url=new URL(review.url);if(url.protocol!=='https:'||url.username||url.password)throw Error('Unsafe research source');
-    return `<div class="eyebrow">RESEARCH SOURCE STATUS</div><h1>${esc(review.title)}</h1><p>This study was assembled from cited original publications and institutional records. Source-check notes are retained privately. Public guides contain independently authored summaries, dated evidence and links to the sources checked.</p><p><a href="${esc(review.url)}">Read the coverage review and source decisions</a></p>`;
+    return `<div class="eyebrow">RESEARCH SOURCES</div><h1>${esc(review.title)}</h1><p>Assembled from cited original publications and institutional records. Internal working notes are retained privately.</p><p><a href="${esc(review.url)}">Read the coverage review and source decisions ↗</a></p>`;
   }
   if(review.publication!=='private-source-links-only') throw Error('Research requires private source status');
   const url=new URL(review.url);
   if(url.protocol!=='https:' || url.hostname!=='consensus.app' || url.username || url.password) throw Error('Unsafe research source');
-  return `<div class="eyebrow">RESEARCH SOURCE STATUS</div><h1>${esc(review.title)}</h1><div class="notice"><p>We use Consensus to discover literature. Its full Deep Research reviews are retained privately; we do not reproduce them here.</p><p><a href="${esc(review.url)}">Explore this research on Consensus ↗</a></p></div><p>Visit Consensus to explore its reviews and the literature yourself; access may require your own account. The atlas’s own deep dives are separately authored and checked against linked primary sources.</p>`;
+  return `<div class="eyebrow">LITERATURE DISCOVERY</div><h1>${esc(review.title)}</h1><div class="notice"><p>Primary papers for this topic were discovered via Consensus and checked directly against the linked original publications. Full third-party Consensus summaries are retained privately.</p><p><a href="${esc(review.url)}">Explore related literature on Consensus ↗</a></p></div>`;
 }
 const css = `:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#E3E8EB;color:#10171A;font:16px/1.65 system-ui,sans-serif}a{color:#244D26}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #A63108;outline-offset:2px}
 header.topbar{min-height:46px;padding:6px 18px;background:#10171A;border-bottom:1px solid #525D64;color:#F2F6F8;display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap}
@@ -79,7 +80,7 @@ header.topbar nav[aria-label="Main navigation"] a:hover{background:#DCEBDD;color
 header.topbar nav[aria-label="Main navigation"] a.active{background:#569E56;color:#10171A;font-weight:700}
 header.topbar .header-about{margin-left:auto;color:#97C798;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
 header.topbar .header-about:hover{color:#F2F6F8;text-decoration:underline}
-main{max-width:1160px;margin:auto;padding:1.75rem 2rem 5rem}h1{font-size:clamp(2rem,4.5vw,3.1rem);line-height:1.15;color:#10171A;font-family:Georgia,serif;margin:.35rem 0 .85rem}h2{margin-top:2.4rem;scroll-margin-top:1rem;color:#10171A;font-family:Georgia,serif}h3{line-height:1.3;color:#10171A}.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:#3B783D;font-weight:700}.lead{font-size:1.15rem;max-width:75ch;color:#10171A}.notice{border-left:4px solid #3B783D;background:#DCEBDD;color:#10171A;padding:1rem 1.4rem;border-radius:0 6px 6px 0}table{width:100%;border-collapse:collapse;font-size:.93rem;background:#F2F6F8}td,th{vertical-align:top;text-align:left;padding:.75rem;border:1px solid #8E99A0}th{background:#CFD6DA;color:#10171A}.table-scroll{overflow:auto}.source-links a{margin-right:.6rem}details{padding:1rem;border:1px solid #8E99A0;background:#F2F6F8;margin-top:1rem;border-radius:6px}summary{cursor:pointer;font-weight:bold;color:#10171A}.site-card{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:8px;padding:1.2rem;margin:1rem 0}.site-card p{max-width:85ch;color:#10171A}.road-map>svg{width:100%;height:auto}.road-map text{font-family:system-ui,sans-serif}.local-nav{display:flex;flex-wrap:wrap;gap:6px 10px;margin:1.1rem 0 1.4rem;padding:10px 12px;background:#F2F6F8;border:1px solid #B4BEC4;border-radius:8px}.local-nav a{font-size:.85rem;font-weight:600;padding:4px 9px;border-radius:5px;text-decoration:none;background:#E3E8EB;color:#10171A}.local-nav a:hover{background:#DCEBDD;color:#244D26}.atlas-crosslinks{margin:1.75rem 0;padding:1rem 1.25rem;background:#DCEBDD;border:1px solid #72B273;border-radius:8px}.atlas-crosslinks h2{margin-top:0}.atlas-crosslinks p{margin:.5rem 0 0;font-weight:600}.guide-crumb{font-size:.88rem;color:#525D64;margin:0 0 .85rem}.guide-crumb a{font-weight:600;text-decoration:none}.guide-crumb a:hover{text-decoration:underline}footer{padding:1.5rem 5%;border-top:1px solid #8E99A0;background:#CFD6DA;color:#10171A;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px;font-size:.9rem}footer nav{display:flex;flex-wrap:wrap;gap:8px 16px}footer a{color:#244D26;font-weight:600}code{overflow-wrap:anywhere}.site-overview{margin:1.5rem 0 2rem}.site-overview h2{margin-top:1rem}.site-overview figcaption{font-size:.82rem;margin:.6rem 0;color:#525D64}.site-overview-key{font-size:.9rem}.site-overview-key>li{margin:.6rem 0;padding:.4rem}.site-overview-key details{padding:.4rem .6rem;margin:.2rem 0}.site-overview svg a:focus-visible{outline:3px solid #A63108}.site-overview svg a:hover rect{fill:#DCEBDD}@media(max-width:700px){header.topbar{padding:8px 10px;gap:6px}header.topbar nav[aria-label="Main navigation"] a{font-size:11.5px;padding:4px 7px}header.topbar .header-about{display:none}main{padding:1.1rem 1rem 4rem}td,th{padding:.45rem}}`;
+main{max-width:1160px;margin:auto;padding:1.75rem 2rem 5rem}h1{font-size:clamp(2rem,4.5vw,3.1rem);line-height:1.15;color:#10171A;font-family:Georgia,serif;margin:.35rem 0 .85rem}h2{margin-top:2.4rem;scroll-margin-top:1rem;color:#10171A;font-family:Georgia,serif}h3{line-height:1.3;color:#10171A}.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:#3B783D;font-weight:700}.lead{font-size:1.15rem;max-width:75ch;color:#10171A}.notice{border-left:4px solid #3B783D;background:#DCEBDD;color:#10171A;padding:1rem 1.4rem;border-radius:0 6px 6px 0}table{width:100%;border-collapse:collapse;font-size:.93rem;background:#F2F6F8}td,th{vertical-align:top;text-align:left;padding:.75rem;border:1px solid #8E99A0}th{background:#CFD6DA;color:#10171A}.table-scroll{overflow:auto}.source-links a{margin-right:.6rem}details{padding:1rem;border:1px solid #8E99A0;background:#F2F6F8;margin-top:1rem;border-radius:6px}summary{cursor:pointer;font-weight:bold;color:#10171A}.site-card{background:#F2F6F8;border:1px solid #B4BEC4;border-radius:8px;padding:1.2rem;margin:1rem 0}.site-card p{max-width:85ch;color:#10171A}.road-map>svg{width:100%;height:auto}.road-map text{font-family:system-ui,sans-serif}.local-nav{display:flex;flex-wrap:wrap;gap:6px 10px;margin:1.1rem 0 1.4rem;padding:10px 12px;background:#F2F6F8;border:1px solid #B4BEC4;border-radius:8px}.local-nav a{font-size:.85rem;font-weight:600;padding:4px 9px;border-radius:5px;text-decoration:none;background:#E3E8EB;color:#10171A}.local-nav a:hover{background:#DCEBDD;color:#244D26}.atlas-crosslinks{margin:1.75rem 0;padding:1rem 1.25rem;background:#DCEBDD;border:1px solid #72B273;border-radius:8px}.atlas-crosslinks h2{margin-top:0}.atlas-crosslinks p{margin:.5rem 0 0;font-weight:600}.guide-crumb{font-size:.88rem;color:#525D64;margin:0 0 .5rem}.guide-crumb a{font-weight:600;text-decoration:none}.guide-crumb a:hover{text-decoration:underline}.guide-action-bar{display:flex;flex-wrap:wrap;gap:8px;margin:.85rem 0 1rem}.guide-return-btn,.guide-action-link{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:6px;font-size:.9rem;font-weight:700;text-decoration:none;border:1px solid #3B783D;background:#DCEBDD;color:#244D26}.guide-action-link{background:#244D26;color:#F2F6F8;border-color:#10171A}.guide-return-btn:hover{background:#C6E0C8}.guide-action-link:hover{background:#3B783D}footer{padding:1.5rem 5%;border-top:1px solid #8E99A0;background:#CFD6DA;color:#10171A;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px;font-size:.9rem}footer nav{display:flex;flex-wrap:wrap;gap:8px 16px}footer a{color:#244D26;font-weight:600}code{overflow-wrap:anywhere}.site-overview{margin:1.5rem 0 2rem}.site-overview h2{margin-top:1rem}.site-overview figcaption{font-size:.82rem;margin:.6rem 0;color:#525D64}.site-overview-key{font-size:.9rem}.site-overview-key>li{margin:.6rem 0;padding:.4rem}.site-overview-key details{padding:.4rem .6rem;margin:.2rem 0}.site-overview svg a:focus-visible{outline:3px solid #A63108}.site-overview svg a:hover rect{fill:#DCEBDD}@media(max-width:700px){header.topbar{padding:8px 10px;gap:6px}header.topbar nav[aria-label="Main navigation"]{order:3;width:100%}header.topbar nav[aria-label="Main navigation"] a{font-size:11.5px;padding:4px 7px}header.topbar .header-about{margin-left:auto;font-size:11.5px}main{padding:1.1rem 1rem 4rem}td,th{padding:.45rem}}`;
 /** CSS shared by every guide page, written once to sites/guide.css instead of
  *  being inlined into each of the ~220 generated pages. Page-specific CSS
  *  (pageCSS) stays inline. */
@@ -168,6 +169,7 @@ export async function buildSiteGuides():Promise<void> {
       guide.id==='northwest-passage' ? northwestPassageOpening() :
       guide.id==='southern-ocean-routes' ? southernOceanOpening() :
       guide.id==='chaco-culture' ? chacoCultureOpening() :
+      guide.id==='tulum' ? tulumOpening() :
       sitePlanOpening(guide.id,media)??siteMapOpening(guide.id,maps,content.sections);
     const chronologyOpening=siteChronologyOpening(guide.id);
     const incaRoads=guide.id==='inca-civilization'&&content.roadNetwork;
@@ -194,14 +196,16 @@ export async function buildSiteGuides():Promise<void> {
       const id=opening?.rowIds.get(i+'-'+j)??(incaRoads&&i===1&&r.name.startsWith('Huánuco Pampa:')?'huanuco-pampa':null);
       return `<tr${id?` id="${esc(id)}" class="guide-place-target" tabindex="-1"`:''}><th>${esc(r.name)}</th><td>${esc(r.dates)}</td><td>${esc(r.architecture)}</td><td>${esc(r.limits)}<p>${links(r.sources)}</p></td></tr>`;
     }).join('')}</tbody></table></div>`:''}</section>`).join('');
-    const evidence=rows.map(r=>`<article class="site-card"><h3>${esc(r.title)}</h3><p>${esc(r.review.summary)}</p><details><summary>Dates and evidence notes</summary><p><strong>Source dates:</strong> ${esc(r.time.original)}<br><strong>Dating method:</strong> ${esc(r.time.method)}</p><p>${esc(r.review.limitations)}</p></details><p><a href="../#review/${encodeURIComponent(r.id)}">Read the history &amp; sources ↗</a></p></article>`).join('');
+    const evidenceCards=rows.map(r=>`<article class="site-card"><h3>${esc(r.title)}</h3><p>${esc(r.review.summary)}</p><details><summary>Dates and evidence notes</summary><p><strong>Source dates:</strong> ${esc(r.time.original)}<br><strong>Dating method:</strong> ${esc(r.time.method)}</p><p>${esc(r.review.limitations)}</p></details><p><a href="../#review/${encodeURIComponent(r.id)}">Read the history &amp; sources ↗</a></p></article>`);
+    const evidence=evidenceCards.length>8
+      ? evidenceCards.slice(0,6).join('')+`<details class="guide-more-evidence"><summary>Show all ${evidenceCards.length} atlas records (${evidenceCards.length-6} more)</summary>${evidenceCards.slice(6).join('')}</details>`
+      : evidenceCards.join('');
     const datedRows=rows.filter(r=>r.time.kind!=='unplaced'&&r.time.start!==null);
     const minY=datedRows.length?Math.max(-7238050,Math.min(...datedRows.map(r=>r.time.start!))):null;
     const maxY=datedRows.length?Math.min(1900,Math.max(...datedRows.map(r=>r.time.end??r.time.start!))):null;
     const exploreHref=minY!==null&&maxY!==null?`../#explore?from=${minY}&to=${maxY}&wrecks=${guide.kind==='route'?1:0}`:`../#explore?q=${encodeURIComponent(guide.title.split(':')[0])}&wrecks=${guide.kind==='route'?1:0}`;
     const isPacific=/pacific|polynesia|micronesia|melanesia|australia|hawai|rapa nui|new guinea|yap|marianas|tonga|samoa|fiji|aotearoa|tahiti|kuk|nan madol|palau|solomon|vanuatu/i.test(guide.region);
     const regionalHref=isPacific?'../#atlas/pacific':'../#movie';
-    const returnBar=guide.kind==='site'?`<p class="guide-return-bar"><a data-atlas-return href="${regionalHref}">← Return to atlas</a></p>`:'';
     const crossLinks=`<section class="atlas-crosslinks" aria-label="Explore in interactive views"><h2>Explore in the interactive atlas</h2><p><a href="${exploreHref}">Open this era on global Explore ↗</a> · <a href="${regionalHref}">Open ${isPacific?'Pacific':'Americas'} atlas ↗</a> · <a href="../#physical">Climate, sea level &amp; ice-sheet context ↗</a></p></section>`;
     const chacoRoads=hasChacoRoadSheets(guide.id);
     const surveys=referenceMapsHTML(guide.id,referenceMaps);
@@ -240,13 +244,14 @@ export async function buildSiteGuides():Promise<void> {
       : '';
     const villageLeads=guide.id==='hovenweep-castle';
     const category=guide.topicId||guide.kind==='route'?'subjects':guide.kind==='culture'?'cultures':'places';
-    const categoryLabel=guide.topicId||guide.kind==='route'?'subject':guide.kind==='culture'?'culture':'place';
-    const movie=guide.topicId
-      ? ` · <a href="../#topic/${esc(guide.topicId)}">Watch the independent movie</a>`
-      : guide.storyId ? ` · <a href="../#story/${esc(guide.storyId)}">Watch the contextual movie</a>` : '';
-    await writeFile(guide.href,shell(guide.title,`<div class="eyebrow">${esc(guide.region)} · ${guide.kind==='culture'?'CULTURE / CIVILIZATION':guide.kind==='route'?'SEA ROUTES / MARITIME HISTORY':'PLACE / COMPLEX'}</div>
-      <h1>${esc(guide.title)}</h1><p class="lead">${esc(content.intro ?? guide.description)}</p>${returnBar}
-      <p><a href="../#dives/${category}">Browse ${categoryLabel} deep dives</a>${movie}</p>
+    const categoryTitle=category==='subjects'?'Subjects':category==='cultures'?'Cultures':'Places';
+    const movieBtn=guide.topicId
+      ? `<a class="guide-action-link" href="../#topic/${esc(guide.topicId)}">▶ Watch independent movie</a>`
+      : guide.storyId ? `<a class="guide-action-link" href="../#story/${esc(guide.storyId)}">▶ Watch contextual movie</a>` : '';
+    const actionBar=`<div class="guide-action-bar">${guide.kind==='site'?`<a class="guide-return-btn" data-atlas-return href="${regionalHref}">← Return to atlas</a>`:''}${movieBtn}</div>`;
+    await writeFile(guide.href,shell(guide.title,`<p class="guide-crumb"><a href="../#dives">Deep dives</a> / <a href="../#dives/${category}">${categoryTitle}</a> / <span>${esc(guide.title)}</span></p>
+      <div class="eyebrow">${esc(guide.region)}</div>
+      <h1>${esc(guide.title)}</h1><p class="lead">${esc(content.intro ?? guide.description)}</p>${actionBar}
       ${houseOpening}${opening?opening.html+'\n      ':''}${chronologyOpening?chronologyOpening+'\n      ':''}${incaRoads?roadSections+'\n      ':''}${guideSectionNavigation(priorityLinks,chapterLinks)}
       ${chacoRoads?roadSections:''}${villageLeads?villagePlans:''}${terrainMaps}${chacoRoads?'':surveys}${villageLeads||houseOpening?'':villagePlans}
       ${regionalNav}${narrative}${section3d}${chacoRoads||incaRoads?'':roadSections}

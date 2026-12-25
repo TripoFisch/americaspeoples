@@ -16945,6 +16945,9 @@
         "https://creativecommons.org/licenses/by-sa/4.0/"
       ],
       "notes": [
+        "Front-facing render of John Toeppen Sketchfab CC BY-SA 4.0 Balcony House photogrammetry scan.",
+        "Resized to 1200px JPEG preview render of the bundled 3D model.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: mesa-verde",
         "Observed photogrammetry (not a reconstruction)",
         "Ground photogrammetry cleaned of outer bounding-box cover faces, oriented front-facing with 2048px JPEG texture.",
         "Published under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) by John Toeppen on Sketchfab (https://skfb.ly/ZyFp).",
@@ -16953,6 +16956,7 @@
       "usedIn": [
         "Record: site-mesa-balcony-house",
         "data/local-places-expansion-records.json",
+        "Photograph: mesa-verde-balcony-house-3d-preview.jpg",
         "3D survey / model: mesa-verde-balcony-house-photogrammetry"
       ]
     },
@@ -84837,6 +84841,28 @@
         "data/six-guide-expansion-records.json",
         "data/village-plans.json",
         "data/world/americas-pacific-parity.json"
+      ]
+    },
+    {
+      "title": "Hovenweep Castle Ground Photogrammetry 3D Preview",
+      "urls": [
+        "https://skfb.ly/69HQB?view=castle"
+      ],
+      "creators": [
+        "John Toeppen"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "notes": [
+        "Orthographic render of John Toeppen Sketchfab CC BY 4.0 photogrammetry scan of Hovenweep Castle.",
+        "Resized to 1200px JPEG preview render of the bundled 3D model.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: hovenweep-castle"
+      ],
+      "usedIn": [
+        "Photograph: hovenweep-castle-3d-preview.jpg"
       ]
     },
     {
@@ -473319,6 +473345,28 @@
       ]
     },
     {
+      "title": "Mesa Verde Chapin Canyons 3D LiDAR & ~1260 CE Preview",
+      "urls": [
+        "https://apps.nationalmap.gov/downloader/?view=mesa-verde-chapin"
+      ],
+      "creators": [
+        "USGS 3DEP / National Park Service / HABS"
+      ],
+      "kind": "Reused photograph",
+      "license": "Public domain (United States)",
+      "licenseUrls": [
+        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+      ],
+      "notes": [
+        "Derived from U.S. federal public-domain USGS 3DEP LiDAR and NPS/HABS architectural plans.",
+        "Resized to 1200px JPEG preview render of the bundled 3D model.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: mesa-verde"
+      ],
+      "usedIn": [
+        "Photograph: mesa-verde-canyons-3d-preview.jpg"
+      ]
+    },
+    {
       "title": "Mesa Verde National Park",
       "urls": [
         "https://whc.unesco.org/en/list/27/"
@@ -532831,6 +532879,28 @@
       ]
     },
     {
+      "title": "Square Tower Group 3D Survey & ~1277 CE Reconstruction Preview",
+      "urls": [
+        "https://skfb.ly/69HQB?view=square-tower"
+      ],
+      "creators": [
+        "USGS 3DEP / HABS UT-132 / John Toeppen (Castle photogrammetry)"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "notes": [
+        "Composite render from USGS 3DEP / HABS Public Domain survey and John Toeppen CC BY 4.0 Hovenweep Castle photogrammetry.",
+        "Resized to 1200px JPEG preview render of the bundled 3D model.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: hovenweep-castle, hovenweep"
+      ],
+      "usedIn": [
+        "Photograph: hovenweep-square-tower-3d-preview.jpg"
+      ]
+    },
+    {
       "title": "Srednii",
       "urls": [
         "https://volcano.si.edu/volcano.cfm?vn=290211"
@@ -555777,6 +555847,28 @@
       ],
       "usedIn": [
         "3D survey / model: tulum-photogrammetry"
+      ]
+    },
+    {
+      "title": "Tulum (Zama) Walled Coastal Precinct ~1450 CE 3D Preview",
+      "urls": [
+        "https://archive.org/details/tulumarchaeologi00loth"
+      ],
+      "creators": [
+        "OpenStreetMap / S.K. Lothrop (1924) / INAH Survey Plan"
+      ],
+      "kind": "Reused photograph",
+      "license": "Public domain",
+      "licenseUrls": [
+        "https://creativecommons.org/publicdomain/mark/1.0/"
+      ],
+      "notes": [
+        "Render of coastal cliff and Postclassic precinct 3D model derived from OSM footprints and Lothrop (1924) public-domain architectural plans.",
+        "Resized to 1200px JPEG preview render of the bundled 3D model.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: tulum, maya-centers"
+      ],
+      "usedIn": [
+        "Photograph: tulum-precinct-3d-preview.jpg"
       ]
     },
     {

@@ -45,7 +45,7 @@ The immutable baseline is **v0.23.1: 2,531 total and 2,458 shared records**, bef
 | Brazil Atlantic | 0 → 4 | 0 → 23 | 2 → 27 | 1 → 34 | 1 → 41 | 12 → 35 | 6 → 13 | 15 → 31 | 2 |
 | Southern Cone | 10 → 12 | 15 → 24 | 2 → 8 | 2 → 6 | 7 → 11 | 17 → 26 | 15 → 23 | 19 → 146 | 7 |
 | Australia | 9 → 54 | 6 → 59 | 3 → 68 | 3 → 61 | 7 → 67 | 5 → 68 | 5 → 69 | 59 → 281 | 0 |
-| Aotearoa New Zealand | 0 | 0 | 0 | 0 | 4 → 12 | 4 → 11 | 3 → 10 | 9 → 32 | 0 |
+| Aotearoa New Zealand | 0 | 0 | 0 | 0 | 4 → 12 | 4 → 10 | 3 → 10 | 9 → 32 | 0 |
 | New Guinea / Island Melanesia | 4 → 13 | 4 → 18 | 16 → 57 | 4 → 39 | 8 → 47 | 8 → 40 | 6 → 36 | 12 → 48 | 0 |
 | Central/Eastern Polynesia | 0 | 0 | 5 | 4 → 6 | 25 → 46 | 6 → 20 | 7 → 18 | 7 → 29 | 1 |
 | Hawaii | 0 | 0 | 0 | 2 | 10 → 15 | 3 → 8 | 14 → 24 | 21 → 27 | 4 |

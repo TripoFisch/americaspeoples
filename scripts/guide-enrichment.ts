@@ -28,7 +28,8 @@ export function guideImageHTML(image: GuideImage, className?: string): string {
 
 export function guideImageCaptionHTML(image: GuideImage): string {
   const creator = image.creatorUrl ? `<a href="${safeSourceURL(image.creatorUrl)}">${htmlEscape(image.creator)}</a>` : htmlEscape(image.creator);
-  return `<figcaption><p>${htmlEscape(image.caption)}</p><p class="photo-credit">${htmlEscape(image.title)} — ${creator}. <a href="${safeSourceURL(image.sourcePage)}">Image source</a> · <a href="${safeSourceURL(image.licenseUrl)}">${htmlEscape(image.license)}</a>. ${htmlEscape(image.changes)} This image is not subject to the atlas’s noncommercial license.</p></figcaption>`;
+  const cleanCaption = image.caption.replace(/\s*Serves as the static visual reference when the 3D[^.]*\./i, '').trim();
+  return `<figcaption>${cleanCaption ? `<p>${htmlEscape(cleanCaption)}</p>` : ''}<p class="photo-credit">${htmlEscape(image.title)} — ${creator} · <a href="${safeSourceURL(image.licenseUrl)}">${htmlEscape(image.license)}</a> · <a href="${safeSourceURL(image.sourcePage)}">Source ↗</a></p></figcaption>`;
 }
 
 export function guideNarrativeHTML(id: string, enrichment: Enrichment, media: GuideMedia): string {
@@ -36,7 +37,10 @@ export function guideNarrativeHTML(id: string, enrichment: Enrichment, media: Gu
   const images = media.images.filter(image => !image.role && image.guideIds.includes(id));
   if (!page && !images.length) return '';
   const prose = page ? `<div class="reading-prose">${page.narrative.map(p => `<p>${htmlEscape(p.text)}</p><p class="narrative-citations">Evidence: ${p.sources.map((url,index) => `<a href="${safeSourceURL(url)}" title="${htmlEscape(page.citationTitles?.[url] ?? url)}" aria-label="${htmlEscape(page.citationTitles?.[url] ?? url)}">${htmlEscape(sourceName(url))} [${index+1}] ↗</a>`).join(' · ')}</p>`).join('')}</div>` : '';
-  const figures = images.map(image => `<figure class="guide-photo"><a href="${safeSourceURL(image.sourcePage)}">${guideImageHTML(image)}</a>${guideImageCaptionHTML(image)}</figure>`).join('');
+  const figures = images.map(image => {
+    const compact = image.width < 500 || image.height > image.width * 1.08;
+    return `<figure class="guide-photo${compact ? ' is-compact' : ''}"><a href="${safeSourceURL(image.sourcePage)}">${guideImageHTML(image)}</a>${guideImageCaptionHTML(image)}</figure>`;
+  }).join('');
   return `<section id="historical-narrative" class="historical-narrative"><div class="eyebrow">A closer reading</div><h2>${htmlEscape(page?.heading ?? 'History in photographs')}</h2>${prose}${figures ? `<div class="guide-photo-grid">${figures}</div>` : ''}</section>`;
 }
 
@@ -62,4 +66,4 @@ export async function copyGuideMedia(media: GuideMedia): Promise<void> {
   await copyFile('data/guide-media/manifest.json', 'sites/guide-media/manifest.json');
 }
 
-export const guideReadingCSS = `.historical-narrative{padding:2rem 0;border-top:1px solid #B4BEC4;border-bottom:1px solid #B4BEC4;margin:2rem 0}.historical-narrative h2{margin:.5rem 0 1.3rem}.reading-prose{max-width:74ch;font-size:1.12rem;line-height:1.85}.narrative-citations{font: .8rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere;margin-top:-.6rem;color:#525D64}.guide-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1.5rem;max-width:960px}.guide-photo{margin:1.6rem 0 .3rem;background:#F2F6F8;border:1px solid #CFD6DA}.guide-photo img{display:block;width:100%;height:auto;max-height:480px;object-fit:contain;background:#E3E8EB}.guide-photo figcaption{padding:0 1.2rem .5rem;font-size:.95rem}.photo-credit{font-size:.78rem;line-height:1.6;color:#525D64}.further-reading{max-width:85ch}.further-reading li{margin:1rem 0}.further-reading li p{font-size:.9rem;margin:.25rem 0}.reading-language{font-size:.75rem;padding:.15rem .4rem;background:#DCEBDD;border-radius:3px;white-space:nowrap}.reading-rights{font-size:.9rem}#architecture section>p{max-width:78ch}a{overflow-wrap:anywhere}`;
+export const guideReadingCSS = `.historical-narrative{padding:2rem 0;border-top:1px solid #B4BEC4;border-bottom:1px solid #B4BEC4;margin:2rem 0}.historical-narrative h2{margin:.5rem 0 1.3rem}.reading-prose{max-width:74ch;font-size:1.12rem;line-height:1.85}.narrative-citations{font: .8rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere;margin-top:-.6rem;color:#525D64}.guide-photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1.5rem;max-width:960px}.guide-photo{margin:1.6rem 0 .3rem;background:#F2F6F8;border:1px solid #CFD6DA}.guide-photo img{display:block;width:100%;height:auto;max-height:480px;object-fit:contain;background:#E3E8EB}.guide-photo.is-compact{display:grid;grid-template-columns:minmax(180px,340px) minmax(0,1fr);gap:1rem;align-items:center;padding:1rem;grid-column:1/-1}.guide-photo.is-compact img{max-height:360px;border-radius:4px;background:transparent}.guide-photo.is-compact figcaption{padding:0}@media(max-width:640px){.guide-photo.is-compact{grid-template-columns:1fr}}.guide-photo figcaption{padding:0 1.2rem .5rem;font-size:.95rem}.photo-credit{font-size:.78rem;line-height:1.6;color:#525D64}.further-reading{max-width:85ch}.further-reading li{margin:1rem 0}.further-reading li p{font-size:.9rem;margin:.25rem 0}.reading-language{font-size:.75rem;padding:.15rem .4rem;background:#DCEBDD;border-radius:3px;white-space:nowrap}.reading-rights{font-size:.9rem}#architecture section>p{max-width:78ch}a{overflow-wrap:anywhere}`;

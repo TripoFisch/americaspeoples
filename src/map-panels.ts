@@ -1,7 +1,7 @@
 import {readerDetailHTML,readerTimeDisplay} from './reader-evidence';
 import {exploreSourceMeta} from './explore-world';
 import type { DisplayRecord } from "./model";
-import { $, esc } from "./dom";
+import { $, esc, escInline } from "./dom";
 import { isDisputed } from "./time";
 import { disputeLabel, disputeLevel } from "./disputes";
 import { isModeledRecord } from "./map-filters";
@@ -44,6 +44,8 @@ export class MapPanels {
   private choices = new Map<string, DisplayRecord>();
   private detailsState: string | null = null;
   private interactionLocked = false;
+  private visibleLimit = 100;
+  private lastState: MapPanelState | null = null;
 
   constructor(
     private root: HTMLElement,
@@ -61,35 +63,48 @@ export class MapPanels {
       const record = this.choices.get(button.dataset.mapRecordKey!);
       if (record) onSelect([record]);
     };
-    this.visibleHost.addEventListener("click", select);
+    this.visibleHost.addEventListener("click", (event) => {
+      const more = (event.target as Element).closest<HTMLButtonElement>("button[data-show-more-rows]");
+      if (more) {
+        this.visibleLimit += 120;
+        if (this.lastState) this.update(this.lastState);
+        return;
+      }
+      select(event);
+    });
     this.contextHost.addEventListener("click", select);
   }
 
   update(state: MapPanelState): void {
+    this.lastState = state;
     const { visible, context, selected, active, year, exploring = false, interactionLocked = false } = state;
     this.interactionLocked = interactionLocked;
     const selectedKeys = new Set(selected.map(recordKey));
+    const cappedVisible = visible.slice(0, this.visibleLimit);
+    const cappedContext = context.slice(0, 60);
     this.choices = new Map(
-      [...visible, ...context].map((r) => [recordKey(r), r]),
+      [...cappedVisible, ...cappedContext, ...selected].map((r) => [recordKey(r), r]),
     );
-    this.count("#visible-count", String(visible.length));
-    this.count("#context-count", String(context.length));
-    this.count("#active-count", state.searching?`${visible.length} search results across the atlas`:exploring?`${visible.length} records in view · ${state.rangeLabel??'all periods'}`:`${visible.length} ${state.guided?'story ':''}record${visible.length===1?'':'s'} in view · ${visible.filter(r=>historyState(r,year)==='active').length} current`);
+    this.count("#visible-count", visible.length.toLocaleString("en-US"));
+    this.count("#context-count", context.length.toLocaleString("en-US"));
+    this.count("#active-count", state.searching?`${visible.length.toLocaleString("en-US")} search results across the atlas`:exploring?`${visible.length.toLocaleString("en-US")} records in view · ${state.rangeLabel??'all periods'}`:`${visible.length.toLocaleString("en-US")} ${state.guided?'story ':''}record${visible.length===1?'':'s'} in view · ${visible.filter(r=>historyState(r,year)==='active').length.toLocaleString("en-US")} current`);
     this.reconcile(
       this.visibleHost,
       this.visibleButtons,
-      visible,
+      cappedVisible,
       selectedKeys,
       false, year, exploring,
+      visible.length,
     );
     const empty=this.visibleHost.querySelector('.empty');
     if(empty)empty.textContent=state.searching?'No matching records. Try a place name or a broader search.':state.categoryLabel&&state.categoryLabel!=='Everything'?`No ${state.categoryLabel.toLowerCase()} records in this view and period. Zoom out or adjust filters.`:'No records in this view and period. Zoom out or widen the date window.';
     this.reconcile(
       this.contextHost,
       this.contextButtons,
-      context,
+      cappedContext,
       selectedKeys,
       true, year, exploring,
+      context.length,
     );
 
     const activeKeys = new Set(active.map(recordKey));
@@ -133,7 +148,7 @@ export class MapPanels {
             const actionsHTML = meta
               ? `<a class="button" href="${esc(meta.regionHref)}">Open in regional map ↗</a>${meta.guideId ? `<a class="site-guide-link" href="sites/${esc(meta.guideId)}.html">◈ Read full study guide ↗</a>` : ""}${relatedHTML}`
               : `<a class="button" href="${recordHref(r)}">Full review &amp; sources ↗</a>${guideLink(r.id)}${relatedHTML}`;
-            return `<article class="selected-detail"><h4>${esc(r.title)}</h4><p class="fine">${esc(r.culture.kind==='unknown'?'Community not identified':r.culture.name)} · ${esc(readerTimeDisplay(r))}</p>${!exploring && historyLabel(r,year) ? `<p class="selection-status">${esc(historyLabel(r,year))}</p>` : !included ? '<p class="selection-status">Outside the active timeline year / filters.</p>' : !inView ? '<p class="selection-status">Outside the current map view.</p>' : ""}${readerDetailHTML(r)}${r.population?.length && (exploring || historyState(r,year)==='active') ? `<p class="fine">${exploring ? r.population.map(p=>`${p.min.toLocaleString()}–${p.max.toLocaleString()} residents · ${formatYear(p.start)}–${formatYear(p.end)}`).map(esc).join("<br>") : esc(populationAt([r], year).label)}</p>` : ""}${sourcesHTML}${actionsHTML}</article>`;
+            return `<article class="selected-detail"><h4>${escInline(r.title)}</h4><p class="fine">${esc(r.culture.kind==='unknown'?'Community not identified':r.culture.name)} · ${esc(readerTimeDisplay(r))}</p>${!exploring && historyLabel(r,year) ? `<p class="selection-status">${esc(historyLabel(r,year))}</p>` : !included ? '<p class="selection-status">Outside the active timeline year / filters.</p>' : !inView ? '<p class="selection-status">Outside the current map view.</p>' : ""}${readerDetailHTML(r)}${r.population?.length && (exploring || historyState(r,year)==='active') ? `<p class="fine">${exploring ? r.population.map(p=>`${p.min.toLocaleString()}–${p.max.toLocaleString()} residents · ${formatYear(p.start)}–${formatYear(p.end)}`).map(esc).join("<br>") : esc(populationAt([r], year).label)}</p>` : ""}${sourcesHTML}${actionsHTML}</article>`;
           })
           .join("")
       : interactionLocked ? '<p class="empty">Movie playing. Hover for a summary; click the map to pause, then select a record.</p>' : '<p class="empty">Select a site from the list or a marker on the map to see its evidence, dates, and sources here.</p>';
@@ -153,6 +168,7 @@ export class MapPanels {
     selected: ReadonlySet<string>,
     context: boolean,
     year: number, exploring: boolean,
+    totalCount = rows.length,
   ) {
     const keys = new Set(rows.map(recordKey));
     const structureChanged =
@@ -219,8 +235,8 @@ export class MapPanels {
       if (entry.content !== content) {
         entry.content = content;
         button.innerHTML = context
-          ? `<div><strong>${esc(r.title)}</strong><span>${esc(r.time.original)}</span></div>`
-          : `<i style="background:${r.culture.color}"></i><div><strong>${esc(r.title)}${isDisputed(r) ? `<span class="asterisk dispute-${disputeLevel(r)}" title="${esc(disputeLabel(r))}"> *</span>` : ""}</strong><span>${esc(r.culture.name)} · ${esc(readerTimeDisplay(r))}${guideForRecord(r.id) ? " · ◈ Site guide available" : ""}${isModeledRecord(r) ? " · Regional model" : ""}</span></div>`;
+          ? `<div><strong>${escInline(r.title)}</strong><span>${esc(r.time.original)}</span></div>`
+          : `<i style="background:${r.culture.color}"></i><div><strong>${escInline(r.title)}${isDisputed(r) ? `<span class="asterisk dispute-${disputeLevel(r)}" title="${esc(disputeLabel(r))}"> *</span>` : ""}</strong><span>${esc(r.culture.kind==='unknown'?'Unattributed':r.culture.name)} · ${esc(readerTimeDisplay(r))}${guideForRecord(r.id) ? " · ◈ Guide" : ""}${isModeledRecord(r) ? " · Model" : ""}</span></div>`;
       }
       const past=!context&&!exploring&&historyState(r,year)!=="active";
       button.classList.toggle("historical-card",past);
@@ -240,6 +256,15 @@ export class MapPanels {
     if (!rows.length && !context && !host.firstElementChild)
       host.innerHTML =
         '<p class="empty">No included records in this map view at this year. Pan, zoom out, change the year, or show more layers.</p>';
+    host.querySelector(":scope > .visible-cap-note")?.remove();
+    if (totalCount > rows.length) {
+      const cap = document.createElement("div");
+      cap.className = "visible-cap-note";
+      cap.innerHTML = !context
+        ? `<p class="fine">Showing ${rows.length.toLocaleString("en-US")} of ${totalCount.toLocaleString("en-US")} records. Zoom or filter to narrow.</p><button type="button" class="show-more-rows" data-show-more-rows>Show more</button>`
+        : `<p class="fine">Showing ${rows.length.toLocaleString("en-US")} of ${totalCount.toLocaleString("en-US")} undated records.</p>`;
+      host.appendChild(cap);
+    }
     // insertBefore can blur a moved node in browsers without state-preserving
     // moves. Restore the same surviving button, without scrolling it into view.
     if (focused?.isConnected && document.activeElement !== focused)

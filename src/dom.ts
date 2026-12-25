@@ -6,6 +6,12 @@ export const esc = (value: unknown): string =>
         c
       ]!,
   );
+
+/** Escape HTML and render inline *italic* species/terms cleanly without raw asterisks. */
+export const escInline = (value: unknown): string =>
+  esc(value)
+    .replace(/\*([^*\n]{2,80}?)\*/g, "<em>$1</em>")
+    .replace(/(^|\s)\*(?=[A-Za-z])/g, "$1");
 export const $ = <T extends Element = HTMLElement>(
   selector: string,
   root: ParentNode = document,
