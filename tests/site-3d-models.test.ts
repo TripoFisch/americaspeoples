@@ -65,11 +65,12 @@ test('site3DHTML renders on-demand button, classification badge, variant switche
   assert.match(mv, /Reconstructed \(~1260 CE\)/);
   assert.match(mv, /mesa-verde-cliff-palace-photogrammetry/);
   assert.match(mv, /mesa-verde-balcony-house-photogrammetry/);
-  const tulum = site3DHTML('maya-centers', manifest, media);
+  const tulum = site3DHTML('tulum', manifest, media);
   assert.match(tulum, /data-3d-variant="tulum-walled-precinct-as-is"/);
   assert.match(tulum, /data-3d-variant="tulum-walled-precinct-1450ce"/);
   assert.match(tulum, /Reconstructed \(~1450 CE\)/);
   assert.match(tulum, /tulum-photogrammetry/);
+  assert.match(site3DHTML('maya-centers', manifest, media), /tulum-walled-precinct-as-is/);
   assert.equal(site3DHTML('chaco', manifest, media), '');
   const manifestGuideIds = new Set(manifest.models.flatMap((m) => m.guideIds));
   assert.deepEqual([...guidesWith3DModels].sort(), [...manifestGuideIds].sort(), 'Deep Dives 3D badge set matches site-3d-models.json');

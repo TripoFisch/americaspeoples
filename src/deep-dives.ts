@@ -14,7 +14,7 @@ export const diveCategories=[
 export type DiveCategory=typeof diveCategories[number]['id'];
 interface DiveLink {href:string;label:'Independent movie'|'Contextual movie'|'Read guide'}
 export interface DeepDive {id:string;title:string;description:string;category:DiveCategory;atlasIds:string[];links:DiveLink[];expansion?:string;parentGuideId?:string;has3D?:boolean}
-export const guidesWith3DModels = new Set(['hovenweep-castle','hovenweep','mesa-verde','maya-centers']);
+export const guidesWith3DModels = new Set(['hovenweep-castle','hovenweep','mesa-verde','tulum','maya-centers']);
 const ALL_REGIONS = ['americas','pacific','africa','europe','asia-pacific'];
 export const diveRegionGroups = [
  {id:'global',title:'Global & Cross-Regional'},

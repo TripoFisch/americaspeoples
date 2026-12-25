@@ -19179,6 +19179,118 @@
           "title": "Library of Congress — HABS UTAH,19-ANET.V,1B- (Hovenweep House)"
         }
       ]
+    },
+    {
+      "id": "tulum",
+      "title": "Tulum (Zama)",
+      "intro": "Tulum — historically known as Zama (“place of the dawn”) — sits atop 12-meter limestone sea cliffs facing the Caribbean reef along Quintana Roo. Explore its walled Postclassic coastal precinct, compare standing ruins with a ~1450 CE reconstruction in 3D, and read the primary survey evidence.",
+      "sections": [
+        {
+          "heading": "A walled Postclassic port on the Caribbean cliff",
+          "paragraphs": [
+            {
+              "text": "Tulum’s surviving walled precinct and monumental limestone buildings belong primarily to the Late Postclassic and early colonial period (roughly 1250–1550 CE), when coastal canoe networks linked Yucatán ports with Honduras and the Gulf coast. A limestone perimeter wall encloses the north, west and south sides of the core, while steep karst cliffs and the Mesoamerican Barrier Reef protect the eastern seaward edge.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4361",
+                "https://archive.org/details/tulumanarchaeolo00loth"
+              ]
+            },
+            {
+              "text": "Although an earlier Classic-period monument (Stela 1, bearing a 564 CE Long Count date) was found at Tulum, archaeologists caution that a reset stela does not date every standing building around it. Most standing facades reflect the East Coast Postclassic architectural style, originally finished in cream-white lime stucco with cinnabar-red and Maya-blue painted friezes.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4361",
+                "https://archive.org/details/tulumanarchaeolo00loth"
+              ]
+            }
+          ],
+          "rows": [
+            {
+              "name": "El Castillo (Structure 1)",
+              "dates": "1250–1550 CE (multi-phase Postclassic core)",
+              "architecture": "Cliff-edge stepped pyramid supporting an upper temple with two seaward window openings overlooking the cove and reef gap.",
+              "limits": "Surviving stone masonry lacks its original stucco plaster and painted friezes; its navigation-beacon role is inferred from coastal alignment and reef-channel geometry.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4361",
+                "https://archive.org/details/tulumanarchaeolo00loth"
+              ]
+            },
+            {
+              "name": "Temple of the Frescoes (Structure 16)",
+              "dates": "1250–1550 CE (Postclassic stucco murals)",
+              "architecture": "Two-story central plaza shrine with a lower colonnaded gallery, sculpted corner stucco masks and preserved interior murals.",
+              "limits": "Painted interior registers are heavily weathered; reconstructions restore typical East Coast pigments rather than every lost motif.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4361",
+                "https://archive.org/details/tulumanarchaeolo00loth"
+              ]
+            },
+            {
+              "name": "Temple of the Wind (Structure 45)",
+              "dates": "1250–1550 CE (broad Postclassic horizon)",
+              "architecture": "Rounded promontory shrine perched on a limestone bluff immediately north of the sandy canoe cove.",
+              "limits": "Round shrines along the east coast are associated with wind deities (Ehecatl/Kukulkan) by architectural comparison rather than an in-situ inscription here.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4361",
+                "https://archive.org/details/tulumanarchaeolo00loth"
+              ]
+            },
+            {
+              "name": "House of the Columns & The Palace",
+              "dates": "1250–1550 CE",
+              "architecture": "Colonnaded civic halls (Structures 21 and 25) opening onto the main causeway, originally spanned by perishable beam-and-mortar or thatched roofs.",
+              "limits": "Perishable timber and palm roofing does not survive; roof forms in the ~1450 CE 3D reconstruction are survey-derived architectural interpretations.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4361",
+                "https://archive.org/details/tulumanarchaeolo00loth"
+              ]
+            },
+            {
+              "name": "Great Wall, Watchtowers & House of the Cenote",
+              "dates": "1250–1550 CE",
+              "architecture": "Three-sided defensive/boundary wall with five narrow portals and corner watchtowers, paired with the House of the Cenote beside a karst freshwater sinkhole.",
+              "limits": "The wall marks an inner elite and ceremonial precinct; residential households also extended outside the enclosure.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4361",
+                "https://archive.org/details/tulumanarchaeolo00loth"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Coastal canoe trade and freshwater karst",
+          "paragraphs": [
+            {
+              "text": "Directly beneath El Castillo’s bluff, a break in the limestone cliff creates a sheltered sandy beach cove aligned with a navigable channel through the offshore barrier reef. Dugout trading canoes could land cargo here out of the open surf, connecting maritime exchange in obsidian, salt, cacao, cotton and copper with inland Yucatán trails.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4361",
+                "https://archive.org/details/tulumanarchaeolo00loth"
+              ]
+            },
+            {
+              "text": "Because the northern Yucatán peninsula has almost no surface rivers, settlements depended on karst sinkholes (cenotes) and limestone cisterns (chultunes). Inside the northern precinct, the House of the Cenote sits directly over a freshwater source, while Casa de Chultún preserves an adjacent storage cistern.",
+              "sources": [
+                "https://lugares.inah.gob.mx/es/node/4361",
+                "https://archive.org/details/tulumanarchaeolo00loth"
+              ]
+            }
+          ],
+          "rows": []
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lugares.inah.gob.mx/es/node/4361",
+          "title": "INAH — Zona Arqueológica de Tulum"
+        },
+        {
+          "url": "https://archive.org/details/tulumanarchaeolo00loth",
+          "title": "S.K. Lothrop (1924) — Tulum: An Archaeological Study of the East Coast of Yucatan (Carnegie Institution Pub. 335)"
+        },
+        {
+          "url": "https://www.openstreetmap.org/#map=17/20.2149/-87.4294",
+          "title": "OpenStreetMap — Tulum Archaeological Zone Coastline, Walls & Monuments"
+        }
+      ]
     }
   ]
 }

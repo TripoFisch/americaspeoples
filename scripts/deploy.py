@@ -8,6 +8,7 @@ import shlex
 import sqlite3
 import subprocess
 import tarfile
+import urllib.request
 from contextlib import closing
 from datetime import datetime, timezone
 from pathlib import Path
@@ -108,6 +109,16 @@ def main() -> None:
     parser.add_argument("--host", default="webserver", help="Proxmox SSH host")
     parser.add_argument("--ctid", type=int, default=703, help="Container ID on host")
     parser.add_argument("--dry-run", action="store_true", help="Compare manifests without creating or uploading a release archive")
+    parser.add_argument(
+        "--prune",
+        action="store_true",
+        help="Verify public HTTPS health after deploy, then apply rolling release retention on CT 703",
+    )
+    parser.add_argument(
+        "--public-health-url",
+        default="https://americaspeoples.11mosswood.us/api/health",
+        help="Public HTTPS health endpoint verified before --prune runs retention",
+    )
     args = parser.parse_args()
 
     pkg = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
@@ -217,6 +228,53 @@ def main() -> None:
             capture=True,
         )
         print(apply_proc.stdout)
+        apply_result = json.loads(apply_proc.stdout)
+        receipt_path = apply_result.get("receiptPath")
+        if receipt_path:
+            if args.prune:
+                with urllib.request.urlopen(args.public_health_url, timeout=20) as resp:
+                    if resp.status != 200:
+                        raise RuntimeError(f"Public health check returned HTTP {resp.status}")
+                    pub_health = json.loads(resp.read().decode("utf-8"))
+                if pub_health.get("status") != "ok" or pub_health.get("version") != version:
+                    raise RuntimeError(
+                        f"Public health mismatch before retention: expected v{version}, got {pub_health}"
+                    )
+                prune_cmd = shlex.join(
+                    [
+                        "pct",
+                        "exec",
+                        str(args.ctid),
+                        "--",
+                        "python3",
+                        "/srv/americaspeoples/current/server/release_retention.py",
+                        "--receipt",
+                        receipt_path,
+                        "--apply",
+                    ]
+                )
+                prune_proc = run(["ssh", args.host, prune_cmd], capture=True)
+                prune_data = json.loads(prune_proc.stdout)
+                print(
+                    json.dumps(
+                        {
+                            "retention": {
+                                "applied": prune_data.get("applied"),
+                                "prunedTargets": len(prune_data.get("targets", [])),
+                                "keptCurrent": prune_data.get("keptCurrent"),
+                                "keptPrevious": prune_data.get("keptPrevious"),
+                                "freeGB": round(prune_data.get("freeBytes", 0) / 1073741824, 2),
+                            }
+                        },
+                        indent=2,
+                    )
+                )
+            else:
+                print(
+                    f"Retention not applied (pass --prune to run automatically after public health verification).\n"
+                    f"To prune old releases manually:\n"
+                    f'  ssh {args.host} "pct exec {args.ctid} -- python3 /srv/americaspeoples/current/server/release_retention.py --receipt {receipt_path} --apply"'
+                )
     finally:
         delta_tar.unlink(missing_ok=True)
         if remote_staging_started:

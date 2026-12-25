@@ -2,6 +2,13 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.45.0 — December 25, 2026
+
+Adds a dedicated **Tulum (Zama)** place guide (`sites/tulum.html`) and post-deploy retention automation (`scripts/deploy.py --prune`):
+
+- **Dedicated Tulum (Zama) place guide (`sites/tulum.html`, `data/site-guides.json`, `data/site-guide-content.json`, `data/guide-enrichment.json`, `data/guide-connections.json`):** Gives Tulum its own standalone guide under Maya Centers with primary-sourced Postclassic chronology (INAH, S.K. Lothrop 1924), coastal canoe-trade and freshwater-karst context, and all three interactive 3D models (`As It Is (2026)` ↔ `Reconstructed (~1450 CE)` + aerial photogrammetry close-up), surfaced directly in `#dives/places` and the `3D models` filter.
+- **Deploy retention automation (`scripts/deploy.py`):** Adds `--prune` (verifying public HTTPS `/api/health` matches the newly deployed version before invoking `release_retention.py --apply` on CT 703) and prints a manual retention reminder when omitted.
+
 ## 0.44.0 — December 25, 2026
 
 Publishes the December 11 guide expansion and playback streamlining together with site-wide audit fixes and 3D discoverability improvements:

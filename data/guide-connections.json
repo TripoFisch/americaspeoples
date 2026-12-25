@@ -271,6 +271,11 @@
     "maya-centers": [
       {
         "kind": "guide",
+        "id": "tulum",
+        "reason": "Visit Tulum (Zama), the walled Postclassic Caribbean port with interactive As-Is and ~1450 CE 3D models."
+      },
+      {
+        "kind": "guide",
         "id": "maya-culture",
         "reason": "Follow the writing, calendar, agriculture and sacred kingship shared across these distinct cities."
       },
@@ -288,6 +293,28 @@
         "id": "world-maize-four-corners",
         "kind": "guide",
         "reason": "Follow maize cultivation, adoption and food supply across the Americas."
+      }
+    ],
+    "tulum": [
+      {
+        "kind": "guide",
+        "id": "maya-centers",
+        "reason": "Compare Tulum’s Postclassic coastal port with Classic Maya inland capitals like Tikal, Palenque and Chichén Itzá."
+      },
+      {
+        "kind": "guide",
+        "id": "maya-culture",
+        "reason": "Explore Maya writing, calendars, religious iconography and regional trade networks."
+      },
+      {
+        "kind": "guide",
+        "id": "world-early-watercraft",
+        "reason": "Compare dugout canoe construction and coastal voyaging across world archaeological records."
+      },
+      {
+        "kind": "guide",
+        "id": "world-maize-four-corners",
+        "reason": "Follow maize cultivation and long-distance food networks across Mesoamerica and North America."
       }
     ],
     "castle-rock": [

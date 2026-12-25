@@ -2208,6 +2208,56 @@
         "https://www.nps.gov/hove/planyourvisit/upload/HOVELittleRuinTrailGuide-web.pdf": "NPS — Little Ruin Trail Guide",
         "https://home.nps.gov/places/square-tower.htm": "NPS — Square Tower"
       }
+    },
+    {
+      "id": "tulum",
+      "heading": "Reading the observed ruins alongside the ~1450 CE reconstruction",
+      "narrative": [
+        {
+          "text": "Standing gray limestone walls at Tulum preserve only the structural skeleton of a Postclassic port that sixteenth-century Spanish observers described as bright, stuccoed and visible from far out at sea. In the interactive 3D survey above, switching between As It Is (2026) and Reconstructed (~1450 CE) keeps the surveyed coastline, walls and stone plinths fixed while layering interpreted lime stucco, red and Maya-blue friezes, thatched hall roofs and landing canoes on top.",
+          "sources": [
+            "https://lugares.inah.gob.mx/es/node/4361",
+            "https://archive.org/details/tulumanarchaeolo00loth"
+          ]
+        },
+        {
+          "text": "The surrounding Quintana Roo karst also preserves much older submerged cave records (including Hoyo Negro and Chan Hol), reminding visitors that human history along this coastline stretches back to the Late Pleistocene before rising Holocene seas flooded the inland cave systems.",
+          "sources": [
+            "https://lugares.inah.gob.mx/es/node/4361"
+          ]
+        }
+      ],
+      "reading": [
+        {
+          "title": "INAH — Zona Arqueológica de Tulum",
+          "url": "https://lugares.inah.gob.mx/es/node/4361",
+          "kind": "archive",
+          "language": "Spanish",
+          "checkedAt": "2026-12-25",
+          "note": "Official Mexican National Institute of Anthropology and History site overview and monument chronology."
+        },
+        {
+          "title": "S.K. Lothrop (1924) — Tulum: An Archaeological Study of the East Coast of Yucatan",
+          "url": "https://archive.org/details/tulumanarchaeolo00loth",
+          "kind": "archive",
+          "language": "English",
+          "checkedAt": "2026-12-25",
+          "note": "Public Domain Carnegie Institution Publication 335 containing measured architectural plans, elevations and painted frieze records."
+        },
+        {
+          "title": "Wikipedia — Tulum",
+          "url": "https://en.wikipedia.org/wiki/Tulum",
+          "kind": "encyclopedia",
+          "language": "English",
+          "checkedAt": "2026-12-25",
+          "checkMethod": "Article title and existence verified; background link only, no Wikipedia text copied."
+        }
+      ],
+      "citationTitles": {
+        "https://lugares.inah.gob.mx/es/node/4361": "INAH — Zona Arqueológica de Tulum",
+        "https://archive.org/details/tulumanarchaeolo00loth": "Lothrop (1924) — Tulum, Carnegie Pub. 335",
+        "https://www.openstreetmap.org/#map=17/20.2149/-87.4294": "OpenStreetMap — Tulum Precinct"
+      }
     }
   ]
 }

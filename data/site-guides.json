@@ -251,7 +251,32 @@
       "report": "maya",
       "kind": "site",
       "relatedGuideIds": [
+        "tulum",
         "maya-culture",
+        "copan"
+      ]
+    },
+    {
+      "id": "tulum",
+      "title": "Tulum (Zama)",
+      "href": "sites/tulum.html",
+      "region": "Mexico · Quintana Roo",
+      "description": "Walled Postclassic Maya coastal port on 12 m Caribbean sea cliffs, with El Castillo, Temple of the Frescoes, and interactive 3D As-Is / ~1450 CE models.",
+      "recordIds": [
+        "city-tulum"
+      ],
+      "referenceRecordIds": [
+        "r5-hoyo-negro-individual",
+        "r7-wrobel-hoyo-negro-naia"
+      ],
+      "report": "maya",
+      "kind": "site",
+      "level": "complex",
+      "parentGuideId": "maya-centers",
+      "relatedGuideIds": [
+        "maya-centers",
+        "maya-culture",
+        "calakmul",
         "copan"
       ]
     },

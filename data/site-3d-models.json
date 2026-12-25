@@ -1019,6 +1019,7 @@
     {
       "id": "tulum-walled-precinct-as-is",
       "guideIds": [
+        "tulum",
         "maya-centers"
       ],
       "siteRecordId": "city-tulum",
@@ -1259,6 +1260,7 @@
     {
       "id": "tulum-walled-precinct-1450ce",
       "guideIds": [
+        "tulum",
         "maya-centers"
       ],
       "siteRecordId": "city-tulum",
@@ -1320,6 +1322,7 @@
     {
       "id": "tulum-photogrammetry",
       "guideIds": [
+        "tulum",
         "maya-centers"
       ],
       "siteRecordId": "city-tulum",
