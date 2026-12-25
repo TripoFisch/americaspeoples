@@ -232,7 +232,14 @@ def main() -> None:
         receipt_path = apply_result.get("receiptPath")
         if receipt_path:
             if args.prune:
-                with urllib.request.urlopen(args.public_health_url, timeout=20) as resp:
+                req = urllib.request.Request(
+                    args.public_health_url,
+                    headers={
+                        "User-Agent": "AmericasPeoples-Deploy/1.0",
+                        "Accept": "application/json",
+                    },
+                )
+                with urllib.request.urlopen(req, timeout=20) as resp:
                     if resp.status != 200:
                         raise RuntimeError(f"Public health check returned HTTP {resp.status}")
                     pub_health = json.loads(resp.read().decode("utf-8"))
