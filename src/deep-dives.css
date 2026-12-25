@@ -276,12 +276,30 @@
   flex-direction: column;
   min-width: 0;
 }
+.dive-status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
 .dive-status {
   font-size: 10px;
   letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--forest-600);
   font-weight: 700;
+}
+.dive-3d-badge {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--mist);
+  background: var(--night);
+  border: 1px solid var(--forest-500);
+  padding: 2px 7px;
+  border-radius: 999px;
 }
 .dive-card h3 {
   font: 24px/1.22 Georgia, serif;

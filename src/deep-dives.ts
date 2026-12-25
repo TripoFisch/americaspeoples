@@ -13,7 +13,8 @@ export const diveCategories=[
 ] as const;
 export type DiveCategory=typeof diveCategories[number]['id'];
 interface DiveLink {href:string;label:'Independent movie'|'Contextual movie'|'Read guide'}
-export interface DeepDive {id:string;title:string;description:string;category:DiveCategory;atlasIds:string[];links:DiveLink[];expansion?:string;parentGuideId?:string}
+export interface DeepDive {id:string;title:string;description:string;category:DiveCategory;atlasIds:string[];links:DiveLink[];expansion?:string;parentGuideId?:string;has3D?:boolean}
+export const guidesWith3DModels = new Set(['hovenweep-castle','hovenweep','mesa-verde','maya-centers']);
 const ALL_REGIONS = ['americas','pacific','africa','europe','asia-pacific'];
 export const diveRegionGroups = [
  {id:'global',title:'Global & Cross-Regional'},
@@ -81,12 +82,14 @@ export const deepDives:DeepDive[]=[
  ...topics.map(t=>{
   const linkedGuides=siteGuides.filter(g=>g.topicId===t.id);
   const atlasIds=linkedGuides.length?[...new Set(linkedGuides.flatMap(g=>atlasIdsForSiteRegion(g.region)))]:atlasIdsForStoryScenes(t.id,t.scenes);
-  return {id:'topic-'+t.id,title:t.title,description:t.description,category:topicCategory[t.id]??'subjects',atlasIds,links:[{href:'#topic/'+t.id,label:'Independent movie' as const},...linkedGuides.map(g=>({href:g.href,label:'Read guide' as const}))]};
+  const has3D=linkedGuides.some(g=>guidesWith3DModels.has(g.id));
+  return {id:'topic-'+t.id,title:t.title,description:t.description,category:topicCategory[t.id]??'subjects',atlasIds,links:[{href:'#topic/'+t.id,label:'Independent movie' as const},...linkedGuides.map(g=>({href:g.href,label:'Read guide' as const}))],...(has3D?{has3D:true}:{})};
  }),
  ...siteGuides.filter(g=>!g.topicId).map(g=>({id:'place-'+g.id,title:g.title,description:g.description,category:(g.kind==='culture'?'cultures':g.kind==='route'?'subjects':'places') as DiveCategory,
   atlasIds:atlasIdsForSiteRegion(g.region),
   links:[{href:g.href,label:'Read guide' as const},...stories.filter(s=>s.id===g.storyId).map(s=>({href:'#story/'+s.id,label:'Contextual movie' as const}))],
   ...(g.parentGuideId?{parentGuideId:g.parentGuideId}:{}),
+  ...(guidesWith3DModels.has(g.id)?{has3D:true}:{}),
   ...(expansionPlaces.has(g.id)?{expansion:'Expanded architectural detail and local chronology.'}:{})})),
  ...stories.filter(s=>!combinedStories.has(s.id)).map(s=>{
   if(!storyCategory[s.id])throw new Error('Assign a deep-dive category to story '+s.id);
@@ -95,7 +98,9 @@ export const deepDives:DeepDive[]=[
 ];
 
 function card(d:DeepDive):string{
- return `<article class="dive-card${d.links.length?'':' dive-planned'}" data-dive="${esc(d.id)}"><span class="dive-status">${d.links.length?'Available now':'Coming soon'}</span><h3>${esc(d.title)}</h3><p>${esc(d.description)}</p>${d.expansion?`<p class="dive-expansion">Guide available · ${esc(d.expansion)}</p>`:''}${d.links.length?`<div class="dive-actions">${d.links.map(l=>`<a href="${esc(l.href)}">${l.label} <span aria-hidden="true">↗</span></a>`).join('')}</div>`:''}</article>`;
+ const statusBadge=`<span class="dive-status">${d.links.length?'Available now':'Coming soon'}</span>`;
+ const badge3d=d.has3D?`<span class="dive-3d-badge" title="Includes interactive on-demand 3D models">3D model</span>`:'';
+ return `<article class="dive-card${d.links.length?'':' dive-planned'}" data-dive="${esc(d.id)}"><div class="dive-status-row">${statusBadge}${badge3d}</div><h3>${esc(d.title)}</h3><p>${esc(d.description)}</p>${d.expansion?`<p class="dive-expansion">Guide available · ${esc(d.expansion)}</p>`:''}${d.links.length?`<div class="dive-actions">${d.links.map(l=>`<a href="${esc(l.href)}">${l.label} <span aria-hidden="true">↗</span></a>`).join('')}</div>`:''}</article>`;
 }
 function countText(entries:DeepDive[]):string{
  const queued=entries.filter(d=>!d.links.length).length;
@@ -178,7 +183,7 @@ export function deepDiveIndexHTML(category?:string,returnHref='#world'):string{
  const listing=selected?`<p class="dive-count">${countText(entries)}</p>${isOriginStories?originStoriesGroupedHTML(live):diveGroupedHTML(live,'region')}${queue}`:
   `<div class="dive-category-grid">${diveCategories.map(c=>`<a class="dive-category" href="#dives/${c.id}"><span class="dive-mark" aria-hidden="true">${c.mark}</span><h3>${esc(c.title)}</h3><p>${esc(c.description)}</p><small>${countText(deepDives.filter(d=>d.category===c.id))} <span aria-hidden="true">↗</span></small></a>`).join('')}</div>`;
  const foundations=`<section class="dive-foundations" aria-label="Foundations: start anywhere"><div class="dive-foundations-head"><span class="eyebrow">FOUNDATIONS · START ANYWHERE</span><p>Reach these foundational guides and global origin studies from any region of the atlas.</p></div><div class="dive-foundations-grid"><article class="dive-foundation-card"><span class="dive-status">Human origins</span><h3>The branching human family</h3><p>Fossil hominin finds from ~7.24 million years ago onward, ancient DNA, and global dispersals across Africa and Eurasia.</p><div class="dive-actions"><a href="sites/world-human-family.html">Read guide ↗</a><a href="#origins">Interactive map ↗</a></div></article><article class="dive-foundation-card"><span class="dive-status">Deep time</span><h3>Human ancestors before 1 Ma</h3><p>Graecopithecus, Toumaï, Australopithecus, Paranthropus, Dmanisi, and the earliest Homo erectus sites.</p><div class="dive-actions"><a href="#study/pre-1ma-world">Play dated study ↗</a><a href="sites/world-pre-1ma-world.html">Read guide ↗</a></div></article><article class="dive-foundation-card"><span class="dive-status">Technology</span><h3>From the first tools to iron</h3><p>Read early stone and bone marks, meet the possible makers, and compare the first water crossings with surviving boats.</p><div class="dive-actions"><a href="sites/world-early-technology.html">Tools and makers ↗</a><a href="sites/world-early-watercraft.html">Early boats ↗</a></div></article><article class="dive-foundation-card"><span class="dive-status">Food and farming</span><h3>How farming began around the world</h3><p>Compare early fields, the foods people changed, and maize in the Four Corners.</p><div class="dive-actions"><a href="sites/world-farming-origins.html">Farming around the world ↗</a><a href="sites/world-maize-four-corners.html">Maize and the Four Corners ↗</a><a href="sites/world-animal-domestication.html">Animal domestication ↗</a></div></article><article class="dive-foundation-card"><span class="dive-status">In toto archive</span><h3>Marks on Stone: Wall &amp; Rock Art</h3><p>Illustrated global specimen archive from Lascaux caves to Nevada desert overhangs, plus North America and Africa &amp; Middle East art and settlements.</p><div class="dive-actions"><a href="sites/world-rock-art-in-toto.html">Global gallery ↗</a><a href="sites/world-north-america-rock-art.html">North America ↗</a><a href="sites/world-africa-middle-east-art-habitations.html">Africa &amp; Middle East ↗</a></div></article><article class="dive-foundation-card"><span class="dive-status">Sacred traditions</span><h3>Origin Stories worldwide</h3><p>Indigenous, oral, and written creation and emergence traditions from every major region.</p><div class="dive-actions"><a href="#dives/origin-stories">Browse traditions →</a></div></article></div></section>`;
- const regionFilter=`<div class="dive-filter-bar"><input id="dive-search" type="search" placeholder="Search all deep dives, places, peoples or eras…" aria-label="Search deep dives"><div class="dive-region-chips" role="group" aria-label="Filter deep dives by region"><button type="button" data-dive-region="all" aria-pressed="true">All regions</button><button type="button" data-dive-region="americas" aria-pressed="false">Americas</button><button type="button" data-dive-region="pacific" aria-pressed="false">Pacific</button><button type="button" data-dive-region="africa" aria-pressed="false">Africa</button><button type="button" data-dive-region="europe" aria-pressed="false">Europe</button><button type="button" data-dive-region="asia-pacific" aria-pressed="false">Asia</button></div></div><div id="dive-search-results" class="dive-search-results" hidden></div>`;
+ const regionFilter=`<div class="dive-filter-bar"><input id="dive-search" type="search" placeholder="Search all deep dives, places, 3D models, peoples or eras…" aria-label="Search deep dives"><div class="dive-region-chips" role="group" aria-label="Filter deep dives by region or format"><button type="button" data-dive-region="all" aria-pressed="true">All regions</button><button type="button" data-dive-region="3d" aria-pressed="false">3D models</button><button type="button" data-dive-region="americas" aria-pressed="false">Americas</button><button type="button" data-dive-region="pacific" aria-pressed="false">Pacific</button><button type="button" data-dive-region="africa" aria-pressed="false">Africa</button><button type="button" data-dive-region="europe" aria-pressed="false">Europe</button><button type="button" data-dive-region="asia-pacific" aria-pressed="false">Asia</button></div></div><div id="dive-search-results" class="dive-search-results" hidden></div>`;
  return `<article class="library-page deep-dive-index${isOriginStories?' origin-stories-page':''}"><div class="dive-heading"><div><span class="eyebrow">DEEP DIVES · STORIES &amp; ILLUSTRATED GUIDES</span><h2>${selected?esc(selected.title):'Choose your way in.'}</h2><p class="lead">${selected?esc(selected.description):'Illustrated essays, interactive movies, languages, and cultures. Looking for reference tables, citations, or climate data? Visit the Library.'}</p></div><div class="dive-heading-links"><a class="dive-return" href="#library">Library &amp; Reference ↗</a><a class="dive-return" href="${esc(returnHref)}">↔ Return to map</a></div></div><nav class="dive-tabs" aria-label="Deep-dive categories"><a href="#dives" ${!selected?'aria-current="page"':''}>All lists</a>${diveCategories.map(c=>`<a href="#dives/${c.id}" ${selected?.id===c.id?'aria-current="page"':''}>${c.title}</a>`).join('')}</nav>${foundations}${regionFilter}<div class="dive-listing-default">${listing}</div><aside class="dive-modes"><h3>How Deep Dives work</h3><p><strong>Contextual movies</strong> focus the shared atlas on one story while contemporary sites remain visible on the globe.</p><p><strong>Independent movies</strong> isolate a single theme on its own dedicated timeline.</p><p><strong>Illustrated guides</strong> combine terrain maps, dated finds, primary sources, and open scholarly questions.</p></aside></article>`;
 }
 /** Region chips and search on the Deep Dives index page. */
@@ -200,8 +205,12 @@ export function mountDiveFilters(main: HTMLElement): void {
       return;
     }
     const matches = deepDives.filter((d) => {
-      if (selectedRegion !== "all" && !d.atlasIds.includes(selectedRegion)) return false;
-      const hay = `${d.title} ${d.description} ${d.category} ${d.atlasIds.join(" ")}`.toLowerCase();
+      if (selectedRegion === "3d") {
+        if (!d.has3D) return false;
+      } else if (selectedRegion !== "all" && !d.atlasIds.includes(selectedRegion)) {
+        return false;
+      }
+      const hay = `${d.title} ${d.description} ${d.category} ${d.atlasIds.join(" ")} ${d.has3D ? "3d interactive 3d model lidar photogrammetry tulum" : ""}`.toLowerCase();
       return words.every((w) => hay.includes(w));
     });
     resultsHost.innerHTML =

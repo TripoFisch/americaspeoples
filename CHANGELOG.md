@@ -2,6 +2,14 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.44.0 — December 25, 2026
+
+Publishes the December 11 guide expansion and playback streamlining together with site-wide audit fixes and 3D discoverability improvements:
+
+- **New comparative & regional Deep Dives:** Publishes early stone toolmaking & watercraft (`world-early-technology.html`, `world-early-watercraft.html`), global farming & crop domestication (`world-farming-origins.html`, `world-maize-four-corners.html`), animal domestication (`world-animal-domestication.html`), Alexandria, Babylonia, Greek infrastructure, and reciprocal cross-guide connections, alongside streamlined playback and publishing.
+- **3D model discoverability (`src/deep-dives.ts`, `src/deep-dives.css`):** Adds an **Interactive 3D** badge to Deep Dive cards with bundled 3D surveys (Hovenweep Castle, Hovenweep, Mesa Verde, Tulum / Maya Centers) and a 1-click **3D models** filter chip plus `"3d"` search matching in `#dives`.
+- **Zero-404 polish (`index.html`, `scripts/site-guide-build.ts`, `scripts/site-map-opening.ts`):** Fixes the broken relative link to `guide-media/faahia-excavation-plan.jpg` in `sites/central-east-polynesia.html` (0 broken local links across all 309 generated HTML files) and adds an inline SVG atlas favicon across the app and all static guides to eliminate `/favicon.ico` 404 console errors.
+
 ## 0.43.138 — December 8, 2026
 
 Reviews ten Deep Dives from the Ethiopian and Eritrean Highlands to the Faroe Islands. Adds site navigation, archaeology and source comparisons, revised maps and credited images. Aligns the Iyonda-Centre location with its excavation report.

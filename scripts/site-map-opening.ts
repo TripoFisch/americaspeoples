@@ -563,7 +563,7 @@ const openings: Partial<Record<string,Opening>> = {
       ]},
     ],
     links:[
-      {label:'Faʻahia excavation plan',href:'../guide-media/faahia-excavation-plan.jpg'},
+      {label:'Faʻahia excavation plan',href:'guide-media/faahia-excavation-plan.jpg'},
       {label:'Taputapuātea heritage maps',href:'https://whc.unesco.org/en/list/1529/maps/'},
       {label:'Read the Cook Islands church proclamation',href:'https://www.cicc.net.ck/images/Bicentennial2023/Proclamation.pdf#page=2'},
     ],

@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { dataset } from '../src/published-data';
 import { siteGuides } from '../src/site-guides';
+import { guidesWith3DModels } from '../src/deep-dives';
 import type { GuideMedia } from '../scripts/guide-enrichment';
 import {
   site3DHTML,
@@ -70,6 +71,8 @@ test('site3DHTML renders on-demand button, classification badge, variant switche
   assert.match(tulum, /Reconstructed \(~1450 CE\)/);
   assert.match(tulum, /tulum-photogrammetry/);
   assert.equal(site3DHTML('chaco', manifest, media), '');
+  const manifestGuideIds = new Set(manifest.models.flatMap((m) => m.guideIds));
+  assert.deepEqual([...guidesWith3DModels].sort(), [...manifestGuideIds].sort(), 'Deep Dives 3D badge set matches site-3d-models.json');
 });
 
 test('validateSite3DManifest rejects tampered hash, wrong license flag, missing fallback, unsafe URL, and unknown record', async () => {
