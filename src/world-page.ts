@@ -287,7 +287,7 @@ export function mountWorldHub(
   toggle.onclick = () => {
     flat = !flat;
     toggle.setAttribute("aria-pressed", String(flat));
-    toggle.textContent = flat ? "Show globe" : "Show all regions";
+    toggle.textContent = flat ? "Show globe" : "Flat map";
     host.querySelector<HTMLButtonElement>("#world-west")!.disabled = flat;
     host.querySelector<HTMLButtonElement>("#world-east")!.disabled = flat;
     draw();

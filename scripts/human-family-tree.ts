@@ -6,6 +6,7 @@ import { esc } from "../src/dom";
 import { mapViewerStart } from "../src/guide-map-viewer";
 import type { WorldData, WorldEvidence, WorldSource, WorldTaxon } from "../src/world-model";
 import type { WorldGuide } from "../src/world-guide-model";
+import { APP_ORIGIN, truncateDescription, type GuideSeoOptions } from "./seo";
 
 export interface SpeciesMediaAsset {
   taxonId: string;
@@ -968,7 +969,7 @@ function renderSpeciesMap(
 }
 
 export async function buildSpeciesPages(
-  shell: (title: string, body: string, up?: string, css?: string) => string,
+  shell: (title: string, body: string, up?: string, css?: string, activeNav?: string, seo?: GuideSeoOptions) => string,
   world: WorldData,
   guides: WorldGuide[],
   land: GeoPermissibleObjects,
@@ -1111,7 +1112,32 @@ export async function buildSpeciesPages(
 
     await writeFile(
       `sites/species/${meta.id}.html`,
-      shell(`${taxon.name} · Human Family Tree`, body, "../../", sharedGuideCSS + humanFamilyTreeCSS),
+      shell(
+        `${taxon.name} · Human Family Tree`,
+        body,
+        "../../",
+        sharedGuideCSS + humanFamilyTreeCSS,
+        "#dives",
+        {
+          path: `sites/species/${meta.id}.html`,
+          description: truncateDescription(
+            `${taxon.name} (${meta.timeRangeLabel}, ${meta.region}): ${taxon.meaning}`,
+          ),
+          ogType: "article",
+          about: meta.region,
+          breadcrumbs: [
+            { name: "The Spread of Peoples", url: `${APP_ORIGIN}/` },
+            {
+              name: "The branching human family",
+              url: `${APP_ORIGIN}/sites/world-human-family.html`,
+            },
+            {
+              name: taxon.name,
+              url: `${APP_ORIGIN}/sites/species/${meta.id}.html`,
+            },
+          ],
+        },
+      ),
     );
   }
 }

@@ -85252,7 +85252,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
-        "README.md"
+        "README.md",
+        "CHANGELOG.md"
       ]
     },
     {
@@ -439652,7 +439653,8 @@
       "licenseUrls": [],
       "notes": [],
       "usedIn": [
-        "README.md"
+        "README.md",
+        "CHANGELOG.md"
       ]
     },
     {

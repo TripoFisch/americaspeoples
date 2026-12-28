@@ -41,6 +41,8 @@ import { southernOceanOpening } from './southern-ocean-opening';
 import { chacoCultureOpening } from './chaco-culture-opening';
 import { siteChronologyOpening, siteChronologyOpeningCSS } from './site-chronology-opening';
 import { incaRoadOpening, incaRoadOpeningCSS } from './inca-road-opening';
+import { APP_ORIGIN, buildArticleJsonLd, renderSeoHead, truncateDescription, type GuideSeoOptions } from './seo';
+export type { GuideSeoOptions } from './seo';
 
 const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
 /** Safe rendering for independently authored Markdown. Raw third-party research
@@ -88,10 +90,31 @@ export function guideStylesheet():string{return `${css}${guideMapViewerCSS}${gui
 /** Content hash, so browsers refetch the shared stylesheet whenever it changes. */
 const guideStylesheetVersion=():string=>createHash('sha256').update(guideStylesheet()).digest('hex').slice(0,12);
 const atlasFaviconHref = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310171A'/%3E%3Cpath d='M16 5L27 16L16 27L5 16Z' fill='none' stroke='%2372B273' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%2372B273'/%3E%3C/svg%3E";
-export function shell(title:string, body:string, up='../', pageCSS='', activeNav='#dives'):string {
+export function shell(title:string, body:string, up='../', pageCSS='', activeNav='#dives', seo?:GuideSeoOptions):string {
   const navItems:[string,string][]=[['#world','World'],['#movie','Americas'],['#atlas/pacific','Pacific'],['#atlas/africa','Africa'],['#atlas/europe','Europe'],['#atlas/asia-pacific','Asia'],['#explore','Explore'],['#dives','Deep dives'],['#physical','Climate'],['#library','Library']];
   const navHTML=navItems.map(([href,label])=>`<a href="${up}${href}"${href===activeNav?' class="active"':''}>${label}</a>`).join('');
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · The Spread of Peoples</title><link rel="icon" type="image/svg+xml" href="${atlasFaviconHref}"><link rel="stylesheet" href="${up}sites/guide.css?v=${guideStylesheetVersion()}">${pageCSS?`<style>${pageCSS}</style>`:''}</head><body><header class="topbar"><a class="brand" href="${up}#world"><span class="brand-mark" aria-hidden="true">◈</span><span><strong>The Spread of Peoples</strong><small>ALASKA BLACKFISH</small></span></a><nav aria-label="Main navigation">${navHTML}</nav><a class="header-about" href="${up}#about" aria-label="About this atlas">About ↗</a></header><main>${body}</main><footer><span>TripoFisch · The Spread of Peoples</span><nav aria-label="Atlas footer"><a href="${up}sites/sources-attributions.html">Sources &amp; licenses</a><a href="${up}#library">Library</a><a href="${up}#about">Methodology</a><a href="https://tripofisch.com/privacy/">Privacy &amp; analytics</a></nav></footer>${body.includes('data-map-viewer')?`<script type="module" src="${up}sites/guide-map-viewer.js"></script>`:''}${body.includes('data-site-3d')?`<script type="module" src="${up}sites/site-3d-viewer.js"></script>`:''}</body></html>`;
+  const pageTitle=`${title} · The Spread of Peoples`;
+  const seoHead=seo?renderSeoHead({
+    title:pageTitle,
+    description:seo.description,
+    canonicalUrl:`${APP_ORIGIN}/${seo.path.replace(/^\/+/,'')}`,
+    ogType:seo.ogType??'article',
+    robots:seo.robots,
+    keywords:seo.keywords,
+    jsonLd:seo.robots&&/^noindex\b/i.test(seo.robots)?undefined:buildArticleJsonLd({
+      title,
+      description:seo.description,
+      url:`${APP_ORIGIN}/${seo.path.replace(/^\/+/,'')}`,
+      about:seo.about,
+      schemaType:seo.schemaType??'Article',
+      breadcrumbs:seo.breadcrumbs??[
+        {name:'The Spread of Peoples',url:`${APP_ORIGIN}/`},
+        {name:'Deep Dives',url:`${APP_ORIGIN}/sites/index.html`},
+        {name:title,url:`${APP_ORIGIN}/${seo.path.replace(/^\/+/,'')}`},
+      ],
+    }),
+  }):'';
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(pageTitle)}</title>${seoHead}<link rel="icon" type="image/svg+xml" href="${atlasFaviconHref}"><link rel="stylesheet" href="${up}sites/guide.css?v=${guideStylesheetVersion()}">${pageCSS?`<style>${pageCSS}</style>`:''}</head><body><header class="topbar"><a class="brand" href="${up}#world"><span class="brand-mark" aria-hidden="true">◈</span><span><strong>The Spread of Peoples</strong><small>ALASKA BLACKFISH</small></span></a><nav aria-label="Main navigation">${navHTML}</nav><a class="header-about" href="${up}#about" aria-label="About this atlas">About ↗</a></header><main>${body}</main><footer><span>TripoFisch · The Spread of Peoples</span><nav aria-label="Atlas footer"><a href="${up}sites/sources-attributions.html">Sources &amp; licenses</a><a href="${up}#library">Library</a><a href="${up}#about">Methodology</a><a href="https://tripofisch.com/privacy/">Privacy &amp; analytics</a></nav></footer>${body.includes('data-map-viewer')?`<script type="module" src="${up}sites/guide-map-viewer.js"></script>`:''}${body.includes('data-site-3d')?`<script type="module" src="${up}sites/site-3d-viewer.js"></script>`:''}</body></html>`;
 }
 const links = (urls:string[]) => `<span class="source-links">${urls.map((u,i) => `<a href="${safeSourceURL(u)}">Source ${i+1} ↗</a>`).join(' ')}</span>`;
 export async function buildSiteGuides():Promise<void> {
@@ -136,7 +159,11 @@ export async function buildSiteGuides():Promise<void> {
   const reports = new Map(reviews.map(r => [r.id,r]));
   await mkdir('sites/reports',{recursive:true});
   for(const review of reviews) {
-    await writeFile(`sites/reports/${review.id}.html`,shell(review.title,researchStatusHTML(review),'../../'));
+    await writeFile(`sites/reports/${review.id}.html`,shell(review.title,researchStatusHTML(review),'../../','',undefined,{
+      path:`sites/reports/${review.id}.html`,
+      description:`Literature discovery and source access notice for ${review.title}.`,
+      robots:'noindex,follow',
+    }));
     if(review.publication==='original-source-review'){
       await writeFile(`sites/reports/${review.id}.md`,`# ${review.title}\n\nThis study uses original publications and institutional records. Source-check notes are retained privately; public guides present independently authored summaries and source links.\n\n[Coverage review and source decisions](${review.url})\n`);
       continue;
@@ -258,10 +285,37 @@ export async function buildSiteGuides():Promise<void> {
       <div id="architecture">${sections}</div><section id="evidence"><h2>Places, finds and events on the map</h2>${evidence||'<p>The linked scholarly sources provide background. Map entries use evidence with qualified dates and locations.</p>'}</section>
       ${crossLinks}${related}${furtherReading}
       <section id="research"><h2>Research source</h2><p><a href="reports/${esc(review.id)}.html">Research source and access status ↗</a></p><p>${review.publication==='original-source-review'?'This guide uses original publications and institutional records.':'Consensus helped locate literature for this guide. Access to its research may require an account.'}</p></section>
-      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', (villagePlans?villagePlanCSS:'')+(opening||houseOpening?siteMapOpeningCSS:'')+(chronologyOpening?siteChronologyOpeningCSS:'')+(incaRoads?incaRoadOpeningCSS:'')));
+      <section id="sources"><h2>Page sources</h2><ul>${content.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)} ↗</a></li>`).join('')}</ul></section>`.replace(/^[ \t]+$/gm,''), '../', (villagePlans?villagePlanCSS:'')+(opening||houseOpening?siteMapOpeningCSS:'')+(chronologyOpening?siteChronologyOpeningCSS:'')+(incaRoads?incaRoadOpeningCSS:''), '#dives', {
+      path:guide.href,
+      description:truncateDescription(content.intro ?? guide.description),
+      ogType:'article',
+      about:guide.region,
+      breadcrumbs:[
+        {name:'The Spread of Peoples',url:`${APP_ORIGIN}/`},
+        {name:'Deep Dives',url:`${APP_ORIGIN}/sites/index.html`},
+        {name:guide.title,url:`${APP_ORIGIN}/${guide.href.replace(/^\/+/,'')}`},
+      ],
+    }));
   }
-  await buildSourceAttributions((title,body)=>shell(title,body,undefined,undefined,'#library'));
+  await buildSourceAttributions((title,body,seo)=>shell(title,body,undefined,undefined,'#library',seo));
   const world=await buildWorldGuides(shell,connectionTargets);
-  await writeFile('sites/guide-reuse.html',shell('Guide writing and image reuse',researchMarkdown(await readFile('docs/guide-reuse.md','utf8')),undefined,undefined,'#library'));
-  await writeFile('sites/index.html',shell('Place and culture guides',`<h1>Place and culture guides</h1><p><a href="../#dives">Browse all deep dives: Subjects, Places, Languages and Cultures</a></p><h2>Across the human atlases</h2><ul>${world.map(g=>`<li><a href="${g.id}.html">${esc(g.title)}</a></li>`).join('')}</ul>${['site','route','culture'].map(kind=>`<h2>${kind==='site'?'Places and complexes':kind==='route'?'Sea routes and maritime histories':'Cultures and civilizations'}</h2><ul>${guides.filter(g=>(g.kind??'site')===kind).map(g=>`<li><a href="${esc(g.id)}.html">${esc(g.title)}</a> — ${esc(g.region)}</li>`).join('')}</ul>`).join('')}`));
+  await writeFile('sites/guide-reuse.html',shell('Guide writing and image reuse',researchMarkdown(await readFile('docs/guide-reuse.md','utf8')),undefined,undefined,'#library',{
+    path:'sites/guide-reuse.html',
+    description:'How The Spread of Peoples writes deep-dive guides, checks primary sources, and handles third-party image reuse and licenses.',
+    schemaType:'WebPage',
+    breadcrumbs:[
+      {name:'The Spread of Peoples',url:`${APP_ORIGIN}/`},
+      {name:'Guide writing and image reuse',url:`${APP_ORIGIN}/sites/guide-reuse.html`},
+    ],
+  }));
+  await writeFile('sites/index.html',shell('Place and culture guides',`<h1>Place and culture guides</h1><p><a href="../#dives">Browse all deep dives: Subjects, Places, Languages and Cultures</a></p><h2>Across the human atlases</h2><ul>${world.map(g=>`<li><a href="${g.id}.html">${esc(g.title)}</a></li>`).join('')}</ul>${['site','route','culture'].map(kind=>`<h2>${kind==='site'?'Places and complexes':kind==='route'?'Sea routes and maritime histories':'Cultures and civilizations'}</h2><ul>${guides.filter(g=>(g.kind??'site')===kind).map(g=>`<li><a href="${esc(g.id)}.html">${esc(g.title)}</a> — ${esc(g.region)}</li>`).join('')}</ul>`).join('')}`,'../','','#dives',{
+    path:'sites/index.html',
+    description:'Complete directory of source-linked archaeological, historical, maritime, cultural, and human-origins deep dives across five regional atlases.',
+    ogType:'website',
+    schemaType:'CollectionPage',
+    breadcrumbs:[
+      {name:'The Spread of Peoples',url:`${APP_ORIGIN}/`},
+      {name:'Place and culture guides',url:`${APP_ORIGIN}/sites/index.html`},
+    ],
+  }));
 }

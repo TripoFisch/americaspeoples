@@ -63,13 +63,13 @@ async function seekChange(target,d,first,last){
 async function inspectRecord(record){
  await showFacts();
  await page.locator('#family-evidence-list [data-world-item="'+record.id+'"]').click();
- assert.equal(await page.locator('#family-detail h2').textContent(),record.title);
- assert.equal(await page.locator('#family-detail .family-limits').textContent(),record.limits);
- const links=await page.locator('#family-detail .family-sources a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
+ assert.equal(await page.locator('#family-popup h2').textContent(),record.title);
+ assert.equal(await page.locator('#family-popup .family-limits').textContent(),record.limits);
+ const links=await page.locator('#family-popup .family-sources a').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')));
  const expected=record.sourceIds.map(id=>data.sources.find(s=>s.id===id).url);
  assert.ok(links.length>0,record.id+' exposes sources');
  assert.ok(links.every(url=>expected.includes(url)),record.id+' sources belong to selected record');
- assert.ok((await page.locator('#family-detail .family-sources small').allTextContents()).every(text=>text.trim().length>0),'Access limits remain visible');
+ assert.ok((await page.locator('#family-popup .family-sources small').allTextContents()).every(text=>text.trim().length>0),'Access limits remain visible');
 }
 async function activeConnections(d,year){
  const expected=d.waves.filter(w=>w.start<=year&&year<=w.end).map(w=>w.id).sort();
@@ -111,7 +111,7 @@ try{
   assert.ok(cardText.includes(region.records.toLocaleString('en-US')),region.id+' card shows event/record count');
  }
  const sphere=await page.locator('#world-globe .world-ocean').getAttribute('d');
- await page.getByRole('button',{name:'Show all regions',exact:true}).click();
+ await page.getByRole('button',{name:'Flat map',exact:true}).click();
  assert.equal(await page.locator('#world-projection').getAttribute('aria-pressed'),'true');
  assert.notEqual(await page.locator('#world-globe .world-ocean').getAttribute('d'),sphere);
  assert.equal(await page.locator('#world-globe .world-map-region').count(),summary.regions.length);
@@ -119,11 +119,11 @@ try{
   const badgeText=await page.locator('#world-globe .world-map-region[data-region="'+region.id+'"]').textContent();
   assert.ok(badgeText.includes('refs')&&badgeText.includes('events'),region.id+' globe label shows stats');
  }
- assert.equal(await page.getByRole('button',{name:'Rotate west',exact:true}).isDisabled(),true);
- assert.equal(await page.getByRole('button',{name:'Rotate east',exact:true}).isDisabled(),true);
+ assert.equal(await page.locator('#world-west').isDisabled(),true);
+ assert.equal(await page.locator('#world-east').isDisabled(),true);
  await page.getByRole('button',{name:'Show globe',exact:true}).click();
  assert.equal(await page.locator('#world-projection').getAttribute('aria-pressed'),'false');
- assert.equal(await page.getByRole('button',{name:'Rotate east',exact:true}).isEnabled(),true);
+ assert.equal(await page.locator('#world-east').isEnabled(),true);
 
  assert.equal(await page.locator('.world-dives-note a[href="#dives"]').count(),1,'World page links to Deep Dives directory');
  await openPlayer('#origins');

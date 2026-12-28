@@ -24,7 +24,7 @@ try{
   assert.equal(await page.locator('.atlas-coming-soon').count(),0);
   assert.equal(await page.locator('#family-play').isVisible(),true);
   const evidence=world.evidence.filter(e=>e.regionIds.includes(atlas));
-  assert.ok((await page.locator('#family-map-banner').textContent()).includes(evidence.length+' evidence anchors'));
+  assert.ok((await page.locator('#family-map-banner').textContent()).includes(evidence.length.toLocaleString('en-US')+' finds'));
   assert.equal(await page.locator('.family-study-links').count(),0);
   const familyHrefs=await page.locator('#family-guide-list a').evaluateAll(links=>links.map(a=>a.getAttribute('href')));
   for(const guide of index.filter(g=>g.atlasIds.includes(atlas)))assert.ok(familyHrefs.includes('sites/'+guide.id+'.html'),atlas+' missing guide '+guide.id);
@@ -74,8 +74,8 @@ try{
    assert.deepEqual(await img.evaluate(image=>[image.naturalWidth,image.naturalHeight]),[source.width,source.height]);
    assert.ok((await img.getAttribute('alt'))?.length>20);
   }
-  assert.equal(await media.getByRole('link',{name:'Image source',exact:true}).count(),2);
-  assert.equal(await media.getByRole('link',{name:'Full-size image',exact:true}).count(),2);
+  assert.equal(await media.getByRole('link',{name:'Source ↗',exact:true}).count(),2);
+  assert.equal(await media.locator('a.world-media-link').count(),2);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   await media.screenshot({path:`test-results/${id}-media-phone.png`});
  }

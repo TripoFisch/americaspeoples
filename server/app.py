@@ -66,6 +66,8 @@ class AtlasHandler(SimpleHTTPRequestHandler):
         **SimpleHTTPRequestHandler.extensions_map,
         '.glb':'model/gltf-binary',
         '.gltf':'model/gltf+json',
+        '.xml':'application/xml; charset=utf-8',
+        '.txt':'text/plain; charset=utf-8',
     }
     def __init__(self,*args,**kwargs):
         super().__init__(*args,directory=str(args[2].webroot),**kwargs)

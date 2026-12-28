@@ -15,6 +15,7 @@ import {earlyToolMakersHTML} from './early-tool-makers';
 import {guideConnectionsHTML,type GuideTarget} from './guide-connections';
 import {topics} from '../src/topic-dives';
 import {buildSpeciesPages,humanFamilyTreeCSS,humanFamilyOverviewCSS,loadSpeciesMedia,renderHumanFamilyOverview,renderHumanFamilyTreeSection} from './human-family-tree';
+import {APP_ORIGIN,truncateDescription,type GuideSeoOptions} from './seo';
 
 type Terrain={id:string;bounds:number[];file:string;sha256:string;pixels:number[];sampleSpacingMeters:number;contourIntervalMeters:number};
 const atlasNames={americas:'Americas',pacific:'Australia & Pacific',africa:'Africa & Middle East',europe:'Europe & Mediterranean','asia-pacific':'Asia'};
@@ -241,7 +242,7 @@ const featureMediaIds:Partial<Record<string,string>>={
  'world-roman-cities':'pont-du-gard-aqueduct',
  'world-roman-transformations':'theodosian-walls-constantinople',
 };
-export async function buildWorldGuides(shell:(title:string,body:string,up?:string,css?:string)=>string, connectionTargets:GuideTarget[]=[]){
+export async function buildWorldGuides(shell:(title:string,body:string,up?:string,css?:string,activeNav?:string,seo?:GuideSeoOptions)=>string, connectionTargets:GuideTarget[]=[]){
  const guides=await readWorldGuides();
  const writing=await copyWritingAssets();
  const media=await copyWorldGuideMedia();
@@ -312,7 +313,18 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
   const toolMakers=guide.id==='world-early-technology'?earlyToolMakersHTML(speciesMedia):'';
   const flatMedia=guide.id==='world-africa-middle-east-art-habitations'?worldGuideMediaHTML(guide.id,media.filter(image=>image.id==='nefud-jebel-misma-engravings')):galleryHTML?'':worldGuideMediaHTML(guide.id,media,excludedMediaId);
   const siteConnections=connectionTargets.length?guideConnectionsHTML(guide.id,connectionTargets,topics):'';
-  await writeFile(`sites/${guide.id}.html`,shell(guide.title,worldGuideHTML(guide,guides,overviewMap?overviewLand:land,map,connectionsHTML,overviewMap?undefined:rivers,writingHTML,toolMakers+flatMedia,galleryHTML,familyTreeHTML,feature,siteConnections),'../',worldGuideCSS+worldGuideOpeningCSS+worldGuideMediaCSS+(pairs.length?writingCollectionCSS:'')+(galleryHTML?rockArtGalleryCSS:'')+(familyTreeHTML?humanFamilyTreeCSS+humanFamilyOverviewCSS:'')));
+  const crumbLabel=guide.atlasIds.length>=3?'Global':guide.atlasIds.map(a=>atlasNames[a]).join(' · ');
+  await writeFile(`sites/${guide.id}.html`,shell(guide.title,worldGuideHTML(guide,guides,overviewMap?overviewLand:land,map,connectionsHTML,overviewMap?undefined:rivers,writingHTML,toolMakers+flatMedia,galleryHTML,familyTreeHTML,feature,siteConnections),'../',worldGuideCSS+worldGuideOpeningCSS+worldGuideMediaCSS+(pairs.length?writingCollectionCSS:'')+(galleryHTML?rockArtGalleryCSS:'')+(familyTreeHTML?humanFamilyTreeCSS+humanFamilyOverviewCSS:''),'#dives',{
+   path:`sites/${guide.id}.html`,
+   description:truncateDescription(guide.description||guide.intro),
+   ogType:'article',
+   about:crumbLabel,
+   breadcrumbs:[
+    {name:'The Spread of Peoples',url:`${APP_ORIGIN}/`},
+    {name:'Deep Dives',url:`${APP_ORIGIN}/sites/index.html`},
+    {name:guide.title,url:`${APP_ORIGIN}/sites/${guide.id}.html`},
+   ],
+  }));
  }
  await buildSpeciesPages(shell,world,guides,land,speciesMedia,worldGuideCSS);
  return guides;

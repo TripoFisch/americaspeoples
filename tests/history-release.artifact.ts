@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {readFile, access} from 'node:fs/promises';
 import {unzipSync,strFromU8} from 'fflate';
 import {version} from '../package.json';
 import {dataset} from '../src/published-data';
@@ -60,4 +60,66 @@ test('the interface guide ships with its public About link',async()=>{
  assert.ok(files['americas-peoples/web/docs/ui-redesign.md']);
  assert.match(strFromU8(guide),/Watch and Explore/);
  assert.match(strFromU8(guide),/Conflict coverage is incomplete/);
+});
+
+test('SEO crawl files, sitemaps, llms.txt, canonical tags, and JSON-LD ship in dist and self-host zip', async () => {
+  const files = unzipSync(await readFile(`release/americas-peoples-v${version}-selfhost.zip`));
+  for (const rel of [
+    'robots.txt',
+    'sitemap.xml',
+    'llms.txt',
+    'tripofisch-site/spread-of-peoples/sitemap.xml',
+    'tripofisch-site/spread-of-peoples/llms.txt',
+  ]) {
+    await access(`dist/${rel}`);
+    assert.ok(files[`americas-peoples/web/${rel}`], `selfhost zip missing ${rel}`);
+  }
+
+  const robots = await readFile('dist/robots.txt', 'utf8');
+  assert.match(robots, /Content-Signal:\s*search=yes,\s*ai-input=yes,\s*ai-train=yes/);
+  assert.match(robots, /Allow:\s*\//);
+  assert.match(robots, /Disallow:\s*\/api\//);
+  assert.match(robots, /Sitemap:\s*https:\/\/americaspeoples\.11mosswood\.us\/sitemap\.xml/);
+
+  const sitemap = await readFile('dist/sitemap.xml', 'utf8');
+  const locs = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+  assert.ok(locs.length >= 320, `expected >= 320 sitemap URLs, got ${locs.length}`);
+  for (const loc of locs) {
+    assert.ok(!loc.includes('evidence-appendix.html'), `excluded dump in sitemap: ${loc}`);
+    assert.ok(!loc.includes('/sites/reports/'), `noindex report in sitemap: ${loc}`);
+    assert.ok(!loc.includes('/docs/intake/'), `intake notice in sitemap: ${loc}`);
+    const pathname = new URL(loc).pathname;
+    const localPath = pathname === '/' ? 'dist/index.html' : `dist${pathname}`;
+    await access(localPath);
+  }
+
+  const summary = JSON.parse(await readFile('dist/world-summary.json', 'utf8'));
+  const llms = await readFile('dist/llms.txt', 'utf8');
+  assert.ok(llms.includes(summary.records.toLocaleString('en-US')), 'llms.txt includes live record count');
+  assert.ok(llms.includes(summary.references.toLocaleString('en-US')), 'llms.txt includes live reference count');
+  assert.ok(llms.includes(summary.guides.toLocaleString('en-US')), 'llms.txt includes live guide count');
+
+  for (const rel of [
+    'index.html',
+    'sites/chaco-culture.html',
+    'sites/world-human-family.html',
+    'sites/species/homo-neanderthalensis.html',
+    'sites/sources-attributions.html',
+    'docs/history-update.html',
+    'docs/coverage-audit.html',
+  ]) {
+    const html = await readFile(`dist/${rel}`, 'utf8');
+    assert.match(html, /<link\s+rel="canonical"\s+href="https:\/\/americaspeoples\.11mosswood\.us\//, `${rel} canonical`);
+    assert.match(html, /<meta\s+name="description"\s+content="/, `${rel} description`);
+    assert.match(html, /<meta\s+name="robots"\s+content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"/, `${rel} robots`);
+    assert.match(html, /<link\s+rel="alternate"\s+type="text\/markdown"\s+href="https:\/\/americaspeoples\.11mosswood\.us\/llms\.txt"/, `${rel} llms.txt link`);
+    assert.match(html, /property="og:title"/, `${rel} og:title`);
+    const ld = html.match(/<script type="application\/ld\+json">(.*?)<\/script>/);
+    assert.ok(ld, `${rel} JSON-LD`);
+    assert.equal(JSON.parse(ld[1])['@context'], 'https://schema.org', `${rel} valid JSON-LD`);
+  }
+
+  const report = await readFile('dist/sites/reports/cahokia.html', 'utf8');
+  assert.match(report, /<meta name="robots" content="noindex,follow">/);
+  assert.match(report, /<link rel="canonical" href="https:\/\/americaspeoples\.11mosswood\.us\/sites\/reports\/cahokia\.html">/);
 });

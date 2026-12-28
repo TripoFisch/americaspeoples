@@ -11,6 +11,7 @@ import {validateEuropeBoundaries,type EuropeBoundaryBundle} from '../src/europe-
 import type {BoundarySource} from '../src/boundaries';
 import type {WorldGuideMedia} from './world-guide-media';
 import type {Site3DManifest} from './site-3d-build';
+import { APP_ORIGIN, type GuideSeoOptions } from './seo';
 
 type Source = { url: string; title?: string; authors?: string; doi?: string };
 type AttributionInputs = {
@@ -217,12 +218,21 @@ export const sourceAttributionScript = `const search=document.getElementById('so
 
 export const attributionCSS = '#source-search{display:block;width:min(100%,760px);font:inherit;padding:.8rem;margin-top:.6rem;border:1px solid #8E99A0;border-radius:4px}.attribution-table{font-size:.85rem;table-layout:fixed}.attribution-table th:first-child{width:44%}.attribution-table th:last-child{width:24%}.attribution-table th[scope=row]{background:#F2F6F8;font-weight:500}.source-urls{font-size:.75rem;margin-top:.5rem;overflow-wrap:anywhere}.source-number{font-size:.7rem;color:#525D64}.attribution-table td p{margin:.5rem 0}.attribution-table details{padding:.4rem;border:0;margin:0}.attribution-table li{overflow-wrap:anywhere}.attribution-table tr[hidden]{display:none}#third-party-notices,#project-license{max-width:95ch}#third-party-notices pre{white-space:pre-wrap}@media(max-width:650px){.attribution-table{min-width:750px}}';
 
-export async function buildSourceAttributions(shell: (title: string, body: string) => string): Promise<void> {
+export async function buildSourceAttributions(shell: (title: string, body: string, seo?: GuideSeoOptions) => string): Promise<void> {
   const inputs = await loadAttributionInputs();
   const entries = collectSourceAttributions(inputs);
   const [thirdParty, projectLicense] = await Promise.all([readFile('THIRD_PARTY.md','utf8'),readFile('LICENSE.md','utf8')]);
   await mkdir('sites',{recursive:true});
   await writeFile('sites/sources-attributions.js',sourceAttributionScript);
-  await writeFile('sites/sources-attributions.html',shell('Sources, attributions & licenses',sourceAttributionHTML(entries,thirdParty,projectLicense)));
+  await writeFile('sites/sources-attributions.html',shell('Sources, attributions & licenses',sourceAttributionHTML(entries,thirdParty,projectLicense),{
+    path:'sites/sources-attributions.html',
+    description:`Complete register of ${entries.length.toLocaleString('en-US')} cited primary publications, datasets, maps, photographs, and open reuse licenses behind The Spread of Peoples.`,
+    ogType:'website',
+    schemaType:'Dataset',
+    breadcrumbs:[
+      {name:'The Spread of Peoples',url:`${APP_ORIGIN}/`},
+      {name:'Sources, attributions & licenses',url:`${APP_ORIGIN}/sites/sources-attributions.html`},
+    ],
+  }));
   await writeFile('sites/sources-attributions.json',JSON.stringify({generatedAt:'2026-11-18',scope:'Canonical and Europe evidence records, guide citations and images, boundary data, public data metadata and third-party notices',entries},null,2)+'\n');
 }

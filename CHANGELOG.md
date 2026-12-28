@@ -2,6 +2,14 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.46.1 — December 28, 2026
+
+Aligns **The Spread of Peoples / Americas Peoples** (`https://americaspeoples.11mosswood.us/` and `https://tripofisch.com/spread-of-peoples/`) with `tripofisch.com`'s SEO, Content Signals, sitemap, `llms.txt`, social metadata, and Schema.org JSON-LD setup:
+
+- **Shared SEO & crawlability module (`scripts/seo.ts`, `scripts/build.ts`):** Generates `robots.txt` (`Content-Signal: search=yes, ai-input=yes, ai-train=yes`, `Allow: /`, `Disallow: /api/`, `Sitemap:`), a 327-URL `sitemap.xml` (excluding `evidence-appendix.html`, `sites/reports/`, and `docs/intake/`), and a dynamic `llms.txt` index with live counts, regional stats, studies, guides, all 28 hominin species profiles, docs, and static JSON endpoints, plus `spread-of-peoples/{sitemap.xml,llms.txt}`.
+- **Structured metadata across all pages (`index.html`, `scripts/site-guide-build.ts`, `scripts/source-attribution-build.ts`, `scripts/world-guide-build.ts`, `scripts/human-family-tree.ts`, `src/world-website.ts`):** Adds canonical URLs, `meta description`, `robots` (`max-image-preview:large,max-snippet:-1,max-video-preview:-1`), Open Graph / Twitter cards, `llms.txt` alternate links, and Schema.org JSON-LD across the app entry page, all regional/world/species guides, the source register, docs, and the `tripofisch.com/spread-of-peoples/` hub (marking thin `sites/reports/*.html` notices `noindex,follow`).
+- **Server MIME types & tests (`server/app.py`, `scripts/static-server.mjs`, `tests/seo-alignment.test.ts`, `tests/history-release.artifact.ts`):** Explicitly registers `.xml` and `.txt` MIME types, adds SEO unit and built-artifact verification tests, and aligns stale UI-copy assertions in `tests/world.browser.mjs` and `tests/world-guides.browser.mjs` (`Flat map` toggle label and `finds` banner text).
+
 ## 0.45.0 — December 25, 2026
 
 Adds a dedicated **Tulum (Zama)** place guide (`sites/tulum.html`) and post-deploy retention automation (`scripts/deploy.py --prune`):
