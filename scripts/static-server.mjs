@@ -46,6 +46,14 @@ export function createStaticServer(directory, options = {}) {
       return;
     }
     try {
+      if (req.url === "/u/script.js") {
+        const stub = Buffer.from("/* local test stub */\n", "utf8");
+        res.setHeader("Content-Type", "text/javascript; charset=utf-8");
+        res.setHeader("Content-Length", stub.length);
+        res.writeHead(200);
+        res.end(req.method === "HEAD" ? undefined : stub);
+        return;
+      }
       if(req.url.startsWith('/api/')){
         const port=await ready;
         const upstream=await fetch(`http://127.0.0.1:${port}${req.url}`,{method:req.method});

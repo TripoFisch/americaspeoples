@@ -20,6 +20,7 @@ if (!supported) {
   );
 } else {
   let generation=0,dispose:(()=>void)|undefined;
+  initAnalytics();
   async function open(){
     const current=++generation;dispose?.();dispose=undefined;
     const destination=worldRoute(location.hash);
@@ -42,6 +43,7 @@ if (!supported) {
   }
   window.addEventListener('hashchange',open);void open();
 }
+import { initAnalytics } from "./analytics";
 import { initializeDataset } from "./client-data";
 import { initializePhysical } from "./physical";
 import {worldRoute} from './world-model';

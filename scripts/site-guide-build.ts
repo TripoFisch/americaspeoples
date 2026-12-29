@@ -90,10 +90,36 @@ export function guideStylesheet():string{return `${css}${guideMapViewerCSS}${gui
 /** Content hash, so browsers refetch the shared stylesheet whenever it changes. */
 const guideStylesheetVersion=():string=>createHash('sha256').update(guideStylesheet()).digest('hex').slice(0,12);
 const atlasFaviconHref = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310171A'/%3E%3Cpath d='M16 5L27 16L16 27L5 16Z' fill='none' stroke='%2372B273' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%2372B273'/%3E%3C/svg%3E";
+const UMAMI_WEBSITE_ID = '1d33ce1e-1cb0-4299-8b30-9bbe3fc50a47';
+const guideAnalyticsJS = `(function(){
+  if (location.protocol !== 'http:' && location.protocol !== 'https:') return;
+  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') return;
+  function disabled(){ try { return localStorage.getItem('umami.disabled') === '1'; } catch { return false; } }
+  if (disabled()) return;
+  function bucket(s){ return s<5?'<5s':s<15?'5-15s':s<30?'15-30s':s<60?'30-60s':s<180?'1-3m':s<600?'3-10m':'10m+'; }
+  var activeMs = 0;
+  var visibleSince = document.visibilityState === 'visible' ? performance.now() : null;
+  var flushed = false;
+  function pause(){ if (visibleSince !== null) { activeMs += Math.max(0, performance.now() - visibleSince); visibleSince = null; } }
+  function resume(){ if (document.visibilityState === 'visible' && visibleSince === null) visibleSince = performance.now(); }
+  function flush(){
+    pause();
+    var seconds = Math.round(activeMs / 1000);
+    if (!flushed && seconds >= 5 && !disabled() && window.umami && typeof window.umami.track === 'function') {
+      flushed = true;
+      try { window.umami.track('engaged_time', { page: location.pathname, seconds: seconds, bucket: bucket(seconds) }); } catch {}
+    }
+    activeMs = 0;
+  }
+  document.addEventListener('visibilitychange', function(){ if (document.visibilityState === 'hidden') flush(); else { flushed = false; resume(); } });
+  window.addEventListener('pagehide', flush);
+})();\n`;
 export function shell(title:string, body:string, up='../', pageCSS='', activeNav='#dives', seo?:GuideSeoOptions):string {
   const navItems:[string,string][]=[['#world','World'],['#movie','Americas'],['#atlas/pacific','Pacific'],['#atlas/africa','Africa'],['#atlas/europe','Europe'],['#atlas/asia-pacific','Asia'],['#explore','Explore'],['#dives','Deep dives'],['#physical','Climate'],['#library','Library']];
   const navHTML=navItems.map(([href,label])=>`<a href="${up}${href}"${href===activeNav?' class="active"':''}>${label}</a>`).join('');
   const pageTitle=`${title} · The Spread of Peoples`;
+  const isNoindex=Boolean(seo?.robots&&/^noindex\b/i.test(seo.robots));
+  const analyticsHead=isNoindex?'':`<script defer src="/u/script.js" data-website-id="${UMAMI_WEBSITE_ID}" data-host-url="/u" data-domains="americaspeoples.11mosswood.us" data-do-not-track="true" data-performance="true"></script><script defer src="${up}sites/guide-analytics.js"></script>`;
   const seoHead=seo?renderSeoHead({
     title:pageTitle,
     description:seo.description,
@@ -101,7 +127,7 @@ export function shell(title:string, body:string, up='../', pageCSS='', activeNav
     ogType:seo.ogType??'article',
     robots:seo.robots,
     keywords:seo.keywords,
-    jsonLd:seo.robots&&/^noindex\b/i.test(seo.robots)?undefined:buildArticleJsonLd({
+    jsonLd:isNoindex?undefined:buildArticleJsonLd({
       title,
       description:seo.description,
       url:`${APP_ORIGIN}/${seo.path.replace(/^\/+/,'')}`,
@@ -114,11 +140,12 @@ export function shell(title:string, body:string, up='../', pageCSS='', activeNav
       ],
     }),
   }):'';
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(pageTitle)}</title>${seoHead}<link rel="icon" type="image/svg+xml" href="${atlasFaviconHref}"><link rel="stylesheet" href="${up}sites/guide.css?v=${guideStylesheetVersion()}">${pageCSS?`<style>${pageCSS}</style>`:''}</head><body><header class="topbar"><a class="brand" href="${up}#world"><span class="brand-mark" aria-hidden="true">◈</span><span><strong>The Spread of Peoples</strong><small>ALASKA BLACKFISH</small></span></a><nav aria-label="Main navigation">${navHTML}</nav><a class="header-about" href="${up}#about" aria-label="About this atlas">About ↗</a></header><main>${body}</main><footer><span>TripoFisch · The Spread of Peoples</span><nav aria-label="Atlas footer"><a href="${up}sites/sources-attributions.html">Sources &amp; licenses</a><a href="${up}#library">Library</a><a href="${up}#about">Methodology</a><a href="https://tripofisch.com/privacy/">Privacy &amp; analytics</a></nav></footer>${body.includes('data-map-viewer')?`<script type="module" src="${up}sites/guide-map-viewer.js"></script>`:''}${body.includes('data-site-3d')?`<script type="module" src="${up}sites/site-3d-viewer.js"></script>`:''}</body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(pageTitle)}</title>${seoHead}${analyticsHead}<link rel="icon" type="image/svg+xml" href="${atlasFaviconHref}"><link rel="stylesheet" href="${up}sites/guide.css?v=${guideStylesheetVersion()}">${pageCSS?`<style>${pageCSS}</style>`:''}</head><body><header class="topbar"><a class="brand" href="${up}#world"><span class="brand-mark" aria-hidden="true">◈</span><span><strong>The Spread of Peoples</strong><small>ALASKA BLACKFISH</small></span></a><nav aria-label="Main navigation">${navHTML}</nav><a class="header-about" href="${up}#about" aria-label="About this atlas">About ↗</a></header><main>${body}</main><footer><span>TripoFisch · The Spread of Peoples</span><nav aria-label="Atlas footer"><a href="${up}sites/sources-attributions.html">Sources &amp; licenses</a><a href="${up}#library">Library</a><a href="${up}#about">Methodology</a><a href="https://tripofisch.com/privacy/">Privacy &amp; analytics</a></nav></footer>${body.includes('data-map-viewer')?`<script type="module" src="${up}sites/guide-map-viewer.js"></script>`:''}${body.includes('data-site-3d')?`<script type="module" src="${up}sites/site-3d-viewer.js"></script>`:''}</body></html>`;
 }
 const links = (urls:string[]) => `<span class="source-links">${urls.map((u,i) => `<a href="${safeSourceURL(u)}">Source ${i+1} ↗</a>`).join(' ')}</span>`;
 export async function buildSiteGuides():Promise<void> {
   await writeFile('sites/guide.css',guideStylesheet()+'\n');
+  await writeFile('sites/guide-analytics.js',guideAnalyticsJS);
   const enrichment = JSON.parse(await readFile('data/guide-enrichment.json','utf8')) as Enrichment;
   const media = JSON.parse(await readFile('data/guide-media/manifest.json','utf8')) as GuideMedia;
   const {guides} = JSON.parse(await readFile('data/site-guides.json','utf8')) as {guides:Guide[]};

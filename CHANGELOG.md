@@ -2,6 +2,14 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.46.2 — December 28, 2026
+
+Enables first-party, cookie-free **Umami** analytics across **The Spread of Peoples (`americaspeoples.11mosswood.us`)** and **`tripofisch.com/spread-of-peoples/`** with SPA route tracking and active reading-time measurement:
+
+- **SPA pageviews & active time (`src/analytics.ts`, `src/bootstrap.ts`, `index.html`):** Wires Umami (`data-auto-track="false"`, `data-performance="true"`, `data-do-not-track="true"`) to report clean hash routes (stripping `#explore?q=...` query strings so search terms are never sent in URLs) and `engaged_time` events (`page`, `seconds`, `bucket`) whenever visitors leave a route/tab after ≥ 5s of visible reading time.
+- **Static guides, docs & World Hub (`scripts/site-guide-build.ts`, `scripts/build.ts`, `src/world-website.ts`):** Adds `sites/guide-analytics.js` and Umami beacon tags to all indexable guides, species profiles, the source register, Markdown-rendered docs (preserving CSP), and `tripofisch.com/spread-of-peoples/` pages (leaving `noindex` `sites/reports/*.html` notices minimal).
+- **Tests (`tests/analytics.test.ts`, `tests/history-release.artifact.ts`, `scripts/static-server.mjs`):** Adds unit and built-artifact checks plus a local `/u/script.js` test stub so offline browser tests stay free of 404s and outbound requests.
+
 ## 0.46.1 — December 28, 2026
 
 Aligns **The Spread of Peoples / Americas Peoples** (`https://americaspeoples.11mosswood.us/` and `https://tripofisch.com/spread-of-peoples/`) with `tripofisch.com`'s SEO, Content Signals, sitemap, `llms.txt`, social metadata, and Schema.org JSON-LD setup:

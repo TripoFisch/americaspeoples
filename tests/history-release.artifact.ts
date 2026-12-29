@@ -122,4 +122,26 @@ test('SEO crawl files, sitemaps, llms.txt, canonical tags, and JSON-LD ship in d
   const report = await readFile('dist/sites/reports/cahokia.html', 'utf8');
   assert.match(report, /<meta name="robots" content="noindex,follow">/);
   assert.match(report, /<link rel="canonical" href="https:\/\/americaspeoples\.11mosswood\.us\/sites\/reports\/cahokia\.html">/);
+  assert.ok(!report.includes('data-website-id='), 'noindex report stub stays free of analytics bloat');
+});
+
+test('Umami SPA and engaged-time analytics tags ship cleanly across app, guides, docs, and hub', async () => {
+  await access('dist/sites/guide-analytics.js');
+  const indexHtml = await readFile('dist/index.html', 'utf8');
+  assert.match(indexHtml, /data-website-id="1d33ce1e-1cb0-4299-8b30-9bbe3fc50a47"/);
+  assert.match(indexHtml, /data-auto-track="false"/);
+  assert.match(indexHtml, /data-domains="americaspeoples\.11mosswood\.us"/);
+  assert.match(indexHtml, /data-performance="true"/);
+
+  for (const rel of ['dist/sites/chaco-culture.html', 'dist/docs/history-update.html']) {
+    const html = await readFile(rel, 'utf8');
+    assert.match(html, /data-website-id="1d33ce1e-1cb0-4299-8b30-9bbe3fc50a47"/, rel);
+    assert.match(html, /data-performance="true"/, rel);
+    assert.match(html, /sites\/guide-analytics\.js/, rel);
+  }
+
+  const hubHtml = await readFile('dist/tripofisch-site/spread-of-peoples/index.html', 'utf8');
+  assert.match(hubHtml, /data-website-id="e683271e-79c6-4a90-a35f-d687b6d03cec"/);
+  assert.match(hubHtml, /data-performance="true"/);
+  assert.match(hubHtml, /\/assets\/engaged-time\.js/);
 });
