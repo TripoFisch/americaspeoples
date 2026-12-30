@@ -467767,30 +467767,6 @@
       ]
     },
     {
-      "title": "Machu Picchu, Peru",
-      "urls": [
-        "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru_(36130383073).jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/a/a8/Machu_Picchu%2C_Peru_%2836130383073%29.jpg"
-      ],
-      "creators": [
-        "Sasha India"
-      ],
-      "kind": "Reused photograph",
-      "license": "CC BY 2.0",
-      "licenseUrls": [
-        "https://creativecommons.org/licenses/by/2.0/"
-      ],
-      "notes": [
-        "Commons identifies Sasha India as author and CC BY 2.0 as the license; its Flickr license review was recorded on 8 May 2021.",
-        "Wikimedia-generated 960-pixel preview; no local cropping or retouching.",
-        "The atlas’s noncommercial terms do not apply to this image. Used in: machu-picchu, inca-civilization"
-      ],
-      "usedIn": [
-        "THIRD_PARTY.md",
-        "Photograph: machu-picchu-landscape.jpg"
-      ]
-    },
-    {
       "title": "Mackenzie, Sir Alexander",
       "urls": [
         "https://www.biographi.ca/en/bio.php?id_nbr=2521"
@@ -469560,41 +469536,6 @@
       "notes": [],
       "usedIn": [
         "data/guide-terrain/sources.json"
-      ]
-    },
-    {
-      "title": "Mapzen/Tilezen Terrarium elevation tiles",
-      "urls": [
-        "https://registry.opendata.aws/terrain-tiles/"
-      ],
-      "creators": [],
-      "kind": "Reused data / map source",
-      "license": "Mixed elevation-source terms; preserve Mapzen/Tilezen and upstream credits in the linked attribution document.",
-      "licenseUrls": [],
-      "notes": [
-        "Public provenance manifest: data/guide-maps/manifest.json",
-        "Public provenance manifest: data/guide-terrain/sources.json"
-      ],
-      "usedIn": [
-        "data/guide-maps/manifest.json",
-        "data/guide-terrain/sources.json",
-        "THIRD_PARTY.md"
-      ]
-    },
-    {
-      "title": "Mapzen/Tilezen Terrarium elevation tiles",
-      "urls": [
-        "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "data/guide-maps/manifest.json",
-        "data/guide-terrain/sources.json",
-        "THIRD_PARTY.md"
       ]
     },
     {
@@ -520544,15 +520485,29 @@
       "urls": [
         "https://archive.org/details/tulumanarchaeolo00loth",
         "https://www.openstreetmap.org/#map=17/20.2149/-87.4294",
-        "https://www.openstreetmap.org/#map=18/-13.1640/-72.5451"
+        "https://www.openstreetmap.org/#map=18/-13.1640/-72.5451",
+        "https://registry.opendata.aws/terrain-tiles/",
+        "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+        "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru_(36130383073).jpg",
+        "https://commons.wikimedia.org/wiki/File:Machu_Picchu_panorama.jpg",
+        "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_le_temple_du_soleil.jpg",
+        "https://commons.wikimedia.org/wiki/File:The_temple_of_the_three_windows_in_1912.jpg",
+        "https://commons.wikimedia.org/wiki/File:Intihuatana_in_Machu_Picchu.jpg",
+        "https://commons.wikimedia.org/wiki/File:Machu-picchu-c19.jpg",
+        "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Water_Mirrors.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a8/Machu_Picchu%2C_Peru_%2836130383073%29.jpg"
       ],
       "creators": [
-        "OpenStreetMap / S.K. Lothrop (1924) / INAH Survey Plan"
+        "OpenStreetMap / S.K. Lothrop (1924) / INAH Survey Plan",
+        "Americas Peoples",
+        "Sasha India"
       ],
-      "kind": "Reused 3D survey / model",
-      "license": "ODbL 1.0 / Public Domain Architectural Plans",
+      "kind": "Reused photograph",
+      "license": "CC BY 2.0",
       "licenseUrls": [
-        "https://opendatacommons.org/licenses/odbl/1-0/"
+        "https://opendatacommons.org/licenses/odbl/1-0/",
+        "https://www.openstreetmap.org/copyright",
+        "https://creativecommons.org/licenses/by/2.0/"
       ],
       "notes": [
         "Observed survey · Coastline, Walls & Standing Monuments",
@@ -520561,7 +520516,16 @@
         "Used in: tulum, maya-centers",
         "Survey-derived reconstruction (~1450 CE East Coast Maya)",
         "Aligned to observed 1:1 coastal footprint; restores Postclassic East Coast Maya lime stucco, cinnabar-red & Maya-blue friezes, thatched colonnaded hall roofs, El Castillo seaward beacon fires, and coastal trading canoes.",
-        "Survey-derived ~1450 CE reconstruction aligned directly to OpenStreetMap ODbL 1.0 footprints and Lothrop (1924) / INAH elevations."
+        "Survey-derived ~1450 CE reconstruction aligned directly to OpenStreetMap ODbL 1.0 footprints and Lothrop (1924) / INAH elevations.",
+        "Interpretive model · approximate heights and forms",
+        "The model places simplified compounds and retaining walls from the guide’s OpenStreetMap extract on a stepped version of the Mapzen terrain. Photographs inform the curved Torreón, the gables, the Three Windows and the carved rocks. Named locations use approximate guide anchors. No photogrammetric survey was made.",
+        "© OpenStreetMap contributors. Relief from Mapzen Terrain Tiles via AWS. The reference images retain their own licenses. The model contains original geometry and vertex colors without photographic textures.",
+        "Used in: machu-picchu",
+        "Public provenance manifest: data/guide-maps/manifest.json",
+        "Public provenance manifest: data/guide-terrain/sources.json",
+        "Commons identifies Sasha India as author and CC BY 2.0 as the license; its Flickr license review was recorded on 8 May 2021.",
+        "Wikimedia-generated 960-pixel preview; no local cropping or retouching.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: machu-picchu, inca-civilization"
       ],
       "usedIn": [
         "Guide: tulum",
@@ -520569,7 +520533,12 @@
         "Further reading: tulum",
         "data/guide-maps/machu-picchu-osm-outlines.json",
         "3D survey / model: tulum-walled-precinct-as-is",
-        "3D survey / model: tulum-walled-precinct-1450ce"
+        "3D survey / model: tulum-walled-precinct-1450ce",
+        "3D survey / model: machu-picchu-ridge",
+        "data/guide-maps/manifest.json",
+        "data/guide-terrain/sources.json",
+        "THIRD_PARTY.md",
+        "Photograph: machu-picchu-landscape.jpg"
       ]
     },
     {

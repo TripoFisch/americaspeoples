@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.48.0 — December 30, 2026
+
+Machu Picchu now opens a 3D interpretation of the ridge from six landmarks on the guide map. Fourteen views connect the terraces, temples and eastern compounds. Photo credits and source notes distinguish estimated forms from the mapped plan and modern relief.
+
 ## 0.47.0 — December 30, 2026
 
 Global Explore searches include mapped events that the unfiltered world overview hides. Switching from free playback to a guided story restores the focus caption.

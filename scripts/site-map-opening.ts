@@ -7,6 +7,7 @@ type Place = {
   id: string;
   name: string;
   offset?: [number,number];
+  camera?: string;
 } & ({record:string; coordinates?:never}|{record?:never; coordinates:[number,number]})
   & ({href:string; section?:never; row?:never}|{href?:never; section?:number; row?:string|null});
 
@@ -324,18 +325,19 @@ const openings: Partial<Record<string,Opening>> = {
     caption: 'The Main Gateway approaches the settlement from the south. The Sacred Plaza sits below Intiwatana. The larger Plaza Principal lies farther east between the urban sectors, with its own history of quarrying and drainage.',
     groups: [
       {heading:'Gateway and upper sector',tone:'green',places:[
-        {id:'main-gateway',name:'Main Gateway',record:'g20-mp-main-gate',section:7},
-        {id:'temple-of-the-sun',name:'Temple of the Sun',record:'g20-mp-sun',section:4,row:'Temple of the Sun / Torreón'},
-        {id:'sacred-plaza',name:'Sacred Plaza',record:'g20-mp-sacred-plaza',section:5,row:'Sacred Plaza / Plaza de los Templos'},
-        {id:'intiwatana',name:'Intiwatana',record:'g20-mp-intiwatana',section:6,row:'Intiwatana hill and carved rock'},
+        {id:'main-gateway',name:'Main Gateway',record:'g20-mp-main-gate',camera:'gate',section:7},
+        {id:'temple-of-the-sun',name:'Temple of the Sun',record:'g20-mp-sun',camera:'sun',section:4,row:'Temple of the Sun / Torreón'},
+        {id:'sacred-plaza',name:'Sacred Plaza',record:'g20-mp-sacred-plaza',camera:'plaza',section:5,row:'Sacred Plaza / Plaza de los Templos'},
+        {id:'intiwatana',name:'Intiwatana',record:'g20-mp-intiwatana',camera:'intiwatana',section:6,row:'Intiwatana hill and carved rock'},
       ]},
       {heading:'Eastern buildings',tone:'rust',places:[
-        {id:'temple-of-the-condor',name:'Temple of the Condor',record:'g20-mp-condor',section:6,offset:[3,10]},
-        {id:'water-mirrors',name:'Water Mirrors',record:'g20-mp-water-mirrors',section:6,row:'Conjunto Espejos de Agua / Water Mirrors',offset:[3,-8]},
+        {id:'temple-of-the-condor',name:'Temple of the Condor',record:'g20-mp-condor',camera:'condor',section:6,offset:[3,10]},
+        {id:'water-mirrors',name:'Water Mirrors',record:'g20-mp-water-mirrors',camera:'mirrors',section:6,row:'Conjunto Espejos de Agua / Water Mirrors',offset:[3,-8]},
       ]},
     ],
     links: [
       {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'#model-3d',label:'Explore the ridge in 3D'},
       {href:'#map-machu-picchu-1912-relief-survey',label:'1912 survey map'},
       {href:'#section-7',label:'Beneath Plaza Principal'},
       {href:'#section-2',label:'How the settlement is dated'},
@@ -1527,7 +1529,8 @@ export function siteMapOpening(
       const [dx,dy]=place.offset??[0,0];
       const leader=place.offset?`<i aria-hidden="true" style="width:${Math.hypot(dx,dy).toFixed(1)}px;transform:rotate(${Math.atan2(dy,dx)}rad)"></i>`:'';
       markers.push(`<span class="guide-place-position ${group.tone}" style="left:${(visibleX*100).toFixed(3)}%;top:${(visibleY*100).toFixed(3)}%;--pin-x:${dx}px;--pin-y:${dy}px">${leader}<a class="guide-place-number" href="${esc(href)}" aria-label="${esc(place.name)}">${number}</a></span>`);
-      return `<li><a href="${esc(href)}"><span class="guide-place-number" aria-hidden="true">${number}</span>${esc(place.name)}</a></li>`;
+      const view=place.camera ? ` <a href="#model-3d" data-camera-link="${esc(place.camera)}" aria-label="See ${esc(place.name)} in 3D" style="margin-left:.4rem;font-weight:700;font-size:.85em">3D</a>` : '';
+      return `<li><a href="${esc(href)}"><span class="guide-place-number" aria-hidden="true">${number}</span>${esc(place.name)}</a>${view}</li>`;
     }).join('');
     return `<div class="guide-place-group ${group.tone}"><h4>${esc(group.heading)}</h4><ul>${links}</ul></div>`;
   }).join('');

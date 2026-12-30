@@ -2371,6 +2371,428 @@
         }
       ],
       "initialFocus": "temple-skyline"
+    },
+    {
+      "id": "machu-picchu-ridge",
+      "guideIds": [
+        "machu-picchu"
+      ],
+      "siteRecordId": "south-machupicchu-ams-occupation",
+      "title": "Machu Picchu · Across the ridge",
+      "classification": "interpretive-reconstruction",
+      "classificationLabel": "Interpretive model · approximate heights and forms",
+      "file": "machu-picchu-ridge.glb",
+      "format": "glb",
+      "scaleNote": "Plan units are metres. Modern elevation tiles give the broad relief. Individual terrace levels, stairs, paths, roofs, openings and masonry are estimates. The settlement is shown with open ruins and a few illustrative thatched roofs.",
+      "provenance": {
+        "creator": "Americas Peoples",
+        "captureDate": "Reference images from 1912 onward and modern open mapping",
+        "method": "The model places simplified compounds and retaining walls from the guide’s OpenStreetMap extract on a stepped version of the Mapzen terrain. Photographs inform the curved Torreón, the gables, the Three Windows and the carved rocks. Named locations use approximate guide anchors. No photogrammetric survey was made.",
+        "revision": 1,
+        "sourcePage": "https://www.openstreetmap.org/#map=18/-13.1640/-72.5451",
+        "citations": [
+          {
+            "title": "Plan · © OpenStreetMap contributors, ODbL 1.0",
+            "url": "https://www.openstreetmap.org/#map=18/-13.1640/-72.5451"
+          },
+          {
+            "title": "Modern relief · Mapzen Terrain Tiles, AWS Open Data",
+            "url": "https://registry.opendata.aws/terrain-tiles/"
+          },
+          {
+            "title": "Terrain data sources and attribution · Tilezen",
+            "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+          },
+          {
+            "title": "Sasha India · Terraces and gables, CC BY 2.0",
+            "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru_(36130383073).jpg"
+          },
+          {
+            "title": "Brian Jeffery Beggerly · Ridge panorama, CC BY 2.0",
+            "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu_panorama.jpg"
+          },
+          {
+            "title": "Pierre André Leclercq · Temple of the Sun, CC BY-SA 4.0",
+            "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_le_temple_du_soleil.jpg"
+          },
+          {
+            "title": "Hiram Bingham · Three Windows in 1912, public domain in the US",
+            "url": "https://commons.wikimedia.org/wiki/File:The_temple_of_the_three_windows_in_1912.jpg"
+          },
+          {
+            "title": "Alesegura · Intihuatana, CC BY-SA 4.0",
+            "url": "https://commons.wikimedia.org/wiki/File:Intihuatana_in_Machu_Picchu.jpg"
+          },
+          {
+            "title": "Colegota · Temple of the Condor, CC BY-SA 2.5 Spain",
+            "url": "https://commons.wikimedia.org/wiki/File:Machu-picchu-c19.jpg"
+          },
+          {
+            "title": "Hugh Llewelyn · Water Mirrors, CC BY-SA 2.0",
+            "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Water_Mirrors.jpg"
+          }
+        ]
+      },
+      "license": {
+        "name": "ODbL 1.0 (plan data)",
+        "url": "https://www.openstreetmap.org/copyright",
+        "evidence": "© OpenStreetMap contributors. Relief from Mapzen Terrain Tiles via AWS. The reference images retain their own licenses. The model contains original geometry and vertex colors without photographic textures.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "machu-picchu-landscape",
+        "alt": "Terraced slopes and gabled stone buildings on the ridge at Machu Picchu.",
+        "summary": "Start above the agricultural terraces, then choose a landmark or use Fly to. Look for the curved wall of the Temple of the Sun, the three trapezoidal openings above the plaza and the paired stone basins in the east.",
+        "spatialNotes": "From the south, look across the entrance toward the open green. The Sacred Plaza sits on the higher western side. The eastern courts descend toward the valley. Select Full site overview for the entire ridge."
+      },
+      "camera": {
+        "position": [
+          133,
+          388,
+          264
+        ],
+        "target": [
+          28,
+          34,
+          -4
+        ],
+        "fovDeg": 44
+      },
+      "initialFocus": "ridge",
+      "annotations": [
+        {
+          "id": "ridge",
+          "label": "From the agricultural terraces",
+          "position": [
+            20,
+            36,
+            8
+          ],
+          "camera": {
+            "position": [
+              -29,
+              146,
+              220
+            ],
+            "target": [
+              20,
+              36,
+              8
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Look north from the farming terraces. The central green separates a raised ceremonial sector on the left from the dense eastern compounds."
+        },
+        {
+          "id": "plaza",
+          "label": "Sacred Plaza",
+          "position": [
+            -24,
+            41,
+            -41
+          ],
+          "camera": {
+            "position": [
+              -46,
+              68,
+              -9
+            ],
+            "target": [
+              -24,
+              41,
+              -41
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Three sides of the Main Temple frame the upper plaza. The eastern wall of the Three Windows looks across the ridge.",
+          "overviewLabel": "Sacred Plaza"
+        },
+        {
+          "id": "windows",
+          "label": "Temple of the Three Windows",
+          "position": [
+            -15,
+            42,
+            -45
+          ],
+          "camera": {
+            "position": [
+              -5,
+              47,
+              -53
+            ],
+            "target": [
+              -15,
+              42,
+              -45
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "The broad lintels bridge three tapering openings. The courses are schematic, including the joints between stones."
+        },
+        {
+          "id": "main-temple",
+          "label": "Main Temple",
+          "position": [
+            -30,
+            42,
+            -45
+          ],
+          "camera": {
+            "position": [
+              -28,
+              46,
+              -36
+            ],
+            "target": [
+              -30,
+              42,
+              -45
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "A high rear wall and two returns enclose a stone ledge. The model leaves the fourth side open."
+        },
+        {
+          "id": "intiwatana",
+          "label": "Intihuatana • carved stone",
+          "position": [
+            -61.6,
+            55,
+            -103.4
+          ],
+          "camera": {
+            "position": [
+              -53,
+              60,
+              -97
+            ],
+            "target": [
+              -61.6,
+              55,
+              -103.4
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "The carved column rises from a sequence of cut shelves on the natural outcrop. Its precise ritual use remains uncertain.",
+          "overviewLabel": "Intihuatana"
+        },
+        {
+          "id": "sun",
+          "label": "Temple of the Sun • Torreón",
+          "position": [
+            39,
+            31.8,
+            9
+          ],
+          "camera": {
+            "position": [
+              46,
+              37,
+              26
+            ],
+            "target": [
+              39,
+              31.8,
+              9
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "A curved wall rests on granite. Orbit to see the dark cleft below and the stair rising past the outcrop.",
+          "overviewLabel": "Sun Temple"
+        },
+        {
+          "id": "royal",
+          "label": "Royal Residence",
+          "position": [
+            25,
+            35,
+            -16
+          ],
+          "camera": {
+            "position": [
+              12,
+              49,
+              -1
+            ],
+            "target": [
+              25,
+              35,
+              -16
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "A series of enclosed rooms lies uphill of the curved temple. The modern name reflects an interpretation of the compound."
+        },
+        {
+          "id": "condor",
+          "label": "Temple of the Condor",
+          "position": [
+            61.6,
+            32.5,
+            -51
+          ],
+          "camera": {
+            "position": [
+              65,
+              40,
+              -33
+            ],
+            "target": [
+              61.6,
+              32.5,
+              -51
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Two natural outcrops and a low floor stone suggest the silhouette that gives this place its modern name."
+        },
+        {
+          "id": "mirrors",
+          "label": "Water Mirrors",
+          "position": [
+            60.66,
+            31.4,
+            -78.78
+          ],
+          "camera": {
+            "position": [
+              64,
+              37.5,
+              -75
+            ],
+            "target": [
+              60.66,
+              31.4,
+              -78.78
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Two shallow circular basins are carved into the floor. The name describes how water can reflect light here."
+        },
+        {
+          "id": "east",
+          "label": "Eastern compounds",
+          "position": [
+            72,
+            29,
+            -46
+          ],
+          "camera": {
+            "position": [
+              179,
+              110,
+              -8
+            ],
+            "target": [
+              72,
+              29,
+              -46
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Repeated rooms and courts descend the flank of the ridge. Only a few example roofs are shown.",
+          "overviewLabel": "Eastern compounds"
+        },
+        {
+          "id": "gate",
+          "label": "Main entrance",
+          "position": [
+            7.7,
+            53,
+            83.6
+          ],
+          "camera": {
+            "position": [
+              12,
+              58,
+              95
+            ],
+            "target": [
+              7.7,
+              53,
+              83.6
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "A massive lintel spans a doorway that narrows toward the top. Beyond it, the path descends into the urban sector.",
+          "overviewLabel": "Main gate"
+        },
+        {
+          "id": "storehouses",
+          "label": "Storehouse row",
+          "position": [
+            171,
+            26,
+            91
+          ],
+          "camera": {
+            "position": [
+              192,
+              58,
+              132
+            ],
+            "target": [
+              171,
+              26,
+              91
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Five parallel buildings mark the edge of the agricultural sector. Alternating thatch and open gables reveal the roof form."
+        },
+        {
+          "id": "guardhouse",
+          "label": "Guardhouse and agricultural terraces",
+          "position": [
+            1,
+            67,
+            129
+          ],
+          "camera": {
+            "position": [
+              -30,
+              86,
+              164
+            ],
+            "target": [
+              1,
+              67,
+              129
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Step back from the thatched watch hut to see the change in level from terrace to terrace.",
+          "overviewLabel": "Guardhouse"
+        },
+        {
+          "id": "quarry",
+          "label": "Quarry field",
+          "position": [
+            -19,
+            41,
+            9
+          ],
+          "camera": {
+            "position": [
+              -43,
+              61,
+              33
+            ],
+            "target": [
+              -19,
+              41,
+              9
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Broken granite lies between the entrance and the Sacred Plaza. Individual boulders are representative."
+        }
+      ],
+      "vertexCount": 576385,
+      "triangleCount": 218155,
+      "bytes": 10538348,
+      "sha256": "cf182c1a2b9a6db198954e60b9d6f406b6d5461b266aa1fb1c6ce5831c90834b"
     }
   ]
 }

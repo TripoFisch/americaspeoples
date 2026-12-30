@@ -21,6 +21,24 @@ const media = JSON.parse(
   await readFile('data/guide-media/manifest.json', 'utf8'),
 ) as GuideMedia;
 
+test('Machu Picchu opens on the ridge and connects the six mapped landmarks to one model', async () => {
+  const scene = manifest.models.find(m => m.id === 'machu-picchu-ridge')!;
+  assert.ok(guidesWith3DModels.has('machu-picchu'));
+  assert.equal(scene.classification, 'interpretive-reconstruction');
+  assert.equal(scene.initialFocus, 'ridge');
+  const html = site3DHTML('machu-picchu', manifest, media);
+  assert.equal(html.match(/data-site-3d="/g)?.length, 1);
+  assert.match(html, /machu-picchu-landscape\.jpg/);
+  assert.match(html, /machu-picchu-ridge\.glb/);
+  const guide = await readFile('sites/machu-picchu.html', 'utf8');
+  const links = [...guide.matchAll(/data-camera-link="([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(links, ['gate', 'sun', 'plaza', 'intiwatana', 'condor', 'mirrors']);
+  for (const id of [...links, 'main-temple', 'windows', 'royal', 'guardhouse', 'storehouses', 'east', 'quarry', 'ridge']) {
+    assert.ok(scene.annotations.find(a => a.id === id)?.camera, id);
+    assert.ok(html.includes('<option value="' + id + '">'), id);
+  }
+});
+
 test('Angkor Wat loads the precinct structures in one interpretive model', () => {
   const html = site3DHTML('world-angkor-wat', manifest, media);
   assert.deepEqual([...html.matchAll(/data-site-3d="([^"]+)"/g)].map(match => match[1]), ['angkor-wat-southern-outer-library']);
