@@ -204,3 +204,43 @@ test('validateSite3DManifest rejects tampered hash, wrong license flag, missing 
   badRec.models[0].annotations[0].recordId = 'no-such-record';
   await assert.rejects(() => validateSite3DManifest(badRec, media, dataset.records), /Invalid 3D annotation/);
 });
+
+test('Hovenweep connects seven group cameras and retains the earlier canyon layers', async () => {
+  const scene = manifest.models.find(m => m.id === 'hovenweep-cajon-mesa')!;
+  assert.equal(scene.classification, 'interpretive-reconstruction');
+  assert.deepEqual(scene.guideIds, ['hovenweep']);
+  const html = site3DHTML('hovenweep',manifest,media);
+  assert.ok(html.indexOf('hovenweep-cajon-mesa') < html.indexOf('hovenweep-square-tower-as-is'));
+  assert.match(html, /hovenweep-little-ruin-canyon-lidar/);
+  const overview = scene.annotations.filter(a => a.overviewLabel);
+  assert.equal(overview.length, 7);
+  for (const id of ['holly','hackberry','cajon','goodman','square','horseshoe','cutthroat']) {
+    assert.ok(overview.find(a => a.id === 'mesa-' + id)?.camera, id);
+  }
+  assert.equal(scene.annotations.filter(a => a.detail).length,4);
+  const bytes = await readFile('data/site-3d/' + scene.file);
+  const gltf = JSON.parse(bytes.subarray(20,20+bytes.readUInt32LE(12)).toString());
+  const surface = gltf.accessors[gltf.meshes[0].primitives[0].attributes.POSITION];
+  assert.ok(surface.max[0]-surface.min[0] > 49000);
+  assert.ok(surface.max[2]-surface.min[2] > 23000);
+  // The southeast corner includes Ute Peak (3,041 m). The grid samples below the summit.
+  assert.ok(surface.max[1]+1600 > 3000 && surface.max[1]+1600 < 3050);
+  assert.ok(surface.min[1]+1600 > 1350 && surface.min[1]+1600 < 1450);
+});
+
+test('Every detail links a registered image to its study and defers loading until opened', () => {
+  const images = new Set<string>();
+  for (const model of manifest.models) {
+    for (const ann of model.annotations) {
+      if (!ann.detail) continue;
+      const photo = media.images.find(i => i.id === ann.detail!.mediaId)!;
+      assert.ok(photo.creator && photo.licenseUrl && photo.sourcePage);
+      assert.ok(model.provenance.citations.some(c => c.url === 'https://doi.org/' + ann.detail!.doi));
+      const html = site3DHTML(model.guideIds[0],manifest,media);
+      assert.ok(html.includes('data-photo="guide-media/' + photo.file + '"'));
+      assert.ok(html.includes('data-photo-open="' + ann.id + '"'));
+      images.add(photo.id);
+    }
+  }
+  assert.ok(images.size >= 8);
+});

@@ -125,6 +125,65 @@ try {
   await page.getByLabel('Search sources, creators, licenses or places').fill('HABS');
   assert.ok((await page.locator('[data-source-row]:visible').count()) >= 1);
 
+  // Inspect a photographed feature without leaving the selected camera.
+  for (const [guide, model, focus, links] of [
+    ['hovenweep', 'hovenweep-cajon-mesa', 'mesa-castle', 7],
+    ['machu-picchu', 'machu-picchu-ridge', 'sun', 6],
+    ['tulum','tulum-walled-precinct-as-is','temple-frescoes',0],
+    ['mesa-verde','mesa-verde-chapin-canyons-as-is','cliff-palace',0],
+    ['world-angkor-wat', 'angkor-wat-southern-outer-library', 'outer-gallery', 0],
+  ]) {
+    const detailPage = await context.newPage();
+    const failures = [];
+    detailPage.on('pageerror', e => failures.push(e.message));
+    detailPage.on('console', m => { if (m.text().startsWith('CSP:')) failures.push(m.text()); });
+    let downloads = 0;
+    detailPage.on('request', r => { if (r.url().endsWith('.glb')) downloads++; });
+    await detailPage.goto(origin + '/sites/' + guide + '.html');
+    const card = detailPage.locator('[data-site-3d="' + model + '"]');
+    const anchors = detailPage.locator('#place-map [data-camera-link]');
+    if (links) {
+      assert.equal(await anchors.count(), links);
+      await anchors.first().click();
+    }
+    assert.equal(downloads, 0);
+    await card.locator('[data-load-3d]').click();
+    await card.locator('canvas:visible').waitFor();
+    if (links) {
+      for (const link of await anchors.all()) {
+        await link.click();
+        assert.equal(await card.locator('[data-3d-focus]').inputValue(), await link.getAttribute('data-camera-link'));
+      }
+    }
+    await card.locator('[data-3d-focus]').selectOption(focus);
+    const dialog = card.locator('dialog[data-detail-id="' + focus + '"]');
+    assert.equal(await dialog.locator('img').getAttribute('src'), null);
+    await card.locator('[data-photo-focus="' + focus + '"]:visible').click();
+    await dialog.waitFor();
+    await dialog.locator('img').evaluate(img => img.decode());
+    await dialog.locator('[data-magnify]').click();
+    assert.ok(await dialog.locator('.detail-scroll').evaluate(el => el.scrollWidth > el.clientWidth));
+    await detailPage.keyboard.press('Escape');
+    await dialog.waitFor({state:'hidden'});
+    assert.equal(await card.locator('[data-3d-focus]').inputValue(), focus);
+    await detailPage.setViewportSize({width:390,height:844});
+    await card.locator('[data-photo-open="' + focus + '"]').click();
+    await dialog.waitFor();
+    assert.ok(await detailPage.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    await dialog.getByRole('button',{name:'Close'}).click();
+    for (const button of await card.locator('[data-photo-open]').all()) {
+      await button.click();
+      const active = card.locator('dialog[open]');
+      await active.locator('img').evaluate(img => img.decode());
+      await active.getByRole('button',{name:'Close'}).click();
+    }
+    assert.equal(downloads, 1);
+    assert.deepEqual(failures, []);
+    await detailPage.close();
+    console.log('PASS photo, zoom, return, lazy geometry and camera links for ' + guide);
+  }
+
+
   assert.deepEqual(cspViolations, []);
   assert.deepEqual(errors, []);
   console.log('PASS: Hovenweep 3D deep dive (lazy GLB fetch, MIME, fallback/error UI, atlas context return, CSP, attributions)');

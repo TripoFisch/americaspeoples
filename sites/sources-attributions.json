@@ -11006,7 +11006,8 @@
         "https://www.openstreetmap.org/way/513679283",
         "https://www.openstreetmap.org/way/513679284",
         "https://www.openstreetmap.org/way/513679286",
-        "https://www.openstreetmap.org/way/513679288"
+        "https://www.openstreetmap.org/way/513679288",
+        "https://doi.org/10.1111/1468-0033.00370"
       ],
       "creators": [
         "Americas Peoples",
@@ -18942,6 +18943,29 @@
       "usedIn": [
         "Record: war-tipp",
         "Europe source: war-tipp"
+      ]
+    },
+    {
+      "title": "Battle relief at Angkor Wat",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Kunkhmer_tekt.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/67/Kunkhmer_tekt.jpg"
+      ],
+      "creators": [
+        "SageofSixPaths2000"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY-SA 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "notes": [
+        "The photographer released this image under Attribution-ShareAlike 4.0 on the Commons source page.",
+        "Original JPEG, unchanged.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: world-angkor-wat"
+      ],
+      "usedIn": [
+        "Photograph: angkor-battle-detail.jpg"
       ]
     },
     {
@@ -28032,26 +28056,6 @@
       "usedIn": [
         "Guide: world-scotland-stones",
         "data/atlases/europe/scotland-deep-dives.json"
-      ]
-    },
-    {
-      "title": "Cajon Group",
-      "urls": [
-        "https://www.nps.gov/hove/planyourvisit/cajon.htm"
-      ],
-      "creators": [
-        "National Park Service"
-      ],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "Record: hovenweep-cajon",
-        "Guide: hovenweep",
-        "data/intake-hovenweep-sites.json",
-        "data/literature-intake-2026-10-28.json",
-        "data/research-proposals.json"
       ]
     },
     {
@@ -45162,24 +45166,26 @@
       ]
     },
     {
-      "title": "Cutthroat Castle Group",
+      "title": "Cutthroat Castle at Hovenweep",
       "urls": [
-        "https://www.nps.gov/hove/planyourvisit/cutthroat.htm"
+        "https://commons.wikimedia.org/wiki/File:Cutthroat_Castle_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/d/db/Cutthroat_Castle_-_panoramio.jpg"
       ],
       "creators": [
-        "National Park Service"
+        "runt35"
       ],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
+      "kind": "Reused photograph",
+      "license": "CC BY 3.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by/3.0/"
+      ],
+      "notes": [
+        "Wikimedia Commons lists the original Panoramio image by runt35 under Creative Commons Attribution 3.0.",
+        "Original JPEG, unchanged.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: hovenweep"
+      ],
       "usedIn": [
-        "Record: hovenweep-cutthroat-castle",
-        "Guide: hovenweep",
-        "Guide narrative: hovenweep",
-        "data/intake-hovenweep-sites.json",
-        "data/literature-intake-2026-10-28.json",
-        "data/research-proposals.json"
+        "Photograph: hovenweep-cutthroat-detail.jpg"
       ]
     },
     {
@@ -83916,23 +83922,26 @@
       ]
     },
     {
-      "title": "Holly Group",
+      "title": "Holly Tower at Hovenweep",
       "urls": [
-        "https://www.nps.gov/hove/planyourvisit/holly.htm"
+        "https://commons.wikimedia.org/wiki/File:Boulder_House_-_panoramio_-_runt35.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/8b/Boulder_House_-_panoramio_-_runt35.jpg"
       ],
       "creators": [
-        "National Park Service"
+        "runt35"
       ],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
+      "kind": "Reused photograph",
+      "license": "CC BY 3.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by/3.0/"
+      ],
+      "notes": [
+        "Wikimedia Commons lists the original Panoramio image by runt35 under Creative Commons Attribution 3.0.",
+        "Original JPEG, unchanged.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: hovenweep"
+      ],
       "usedIn": [
-        "Record: hovenweep-holly",
-        "Guide: hovenweep",
-        "data/intake-hovenweep-sites.json",
-        "data/literature-intake-2026-10-28.json",
-        "data/research-proposals.json"
+        "Photograph: hovenweep-holly-detail.jpg"
       ]
     },
     {
@@ -84787,25 +84796,26 @@
       ]
     },
     {
-      "title": "Horseshoe and Hackberry Groups",
+      "title": "Horseshoe ledge at Hovenweep",
       "urls": [
-        "https://www.nps.gov/hove/planyourvisit/horseshoe.htm"
+        "https://commons.wikimedia.org/wiki/File:Horseshoe_Ruins_-_panoramio.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/4/46/Horseshoe_Ruins_-_panoramio.jpg"
       ],
       "creators": [
-        "National Park Service"
+        "runt35"
       ],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
+      "kind": "Reused photograph",
+      "license": "CC BY 3.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by/3.0/"
+      ],
+      "notes": [
+        "Wikimedia Commons lists the original Panoramio image by runt35 under Creative Commons Attribution 3.0.",
+        "Original JPEG, unchanged.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: hovenweep"
+      ],
       "usedIn": [
-        "Record: hovenweep-horseshoe",
-        "Record: hovenweep-hackberry",
-        "Guide: hovenweep",
-        "Guide narrative: hovenweep",
-        "data/intake-hovenweep-sites.json",
-        "data/literature-intake-2026-10-28.json",
-        "data/research-proposals.json"
+        "Photograph: hovenweep-horseshoe-detail.jpg"
       ]
     },
     {
@@ -448986,25 +448996,6 @@
       ]
     },
     {
-      "title": "Interim Descriptive Report of Research at Goodman Point Pueblo (Site 5MT604), Montezuma County, Colorado, 2005–2008",
-      "urls": [
-        "https://crowcanyon.org/ResearchReports/GoodmanPoint/interim_reports/2005_2008/GPP_interim_report_2005_2008.pdf"
-      ],
-      "creators": [
-        "Kristin A. Kuckelman, Grant D. Coffey, and Steven R. Copeland"
-      ],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "Record: hovenweep-goodman-point-pueblo",
-        "data/intake-hovenweep-sites.json",
-        "data/literature-intake-2026-10-28.json",
-        "data/research-proposals.json"
-      ]
-    },
-    {
       "title": "Interisland and interarchipelago transfer of stone tools in prehistoric Polynesia.",
       "urls": [
         "https://doi.org/10.1073/pnas.93.4.1381"
@@ -464529,28 +464520,65 @@
       "title": "Library of Congress — HABS UTAH,19-ANET.V,1C- (Hovenweep Castle)",
       "urls": [
         "https://www.loc.gov/pictures/item/ut0549/",
-        "https://skfb.ly/69HQB",
+        "https://www.nps.gov/hove/",
         "https://apps.nationalmap.gov/downloader/",
+        "https://skfb.ly/69HQB",
         "https://www.nps.gov/hove/planyourvisit/squaretower.htm",
+        "https://www.usgs.gov/3d-elevation-program",
+        "https://registry.opendata.aws/terrain-tiles/",
+        "https://www.nps.gov/hove/planyourvisit/holly.htm",
+        "https://www.nps.gov/hove/planyourvisit/horseshoe.htm",
+        "https://www.nps.gov/hove/planyourvisit/cutthroat.htm",
+        "https://www.nps.gov/hove/planyourvisit/cajon.htm",
+        "https://crowcanyon.org/ResearchReports/GoodmanPoint/interim_reports/2005_2008/GPP_interim_report_2005_2008.pdf",
+        "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/179019",
+        "https://doi.org/10.1179/kiv.2010.75.3.003",
         "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_StatewideCenSouth_2020_A20/TIFF/USGS_1M_12_x66y414_UT_StatewideCenSouth_2020_A20.tif",
         "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_StatewideCenSouth_2020_A20/TIFF/USGS_1M_12_x67y414_UT_StatewideCenSouth_2020_A20.tif",
-        "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm"
+        "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm",
+        "https://doi.org/10.25669/5fyg-wtzn",
+        "https://archive.org/details/tulumanarchaeolo00loth",
+        "https://www.openstreetmap.org/#map=17/20.2149/-87.4294",
+        "https://www.openstreetmap.org/#map=18/-13.1640/-72.5451",
+        "https://doi.org/10.19130/iifl.ecm.57.2021.18655",
+        "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+        "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru_(36130383073).jpg",
+        "https://commons.wikimedia.org/wiki/File:Machu_Picchu_panorama.jpg",
+        "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_le_temple_du_soleil.jpg",
+        "https://commons.wikimedia.org/wiki/File:The_temple_of_the_three_windows_in_1912.jpg",
+        "https://commons.wikimedia.org/wiki/File:Intihuatana_in_Machu_Picchu.jpg",
+        "https://commons.wikimedia.org/wiki/File:Machu-picchu-c19.jpg",
+        "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Water_Mirrors.jpg",
+        "https://doi.org/10.35784/teka.2451",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a8/Machu_Picchu%2C_Peru_%2836130383073%29.jpg"
       ],
       "creators": [
+        "Americas Peoples, USGS, Mapzen, HABS and John Toeppen",
         "USGS 3DEP / HABS UT-132 / John Toeppen (Castle photogrammetry, CC BY 4.0)",
         "USGS 3DEP / HABS UT-132 / John Toeppen (Castle base, CC BY 4.0)",
         "U.S. Geological Survey — 3D Elevation Program (3DEP)",
         "John Toeppen",
         "USGS 3DEP / NPS / HABS",
-        "National Park Service"
+        "National Park Service",
+        "OpenStreetMap / S.K. Lothrop (1924) / INAH Survey Plan",
+        "Americas Peoples",
+        "Sasha India",
+        "Kristin A. Kuckelman, Grant D. Coffey, and Steven R. Copeland"
       ],
-      "kind": "Reused 3D survey / model",
-      "license": "Public Domain (U.S. Federal Government Work — USGS/NPS)",
+      "kind": "Reused photograph",
+      "license": "CC BY 2.0",
       "licenseUrls": [
         "https://creativecommons.org/licenses/by/4.0/",
-        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+        "https://opendatacommons.org/licenses/odbl/1-0/",
+        "https://www.openstreetmap.org/copyright",
+        "https://creativecommons.org/licenses/by/2.0/"
       ],
       "notes": [
+        "Measured terrain · illustrative buildings",
+        "Regional relief from 120 Mapzen tiles blends into locally sampled USGS 3DEP one-metre terrain. The Square Tower study contributes its canyon mesh, masonry and a simplified Castle scan. Other groups illustrate published building forms. Plant cover and rock colors are illustrative.",
+        "Composite of Public Domain USGS 3DEP LiDAR & Library of Congress HABS UT-132 architectural documentation with John Toeppen's CC BY 4.0 Hovenweep Castle photogrammetry (https://skfb.ly/69HQB). Castle geometry simplified and combined with Mapzen regional terrain and original architectural diagrams.",
+        "Used in: hovenweep",
         "Observed survey · LiDAR, Photogrammetry & Standing Ruins",
         "2 m USGS 3DEP classified LiDAR surface (UT_StatewideCenSouth_1_2020) integrated with John Toeppen's CC BY 4.0 Hovenweep Castle scan (0.17 m LiDAR fit) and HABS UT-132 standing masonry footprints.",
         "Composite of Public Domain USGS 3DEP LiDAR & Library of Congress HABS UT-132 architectural documentation with John Toeppen's CC BY 4.0 Hovenweep Castle photogrammetry (https://skfb.ly/69HQB).",
@@ -464571,11 +464599,28 @@
         "Used in: mesa-verde",
         "Survey-derived reconstruction (~1260 CE interpreted geometry)",
         "Aligned to observed 1:1 UTM 12N LiDAR and lower weathered walls; reconstructed upper cliff-dwelling stories, viga roofs, Balcony House timber balcony, and roofed kiva plazas rendered in lighter earthen-plaster material.",
-        "Survey-derived ~1260 CE architectural reconstruction built strictly on Public Domain USGS 3DEP LiDAR and NPS / HABS documentation."
+        "Survey-derived ~1260 CE architectural reconstruction built strictly on Public Domain USGS 3DEP LiDAR and NPS / HABS documentation.",
+        "Observed survey · Coastline, Walls & Standing Monuments",
+        "1:1 metric coastal karst cliff model and standing limestone monument geometry derived from surveyed OSM footprints and Lothrop (1924) / INAH architectural elevations.",
+        "Built from OpenStreetMap ODbL 1.0 monument footprints and Public Domain S.K. Lothrop (1924) / INAH architectural survey elevations.",
+        "Used in: tulum, maya-centers",
+        "Survey-derived reconstruction (~1450 CE East Coast Maya)",
+        "Aligned to observed 1:1 coastal footprint; restores Postclassic East Coast Maya lime stucco, cinnabar-red & Maya-blue friezes, thatched colonnaded hall roofs, El Castillo seaward beacon fires, and coastal trading canoes.",
+        "Survey-derived ~1450 CE reconstruction aligned directly to OpenStreetMap ODbL 1.0 footprints and Lothrop (1924) / INAH elevations.",
+        "Interpretive model · approximate heights and forms",
+        "The model places simplified compounds and retaining walls from the guide’s OpenStreetMap extract on a stepped version of the Mapzen terrain. Photographs inform the curved Torreón, the gables, the Three Windows and the carved rocks. Named locations use approximate guide anchors. No photogrammetric survey was made.",
+        "© OpenStreetMap contributors. Relief from Mapzen Terrain Tiles via AWS. The reference images retain their own licenses. The model contains original geometry and vertex colors without photographic textures.",
+        "Used in: machu-picchu",
+        "Public provenance manifest: data/guide-maps/manifest.json",
+        "Public provenance manifest: data/guide-terrain/sources.json",
+        "Commons identifies Sasha India as author and CC BY 2.0 as the license; its Flickr license review was recorded on 8 May 2021.",
+        "Wikimedia-generated 960-pixel preview; no local cropping or retouching.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: machu-picchu, inca-civilization"
       ],
       "usedIn": [
         "Guide: hovenweep-castle",
         "Further reading: hovenweep-castle",
+        "3D survey / model: hovenweep-cajon-mesa",
         "3D survey / model: hovenweep-square-tower-as-is",
         "3D survey / model: hovenweep-square-tower-1277ce",
         "3D survey / model: hovenweep-little-ruin-canyon-lidar",
@@ -464598,6 +464643,23 @@
         "data/research-proposals.json",
         "data/six-guide-expansion-records.json",
         "data/world/americas-pacific-parity.json",
+        "data/guide-maps/manifest.json",
+        "Guide: tulum",
+        "Guide narrative: tulum",
+        "Further reading: tulum",
+        "data/guide-maps/machu-picchu-osm-outlines.json",
+        "3D survey / model: tulum-walled-precinct-as-is",
+        "3D survey / model: tulum-walled-precinct-1450ce",
+        "3D survey / model: machu-picchu-ridge",
+        "data/guide-terrain/sources.json",
+        "THIRD_PARTY.md",
+        "Photograph: machu-picchu-landscape.jpg",
+        "Record: hovenweep-holly",
+        "Record: hovenweep-horseshoe",
+        "Record: hovenweep-hackberry",
+        "Record: hovenweep-cutthroat-castle",
+        "Record: hovenweep-cajon",
+        "Record: hovenweep-goodman-point-pueblo",
         "Record: site-mesa-long-house",
         "Record: site-mesa-step-house-pithouses",
         "Record: site-mesa-step-house-masonry",
@@ -520481,67 +520543,6 @@
       ]
     },
     {
-      "title": "S.K. Lothrop (1924) — Tulum: An Archaeological Study of the East Coast of Yucatan (Carnegie Institution Pub. 335)",
-      "urls": [
-        "https://archive.org/details/tulumanarchaeolo00loth",
-        "https://www.openstreetmap.org/#map=17/20.2149/-87.4294",
-        "https://www.openstreetmap.org/#map=18/-13.1640/-72.5451",
-        "https://registry.opendata.aws/terrain-tiles/",
-        "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
-        "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru_(36130383073).jpg",
-        "https://commons.wikimedia.org/wiki/File:Machu_Picchu_panorama.jpg",
-        "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_le_temple_du_soleil.jpg",
-        "https://commons.wikimedia.org/wiki/File:The_temple_of_the_three_windows_in_1912.jpg",
-        "https://commons.wikimedia.org/wiki/File:Intihuatana_in_Machu_Picchu.jpg",
-        "https://commons.wikimedia.org/wiki/File:Machu-picchu-c19.jpg",
-        "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Water_Mirrors.jpg",
-        "https://upload.wikimedia.org/wikipedia/commons/a/a8/Machu_Picchu%2C_Peru_%2836130383073%29.jpg"
-      ],
-      "creators": [
-        "OpenStreetMap / S.K. Lothrop (1924) / INAH Survey Plan",
-        "Americas Peoples",
-        "Sasha India"
-      ],
-      "kind": "Reused photograph",
-      "license": "CC BY 2.0",
-      "licenseUrls": [
-        "https://opendatacommons.org/licenses/odbl/1-0/",
-        "https://www.openstreetmap.org/copyright",
-        "https://creativecommons.org/licenses/by/2.0/"
-      ],
-      "notes": [
-        "Observed survey · Coastline, Walls & Standing Monuments",
-        "1:1 metric coastal karst cliff model and standing limestone monument geometry derived from surveyed OSM footprints and Lothrop (1924) / INAH architectural elevations.",
-        "Built from OpenStreetMap ODbL 1.0 monument footprints and Public Domain S.K. Lothrop (1924) / INAH architectural survey elevations.",
-        "Used in: tulum, maya-centers",
-        "Survey-derived reconstruction (~1450 CE East Coast Maya)",
-        "Aligned to observed 1:1 coastal footprint; restores Postclassic East Coast Maya lime stucco, cinnabar-red & Maya-blue friezes, thatched colonnaded hall roofs, El Castillo seaward beacon fires, and coastal trading canoes.",
-        "Survey-derived ~1450 CE reconstruction aligned directly to OpenStreetMap ODbL 1.0 footprints and Lothrop (1924) / INAH elevations.",
-        "Interpretive model · approximate heights and forms",
-        "The model places simplified compounds and retaining walls from the guide’s OpenStreetMap extract on a stepped version of the Mapzen terrain. Photographs inform the curved Torreón, the gables, the Three Windows and the carved rocks. Named locations use approximate guide anchors. No photogrammetric survey was made.",
-        "© OpenStreetMap contributors. Relief from Mapzen Terrain Tiles via AWS. The reference images retain their own licenses. The model contains original geometry and vertex colors without photographic textures.",
-        "Used in: machu-picchu",
-        "Public provenance manifest: data/guide-maps/manifest.json",
-        "Public provenance manifest: data/guide-terrain/sources.json",
-        "Commons identifies Sasha India as author and CC BY 2.0 as the license; its Flickr license review was recorded on 8 May 2021.",
-        "Wikimedia-generated 960-pixel preview; no local cropping or retouching.",
-        "The atlas’s noncommercial terms do not apply to this image. Used in: machu-picchu, inca-civilization"
-      ],
-      "usedIn": [
-        "Guide: tulum",
-        "Guide narrative: tulum",
-        "Further reading: tulum",
-        "data/guide-maps/machu-picchu-osm-outlines.json",
-        "3D survey / model: tulum-walled-precinct-as-is",
-        "3D survey / model: tulum-walled-precinct-1450ce",
-        "3D survey / model: machu-picchu-ridge",
-        "data/guide-maps/manifest.json",
-        "data/guide-terrain/sources.json",
-        "THIRD_PARTY.md",
-        "Photograph: machu-picchu-landscape.jpg"
-      ]
-    },
-    {
       "title": "S.W. COAST OF HAWAII",
       "urls": [
         "https://www.ngdc.noaa.gov/hazel/view/hazards/tsunami/event-more-info/1068"
@@ -539730,6 +539731,29 @@
       ]
     },
     {
+      "title": "Temple of the Frescoes, corner detail",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Corner_Detail_-_Temple_of_the_Frescoes_(Templo_de_los_Frescos)_(8424832434).jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/8f/Corner_Detail_-_Temple_of_the_Frescoes_(Templo_de_los_Frescos)_(8424832434).jpg"
+      ],
+      "creators": [
+        "Greg Willis"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY-SA 2.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-sa/2.0/"
+      ],
+      "notes": [
+        "Wikimedia Commons records the CC BY-SA 2.0 license checked on Flickr on 29 January 2013.",
+        "Original JPEG, unchanged.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: tulum, maya-centers"
+      ],
+      "usedIn": [
+        "Photograph: tulum-corner-detail.jpg"
+      ]
+    },
+    {
       "title": "Temple of the Sun / Torreón — public map geometry",
       "urls": [
         "https://www.openstreetmap.org/node/874540057"
@@ -539748,6 +539772,29 @@
         "Record: g20-mp-sun",
         "Guide: machu-picchu",
         "data/six-guide-expansion-records.json"
+      ]
+    },
+    {
+      "title": "Temple of the Sun at Machu Picchu",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Machu_Picchu_Temple_of_the_Sun.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Machu_Picchu_Temple_of_the_Sun.jpg/1920px-Machu_Picchu_Temple_of_the_Sun.jpg"
+      ],
+      "creators": [
+        "Gedankenstuecke"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY-SA 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "notes": [
+        "The photographer released this image under Attribution-ShareAlike 4.0 on the Commons source page.",
+        "Wikimedia display copy, unchanged.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: machu-picchu"
+      ],
+      "usedIn": [
+        "Photograph: machu-torreon-detail.jpg"
       ]
     },
     {
@@ -562667,20 +562714,6 @@
       "notes": [],
       "usedIn": [
         "data/world/holocene-africa-north-nile-sahara.json"
-      ]
-    },
-    {
-      "title": "USGS 3DEP",
-      "urls": [
-        "https://www.usgs.gov/3d-elevation-program"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "data/guide-maps/manifest.json"
       ]
     },
     {

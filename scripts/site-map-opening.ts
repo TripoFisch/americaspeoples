@@ -236,19 +236,20 @@ const openings: Partial<Record<string,Opening>> = {
     caption: 'Cajon lies southwest of Square Tower. Goodman Point lies farther east, near Cortez. Horseshoe and Hackberry share a boundary on the Park Service map.',
     groups: [
       {heading:'Canyon groups',tone:'green',places:[
-        {id:'cajon',name:'Cajon',record:'hovenweep-cajon'},
-        {id:'square-tower',name:'Square Tower Group',record:'hovenweep-square-tower'},
-        {id:'holly',name:'Holly',record:'hovenweep-holly',offset:[-5,45]},
-        {id:'horseshoe',name:'Horseshoe',record:'hovenweep-horseshoe',offset:[-22,-37]},
-        {id:'hackberry',name:'Hackberry',record:'hovenweep-hackberry',offset:[30,17]},
-        {id:'cutthroat-castle',name:'Cutthroat Castle',record:'hovenweep-cutthroat-castle'},
+        {id:'cajon',name:'Cajon',record:'hovenweep-cajon',camera:'mesa-cajon'},
+        {id:'square-tower',name:'Square Tower Group',record:'hovenweep-square-tower',camera:'mesa-square'},
+        {id:'holly',name:'Holly',record:'hovenweep-holly',camera:'mesa-holly',offset:[-5,45]},
+        {id:'horseshoe',name:'Horseshoe',record:'hovenweep-horseshoe',camera:'mesa-horseshoe',offset:[-22,-37]},
+        {id:'hackberry',name:'Hackberry',record:'hovenweep-hackberry',camera:'mesa-hackberry',offset:[30,17]},
+        {id:'cutthroat-castle',name:'Cutthroat Castle',record:'hovenweep-cutthroat-castle',camera:'mesa-cutthroat'},
       ]},
       {heading:'Montezuma Valley',tone:'blue',places:[
-        {id:'goodman-point',name:'Goodman Point',record:'hovenweep-goodman-point-pueblo'},
+        {id:'goodman-point',name:'Goodman Point',record:'hovenweep-goodman-point-pueblo',camera:'mesa-goodman'},
       ]},
     ],
     links: [
       {href:'#terrain-maps',label:'Detailed terrain maps'},
+      {href:'#model-3d',label:'Explore all seven groups in 3D'},
       {href:'#map-hovenweep-nps-regional-relief',label:'Park Service map'},
       {href:'hovenweep-castle.html#village-plans',label:'Square Tower Group plans ↗'},
     ],

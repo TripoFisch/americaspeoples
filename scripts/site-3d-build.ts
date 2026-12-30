@@ -20,6 +20,7 @@ export interface Site3DAnnotation {
   id: string;
   label: string;
   overviewLabel?: string;
+  detail?: { mediaId: string; heading: string; note: string; paper: string; doi: string };
   recordId?: string;
   position: [number, number, number];
   dates?: string;
@@ -192,6 +193,10 @@ export async function validateSite3DManifest(
       if (!ann || !hasText(ann.id) || !hasText(ann.label) || (ann.recordId === undefined ? !ann.camera : !recordIds.has(ann.recordId))) {
         throw new Error(`Invalid 3D annotation in ${model.id}: ${ann?.recordId}`);
       }
+      if (ann.detail && (!mediaIds.has(ann.detail.mediaId) || !hasText(ann.detail.heading) ||
+          !hasText(ann.detail.note) || !hasText(ann.detail.paper) || !ann.detail.doi.startsWith('10.'))) {
+        throw new Error('Invalid detail for ' + ann.id);
+      }
       const aspect = ann.camera?.minAspect;
       if (aspect !== undefined && (!Number.isFinite(aspect) || aspect <= 0)) {
         throw new Error(`Invalid camera aspect in ${model.id}: ${ann.id}`);
@@ -260,6 +265,25 @@ export function site3DHTML(
         })
         .filter((item): item is { ref: Site3DVariantRef; model: Site3DModel } => item !== null);
 
+      const details = m.annotations.flatMap(a => {
+        if (!a.detail) return [];
+        const photo = media.images.find(img => img.id === a.detail!.mediaId);
+        if (!photo) throw new Error('Missing detail photo for ' + a.id);
+        const {heading, note, paper, doi} = a.detail;
+        return [`<dialog class="site-photo-detail" data-detail-id="${esc(a.id)}" aria-label="${esc(heading)}">
+          <header><strong>${esc(heading)}</strong>
+            <button type="button" data-magnify aria-pressed="false">Enlarge</button>
+            <form method="dialog"><button autofocus>Close</button></form>
+          </header>
+          <div class="detail-scroll" tabindex="0" aria-label="Photograph. Use arrow keys to scroll when enlarged.">
+            <img data-photo="guide-media/${esc(photo.file)}" alt="${esc(photo.alt)}">
+          </div>
+          <div class="detail-copy"><p>${esc(note)} <a href="https://doi.org/${esc(doi)}">${esc(paper)}</a></p>
+          <small>Photograph · <a href="${esc(photo.sourcePage)}">${esc(photo.creator)}</a> · <a href="${esc(photo.licenseUrl)}">${esc(photo.license)}</a> · <a href="${esc(photo.sourceUrl)}">Open image</a></small></div>
+        </dialog>`];
+      }).join('');
+      const photoButtons = m.annotations.filter(a=>a.detail).map(a =>
+        `<button type="button" data-photo-open="${esc(a.id)}" aria-haspopup="dialog">＋ ${esc(a.detail!.heading)}</button>`).join('');
       const viewerConfig = JSON.stringify({
         id: m.id,
         title: m.title,
@@ -357,10 +381,12 @@ export function site3DHTML(
     <button type="button" data-3d-action="in" aria-label="Zoom in">+</button>
     <button type="button" data-3d-action="out" aria-label="Zoom out">−</button>
     ${focusSelectHTML}
+    ${photoButtons}
     <button type="button" data-3d-action="labels">Hide labels</button>
     <button type="button" data-3d-action="reset">Reset view</button>
     <button type="button" data-3d-action="fullscreen">Full screen</button>
   </div>
+  ${details}
   <div class="site-3d-stage" data-3d-stage hidden>
     <canvas class="site-3d-canvas" data-3d-canvas tabindex="0" aria-label="${esc(m.title)} interactive 3D terrain. Use arrow keys to orbit, plus and minus to zoom, R to reset, L to toggle structure labels."></canvas>
     <div class="site-3d-pins" data-3d-pins aria-label="3D structure labels"></div>
@@ -386,6 +412,20 @@ export function site3DHTML(
     .join('');
 
   return `<section id="model-3d" class="site-3d-section" aria-labelledby="model-3d-heading">
+  <style>.site-pin-leader{position:absolute;width:1px;background:#ffe0a0;box-shadow:0 0 2px #121d1a;pointer-events:none} .site-pin-leader::after{content: '' ;position:absolute;bottom:-3px;left:-3px;width:5px;height:5px;border-radius:50%;background:#ffdf93;border:1px solid #24372d} .site-pin-leader.anchor-top::after{bottom:auto;top:-3px} .site-3d-card .photo-pin,.site-3d-toolbar [data-photo-open]{background:#ffdf93;color:#231c12;border:1px solid #79571d;cursor:pointer}
+.site-3d-card .photo-pin:hover{background:#fff4ca;color:#231c12}
+.site-photo-detail{width:min(1050px,94vw);max-height:94dvh;border:0;border-radius:10px;padding:0;color:#f7f3e9;background:#152322;box-shadow:0 12px 70px #0007}
+.site-photo-detail::backdrop{background:#081412cb}
+.site-photo-detail header{display:flex;align-items:center;gap:8px;padding:10px 14px;position:sticky;top:0;background:#152322;z-index:1;flex-wrap:wrap}
+.site-photo-detail strong{margin-right:auto}
+.site-photo-detail button{font:600 14px system-ui;min-height:34px;background:#fff3d5;color:#152322;border:0;border-radius:4px;padding:6px 12px;cursor:pointer}
+.site-photo-detail .detail-scroll{height:min(62dvh,740px);overflow:auto;background:#091210;overscroll-behavior:contain}
+.site-photo-detail .detail-scroll img{display:block;margin:auto;height:100%;max-width:100%;width:auto;object-fit:contain;cursor:zoom-in;border-radius:0}
+.site-photo-detail.enlarged .detail-scroll img{max-width:none;max-height:none;width:max(140%,1050px);height:auto;cursor:zoom-out}
+.site-photo-detail .detail-copy{font:15px/1.5 system-ui;padding:12px 16px}
+.site-photo-detail .detail-copy p{margin:0 0 7px;color:inherit}
+.site-photo-detail .detail-copy a{color:#ffdf93;text-decoration:underline}
+</style>
   <h2 id="model-3d-heading">3D Survey &amp; Reconstruction</h2>
   ${cards}
 </section>`;

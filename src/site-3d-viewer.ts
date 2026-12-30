@@ -847,6 +847,7 @@ function mount3DViewer(root: HTMLElement): void {
   let maxRadius = initialRadius * 2.8;
 
   let pendingFocus = config.initialFocus;
+  const leaders = new Map<HTMLElement, HTMLElement>();
   const pinNodes: { el: HTMLAnchorElement | HTMLButtonElement; pos: [number, number, number] }[] = [];
   for (const ann of config.annotations) {
     if (!ann.recordId && !ann.overviewLabel) continue;
@@ -864,6 +865,41 @@ function mount3DViewer(root: HTMLElement): void {
     pinNodes.push({ el: a, pos: ann.position });
   }
 
+  // Keep the photo independent of camera state so closing it restores the exact view.
+  for (const dialog of root.querySelectorAll<HTMLDialogElement>('dialog[data-detail-id]')) {
+    const ann = config.annotations.find(a=>a.id===dialog.dataset.detailId);
+    const photo = dialog.querySelector<HTMLImageElement>('img[data-photo]');
+    const toggle = dialog.querySelector<HTMLButtonElement>('[data-magnify]');
+    const scroller = dialog.querySelector<HTMLElement>('.detail-scroll');
+    if (!ann || !photo || !toggle || !scroller) continue;
+    function zoom(on:boolean, x=.5, y=.5) {
+      dialog.classList.toggle('enlarged',on);
+      toggle!.textContent = on ? 'Fit photo' : 'Enlarge';
+      toggle!.setAttribute('aria-pressed',String(on));
+      scroller!.scrollLeft = x*scroller!.scrollWidth - scroller!.clientWidth/2;
+      scroller!.scrollTop = y*scroller!.scrollHeight - scroller!.clientHeight/2;
+    }
+    toggle.addEventListener('click',()=>zoom(!dialog.classList.contains('enlarged')));
+    photo.addEventListener('click',e=>{
+      const r=photo.getBoundingClientRect();
+      zoom(!dialog.classList.contains('enlarged'),(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height);
+    });
+    const open = () => {
+      if (!photo.hasAttribute('src')) photo.src=photo.dataset.photo!;
+      dialog.showModal();
+      zoom(false);
+    };
+    const toolbarButton = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-photo-open]')).find(b=>b.dataset.photoOpen===ann.id);
+    toolbarButton?.addEventListener('click',open);
+    const pin=document.createElement('button');
+    pin.type='button'; pin.dataset.photoFocus=ann.id;
+    pin.className='site-3d-pin photo-pin';
+    pin.textContent=toolbarButton?.textContent ?? '＋ Photo';
+    pin.setAttribute('aria-haspopup','dialog');
+    pin.addEventListener('click',open);
+    pinsEl.appendChild(pin);
+    pinNodes.push({el:pin,pos:ann.position});
+  }
   const updateCameraBounds = (parsed: ParsedGLB) => {
     const span = Math.hypot(
       parsed.boundsMax[0] - parsed.boundsMin[0],
@@ -907,6 +943,8 @@ function mount3DViewer(root: HTMLElement): void {
     if (showLabels) {
       const occupied: {x:number;y:number;half:number}[] = [];
       for (const pin of pinNodes) {
+        const leader = leaders.get(pin.el);
+        if (leader) leader.hidden = true;
         const [x, y, z] = pin.pos;
         const cx = mvp[0] * x + mvp[4] * y + mvp[8] * z + mvp[12];
         const cy = mvp[1] * x + mvp[5] * y + mvp[9] * z + mvp[13];
@@ -921,19 +959,50 @@ function mount3DViewer(root: HTMLElement): void {
           pin.el.hidden = true;
           continue;
         }
+        let shift=0;
         if (pin.el instanceof HTMLButtonElement) {
           const x=(ndcX*.5+.5)*cssW, y=(.5-ndcY*.5)*cssH;
           const half=10+(pin.el.textContent?.length ?? 0)*3.65;
-          if (radius < initialRadius*.25 || x<half || x>cssW-half || y<28 || y>cssH ||
-              occupied.some(p=>Math.abs(x-p.x)<half+p.half && Math.abs(y-p.y)<28)) {
+          const detail = pin.el.classList.contains('photo-pin');
+          const close = radius < initialRadius*.25 || focusSelect?.value===config.annotations.find(a=>a.position===pin.pos)?.id;
+          if (detail) {
+            if (Math.hypot(pin.pos[0]-target[0],pin.pos[1]-target[1],pin.pos[2]-target[2])>radius*1.2) {
+              pin.el.hidden=true;
+              continue;
+            }
+            shift=100;
+          }
+          if (config.id==='hovenweep-cajon-mesa' && !detail) {
+            // Stack the three closely grouped canyon names, keeping their anchors visible.
+            shift=[0,34,-34,68,-68,102,-102].find(dy=>y+dy>28 && y+dy<cssH &&
+              !occupied.some(p=>Math.abs(x-p.x)<half+p.half && Math.abs(y+dy-p.y)<28)) ?? 0;
+          }
+          if ((detail ? !close : radius < initialRadius*.25) || x<half || x>cssW-half || y+shift<28 || y+shift>cssH ||
+              occupied.some(p=>Math.abs(x-p.x)<half+p.half && Math.abs(y+shift-p.y)<28)) {
             pin.el.hidden=true;
             continue;
           }
-          occupied.push({x,y,half});
+          occupied.push({x,y:y+shift,half});
+        }
+        if (shift && (shift < 0 || shift > 26)) {
+          let line = leader;
+          if (!line) {
+            line = document.createElement('span');
+            line.className = 'site-pin-leader';
+            line.setAttribute('aria-hidden','true');
+            pinsEl!.prepend(line);
+            leaders.set(pin.el,line);
+          }
+          const anchorY = (0.5-ndcY*0.5)*cssH;
+          line.style.left = ((ndcX*.5+.5)*cssW).toFixed(1)+'px';
+          line.style.top = (anchorY+Math.min(0,shift)).toFixed(1)+'px';
+          line.style.height = (shift>0 ? shift-20 : -shift)+'px';
+          line.classList.toggle('anchor-top',shift>0);
+          line.hidden=false;
         }
         pin.el.hidden = false;
         pin.el.style.left = ((ndcX * 0.5 + 0.5) * cssW).toFixed(1) + 'px';
-        pin.el.style.top = ((0.5 - ndcY * 0.5) * cssH).toFixed(1) + 'px';
+        pin.el.style.top = ((0.5 - ndcY * 0.5) * cssH + shift).toFixed(1) + 'px';
       }
     }
   };
@@ -945,7 +1014,12 @@ function mount3DViewer(root: HTMLElement): void {
     }
   };
 
+  const caption=document.createElement('p');
+  caption.className='site-view-caption';
+  caption.hidden=true;
+  stageEl.after(caption);
   const resetCamera = () => {
+    caption.hidden=true;
     yaw = initialYaw;
     pitch = initialPitch;
     radius = initialRadius;
@@ -955,6 +1029,7 @@ function mount3DViewer(root: HTMLElement): void {
   };
 
   const unloadModel = (message?: string) => {
+    caption.hidden=true;
     controller?.abort();
     controller = null;
     renderer?.dispose();
@@ -1081,6 +1156,8 @@ function mount3DViewer(root: HTMLElement): void {
     }
     const ann = config.annotations.find((a) => a.id === val);
     if (!ann) return;
+    caption.textContent = ann.summary ? ann.label+' · '+ann.summary : '';
+    caption.hidden = !ann.summary;
     if (ann.camera) {
       const fdx = ann.camera.position[0] - ann.camera.target[0];
       const fdy = ann.camera.position[1] - ann.camera.target[1];

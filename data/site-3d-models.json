@@ -2,6 +2,469 @@
   "version": 1,
   "models": [
     {
+      "id": "hovenweep-cajon-mesa",
+      "guideIds": [
+        "hovenweep"
+      ],
+      "siteRecordId": "hovenweep-square-tower",
+      "title": "Hovenweep from Cajon to Goodman Point",
+      "classification": "interpretive-reconstruction",
+      "classificationLabel": "Measured terrain · illustrative buildings",
+      "file": "hovenweep-cajon-mesa.glb",
+      "format": "glb",
+      "scaleNote": "About 50 by 24 km, with north at the top of the opening view. Elevations and distances use the same scale. Wall heights and building positions outside Square Tower are estimates. Do not use this model for navigation.",
+      "provenance": {
+        "creator": "Americas Peoples, USGS, Mapzen, HABS and John Toeppen",
+        "creatorUrl": "https://www.usgs.gov/3d-elevation-program",
+        "captureDate": "2017–2020 for the Castle scan and local elevation surveys",
+        "method": "Regional relief from 120 Mapzen tiles blends into locally sampled USGS 3DEP one-metre terrain. The Square Tower study contributes its canyon mesh, masonry and a simplified Castle scan. Other groups illustrate published building forms. Plant cover and rock colors are illustrative.",
+        "revision": 1,
+        "sourcePage": "https://www.nps.gov/hove/",
+        "citations": [
+          {
+            "title": "USGS 3D Elevation Program — UT_StatewideCenSouth_2020_A20",
+            "url": "https://apps.nationalmap.gov/downloader/"
+          },
+          {
+            "title": "John Toeppen — Hovenweep Castle, Utah Photogrammetry (CC BY 4.0)",
+            "url": "https://skfb.ly/69HQB"
+          },
+          {
+            "title": "Library of Congress — HABS UTAH,19-ANET.V,1C- (Hovenweep Castle)",
+            "url": "https://www.loc.gov/pictures/item/ut0549/"
+          },
+          {
+            "title": "NPS — Square Tower Group",
+            "url": "https://www.nps.gov/hove/planyourvisit/squaretower.htm"
+          },
+          {
+            "title": "USGS 3DEP one-metre terrain, Colorado Southwest NRCS 2018 and Utah Statewide South 2020",
+            "url": "https://www.usgs.gov/3d-elevation-program"
+          },
+          {
+            "title": "Mapzen Terrain Tiles via AWS Open Data",
+            "url": "https://registry.opendata.aws/terrain-tiles/"
+          },
+          {
+            "title": "National Park Service / Holly",
+            "url": "https://www.nps.gov/hove/planyourvisit/holly.htm"
+          },
+          {
+            "title": "National Park Service / Horseshoe and Hackberry",
+            "url": "https://www.nps.gov/hove/planyourvisit/horseshoe.htm"
+          },
+          {
+            "title": "National Park Service / Cutthroat Castle",
+            "url": "https://www.nps.gov/hove/planyourvisit/cutthroat.htm"
+          },
+          {
+            "title": "National Park Service / Cajon",
+            "url": "https://www.nps.gov/hove/planyourvisit/cajon.htm"
+          },
+          {
+            "title": "Crow Canyon Archaeological Center, Goodman Point Pueblo interim report, 2005–2008, p. 6",
+            "url": "https://crowcanyon.org/ResearchReports/GoodmanPoint/interim_reports/2005_2008/GPP_interim_report_2005_2008.pdf"
+          },
+          {
+            "title": "USGS Geographic Names Information System · Ute Peak",
+            "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/179019"
+          },
+          {
+            "title": "Van Dyke and King (2010) · Connecting Worlds",
+            "url": "https://doi.org/10.1179/kiv.2010.75.3.003"
+          }
+        ]
+      },
+      "license": {
+        "name": "CC BY 4.0 (composite with USGS/HABS Public Domain)",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence": "Composite of Public Domain USGS 3DEP LiDAR & Library of Congress HABS UT-132 architectural documentation with John Toeppen's CC BY 4.0 Hovenweep Castle photogrammetry (https://skfb.ly/69HQB). Castle geometry simplified and combined with Mapzen regional terrain and original architectural diagrams.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "hovenweep-canyon",
+        "alt": "A stone tower rises from a large boulder on the floor of a rocky canyon.",
+        "summary": "Choose a group on the map or use Fly to for all seven places. Zoom out from the buildings to see how the canyon heads cut into the mesa. The second model explores Little Ruin Canyon in greater detail.",
+        "spatialNotes": "The terrain is measured. Outside Square Tower, the small buildings are interpretive studies based on published descriptions. At Goodman Point the arrangement illustrates the reported inventory. These places remain important to Pueblo communities."
+      },
+      "camera": {
+        "position": [
+          -800,
+          32600,
+          24500
+        ],
+        "target": [
+          -800,
+          30,
+          1100
+        ],
+        "fovDeg": 45
+      },
+      "annotations": [
+        {
+          "id": "mesa-square",
+          "label": "Square Tower Group",
+          "position": [
+            -9925,
+            -13.54,
+            719
+          ],
+          "camera": {
+            "position": [
+              -10045,
+              426.46,
+              1194
+            ],
+            "target": [
+              -9925,
+              -13.54,
+              719
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Trace Little Ruin Canyon from the rim to its floor. The next viewer compares the surviving masonry, a reconstruction and bare earth.",
+          "overviewLabel": "Square Tower"
+        },
+        {
+          "id": "mesa-castle",
+          "label": "Hovenweep Castle",
+          "position": [
+            -10085,
+            -12,
+            587
+          ],
+          "camera": {
+            "position": [
+              -10066,
+              11,
+              551
+            ],
+            "target": [
+              -10085,
+              -12,
+              587
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Look along the rim at the stepped walls. This simplified scan also appears at higher resolution in the Square Tower viewer.",
+          "detail": {
+            "mediaId": "hovenweep-castle-habs-tower",
+            "heading": "Castle masonry",
+            "note": "Follow the courses of sandstone around the tower. Compare its visibility from the rim and below. Van Dyke and King explore how prominent towers could have communicated shared meanings among communities. Their function remains debated.",
+            "paper": "Van Dyke and King (2010) · Connecting Worlds",
+            "doi": "10.1179/kiv.2010.75.3.003"
+          }
+        },
+        {
+          "id": "mesa-holly",
+          "label": "Holly Tower and Holly House",
+          "position": [
+            -6577,
+            31.07,
+            -1050
+          ],
+          "camera": {
+            "position": [
+              -6596,
+              45.07,
+              -1024
+            ],
+            "target": [
+              -6577,
+              31.07,
+              -1050
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Two rooms sit high on a sandstone boulder. Look beyond the tower toward the second building on the rim.",
+          "overviewLabel": "Holly",
+          "detail": {
+            "mediaId": "hovenweep-holly-detail",
+            "heading": "Holly Tower",
+            "note": "Find the small openings in the standing walls and the uneven break along the top. The model suggests their pattern. Individual courses and openings are approximate. For a regional study of tower visibility, see",
+            "paper": "Van Dyke and King (2010)",
+            "doi": "10.1179/kiv.2010.75.3.003"
+          }
+        },
+        {
+          "id": "mesa-horseshoe",
+          "label": "Horseshoe House",
+          "position": [
+            -5601,
+            74.67,
+            -2068
+          ],
+          "camera": {
+            "position": [
+              -5610,
+              93.67,
+              -2049
+            ],
+            "target": [
+              -5601,
+              74.67,
+              -2068
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Follow the D-shaped outer wall and the smaller circular enclosure. The partitions suggest rooms around the central space.",
+          "overviewLabel": "Horseshoe",
+          "detail": {
+            "mediaId": "hovenweep-horseshoe-detail",
+            "heading": "Horseshoe ledge",
+            "note": "Look below the wall to see how far the sandstone ledge projects. The model illustrates the D-shaped house near the rim. For a regional study of tower visibility, see",
+            "paper": "Van Dyke and King (2010)",
+            "doi": "10.1179/kiv.2010.75.3.003"
+          }
+        },
+        {
+          "id": "mesa-forks",
+          "label": "Horseshoe and Hackberry canyons",
+          "position": [
+            -5436,
+            61.67,
+            -1882
+          ],
+          "camera": {
+            "position": [
+              -5378,
+              610.67,
+              -1327
+            ],
+            "target": [
+              -5436,
+              61.67,
+              -1882
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Two branches cut into the mesa. Compare the ledges at each canyon head with the long finger of land between them."
+        },
+        {
+          "id": "mesa-hackberry",
+          "label": "Hackberry",
+          "position": [
+            -5232,
+            80.86,
+            -1970
+          ],
+          "camera": {
+            "position": [
+              -5254,
+              103.86,
+              -1939
+            ],
+            "target": [
+              -5232,
+              80.86,
+              -1970
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Low wall lines suggest a settlement at the canyon head. These outlines illustrate the scale of the remains. Individual rooms are uncertain.",
+          "overviewLabel": "Hackberry"
+        },
+        {
+          "id": "mesa-cutthroat",
+          "label": "Cutthroat Castle",
+          "position": [
+            -1549,
+            194.05,
+            -5977
+          ],
+          "camera": {
+            "position": [
+              -1529,
+              217.05,
+              -5950
+            ],
+            "target": [
+              -1549,
+              194.05,
+              -5977
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Look down into the D-shaped tower and its inner chamber. Neighboring round towers show another building form.",
+          "overviewLabel": "Cutthroat",
+          "detail": {
+            "mediaId": "hovenweep-cutthroat-detail",
+            "heading": "Cutthroat Castle",
+            "note": "Follow the split in the sandstone below the masonry. The model uses a divided base and broken wall tops to suggest the form visible here. For a regional study of tower visibility, see",
+            "paper": "Van Dyke and King (2010)",
+            "doi": "10.1179/kiv.2010.75.3.003"
+          }
+        },
+        {
+          "id": "mesa-cajon",
+          "label": "Cajon",
+          "position": [
+            -19043,
+            -23.42,
+            10430
+          ],
+          "camera": {
+            "position": [
+              -19061,
+              -0.4200000000000017,
+              10461
+            ],
+            "target": [
+              -19043,
+              -23.42,
+              10430
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Compare the western building with the tower on the canyon edge. The positions here cannot reproduce seasonal shadow alignments.",
+          "overviewLabel": "Cajon"
+        },
+        {
+          "id": "mesa-goodman",
+          "label": "Goodman Point Pueblo",
+          "position": [
+            20697,
+            456.22,
+            -2677
+          ],
+          "camera": {
+            "position": [
+              20708,
+              625.22,
+              -2539
+            ],
+            "target": [
+              20697,
+              456.22,
+              -2677
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Crow Canyon identified 13 room blocks, at least 114 kivas and one great kiva. This diagram illustrates those counts. The arrangement is schematic.",
+          "overviewLabel": "Goodman Point"
+        },
+        {
+          "id": "mesa-holly-terrain",
+          "label": "Keeley Canyon",
+          "position": [
+            -6653,
+            21.6,
+            -925
+          ],
+          "camera": {
+            "position": [
+              -6588,
+              386.6,
+              -515
+            ],
+            "target": [
+              -6653,
+              21.6,
+              -925
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Follow the contours around the group. The camera looks across sampled elevation data. The vegetation is illustrative."
+        },
+        {
+          "id": "mesa-cutthroat-terrain",
+          "label": "Cutthroat drainage",
+          "position": [
+            -1627,
+            179.75,
+            -5953
+          ],
+          "camera": {
+            "position": [
+              -1562,
+              544.75,
+              -5543
+            ],
+            "target": [
+              -1627,
+              179.75,
+              -5953
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Follow the contours around the group. The camera looks across sampled elevation data. The vegetation is illustrative."
+        },
+        {
+          "id": "mesa-cajon-terrain",
+          "label": "Cajon canyon head",
+          "position": [
+            -19066,
+            -26.59,
+            10467
+          ],
+          "camera": {
+            "position": [
+              -19001,
+              338.41,
+              10877
+            ],
+            "target": [
+              -19066,
+              -26.59,
+              10467
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Follow the contours around the group. The camera looks across sampled elevation data. The vegetation is illustrative."
+        },
+        {
+          "id": "mesa-goodman-terrain",
+          "label": "Goodman Point landscape",
+          "position": [
+            20697,
+            456.22,
+            -2677
+          ],
+          "camera": {
+            "position": [
+              20762,
+              821.22,
+              -2267
+            ],
+            "target": [
+              20697,
+              456.22,
+              -2677
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Follow the contours around the group. The camera looks across sampled elevation data. The vegetation is illustrative."
+        },
+        {
+          "id": "mesa-ute-landscape",
+          "label": "Looking south toward Ute Mountain",
+          "position": [
+            16984,
+            1433,
+            11287
+          ],
+          "camera": {
+            "position": [
+              12100,
+              5140,
+              2150
+            ],
+            "target": [
+              16700,
+              880,
+              9410
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Look south toward Ute Mountain. Its upper slopes rise well above the mesa and the canyon heads. This part of the landscape uses the coarser regional elevation grid."
+        }
+      ],
+      "vertexCount": 384349,
+      "triangleCount": 693750,
+      "bytes": 14313948,
+      "sha256": "d384ff43bdb66b1c0c8a95ae54e4cd28df00325b1566b3725471bcb7de0a7f96"
+    },
+    {
       "id": "hovenweep-square-tower-as-is",
       "guideIds": [
         "hovenweep-castle",
@@ -55,6 +518,10 @@
           {
             "title": "NPS — Square Tower Group",
             "url": "https://www.nps.gov/hove/planyourvisit/squaretower.htm"
+          },
+          {
+            "title": "Van Dyke and King (2010) · Connecting Worlds",
+            "url": "https://doi.org/10.1179/kiv.2010.75.3.003"
           }
         ]
       },
@@ -94,7 +561,14 @@
             -147.78
           ],
           "dates": "1200–1300 CE (1277 CE timber)",
-          "summary": "Multi-room canyon-rim complex; 1,586.3 m NAVD88."
+          "summary": "Multi-room canyon-rim complex; 1,586.3 m NAVD88.",
+          "detail": {
+            "mediaId": "hovenweep-castle-habs-tower",
+            "heading": "Castle masonry",
+            "note": "Follow the courses of sandstone around the tower. Compare its visibility from the rim and below. Van Dyke and King explore how prominent towers could have communicated shared meanings among communities. Their function remains debated.",
+            "paper": "Van Dyke and King (2010) · Connecting Worlds",
+            "doi": "10.1179/kiv.2010.75.3.003"
+          }
         },
         {
           "id": "square-tower",
@@ -150,7 +624,7 @@
           "recordId": "g20-hove-rim-rock-house-architecture",
           "position": [
             83.85,
-            7.0,
+            7,
             134.88
           ],
           "dates": "1200–1300 CE",
@@ -162,7 +636,7 @@
           "recordId": "g20-hove-tower-point-architecture",
           "position": [
             25.3,
-            8.0,
+            8,
             34.5
           ],
           "dates": "1200–1300 CE",
@@ -174,7 +648,7 @@
           "recordId": "hovenweep-square-tower",
           "position": [
             264.89,
-            13.0,
+            13,
             -148.21
           ],
           "dates": "1200–1300 CE",
@@ -331,7 +805,7 @@
           "recordId": "g20-hove-rim-rock-house-architecture",
           "position": [
             83.85,
-            7.0,
+            7,
             134.88
           ],
           "dates": "1200–1300 CE",
@@ -343,7 +817,7 @@
           "recordId": "g20-hove-tower-point-architecture",
           "position": [
             25.3,
-            8.0,
+            8,
             34.5
           ],
           "dates": "1200–1300 CE",
@@ -355,7 +829,7 @@
           "recordId": "hovenweep-square-tower",
           "position": [
             264.89,
-            13.0,
+            13,
             -148.21
           ],
           "dates": "1200–1300 CE",
@@ -501,7 +975,7 @@
           "recordId": "g20-hove-rim-rock-house-architecture",
           "position": [
             83.85,
-            3.0,
+            3,
             134.88
           ],
           "dates": "1200–1300 CE",
@@ -588,7 +1062,7 @@
         "target": [
           -2.5,
           3.8,
-          3.0
+          3
         ],
         "fovDeg": 40
       },
@@ -635,6 +1109,10 @@
           {
             "title": "NPS — Mesa Verde National Park Cliff Dwellings",
             "url": "https://www.nps.gov/meve/learn/historyculture/cliff_dwellings_home.htm"
+          },
+          {
+            "title": "Rumsey (2007) · Mortar and plaster at Mesa Verde",
+            "url": "https://doi.org/10.25669/5fyg-wtzn"
           }
         ]
       },
@@ -670,7 +1148,7 @@
           "recordId": "site-mesa-cliff-palace",
           "position": [
             -122.28,
-            24.0,
+            24,
             -217.67
           ],
           "dates": "1190–1280 CE",
@@ -683,9 +1161,16 @@
             ],
             "target": [
               -122.28,
-              14.0,
+              14,
               -217.67
             ]
+          },
+          "detail": {
+            "mediaId": "mesa-verde-cliff-palace",
+            "heading": "Cliff Palace walls",
+            "note": "Compare the thin joints between stones with the broad faces of the walls. Rumsey studied mortar and plaster from kivas at two Mesa Verde cliff dwellings. The composition of any individual joint here cannot be identified from the photograph.",
+            "paper": "Rumsey (2007) · Mortar and plaster at Mesa Verde",
+            "doi": "10.25669/5fyg-wtzn"
           }
         },
         {
@@ -694,7 +1179,7 @@
           "recordId": "g20-mesa-balcony-rebuilding",
           "position": [
             617.91,
-            16.0,
+            16,
             307.46
           ],
           "dates": "1180–1278 CE",
@@ -707,7 +1192,7 @@
             ],
             "target": [
               617.91,
-              3.0,
+              3,
               307.46
             ]
           }
@@ -718,7 +1203,7 @@
           "recordId": "site-mesa-sun-temple",
           "position": [
             -297.53,
-            8.0,
+            8,
             -124.16
           ],
           "dates": "c. 1250–1280 CE",
@@ -731,7 +1216,7 @@
             ],
             "target": [
               -297.53,
-              -6.0,
+              -6,
               -124.16
             ]
           }
@@ -742,7 +1227,7 @@
           "recordId": "site-mesa-cliff-palace",
           "position": [
             -264.22,
-            -14.0,
+            -14,
             -374.9
           ],
           "dates": "1200–1280 CE",
@@ -755,7 +1240,7 @@
             ],
             "target": [
               -264.22,
-              -24.0,
+              -24,
               -374.9
             ]
           }
@@ -766,7 +1251,7 @@
           "recordId": "site-mesa-sun-temple",
           "position": [
             -458.4,
-            26.0,
+            26,
             -325.31
           ],
           "dates": "1200–1280 CE",
@@ -779,7 +1264,7 @@
             ],
             "target": [
               -458.4,
-              17.0,
+              17,
               -325.31
             ]
           }
@@ -790,7 +1275,7 @@
           "recordId": "site-mesa-sun-temple",
           "position": [
             -533.15,
-            33.0,
+            33,
             -295.56
           ],
           "dates": "1200–1280 CE",
@@ -803,7 +1288,7 @@
             ],
             "target": [
               -533.15,
-              24.0,
+              24,
               -295.56
             ]
           }
@@ -814,7 +1299,7 @@
           "recordId": "g20-mesa-sun-point-pueblo",
           "position": [
             -617.22,
-            34.0,
+            34,
             375.5
           ],
           "dates": "1200–1275 CE",
@@ -827,7 +1312,7 @@
             ],
             "target": [
               -617.22,
-              26.0,
+              26,
               375.5
             ]
           }
@@ -949,7 +1434,7 @@
         "target": [
           0.8,
           11.5,
-          1.0
+          1
         ],
         "fovDeg": 40
       },
@@ -1058,6 +1543,10 @@
           {
             "title": "S.K. Lothrop (1924) — Tulum: An Archaeological Study of the East Coast of Yucatan (Carnegie Institution Pub. 335)",
             "url": "https://archive.org/details/tulumanarchaeolo00loth"
+          },
+          {
+            "title": "Pérez de Heredia, Bíró and Boucher (2021) · Maíz y balché",
+            "url": "https://doi.org/10.19130/iifl.ecm.57.2021.18655"
           }
         ]
       },
@@ -1093,7 +1582,7 @@
           "recordId": "city-tulum",
           "position": [
             47.5,
-            23.0,
+            23,
             28.3
           ],
           "dates": "1200–1520 CE",
@@ -1105,9 +1594,9 @@
               -65
             ],
             "target": [
-              52.0,
-              14.0,
-              16.0
+              52,
+              14,
+              16
             ]
           }
         },
@@ -1117,7 +1606,7 @@
           "recordId": "city-tulum",
           "position": [
             -22.2,
-            20.0,
+            20,
             15.3
           ],
           "dates": "1200–1520 CE",
@@ -1129,10 +1618,17 @@
               72
             ],
             "target": [
-              18.0,
-              14.0,
-              12.0
+              18,
+              14,
+              12
             ]
+          },
+          "detail": {
+            "mediaId": "tulum-corner-detail",
+            "heading": "Temple corner",
+            "note": "Follow the projecting bands around the corner of the Temple of the Frescoes. Inside, the painted imagery includes offerings of maize and vessels. This photograph shows the exterior.",
+            "paper": "Pérez de Heredia, Bíró and Boucher (2021) · Maíz y balché",
+            "doi": "10.19130/iifl.ecm.57.2021.18655"
           }
         },
         {
@@ -1142,7 +1638,7 @@
           "position": [
             -3.1,
             18.5,
-            -4.0
+            -4
           ],
           "dates": "1200–1520 CE",
           "summary": "Colonnaded civic hall (Structure 25) opening onto the main ceremonial causeway.",
@@ -1155,7 +1651,7 @@
             "target": [
               -3.1,
               13.5,
-              -4.0
+              -4
             ]
           }
         },
@@ -1202,7 +1698,7 @@
             ],
             "target": [
               118.9,
-              13.0,
+              13,
               -66.2
             ]
           }
@@ -1237,7 +1733,7 @@
           "recordId": "city-tulum",
           "position": [
             113.6,
-            18.0,
+            18,
             -142.1
           ],
           "dates": "1200–1520 CE",
@@ -1250,7 +1746,7 @@
             ],
             "target": [
               113.6,
-              13.0,
+              13,
               -142.1
             ]
           }
@@ -1369,9 +1865,9 @@
           55
         ],
         "target": [
-          5.0,
-          8.0,
-          14.0
+          5,
+          8,
+          14
         ],
         "fovDeg": 42
       },
@@ -1579,6 +2075,10 @@
           {
             "title": "OpenStreetMap · wall ne",
             "url": "https://www.openstreetmap.org/way/513679288"
+          },
+          {
+            "title": "Leisen (2002) · Contour scaling",
+            "url": "https://doi.org/10.1111/1468-0033.00370"
           }
         ]
       },
@@ -1904,6 +2404,13 @@
               -30
             ],
             "minAspect": 1.35
+          },
+          "detail": {
+            "mediaId": "angkor-battle-detail",
+            "heading": "Battle relief",
+            "note": "Follow the raised leg across the figures. Carvers worked the sandstone in place. Thin layers can peel away along the carved contours. This example illustrates the gallery reliefs. Its exact panel is not located in the model.",
+            "paper": "Leisen (2002) · Contour scaling",
+            "doi": "10.1111/1468-0033.00370"
           }
         },
         {
@@ -2430,6 +2937,10 @@
           {
             "title": "Hugh Llewelyn · Water Mirrors, CC BY-SA 2.0",
             "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Water_Mirrors.jpg"
+          },
+          {
+            "title": "Kościuk and Ziółkowski (2020) · The Torreón",
+            "url": "https://doi.org/10.35784/teka.2451"
           }
         ]
       },
@@ -2599,7 +3110,14 @@
             "minAspect": 1.35
           },
           "summary": "A curved wall rests on granite. Orbit to see the dark cleft below and the stair rising past the outcrop.",
-          "overviewLabel": "Sun Temple"
+          "overviewLabel": "Sun Temple",
+          "detail": {
+            "mediaId": "machu-torreon-detail",
+            "heading": "Torreón masonry",
+            "note": "Follow the line where the fitted masonry meets the sloping outcrop. A 3D survey supports deliberate solar orientations, though the researchers question whether the building served as an observatory.",
+            "paper": "Kościuk and Ziółkowski (2020) · The Torreón",
+            "doi": "10.35784/teka.2451"
+          }
         },
         {
           "id": "royal",

@@ -1,4 +1,5 @@
 // Run from the repository root. A failure stops publication checks immediately.
+import { planFor, guideChecks } from './guide-release.mjs';
 import { spawnSync } from "node:child_process";
 import { existsSync, readdirSync } from "node:fs";
 import { createRequire } from "node:module";
@@ -6,7 +7,7 @@ import { chromium } from "playwright";
 
 const require = createRequire(import.meta.url);
 const node = process.execPath;
-const phases = [
+let phases = [
   ["Shipwreck date and identity normalization", null, ["scripts/test_shipwreck_import.py"]],
   ["Canonical regional coverage audit", null, ["scripts/coverage-audit.py"]],
   ["Ten sparse regions coverage and source report", node, ["--import", "tsx", "scripts/sparse-ten-audit.ts"]],
@@ -133,6 +134,13 @@ const phases = [
   ["Shared map disclosure keyboard focus", node, ["tests/map-navigation.browser.mjs"]],
   ["Globe land picking and letterboxed map dragging", node, ["tests/world-pointer.browser.mjs"]],
 ];
+const since=process.argv.find(value=>value.startsWith('--since='));
+const plan=planFor(since?.slice('--since='.length));
+if (since && process.argv.some(value=>value.startsWith('--from-phase='))) {
+  throw new Error('Run the selected release scope from the beginning.');
+}
+if (plan.guides) phases=guideChecks(phases);
+console.log((plan.guides?'Guide release':'Full release')+' · '+plan.reason);
 if (process.argv.includes("--list")) {
   for (const [index, [label]] of phases.entries())
     console.log(`${index + 1}. ${label}`);
@@ -180,6 +188,10 @@ if (process.argv.includes("--list")) {
       process.exit(result.status || 1);
     }
     console.log(`PASS: ${label}`);
+  }
+  if (plan.guides) {
+    const after=planFor(since.slice('--since='.length));
+    if (!after.guides) throw new Error('Scope changed during build. Run full verification. '+after.reason);
   }
   console.log(
     `\nRelease verification phases ${firstPhase}–${phases.length} passed. No publication or deployment was performed.`,

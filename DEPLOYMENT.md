@@ -14,13 +14,16 @@ For production, run the service as a non-root systemd user on loopback, behind C
 
 ## Build and publish
 
+Fetch GitHub and check the live release receipt before building. Pass its full source commit as the baseline, including when several commits have landed since the last release. Never substitute the previous Git commit. Review the selected checks with `--list` if needed.
+
     npm ci
-    npm test
-    npm run typecheck
-    npm run build
-    python server/test_api.py
-    npm run test:hosted
-    npm run verify:release
+    npm run verify:release -- --since=<live-receipt-commit>
+
+Reuse the installed dependencies when the lockfile has only a version bump and the same checkout already passed `npm ci`. The verification runner performs its own tests, type checking, validation, build and packaging. Run it once per release.
+
+For a 3D guide change the runner selects ten checks covering the guide contracts, attribution, type checking, evidence validation, production package, API, release retention and relevant browser workflows. It compares the receipt with the working tree, including new files. It accepts only known guide presentation files, assets, supporting documentation and tests, and version-only updates to package and audit files. It rechecks scope after the build.
+
+Unrecognized changes, shared atlas code, evidence edits, dependency changes and an invalid or missing baseline select the full suite. Use `npm run verify:release` directly for a full release or when in doubt. The full run includes the complete import, hosted checks and all other browser scenarios. Both paths use the same production deploy script, rollback protection, retention and public checks. Test every changed public guide after deployment.
 
 Set `PYTHON_PATH` to the Python executable if `python` is not on PATH. The build creates frontend `dist/` and the release database `release/atlas.sqlite3`. Run `npm run package:selfhost` to include the self-host ZIP and its SHA-256 checksum. The database contains the full published evidence, hazard catalog and ice snapshots. Check `PRAGMA integrity_check` before publication. The importer runs this check automatically.
 
