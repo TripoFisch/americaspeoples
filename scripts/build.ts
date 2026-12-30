@@ -418,6 +418,8 @@ await writeFile(
   }),
 );
 names.push("llms.txt");
+await copyFile("templates/favicon.ico", "dist/favicon.ico");
+names.push("favicon.ico");
 
 await writeFile(
   "dist/tripofisch-site/spread-of-peoples/sitemap.xml",
