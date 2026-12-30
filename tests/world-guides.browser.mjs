@@ -37,10 +37,10 @@ try{
   assert.equal(await page.locator('.world-map svg title').count(),0,'No competing native hover tooltip');
   assert.ok(await page.locator('.world-map image').count());
   assert.equal(await page.locator('a[href="../guide-terrain/'+id+'.webp"]').count(),1);
-  const width=await page.locator('.guide-map-viewport svg').evaluate(el=>el.getBoundingClientRect().width);
-  await page.getByRole('button',{name:'Zoom into map',exact:true}).click();
-  assert.ok(await page.locator('.guide-map-viewport svg').evaluate(el=>el.getBoundingClientRect().width)>width);
-  await page.getByRole('button',{name:'Whole map',exact:true}).click();
+  const width=await page.locator('#area-map .guide-map-viewport svg').evaluate(el=>el.getBoundingClientRect().width);
+  await page.locator('#area-map').getByRole('button',{name:'Zoom into map',exact:true}).click();
+  assert.ok(await page.locator('#area-map .guide-map-viewport svg').evaluate(el=>el.getBoundingClientRect().width)>width);
+  await page.locator('#area-map').getByRole('button',{name:'Whole map',exact:true}).click();
   await page.locator('.world-map svg a circle[r="13"]').first().click();
   assert.match(new URL(page.url()).hash,/^#find-/);
  }

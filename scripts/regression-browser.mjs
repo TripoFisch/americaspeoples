@@ -259,6 +259,8 @@ try {
         await page.locator(".proposal-point .site-dot").getAttribute("style"),
         /#ff0000/,
       );
+      const more = page.locator("#visible-records [data-show-more-rows]");
+      while (await more.isVisible()) await more.click();
       assert.equal(
         await page
           .locator("#visible-records .evidence-card")

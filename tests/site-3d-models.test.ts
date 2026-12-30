@@ -4,6 +4,9 @@ import test from 'node:test';
 import { dataset } from '../src/published-data';
 import { siteGuides } from '../src/site-guides';
 import { guidesWith3DModels } from '../src/deep-dives';
+import angkorEvidence from '../data/world/southeast-asia-temples-monasteries.json';
+import precinct from '../data/angkor-wat-precinct.json';
+import { angkorPrecinctHTML } from '../scripts/angkor-precinct';
 import type { GuideMedia } from '../scripts/guide-enrichment';
 import {
   site3DHTML,
@@ -18,8 +21,92 @@ const media = JSON.parse(
   await readFile('data/guide-media/manifest.json', 'utf8'),
 ) as GuideMedia;
 
+test('Angkor Wat loads the precinct structures in one interpretive model', () => {
+  const html = site3DHTML('world-angkor-wat', manifest, media);
+  assert.deepEqual([...html.matchAll(/data-site-3d="([^"]+)"/g)].map(match => match[1]), ['angkor-wat-southern-outer-library']);
+  assert.match(html, /Interpretive 3D study/);
+  assert.match(html, /angkor-wat-southern-outer-library\.glb/);
+  assert.match(html, /angkor-outer-library-9\.jpg/);
+  assert.match(html, /<option value="southern-outer-library">Southern outer library<\/option>/);
+  assert.ok(html.includes('<option value="northern-outer-library">Northern outer library</option>'));
+  assert.ok(html.includes('<option value="west-gate">Western entrance gate</option>'));
+  assert.ok(html.includes('<option value="outer-libraries">Both outer libraries</option>'));
+  assert.doesNotMatch(html, /#review\/undefined/);
+});
+
+test('Angkor precinct links resolve to cameras for all mapped buildings', () => {
+  const model = manifest.models.find(m => m.guideIds.includes('world-angkor-wat'))!;
+  const links = angkorPrecinctHTML();
+  const views = new Set(model.annotations.filter(a => a.camera).map(a => a.id));
+  assert.equal(views.size,model.annotations.length);
+  for (const match of links.matchAll(/data-camera-link="([^"]+)"/g)) {
+    assert.ok(views.has(match[1]),match[1]);
+  }
+  for (const {id} of precinct.features.filter(f => f.layer === 'footprint')) {
+    assert.ok(links.includes('data-precinct-footprint="' + id + '" class="angkor-footprint angkor-modeled"'),id);
+  }
+});
+
+test('Angkor structure camera targets have raised masonry in the shared mesh', async () => {
+  const model = manifest.models.find(m => m.guideIds.includes('world-angkor-wat'))!;
+  const bytes = await readFile('data/site-3d/' + model.file);
+  const end = 20 + bytes.readUInt32LE(12);
+  const gltf = JSON.parse(bytes.subarray(20, end).toString());
+  const heights = new Map<string,number>();
+  for (const primitive of gltf.meshes[0].primitives) {
+    const positions = gltf.accessors[primitive.attributes.POSITION];
+    if (!positions.name?.startsWith('Temple · ')) continue;
+    const id = positions.name.split(' · ')[1];
+    const start = end + 8 + gltf.bufferViews[positions.bufferView].byteOffset;
+    let top = heights.get(id) ?? 0;
+    for (let i=start; i<start+positions.count*12; i+=12) top=Math.max(top,bytes.readFloatLE(i+4));
+    heights.set(id,top);
+  }
+  assert.equal(heights.get('central-tower'),62);
+  for (const dir of ['northwest','northeast','southwest','southeast']) {
+    const height = heights.get(dir+'-tower')!;
+    assert.ok(height > 40 && height < 62,dir);
+  }
+  for (const id of ['middle-gallery','north-upper-library','south-upper-library','central-gallery','perimeter',
+    'north-gate','south-gate','east-gate','chey-non-stupa','northern-pagoda','southern-pagoda',
+    'north-pagoda-east-stupa','north-pagoda-west-stupa']) {
+    assert.ok(heights.get(id)! >= 4,id);
+  }
+  // Each passage must have a roof and a clear east-west line through the masonry.
+  const passages = [-144, -67.3, -35, -2.9, 70.8];
+  const covered = new Set<number>();
+  for (const primitive of gltf.meshes[0].primitives) {
+    const positions = gltf.accessors[primitive.attributes.POSITION];
+    if (!positions.name?.startsWith('Western entrance gate')) continue;
+    const start = end + 8 + gltf.bufferViews[positions.bufferView].byteOffset;
+    for (let i = start; i < start + positions.count * 12; i += 36) {
+      const ys = [4,16,28].map(offset => bytes.readFloatLE(i + offset));
+      const zs = [8,20,32].map(offset => bytes.readFloatLE(i + offset));
+      for (const z of passages) {
+        if (Math.min(...zs) > z || Math.max(...zs) < z) continue;
+        assert.ok(Math.max(...ys) < 3 || Math.min(...ys) > 3, `Blocked passage at ${z}`);
+        if (Math.min(...ys) > 6) covered.add(z);
+      }
+    }
+  }
+  assert.equal(covered.size, passages.length);
+  for (const id of ['western-temple-pavilion', 'southwest-gallery', 'terrace-of-honor', 'cruciform-galleries', 'west-gate', 'northern-outer-library', 'southern-outer-library', 'northern-inner-library', 'southern-inner-library']) {
+    const [x,,z] = model.annotations.find(a => a.id === id)!.camera!.target;
+    let raised = 0;
+    for (const primitive of gltf.meshes[0].primitives) {
+      const positions = gltf.accessors[primitive.attributes.POSITION];
+      const start = end + 8 + gltf.bufferViews[positions.bufferView].byteOffset;
+      for (let i = start; i < start + positions.count * 12; i += 12) {
+        if (Math.abs(bytes.readFloatLE(i) - x) < 20 && Math.abs(bytes.readFloatLE(i+8) - z) < 15
+            && bytes.readFloatLE(i+4) > (id === 'terrace-of-honor' ? 3.8 : 5)) raised++;
+      }
+    }
+    assert.ok(raised > 100, id);
+  }
+});
+
 test('site-3d-models manifest validates against actual GLB, guide-media, and published records', async () => {
-  await validateSite3DManifest(manifest, media, dataset.records);
+  await validateSite3DManifest(manifest, media, dataset.records, undefined, angkorEvidence.evidence);
   assert.ok(manifest.models.length >= 1);
   const model = manifest.models.find((m) => m.id === 'hovenweep-little-ruin-canyon-lidar');
   assert.ok(model, 'Hovenweep LiDAR model must be registered');

@@ -1,3 +1,4 @@
+import {checkGuideSections} from './guide-sections.mjs';
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {readFile,mkdir} from 'node:fs/promises';
@@ -19,8 +20,8 @@ try{
  for(const story of shieldAleutianLocalStories){
   assert.equal((await page.goto(base+'/sites/'+story.id+'.html')).status(),200);
   await page.locator('.site-overview').first().waitFor();
-  assert.ok((await page.locator('#architecture').innerText()).split(/\s+/).length>500,story.id+' needs substantive history');
-  await page.locator(`a[href="../#story/${story.id}"]`).first().click();
+  await checkGuideSections(page,story.id);
+  await page.locator(`a.guide-action-link[href="../#story/${story.id}"]`).first().click();
   for(const [i,scene] of story.scenes.entries()){
    if(i)await page.getByRole('button',{name:'Next scene',exact:true}).click();
    await page.getByRole('heading',{name:scene.title,exact:true}).waitFor();
@@ -45,7 +46,7 @@ try{
    }else{
     await panel.locator('img').evaluateAll(async images=>{await Promise.all(images.map(i=>i.decode()));await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));});
     assert.match(text,/Public domain|public-domain/);
-    assert.match(text,/not subject to the atlas/);
+    assert.equal(await panel.getByRole('link',{name:/Public domain/i}).count(),1);
    }
    const recordId=plan.landmarks.flatMap(l=>l.recordIds)[0];
    assert.ok(records.some(r=>r.id===recordId));
@@ -53,7 +54,10 @@ try{
    await link.waitFor();
    await panel.screenshot({path:`test-results/${plan.id}-${width}.png`});
    await link.click();
-   await page.getByRole('heading',{name:records.find(r=>r.id===recordId).title,exact:true}).waitFor();
+   await page.waitForURL('**/#review/'+recordId);
+   const title=records.find(r=>r.id===recordId).title;
+   const heading=page.getByRole('heading',{name:title}).first();
+   assert.equal((await heading.innerText()).replace(/\s*\*$/,''),title);
   }
  }
  assert.deepEqual(errors,[]);

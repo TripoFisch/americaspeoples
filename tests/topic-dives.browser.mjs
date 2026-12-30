@@ -9,7 +9,8 @@ page.on('pageerror',e=>errors.push(e.message));
 const base=`http://127.0.0.1:${server.address().port}`;
 const world=()=>page.locator('#map-host .world').getAttribute('transform');
 try{
- await page.goto(base+'/#movie');await page.getByRole('button',{name:'Pause',exact:true}).click();
+ await page.goto(base+'/#movie');
+  await page.getByRole('button',{name:'Play',exact:true}).waitFor();
  await mapSetting(page, () => page.getByLabel('Follow an expedition',{exact:true}).selectOption('beagle-1831-1836'));
  const year=await page.locator('#year-number').inputValue(),voyage=await page.locator('#voyage-position').innerText();
  await page.getByRole('button',{name:'Zoom in',exact:true}).click();await page.waitForTimeout(120);

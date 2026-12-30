@@ -8,6 +8,7 @@ import type {SiteGuide} from '../src/site-guides';
 import {createHash} from 'node:crypto';
 import { roadMapHTML, type RoadNetwork } from '../src/road-map';
 import type { EvidenceRecord } from '../src/model';
+import type { WorldData } from '../src/world-model';
 import { guideNarrativeHTML, guideReadingHTML, copyGuideMedia, guideReadingCSS, safeSourceURL, type Enrichment, type GuideMedia } from './guide-enrichment';
 import { buildSourceAttributions, attributionCSS } from './source-attribution-build';
 import { guideConnectionsHTML, guideConnectionsCSS } from './guide-connections';
@@ -156,7 +157,8 @@ export async function buildSiteGuides():Promise<void> {
   const {records} = JSON.parse(await readFile('dist/dataset.json','utf8')) as {records:EvidenceRecord[]};
   const { plans } = JSON.parse(await readFile('data/village-plans.json', 'utf8')) as { plans: VillagePlan[] };
   const site3d = JSON.parse(await readFile('data/site-3d-models.json', 'utf8')) as Site3DManifest;
-  await validateSite3DManifest(site3d, media, records);
+  const worldCatalogue = JSON.parse(await readFile('dist/world-catalogue.json','utf8')) as WorldData;
+  await validateSite3DManifest(site3d, media, records, undefined, worldCatalogue.evidence);
   await copySite3DModels(site3d);
   await esbuild({
     entryPoints: ['src/site-3d-viewer.ts'],
@@ -325,7 +327,7 @@ export async function buildSiteGuides():Promise<void> {
     }));
   }
   await buildSourceAttributions((title,body,seo)=>shell(title,body,undefined,undefined,'#library',seo));
-  const world=await buildWorldGuides(shell,connectionTargets);
+  const world=await buildWorldGuides(shell,connectionTargets,id=>site3DHTML(id,site3d,media));
   await writeFile('sites/guide-reuse.html',shell('Guide writing and image reuse',researchMarkdown(await readFile('docs/guide-reuse.md','utf8')),undefined,undefined,'#library',{
     path:'sites/guide-reuse.html',
     description:'How The Spread of Peoples writes deep-dive guides, checks primary sources, and handles third-party image reuse and licenses.',

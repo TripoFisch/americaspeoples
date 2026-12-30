@@ -8,7 +8,14 @@ const open=async hash=>{
  await page.goto(fixture.url+hash);
  await page.locator(hash==='#atlas/europe'?'#europe-map .world':'#map-host .world').waitFor();
 };
-const yearLabel=year=>(year<=0?1-year:year).toLocaleString('en-US')+(year<=0?' BCE':' CE');
+const yearLabel=year=>1950-year>=1e6 ? '~'+Number(((1950-year)/1e6).toFixed(2))+' Ma'
+ : year<=-20000 ? '~'+Math.round((1950-year)/100)/10+' ka BP'
+ : (year<=0?1-year:year).toLocaleString('en-US')+(year<=0?' BCE':' CE');
+async function resetMap(){
+ const close=page.locator('#europe-popup .map-site-popup-close');
+ if(await close.isVisible())await close.click();
+ await page.locator('#europe-map [data-zoom="reset"]').click();
+}
 async function seek(year){
  await page.locator('#europe-date').fill(String(year<=0?1-year:year));
  await page.locator('#europe-era-input').selectOption(year<=0?'BCE':'CE');
@@ -31,7 +38,7 @@ async function choose(entry){
  await filter(entry.title);
  await seek(entry.start);
  await recordButton(entry.id).click();
- assert.equal(await page.locator('#europe-details h2').textContent(),entry.title);
+ assert.equal(await page.locator(':is(#europe-details, #europe-popup:not([hidden])) h2').textContent(),entry.title);
 }
 try{
  await open('#movie');
@@ -48,9 +55,9 @@ try{
  const earliest=evidence.entries.reduce((a,b)=>a.start<b.start?a:b);
  assert.equal(await page.locator('#europe-year').textContent(),yearLabel(earliest.start));
  await recordButton(earliest.id).click();
- assert.equal(await page.locator('#europe-details h2').textContent(),earliest.title);
- assert.ok((await page.locator('#europe-details .europe-method').allTextContents()).join(' ').includes(earliest.uncertainty));
- await page.locator('#europe-home').click();
+ assert.equal(await page.locator(':is(#europe-details, #europe-popup:not([hidden])) h2').textContent(),earliest.title);
+ assert.ok((await page.locator(':is(#europe-details, #europe-popup:not([hidden])) .europe-method').allTextContents()).join(' ').includes(earliest.uncertainty));
+ await resetMap();
  await seek(0);
  assert.equal(await page.locator('#europe-date').inputValue(),'1');
  assert.equal(await page.locator('#europe-era-input').inputValue(),'BCE');
@@ -79,7 +86,7 @@ try{
  await layer('voyages',false);
  assert.equal(await journey.count(),0);
  await layer('voyages',true);
- await page.locator('#europe-home').click();
+ await resetMap();
  const bounds=page.locator('#europe-boundary-list');
  await seek(100);
  assert.ok((await bounds.textContent()).length > 10 && await page.locator('#europe-map .political-boundaries path').count() >= 1,'Roman Empire political borders render at 100 CE');
@@ -88,7 +95,7 @@ try{
   assert.ok(await page.locator('#europe-list [data-europe-record]').count() >= 4,regionId+' displays historical evidence at 100 CE');
  }
  await mapSetting(page,()=>page.locator('#europe-region').selectOption('all'));
- await page.locator('#europe-home').click();
+ await resetMap();
  await seek(1863);
  assert.match(await bounds.textContent(),/Danish monarchy · kingdom and duchies/);
  await seek(1864);
@@ -107,7 +114,7 @@ try{
   const entry=kind==='rail'?byId('nordic-fi-rail'):kind==='road'?byId('nordic-fi-coastal-road'):
    evidence.entries.find(e=>e.networkKind==='trade'&&['ireland','england','denmark','sweden','finland','norway'].includes(e.regionId));
   assert.ok(entry,'dated '+kind+' connection');
-  await page.locator('#europe-home').click();
+  await resetMap();
   await choose(entry);
   assert.ok(await page.locator(`#europe-map .network-${kind}`).count());
   if(kind==='rail'||kind==='road'){
@@ -118,7 +125,7 @@ try{
   await layer(kind,false);
   assert.equal(await page.locator(`#europe-map .network-${kind}`).count(),0);
   assert.equal(await recordButton(entry.id).count(),0);
-  assert.notEqual(await page.locator('#europe-details h2').allTextContents().then(v=>v[0]),entry.title);
+  assert.notEqual(await page.locator(':is(#europe-details, #europe-popup:not([hidden])) h2').allTextContents().then(v=>v[0]),entry.title);
   await layer(kind,true);
   if(kind!=='trade'){
    await seek(entry.end+1);
@@ -129,10 +136,10 @@ try{
  }
  for(const [id,layerId] of [['nordic-se-canton','trade'],['bi-flight-of-earls','voyages']]){
   const entry=byId(id);
-  await page.locator('#europe-home').click();
+  await resetMap();
   await choose(entry);
-  const origin=page.locator('#europe-details [data-europe-route-focus="origin"]');
-  const destination=page.locator('#europe-details [data-europe-route-focus="destination"]');
+  const origin=page.locator(':is(#europe-details, #europe-popup:not([hidden])) [data-europe-route-focus="origin"]');
+  const destination=page.locator(':is(#europe-details, #europe-popup:not([hidden])) [data-europe-route-focus="destination"]');
   assert.ok((await origin.innerText()).includes(entry.place));
   assert.ok((await destination.innerText()).includes(entry.destinationName));
   await destination.click();
@@ -143,10 +150,10 @@ try{
   for(const input of ['pointer','keyboard']){
    await filter('no matched connection');
    await filter(entry.title);
-   assert.equal(await page.locator('#europe-details h2').count(),0);
+   assert.equal(await page.locator(':is(#europe-details, #europe-popup:not([hidden])) h2').count(),0);
    if(input==='pointer')await pin.locator('circle').last().click();
    else await pin.press('Enter');
-   assert.equal(await page.locator('#europe-details h2').textContent(),entry.title);
+   assert.equal(await page.locator(':is(#europe-details, #europe-popup:not([hidden])) h2').textContent(),entry.title);
   }
   await layer(layerId,false);
   assert.equal(await pin.count(),0);
@@ -155,7 +162,7 @@ try{
   assert.equal(await pin.count(),0);
  }
  const town=byId('bi-dublin-census-1891');
- await page.locator('#europe-home').click();
+ await resetMap();
  await choose(town);
  await layer('interpolate',true);
  await seek(1846);
@@ -185,20 +192,20 @@ try{
  assert.equal(a.length,b.length);
  assert.ok(a.every((n,i)=>Math.abs(n-b[i])<0.05),'Europe camera restoration');
  await filter('');
- await page.locator('#europe-home').click();
+ await resetMap();
  await seek(1864);
  const layers=page.locator('.europe-layers');
  if(await layers.evaluate(el=>el.open))await mapSetting(page,()=>layers.locator('summary').click());
  await mkdir('work',{recursive:true});
  await page.screenshot({path:'work/europe-desktop.png'});
  await page.setViewportSize({width:768,height:1024});
- await page.locator('#europe-home').click();
+ await resetMap();
  const tabletTransport=await page.locator('.europe-timeline').boundingBox();
  assert.ok(tabletTransport.y+tabletTransport.height<=1025,'Tablet transport fits below the wrapped header');
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Tablet has no horizontal overflow');
  for(const width of [390,320]){
   await page.setViewportSize({width,height:844});
-  await page.locator('#europe-home').click();
+  await resetMap();
   await filter('');
   await seek(1900);
   const dimensions=await page.evaluate(()=>({width:innerWidth,scroll:document.documentElement.scrollWidth,map:document.querySelector('#europe-map').getBoundingClientRect().height,overflow:[...document.querySelectorAll('body *')].filter(el=>el instanceof HTMLElement).map(el=>({tag:el.tagName,id:el.id,classes:el.className,right:el.getBoundingClientRect().right})).filter(el=>el.right>innerWidth+1).slice(0,8)}));

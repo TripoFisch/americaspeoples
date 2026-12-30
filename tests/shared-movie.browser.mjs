@@ -9,7 +9,8 @@ page.on('pageerror',e=>{errors.push(e.message);console.error('PAGE ERROR',e.mess
 const origin=`http://127.0.0.1:${server.address().port}`;
 const point=id=>page.locator(`#map-host [data-member-ids*='"${id}"']`).first();
 try{
- await page.goto(origin+'/#movie');await page.getByRole('button',{name:'Pause',exact:true}).waitFor();
+ await page.goto(origin+'/#movie');
+  await page.getByRole('button',{name:'Play',exact:true}).click();
  assert.equal(await page.locator('#story-select').inputValue(),'free');
  assert.equal(await page.locator('.map-scope').count(),0,'Upper-right Map region control removed');
  assert.equal(await page.locator('#map-host .map-canvas').getAttribute('data-scope'),'americas');

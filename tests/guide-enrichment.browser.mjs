@@ -34,7 +34,15 @@ try{
   await page.waitForFunction(()=>[...document.querySelectorAll('.guide-photo img')].every(img=>img.complete&&img.naturalWidth>0));
   assert.equal(await page.locator('.photo-credit a').count()>1,true);
   assert.equal(await page.locator('#further-reading a[href*="wikipedia.org"]').count()>0,true);
-  assert.match(await page.locator('.photo-credit').first().innerText(),/not subject to the atlas/);
+  for(const figure of await page.locator('.guide-photo').all()){
+   const file=(await figure.locator('img').getAttribute('src')).split('/').pop();
+   const media=input.media.images.find(image=>image.file===file);
+   const credit=figure.locator('.photo-credit');
+   assert.ok((await credit.innerText()).includes(media.license));
+   const links=await credit.locator('a').evaluateAll(links=>links.map(a=>a.href));
+   assert.ok(links.includes(new URL(media.licenseUrl).href));
+   assert.ok(links.includes(new URL(media.sourcePage).href));
+  }
  }
  await page.goto(origin+'/yap-rai.html');
  assert.equal(await page.locator('.guide-photo').count(),2);

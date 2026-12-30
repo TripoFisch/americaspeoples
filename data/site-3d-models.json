@@ -1376,6 +1376,1001 @@
         "fovDeg": 42
       },
       "annotations": []
+    },
+    {
+      "id": "angkor-wat-southern-outer-library",
+      "guideIds": [
+        "world-angkor-wat"
+      ],
+      "siteRecordId": "seat-angkor-wat-thom",
+      "title": "Angkor Wat · From the moat to the central sanctuary",
+      "classification": "interpretive-reconstruction",
+      "classificationLabel": "Interpretive 3D study · estimated elevations",
+      "file": "angkor-wat-southern-outer-library.glb",
+      "format": "glb",
+      "bytes": 6836452,
+      "sha256": "7d75b660bb974823e1815437ade7441d17a0b9667cd4a5d7109a21479d682ff7",
+      "vertexCount": 555180,
+      "triangleCount": 185060,
+      "scaleNote": "The plan uses metres. The central tower rises 42 m above the upper level and 62 m above the causeway in this study. Other heights, stair pitches and roof profiles are estimates. The surrounding ground is level.",
+      "provenance": {
+        "creator": "Americas Peoples",
+        "captureDate": "Mixed dates, including 2014–2019 reference photos",
+        "method": "OpenStreetMap places the structures. Roveda describes the entrance gates. Photographs and JSA conservation records inform the outer libraries. Glaize describes the gallery widths, stairways and tower tiers. Brotherson documents the distribution of open and false windows. The model repeats estimated bays and uses schematic stair counts, tower details and roof profiles. The northern pagoda identification is provisional. Shadows use a fixed light direction to clarify the steps and courtyards.",
+        "revision": 7,
+        "sourcePage": "https://www.openstreetmap.org/way/39842240",
+        "citations": [
+          {
+            "title": "OpenStreetMap · Southern outer library footprint",
+            "url": "https://www.openstreetmap.org/way/39842240"
+          },
+          {
+            "title": "Kimura et al. · Angkor Wat site plan, figure 1",
+            "url": "https://www.jstage.jst.go.jp/article/jgtr/6/2/6_121/_pdf#page=2"
+          },
+          {
+            "title": "Bahnfrend · southern outer library from the inner approach",
+            "url": "https://commons.wikimedia.org/wiki/File:Angkor_Wat,_2018_(47).jpg"
+          },
+          {
+            "title": "OpenStreetMap · Northern outer library footprint",
+            "url": "https://www.openstreetmap.org/way/240011220"
+          },
+          {
+            "title": "JSA · Northern outer library conservation, Phase 2",
+            "url": "https://angkor-jsa.org/act_hozon.html"
+          },
+          {
+            "title": "Krzysztof Golik · northern library from the approach (CC BY-SA 4.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_067.jpg"
+          },
+          {
+            "title": "LBM1948 · northern library porches (CC BY-SA 4.0)",
+            "url": "https://commons.wikimedia.org/wiki/File:Angkor_Wat,_turistas_2.jpg"
+          },
+          {
+            "title": "OpenStreetMap · Western entrance gate",
+            "url": "https://www.openstreetmap.org/way/1092292990"
+          },
+          {
+            "title": "Vittorio Roveda · Western gopura, section 4.1",
+            "url": "https://eprints.soas.ac.uk/34087/1/11015903.pdf#page=172"
+          },
+          {
+            "title": "Glaize · Grand Terrace, crossing cloister and courtyard libraries, pp. 61–63",
+            "url": "https://cisark.mcfa.gov.kh/Documentation/Glaize_M.%2C%20Guide%20%28trad.%20anglaise%29.pdf#page=79"
+          },
+          {
+            "title": "Falser · Angkor Wat, elevated libraries and lateral stairs",
+            "url": "https://publ.icomos.org/publicomos/jlbSai?base=technica&file=1886.pdf&html=Bur&path=Falser_2020_AngkorWat_ToCs+Introduction.pdf#page=31"
+          },
+          {
+            "title": "OpenStreetMap · Northern inner library",
+            "url": "https://www.openstreetmap.org/way/120320892"
+          },
+          {
+            "title": "OpenStreetMap · Southern inner library",
+            "url": "https://www.openstreetmap.org/way/120320893"
+          },
+          {
+            "title": "OpenStreetMap · Terrace of Honor",
+            "url": "https://www.openstreetmap.org/way/642066967"
+          },
+          {
+            "title": "OpenStreetMap · Cruciform galleries",
+            "url": "https://www.openstreetmap.org/way/888569856"
+          },
+          {
+            "title": "OpenStreetMap · Outer temple galleries and western pavilion",
+            "url": "https://www.openstreetmap.org/way/785990329"
+          },
+          {
+            "title": "Glaize · Angkor Wat, upper level and towers",
+            "url": "https://www.theangkorguide.com/text/part-two/angkorwat-to-angkorthom/angkorwat.htm"
+          },
+          {
+            "title": "Brotherson · Second gallery windows, figures 3.4–3.7",
+            "url": "https://angkordatabase.asia/libs/docs/publications/the-end-of-angkor/DavidBrotherson_The-End-of-Angkor.pdf#page=44"
+          },
+          {
+            "title": "APSARA National Authority · Northern Angkor Pagoda",
+            "url": "https://apsaraauthority.gov.kh/2021/07/26/the-northern-angkor-pagoda-2/"
+          },
+          {
+            "title": "APSARA National Authority · Southern Angkor Pagoda",
+            "url": "https://apsaraauthority.gov.kh/2021/07/26/the-southern-angkor-pagoda-2/"
+          },
+          {
+            "title": "Christophe95 · South Pagoda reference photograph",
+            "url": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_South_Pagoda.jpg"
+          },
+          {
+            "title": "Bahnfrend · Chey Non stupa and eastern temple entrance",
+            "url": "https://commons.wikimedia.org/wiki/File:Angkor_Wat,_2018_(07).jpg"
+          },
+          {
+            "title": "Hello Angkor · Four perimeter gates",
+            "url": "https://helloangkor.com/attractions/angkor-wat-gopura/"
+          },
+          {
+            "title": "Cambodianess · Chey Non stupa",
+            "url": "https://cambodianess.com/article/the-story-of-the-chey-non-stupa-at-angkor"
+          },
+          {
+            "title": "OpenStreetMap · east gate",
+            "url": "https://www.openstreetmap.org/way/1462271693"
+          },
+          {
+            "title": "OpenStreetMap · north upper library",
+            "url": "https://www.openstreetmap.org/way/120324355"
+          },
+          {
+            "title": "OpenStreetMap · south upper library",
+            "url": "https://www.openstreetmap.org/way/120324357"
+          },
+          {
+            "title": "OpenStreetMap · middle gallery",
+            "url": "https://www.openstreetmap.org/way/120326587"
+          },
+          {
+            "title": "OpenStreetMap · central gallery",
+            "url": "https://www.openstreetmap.org/way/120059368"
+          },
+          {
+            "title": "OpenStreetMap · northwest tower",
+            "url": "https://www.openstreetmap.org/way/120328833"
+          },
+          {
+            "title": "OpenStreetMap · northeast tower",
+            "url": "https://www.openstreetmap.org/way/120328835"
+          },
+          {
+            "title": "OpenStreetMap · southwest tower",
+            "url": "https://www.openstreetmap.org/way/120328836"
+          },
+          {
+            "title": "OpenStreetMap · southeast tower",
+            "url": "https://www.openstreetmap.org/way/120328837"
+          },
+          {
+            "title": "OpenStreetMap · central tower",
+            "url": "https://www.openstreetmap.org/way/120328834"
+          },
+          {
+            "title": "OpenStreetMap · southern pagoda",
+            "url": "https://www.openstreetmap.org/way/471562889"
+          },
+          {
+            "title": "OpenStreetMap · chey non stupa",
+            "url": "https://www.openstreetmap.org/way/576746178"
+          },
+          {
+            "title": "OpenStreetMap · north gate",
+            "url": "https://www.openstreetmap.org/way/1092279918"
+          },
+          {
+            "title": "OpenStreetMap · south gate",
+            "url": "https://www.openstreetmap.org/way/502932535"
+          },
+          {
+            "title": "OpenStreetMap · northern pagoda",
+            "url": "https://www.openstreetmap.org/way/222065532"
+          },
+          {
+            "title": "OpenStreetMap · north pagoda west stupa",
+            "url": "https://www.openstreetmap.org/way/786039855"
+          },
+          {
+            "title": "OpenStreetMap · north pagoda east stupa",
+            "url": "https://www.openstreetmap.org/way/786039856"
+          },
+          {
+            "title": "OpenStreetMap · wall sw",
+            "url": "https://www.openstreetmap.org/way/513679283"
+          },
+          {
+            "title": "OpenStreetMap · wall se",
+            "url": "https://www.openstreetmap.org/way/513679284"
+          },
+          {
+            "title": "OpenStreetMap · wall nw",
+            "url": "https://www.openstreetmap.org/way/513679286"
+          },
+          {
+            "title": "OpenStreetMap · wall ne",
+            "url": "https://www.openstreetmap.org/way/513679288"
+          }
+        ]
+      },
+      "license": {
+        "name": "ODbL 1.0 (footprint data)",
+        "url": "https://www.openstreetmap.org/copyright",
+        "evidence": "© OpenStreetMap contributors. Reference photographs retain their own licenses. No photographic textures are embedded.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "angkor-wat-southern-outer-library",
+        "alt": "Ground view of the southern outer library showing its stepped platform, window openings, columns and stone roof.",
+        "summary": "Select a landmark on the map or load the model for a view from the west. Use Fly to for the full precinct, individual gates, gallery levels and towers. The later Buddhist halls and stupas appear alongside the older temple.",
+        "spatialNotes": "Follow the three western passages into the cruciform galleries, then climb through the middle enclosure to the five towers of the Bakan. The four sunken courts are shown dry because their water use is uncertain. Carved scenes, furnishings, vegetation and modern service buildings are omitted."
+      },
+      "camera": {
+        "position": [
+          335,
+          1650,
+          718
+        ],
+        "target": [
+          335,
+          0,
+          18
+        ],
+        "fovDeg": 50
+      },
+      "annotations": [
+        {
+          "id": "temple-skyline",
+          "label": "Temple from the west",
+          "summary": "Five lotus towers above the enclosed galleries.",
+          "position": [
+            355,
+            24,
+            -29
+          ],
+          "camera": {
+            "position": [
+              122,
+              19,
+              41
+            ],
+            "target": [
+              355,
+              24,
+              -29
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "temple-overview",
+          "label": "Temple overview",
+          "summary": "Three nested enclosures viewed from the southwest.",
+          "position": [
+            344,
+            15,
+            -29
+          ],
+          "camera": {
+            "position": [
+              105,
+              162,
+              64
+            ],
+            "target": [
+              335,
+              11,
+              -29
+            ],
+            "minAspect": 1.35
+          },
+          "overviewLabel": "Temple"
+        },
+        {
+          "id": "central-gallery",
+          "label": "Bakan · upper enclosure",
+          "summary": "Twelve stairs rise toward the upper gallery.",
+          "position": [
+            370,
+            21,
+            -29
+          ],
+          "camera": {
+            "position": [
+              266,
+              94,
+              25
+            ],
+            "target": [
+              370,
+              21,
+              -29
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "central-tower",
+          "label": "Central sanctuary",
+          "summary": "The highest tower rises at the intersection of four galleries.",
+          "position": [
+            370,
+            41,
+            -29
+          ],
+          "camera": {
+            "position": [
+              319,
+              56,
+              -4
+            ],
+            "target": [
+              370,
+              41,
+              -29
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "western-approach",
+          "label": "Terrace and galleries",
+          "summary": "The terrace leads toward the gallery crossing between the inner libraries.",
+          "position": [
+            249,
+            3,
+            -30
+          ],
+          "camera": {
+            "position": [
+              174,
+              59,
+              53
+            ],
+            "target": [
+              249,
+              3,
+              -30
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "west-gate",
+          "label": "Western entrance gate",
+          "position": [
+            -185,
+            6,
+            -35
+          ],
+          "summary": "The western galleries extend north and south to the two end gates.",
+          "camera": {
+            "minAspect": 1.72,
+            "position": [
+              -346,
+              67,
+              10
+            ],
+            "target": [
+              -185,
+              4,
+              -24
+            ]
+          },
+          "overviewLabel": "West gate"
+        },
+        {
+          "id": "west-gate-central-passage",
+          "label": "Central passage from the causeway",
+          "position": [
+            -201,
+            5,
+            -35
+          ],
+          "summary": "The western approach leads through the central pavilion toward the libraries.",
+          "camera": {
+            "position": [
+              -252,
+              7,
+              -32
+            ],
+            "target": [
+              -187,
+              6,
+              -35
+            ]
+          }
+        },
+        {
+          "id": "outer-libraries",
+          "label": "Both outer libraries",
+          "position": [
+            0,
+            0,
+            -32
+          ],
+          "summary": "The inner approach runs between the two libraries.",
+          "camera": {
+            "position": [
+              -84,
+              54,
+              -31
+            ],
+            "target": [
+              0,
+              1,
+              -32
+            ]
+          },
+          "overviewLabel": "Outer libraries"
+        },
+        {
+          "id": "northern-outer-library",
+          "label": "Northern outer library",
+          "position": [
+            0.64,
+            5,
+            -64.36
+          ],
+          "summary": "The northern library has open porches and a tiered roof.",
+          "camera": {
+            "position": [
+              -32,
+              15,
+              -28
+            ],
+            "target": [
+              0.64,
+              4,
+              -64.36
+            ]
+          }
+        },
+        {
+          "id": "southern-outer-library",
+          "label": "Southern outer library",
+          "position": [
+            0,
+            5,
+            0
+          ],
+          "summary": "South of the approach, west of the southern pond.",
+          "camera": {
+            "position": [
+              -52,
+              30,
+              47
+            ],
+            "target": [
+              0,
+              3,
+              0
+            ]
+          }
+        },
+        {
+          "id": "terrace-of-honor",
+          "label": "Terrace of Honor",
+          "summary": "A two-level platform with a projecting cornice and simplified balustrades.",
+          "position": [
+            213,
+            2,
+            -30
+          ],
+          "camera": {
+            "position": [
+              179,
+              19,
+              2
+            ],
+            "target": [
+              213,
+              2,
+              -30
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "western-temple-pavilion",
+          "label": "Western temple pavilion",
+          "summary": "The three portals connect to the cruciform walks.",
+          "position": [
+            255.6,
+            6,
+            -30
+          ],
+          "camera": {
+            "position": [
+              194,
+              16,
+              -14
+            ],
+            "target": [
+              255.6,
+              6,
+              -30
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "outer-gallery",
+          "label": "Outer temple galleries",
+          "summary": "The gallery circuit surrounds the temple at the first level.",
+          "position": [
+            357,
+            4,
+            -30
+          ],
+          "camera": {
+            "position": [
+              118,
+              224,
+              93
+            ],
+            "target": [
+              357,
+              4,
+              -30
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "southwest-gallery",
+          "label": "Southwest corner gallery",
+          "summary": "The lower aisle faces out across the court.",
+          "position": [
+            260,
+            5,
+            45
+          ],
+          "camera": {
+            "position": [
+              212,
+              19,
+              87
+            ],
+            "target": [
+              260,
+              7.7,
+              45
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "cruciform-galleries",
+          "label": "Cruciform galleries",
+          "summary": "Three parallel walks cross a transverse gallery around four sunken courts.",
+          "position": [
+            280,
+            4,
+            -30
+          ],
+          "camera": {
+            "position": [
+              226,
+              58,
+              -10
+            ],
+            "target": [
+              280,
+              4,
+              -30
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "inner-libraries",
+          "label": "Both inner libraries",
+          "position": [
+            280,
+            0,
+            -31
+          ],
+          "summary": "The first-level libraries flank the cruciform galleries.",
+          "camera": {
+            "position": [
+              402,
+              79,
+              -31
+            ],
+            "target": [
+              280,
+              3,
+              -31
+            ],
+            "minAspect": 1.47
+          }
+        },
+        {
+          "id": "northern-inner-library",
+          "label": "Northern inner library",
+          "position": [
+            280,
+            7,
+            -98
+          ],
+          "summary": "A raised platform supports a long hall with two end porticoes.",
+          "camera": {
+            "position": [
+              249,
+              18,
+              -63
+            ],
+            "target": [
+              280,
+              6,
+              -98
+            ]
+          }
+        },
+        {
+          "id": "southern-inner-library",
+          "label": "Southern inner library",
+          "position": [
+            280,
+            7,
+            37
+          ],
+          "summary": "A raised platform supports a long hall with two end porticoes.",
+          "camera": {
+            "position": [
+              249,
+              18,
+              2
+            ],
+            "target": [
+              280,
+              6,
+              37
+            ]
+          }
+        },
+        {
+          "id": "middle-gallery",
+          "label": "Middle enclosure",
+          "summary": "Look for the windowed walls and corner pavilions of the second level.",
+          "position": [
+            362,
+            10,
+            -30
+          ],
+          "camera": {
+            "position": [
+              225,
+              128,
+              63
+            ],
+            "target": [
+              362,
+              10,
+              -30
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "upper-libraries",
+          "label": "Upper libraries and walkway",
+          "summary": "A raised crosswalk joins the small libraries below the summit stairs.",
+          "position": [
+            321,
+            9,
+            -30
+          ],
+          "camera": {
+            "position": [
+              296,
+              40,
+              -24
+            ],
+            "target": [
+              321,
+              9,
+              -30
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "north-upper-library",
+          "label": "Northern upper library",
+          "summary": "The blocked windows distinguish this library from the pair below.",
+          "position": [
+            321,
+            9,
+            -44
+          ],
+          "camera": {
+            "position": [
+              296,
+              21,
+              -28
+            ],
+            "target": [
+              321,
+              9,
+              -44
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "south-upper-library",
+          "label": "Southern upper library",
+          "summary": "The smaller southern library overlooks the elevated crossing.",
+          "position": [
+            321,
+            9,
+            -15
+          ],
+          "camera": {
+            "position": [
+              306,
+              22,
+              7
+            ],
+            "target": [
+              321,
+              9,
+              -15
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "northwest-tower",
+          "label": "Northwest tower",
+          "summary": "One of the four towers surrounding the central sanctuary.",
+          "position": [
+            345,
+            33,
+            -53
+          ],
+          "camera": {
+            "position": [
+              308,
+              43,
+              -82
+            ],
+            "target": [
+              345,
+              33,
+              -53
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "northeast-tower",
+          "label": "Northeast tower",
+          "summary": "One of the four towers surrounding the central sanctuary.",
+          "position": [
+            394,
+            33,
+            -53
+          ],
+          "camera": {
+            "position": [
+              431,
+              43,
+              -82
+            ],
+            "target": [
+              394,
+              33,
+              -53
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "southwest-tower",
+          "label": "Southwest tower",
+          "summary": "One of the four towers surrounding the central sanctuary.",
+          "position": [
+            345,
+            33,
+            -4
+          ],
+          "camera": {
+            "position": [
+              308,
+              43,
+              25
+            ],
+            "target": [
+              345,
+              33,
+              -4
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "southeast-tower",
+          "label": "Southeast tower",
+          "summary": "One of the four towers surrounding the central sanctuary.",
+          "position": [
+            394,
+            33,
+            -4
+          ],
+          "camera": {
+            "position": [
+              431,
+              43,
+              25
+            ],
+            "target": [
+              394,
+              33,
+              -4
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "east-gate",
+          "label": "East gate",
+          "summary": "The eastern approach crosses the moat.",
+          "position": [
+            845,
+            5,
+            -20
+          ],
+          "camera": {
+            "position": [
+              896,
+              18,
+              5
+            ],
+            "target": [
+              845,
+              5,
+              -20
+            ],
+            "minAspect": 1.35
+          },
+          "overviewLabel": "East gate"
+        },
+        {
+          "id": "north-gate",
+          "label": "North gate",
+          "summary": "North of the sanctuary, facing the moat.",
+          "position": [
+            371,
+            5,
+            -439
+          ],
+          "camera": {
+            "position": [
+              399,
+              18,
+              -479
+            ],
+            "target": [
+              371,
+              5,
+              -439
+            ],
+            "minAspect": 1.35
+          },
+          "overviewLabel": "North gate"
+        },
+        {
+          "id": "south-gate",
+          "label": "South gate",
+          "summary": "The southern approach has no mapped bridge.",
+          "position": [
+            369,
+            5,
+            377
+          ],
+          "camera": {
+            "position": [
+              350,
+              17,
+              418
+            ],
+            "target": [
+              369,
+              5,
+              377
+            ],
+            "minAspect": 1.35
+          },
+          "overviewLabel": "South gate"
+        },
+        {
+          "id": "northern-pagoda",
+          "label": "Northern pagoda",
+          "summary": "A later Buddhist hall north of the approach.",
+          "position": [
+            101,
+            7,
+            -168
+          ],
+          "camera": {
+            "position": [
+              65,
+              18,
+              -139
+            ],
+            "target": [
+              101,
+              7,
+              -168
+            ],
+            "minAspect": 1.35
+          },
+          "overviewLabel": "Northern pagoda"
+        },
+        {
+          "id": "southern-pagoda",
+          "label": "Southern pagoda",
+          "summary": "A tiered tile roof shelters the Buddhist hall.",
+          "position": [
+            305,
+            7,
+            185
+          ],
+          "camera": {
+            "position": [
+              341,
+              19,
+              215
+            ],
+            "target": [
+              305,
+              7,
+              185
+            ],
+            "minAspect": 1.35
+          },
+          "overviewLabel": "Southern pagoda"
+        },
+        {
+          "id": "chey-non-stupa",
+          "label": "Chey Non stupa",
+          "summary": "A low, stepped stupa east of the temple.",
+          "position": [
+            478,
+            2,
+            -41
+          ],
+          "camera": {
+            "position": [
+              493,
+              7,
+              -32
+            ],
+            "target": [
+              478,
+              2,
+              -41
+            ],
+            "minAspect": 1.35
+          }
+        },
+        {
+          "id": "north-pagoda-stupas",
+          "label": "Stupas by the northern pagoda",
+          "summary": "Two small stupas beside the northern hall.",
+          "position": [
+            101,
+            4,
+            -177
+          ],
+          "camera": {
+            "position": [
+              99,
+              18,
+              -222
+            ],
+            "target": [
+              101,
+              4,
+              -177
+            ],
+            "minAspect": 1.35
+          }
+        }
+      ],
+      "initialFocus": "temple-skyline"
     }
   ]
 }

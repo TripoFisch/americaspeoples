@@ -18,11 +18,11 @@ try{
  assert.equal(await details.locator('.reader-methods').getAttribute('open'),null,'technical detail starts collapsed');
  assert.match(await details.locator('.reader-date-meaning').innerText(),/broad|approximate/i);
  await page.screenshot({path:'test-results/reader-kruger-desktop.png'});
- await details.getByText('Evidence and uncertainty',{exact:true}).click();
+ await details.locator('.reader-methods > summary').click();
  assert.ok(await details.locator('.reader-methods p').first().isVisible());
  await page.setViewportSize({width:1024,height:768});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
- await details.getByText('Evidence and uncertainty',{exact:true}).click();
+ await details.locator('.reader-methods > summary').click();
  await page.screenshot({path:'test-results/reader-kruger-tablet.png'});
  await details.getByRole('link',{name:/Full review/}).click();
  assert.match(await page.locator('.review-page').innerText(),/What this shows/);
@@ -42,8 +42,14 @@ try{
  const feature=await hawaii.boundingBox();assert.ok(feature);
  await page.mouse.move(feature.x+feature.width/2,feature.y+feature.height/2);
  const tooltip=page.getByRole('tooltip');await tooltip.waitFor();
- const box=await tooltip.boundingBox();
- assert.ok(box.x+box.width<=feature.x||box.x>=feature.x+feature.width||box.y+box.height<=feature.y||box.y>=feature.y+feature.height,'Hawaiʻi stays uncovered by its tooltip');
+ // Overlapping sites can put a different marker on top at the same pixel.
+ // Check the feature that actually owns the tooltip, then the dated overlay.
+ for(const input of ['pointer','keyboard']){
+  if(input==='keyboard')await hawaii.focus();
+  const owner=page.locator('#map-host [aria-describedby="'+await tooltip.getAttribute('id')+'"]');
+  const target=await owner.boundingBox(),box=await tooltip.boundingBox();
+  assert.ok(box.x+box.width<=target.x||box.x>=target.x+target.width||box.y+box.height<=target.y||box.y>=target.y+target.height,'Hawaiʻi stays uncovered by its tooltip on '+input);
+ }
  assert.ok((await tooltip.innerText()).length<750,'hover text remains compact');
  await page.screenshot({path:'test-results/hawaii-tooltip-clear.png'});
  console.log('PASS readable Kruger2 and Maní histories, named places, expandable evidence, tablet and Hawaiʻi hover clearance.');

@@ -34,7 +34,7 @@ try{
  await year(1898);assert.equal(await page.locator('[data-history-route="st-ki-honolulu-napia-copra"]').count(),0);
  for(const width of [1440,1024]){
   await page.setViewportSize({width,height:960});await page.goto(base+'/sites/micronesian-island-networks.html');
-  await page.getByRole('heading',{name:'Gardens, workshops and trading towns across Kiribati'}).scrollIntoViewIfNeeded();
+  await page.getByRole('heading',{name:'Gardens, workshops and ships in Kiribati'}).scrollIntoViewIfNeeded();
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   await page.screenshot({path:`test-results/sparse-ten-micronesia-${width}.png`});
  }

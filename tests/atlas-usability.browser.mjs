@@ -9,7 +9,8 @@ const page=await browser.newPage({viewport:{width:1440,height:960}});page.setDef
 const base=`http://127.0.0.1:${server.address().port}`, errors=[];
 page.on('pageerror',e=>errors.push(e.message));
 try{
- await page.goto(base+'/#movie');await page.getByRole('button',{name:'Pause',exact:true}).click();
+ await page.goto(base+'/#movie');
+  await page.getByRole('button',{name:'Play',exact:true}).waitFor();
  await page.locator('#americas-jump').selectOption('1000');
  assert.equal(await page.locator('#year-number').inputValue(),'1000');
  assert.equal(await page.locator('#story-picker-section').isVisible(),false,'story choices start inside closed map settings');

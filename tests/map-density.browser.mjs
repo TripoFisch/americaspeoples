@@ -26,7 +26,7 @@ const bundle=await build({stdin:{resolveDir:process.cwd(),contents:`
     const marks=[...root.querySelectorAll('.site,.history-marker,.community-group,.overlay-feature[transform]')].map(el=>el.getScreenCTM()).filter(m=>m.e>=box.left&&m.e<=box.right&&m.f>=box.top&&m.f<=box.bottom);
     const crowded=marks.filter(a=>marks.some(b=>a!==b&&Math.hypot(a.e-b.e,a.f-b.f)<24)).length;
     const groups=[...root.querySelectorAll('[data-density-group]')].map(el=>[el.dataset.point,el.getAttribute('transform'),JSON.parse(el.dataset.memberIds).sort()]);
-    const selectedMarks=[...root.querySelectorAll('[aria-pressed="true"]')].map(el=>[el.getAttribute('transform'),JSON.parse(el.dataset.memberIds).sort()]);
+    const selectedMarks=[...root.querySelectorAll('[data-member-ids][aria-pressed="true"]')].map(el=>[el.getAttribute('transform'),JSON.parse(el.dataset.memberIds).sort()]);
     return {groups,selectedMarks,marks:marks.length,crowded,missing,ids:[...new Set(ids)].sort(),year,camera:map.camera(),selection:window.selection??[]};
   };
   mode(false);setDate(1492);

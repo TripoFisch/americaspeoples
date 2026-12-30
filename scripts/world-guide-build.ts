@@ -16,6 +16,7 @@ import {guideConnectionsHTML,type GuideTarget} from './guide-connections';
 import {topics} from '../src/topic-dives';
 import {buildSpeciesPages,humanFamilyTreeCSS,humanFamilyOverviewCSS,loadSpeciesMedia,renderHumanFamilyOverview,renderHumanFamilyTreeSection} from './human-family-tree';
 import {APP_ORIGIN,truncateDescription,type GuideSeoOptions} from './seo';
+import {angkorPrecinctCSS,angkorPrecinctHTML} from './angkor-precinct';
 
 type Terrain={id:string;bounds:number[];file:string;sha256:string;pixels:number[];sampleSpacingMeters:number;contourIntervalMeters:number};
 const atlasNames={americas:'Americas',pacific:'Australia & Pacific',africa:'Africa & Middle East',europe:'Europe & Mediterranean','asia-pacific':'Asia'};
@@ -69,7 +70,8 @@ function oldestToolSitesHTML(guides:WorldGuide[]){
  }).join("");
  return `<section id="oldest-tool-sites"><h2>Ten of the oldest tool and tool-mark sites</h2><p>Published ages overlap. Each site complex appears once. Ma means million years ago. The individual guides show what was dated, where the material was found and which interpretations are disputed.</p><div class="table-scroll"><table><thead><tr><th scope="col">Site</th><th scope="col">Published age</th><th scope="col">Evidence</th></tr></thead><tbody>${rows}</tbody></table></div><p>The <a href="world-laetoli.html">Laetoli footprint trails</a> preserve another kind of evidence, dated to about 3.66 million years ago.</p></section>`;
 }
-export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissibleObjects,terrain?:Terrain,voyagesHTML='',rivers?:GeoPermissibleObjects,writingHTML='',mediaHTML='',galleryHTML='',familyTreeHTML='',featureHTML='',siteConnectionsHTML=''):string{
+export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissibleObjects,terrain?:Terrain,voyagesHTML='',rivers?:GeoPermissibleObjects,writingHTML='',mediaHTML='',galleryHTML='',familyTreeHTML='',featureHTML='',siteConnectionsHTML='',modelHTML=''):string{
+ const precinct=g.id==='world-angkor-wat'?angkorPrecinctHTML(terrain):'';
  const layout=worldMapLayout(g),[w,,e,n]=layout.bounds;
  const north=Math.log(Math.tan(Math.PI/4+n*Math.PI/360));
  const scale=1200/((e-w)*Math.PI/180);
@@ -145,6 +147,8 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
   ...(rosettaReading?[{href:'everyday-texts',label:'Read the decree in English'}]:[]),
   ...(earlyTechnology?[{href:'reading-0',label:'Read the first tool marks'},{href:'tool-maker-comparisons',label:'Compare the fossil faces'}]:[]),
   {href:'area-map',label:mapHeading},
+  ...(precinct?[{href:'angkor-precinct',label:'Angkor Wat precinct'}]:[]),
+  ...(modelHTML?[{href:'model-3d',label:'Angkor Wat precinct in 3D'}]:[]),
   ...(voyageDirectory?[voyageChapter]:[]),
   ...(earlySiteIndex?[{href:"oldest-tool-sites",label:"Ten oldest tool and tool-mark sites"}]:[]),
   ...(egyptianWriting?[{href:"everyday-texts",label:"Originals and translations"}]:[]),
@@ -177,7 +181,7 @@ export function worldGuideHTML(g:WorldGuide,guides:WorldGuide[],land:GeoPermissi
  return `<p class="guide-crumb"><a href="../#dives">Deep Dives</a> / <span>${esc(crumbLabel)}</span></p><h1>${esc(g.title)}</h1><p class="lead">${esc(g.intro)}</p>
 ${chronology}
  <div class="world-guide-opening">${chapterMenu(chapters,g.scope,openingAction)}<div class="world-guide-visual">${featureHTML||map}</div></div>
-${voyageDirectory?voyagesHTML:''}${earlySiteIndex}${primaryWriting}${familyTreeHTML}${featureHTML?map:''}${galleryAfterReading?"":mediaHTML+galleryHTML}
+${precinct}${modelHTML}${voyageDirectory?voyagesHTML:''}${earlySiteIndex}${primaryWriting}${familyTreeHTML}${featureHTML?map:''}${galleryAfterReading?"":mediaHTML+galleryHTML}
  <div class="world-guide-reading">${sections}</div>${galleryAfterReading?mediaHTML+galleryHTML:""}${references}${voyageDirectory?'':voyagesHTML}${primaryWriting?'':writingHTML}${interactiveLinks}${siteConnectionsHTML}${relatedHTML}
  <section id="sources"><h2>Sources</h2><ol>${g.sources.map((s,i)=>`<li id="source-${i+1}"><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join('')}</ol></section>`;
 }
@@ -242,7 +246,7 @@ const featureMediaIds:Partial<Record<string,string>>={
  'world-roman-cities':'pont-du-gard-aqueduct',
  'world-roman-transformations':'theodosian-walls-constantinople',
 };
-export async function buildWorldGuides(shell:(title:string,body:string,up?:string,css?:string,activeNav?:string,seo?:GuideSeoOptions)=>string, connectionTargets:GuideTarget[]=[]){
+export async function buildWorldGuides(shell:(title:string,body:string,up?:string,css?:string,activeNav?:string,seo?:GuideSeoOptions)=>string, connectionTargets:GuideTarget[], renderModel:(guideId:string)=>string){
  const guides=await readWorldGuides();
  const writing=await copyWritingAssets();
  const media=await copyWorldGuideMedia();
@@ -314,7 +318,8 @@ export async function buildWorldGuides(shell:(title:string,body:string,up?:strin
   const flatMedia=guide.id==='world-africa-middle-east-art-habitations'?worldGuideMediaHTML(guide.id,media.filter(image=>image.id==='nefud-jebel-misma-engravings')):galleryHTML?'':worldGuideMediaHTML(guide.id,media,excludedMediaId);
   const siteConnections=connectionTargets.length?guideConnectionsHTML(guide.id,connectionTargets,topics):'';
   const crumbLabel=guide.atlasIds.length>=3?'Global':guide.atlasIds.map(a=>atlasNames[a]).join(' · ');
-  await writeFile(`sites/${guide.id}.html`,shell(guide.title,worldGuideHTML(guide,guides,overviewMap?overviewLand:land,map,connectionsHTML,overviewMap?undefined:rivers,writingHTML,toolMakers+flatMedia,galleryHTML,familyTreeHTML,feature,siteConnections),'../',worldGuideCSS+worldGuideOpeningCSS+worldGuideMediaCSS+(pairs.length?writingCollectionCSS:'')+(galleryHTML?rockArtGalleryCSS:'')+(familyTreeHTML?humanFamilyTreeCSS+humanFamilyOverviewCSS:''),'#dives',{
+  const modelHTML=renderModel(guide.id).replace(/^[ \t]+$/gm,'');
+  await writeFile(`sites/${guide.id}.html`,shell(guide.title,worldGuideHTML(guide,guides,overviewMap?overviewLand:land,map,connectionsHTML,overviewMap?undefined:rivers,writingHTML,toolMakers+flatMedia,galleryHTML,familyTreeHTML,feature,siteConnections,modelHTML),'../',worldGuideCSS+worldGuideOpeningCSS+worldGuideMediaCSS+(pairs.length?writingCollectionCSS:'')+(galleryHTML?rockArtGalleryCSS:'')+(familyTreeHTML?humanFamilyTreeCSS+humanFamilyOverviewCSS:'')+(guide.id==='world-angkor-wat'?angkorPrecinctCSS:''),'#dives',{
    path:`sites/${guide.id}.html`,
    description:truncateDescription(guide.description||guide.intro),
    ogType:'article',

@@ -8,7 +8,11 @@ const origin=process.env.ATLAS_ORIGIN||`http://127.0.0.1:${server.address().port
 const browser=await chromium.launch({executablePath:process.env.BROWSER_PATH||'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
 const page=await browser.newPage({viewport:{width:1600,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
 const records=JSON.parse(await readFile('dist/dataset.json','utf8')).records,byId=new Map(records.map(r=>[r.id,r]));
-const ids=()=>page.locator('#visible-records button').evaluateAll(nodes=>nodes.map(n=>JSON.parse(n.dataset.mapRecordKey)[0]));
+const ids=async()=>{
+ const more=page.locator('#visible-records [data-show-more-rows]');
+ while(await more.isVisible())await more.click();
+ return page.locator('#visible-records [data-map-record-key]').evaluateAll(nodes=>nodes.map(n=>JSON.parse(n.dataset.mapRecordKey)[0]));
+};
 const jump=async(y)=>{if(!(await page.locator('#time-settings').isVisible()))await page.locator('#time-settings-toggle').click();await page.getByLabel('Year number',{exact:true}).fill(String(y));await page.getByLabel('Era',{exact:true}).selectOption('CE');await page.getByRole('button',{name:'Go to year',exact:true}).click();};
 try {
  await page.goto(origin+'/#movie');await mapSetting(page, () => page.locator('#story-select').selectOption('free'));await page.getByRole('button',{name:'Reset map view',exact:true}).click();await showMapEvidence(page);assert.equal(await page.getByRole('link',{name: 'Americas',exact:true}).count(),1);

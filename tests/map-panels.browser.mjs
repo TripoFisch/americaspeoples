@@ -31,7 +31,11 @@ try{
  await page.screenshot({path:'test-results/map-panels-desktop.png',fullPage:true});
  await page.getByRole('button',{name:'Close details',exact:true}).click();
  assert.equal(await facts().getAttribute('aria-expanded'),'true','clearing selected details leaves evidence available');
- for(let i=0;i<3;i++)await page.getByRole('button',{name:'Zoom in',exact:true}).click();
+ // A dense view can still fill the 100-row page after three zoom steps.
+ for(let i=0;i<9 && await choices.count()>=initial;i++){
+  await page.getByRole('button',{name:'Zoom in',exact:true}).click();
+  await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))));
+ }
  await page.waitForFunction(n=>document.querySelectorAll('[data-visible-index]').length<n,initial);
  const zoomedIds=await choices.allTextContents();await page.locator('.map-canvas > svg').focus();for(let i=0;i<16;i++)await page.keyboard.press('ArrowLeft');
  await page.waitForFunction(before=>JSON.stringify([...document.querySelectorAll('[data-visible-index]')].map(n=>n.textContent))!==JSON.stringify(before),zoomedIds);

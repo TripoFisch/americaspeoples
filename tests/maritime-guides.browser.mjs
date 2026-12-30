@@ -142,13 +142,13 @@ async function checkContent(id) {
   assert.ok(expected);
   let weatherRows = 0;
   for (const section of expected.sections) {
-    const element = page.locator('section').filter({ has: page.getByRole('heading', { name: section.heading, exact: true }) });
+    const element = page.locator('section[id^="section-"]').filter({ has: page.getByRole('heading', { name: section.heading, exact: true }) });
     assert.equal(await element.count(), 1, `${id}: ${section.heading}`);
     if (section.rows.length) {
       assert.equal(await element.locator('tbody tr').count(), section.rows.length);
       if (section.columns) assert.deepEqual(await element.locator('thead th').allTextContents(), section.columns);
     }
-    if (/weather through the year|waves through the year/i.test(section.heading)) {
+    if (/Monthly weather at Resolute Bay|A wave record from the Beaufort coast|Punta Arenas weather/i.test(section.heading)) {
       assert.equal(section.rows.length, 12, `${id}: all twelve months`);
       weatherRows += 12;
       for (const [index, expectedRow] of section.rows.entries()) {
@@ -166,9 +166,9 @@ async function checkContent(id) {
   }
   if (id === 'southern-ocean-routes') {
     assert.equal(weatherRows, 12);
-    const waves = page.locator('section').filter({ has: page.getByRole('heading', { name: 'How high are the waves?', exact: true }) });
+    const waves = page.locator('section').filter({ has: page.getByRole('heading', { name: 'Waves in the Southern Ocean', exact: true }) });
     assert.equal(await waves.locator('tbody tr').count(), 4);
-    assert.match(await waves.innerText(), /not measurements assigned to Cape Horn/);
+    assert.match(await waves.innerText(), /These values summarize an ocean region/);
   }
   // SVG anchors expose an SVGAnimatedString as .href; resolve the attribute for both kinds.
   const links = await page.locator('main a[href]').evaluateAll(links => links.map(a => new URL(a.getAttribute('href'), document.baseURI).href));
@@ -184,7 +184,7 @@ async function checkContent(id) {
     } else if (!url.hash && !/\.(webp|png|jpg)$/.test(url.pathname)) await localLink(href);
   }
   const guide = catalog.guides.find(g => g.id === id);
-  if (guide.storyId) assert.equal(await page.locator(`a[href="../#story/${guide.storyId}"]`).count(), 1);
+  if (guide.storyId) assert.equal(await page.locator(`a.guide-action-link[href="../#story/${guide.storyId}"]`).count(), 1);
   if (guide.topicId) assert.equal(await page.locator(`a[href="../#topic/${guide.topicId}"]`).count(), 1);
   return weatherRows;
 }
@@ -211,13 +211,13 @@ try {
 
   // Exercise the actual guide-to-movie links, not just their href strings.
   await page.goto(`${origin}/sites/lanse-aux-meadows.html`);
-  await page.getByRole('link', { name: 'Watch the contextual movie', exact: true }).click();
+  await page.getByRole('link', { name: /Watch contextual movie$/ }).click();
   const story = northAtlantic.stories.find(s => s.id === 'norse-north-atlantic');
   await page.getByRole('heading', { name: story.scenes[0].title, exact: true }).waitFor();
   await page.getByRole('button', { name: 'Next scene', exact: true }).click();
   await page.getByRole('heading', { name: story.scenes[1].title, exact: true }).waitFor();
   await page.goto(`${origin}/sites/graveyard-western-australia.html`);
-  await page.getByRole('link', { name: 'Watch the independent movie', exact: true }).click();
+  await page.getByRole('link', { name: /Watch independent movie$/ }).click();
   await page.getByRole('heading', { name: 'Shipwrecks: ancient cargoes and maritime graveyards', exact: true }).waitFor();
   assert.equal(new URL(page.url()).hash, '#topic/shipwrecks');
   assert.match(await page.locator('main').innerText(), /Shipwrecks|Dokos|Uluburun/i);

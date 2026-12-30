@@ -10,7 +10,8 @@ page.on('pageerror',e=>errors.push(e.message));
 const base=process.env.BASE_URL?.replace(/\/$/,'')||`http://127.0.0.1:${server.address().port}`;
 try{
  const {voyages}=JSON.parse(await readFile('data/voyages.json','utf8'));
- await page.goto(base+'/#movie');await page.getByRole('button',{name:'Pause',exact:true}).click();
+ await page.goto(base+'/#movie');
+  await page.getByRole('button',{name:'Play',exact:true}).waitFor();
  const sledgeParty=voyages.find(v=>v.id==='nansen-johansen-1895-1896'),fram=voyages.find(v=>v.id==='nansen-fram-arctic-1893-1896');
  assert.ok(voyages.some(v=>v.id.includes('caird')&&v.stops[0].arrival.startsWith('1916')));
  assert.equal(await page.locator('#watch-voyage option[value*=caird]').count(),0);
@@ -58,7 +59,7 @@ try{
  assert.equal(await page.getByRole('tooltip').count(),0,'moving focus to Layers clears hover');
  for(const id of ['chaco','machu-picchu','fiji-tonga-samoa']){
   await page.setViewportSize({width:1440,height:960});await page.goto(base+`/sites/${id}.html`);
-  const viewer=page.locator('[data-map-viewer]').first(),graphic=viewer.locator('svg,img').first();
+  const viewer=page.locator('[data-map-viewer]').filter({has:page.locator('svg image')}).first(),graphic=viewer.locator('svg').first();
   const original=(await graphic.boundingBox()).width;
   await viewer.getByRole('button',{name:'Zoom into map',exact:true}).click();
   assert.ok((await graphic.boundingBox()).width>original*1.4);

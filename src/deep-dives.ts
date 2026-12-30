@@ -14,7 +14,7 @@ export const diveCategories=[
 export type DiveCategory=typeof diveCategories[number]['id'];
 interface DiveLink {href:string;label:'Independent movie'|'Contextual movie'|'Read guide'}
 export interface DeepDive {id:string;title:string;description:string;category:DiveCategory;atlasIds:string[];links:DiveLink[];expansion?:string;parentGuideId?:string;has3D?:boolean}
-export const guidesWith3DModels = new Set(['hovenweep-castle','hovenweep','mesa-verde','tulum','maya-centers']);
+export const guidesWith3DModels = new Set(['hovenweep-castle','hovenweep','mesa-verde','tulum','maya-centers','world-angkor-wat']);
 const ALL_REGIONS = ['americas','pacific','africa','europe','asia-pacific'];
 export const diveRegionGroups = [
  {id:'global',title:'Global & Cross-Regional'},
@@ -78,7 +78,7 @@ const worldGuideMovies: Record<string, string> = {
  'world-bantu-dispersal': '#study/bantu-dispersal',
 };
 export const deepDives:DeepDive[]=[
- ...worldGuides.map(g=>({id:g.id,title:g.title,description:g.description,category:g.category,atlasIds:g.id==='world-human-family'?ALL_REGIONS:g.atlasIds,links:[{href:g.href,label:'Read guide' as const},...(worldGuideMovies[g.id]?[{href:worldGuideMovies[g.id],label:'Independent movie' as const}]:[])]})),
+ ...worldGuides.map(g=>({id:g.id,title:g.title,description:g.description,category:g.category,atlasIds:g.id==='world-human-family'?ALL_REGIONS:g.atlasIds,links:[{href:g.href,label:'Read guide' as const},...(worldGuideMovies[g.id]?[{href:worldGuideMovies[g.id],label:'Independent movie' as const}]:[])],...(guidesWith3DModels.has(g.id)?{has3D:true}:{})})),
  ...topics.map(t=>{
   const linkedGuides=siteGuides.filter(g=>g.topicId===t.id);
   const atlasIds=linkedGuides.length?[...new Set(linkedGuides.flatMap(g=>atlasIdsForSiteRegion(g.region)))]:atlasIdsForStoryScenes(t.id,t.scenes);

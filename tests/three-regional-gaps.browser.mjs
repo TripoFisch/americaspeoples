@@ -17,7 +17,7 @@ try{
   await page.locator('.site-overview').first().waitFor();
   assert.ok((await page.locator('#architecture').innerText()).split(/\s+/).length>500);
   assert.ok(await page.locator('#related-dives a').count()>0);
-  await page.getByRole('link',{name:'Watch the contextual movie',exact:true}).click();
+  await page.getByRole('link',{name:/Watch contextual movie$/}).click();
   for(const [i,scene] of story.scenes.entries()){
    if(i)await page.getByRole('button',{name:'Next scene',exact:true}).click();
    await page.getByRole('heading',{name:scene.title,exact:true}).waitFor();

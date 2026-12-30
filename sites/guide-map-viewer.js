@@ -54,7 +54,8 @@ for(const viewer of document.querySelectorAll('[data-map-viewer]')){
  // Standardized map-dot pop-up for all local anchor dots (#find-..., #evidence-..., etc.)
  const dotLinks=[...graphic.querySelectorAll('a[href^="#"]')].filter(a=>{
   const id=a.getAttribute('href')?.slice(1);
-  return id&&document.getElementById(id);
+  // Interactive model controls must stay in the original viewer.
+  return id&&id!=='model-3d'&&document.getElementById(id);
  });
  if(dotLinks.length){
   const popup=document.createElement('aside');

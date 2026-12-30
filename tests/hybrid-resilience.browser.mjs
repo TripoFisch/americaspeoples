@@ -59,7 +59,8 @@ try{
  });
 
  await scenario('manual-date-pauses-playback',async page=>{
-  await page.goto(origin+'/#movie');await page.getByRole('button',{name:'Pause',exact:true}).waitFor();
+  await page.goto(origin+'/#movie');
+  await page.getByRole('button',{name:'Play',exact:true}).click();
   await page.locator('#time-settings-toggle').click();
   await page.getByLabel('Year number',{exact:true}).fill('20050');
   await delay(400); // Several animation frames must not overwrite an in-progress edit.
@@ -138,16 +139,25 @@ try{
    try{await route.fulfill({response});}catch(error){if(query!=='Roanoke')throw error;}
   });
   await page.goto(origin+'/#evidence');const search=page.getByLabel('Search evidence',{exact:true});await search.waitFor();
-  for(const text of ['A','At','Ath','Atha','Athabaskan'])await search.fill(text);
+  // Send a burst in the page so slow automation round trips cannot exceed the debounce.
+  const typeBurst = values => search.evaluate((input, texts) => {
+   for (const text of texts) {
+    input.value = text;
+    input.dispatchEvent(new Event('input', {bubbles:true}));
+   }
+  }, values);
+  await typeBurst(['A','At','Ath','Atha','Athabaskan']);
   await until(()=>responses.has('Athabaskan'),'The debounced search did not run');
   await page.waitForFunction(()=>document.querySelectorAll('tbody tr[data-href]').length>0&&[...document.querySelectorAll('tbody tr[data-href]')].some(row=>row.textContent.includes('Yeniseian')));
   assert.deepEqual(requests,['Athabaskan'],'Intermediate keystrokes escaped the debounce');
   await search.fill('Roanoke');await until(()=>typeof releaseOld==='function','The delayed search never started');
-  await search.fill('Ocm');await search.fill('Ocmulgee');
+  await typeBurst(['Ocm','Ocmulgee']);
   await until(()=>responses.has('Ocmulgee'),'The newest search did not run');
   await page.waitForFunction(()=>window.__resilienceAborts.includes('Roanoke'));
-  const expected=responses.get('Ocmulgee').ids;
-  assert.ok(expected.length>0);
+  // The table adds two locally indexed world records to the API results.
+  const apiIds=responses.get('Ocmulgee').ids;
+  assert.ok(apiIds.length>0);
+  const expected=[...apiIds,'world:amp-site-ocmulgee-earth-lodge','world:amp-site-ocmulgee-great-temple'];
   const tableIds=()=>page.locator('tbody tr[data-href]').evaluateAll(rows=>rows.map(row=>decodeURIComponent(row.dataset.href.slice(8))).sort());
   await until(async()=>JSON.stringify(await tableIds())===JSON.stringify([...expected].sort()),'Table did not show the newest search result');
   releaseOld();await delay(100);

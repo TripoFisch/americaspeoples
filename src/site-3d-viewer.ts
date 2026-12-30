@@ -6,11 +6,12 @@ import { hydrateGuideReturnLinks } from './guide-return';
 interface Annotation {
   id: string;
   label: string;
-  recordId: string;
+  overviewLabel?: string;
+  recordId?: string;
   position: [number, number, number];
   dates?: string;
   summary?: string;
-  camera?: { position: [number, number, number]; target: [number, number, number] };
+  camera?: { position: [number, number, number]; target: [number, number, number]; minAspect?: number };
 }
 
 interface ViewerVariant {
@@ -32,6 +33,7 @@ interface ViewerConfig {
   isObserved?: boolean;
   camera: { position: [number, number, number]; target: [number, number, number]; fovDeg: number };
   annotations: Annotation[];
+  initialFocus?: string;
   variants?: ViewerVariant[];
 }
 
@@ -844,12 +846,19 @@ function mount3DViewer(root: HTMLElement): void {
   let minRadius = initialRadius * 0.15;
   let maxRadius = initialRadius * 2.8;
 
-  const pinNodes: { el: HTMLAnchorElement; pos: [number, number, number] }[] = [];
+  let pendingFocus = config.initialFocus;
+  const pinNodes: { el: HTMLAnchorElement | HTMLButtonElement; pos: [number, number, number] }[] = [];
   for (const ann of config.annotations) {
-    const a = document.createElement('a');
+    if (!ann.recordId && !ann.overviewLabel) continue;
+    const a = ann.recordId ? document.createElement('a') : document.createElement('button');
     a.className = 'site-3d-pin';
-    a.href = '../#review/' + encodeURIComponent(ann.recordId);
-    a.textContent = ann.label;
+    if (a instanceof HTMLAnchorElement) {
+      a.href = '../#review/' + encodeURIComponent(ann.recordId!);
+    } else {
+      a.type = 'button';
+      a.addEventListener('click',()=>focusOn(ann.id));
+    }
+    a.textContent = ann.overviewLabel ?? ann.label;
     if (ann.dates || ann.summary) a.title = [ann.dates, ann.summary].filter(Boolean).join(' — ');
     pinsEl.appendChild(a);
     pinNodes.push({ el: a, pos: ann.position });
@@ -863,6 +872,11 @@ function mount3DViewer(root: HTMLElement): void {
     );
     if (span > 0) {
       minRadius = Math.max(1.2, span * 0.012);
+      for (const {camera,recordId} of config.annotations) {
+        if (!camera || recordId) continue;
+        const distance = Math.hypot(...camera.position.map((v,i)=>v-camera.target[i]));
+        minRadius = Math.min(minRadius, Math.max(1.2,distance*.45));
+      }
       maxRadius = span * 2.5;
     }
   };
@@ -891,6 +905,7 @@ function mount3DViewer(root: HTMLElement): void {
 
     pinsEl.hidden = !showLabels;
     if (showLabels) {
+      const occupied: {x:number;y:number;half:number}[] = [];
       for (const pin of pinNodes) {
         const [x, y, z] = pin.pos;
         const cx = mvp[0] * x + mvp[4] * y + mvp[8] * z + mvp[12];
@@ -905,6 +920,16 @@ function mount3DViewer(root: HTMLElement): void {
         if (Math.abs(ndcX) > 1.05 || Math.abs(ndcY) > 1.05) {
           pin.el.hidden = true;
           continue;
+        }
+        if (pin.el instanceof HTMLButtonElement) {
+          const x=(ndcX*.5+.5)*cssW, y=(.5-ndcY*.5)*cssH;
+          const half=10+(pin.el.textContent?.length ?? 0)*3.65;
+          if (radius < initialRadius*.25 || x<half || x>cssW-half || y<28 || y>cssH ||
+              occupied.some(p=>Math.abs(x-p.x)<half+p.half && Math.abs(y-p.y)<28)) {
+            pin.el.hidden=true;
+            continue;
+          }
+          occupied.push({x,y,half});
         }
         pin.el.hidden = false;
         pin.el.style.left = ((ndcX * 0.5 + 0.5) * cssW).toFixed(1) + 'px';
@@ -1004,7 +1029,10 @@ function mount3DViewer(root: HTMLElement): void {
       cancelBtn.hidden = true;
       unloadBtn.hidden = false;
       if (preserveCamera) scheduleDraw();
-      else resetCamera();
+      else if (pendingFocus) {
+        focusOn(pendingFocus);
+        pendingFocus = config.initialFocus;
+      } else resetCamera();
       statusEl.textContent = `Loaded ${variant.title} (${formatMB(bytes)}, ${renderer.modeLabel}). Drag to orbit, scroll to zoom, Shift+drag to pan.`;
     } catch (err) {
       if ((err as Error).name === 'AbortError') {
@@ -1045,8 +1073,8 @@ function mount3DViewer(root: HTMLElement): void {
     });
   }
 
-  focusSelect?.addEventListener('change', () => {
-    const val = focusSelect.value;
+  function focusOn(val: string) {
+    if (focusSelect) focusSelect.value = val;
     if (val === '__overview__') {
       resetCamera();
       return;
@@ -1059,7 +1087,10 @@ function mount3DViewer(root: HTMLElement): void {
       const fdz = ann.camera.position[2] - ann.camera.target[2];
       const fr = Math.hypot(fdx, fdy, fdz) || 60;
       target = [...ann.camera.target];
-      radius = Math.max(minRadius, Math.min(maxRadius, fr));
+      // Keep architectural views framed when a portrait canvas narrows the horizontal field of view.
+      const minAspect = ann.camera.minAspect ?? (ann.recordId ? 0 : 1.12);
+      const fit = canvas?.clientWidth ? Math.max(1, minAspect * canvas.clientHeight / canvas.clientWidth) : 1;
+      radius = Math.max(minRadius, Math.min(maxRadius, fr * fit));
       yaw = Math.atan2(fdx, fdz);
       pitch = Math.max(0.06, Math.min(1.48, Math.asin(Math.max(-0.98, Math.min(0.98, fdy / fr)))));
     } else {
@@ -1068,7 +1099,19 @@ function mount3DViewer(root: HTMLElement): void {
       pitch = 0.42;
     }
     scheduleDraw();
-  });
+  }
+  focusSelect?.addEventListener('change', () => focusOn(focusSelect.value));
+  for (const link of document.querySelectorAll<HTMLElement | SVGElement>('[data-camera-link]')) {
+    const destination = config.annotations.find(a=>a.id===link.dataset.cameraLink);
+    if (!destination) continue;
+    link.addEventListener('click', () => {
+      if (renderer) focusOn(destination.id);
+      else {
+        pendingFocus=destination.id;
+        if (!controller) statusEl.textContent = `Selected view · ${destination.label}`;
+      }
+    });
+  }
 
   cancelBtn.addEventListener('click', () => {
     controller?.abort();

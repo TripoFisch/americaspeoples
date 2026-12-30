@@ -23,6 +23,7 @@ try {
  }
  for(const id of ['chaco-culture','inca-civilization']) {
    await page.goto(origin+`/sites/${id}.html`);
+   if (id==='chaco-culture') await page.locator('.road-schematic > summary').click();
    assert.equal(await page.locator('.road-map > svg').count(),1);
    assert.match(await page.locator('main').innerText(),/schematic/i);
    assert.match(await page.locator('main').innerText(),/language/i);

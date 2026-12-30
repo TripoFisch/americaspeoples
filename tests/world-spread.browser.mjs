@@ -6,7 +6,7 @@ for (const width of [1440, 390]) {
   const { page } = fixture;
   try {
     await page.goto(fixture.url + "#world");
-    await page.getByRole("link", { name: "Play the world movie", exact: true }).click();
+    await page.getByRole("link", { name: /^(?:▶ )?Play the world movie$/ }).click();
     const controls = page.getByRole("group", { name: "World movie view" });
     const spread = controls.getByRole("button", { name: "Spread", exact: true });
     const evidence = controls.getByRole("button", { name: "Evidence", exact: true });

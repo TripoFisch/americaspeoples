@@ -21,7 +21,7 @@ const progress=async value=>page.locator('#voyage-progress').evaluate((el,value)
 try{
   await mkdir('test-results',{recursive:true});
   await page.goto(base+'/#movie');
-  await page.getByRole('button',{name:'Pause',exact:true}).click();
+  await page.getByRole('button',{name:'Play',exact:true}).waitFor();
   for(const fragment of ['galiano','narvaez','mcclure','sverdrup','maud','gauss','charcot','filchner','ellsworth-wyatt-earp-1933-1934','ellsworth-wyatt-earp-1934','clerke','gore']){
     const v=voyages.find(v=>v.id.includes(fragment));assert.ok(v,fragment);
     if(v.stops[0].arrival>'1900-12-31'){

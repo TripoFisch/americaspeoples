@@ -19,11 +19,12 @@ export type Site3DClassification =
 export interface Site3DAnnotation {
   id: string;
   label: string;
-  recordId: string;
+  overviewLabel?: string;
+  recordId?: string;
   position: [number, number, number];
   dates?: string;
   summary?: string;
-  camera?: { position: [number, number, number]; target: [number, number, number] };
+  camera?: { position: [number, number, number]; target: [number, number, number]; minAspect?: number };
 }
 
 export interface Site3DExternalSurvey {
@@ -83,6 +84,7 @@ export interface Site3DModel {
     fovDeg: number;
   };
   annotations: Site3DAnnotation[];
+  initialFocus?: string;
   relatedExternalSurveys?: Site3DExternalSurvey[];
 }
 
@@ -114,12 +116,14 @@ export async function validateSite3DManifest(
   media: GuideMedia,
   records: readonly Pick<EvidenceRecord, 'id'>[],
   baseDir = 'data/site-3d/',
+  worldRecords: readonly Pick<EvidenceRecord, 'id'>[] = [],
 ): Promise<void> {
   if (!manifest || !Array.isArray(manifest.models)) {
     throw new Error('Invalid site-3d-models manifest');
   }
   const mediaIds = new Set(media.images.map((m) => m.id));
   const recordIds = new Set(records.map((r) => r.id));
+  const siteRecordIds = new Set([...recordIds, ...worldRecords.map((r) => r.id)]);
   const seenIds = new Set<string>();
 
   for (const model of manifest.models) {
@@ -138,7 +142,7 @@ export async function validateSite3DManifest(
     if (!Array.isArray(model.guideIds) || !model.guideIds.length) {
       throw new Error('3D model requires at least one guideId: ' + model.id);
     }
-    if (!recordIds.has(model.siteRecordId)) {
+    if (!siteRecordIds.has(model.siteRecordId)) {
       throw new Error(`Unknown siteRecordId ${model.siteRecordId} in 3D model ${model.id}`);
     }
     if (!Number.isSafeInteger(model.bytes) || model.bytes <= 0 || model.bytes > MAX_GLB_BYTES) {
@@ -181,9 +185,16 @@ export async function validateSite3DManifest(
       throw new Error('3D model requires verified fallback image in guide-media: ' + model.id);
     }
 
+    if (model.initialFocus && !model.annotations.some(a=>a.id===model.initialFocus && a.camera)) {
+      throw new Error(`Unknown initial 3D focus in ${model.id}`);
+    }
     for (const ann of model.annotations) {
-      if (!ann || !hasText(ann.id) || !hasText(ann.label) || !recordIds.has(ann.recordId)) {
+      if (!ann || !hasText(ann.id) || !hasText(ann.label) || (ann.recordId === undefined ? !ann.camera : !recordIds.has(ann.recordId))) {
         throw new Error(`Invalid 3D annotation in ${model.id}: ${ann?.recordId}`);
+      }
+      const aspect = ann.camera?.minAspect;
+      if (aspect !== undefined && (!Number.isFinite(aspect) || aspect <= 0)) {
+        throw new Error(`Invalid camera aspect in ${model.id}: ${ann.id}`);
       }
       if (!Array.isArray(ann.position) || ann.position.length !== 3 || !ann.position.every(Number.isFinite)) {
         throw new Error(`Invalid 3D annotation coordinates in ${model.id}: ${ann.id}`);
@@ -258,6 +269,7 @@ export function site3DHTML(
         isObserved,
         camera: m.camera,
         annotations: m.annotations,
+        initialFocus: m.initialFocus,
         variants: variantModels.map(({ ref, model: vm }) => ({
           id: vm.id,
           shortLabel: ref.shortLabel,
@@ -309,7 +321,7 @@ export function site3DHTML(
         ? `<details class="site-3d-structures"><summary>Structures anchored in this 3D scene (${m.annotations.length})</summary><ul>${m.annotations
             .map(
               (a) =>
-                `<li><a href="../#review/${encodeURIComponent(a.recordId)}">${esc(a.label)}</a>${a.dates ? ` · <span>${esc(a.dates)}</span>` : ''}${a.summary ? ` — ${esc(a.summary)}` : ''}</li>`,
+                `<li>${a.recordId ? `<a href="../#review/${encodeURIComponent(a.recordId)}">${esc(a.label)}</a>` : esc(a.label)}${a.dates ? ` · <span>${esc(a.dates)}</span>` : ''}${a.summary ? ` — ${esc(a.summary)}` : ''}</li>`,
             )
             .join('')}</ul></details>`
         : '';

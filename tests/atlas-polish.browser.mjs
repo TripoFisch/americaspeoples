@@ -86,7 +86,10 @@ try {
     assert.match(await page.locator("#explore-min-label").textContent(), /36\.9 thousand years BP/);
     assert.match(await page.locator("#explore-max-label").textContent(), /10,?000 BCE/);
     assert.ok(await page.getByRole("searchbox", { name: "Search places and evidence" }).isVisible());
-    assert.ok(await page.getByRole("button", { name: "Adjust date range" }).isVisible());
+    for (const name of ["Earliest date", "Latest date"]) {
+      const slider = page.getByRole("slider", { name });
+      assert.ok(await slider.isVisible() && await slider.isEnabled());
+    }
     await page.goto(url + "#origins");
     await page.getByRole("combobox", { name: "Jump to period" }).selectOption({ label: "Later dispersals" });
     await page.getByRole("link", { name: "Explore this frame" }).click();

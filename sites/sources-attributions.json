@@ -10960,6 +10960,74 @@
       ]
     },
     {
+      "title": "Angkor Wat · From the moat to the central sanctuary",
+      "urls": [
+        "https://www.openstreetmap.org/way/39842240",
+        "https://www.jstage.jst.go.jp/article/jgtr/6/2/6_121/_pdf#page=2",
+        "https://commons.wikimedia.org/wiki/File:Angkor_Wat,_2018_(47).jpg",
+        "https://www.openstreetmap.org/way/240011220",
+        "https://angkor-jsa.org/act_hozon.html",
+        "https://commons.wikimedia.org/wiki/File:Angkor_Wat_067.jpg",
+        "https://commons.wikimedia.org/wiki/File:Angkor_Wat,_turistas_2.jpg",
+        "https://www.openstreetmap.org/way/1092292990",
+        "https://eprints.soas.ac.uk/34087/1/11015903.pdf#page=172",
+        "https://cisark.mcfa.gov.kh/Documentation/Glaize_M.%2C%20Guide%20%28trad.%20anglaise%29.pdf#page=79",
+        "https://publ.icomos.org/publicomos/jlbSai?base=technica&file=1886.pdf&html=Bur&path=Falser_2020_AngkorWat_ToCs+Introduction.pdf#page=31",
+        "https://www.openstreetmap.org/way/120320892",
+        "https://www.openstreetmap.org/way/120320893",
+        "https://www.openstreetmap.org/way/642066967",
+        "https://www.openstreetmap.org/way/888569856",
+        "https://www.openstreetmap.org/way/785990329",
+        "https://www.theangkorguide.com/text/part-two/angkorwat-to-angkorthom/angkorwat.htm",
+        "https://angkordatabase.asia/libs/docs/publications/the-end-of-angkor/DavidBrotherson_The-End-of-Angkor.pdf#page=44",
+        "https://apsaraauthority.gov.kh/2021/07/26/the-northern-angkor-pagoda-2/",
+        "https://apsaraauthority.gov.kh/2021/07/26/the-southern-angkor-pagoda-2/",
+        "https://commons.wikimedia.org/wiki/File:Angkor_Wat_South_Pagoda.jpg",
+        "https://commons.wikimedia.org/wiki/File:Angkor_Wat,_2018_(07).jpg",
+        "https://helloangkor.com/attractions/angkor-wat-gopura/",
+        "https://cambodianess.com/article/the-story-of-the-chey-non-stupa-at-angkor",
+        "https://www.openstreetmap.org/way/1462271693",
+        "https://www.openstreetmap.org/way/120324355",
+        "https://www.openstreetmap.org/way/120324357",
+        "https://www.openstreetmap.org/way/120326587",
+        "https://www.openstreetmap.org/way/120059368",
+        "https://www.openstreetmap.org/way/120328833",
+        "https://www.openstreetmap.org/way/120328835",
+        "https://www.openstreetmap.org/way/120328836",
+        "https://www.openstreetmap.org/way/120328837",
+        "https://www.openstreetmap.org/way/120328834",
+        "https://www.openstreetmap.org/way/471562889",
+        "https://www.openstreetmap.org/way/576746178",
+        "https://www.openstreetmap.org/way/1092279918",
+        "https://www.openstreetmap.org/way/502932535",
+        "https://www.openstreetmap.org/way/222065532",
+        "https://www.openstreetmap.org/way/786039855",
+        "https://www.openstreetmap.org/way/786039856",
+        "https://www.openstreetmap.org/way/513679283",
+        "https://www.openstreetmap.org/way/513679284",
+        "https://www.openstreetmap.org/way/513679286",
+        "https://www.openstreetmap.org/way/513679288"
+      ],
+      "creators": [
+        "Americas Peoples",
+        "© OpenStreetMap contributors"
+      ],
+      "kind": "Reused geographic reference",
+      "license": "Open Database License 1.0 (ODbL)",
+      "licenseUrls": [
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "notes": [
+        "Interpretive 3D study · estimated elevations",
+        "OpenStreetMap places the structures. Roveda describes the entrance gates. Photographs and JSA conservation records inform the outer libraries. Glaize describes the gallery widths, stairways and tower tiers. Brotherson documents the distribution of open and false windows. The model repeats estimated bays and uses schematic stair counts, tower details and roof profiles. The northern pagoda identification is provisional. Shadows use a fixed light direction to clarify the steps and courtyards.",
+        "© OpenStreetMap contributors. Reference photographs retain their own licenses. No photographic textures are embedded.",
+        "Used in: world-angkor-wat"
+      ],
+      "usedIn": [
+        "3D survey / model: angkor-wat-southern-outer-library"
+      ]
+    },
+    {
       "title": "Angkor World Heritage property and component maps — UNESCO",
       "urls": [
         "https://whc.unesco.org/en/list/0668/maps/"
@@ -469341,6 +469409,22 @@
     {
       "title": "Mapped ruins and walls at Machu Picchu",
       "urls": [
+        "https://www.openstreetmap.org/copyright"
+      ],
+      "creators": [],
+      "kind": "Reference link",
+      "license": "Referenced only; reuse license not verified",
+      "licenseUrls": [],
+      "notes": [],
+      "usedIn": [
+        "data/angkor-wat-precinct.json",
+        "data/guide-maps/machu-picchu-osm-outlines.json",
+        "THIRD_PARTY.md"
+      ]
+    },
+    {
+      "title": "Mapped ruins and walls at Machu Picchu",
+      "urls": [
         "https://api.openstreetmap.org/api/0.6/map?bbox=-72.54815785,-13.16548388,-72.54206215,-13.16251612"
       ],
       "creators": [],
@@ -469350,21 +469434,6 @@
       "notes": [],
       "usedIn": [
         "data/guide-maps/machu-picchu-osm-outlines.json"
-      ]
-    },
-    {
-      "title": "Mapped ruins and walls at Machu Picchu",
-      "urls": [
-        "https://www.openstreetmap.org/copyright"
-      ],
-      "creators": [],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "data/guide-maps/machu-picchu-osm-outlines.json",
-        "THIRD_PARTY.md"
       ]
     },
     {
@@ -532059,6 +532128,29 @@
       "notes": [],
       "usedIn": [
         "data/hazard-events.json"
+      ]
+    },
+    {
+      "title": "Southern outer library at Angkor Wat",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:20191210_Angkor_Wat_Southern_Library-9.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/20191210_Angkor_Wat_Southern_Library-9.jpg/960px-20191210_Angkor_Wat_Southern_Library-9.jpg"
+      ],
+      "creators": [
+        "Balon Greyjoy"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC0 1.0",
+      "licenseUrls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "notes": [
+        "The Commons file page records the photographer’s CC0 dedication.",
+        "Wikimedia 960 px preview, otherwise unaltered.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: world-angkor-wat"
+      ],
+      "usedIn": [
+        "Photograph: angkor-outer-library-9.jpg"
       ]
     },
     {

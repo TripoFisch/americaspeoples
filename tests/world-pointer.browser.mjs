@@ -54,7 +54,7 @@ try{
   }
  }
  await page.setViewportSize({width:1440,height:900});
- await page.getByRole('button',{name:'Show all regions',exact:true}).click();
+ await page.getByRole('button',{name:'Flat map',exact:true}).click();
  assert.equal(await page.locator('#world-projection').getAttribute('aria-pressed'),'true');
  const flat=geoNaturalEarth1().translate([500,300]).scale(172);
  for(const [name,coordinates,region,requireLand] of [
@@ -103,15 +103,17 @@ try{
   const point=await markerPosition(),transform=await map.locator('g[transform]').first().getAttribute('transform');
   await page.mouse.move(point.x,point.y);await page.mouse.down();
   await page.mouse.move(point.x+1,point.y);await page.mouse.up();
-  assert.equal(await page.locator('#family-detail h2').textContent(),'Pointer evidence',`A 1px pointer jitter still selects evidence at ${width}px`);
+  assert.equal(await page.locator('#family-popup h2').textContent(),'Pointer evidence',`A 1px pointer jitter still selects evidence at ${width}px`);
   assert.equal(await map.locator('g[transform]').first().getAttribute('transform'),transform,'Small pointer jitter does not pan the map');
-  assert.equal(await page.getByRole('button',{name:'Facts',exact:true}).getAttribute('aria-expanded'),'true','Selecting evidence opens facts');
+  assert.ok(await page.locator('#family-popup').isVisible(),'Selecting evidence opens the site details');
+  await page.locator('#family-popup .map-site-popup-close').click();
   // Clear selection through the real lineage controls before the next width.
   await page.getByRole('button',{name:'Map settings',exact:true}).click();
   await page.locator('#family-taxon').selectOption('homo-sapiens');
   await page.getByRole('button',{name:'Map settings',exact:true}).click();
   await page.locator('#family-taxon').selectOption('all');
-  await page.getByRole('button',{name:'Facts',exact:true}).click();
+  const facts=page.getByRole('button',{name:'Facts',exact:true});
+  if(await facts.getAttribute('aria-expanded')==='true')await facts.click();
  }
  await page.evaluate(()=>window.disposePointer());
  assert.deepEqual(errors,[],'Pointer interactions cause no runtime errors');

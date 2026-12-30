@@ -16,6 +16,20 @@ test('guide-only ages and maps do not need Americas timeline records',()=>{
  assert.ok(map.project([31,11]).every(Number.isFinite));
  assert.equal(g.map.points[0].date,'3.2 million years ago');
 });
+
+test('Angkor Wat opens with mapped precinct footprints and the gallery circuit linked to 3D',async()=>{
+ const guides=await readWorldGuides();
+ const angkor=guides.find(g=>g.id==='world-angkor-wat');
+ assert.ok(angkor);
+ const html=worldGuideHTML(angkor,guides,{type:'FeatureCollection',features:[]});
+ assert.match(html,/href="#angkor-precinct"/);
+ assert.match(html,/id="angkor-precinct"[\s\S]*?data-precinct-footprint="northern-outer-library"/);
+ assert.match(html,/href="#model-3d" aria-label="Western entrance gate · 3D"><path data-precinct-footprint="west-gate"/);
+ assert.match(html,/data-precinct-footprint="central-gallery"/);
+ assert.match(html,/data-precinct-footprint="southern-outer-library"[\s\S]*?href="#model-3d"/);
+ assert.equal(html.match(/class="angkor-footprint angkor-modeled"/g)?.length,25);
+ assert.match(html,/id="area-map"/);
+});
 test('guide validation rejects uncited claims, unsafe links, invalid geography and duplicate identities',()=>{
  for(const mutate of [
   (g:any)=>g.map.points[0].coordinates=[50,11],

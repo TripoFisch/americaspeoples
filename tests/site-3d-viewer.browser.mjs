@@ -57,9 +57,11 @@ try {
   await page.locator('h1').waitFor();
   assert.match(await page.locator('h1').innerText(), /Hovenweep Castle/);
   assert.equal(glbRequests.length, 0, '3D model must NOT download before user requests it');
-  assert.match(await page.locator('.site-3d-badge').innerText(), /Observed survey/i);
-  assert.match(await page.locator('.site-3d-provenance').innerText(), /U\.S\. Geological Survey/);
-  assert.match(await page.locator('.site-3d-provenance').innerText(), /2020/);
+  const survey = page.locator('[data-site-3d="hovenweep-square-tower-as-is"]');
+  assert.match(await survey.locator('.site-3d-badge').innerText(), /Observed survey/i);
+  await survey.locator('.site-3d-provenance-drawer > summary').click();
+  assert.match(await survey.locator('.site-3d-provenance').innerText(), /USGS 3DEP/);
+  assert.match(await survey.locator('.site-3d-provenance').innerText(), /2020/);
 
   await page.waitForFunction(() => {
     const img = document.querySelector('.site-3d-fallback img');
@@ -72,7 +74,7 @@ try {
   });
 
   // 3. Click Load interactive 3D model -> verify exactly one .glb fetch with model/gltf-binary MIME type.
-  const loadBtn = page.locator('[data-load-3d]');
+  const loadBtn = survey.locator('[data-load-3d]');
   const [glbRes] = await Promise.all([
     page.waitForResponse((res) => res.url().endsWith('.glb')),
     loadBtn.click(),
@@ -85,24 +87,27 @@ try {
     const st = document.querySelector('[data-3d-status]')?.textContent || '';
     return /Loaded |Could not load interactive 3D view/.test(st);
   });
-  const statusText = await page.locator('[data-3d-status]').innerText();
+  const statusText = await survey.locator('[data-3d-status]').innerText();
   if (statusText.startsWith('Loaded ')) {
-    assert.equal(await page.locator('[data-3d-stage]').isVisible(), true);
-    assert.ok((await page.locator('.site-3d-pin').count()) >= 7);
-    await page.locator('[data-unload-3d]').click();
-    assert.equal(await page.locator('[data-3d-fallback]').isVisible(), true);
+    assert.equal(await survey.locator('[data-3d-stage]').isVisible(), true);
+    assert.ok((await survey.locator('.site-3d-pin').count()) >= 7);
+    await survey.locator('[data-unload-3d]').click();
+    assert.equal(await survey.locator('[data-3d-fallback]').isVisible(), true);
   }
 
   // 4. Verify error/fallback path when GLB endpoint fails (HTTP 500).
   await page.route('**/*.glb', (route) => route.fulfill({ status: 500, body: 'Server error' }));
-  await page.locator('[data-load-3d]').click();
+  // Unloading preserves the parsed model in memory. Start a fresh viewer
+  // so the forced failure exercises the network path.
+  await page.reload();
+  await survey.locator('[data-load-3d]').click();
   await page.waitForFunction(() =>
     /Could not load interactive 3D view/.test(
       document.querySelector('[data-3d-status]')?.textContent || '',
     ),
   );
-  assert.equal(await page.locator('[data-3d-fallback]').isVisible(), true);
-  assert.match(await page.locator('[data-load-3d]').innerText(), /Retry 3D model/);
+  assert.equal(await survey.locator('[data-3d-fallback]').isVisible(), true);
+  assert.match(await survey.locator('[data-load-3d]').innerText(), /Retry 3D model/);
   await page.unroute('**/*.glb');
 
   // 5. Return to the atlas and verify exact context restoration (year 1277 + selected record).

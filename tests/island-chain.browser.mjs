@@ -1,3 +1,4 @@
+import {checkGuideSections} from './guide-sections.mjs';
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import {readFile,mkdir} from 'node:fs/promises';
@@ -16,7 +17,7 @@ try{
   assert.equal((await page.goto(base+'/sites/'+story.id+'.html')).status(),200);
   await page.locator('.site-overview').first().waitFor();
   assert.ok((await page.locator('#architecture').innerText()).split(/\s+/).length>500);
-  await page.locator(`a[href="../#story/${story.id}"]`).click();
+  await page.locator(`a.guide-action-link[href="../#story/${story.id}"]`).click();
   for(const [i,scene] of story.scenes.filter(scene=>scene.year<=1900).entries()){
    if(i)await page.getByRole('button',{name:'Next scene',exact:true}).click();
    await page.getByRole('heading',{name:scene.title,exact:true}).waitFor();
@@ -33,7 +34,7 @@ try{
  const card=page.locator('[data-dive="topic-rai-stone-money"]');await card.waitFor();
  assert.equal(await page.locator('a[href="sites/yap-rai.html"]').count(),1);
  await card.getByRole('link',{name:/Read guide/}).click();
- assert.ok((await page.locator('#architecture').innerText()).split(/\s+/).length>1400);
+ await checkGuideSections(page,'yap-rai');
  assert.equal(await page.locator('.guide-photo').count(),2);
  await page.locator('a[href="../#topic/rai-stone-money"]').click();
  await page.locator('.topic-guide-link').waitFor();

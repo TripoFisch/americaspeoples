@@ -556,6 +556,7 @@ function renderStory(){
   }
   const story=currentStory(),scene=story.scenes[Math.max(0,storySceneIndex)];
   description.textContent=story.subtitle;
+  $('#cinema-caption').hidden=false;
   $('#cinema-caption').innerHTML=`<span class="eyebrow">${esc(formatYear(scene.year))} · ${esc(story.title)}</span><h3>${esc(scene.title)}</h3><p>${esc(scene.body)}</p><small>${esc(scene.note)}</small>`;
   host.innerHTML=`<div class="scene-copy"><div class="scene-kicker"><span class="eyebrow">SCENE ${String(Math.max(0,storySceneIndex)+1).padStart(2,'0')} / ${String(story.scenes.length).padStart(2,'0')}</span><span>${esc(formatYear(scene.year))}</span></div><h2>${esc(scene.title)}</h2><p class="scene-body">${esc(scene.body)}</p>${sceneEvidenceNotesHTML(scene)}${guideMovieNavigationHTML(story.id,scene.recordIds)}${storyDetailsHTML(scene,dataset.records)}${sceneEvidenceLinksHTML(scene, dataset.records)}</div>`;
   chapters.innerHTML=story.scenes.map((s,i)=>`<button data-scene="${i}" aria-label="Scene ${i+1}: ${esc(s.title)}" aria-current="${i===storySceneIndex?'step':'false'}" title="${esc(s.title)}">${i+1}</button>`).join('');
@@ -617,7 +618,17 @@ function mountAtlasControls(){
   $<HTMLSelectElement>('#explore-category').value=placeCategory;
   $<HTMLSelectElement>('#explore-period').value=explorePeriod;
   syncExploreWrecksUI();
-  $('#place-search').addEventListener('input',e=>{placeQuery=(e.target as HTMLInputElement).value;if(atlasMode==='explore')mapNavigation?.showFacts();renderVisible();});
+  $('#place-search').addEventListener('input',e=>{
+    const wasSearching=Boolean(placeQuery);
+    placeQuery=(e.target as HTMLInputElement).value;
+    if(atlasMode==='explore'){
+      mapNavigation?.showFacts();
+      // The unfiltered world overview omits overlays. Rebuild the candidate
+      // list when starting or clearing a query, then filter it as we type.
+      if(wasSearching!==Boolean(placeQuery)){renderMapData();return;}
+    }
+    renderVisible();
+  });
   $('#explore-category').addEventListener('change',e=>{placeCategory=(e.target as HTMLSelectElement).value as ExploreCategory;if(placeCategory==='wrecks')hideExploreWrecks=false;syncExploreWrecksUI();renderMapData();});
   $('#explore-hide-wrecks').addEventListener('change',e=>{hideExploreWrecks=(e.target as HTMLInputElement).checked;if(hideExploreWrecks&&placeCategory==='wrecks'){placeCategory='all';$<HTMLSelectElement>('#explore-category').value='all';}syncExploreWrecksUI();renderMapData();});
   $('#explore-period').addEventListener('change',e=>{explorePeriod=(e.target as HTMLSelectElement).value as 'all'|'current';$('.timeline').hidden=atlasMode==='explore';syncTransport();syncExploreTimelineUI();renderMapData();});

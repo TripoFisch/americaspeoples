@@ -1670,6 +1670,30 @@
       "bytes": 37256,
       "sha256": "bbd4adc41fb5883eb99c33c9858d5237e53fefec6d05d3ea39720ebb74815adb",
       "projectLicenseApplies": false
+    },
+    {
+      "id": "angkor-wat-southern-outer-library",
+      "role": "model-preview",
+      "file": "angkor-outer-library-9.jpg",
+      "title": "Southern outer library at Angkor Wat",
+      "creator": "Balon Greyjoy",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:20191210_Angkor_Wat_Southern_Library-9.jpg",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/20191210_Angkor_Wat_Southern_Library-9.jpg/960px-20191210_Angkor_Wat_Southern_Library-9.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "The Commons file page records the photographer’s CC0 dedication.",
+      "checkedAt": "2026-12-30",
+      "changes": "Wikimedia 960 px preview, otherwise unaltered.",
+      "guideIds": [
+        "world-angkor-wat"
+      ],
+      "alt": "Ground view of the southern outer library showing its stepped platform, window openings, columns and stone roof.",
+      "caption": "The southern outer library on the inner approach, photographed in December 2019. The roofs and porches inform the 3D study.",
+      "width": 960,
+      "height": 640,
+      "bytes": 210937,
+      "sha256": "1807cb019ea33cb6a39183c867d20b6f0df25b6b7d6043149870c5066d80b084",
+      "projectLicenseApplies": false
     }
   ]
 }

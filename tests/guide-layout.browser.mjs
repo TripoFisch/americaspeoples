@@ -1235,7 +1235,9 @@ try {
     await page.goto(url + "sites/" + guide + ".html");
     await checkWideOpening();
     const map = page.locator(".world-guide-opening #area-map");
-    assert.ok((await map.boundingBox()).y < 550, guide + " opens with the map");
+    const box = await map.boundingBox();
+    assert.ok(box.y < page.viewportSize().height - 300 && box.height >= 300,
+      guide + " shows at least 300px of the opening map at y=" + box.y);
     const periodLink = page.getByRole("navigation", { name: "Jump to a period" })
       .getByRole("link", { name: new RegExp(period) });
     await periodLink.click();

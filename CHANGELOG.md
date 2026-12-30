@@ -2,6 +2,12 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.47.0 — December 30, 2026
+
+Global Explore searches include mapped events that the unfiltered world overview hides. Switching from free playback to a guided story restores the focus caption.
+
+The **Angkor Wat Deep Dive** now pairs an interactive precinct map with a self-hosted 3D study. Select a mapped building or use 33 camera views to follow the approach from the moat to the five sanctuary towers. The model covers 25 mapped footprints, including later Buddhist monuments. Source notes distinguish mapped positions from estimated elevations and architectural details. The model loads on request and the guide retains a photograph and source links for readers without 3D support.
+
 ## 0.46.2 — December 28, 2026
 
 Enables first-party, cookie-free **Umami** analytics across **The Spread of Peoples (`americaspeoples.11mosswood.us`)** and **`tripofisch.com/spread-of-peoples/`** with SPA route tracking and active reading-time measurement:
