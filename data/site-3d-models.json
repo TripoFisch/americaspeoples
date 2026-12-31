@@ -3311,6 +3311,502 @@
       "triangleCount": 218155,
       "bytes": 10538348,
       "sha256": "cf182c1a2b9a6db198954e60b9d6f406b6d5461b266aa1fb1c6ce5831c90834b"
+    },
+    {
+      "id": "acropolis-classical",
+      "guideIds": [
+        "world-knossos-mycenae-athens"
+      ],
+      "siteRecordId": "euho-athens-delphi-olympia",
+      "title": "Acropolis of Athens · c. 400 BCE",
+      "classification": "interpretive-reconstruction",
+      "classificationLabel": "Interpretive reconstruction · c. 400 BCE",
+      "file": "acropolis-classical.glb",
+      "format": "glb",
+      "scaleNote": "Plan units are metres. The rock, elevations, roof profiles, colors and individual blocks are approximate. The early theater is one proposed layout. Standing remains includes later additions and modern restorations.",
+      "provenance": {
+        "creator": "Americas Peoples",
+        "captureDate": "January 2017 field photographs and 2026 map reference",
+        "method": "The summit circuit and major building positions follow a simplified OpenStreetMap plan. Museum descriptions, architectural studies and photographs inform the porches, columns, stairs and south slope. Both layers use the same illustrative terrain. No measured surface scan was used.",
+        "revision": 1,
+        "sourcePage": "https://www.openstreetmap.org/#map=18/37.9716/23.7260",
+        "citations": [
+          {
+            "title": "OpenStreetMap contributors · plan",
+            "url": "https://www.openstreetmap.org/#map=18/37.9716/23.7260"
+          },
+          {
+            "title": "Acropolis · UNESCO",
+            "url": "https://whc.unesco.org/en/list/404/"
+          },
+          {
+            "title": "Parthenon · Ministry of Culture",
+            "url": "https://parthenonalive.culture.gov.gr/exhibit/parthenon"
+          },
+          {
+            "title": "Acropolis Museum · Erechtheion",
+            "url": "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/erechtheion"
+          },
+          {
+            "title": "Acropolis Museum · Propylaia",
+            "url": "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/propylaia"
+          },
+          {
+            "title": "Acropolis Restoration Service · Athena Nike",
+            "url": "https://www.ysma.gr/en/monuments/temple-of-athena-nike/"
+          },
+          {
+            "title": "Ministry of Culture · Odeon",
+            "url": "https://parthenonalive.culture.gov.gr/exhibit/odeion-herodes-atticus"
+          },
+          {
+            "title": "Ministry of Culture · Stoa of Eumenes",
+            "url": "https://parthenonalive.culture.gov.gr/exhibit/stoa-eumenes"
+          },
+          {
+            "title": "Karanasos (2025) · Repairing the Propylaia",
+            "url": "https://doi.org/10.1201/9781003530787-7"
+          },
+          {
+            "title": "Young (2015) · Nike and her sandal",
+            "url": "https://doi.org/10.1086/686280"
+          },
+          {
+            "title": "de Lara (2025) · Illuminating the Parthenon",
+            "url": "https://doi.org/10.1017/s0068245424000145"
+          },
+          {
+            "title": "Mackin Roberts (2026) · Frames in stone",
+            "url": "https://doi.org/10.1093/bics/qbag026"
+          },
+          {
+            "title": "Beresford (2016) · The Caryatids in the New Acropolis Museum",
+            "url": "https://doi.org/10.5334/jcms.130"
+          },
+          {
+            "title": "Vassilantonopoulos and Mourjopoulos (2009) · The acoustics of roofed ancient odeia",
+            "url": "https://doi.org/10.3813/aaa.918151"
+          },
+          {
+            "title": "Moretti (2000) · The fifth-century Theatre of Dionysus",
+            "url": "https://doi.org/10.3406/reg.2000.4419"
+          }
+        ]
+      },
+      "license": {
+        "name": "ODbL 1.0 (plan data)",
+        "url": "https://www.openstreetmap.org/copyright",
+        "evidence": "© OpenStreetMap contributors. The building geometry and vertex colors are original. Photographs retain separate rights.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "athens-night",
+        "alt": "The illuminated Parthenon and western entrance above the dark slope of the Acropolis.",
+        "summary": "Climb through the Propylaia to the Parthenon and the Porch of the Maidens. Switch between c. 400 BCE and Standing remains from the same viewpoint. Open a photograph for a closer look and the research behind it.",
+        "spatialNotes": "The entrance is at the west end of the rock. The Erechtheion stands north of the Parthenon. On the south slope, the Theatre of Dionysus lies east of the much later Odeon of Herodes Atticus."
+      },
+      "camera": {
+        "position": [
+          -132,
+          198,
+          336
+        ],
+        "target": [
+          25,
+          -13,
+          29
+        ],
+        "fovDeg": 44
+      },
+      "annotations": [
+        {
+          "id": "gate",
+          "label": "Propylaia",
+          "position": [
+            -77,
+            0,
+            -13
+          ],
+          "camera": {
+            "position": [
+              -116,
+              13,
+              13
+            ],
+            "target": [
+              -77,
+              0,
+              -13
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "The road climbs between two wings. Look through the central gap, wide enough to carry a procession up the last change of level.",
+          "overviewLabel": "Propylaia",
+          "detail": {
+            "mediaId": "athens-gate",
+            "heading": "A gateway under pressure",
+            "note": "Notice how the column bases constrain the route through the gate. Karanasos describes how conservators must deal with deterioration while keeping this heavily used entrance safe.",
+            "paper": "Karanasos (2025) · Repairing the Propylaia",
+            "doi": "10.1201/9781003530787-7"
+          }
+        },
+        {
+          "id": "nike",
+          "label": "Temple of Athena Nike",
+          "position": [
+            -97,
+            -2,
+            9
+          ],
+          "camera": {
+            "position": [
+              -114,
+              3,
+              23
+            ],
+            "target": [
+              -97,
+              -2,
+              9
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "The little Ionic temple stands above the turn in the approach. Look for four slender columns across the end.",
+          "detail": {
+            "mediaId": "athens-nike",
+            "heading": "At the bastion edge",
+            "note": "Look below the columns for the platform edge. The famous relief of Nike reaching toward her sandal belonged to a protective parapet here. Young asks what the gesture meant and whether she was fastening the sandal at all.",
+            "paper": "Young (2015) · Nike and her sandal",
+            "doi": "10.1086/686280"
+          }
+        },
+        {
+          "id": "parthenon",
+          "label": "Parthenon · east front",
+          "position": [
+            83,
+            8,
+            4
+          ],
+          "camera": {
+            "position": [
+              124,
+              20,
+              23
+            ],
+            "target": [
+              83,
+              8,
+              4
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Eight columns mark the entrance end. Orbit toward the long flank to count seventeen columns including both corners.",
+          "overviewLabel": "Parthenon",
+          "detail": {
+            "mediaId": "athens-parthenon",
+            "heading": "Beyond the colonnade",
+            "note": "Imagine stepping out of the glare into the shrine. De Lara’s lighting study suggests a dim interior where a lamp could catch the gold and ivory of Athena. Direct sunlight on the statue would have been rare.",
+            "paper": "de Lara (2025) · Illuminating the Parthenon",
+            "doi": "10.1017/s0068245424000145"
+          }
+        },
+        {
+          "id": "frieze",
+          "label": "Parthenon · west frieze",
+          "position": [
+            23,
+            10,
+            18
+          ],
+          "camera": {
+            "position": [
+              -1,
+              7,
+              14
+            ],
+            "target": [
+              23,
+              10,
+              18
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "The tall outer columns frame a second row. The continuous carved band ran high behind the outer screen. The model marks its position in simplified courses.",
+          "detail": {
+            "mediaId": "athens-frieze",
+            "heading": "Between the columns",
+            "note": "Follow the riders along the west frieze. Mackin Roberts argues that as a visitor walked, the outer columns repeatedly hid and revealed groups of figures. The procession unfolded in glimpses.",
+            "paper": "Mackin Roberts (2026) · Frames in stone",
+            "doi": "10.1093/bics/qbag026"
+          }
+        },
+        {
+          "id": "caryatids",
+          "label": "Erechtheion · Porch of the Maidens",
+          "position": [
+            35,
+            2.6,
+            -46
+          ],
+          "camera": {
+            "position": [
+              30,
+              5,
+              -33
+            ],
+            "target": [
+              35,
+              2.6,
+              -46
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Six women carry the porch roof. Compare the way their bodies take the load with the columns around the corner.",
+          "overviewLabel": "Erechtheion",
+          "detail": {
+            "mediaId": "athens-caryatids",
+            "heading": "The weight above the maidens",
+            "note": "Trace the beam across four heads and look behind them for the other two figures. These are copies. Beresford asks what a museum visitor loses when the original sculptures are separated from their architectural setting.",
+            "paper": "Beresford (2016) · The Caryatids in the New Acropolis Museum",
+            "doi": "10.5334/jcms.130"
+          }
+        },
+        {
+          "id": "north",
+          "label": "Erechtheion · north porch",
+          "position": [
+            33,
+            1,
+            -63
+          ],
+          "camera": {
+            "position": [
+              20,
+              7,
+              -89
+            ],
+            "target": [
+              33,
+              1,
+              -63
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Here the entrance drops below the east end. Swing around the corner to see how the building bridges two levels."
+        },
+        {
+          "id": "odeon",
+          "label": "Odeon of Herodes Atticus · Roman",
+          "position": [
+            -128,
+            -38,
+            92
+          ],
+          "camera": {
+            "position": [
+              -146,
+              16,
+              39
+            ],
+            "target": [
+              -128,
+              -38,
+              92
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Choose Standing remains to see the Roman music hall. In 400 BCE this part of the hillside had no such building.",
+          "overviewLabel": "Odeon site",
+          "detail": {
+            "mediaId": "athens-odeon",
+            "heading": "A missing roof",
+            "note": "The arches frame open sky today. Acoustic simulations suggest that the roof of this Roman hall helped music linger, while the open form makes speech clearer. Switch to Standing remains to find the arcades.",
+            "paper": "Vassilantonopoulos and Mourjopoulos (2009) · The acoustics of roofed ancient odeia",
+            "doi": "10.3813/aaa.918151"
+          }
+        },
+        {
+          "id": "seats",
+          "label": "Theatre of Dionysus",
+          "position": [
+            154,
+            -44,
+            130
+          ],
+          "camera": {
+            "position": [
+              138,
+              28,
+              195
+            ],
+            "target": [
+              154,
+              -44,
+              130
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Compare the proposed early timber banks with the later stone auditorium. Look down toward the seats nearest the performance space.",
+          "overviewLabel": "Dionysus",
+          "detail": {
+            "mediaId": "athens-seats",
+            "heading": "A seat by the orchestra",
+            "note": "This carved chair belongs to a later theater. Moretti proposes three straight banks of seats for the fifth century BCE. The timber layout here illustrates that proposal. Its dimensions remain uncertain.",
+            "paper": "Moretti (2000) · The fifth-century Theatre of Dionysus",
+            "doi": "10.3406/reg.2000.4419"
+          }
+        },
+        {
+          "id": "slope",
+          "label": "South slope",
+          "position": [
+            9,
+            -28,
+            96
+          ],
+          "camera": {
+            "position": [
+              12,
+              87,
+              373
+            ],
+            "target": [
+              9,
+              -28,
+              96
+            ],
+            "minAspect": 1.35
+          },
+          "summary": "Switch periods here to see how a colonnade and two monumental auditoria came to occupy the foot of the rock."
+        }
+      ],
+      "variants": [
+        {
+          "id": "acropolis-classical",
+          "shortLabel": "c. 400 BCE"
+        },
+        {
+          "id": "acropolis-standing",
+          "shortLabel": "Standing remains"
+        }
+      ],
+      "vertexCount": 219655,
+      "triangleCount": 101635,
+      "bytes": 4126880,
+      "sha256": "478db56d7a54795be9ec0a343c98c8fd0a9fc73ac93625e5dfaf0974d90a1411"
+    },
+    {
+      "id": "acropolis-standing",
+      "guideIds": [
+        "world-knossos-mycenae-athens"
+      ],
+      "siteRecordId": "euho-athens-delphi-olympia",
+      "title": "Acropolis of Athens · Standing remains",
+      "classification": "interpretive-reconstruction",
+      "classificationLabel": "Interpretive model of standing remains",
+      "file": "acropolis-standing.glb",
+      "format": "glb",
+      "scaleNote": "Plan units are metres. The rock, elevations, roof profiles, colors and individual blocks are approximate. The early theater is one proposed layout. Standing remains includes later additions and modern restorations.",
+      "provenance": {
+        "creator": "Americas Peoples",
+        "captureDate": "January 2017 field photographs and 2026 map reference",
+        "method": "The summit circuit and major building positions follow a simplified OpenStreetMap plan. Museum descriptions, architectural studies and photographs inform the porches, columns, stairs and south slope. Both layers use the same illustrative terrain. No measured surface scan was used.",
+        "revision": 1,
+        "sourcePage": "https://www.openstreetmap.org/#map=18/37.9716/23.7260",
+        "citations": [
+          {
+            "title": "OpenStreetMap contributors · plan",
+            "url": "https://www.openstreetmap.org/#map=18/37.9716/23.7260"
+          },
+          {
+            "title": "Acropolis · UNESCO",
+            "url": "https://whc.unesco.org/en/list/404/"
+          },
+          {
+            "title": "Parthenon · Ministry of Culture",
+            "url": "https://parthenonalive.culture.gov.gr/exhibit/parthenon"
+          },
+          {
+            "title": "Acropolis Museum · Erechtheion",
+            "url": "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/erechtheion"
+          },
+          {
+            "title": "Acropolis Museum · Propylaia",
+            "url": "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/propylaia"
+          },
+          {
+            "title": "Acropolis Restoration Service · Athena Nike",
+            "url": "https://www.ysma.gr/en/monuments/temple-of-athena-nike/"
+          },
+          {
+            "title": "Ministry of Culture · Odeon",
+            "url": "https://parthenonalive.culture.gov.gr/exhibit/odeion-herodes-atticus"
+          },
+          {
+            "title": "Ministry of Culture · Stoa of Eumenes",
+            "url": "https://parthenonalive.culture.gov.gr/exhibit/stoa-eumenes"
+          },
+          {
+            "title": "Karanasos (2025) · Repairing the Propylaia",
+            "url": "https://doi.org/10.1201/9781003530787-7"
+          },
+          {
+            "title": "Young (2015) · Nike and her sandal",
+            "url": "https://doi.org/10.1086/686280"
+          },
+          {
+            "title": "de Lara (2025) · Illuminating the Parthenon",
+            "url": "https://doi.org/10.1017/s0068245424000145"
+          },
+          {
+            "title": "Mackin Roberts (2026) · Frames in stone",
+            "url": "https://doi.org/10.1093/bics/qbag026"
+          },
+          {
+            "title": "Beresford (2016) · The Caryatids in the New Acropolis Museum",
+            "url": "https://doi.org/10.5334/jcms.130"
+          },
+          {
+            "title": "Vassilantonopoulos and Mourjopoulos (2009) · The acoustics of roofed ancient odeia",
+            "url": "https://doi.org/10.3813/aaa.918151"
+          },
+          {
+            "title": "Moretti (2000) · The fifth-century Theatre of Dionysus",
+            "url": "https://doi.org/10.3406/reg.2000.4419"
+          }
+        ]
+      },
+      "license": {
+        "name": "ODbL 1.0 (plan data)",
+        "url": "https://www.openstreetmap.org/copyright",
+        "evidence": "© OpenStreetMap contributors. The building geometry and vertex colors are original. Photographs retain separate rights.",
+        "projectLicenseApplies": false
+      },
+      "fallback": {
+        "mediaId": "athens-night",
+        "alt": "The illuminated Parthenon and western entrance above the dark slope of the Acropolis.",
+        "summary": "Climb through the Propylaia to the Parthenon and the Porch of the Maidens. Switch between c. 400 BCE and Standing remains from the same viewpoint. Open a photograph for a closer look and the research behind it.",
+        "spatialNotes": "The entrance is at the west end of the rock. The Erechtheion stands north of the Parthenon. On the south slope, the Theatre of Dionysus lies east of the much later Odeon of Herodes Atticus."
+      },
+      "camera": {
+        "position": [
+          -132,
+          198,
+          336
+        ],
+        "target": [
+          25,
+          -13,
+          29
+        ],
+        "fovDeg": 44
+      },
+      "annotations": [],
+      "vertexCount": 245486,
+      "triangleCount": 114446,
+      "bytes": 4617588,
+      "sha256": "25f218fd13f13ed07957e399e39fab0aa9db0967f38796588a2d31c5d6d229b7"
     }
   ]
 }

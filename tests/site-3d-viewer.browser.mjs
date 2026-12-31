@@ -128,6 +128,7 @@ try {
   // Inspect a photographed feature without leaving the selected camera.
   for (const [guide, model, focus, links] of [
     ['hovenweep', 'hovenweep-cajon-mesa', 'mesa-castle', 7],
+    ['world-knossos-mycenae-athens', 'acropolis-classical', 'caryatids', 0],
     ['machu-picchu', 'machu-picchu-ridge', 'sun', 6],
     ['tulum','tulum-walled-precinct-as-is','temple-frescoes',0],
     ['mesa-verde','mesa-verde-chapin-canyons-as-is','cliff-palace',0],
@@ -178,6 +179,14 @@ try {
       await active.getByRole('button',{name:'Close'}).click();
     }
     assert.equal(downloads, 1);
+    if (model === 'acropolis-classical') {
+      for (const id of ['acropolis-standing', model]) {
+        await card.locator('[data-3d-variant="' + id + '"]').click();
+        await card.locator('[data-3d-variant="' + id + '"][aria-pressed="true"]:enabled').waitFor();
+        assert.equal(await card.locator('[data-3d-focus]').inputValue(), focus);
+      }
+      assert.ok(downloads >= 2);
+    }
     assert.deepEqual(failures, []);
     await detailPage.close();
     console.log('PASS photo, zoom, return, lazy geometry and camera links for ' + guide);

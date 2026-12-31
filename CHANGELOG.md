@@ -2,6 +2,10 @@
 
 Release notes, newest first. These paragraphs were moved here from the README, where they had accumulated release by release; their counts describe the catalogue at the time of each release, not necessarily today. Detailed per-release verification is in [docs/release-verification-history.md](docs/release-verification-history.md).
 
+## 0.50.0 — December 30, 2026
+
+The Athens Deep Dive adds two views of the Acropolis, nine camera positions, five field photographs and three Commons images. Seven close-ups link to research. The atlas build also includes its favicon.
+
 ## 0.49.0 — December 30, 2026
 
 - Explore Hovenweep from Cajon to Goodman Point in a continuous terrain model with seven group links, local elevation data and interpretive architecture.

@@ -5,6 +5,7 @@ import { dataset } from '../src/published-data';
 import { siteGuides } from '../src/site-guides';
 import { guidesWith3DModels } from '../src/deep-dives';
 import angkorEvidence from '../data/world/southeast-asia-temples-monasteries.json';
+import europeEvidence from '../data/world/holocene-europe.json';
 import precinct from '../data/angkor-wat-precinct.json';
 import { angkorPrecinctHTML } from '../scripts/angkor-precinct';
 import type { GuideMedia } from '../scripts/guide-enrichment';
@@ -124,7 +125,9 @@ test('Angkor structure camera targets have raised masonry in the shared mesh', a
 });
 
 test('site-3d-models manifest validates against actual GLB, guide-media, and published records', async () => {
-  await validateSite3DManifest(manifest, media, dataset.records, undefined, angkorEvidence.evidence);
+  await validateSite3DManifest(manifest, media, dataset.records, undefined, [
+    ...angkorEvidence.evidence, ...europeEvidence.evidence,
+  ]);
   assert.ok(manifest.models.length >= 1);
   const model = manifest.models.find((m) => m.id === 'hovenweep-little-ruin-canyon-lidar');
   assert.ok(model, 'Hovenweep LiDAR model must be registered');
@@ -243,4 +246,17 @@ test('Every detail links a registered image to its study and defers loading unti
     }
   }
   assert.ok(images.size >= 8);
+});
+
+test('Athens shares nine viewpoints between two periods and credits the field collection', () => {
+  const guide = 'world-knossos-mycenae-athens';
+  const [early, standing] = manifest.models.filter(m => m.guideIds.includes(guide));
+  assert.ok(guidesWith3DModels.has(guide));
+  assert.deepEqual(early.variants?.map(v => v.id), [early.id, standing.id]);
+  assert.deepEqual(early.camera, standing.camera);
+  assert.notEqual(early.sha256, standing.sha256);
+  assert.equal(early.annotations.filter(a => a.camera).length, 9);
+  assert.equal(early.annotations.filter(a => a.detail).length, 7);
+  assert.equal(media.images.filter(i => i.guideIds.includes(guide) && i.license === 'Used with permission').length, 5);
+  assert.equal(site3DHTML(guide, manifest, media).match(/data-site-3d="/g)?.length, 1);
 });

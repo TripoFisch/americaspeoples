@@ -59,7 +59,9 @@ export async function copyGuideMedia(media: GuideMedia): Promise<void> {
   for (const image of media.images) {
     const path = guideImagePath(image);
     const bytes = await readFile('data/' + path);
-    if (bytes.length !== image.bytes || bytes.length > 2_000_000 || createHash('sha256').update(bytes).digest('hex') !== image.sha256) throw new Error('Guide image provenance mismatch: ' + image.id);
+    const fieldPhoto = image.role === 'model-preview' && image.license === 'Used with permission';
+    const limit = fieldPhoto ? 3_000_000 : 2_000_000;
+    if (bytes.length !== image.bytes || bytes.length > limit || createHash('sha256').update(bytes).digest('hex') !== image.sha256) throw new Error('Guide image provenance mismatch: ' + image.id);
     if (!image.creator || !image.license || !image.licenseUrl || !image.licenseEvidence || !image.sourcePage) throw new Error('Missing guide image attribution: ' + image.id);
     await copyFile('data/' + path, 'sites/' + path);
   }

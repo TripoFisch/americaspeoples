@@ -23,7 +23,7 @@ test('guide enrichment gives every original guide sourced historical narrative a
   }
 });
 
-test('each stored photograph matches its provenance and retains a separate reusable license', async () => {
+test('each stored photograph matches its provenance and retains its own rights statement', async () => {
   const raw = await readFile('data/guide-media/manifest.json', 'utf8').catch(() => null);
   assert.ok(raw, 'Photographs need an item-level license manifest');
   const manifest = JSON.parse(raw);
@@ -32,9 +32,14 @@ test('each stored photograph matches its provenance and retains a separate reusa
     const bytes = await readFile(`data/guide-media/${image.file}`);
     assert.equal(bytes.length, image.bytes);
     assert.equal(createHash('sha256').update(bytes).digest('hex'), image.sha256);
-    assert.ok(image.bytes < 2_000_000);
+    if (image.license === 'Used with permission') {
+      assert.equal(image.role, 'model-preview');
+      assert.equal(image.projectLicenseApplies, false);
+      assert.match(image.licenseEvidence, /authorized atlas publication/);
+      assert.ok(image.bytes <= 3_000_000);
+    } else assert.ok(image.bytes <= 2_000_000);
     assert.ok(image.creator && image.sourcePage && image.licenseUrl && image.licenseEvidence && image.checkedAt);
-    assert.ok(['CC BY 2.0', 'CC BY 2.5', 'CC BY 3.0', 'CC BY 4.0', 'CC BY-SA 2.0', 'CC BY-SA 4.0', 'CC BY-NC-SA 4.0', 'Public domain', 'Public domain (United States)', 'CC0 1.0'].includes(image.license));
+    assert.ok(['CC BY 2.0', 'CC BY 2.5', 'CC BY 3.0', 'CC BY 4.0', 'CC BY-SA 2.0', 'CC BY-SA 4.0', 'CC BY-NC-SA 4.0', 'Public domain', 'Public domain (United States)', 'CC0 1.0', 'Used with permission'].includes(image.license));
     if (image.license === 'CC BY-SA 2.0') assert.equal(image.licenseUrl, 'https://creativecommons.org/licenses/by-sa/2.0/');
     if (image.license === 'CC BY-SA 4.0') assert.equal(image.licenseUrl, 'https://creativecommons.org/licenses/by-sa/4.0/');
     assert.ok(image.width > 0 && image.height > 0);

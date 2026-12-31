@@ -5234,28 +5234,6 @@
       ]
     },
     {
-      "title": "Acropolis, Athens (404)",
-      "urls": [
-        "https://whc.unesco.org/en/list/404/"
-      ],
-      "creators": [
-        "UNESCO World Heritage Centre"
-      ],
-      "kind": "Reference link",
-      "license": "Referenced only; reuse license not verified",
-      "licenseUrls": [],
-      "notes": [],
-      "usedIn": [
-        "Record: eu-gb-athens-delphi-olympia",
-        "Europe source: be-whc-404",
-        "Guide: world-knossos-mycenae-athens",
-        "Guide: world-greek-roads-and-public-works",
-        "data/atlases/africa/archaeology-sites-deep-dives.json",
-        "data/atlases/europe/greek-infrastructure-deep-dives.json",
-        "data/world/holocene-europe.json"
-      ]
-    },
-    {
       "title": "Across Beringia: The Palaeolithic Peopling of Canada",
       "urls": [
         "https://doi.org/10.21638/11701/spbu02.2019.202"
@@ -464550,6 +464528,21 @@
         "https://commons.wikimedia.org/wiki/File:Machu-picchu-c19.jpg",
         "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Water_Mirrors.jpg",
         "https://doi.org/10.35784/teka.2451",
+        "https://www.openstreetmap.org/#map=18/37.9716/23.7260",
+        "https://whc.unesco.org/en/list/404/",
+        "https://parthenonalive.culture.gov.gr/exhibit/parthenon",
+        "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/erechtheion",
+        "https://www.theacropolismuseum.gr/en/other-monuments-periklean-building-programme/propylaia",
+        "https://www.ysma.gr/en/monuments/temple-of-athena-nike/",
+        "https://parthenonalive.culture.gov.gr/exhibit/odeion-herodes-atticus",
+        "https://parthenonalive.culture.gov.gr/exhibit/stoa-eumenes",
+        "https://doi.org/10.1201/9781003530787-7",
+        "https://doi.org/10.1086/686280",
+        "https://doi.org/10.1017/s0068245424000145",
+        "https://doi.org/10.1093/bics/qbag026",
+        "https://doi.org/10.5334/jcms.130",
+        "https://doi.org/10.3813/aaa.918151",
+        "https://doi.org/10.3406/reg.2000.4419",
         "https://upload.wikimedia.org/wikipedia/commons/a/a8/Machu_Picchu%2C_Peru_%2836130383073%29.jpg"
       ],
       "creators": [
@@ -464562,6 +464555,7 @@
         "National Park Service",
         "OpenStreetMap / S.K. Lothrop (1924) / INAH Survey Plan",
         "Americas Peoples",
+        "UNESCO World Heritage Centre",
         "Sasha India",
         "Kristin A. Kuckelman, Grant D. Coffey, and Steven R. Copeland"
       ],
@@ -464611,6 +464605,11 @@
         "The model places simplified compounds and retaining walls from the guide’s OpenStreetMap extract on a stepped version of the Mapzen terrain. Photographs inform the curved Torreón, the gables, the Three Windows and the carved rocks. Named locations use approximate guide anchors. No photogrammetric survey was made.",
         "© OpenStreetMap contributors. Relief from Mapzen Terrain Tiles via AWS. The reference images retain their own licenses. The model contains original geometry and vertex colors without photographic textures.",
         "Used in: machu-picchu",
+        "Interpretive reconstruction · c. 400 BCE",
+        "The summit circuit and major building positions follow a simplified OpenStreetMap plan. Museum descriptions, architectural studies and photographs inform the porches, columns, stairs and south slope. Both layers use the same illustrative terrain. No measured surface scan was used.",
+        "© OpenStreetMap contributors. The building geometry and vertex colors are original. Photographs retain separate rights.",
+        "Used in: world-knossos-mycenae-athens",
+        "Interpretive model of standing remains",
         "Public provenance manifest: data/guide-maps/manifest.json",
         "Public provenance manifest: data/guide-terrain/sources.json",
         "Commons identifies Sasha India as author and CC BY 2.0 as the license; its Flickr license review was recorded on 8 May 2021.",
@@ -464651,6 +464650,15 @@
         "3D survey / model: tulum-walled-precinct-as-is",
         "3D survey / model: tulum-walled-precinct-1450ce",
         "3D survey / model: machu-picchu-ridge",
+        "3D survey / model: acropolis-classical",
+        "3D survey / model: acropolis-standing",
+        "Record: eu-gb-athens-delphi-olympia",
+        "Europe source: be-whc-404",
+        "Guide: world-knossos-mycenae-athens",
+        "Guide: world-greek-roads-and-public-works",
+        "data/atlases/africa/archaeology-sites-deep-dives.json",
+        "data/atlases/europe/greek-infrastructure-deep-dives.json",
+        "data/world/holocene-europe.json",
         "data/guide-terrain/sources.json",
         "THIRD_PARTY.md",
         "Photograph: machu-picchu-landscape.jpg",
@@ -469661,6 +469669,29 @@
       "usedIn": [
         "Record: interior-kumaka-1846",
         "data/interior-frontier-expansion-records.json"
+      ]
+    },
+    {
+      "title": "Marble seat at the Theatre of Dionysus",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Marble_seat_Dionysus_Theatre_Acropolis,_Athens,_Greece.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Marble_seat_Dionysus_Theatre_Acropolis%2C_Athens%2C_Greece.jpg/1280px-Marble_seat_Dionysus_Theatre_Acropolis%2C_Athens%2C_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "creators": [
+        "Jebulon"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC0 1.0",
+      "licenseUrls": [
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "notes": [
+        "The Wikimedia Commons image record identifies this creator and license.",
+        "Wikimedia display copy, unmodified.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: world-knossos-mycenae-athens"
+      ],
+      "usedIn": [
+        "Photograph: athens-seats.jpg"
       ]
     },
     {
@@ -492038,6 +492069,37 @@
       ]
     },
     {
+      "title": "Odeon of Herodes Atticus",
+      "urls": [
+        "https://americaspeoples.11mosswood.us/sites/world-knossos-mycenae-athens.html#model-3d",
+        "https://americaspeoples.11mosswood.us/sites/guide-media/athens-odeon.jpg",
+        "https://americaspeoples.11mosswood.us/sites/guide-media/athens-nike.jpg",
+        "https://americaspeoples.11mosswood.us/sites/guide-media/athens-gate.jpg",
+        "https://americaspeoples.11mosswood.us/sites/guide-media/athens-parthenon.jpg",
+        "https://americaspeoples.11mosswood.us/sites/guide-media/athens-night.jpg"
+      ],
+      "creators": [
+        "Atlas field collection"
+      ],
+      "kind": "Reused photograph",
+      "license": "Used with permission",
+      "licenseUrls": [
+        "https://github.com/TripoFisch/americaspeoples/blob/main/docs/acropolis-model.md#photographs"
+      ],
+      "notes": [
+        "Photographer authorized atlas publication. Copyright retained. Further use requires permission.",
+        "Original Athens photograph, January 2017 album. Private metadata removed without re-encoding the image.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: world-knossos-mycenae-athens"
+      ],
+      "usedIn": [
+        "Photograph: athens-odeon.jpg",
+        "Photograph: athens-nike.jpg",
+        "Photograph: athens-gate.jpg",
+        "Photograph: athens-parthenon.jpg",
+        "Photograph: athens-night.jpg"
+      ]
+    },
+    {
       "title": "OFF BOSO PENINSULA",
       "urls": [
         "https://www.ngdc.noaa.gov/hazel/view/hazards/tsunami/event-more-info/1374"
@@ -498422,6 +498484,29 @@
         "Further reading: tierradentro",
         "data/coming-soon-b-expansion-records.json",
         "data/world/americas-pacific-parity.json"
+      ]
+    },
+    {
+      "title": "Parthenon west frieze",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:West_Frieze_of_Parthenon.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/8/8a/West_Frieze_of_Parthenon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      ],
+      "creators": [
+        "Steve Swayne"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY-SA 2.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by-sa/2.0/"
+      ],
+      "notes": [
+        "The Wikimedia Commons image record identifies this creator and license.",
+        "Original JPEG, unmodified.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: world-knossos-mycenae-athens"
+      ],
+      "usedIn": [
+        "Photograph: athens-frieze.jpg"
       ]
     },
     {
@@ -506427,6 +506512,29 @@
         "data/intake-lapita-followup-reviewed.json",
         "data/literature-intake-2026-10-28.json",
         "data/research-proposals.json"
+      ]
+    },
+    {
+      "title": "Porch of the Maidens",
+      "urls": [
+        "https://commons.wikimedia.org/wiki/File:Porch_of_the_Caryatids,_Erechtheion,_Acropolis_of_Athens,_From_Southeast.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Porch_of_the_Caryatids%2C_Erechtheion%2C_Acropolis_of_Athens%2C_From_Southeast.jpg/1280px-Porch_of_the_Caryatids%2C_Erechtheion%2C_Acropolis_of_Athens%2C_From_Southeast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "creators": [
+        "Coolcaesar"
+      ],
+      "kind": "Reused photograph",
+      "license": "CC BY 4.0",
+      "licenseUrls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "notes": [
+        "The Wikimedia Commons image record identifies this creator and license.",
+        "Wikimedia display copy, unmodified.",
+        "The atlas’s noncommercial terms do not apply to this image. Used in: world-knossos-mycenae-athens"
+      ],
+      "usedIn": [
+        "Photograph: athens-caryatids.jpg"
       ]
     },
     {
