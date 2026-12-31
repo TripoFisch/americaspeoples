@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field studies · Americas Peoples</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f4eb;color:#172e30;font:15px/1.45 "Segoe UI",sans-serif}
+header{background:#162f32;color:#fbf5e5;display:flex;align-items:center;gap:25px;padding:0 2.1vw}
+.brand{font:22px Georgia;white-space:nowrap}.brand span{color:#e7bf86}
+nav{display:flex;overflow:auto;flex:1;gap:3px}
+button,select,input{font:inherit;cursor:pointer;color:inherit}button,select{border:1px solid #b7bfb8;background:#fffcf6;padding:8px 12px;border-radius:6px}button:hover,select:hover{border-color:#125957;background:#f0e4cf}
+nav button{border:0;border-radius:0;background:none;font-size:14px;white-space:nowrap;padding:21px 12px;color:#d8e3de;border-bottom:3px solid transparent}
+nav button:hover,nav button.on{background:#28494b;color:white;border-color:#eaba74}
+section{display:grid;grid-template-columns:minmax(0,1fr) 344px;height:calc(100dvh - 66px)}
+main{position:relative;overflow:hidden;background:radial-gradient(at 47% 28%,#faf6ec,#dce4e1 80%)}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+aside{overflow:auto;padding:25px 22px 45px;border-left:1px solid #ccd0c3}
+h1{font:36px/1.01 Georgia;margin:9px 0}h2{font:22px Georgia;margin:8px 0}p{margin:10px 0 16px}small,label,summary{letter-spacing:1.4px;font-size:11px;text-transform:uppercase;font-weight:bold;color:#40615c}
+#bar,#foot,#tools{position:absolute;display:flex;gap:5px;align-items:center;flex-wrap:wrap;left:19px;top:18px}
+#bar,#tools{background:#fffdf4e8;border-radius:9px;padding:5px;box-shadow:0 3px 14px #1326231a}
+#bar button{border:none;background:none;font-weight:600}#bar button.on,#tools button.on{background:#145452;color:white}
+#tools{left:auto;right:18px;top:18px}#tools button{font-weight:bold;border:0}
+#foot{top:auto;bottom:15px;padding:6px 12px;background:#fffcf2ed;border-radius:6px;font-size:12px}
+#layerNote{font-size:14px;color:#495956;background:#ede7d8;padding:12px;border-left:3px solid #b16736}
+#views{width:100%;font-weight:600;padding:10px 6px;margin:6px 0 13px}
+#photos{display:flex;gap:6px;flex-wrap:wrap;margin:7px 0 14px}#photos button{position:relative;flex:1;padding:0;overflow:hidden;border:0;min-width:80px;height:120px;background:#ddd}
+#photos img{width:100%;height:100%;object-fit:cover}#photos b{position:absolute;right:4px;bottom:4px;background:#193834;color:white;padding:0 6px;border-radius:4px;font-size:19px}
+#custom{margin:0 0 16px}#custom button{margin:0 6px 8px 0}#custom .on{background:#145452;color:white}input{accent-color:#146160;width:100%}
+summary{cursor:pointer;padding:11px 0;border-top:1px solid #c3ccc3}a{color:#105d5c}details{font-size:13px}details a{display:block;padding-bottom:10px}
+dialog{width:94vw;height:93vh;background:#112627;color:white;border:0;border-radius:10px;padding:12px}dialog::backdrop{background:#071518d9}#frame{height:calc(100% - 70px);overflow:auto}#frame img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}#frame img.zoom{width:190%;height:auto;cursor:zoom-out}#credit{font-size:13px;margin:8px}#credit a{color:#ffda98}#close{float:right;color:#122f32;margin:6px}
+#wait{position:absolute;top:49%;left:50%;transform:translate(-50%,-50%);padding:10px 16px;background:white;border-radius:8px}#pins button{position:absolute;transform:translate(-50%,-50%);font-size:12px;white-space:nowrap;background:#133637e6;color:white;border:1px solid #f2d9a7;padding:5px 9px}#pins button:hover{background:#9c592a}
+@media(max-width:1040px){header{display:block;padding:8px 10px 0}nav button{padding:9px}section{height:calc(100dvh - 78px);grid-template-columns:1fr 290px}#tools{top:auto;bottom:48px}aside{padding:16px}}
+@media(max-width:760px){section{display:block;height:auto}main{height:62dvh}aside{overflow:visible}#bar{left:6px;top:6px;font-size:12px}#foot{font-size:10px;left:6px;bottom:5px}#tools{bottom:38px;right:6px}}
+</style>
+<header><div class="brand"><a style="color:inherit" href="../index.html">Deep Dives</a> <span> / Field studies</span></div><nav></nav></header>
+<section><main><canvas></canvas><div id="pins"></div><div id="bar"></div><div id="tools"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="reset">Overview</button><button id="expand">⛶</button></div><div id="foot">Drag to orbit · Scroll to zoom · Right-drag to pan · WASD to move</div><div id="wait">Opening study…</div></main>
+<aside><small id="place"></small><h1></h1><h2></h2><p id="intro"></p>
+<label for="views">Go to</label><select id="views"></select>
+<div id="custom"></div>
+<label id="pLabel">Photographs · click to enlarge</label><div id="photos"></div><p id="layerNote"></p>
+<details><summary>Evidence &amp; further reading</summary><div id="refs"></div></details>
+<details><summary>About the models</summary>Archaeological studies. Plans, surfaces, sculpture, finishes, relative levels and lost buildings are interpreted. The modern views isolate historic fabric and omit most surrounding development. The photographs are references, not textures or survey measurements. The camera stays in place when you change periods.<p id="more"></p>Photographs retain their individual rights. Commons references are resized for display. <a href="LICENSE.txt">Viewer license</a> Research links include papers located through Consensus.</details></aside></section>
+<dialog><div id="frame"><img id="large" alt=""></div><button id="close">Close ×</button><div id="credit"></div></dialog>
+<script src="data.js"></script><script src="viewer.js"></script></html>

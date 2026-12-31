@@ -363,6 +363,32 @@ for (const [name, content] of Object.entries({
   names.push(name);
 }
 await buildSiteGuides();
+const studies: Record<string, string[][]> = {
+  index: [["lowry1170","All 23 interactive field studies"]],
+  lowry: [["lowry1170","Lowry Pueblo"]],
+  aztec: [["mexica","Tenochtitlan"]],
+  "maya-centers": [["tikal820","Tikal"]],
+  "maya-culture": [["tikal820","Tikal"]],
+  "world-pyramids-memphis-thebes": [["gizaold","Giza and the Great Pyramid"]],
+  "budj-bim": [["aquaculture","Budj Bim"]],
+  gunditjmara: [["aquaculture","Budj Bim"]],
+  "world-gobekli-catalhoyuk-anatolia": [["kingdom","Hattusa"],["empire","Lion Gate"],["shrine","Yazılıkaya"],["monastery","Cappadocia"]],
+  "world-roman-cities": [["hadrian","Pantheon"],["salvi","Trevi Fountain"]],
+  "world-knossos-mycenae-athens": [["imperial","Ancient Athens"],["atlas14","Acropolis"]],
+  hovenweep: [["atlas0","Cajon Mesa"],["atlas2","Square Tower"],["atlas4","Castle scan"]],
+  "hovenweep-castle": [["atlas4","Castle scan"]],
+  "mesa-verde": [["atlas6","Chapin Mesa"],["atlas7","Cliff Palace"],["atlas8","Balcony House"]],
+  tulum: [["atlas10","Tulum"],["atlas11","Precinct scan"]],
+  "world-angkor-wat": [["atlas12","Angkor Wat"]],
+  "machu-picchu": [["atlas13","Machu Picchu"]],
+};
+for (const [slug, entries] of Object.entries(studies)) {
+  const page = `sites/${slug}.html`;
+  const html = (await readFile(page, "utf8")).replace(/<p class="field-studies">.*?<\/p>/g, "");
+  const links = entries.map(([key,title]) => `<a href="field-studies/index.html#${key}">${title} ↗</a>`).join(" · ");
+  if (!html.includes("</h1>")) throw Error(page);
+  await writeFile(page, html.replace("</h1>", `</h1><p class="field-studies"><strong>Explore in 3D</strong> · ${links}</p>`));
+}
 await includeDirectory("sites");
 
 // Generate robots.txt, sitemap.xml, and llms.txt for both americaspeoples.11mosswood.us

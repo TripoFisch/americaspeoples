@@ -396,15 +396,15 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "licenseEvidence": "The individual Commons file page explicitly licenses this photograph under CC BY 2.0 and identifies Mike Vondran derivative work: MrPanyGoff as its creator. The image-specific license and attribution were checked on 2026-11-17.",
       "checkedAt": "2026-11-17",
-      "changes": "Wikimedia-generated preview of the existing derivative credited to MrPanyGoff after Mike Vondran; no additional local edits.",
+      "changes": "Wikimedia-generated preview of the existing derivative credited to MrPanyGoff after Mike Vondran; no additional local edits. Faces blurred for privacy.",
       "guideIds": [
         "maya-centers",
         "maya-culture"
       ],
       "width": 960,
       "height": 798,
-      "bytes": 256044,
-      "sha256": "e947d9fdfd2eaa9d87520a34f5e0aa8ac12e2ac1630a3e86873354ffd03c0fab",
+      "bytes": 349660,
+      "sha256": "2a49c834a54ffe32a33b2f9ecbef2b432f64d71fdb0d4e917a85e7eea171a2ab",
       "projectLicenseApplies": false,
       "alt": "A broad stone stair climbs the stepped pyramid to the roofed summit sanctuary of Tikal Temple II.",
       "caption": "Temple II beside Tikal’s Great Plaza. The surviving monument combines a stepped pyramid, central stair and elevated sanctuary."
@@ -447,14 +447,14 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "licenseEvidence": "The individual Commons file page explicitly licenses this photograph under CC BY 4.0 and identifies Blervis as its creator. The image-specific license and attribution were checked on 2026-11-17.",
       "checkedAt": "2026-11-17",
-      "changes": "Wikimedia-generated preview; no local cropping, retouching or recompression.",
+      "changes": "Wikimedia-generated preview; no local cropping, retouching or recompression. Faces blurred for privacy.",
       "guideIds": [
         "hopewell"
       ],
       "width": 960,
       "height": 720,
-      "bytes": 242485,
-      "sha256": "58ba11a81dfb563f8b66a3961d74a3b13f07a54cfb3597d0bdef400256f3f158",
+      "bytes": 338304,
+      "sha256": "5f73da087a40d6a14d9a716bd68eb6a2e9d1e00ef9a86799ef1c66f9ab5124ea",
       "projectLicenseApplies": false,
       "alt": "A visitor stands on a low grassy mound within the broad enclosure at Newark’s Great Circle.",
       "caption": "The central mound within the Great Circle at Newark Earthworks, photographed in May 2024. A standing visitor provides a scale for the surviving earthwork."
@@ -724,15 +724,15 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "licenseEvidence": "The individual Commons file page explicitly licenses this photograph under CC BY 2.0 and identifies Wisconsin Denizen as its creator. The image-specific license and attribution were checked on 2026-11-17.",
       "checkedAt": "2026-11-17",
-      "changes": "Wikimedia-generated preview; no local cropping, retouching or recompression.",
+      "changes": "Wikimedia-generated preview; no local cropping, retouching or recompression. Faces blurred for privacy.",
       "guideIds": [
         "cahokia",
         "mississippian-cultures"
       ],
       "width": 960,
       "height": 1280,
-      "bytes": 381226,
-      "sha256": "69e863a71053d2cf37afc5920ad8f68b807729294c7a15b65b7750dfa4be6b66",
+      "bytes": 530916,
+      "sha256": "b23fc3b042e84c9cb869ebaee7bb729770043435210766780482495decf790be",
       "projectLicenseApplies": false,
       "alt": "A long modern stair ascends the steep grassy face of a large earthen mound.",
       "caption": "The grass-covered face of a large Cahokia mound, with modern access stairs. The surviving earthwork records construction in soil on a monumental scale."
@@ -775,15 +775,15 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "licenseEvidence": "The individual Commons file page explicitly licenses this photograph under CC BY 2.0 and identifies Dylan Kereluk as its creator. The image-specific license and attribution were checked on 2026-11-17.",
       "checkedAt": "2026-11-17",
-      "changes": "Wikimedia-generated preview of the existing crop of Dylan Kereluk’s photograph; no additional local edits.",
+      "changes": "Wikimedia-generated preview of the existing crop of Dylan Kereluk’s photograph; no additional local edits. Faces blurred for privacy.",
       "guideIds": [
         "canada",
         "canada-atlantic"
       ],
       "width": 960,
       "height": 419,
-      "bytes": 147614,
-      "sha256": "573178dd5f489e6b19f18493f90b033cff48e431725feee75873c978190af56a",
+      "bytes": 203690,
+      "sha256": "a45259bebed4cb0956673ab226c680027066a33445b302d1fda665da26ce9f44",
       "projectLicenseApplies": false,
       "alt": "Low turf-roofed buildings stand behind a wooden fence near a coastal inlet.",
       "caption": "Modern reconstructions of Norse buildings at L’Anse aux Meadows, Newfoundland. These interpret the archaeological settlement; the turf roofs shown here are modern."
@@ -1022,7 +1022,7 @@
       "licenseUrl": "https://www.loc.gov/resource/gdc.08035750v1/?st=gallery",
       "licenseEvidence": "Public domain in the United States (published 1908). Princeton identifies the photograph as a plate in Amundsen’s 1908 North West Passage. The Library of Congress catalog independently dates that edition to 1908 and reports no known copyright restrictions for its World Digital Library copy. The historical image is public domain in the United States; no modern exhibition prose is copied.",
       "checkedAt": "2026-11-18",
-      "changes": "Converted to WebP at the native 393 × 265 pixels. No enlargement, crop or retouching.",
+      "changes": "Converted to WebP at the native 393 × 265 pixels. No enlargement, crop or retouching. Faces blurred for privacy.",
       "guideIds": [
         "northwest-passage"
       ],
@@ -1030,8 +1030,8 @@
       "caption": "Nattilik hunters with equipment for seal hunting, reproduced in Amundsen’s 1908 account. The original plate uses an outdated name for Inuit. The image documents skilled people and material knowledge; the reproduced caption does not securely identify every individual.",
       "width": 393,
       "height": 265,
-      "bytes": 42640,
-      "sha256": "765588cf6efd785c073b7fafc8e66d065a7360f527c64bcc7302cb57f3d0c1f6",
+      "bytes": 42006,
+      "sha256": "4fa817dbc2bd282be595d29de860c97e3e520e33061e8ca95995a5c0b008ea37",
       "projectLicenseApplies": false
     },
     {
@@ -1045,7 +1045,7 @@
       "licenseUrl": "https://www.loc.gov/resource/gdc.08035750v1/?st=gallery",
       "licenseEvidence": "Public domain in the United States (published 1908). Princeton identifies the photograph as a plate in Amundsen’s 1908 North West Passage. The Library of Congress catalog independently dates that edition to 1908 and reports no known copyright restrictions for its World Digital Library copy. The historical image is public domain in the United States; no modern exhibition prose is copied.",
       "checkedAt": "2026-11-18",
-      "changes": "Converted to WebP at the native 659 × 363 pixels. No enlargement, crop or retouching.",
+      "changes": "Converted to WebP at the native 659 × 363 pixels. No enlargement, crop or retouching. Faces blurred for privacy.",
       "guideIds": [
         "northwest-passage"
       ],
@@ -1053,8 +1053,8 @@
       "caption": "The first sledge expedition in Amundsen’s account. The accompanying discussion emphasizes the advantages of Inuit winter clothing. Sledge activity away from the winter harbor must be distinguished from movement of Gjøa itself.",
       "width": 659,
       "height": 363,
-      "bytes": 72880,
-      "sha256": "0bd08c7025e20d159ad2b5837d0bbd63258010fe6c7116b36ca2fec0f5b23e14",
+      "bytes": 73148,
+      "sha256": "f8ec2e90c52df983897dc4b2db7f3542fe52bcafe888981ef4d7307beb56c1d8",
       "projectLicenseApplies": false
     },
     {
@@ -1346,10 +1346,10 @@
       "alt": "People gathered on the Rabaul waterfront beside a ship, wooden buildings and a pier, with mountains across the harbour.",
       "caption": "Rabaul in 1910, shortly after the wharf was built. Australian War Memorial, H11521.",
       "checkedAt": "2026-12-08",
-      "changes": "Museum image reproduced as supplied.",
+      "changes": "Museum image reproduced as supplied. Faces blurred for privacy.",
       "projectLicenseApplies": false,
-      "bytes": 115303,
-      "sha256": "44821a29608179065262a37ed499dc8fcb5bda18e899f09bb30da3dd7d85cfdf"
+      "bytes": 60122,
+      "sha256": "6f19fb22299bfcc697139e47ae75a14bfed939990860e1301258bc6c43dd7a32"
     },
     {
       "id": "pacific-hawaii-puukohola-heiau",
@@ -1922,15 +1922,15 @@
       "license": "Used with permission",
       "licenseUrl": "https://github.com/TripoFisch/americaspeoples/blob/main/docs/acropolis-model.md#photographs",
       "licenseEvidence": "Photographer authorized atlas publication. Copyright retained. Further use requires permission.",
-      "changes": "Original Athens photograph, January 2017 album. Private metadata removed without re-encoding the image.",
+      "changes": "Original Athens photograph, January 2017 album. Private metadata removed. Faces blurred for privacy.",
       "checkedAt": "2026-12-30",
       "guideIds": [
         "world-knossos-mycenae-athens"
       ],
       "width": 3264,
       "height": 2448,
-      "bytes": 2203037,
-      "sha256": "9cd71e9cd3f520b8675e2d64658b7c764984ed850c3bb8257480f53d83ec6813",
+      "bytes": 2083688,
+      "sha256": "cc3180c3fac0b830e3616c770cecc44def2a51b01f35d480553cdc6a27dc8721",
       "projectLicenseApplies": false,
       "title": "The Parthenon at ground level",
       "alt": "Eight columns support the remains of the pediment above a visitor.",
@@ -1946,15 +1946,15 @@
       "license": "Used with permission",
       "licenseUrl": "https://github.com/TripoFisch/americaspeoples/blob/main/docs/acropolis-model.md#photographs",
       "licenseEvidence": "Photographer authorized atlas publication. Copyright retained. Further use requires permission.",
-      "changes": "Original Athens photograph, January 2017 album. Private metadata removed without re-encoding the image.",
+      "changes": "Original Athens photograph, January 2017 album. Private metadata removed. Faces blurred for privacy.",
       "checkedAt": "2026-12-30",
       "guideIds": [
         "world-knossos-mycenae-athens"
       ],
       "width": 3264,
       "height": 2448,
-      "bytes": 1623575,
-      "sha256": "d17b0ef8f4a76be868e6eb0d23a783dc03713f714e26d010a48d4cd1ea07c3bc",
+      "bytes": 1900912,
+      "sha256": "4971e7c9df69295f375e2ab9e878cfa2b6ab768f90c3c68ef8f2ae49732bf701",
       "projectLicenseApplies": false,
       "title": "The Acropolis at dusk",
       "alt": "The illuminated Parthenon and western entrance above the dark slope of the Acropolis.",
