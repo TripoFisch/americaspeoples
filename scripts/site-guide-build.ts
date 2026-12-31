@@ -294,6 +294,9 @@ export async function buildSiteGuides():Promise<void> {
     const roadSections=content.roadNetwork
       ? chacoRoads
         ? `<section id="roads" aria-labelledby="chaco-roads-heading"><h2 id="chaco-roads-heading">Chacoan roads</h2>
+          <p><a href="chaco-3d/index.html#roads">Explore the roads in 3D ↗</a> · <a href="chaco-3d/index.html">Start at Pueblo Bonito ↗</a></p>
+          <div id="chaco-explorer" tabindex="-1"><button type="button" style="background:#214847;color:white;padding:14px 22px;border-radius:6px;cursor:pointer">Explore in 3D · Canyon and roads</button></div>
+          <script defer src="chaco-3d/open.js"></script>
           <p>These Bureau of Land Management surveys record individual road traces. Their continuity and use are still debated.</p>
           ${surveys}<details class="road-schematic"><summary>Great North Road schematic and source notes</summary>${roadMapHTML(content.roadNetwork,{corridor:true})}</details></section>`
         : incaRoads?incaRoadOpening(content.roadNetwork):`<div id="roads">${roadMapHTML(content.roadNetwork)}</div>`

@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chaco Canyon · Great houses and roads</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#162f30;color:#223738;font:15px/1.5 system-ui}
+header,nav,.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{height:64px;padding:0 24px;color:#fff;justify-content:space-between}
+header b{font:23px Georgia}header span{color:#efd7ac;font-size:14px}
+section{display:grid;grid-template-columns:minmax(0,1fr) 347px;height:calc(100dvh - 64px)}
+main{position:relative;min-width:0;overflow:hidden;background:linear-gradient(#91b1c3,#e9e9dc 60%,#d6c5a9)}
+canvas{height:100%;width:100%;display:block;touch-action:none}
+aside{background:#fcf8ed;padding:22px;overflow:auto}
+h1{font:32px/1.08 Georgia;margin:7px 0 13px}p{margin:10px 0 16px}
+label,small,summary{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}
+button,select{font:600 13px system-ui;color:#183536;background:#fffdf6;border:1px solid #d4cdbd;border-radius:6px;cursor:pointer;padding:9px 12px}
+select{font-size:15px;width:100%;margin:6px 0 12px}
+button:hover,button.on{background:#17534b;color:white}
+nav{position:absolute;top:16px;left:17px;right:17px;pointer-events:none}
+nav button,#pins button{box-shadow:0 3px 10px #20180524;pointer-events:auto}
+#pins button{position:absolute;transform:translate(-50%,-50%);background:#152e30e8;color:white;border:1px solid #e8d7ae;padding:5px 9px;font-size:12px;white-space:nowrap}
+#pins button:hover{background:#93431f}
+#info,#scale{position:absolute;bottom:15px;color:#fff;background:#142b2bdb;border-radius:5px;padding:7px 10px;font-size:12px;pointer-events:none}
+#info{left:14px}#scale{right:14px}
+#source{font-size:13px;border-left:3px solid #b96732;background:#efe8d9;padding:12px 14px;margin:13px 0}
+#photos{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0 18px}
+#photos button{padding:0;overflow:hidden;text-align:left;font-size:12px;font-weight:500}
+#photos img{width:100%;height:94px;object-fit:cover;display:block}
+#photos span{display:block;padding:6px}
+a{color:#215d60}summary{cursor:pointer}details{border-top:1px solid #c4c1b1;padding:11px 0;font-size:13px}
+details a{display:block;margin-top:10px}
+dialog{border:0;background:#11292b;color:white;width:96vw;height:93vh;border-radius:10px;padding:13px}
+dialog::backdrop{background:#091712cc}dialog a{color:#f6d9a7}
+#crop{overflow:auto;height:calc(100% - 84px)}#crop img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+#crop img.big{width:175%;height:auto;cursor:zoom-out}dialog button{float:right}
+#wait{position:absolute;inset:45% 0 auto;text-align:center;background:#fffb;font:21px Georgia;padding:18px}
+@media(max-width:850px){section{display:block;height:auto}header{height:auto;padding:12px}main{height:66dvh}aside{overflow:visible}#info{display:none}nav{gap:4px;top:7px;left:7px}button{padding:8px}#photos{grid-template-columns:repeat(3,1fr)}}
+</style>
+<header><b>Chaco Canyon</b><span>Great houses &nbsp; / &nbsp; Great North Road</span><div class="row"><button id="now">Surviving walls</button><button id="then">Reconstruction</button></div></header>
+<section><main>
+<canvas></canvas><div id="pins"></div>
+<nav><button id="basin">Regional roads</button><button id="canyon">Canyon</button><button id="reset">Recenter</button><button id="labels">Labels</button><button id="full">Full screen</button></nav>
+<div id="info">Drag to orbit · Wheel to zoom · Right-drag to pan · WASD to travel</div><div id="scale"></div><div id="wait">Reading the elevation survey…</div></main>
+<aside><small>San Juan Basin · New Mexico</small><h1></h1>
+<label for="view">Visit a place</label><select id="view"></select>
+<div class="row"><button id="prev">←</button><button id="next">Next →</button><button id="roads">Roads</button><button id="roof">Roofs</button></div>
+<div id="profile" hidden style="margin-top:15px"><label for="km">Follow the Great North Road</label><svg id="cross" viewBox="0 0 300 84" style="width:100%;display:block"></svg><input style="width:100%;accent-color:#985e1d" id="km" type="range" min="0" max="1000" value="0"><output id="height" style="font-size:13px;display:block"></output><p style="font-size:12px">Approximate distance along the corridor. The graph exaggerates relief. The 3D view keeps true height.</p></div><p id="intro"></p><div id="source"></div><div id="photos"></div>
+<details open><summary>Reading the landscape</summary><p>Solid gold marks documented connections along the Great North Road. Broken pale lines link northern centers for comparison. Their routes are schematic. The line follows ground elevation between anchors.</p>
+<p>Terrain is shown at true vertical scale. A 2016 airborne laser survey supplies the canyon floor and cliffs. The present-day view uses USDA NAIP aerial imagery from 2022. Regional relief and gaps use coarser elevation tiles. The modern land surface underlies both periods.</p></details>
+<details><summary>Architecture and uncertainty</summary><p>The reconstruction explores the late 1000s and 1100s. It combines buildings from different phases. Mapped outlines, excavated plans and measured elevations guide the model. Room divisions, openings, upper floors, roofs and surviving wall heights include estimates. Some minor buildings have only an outline or a location.</p><p>Stone surfaces use sample areas from credited photographs, repeated on the corresponding building. They illustrate materials. They do not record individual stones. The Una Vida photographs show public trail imagery, with no precise coordinates.</p></details>
+<details id="refs"><summary>Survey, plans and research</summary><a target="_blank" rel="noopener" href="https://www.nps.gov/chcu/planyourvisit/upload/KIN-KLIZHIN-2005.pdf">NPS · Kin Klizhin</a><a target="_blank" rel="noopener" href="https://www.chacoarchive.org/cra/chaco-sites/kin-bineola/">Chaco Research Archive · Kin Bineola</a><a target="_blank" rel="noopener" href="https://www.chacoarchive.org/cra/chaco-sites/tsin-kletsin/">Chaco Research Archive · Tsin Kletsin</a><a href="https://imagery.geoplatform.gov/iipp/rest/services/NAIP/NAIP2022_CONUS/ImageServer" target="_blank" rel="noopener">USDA FPAC · NAIP 2022 imagery, USFS GTAC and DOI GeoPlatform</a></details>
+</aside></section>
+<dialog><div id="crop"><img alt=""></div><button id="close">Close ×</button><div id="credit"></div></dialog>
+<script src="land.js"></script><script src="chaco-data.js"></script><script src="chaco-app.js"></script></html>
