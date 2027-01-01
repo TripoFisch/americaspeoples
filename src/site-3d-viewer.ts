@@ -1018,7 +1018,38 @@ function mount3DViewer(root: HTMLElement): void {
   caption.className='site-view-caption';
   caption.hidden=true;
   stageEl.after(caption);
+  const spinButton = document.createElement('button');
+  spinButton.type = 'button';
+  spinButton.setAttribute('data-3d-action', 'spin');
+  spinButton.setAttribute('aria-pressed', 'false');
+  spinButton.textContent = 'Spin';
+  toolbarEl.insertBefore(spinButton, toolbarEl.querySelector('[data-3d-action="reset"]'));
+  let spinFrame = 0;
+  let lastSpin = 0;
+  function stopSpin() {
+    cancelAnimationFrame(spinFrame);
+    spinFrame = 0;
+    spinButton.setAttribute('aria-pressed', 'false');
+    spinButton.textContent = 'Spin';
+  }
+  function spinStep(now: number) {
+    if (!renderer || !root.isConnected || document.hidden) { stopSpin(); return; }
+    if (now - lastSpin >= 33) {
+      yaw += Math.min(now-lastSpin, 64) * .00022;
+      lastSpin = now;
+      scheduleDraw();
+    }
+    spinFrame = requestAnimationFrame(spinStep);
+  }
+  root.addEventListener('pointerdown', (event) => {
+    if (event.target !== spinButton) stopSpin();
+  });
+  stageEl.addEventListener('keydown', stopSpin);
+  root.addEventListener('focusout', event => {
+    if (!root.contains(event.relatedTarget as Node | null)) stopSpin();
+  });
   const resetCamera = () => {
+    stopSpin();
     caption.hidden=true;
     yaw = initialYaw;
     pitch = initialPitch;
@@ -1029,6 +1060,7 @@ function mount3DViewer(root: HTMLElement): void {
   };
 
   const unloadModel = (message?: string) => {
+    stopSpin();
     caption.hidden=true;
     controller?.abort();
     controller = null;
@@ -1149,6 +1181,7 @@ function mount3DViewer(root: HTMLElement): void {
   }
 
   function focusOn(val: string) {
+    stopSpin();
     if (focusSelect) focusSelect.value = val;
     if (val === '__overview__') {
       resetCamera();
@@ -1202,6 +1235,17 @@ function mount3DViewer(root: HTMLElement): void {
     const btn = (event.target as Element).closest<HTMLButtonElement>('[data-3d-action]');
     if (!btn) return;
     const action = btn.dataset['3dAction'];
+    if (action === 'spin') {
+      if (spinFrame) stopSpin();
+      else {
+        spinButton.setAttribute('aria-pressed', 'true');
+        spinButton.textContent = 'Stop';
+        lastSpin = performance.now();
+        spinFrame = requestAnimationFrame(spinStep);
+      }
+      return;
+    }
+    stopSpin();
     if (action === 'left') { yaw -= 0.25; scheduleDraw(); }
     if (action === 'right') { yaw += 0.25; scheduleDraw(); }
     if (action === 'up') { pitch = Math.min(1.48, pitch + 0.16); scheduleDraw(); }
@@ -1265,18 +1309,21 @@ function mount3DViewer(root: HTMLElement): void {
       target[0] -= (dxPx * rightX - dyPx * fwdX) * scale;
       target[2] -= (dxPx * rightZ - dyPx * fwdZ) * scale;
     } else {
-      yaw -= dxPx * 0.007;
-      pitch = Math.max(0.1, Math.min(1.48, pitch + dyPx * 0.007));
+      yaw -= dxPx * 0.0048;
+      pitch = Math.max(0.1, Math.min(1.48, pitch + dyPx * 0.0048));
     }
     scheduleDraw();
   });
   const endDrag = () => { dragging = false; panning = false; };
   stageEl.addEventListener('pointerup', endDrag);
   stageEl.addEventListener('pointercancel', endDrag);
+  stageEl.addEventListener('lostpointercapture', endDrag);
   stageEl.addEventListener('contextmenu', (event) => event.preventDefault());
   stageEl.addEventListener('wheel', (event) => {
     event.preventDefault();
-    const factor = event.deltaY > 0 ? 1.12 : 0.89;
+    stopSpin();
+    const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? 400 : 1;
+    const factor = Math.exp(Math.max(-.25, Math.min(.25, event.deltaY*unit*.0013)));
     radius = Math.max(minRadius, Math.min(maxRadius, radius * factor));
     scheduleDraw();
   }, { passive: false });

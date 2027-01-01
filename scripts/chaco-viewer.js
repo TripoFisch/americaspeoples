@@ -1,3 +1,4 @@
+import {viewTools} from './scene-controls.js'
 import * as T from 'three'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
 const host=document.getElementById('chaco-explorer')
@@ -37,7 +38,7 @@ function surface(x,z){
  }
  return 0
 }
-const landMat=new T.MeshStandardMaterial({vertexColors:true,roughness:1,flatShading:true,side:T.DoubleSide})
+const landMat=new T.MeshStandardMaterial({vertexColors:true,roughness:1,flatShading:false,side:T.DoubleSide})
 landMat.onBeforeCompile=s=>{
  s.vertexShader='varying vec3 terrain;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nterrain=position;')
  s.fragmentShader='varying vec3 terrain;\n'+s.fragmentShader.replace('#include <color_fragment>',`
@@ -585,6 +586,7 @@ function render(){
 function refresh(){
  $('#now').classList.toggle('on',!past);$('#then').classList.toggle('on',past)
  $('#roof').hidden=!past
+ $('#roof').textContent=roof?'Remove roofs':'Show roofs'
  $('#roof').classList.toggle('on',roof);$('#labels').classList.toggle('on',labels);$('#roads').classList.toggle('on',roadOn)
  $('#source').textContent=(past?'Interpretive reconstruction · late 11th–12th centuries. ':'Surviving walls · estimated profiles on modern terrain. ')+(current>=28?'Western outlier · 2 m terrain sampled from the 2016 half-meter LiDAR survey.':current===0||current>=22?'Regional elevation grid, about 80 m spacing.':'2016 NCALM LiDAR · half-meter source sampled at 1 m near buildings, 8 m across the canyon. Local grading at kivas.')
  shade();render()
@@ -631,7 +633,7 @@ async function main(){
  $('#close').onclick=()=>$('dialog').close()
  $('#crop img').onclick=e=>e.target.classList.toggle('big')
  const onkey=e=>{
- if($('dialog').open||e.target.matches('select')||e.ctrlKey||e.altKey)return
+ if($('dialog').open||e.target.matches('select,input')||e.ctrlKey||e.altKey)return
  let key=e.key.toLowerCase()
  if(!['w','a','s','d'].includes(key))return
  const v=cam.getWorldDirection(V());v.y=0;v.normalize()
@@ -648,3 +650,4 @@ async function main(){
  visit(host||location.hash==='#roads'?0:2);(host||document.body).dataset.ready='yes'
 }
 main().catch(e=>{$('#wait').textContent=e.message;console.error(e)})
+viewTools({canvas,cam,orbit,home:()=>{if(!busy)visit(current===0?0:1)},redraw:()=>{if(!busy){shade();render()}},labels:()=>$('#labels').click()})

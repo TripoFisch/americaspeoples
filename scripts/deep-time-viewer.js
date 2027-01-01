@@ -1,3 +1,5 @@
+import {viewTools} from './scene-controls.js'
+import {ConvexGeometry} from 'three/addons/geometries/ConvexGeometry.js'
 import * as T from 'three'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
 const $=s=>document.querySelector(s),V=(...p)=>new T.Vector3(...p),{sin,cos,PI,hypot,sqrt,abs,min,max,floor,exp,pow}=Math, tau=2*PI, clamp=(a,b=0,c=1)=>max(b,min(c,a)),mix=(a,b,t)=>a+(b-a)*t
@@ -12,7 +14,7 @@ const stone=(x,z)=>noise(x,z)+.42*noise(x*3,z*3)+.19*noise(x*8,z*8)+.09*noise(x*
 const canvas=$('canvas'),gl=new T.WebGLRenderer({canvas,alpha:true,antialias:true,preserveDrawingBuffer:true})
 gl.setPixelRatio(min(1.65,devicePixelRatio));gl.shadowMap.enabled=true;gl.shadowMap.type=T.PCFSoftShadowMap
 const scene=new T.Scene(),cam=new T.PerspectiveCamera(42,1,.01,1e4),orbit=new OrbitControls(cam,canvas)
-orbit.maxPolarAngle=PI*.517;orbit.minDistance=.16;orbit.maxDistance=22000
+orbit.maxPolarAngle=PI*.493;orbit.minDistance=.16;orbit.maxDistance=22000
 const sun=new T.DirectionalLight(0xffefd4,2.7),sky=new T.HemisphereLight(0xebf4ff,0xc19069,1.7)
 sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.00018
 scene.add(sun,sun.target,sky)
@@ -23,7 +25,7 @@ function rockTexture(col,layer=false){
  const ctx=c.getContext('2d'),im=ctx.createImageData(512,512),tint=new T.Color(col).convertLinearToSRGB()
  for(let j=0;j<512;j++)for(let i=0;i<512;i++){
   const x=i/49,y=j/49,h=stone(x,y),b=layer?sin(y*12+2*noise(x*.4,y)+.5*sin(x)):0
-  const v=.98+.4*h+.105*b+.18*noise(x*20,y*20)+.17*(hash(i,j)-.5)-.17*(b<-.94),p=(512*j+i)*4
+  const v=.985+.215*h+.081*b+.09*noise(x*20,y*20)+.11*(hash(i,j)-.5)-.08*(b<-.94),p=(512*j+i)*4
   im.data[p]=255*tint.r*v;im.data[p+1]=255*tint.g*v;im.data[p+2]=255*tint.b*v;im.data[p+3]=255
  }
  ctx.putImageData(im,0,0);return new T.CanvasTexture(c)
@@ -98,14 +100,26 @@ function mark(t,p,i){marks.push([t,p,i])}
 function ground(w,d,height,k='sand',u=140,v=140,tx=4,c=0xffffff){
  return grid(u,v,(a,b)=>{let x=(a-.5)*w,z=(b-.5)*d;return [x,height(x,z),z,x/tx,z/tx]},material(c,k))
 }
-function valley(){
- const a=window.relief[site],lo=Math.min(...a),hi=Math.max(...a),base=a[128*257+128]
+const surfaces=new Map()
+ function softRelief(id){
+ if(!surfaces.has(id)){
+ const src=window.relief[id]
+ const arr=src.map((n,k)=>{
+ if(k<257||k>=src.length-257||k%257===0||k%257===256)return n
+ return n*.76+.06*(src[k-1]+src[k+1]+src[k-257]+src[k+257])
+ })
+ surfaces.set(id,arr)
+ }
+ return surfaces.get(id)
+ }
+ function valley(){
+ const a=softRelief(site),lo=Math.min(...a),hi=Math.max(...a),base=a[128*257+128]
  const m=new T.MeshStandardMaterial({vertexColors:true,roughness:1,side:T.DoubleSide})
  let cs=[]
  const colors=[[0x59694b,0x796e53,0xc1b39c],[0x87714b,0xa6965c,0x7a864a],[0x9b794b,0xbd8554,0xe9c491],[0x82704a,0xaa7954,0xcfb790],[0x687651,0x9c975f,0xc1ae7f]][site].map(c=>new T.Color(c))
  let o=grid(256,256,(x,z,i,j)=>{
  const y=a[j*257+i],f=clamp((y-lo)/(hi-lo))*2
- cs.push(...colors[min(1,floor(f))].clone().lerp(colors[f<1?1:2],clamp(f-floor(f))).multiplyScalar(.96+noise(i/5,j/5)*.35).toArray())
+ cs.push(...colors[min(1,floor(f))].clone().lerp(colors[f<1?1:2],clamp(f-floor(f))).multiplyScalar(.975+noise(i/5,j/5)*.06).toArray())
  return [(i-128)*40,(y-base)*dial,(j-128)*40]
  },m)
  o.geometry.setAttribute('color',new T.Float32BufferAttribute(cs,3))
@@ -625,7 +639,7 @@ function dmanisiScene(){
  }
  for(let [x,z,r] of [[1,.66,.22],[1.36,.5,.13],[1.17,.31,.098],[1.27,.93,.082]]){
  const p=modelsByLayer[2]
- inst('rock',[x,height(x,z,2)+r*.4,z],[r,.56*r,.79*r],0x504e45,[.2,.2,.3],p)
+ workedStone(x,height(x,z,2)+r*(r>.2?.31:.08),z,r,r>.2,p)
  }
  adjust=()=>{
  modelsByLayer.forEach((g,i)=>g.visible=dial===0?i===3||i===0:i<=3-dial)
@@ -813,3 +827,29 @@ document.onkeydown=e=>{
 orbit.addEventListener('change',render);new ResizeObserver(size).observe(canvas);size()
 window.addEventListener('hashchange',start)
 start()
+
+// A diagram of conchoidal flaking, with a striking platform and distinct dorsal ridges.
+// Shapes are deliberately illustrative and do not reproduce a catalogued find.
+function workedStone(x,y,z,r,core,parent){
+ const points=[],n=core?11:8
+ for(let i=0;i<n;i++){
+ const a=i*tau/n,q=.75+.25*hash(i,Math.floor(r*1000))
+ points.push(V(r*q*cos(a),r*(.09*hash(i,9)-.09),r*q*.77*sin(a)))
+ points.push(V(r*q*.74*cos(a),-r*(core?.36:.08),r*q*.61*sin(a)))
+ }
+ if(core){
+ for(let i=0;i<6;i++)points.push(V(r*(.42*cos(i*tau/6)-.16),r*(.46+.15*hash(i,32)),r*.39*sin(i*tau/6)))
+ }else{
+ points.push(V(-r*.62,r*.28,0),V(r*.43,r*.12,r*.065),V(-r*.53,r*.21,r*.34))
+ }
+ const shape=new ConvexGeometry(points),attr=shape.getAttribute('position')
+ const cols=[]
+ for(let j=0;j<attr.count;j++){
+ const val=.69+hash(Math.floor(j/3),18)*.31
+ cols.push(val,val*.95,val*.84)
+ }
+ shape.setAttribute('color',new T.Float32BufferAttribute(cols,3))
+ const m=new T.MeshStandardMaterial({roughness:.66,color:core?0x756758:0x978368,flatShading:true,vertexColors:true})
+ const piece=mesh(shape,m,parent);piece.position.set(x,y,z);piece.rotation.y=hash(75,Math.floor(r*1000))*3
+}
+viewTools({canvas,cam,orbit,home:()=>{if(ready)go(0)},redraw:render,labels:()=>$('#labels').click()})

@@ -1,3 +1,4 @@
+import {viewTools} from './scene-controls.js'
 import * as T from 'three'
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
 const $=s=>document.querySelector(s),V=(...p)=>new T.Vector3(...p),{sin,cos,PI,hypot,sqrt,abs,min,max,floor,exp,pow}=Math, tau=2*PI, clamp=(a,b=0,c=1)=>max(b,min(c,a)),mix=(a,b,t)=>a+(b-a)*t
@@ -23,7 +24,7 @@ function rockTexture(col,layer=false){
  const ctx=c.getContext('2d'),im=ctx.createImageData(512,512),tint=new T.Color(col).convertLinearToSRGB()
  for(let j=0;j<512;j++)for(let i=0;i<512;i++){
   const x=i/49,y=j/49,h=stone(x,y),b=layer?sin(y*12+2*noise(x*.4,y)+.5*sin(x)):0
-  const v=.98+.4*h+.105*b+.18*noise(x*20,y*20)+.17*(hash(i,j)-.5)-.17*(b<-.94),p=(512*j+i)*4
+  const v=.985+.215*h+.081*b+.09*noise(x*20,y*20)+.11*(hash(i,j)-.5)-.08*(b<-.94),p=(512*j+i)*4
   im.data[p]=255*tint.r*v;im.data[p+1]=255*tint.g*v;im.data[p+2]=255*tint.b*v;im.data[p+3]=255
  }
  ctx.putImageData(im,0,0);return new T.CanvasTexture(c)
@@ -390,9 +391,18 @@ cliff('white-house','White House',5,1050,1300,'1200s','Look for a light plastere
 function dineland(){
  const h=(x,z)=>-.42+39*clamp((abs(z+4*sin(x*.079))-24)/6)+stone(x/19,z/7)*clamp((abs(z)-18)/5)*5
  terrain(223,170,h)
- for(let t of [-1,1])for(let j=0;j<8;j++)for(let k=-14;k<15;k++){
- let x=k*7.7
- inst('rock',[x,2.3+5*j,t*(29+j*.42)-4*sin(x*.079)],[7,4.37,4.5],new T.Color(0xbc6740).multiplyScalar(between(.75,1.14)),[.02,.12,.065])
+ for(const side of [-1,1]){
+ const cliff=grid(310,95,(u,v)=>{
+ const x=223*(u-.5),y=-.46+v*39.5
+ const z=side*(23.05+5.59*v+.43*stone(x/4,v*12)+.22*sin(v*65+sin(x/7)))-4*sin(x*.079)
+ return [x,y,z,x/10,y/5]
+ },material(0xdb9570,'sand'))
+ const shades=[]
+ for(let j=0;j<=95;j++)for(let i=0;i<=310;i++){
+ const v=j/95,phase=sin(33*v+.56*sin(i*.04))+.42*sin(133*v)
+ shades.push(1,.81+.11*phase,.72+.13*phase)
+ }
+ cliff.geometry.setAttribute('color',new T.Float32BufferAttribute(shades,3));cliff.material.vertexColors=true
  }
  grid(170,3,(u,v)=>[(u-.5)*220,-.26,7+sin(13*u)*5+v*4],0x647e74)
  for(let i=-12;i<=12;i++){
@@ -435,7 +445,7 @@ function draw(){
  Object.assign(sun.shadow.camera,{near:.01,far:r*7,left:-r,right:r,top:r,bottom:-r})
  sun.shadow.camera.updateProjectionMatrix()
  scene.fog=new T.FogExp2(0xd7cfc1,.16/max(d,8))
- if(row?.[0]==='dineland'&&!regional&&backdrop){backdrop.visible=true}
+
  if(backdrop){
  const diff=cam.position.clone().sub(orbit.target)
  backdrop.visible=diff.z>diff.length()*.49&&diff.y<diff.length()*.49
@@ -448,7 +458,7 @@ function draw(){
  if(!show)return
  const used=[]
  for(let [txt,p,i] of marks){
- const v=V(...p).project(cam),x=(1+v.x)*canvas.clientWidth/2,y=(1-v.y)*canvas.clientHeight/2
+ const v=V(...p).project(cam),x=(1+v.x)*canvas.clientWidth/2,y=(1-v.y)*canvas.clientHeight/2+(regional&&!area&&i===-3?43:0)
  if(i===view&&!regional||v.z<0||v.z>1||x<58||x>canvas.clientWidth-58||y<100||y>canvas.clientHeight-55||used.some(([a,b])=>abs(a-x)<135&&abs(b-y)<36))continue
  used.push([x,y])
  const el=button($('#pin'),txt,()=>regional?jump(i):go(i));el.style.left=x+'px';el.style.top=y+'px'
@@ -520,7 +530,7 @@ async function original(id,g){
  return {name:'AtlasEmbeddedImages'}
  }).parseAsync(data,'')).scene
  if(g!==generation)return
- models.add(obj);obj.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true;if(o.material.map)o.material.map.anisotropy=8}})
+ models.add(obj);obj.traverse(o=>{if(o.isMesh){if(id.startsWith('lowry'))soften(o.geometry);o.castShadow=o.receiveShadow=true;if(o.material.map)o.material.map.anisotropy=8}})
  let b=new T.Box3().setFromObject(obj),center=b.getCenter(V()),span=b.getSize(V()).length()
  orbit.maxDistance=span*5
  let p=m.camera?.target||center.toArray(),v=m.camera?V(...m.camera.position).sub(V(...p)).toArray():[span*.48,span*.65,span*.85]
@@ -595,7 +605,7 @@ async function start(keep=false){
  if(originalId){
  try{await original(originalId,g)}catch(err){if(g===generation){status.textContent='Could not open this model. Choose another place.';console.error(err)}return}
  if(g!==generation)return
- }else{row[10]();stops=[['Overview',row[11],row[12],then?'A possible earlier form. Hide the roofs to examine the arrangement.':'Today emphasizes surviving features in a simplified setting. Change periods to compare the same angle.'],...(row[13]||[])]}
+ }else{row[10]();stops=[['Overview',row[11],row[12],row[0]==='dineland'?'Follow the stream from above. The upper fields are shown schematically in both views.':then?'A possible earlier form. Hide the roofs to examine the arrangement.':'Today emphasizes surviving features in a simplified setting. Change periods to compare the same angle.'],...(row[13]||[])]}
  }
  $("#labels").hidden=!marks.length;finish();ready=true
  $('#view').replaceChildren(...stops.map(([s],i)=>new Option(s,i)))
@@ -609,7 +619,7 @@ async function start(keep=false){
 $('#view').onchange=e=>go(+e.target.value);$('#back').onclick=()=>go(view-1);$('#next').onclick=()=>go(view+1)
 $('#place').onchange=e=>{if(e.target.value!=='')jump(+e.target.value)}
 $('#home').onclick=()=>go(0)
-$('#all').onclick=()=>{area=0;regional=true;regionYear=0;dial=4;start()}
+$('#all').onclick=()=>{if(location.hash)location.hash='';else{area=0;regional=true;regionYear=0;dial=4;start()}}
 $('#region').onclick=()=>{regionYear=0;jump(-area)}
 $('#roof').onclick=()=>{roof.visible=roofOn=!roofOn;$('#roof').textContent=roofOn?'Remove roofs':'Show roofs';render()}
 $('#past').onclick=()=>{roofOn=then=true;start(true)}
@@ -634,3 +644,35 @@ orbit.addEventListener('change',render);new ResizeObserver(size).observe(canvas)
 window.addEventListener('hashchange',openSite)
 openSite()
 
+
+function soften(g){
+ const p=g.attributes.position,n=g.attributes.normal;if(!n||!p)return
+ const buckets=new Map()
+ for(let i=0;i<p.count;i++){
+ const y=n.getY(i)
+ if(Math.abs(y)<.66)continue
+ const k=[p.getX(i),p.getY(i),p.getZ(i)].map(x=>Math.round(x*500)).join('/')
+ const v=buckets.get(k)||[];v.push(i);buckets.set(k,v)
+ }
+ for(const list of buckets.values()){
+ if(list.length<2)continue
+ const normal=new T.Vector3(),colors=g.attributes.color,c=new T.Vector3()
+ for(const i of list){
+ normal.add(new T.Vector3().fromBufferAttribute(n,i).multiplyScalar(Math.sign(n.getY(i))))
+ if(colors)c.add(new T.Vector3().fromBufferAttribute(colors,i))
+ }
+ c.multiplyScalar(1/list.length);normal.normalize()
+ for(const i of list){
+ const s=Math.sign(n.getY(i)),a=new T.Vector3().fromBufferAttribute(n,i)
+ if(s*normal.dot(a)<.86)continue
+ n.setXYZ(i,s*normal.x,s*normal.y,s*normal.z)
+ if(colors&&Math.abs(a.y)>.82){
+ const v=new T.Vector3().fromBufferAttribute(colors,i)
+ if(v.distanceTo(c)<.19)colors.setXYZ(i,c.x,c.y,c.z)
+ }
+ }
+ if(colors)colors.needsUpdate=true
+ }
+ n.needsUpdate=true
+ }
+viewTools({canvas,cam,orbit,home:()=>{if(ready)go(0)},redraw:render,labels:()=>$('#labels').click(),limited:()=>!!extra&&extra.endsWith('photogrammetry')&&stops.length>0&&cam.position.clone().sub(orbit.target).dot(V(...stops[0][2]))<0})

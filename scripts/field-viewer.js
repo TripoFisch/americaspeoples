@@ -1,3 +1,4 @@
+import {viewTools} from './scene-controls.js'
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
 let water
 import * as T from 'three'
@@ -11,6 +12,8 @@ const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true})
 renderer.setPixelRatio(Math.min(devicePixelRatio,1.65))
 renderer.localClippingEnabled=true
 const orbit=new OrbitControls(cam,canvas)
+ let showMarkers=true
+ orbit.maxPolarAngle=Math.PI*.493
 const hemi=new T.HemisphereLight(0xfff7e6,0xffe3ce,1.83)
 const sun=new T.DirectionalLight(0xfff6ec,2.05)
 sun.position.set(-.61,1,.58)
@@ -26,7 +29,7 @@ function shade(){
  sun.position.set(-.61,1,.58).multiplyScalar(r*2.3).add(orbit.target)
  Object.assign(sun.shadow.camera,{left:-r,right:r,top:r,bottom:-r,near:.1,far:r*6})
  sun.shadow.camera.updateProjectionMatrix()
- sun.shadow.normalBias=0
+ sun.shadow.normalBias=Math.min(.04,r*.00045)
  sun.shadow.bias=-.00068
  renderer.shadowMap.needsUpdate=true
 }
@@ -85,9 +88,14 @@ function inscription(s,w,h,y,z){
 }
 function render(){
  if(!group)return
+ const d=cam.position.distanceTo(orbit.target)
+ cam.near=Math.max(.005,d*.0008);cam.far=Math.max(d*4,Math.min(orbit.maxDistance*2.5,Math.max(600,d*25)));cam.updateProjectionMatrix()
  renderer.render(scene,cam)
  const holder=$('#pins')
  holder.replaceChildren()
+ if(!showMarkers)return
+ const reverse=cam.position.clone().sub(orbit.target).dot(vec(study.views[0][1]).sub(vec(study.views[0][2])))<0
+ if(reverse&&[5,16,17].includes(site))return
  if(view&&!walk&&study.views[view]?.[3].length){
    const ids=study.views[view][3]
    const b=button('+   Photograph',()=>photograph(ids[0]),holder)
@@ -112,7 +120,11 @@ function resize(){
  render()
 }
 new ResizeObserver(resize).observe(canvas)
-orbit.addEventListener('change',render)
+orbit.addEventListener('change',queueDraw)
+ let pendingFrame=0
+ function queueDraw(){if(!pendingFrame)pendingFrame=requestAnimationFrame(()=>{pendingFrame=0;render()})}
+ canvas.addEventListener('pointercancel',()=>last=null)
+ canvas.addEventListener('lostpointercapture',()=>last=null)
 function update(){
  if(!group)return
  if(water&&$('#stage')){
@@ -187,12 +199,16 @@ function focus(i){
  view=i
  $('#views').value=i
  const [title,pos,target,imgs]=study.views[i]
+ orbit.maxPolarAngle=site===2&&i!==0?Math.PI*.984:Math.PI*.493
  if(walk){walk=false;orbit.enabled=true;$('#walk')?.classList.remove('on')}
  if(site===2&&i===6&&!off)$('#lift').click()
  if(site===2&&[0,1,2,3,4,5,7].includes(i)&&off)$('#lift').click()
  let p=vec(pos),t=vec(target)
  orbit.target.copy(t);cam.position.copy(p)
- if(i===0&&cam.aspect<1.24)cam.position.sub(t).multiplyScalar(Math.min(1.75,1.24/cam.aspect)).add(t)
+ if(i===0&&[0,1,5,16,17].includes(site))cam.position.sub(t).multiplyScalar(1.19).add(t)
+ if(i===0&&site===7)cam.position.sub(t).multiplyScalar(.78).add(t)
+ if(i===0&&site===20){orbit.target.set(335,0,0);cam.position.set(-260,438,188)}
+ if(i===0&&cam.aspect<1.24)cam.position.sub(orbit.target).multiplyScalar(Math.min(2.18,1.37/cam.aspect)).add(orbit.target)
  shade();orbit.update()
  if(site===2&&i===7)update()
  note()
@@ -273,19 +289,58 @@ function stoneSample(group,id){
     vec2 stStone=1.-abs(mod(uvStone,2.)-1.);
     vec2 photoUV=sampleBox.xy+vec2(stStone.x,1.-stStone.y)*sampleBox.zw;
     vec3 pigment=texture2D(samplePhoto,vec2(photoUV.x,1.-photoUV.y)).rgb;
+    vec2 secondTile=1.-abs(mod(uvStone*1.713+vec2(.27,.63),2.)-1.);
+    vec2 secondUV=sampleBox.xy+vec2(secondTile.x,1.-secondTile.y)*sampleBox.zw;
+    pigment=mix(pigment,texture2D(samplePhoto,vec2(secondUV.x,1.-secondUV.y)).rgb,.41+.15*sin(dot(uvStone,vec2(1.34,2.1))));
     vec3 avgSample=textureLod(samplePhoto,vec2(sampleBox.x+.5*sampleBox.z,1.-sampleBox.y-.5*sampleBox.w),3.).rgb;
     float influence=(1.-smoothstep(.24,.74,abs(sn.y)))*(1.-smoothstep(.19,.61,length(fwidth(uvStone))));
     influence*=1.-smoothstep(.91,1.,length(samplePoint.xz-sampleArea.xy)/sampleArea.z);
     influence*=1.-smoothstep(.19,.41,abs(diffuseColor.g-diffuseColor.r));
-    diffuseColor.rgb*=mix(vec3(1.),clamp((pigment+.12)/(avgSample+.12),.5,1.46),influence*sampleOn*.75);
+    diffuseColor.rgb*=mix(vec3(1.),clamp((pigment+.12)/(avgSample+.12),.5,1.46),influence*sampleOn*.53);
     #include <roughnessmap_fragment>
    `)
   }
  })
 }
 
-function finish(o,id){
+// Blend normals on contiguous sloped ground only. Do not alter positions or the hard edges of walls.
+ function smoothGround(g){
+ const p=g.attributes.position,n=g.attributes.normal;if(!n||!p)return
+ const buckets=new Map()
+ for(let i=0;i<p.count;i++){
+ const y=n.getY(i)
+ if(Math.abs(y)<.66)continue
+ const k=[p.getX(i),p.getY(i),p.getZ(i)].map(x=>Math.round(x*500)).join('/')
+ const v=buckets.get(k)||[];v.push(i);buckets.set(k,v)
+ }
+ for(const list of buckets.values()){
+ if(list.length<2)continue
+ const normal=new T.Vector3(),colors=g.attributes.color,c=new T.Vector3()
+ for(const i of list){
+ normal.add(new T.Vector3().fromBufferAttribute(n,i).multiplyScalar(Math.sign(n.getY(i))))
+ if(colors)c.add(new T.Vector3().fromBufferAttribute(colors,i))
+ }
+ c.multiplyScalar(1/list.length);normal.normalize()
+ for(const i of list){
+ const s=Math.sign(n.getY(i)),a=new T.Vector3().fromBufferAttribute(n,i)
+ if(s*normal.dot(a)<.86)continue
+ n.setXYZ(i,s*normal.x,s*normal.y,s*normal.z)
+ if(colors&&Math.abs(a.y)>.82){
+ const v=new T.Vector3().fromBufferAttribute(colors,i)
+ if(v.distanceTo(c)<.19)colors.setXYZ(i,c.x,c.y,c.z)
+ }
+ }
+ if(colors)colors.needsUpdate=true
+ }
+ n.needsUpdate=true
+ }
+ function finish(o,id){
  const m=o.material
+ if(id==='atlas12'&&m.color&&!m.userData.stoneToned){
+ m.userData.stoneToned=true
+ const c=m.color.clone().convertSRGBToLinear()
+ m.color.lerp(c,.46)
+ }
  if(/^atlas1[345]$/.test(id)&&o.geometry.attributes.color){
    const attr=o.geometry.attributes.color,c=new T.Color()
    for(let i=0;i<attr.count;i++){
@@ -293,9 +348,9 @@ function finish(o,id){
     attr.setXYZ(i,c.r,c.g,c.b)
    }
  }
- if(!(/Masonry|Yucatan_Limestone/.test(m.name)||/^atlas1[23]$/.test(id)))return
+ if(!([0,6,7,8,9,10].includes(site)&&!['shells','khufu'].includes(id)||/Masonry|Yucatan_Limestone/.test(m.name)||/^atlas1[23]$/.test(id)))return
  if(m.map)return
- const height=id==='atlas12'?.42:id==='atlas13'?.38:/Yucatan/.test(m.name)?.28:.14
+ const height=site===10?1.04:site===9?.34:site===0?.43:site===8?.29:id==='atlas12'?.42:id==='atlas13'?.38:/Yucatan/.test(m.name)?.28:.14
  m.customProgramCacheKey=()=>'course-'+height
  m.onBeforeCompile=s=>{
    s.vertexShader='varying vec3 masonryPos;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nmasonryPos=(modelMatrix*vec4(position,1.)).xyz;')
@@ -303,13 +358,17 @@ function finish(o,id){
    #include <color_fragment>
    vec3 norm=normalize(cross(dFdx(masonryPos),dFdy(masonryPos)));
    vec2 st=vec2(abs(norm.x)>abs(norm.z)?masonryPos.z:masonryPos.x,masonryPos.y)/${height};
-   float fade=(1.-smoothstep(.09,.7,length(fwidth(st))))*(1.-smoothstep(.45,.7,abs(norm.y)));
+   float fade=(1.-smoothstep(.09,.7,length(fwidth(st))))*(1.-smoothstep(.65,.855,abs(norm.y)));
    st.y+=.021*sin(st.x*3.1)+.016*sin(st.x*8.3);
    st.x=st.x*.48+fract(sin(floor(st.y)*17.67)*129.15);
    vec2 dist=abs(fract(st)-.5);
    float lip=smoothstep(.425,.49,max(dist.x*1.0,dist.y));
    float stoneVariation=fract(sin(dot(floor(st),vec2(43.65,16.13)))*1327.26);
-   diffuseColor.rgb*=mix(1.,.89+.19*stoneVariation-.32*lip,fade);
+   float mottling=.032*sin(dot(masonryPos,vec3(1.31,3.7,1.86)))+.035*cos(masonryPos.y*8.1+sin(masonryPos.z*1.4)+sin(masonryPos.x*3.));
+   diffuseColor.rgb*=mix(1.,.91+.19*stoneVariation-.35*lip+mottling,fade);
+   float up=smoothstep(.9,1.,abs(norm.y));
+   float grain=sin(masonryPos.x*.76+sin(masonryPos.z*.35))*cos(masonryPos.z*.68+sin(masonryPos.x*.48));
+   diffuseColor.rgb*=1.+up*.067*grain*(1.-smoothstep(.55,2.2,length(fwidth(masonryPos))));
    `)
  }
 }
@@ -372,6 +431,7 @@ async function show(k,reset=false){
  group.traverse(o=>{if(o.isMesh){
  finish(o,id);o.castShadow=o.receiveShadow=true
  if(o.material.map)o.material.map.anisotropy=8
+ if(site===7||site===3||site===6||site===10||site===11||site===4)smoothGround(o.geometry)
  }})
  water=null
  if(site===11){
@@ -379,13 +439,13 @@ async function show(k,reset=false){
  water.rotation.x=-Math.PI/2;group.add(water)
  $('#stage').value=[-.18,-1.12,.08][k]
  }
- hemi.intensity=id==='atlas12'?1.09:1.83
- sun.intensity=id==='atlas12'?1.74:2.05
+ hemi.intensity=id==='atlas12'?1.26:1.83
+ sun.intensity=id==='atlas12'?1.96:2.05
  stoneSample(group,id);scene.add(group)
  layer=k
  for(const [i,b] of [...$('#bar').children].entries())b.classList.toggle('on',i===k)
  note()
- if(reset)focus(0)
+ if(reset)focus(0);else if(view>=study.views.length)focus(0)
  update()
  $('#wait').hidden=true
  document.body.dataset.layer=id
@@ -404,7 +464,7 @@ function openSite(i){
  $('#views').onchange=e=>focus(+e.target.value)
  places.value=i
  $('#more').textContent=['The three layers concern the Lion Gate precinct. See the next tab for Yazılıkaya.','This separate model has an independent scale and camera. The principal groups indicate placement only.','Solar geometry assumes a north-facing portico, a circular aperture and a level horizon. It omits rim shadow, indirect light, refraction, weather and obstructions. Lift the dome for a plan or cut through one side.','© OpenStreetMap contributors · ODbL. Terrarium heights from Mapzen. Terrain is graded around temples. Paths are indicative. The city is selective, without reconstructed household blocks. Some monuments are represented by their footprint or a simplified building type.','The modeled complex combines a cross-in-square plan with regional examples of cells, shafts and a dining hall. The illustration is not a survey of a single valley.','The poses of Oceanus, the Tritons, horses and allegorical figures are simplified. The large lettering is abbreviated.','Mapzen terrain with local grading. OpenStreetMap masonry traces show the relative layout. Main entrances and restored sections are approximate.'][i]||([7,8,9,10].includes(i)?'© OpenStreetMap contributors · ODbL. Terrain where used is adapted from Mapzen Terrarium.':i>=12?'Close views of selected built models use illustrative stone joints. Scans retain the original atlas textures.':'')
- orbit.minDistance=.32;orbit.maxDistance=i===12?95000:[3,6,8,9,10].includes(i)||i>=13?8600:490
+ orbit.minDistance=.23;orbit.maxDistance=i===12?95000:[3,6,8,9,10].includes(i)||i>=13?8600:490
  cam.near=i===12?2:orbit.maxDistance>500?.15:.035;cam.far=orbit.maxDistance*2.5;cam.updateProjectionMatrix();cam.updateProjectionMatrix()
  $('aside').scrollTop=0
  panel();show(0,true)
@@ -420,8 +480,9 @@ $('nav').append(places)
 button('→',()=>go(order[(order.indexOf(site)+1)%order.length]),$('nav'))
 function fromHash(){const i=catalog.findIndex(s=>Object.keys(s.layers)[0]===location.hash.slice(1));openSite(i<0?7:i)}
 window.onhashchange=fromHash
-$('#reset').onclick=()=>{cut=off=walk=false;orbit.enabled=true;panel();focus(0);update()}
-$('#expand').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('main').requestFullscreen()
+$('#reset').onclick=()=>{showMarkers=true;cityOn=true;cut=off=walk=false;orbit.enabled=true;panel();focus(0);update()}
+$('#expand').setAttribute('aria-label','Toggle full screen')
+ $('#expand').onclick=()=>document.fullscreenElement?document.exitFullscreen():$('main').requestFullscreen()
 function zoom(f){cam.position.sub(orbit.target).multiplyScalar(f).add(orbit.target);orbit.update();render()}
 $('#plus').onclick=()=>zoom(.77);$('#minus').onclick=()=>zoom(1.28)
 let last=null
@@ -446,3 +507,4 @@ document.addEventListener('keydown',e=>{
  cam.position.add(v);orbit.target.add(v);render()
 })
 resize();fromHash()
+viewTools({canvas,cam,orbit,home:()=>$('#reset').click(),redraw:()=>{shade();render()},labels:()=>{showMarkers=!showMarkers;render()},turnable:()=>!walk,limited:()=>!!study&&[5,16,17].includes(site)&&cam.position.clone().sub(orbit.target).dot(vec(study.views[0][1]).sub(vec(study.views[0][2])))<0})
