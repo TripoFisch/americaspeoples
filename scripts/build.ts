@@ -432,6 +432,23 @@ for (const [slug, keys] of Object.entries(landmarksGuides)) {
   const links = keys.map(key => `<a href="landmarks/index.html#${key}">${landmarks[key]} ↗</a>`).join(" · ");
   await writeFile(page, html.replace("</h1>", `</h1><p class="landmarks"><strong>Landscapes in 3D</strong> · ${links}</p>`));
 }
+const fourCornersStudies: Record<string,string> = {
+  index:"", "four-corners":"", "cortez-area":"sand-canyon", "chaco":"chaco", "chaco-culture":"chaco",
+  salmon:"salmon", aztec:"aztec-west", lowry:"lowry", "sand-canyon":"sand-canyon", "castle-rock":"castle-rock",
+  "canyons-of-the-ancients":"painted-hand", hovenweep:"square", "hovenweep-castle":"square",
+  "mesa-verde":"chapin", "canyon-de-chelly":"white-house",
+};
+for (const [slug, stop] of Object.entries(fourCornersStudies)) {
+  const page = `sites/${slug}.html`;
+  const html = (await readFile(page, "utf8")).replace(/<p class="four-corners-3d">.*?<\/p>/g, "")
+    .replace(/<a class="four-corners-3d".*?<\/a>/g, "");
+  const url = "four-corners-3d/index.html" + (stop ? "#" + stop : "");
+  if (!html.includes("</h1>")) throw Error(page);
+  const heading = /(<h2 id="place-map-heading">[^<]+)<\/h2>/;
+  await writeFile(page, heading.test(html)
+    ? html.replace(heading, `$1<a class="four-corners-3d" style="margin-inline-start:1em;font:600 15px system-ui" href="${url}">Four Corners in 3D ↗</a></h2>`)
+    : html.replace("</h1>", `</h1><p class="four-corners-3d"><a href="${url}">Four Corners in 3D · Explore five regions through time ↗</a></p>`));
+}
 await includeDirectory("sites");
 
 // Generate robots.txt, sitemap.xml, and llms.txt for both americaspeoples.11mosswood.us
