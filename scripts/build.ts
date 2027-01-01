@@ -364,7 +364,7 @@ for (const [name, content] of Object.entries({
 }
 await buildSiteGuides();
 const studies: Record<string, string[][]> = {
-  index: [["lowry1170","All 23 interactive field studies"]],
+  index: [["lowry1170","23 interactive field studies"]],
   lowry: [["lowry1170","Lowry Pueblo"]],
   aztec: [["mexica","Tenochtitlan"]],
   "maya-centers": [["tikal820","Tikal"]],
@@ -388,6 +388,30 @@ for (const [slug, entries] of Object.entries(studies)) {
   const links = entries.map(([key,title]) => `<a href="field-studies/index.html#${key}">${title} ↗</a>`).join(" · ");
   if (!html.includes("</h1>")) throw Error(page);
   await writeFile(page, html.replace("</h1>", `</h1><p class="field-studies"><strong>Explore in 3D</strong> · ${links}</p>`));
+}
+const deepTime = {
+  denisova: "Denisova Cave", laetoli: "Laetoli", hadar: "Hadar and Lucy",
+  wonderwerk: "Wonderwerk Cave", dmanisi: "Dmanisi",
+};
+type DeepTimeSite = keyof typeof deepTime;
+const allDeepTime = Object.keys(deepTime) as DeepTimeSite[];
+const deepTimeGuides: Record<string, DeepTimeSite[]> = {
+  index: allDeepTime,
+  "world-human-family": allDeepTime,
+  "world-neanderthal-fossils": ["denisova"],
+  "world-archaic-interbreeding-introgression": ["denisova"],
+  "world-laetoli": ["laetoli"],
+  "world-lucy": ["hadar"],
+  "world-early-technology": ["wonderwerk"],
+  "world-earliest-activity": ["dmanisi"],
+  "world-pre-1ma-world": ["laetoli","hadar","wonderwerk","dmanisi"],
+};
+for (const [slug, keys] of Object.entries(deepTimeGuides)) {
+  const page = `sites/${slug}.html`;
+  const html = (await readFile(page, "utf8")).replace(/<p class="deep-time">.*?<\/p>/g, "");
+  if (!html.includes("</h1>")) throw Error(page);
+  const links = keys.map(key => `<a href="deep-time/index.html#${key}">${deepTime[key]} ↗</a>`).join(" · ");
+  await writeFile(page, html.replace("</h1>", `</h1><p class="deep-time"><strong>Deep time in 3D</strong> · ${links}</p>`));
 }
 await includeDirectory("sites");
 
