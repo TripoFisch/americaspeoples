@@ -413,6 +413,25 @@ for (const [slug, keys] of Object.entries(deepTimeGuides)) {
   const links = keys.map(key => `<a href="deep-time/index.html#${key}">${deepTime[key]} ↗</a>`).join(" · ");
   await writeFile(page, html.replace("</h1>", `</h1><p class="deep-time"><strong>Deep time in 3D</strong> · ${links}</p>`));
 }
+const landmarks = {
+   "white-sands": "White Sands", olduvai: "Olduvai Gorge", gobekli: "Göbekli Tepe", catalhoyuk: "Çatalhöyük", pompeii: "Pompeii",
+};
+type LandmarkSite = keyof typeof landmarks;
+const allLandmark = Object.keys(landmarks) as LandmarkSite[];
+const landmarksGuides: Record<string, LandmarkSite[]> = {
+  index: allLandmark,
+  "world-human-family": ["white-sands","olduvai"],
+  "world-hadar-oldowan": ["olduvai"],
+  "world-gobekli-catalhoyuk-anatolia": ["gobekli","catalhoyuk"],
+  "world-pompeii-rome-ostia": ["pompeii"],
+};
+for (const [slug, keys] of Object.entries(landmarksGuides)) {
+  const page = `sites/${slug}.html`;
+  const html = (await readFile(page, "utf8")).replace(/<p class="landmarks">.*?<\/p>/g, "");
+  if (!html.includes("</h1>")) throw Error(page);
+  const links = keys.map(key => `<a href="landmarks/index.html#${key}">${landmarks[key]} ↗</a>`).join(" · ");
+  await writeFile(page, html.replace("</h1>", `</h1><p class="landmarks"><strong>Landscapes in 3D</strong> · ${links}</p>`));
+}
 await includeDirectory("sites");
 
 // Generate robots.txt, sitemap.xml, and llms.txt for both americaspeoples.11mosswood.us
